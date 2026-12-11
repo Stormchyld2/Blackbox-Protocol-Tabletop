@@ -1,6 +1,6 @@
 # Advancement and Training
 
-Migration draft. Original approval and proposal statuses are retained. Later approved decisions take precedence over earlier working references. This is a tabletop reference, not software documentation; historical implementation notes are retained for source reconciliation only.
+Migration draft. Original approval and proposal statuses are retained. Later approved decisions take precedence over earlier working references.
 
 Source: [Rules/Characters/F10-Advancement-and-Career-Evolution.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Rules/Characters/F10-Advancement-and-Career-Evolution.md) · blob `0bfa678c9699749e324423d05df35201b1f4e2d5`.
 
@@ -55,10 +55,10 @@ Exact probability propagation from skill50 with independent eligible marks:
 Diminishing gains near cap are intentional. At40 hours per downtime mark, 100 marks represent4000 active hours if all earned through downtime, not calendar time. Scenario marks have no fixed hour conversion. Attribute expected gain at80 is0.20 per eligible monthly checkpoint; no guaranteed increase. Adaptation10 normally needs two distinct milestones and at least16 active hours, subject to equivalent field evidence. No numerical tuning justified by arithmetic alone; F36 must observe pacing, participation, time competition, career access and incentives. No human sessions performed.
 
 ## 9. Acceptance and dependencies
-F10 mechanical reference reconciles F07–F09; F11 time economy, F13 recovery, F16 reputation, F23 factions and F24 persistent world supply later integration. No duplicate mechanics or source catalogue edits. Reference regression tests accompany this document. Semantic acceptance held for F08/F09; human and production integration tests remain outstanding.
+F10 mechanical reference reconciles F07–F09; F11 time economy, F13 recovery, F16 reputation, F23 factions and F24 persistent world supply related rules. No duplicate mechanics or source catalogue edits. Semantic acceptance held for F08/F09; human playtesting remains outstanding.
 
 ## 10. Validation addendum
-Deficit bands 0/5/10/15/20/25; apply only largest relevant deficit, never stack overlapping contexts. Five distinct milestones can clear25; no four-milestone cap or surplus credit. Reference regression equivalent assertions executed: 57458 passed; committed Node file not run in CI. Successor relationships may carry forward only where independently credible and accepted, not inherited trust automatically. Retirement/status changes require player agreement where applicable. No source rules modified.
+Deficit bands 0/5/10/15/20/25; apply only largest relevant deficit, never stack overlapping contexts. Five distinct milestones can clear25; no four-milestone cap or surplus credit. Successor relationships may carry forward only where independently credible and accepted, not inherited trust automatically. Retirement/status changes require player agreement where applicable.
 
 ## Approved supporting-prerequisite equivalency — 2026-11-26
 Before opening a competency advancement project, check each supporting prerequisite by its listed required level or a target-specific GM-approved equivalency record. Record the target and level, prerequisite and level, evidence and qualified assessor, approval and outcome in the shared development ledger. Equivalency is a prerequisite satisfaction flag only, never an awarded competency, bonus, CDR, training-hour credit, or transferable universal waiver. A failed attempt cannot satisfy the requirement; corrective practice or normal prerequisite training remains available. Retain target-level sequencing, resources, professional authorization, time, capacity and final assessment. For Samuel Okafor, a successful Anatomy III-equivalency assessment for Nursing Practice IV removes only that supporting-prerequisite deficit; it does not itself complete Nursing Practice IV. At the time of this equivalency decision, the independent simplified-CDR proposal was not yet approved; the later **Approved CDR revision** below supersedes that historical status.
@@ -69,7 +69,7 @@ No individual competency advancement project is blocked by the character's cumul
 ## Post-play corrections (P)
 If a mark or roll was recorded incorrectly, the player and GM compare the session evidence, record the original entry, reason and corrected value under the same event or transaction reference, then reconcile any dependent advancement in chronological order. Remove an ineligible mark and its attributable outcome; retain eligible marks and actual recorded rolls, recalculating their results against the corrected underlying skill. If an actual roll is missing or disputed, do not invent it or silently grant an outcome: leave the affected entry pending until the GM and player agree how to resolve it. Do not reroll merely to improve a valid result. Preserve unrelated earned training and avoid duplicate awards.
 
-**Judgment-call register:** (P) Audit trail and chronological correction procedure, including pending unresolved records. **Acceptance:** `tests/block3-reference.test.mjs` checks the correction boundary. Not playtested; F36 must test whether corrections remain straightforward after later advancement.
+**Judgment-call register:** (P) Audit trail and chronological correction procedure, including pending unresolved records. Not playtested; F36 must test whether corrections remain straightforward after later advancement.
 
 **Succession reference (Block 4):** F07A owns the proposed successor and retirement options, including the existing lead-in and standing proposals; GM-16 and F28B record campaign choices. No inherited competencies or CDR. F10 remains the training and advancement authority.
 
@@ -243,14 +243,14 @@ Corrections follow F10 "Post-play corrections". A missing roll leaves the entry 
 
 Pace figures in section 3 stay Proposed observations for F36.
 
-**Acceptance.** `tests/f10b-checkpoints-reference.test.mjs` enumerates the skill roll (every D100 and D20 pair), the attribute pace table, the ordering rule and the ledger validation. Not playtested; F36 must test pace and record keeping. No human sessions performed.
+**Acceptance.** Not playtested; F36 must test pace and record keeping. No human sessions performed.
 
 
 ---
 
 Source: [Mechanics/Characters/OPEN-LEARNING-TRAINING-RULES-2026-11-26.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Mechanics/Characters/OPEN-LEARNING-TRAINING-RULES-2026-11-26.md) · blob `1bbdcb7865e4dd38674d31a0fa2dbb4dc6222e0f`.
 
-# Open learning and competency advancement — approved synchronization
+# Open learning and competency advancement — approved reconciliation
 
 **Approved 2026-11-26.** Open learning is an access route, not a separate hours economy or automatic competency grant. The same level-specific hour targets, including compressed complexity 6–7 levels I–IV, apply regardless of occupation, formal school, or independent learning.
 
@@ -273,7 +273,7 @@ Open learners must satisfy the same sequential level, supporting prerequisites (
 Canonical hour formula and complexity matrix: `Mechanics/Characters/TRAINING-PROGRESSION-REVISION-2026-11-26.md`. Historical `LEARNING-AUDIT.md` and `LEARNING-REGRESSION.md` numbers are prior snapshots and must not be mistaken for new-system validation.
 
 ## Integration status
-This file documents approved behavior. The authoritative catalogue is the Markdown file `Mechanics/Characters/SKILL-NOTES.md` on main, containing 550 competency records and 2,750 level rows. All level rows were migrated to the approved effective-hour and cumulative-active-day progression and numerically checked in the supplied repository ZIP; the retired global minimum-character-CDR column is absent. The JSON migration utility remains limited to recognized JSON structures and defaults to dry-run; it is not the source of truth for the Markdown catalogue. The existing 11 reference test suites passed. Exhaustive cross-source occupational/manuscript semantic checks, runtime integration and observed human playtesting are not implied by those passes.
+The authoritative source catalogue is `Mechanics/Characters/SKILL-NOTES.md`, containing 550 competency records and 2,750 level rows. All level rows use the approved effective-hour and cumulative-active-day progression; the retired global minimum-character-CDR column is absent. Occupational and manuscript concordance and observed human playtesting remain outstanding.
 
 
 ---
@@ -282,7 +282,7 @@ Source: [Mechanics/Characters/TRAINING-PROGRESSION-REVISION-2026-11-26.md](https
 
 # Approved training progression revision — 2026-11-26
 
-**Status: approved and migrated into the canonical 550-record/2,750-level `Mechanics/Characters/SKILL-NOTES.md` catalogue.** This specification replaces conflicting historical training-time defaults in CCDD-19/20/22 and MC-03. Catalogue-level numerical verification and the 11 existing reference suites passed against the supplied repository ZIP; these checks do not establish exhaustive occupation/manuscript semantic parity, runtime integration or human playtest acceptance.
+**Status: approved and incorporated into the canonical 550-record/2,750-level `Mechanics/Characters/SKILL-NOTES.md` catalogue.** This specification replaces conflicting historical training-time defaults in CCDD-19/20/22 and MC-03. Occupational and manuscript concordance and human playtesting remain outstanding.
 
 ## Base hours
 Incremental training target at level t (I=1…V=5): U(c,t)=H(c) × 2^(t−1) for complexity 1–5. For complexity 6–7, levels I–IV use H(c) × 2^(t−2), while level V uses H(c) × 16, absent an explicit catalogue override. New H(c): complexity 1=4, 2=8, 3=16, 4=40, 5=80, 6=100, 7=180 hours. Level I–V cumulative: c1=124, c2=248, c3=496, c4=1240, c5=2480, c6=2350, c7=4230 hours. C6 levels I–V: 50/100/200/400/1600 hours. C7 levels I–V: 90/180/360/720/2880 hours. Complexity 7 full I–V requires 264.375 active days at eight actual hours/day and 2× credit (265 if rounded up). At complexity 7, level V alone is 2880 raw hours, or 1440 effective real hours with exceptional 200% credit. At 6–8 qualifying hours per active day this is 240–180 active days, not elapsed calendar days.
@@ -297,7 +297,7 @@ Log actual available time after sleep, work, survival obligations, travel safety
 Hours make a character **eligible for assessment**, not automatically proficient. Sequential target levels, supporting prerequisites or approved target-specific equivalency, tools, resources, supervision, demonstrations and assessments still apply. No clinical, engineering, legal or professional authorization is inferred from game training. Mandatory non-discountable supervised or credential durations remain actual elapsed requirements and are not multiplied. Failed assessments retain eligible credited hours and require corrective practice. CDR awards, competency task bonuses, slot thresholds and removal of global CDR eligibility gates are unchanged. Occupational starting grants are unchanged. Project capacity and pause/resume rules remain unchanged.
 
 ## Acceptance and tests
-The 550 × five catalogue rows, MC-03, design notes and reference tests have been updated for the approved hour matrix. Check any additional implementation consuming old values or surplus discounts. Verify base and multiplier boundaries, no double counting, mission/downtime cases, cap at 2.0, retained hours on pause/failure, supervised-duration exception, occupational grants, CDR parity and six pregens. Simulate 1–3 month, 6–12 month and multi-year calendars with resource availability and compare c6/c7 attainment. Catalogue migration and numerical verification have passed in the supplied ZIP. The remaining cross-source/runtime checks and human playtests are **not** claimed complete.
+Verify base and multiplier boundaries, no double counting, mission/downtime cases, cap at 2.0, retained hours on pause/failure, supervised-duration exception, occupational grants, CDR parity and six pregens. Review 1–3 month, 6–12 month and multi-year calendars with resource availability and compare c6/c7 attainment. Cross-source checks and human playtests are not claimed complete.
 
 
 ## Open-learning parity
