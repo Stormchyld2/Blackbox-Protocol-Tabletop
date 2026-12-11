@@ -1561,3 +1561,515 @@ Preliminary public-web screening: eight English titles and provisional Spanish s
 **OF02 naming reconciliation (2026-12-05):** Creator-approved regional names supersede earlier English working names; event IDs, documented activity periods and independence remain unchanged. Earlier screening notes relate to superseded names; new-name external collision clearance remains outstanding.
 
 **OF02 roster reduction (2026-12-05):** Creator-directed removal of the named faction associated with CO-F08. Retain the underlying investigations and dates; do not treat the removed identities as active or historical canonical organizations.
+
+
+---
+
+Source: [History/Core/Regional/G03-EC-PUBLIC-HISTORY.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/main/History/Core/Regional/G03-EC-PUBLIC-HISTORY.md) · blob `ffa6e742eb76e1b32bc659efe1e6a0fabafda097`.
+
+# G03-EC — Ecuador: Mountains, Markets and the Pacific
+**HW-08 initial national dossier | Public | 1 January 2026 | Moderate Divergence**
+
+Ecuador encompasses Andean highlands, Pacific coastal plains, Amazonian regions and the Galápagos archipelago. Its distinct Indigenous peoples, urban communities and commercial traditions are not interchangeable with those of neighboring countries.
+
+## Historical foundations
+
+**EC-R01 | 1822–1830 | Independence and republican foundation (REAL).** The defeat of royalist forces in 1822 preceded incorporation into Gran Colombia; Ecuador became a separate republic in 1830. [E1]
+
+**EC-R02 | 1895–1979 | Liberal reform and twentieth-century political change (REAL).** The Liberal Revolution began in 1895 under Eloy Alfaro. Petroleum development and military government shaped the 1970s; civilian government returned in 1979. [E1, E2]
+
+**EC-R03 | 1978 | World heritage recognition (REAL).** Quito and the Galápagos Islands received World Heritage inscription in 1978. The actual sites, conservation history and institutions remain unchanged. [E3]
+
+**EC-R04 | 1941–1998 | Border conflict and peace with Peru (REAL).** The 1941 conflict, 1942 Rio Protocol, 1995 conflict and 26 October 1998 Brasilia peace agreement retain their documented history. No alternate borders are created. [E4, E5]
+
+**EC-R05 | 1999–2000 | Financial crisis and dollarization (REAL).** Amid a severe economic crisis, the government announced adoption of the US dollar on 9 January 2000. The transition and its social consequences remain factual. [E6]
+
+**EC-R06 | 2008 | Constitutional reform (REAL).** The 2008 constitution recognizes rights of nature (Articles 71–74). Article 2 establishes Spanish as the official language and Spanish, Kichwa and Shuar as official languages for intercultural relations. Actual constitutional provisions and subsequent interpretation are preserved. [E7]
+
+**EC-R07 | 2016 | Coastal earthquake (REAL).** A magnitude 7.8 earthquake struck Ecuador on 16 April 2016, causing severe damage and humanitarian needs. The disaster and its documented consequences are not reattributed to fictional actors. [E8]
+
+**EC-R08 | 2020–2025 | Organized-crime and security crisis (REAL).** Criminal violence escalated in the early 2020s; on 9 January 2024 the government issued a decree recognizing an internal armed conflict; the legal characterization was contested. Actual institutions, criminal groups and public responses remain distinct from invented events. [E9, E10]
+
+## Original developments
+
+**EC-F01 | 1999–2004 | The Small Ledger Recovery Project (CREATOR-APPROVED FICTION).** Independent bookkeepers and vocational instructors helped small enterprises in unnamed communities reconstruct accounts and adapt to dollarization. Successful participants established enduring training services. Campaigns can explore entrepreneurship and household economic history.
+
+**EC-F02 | 2003–2010 | The Cacao Kitchen Circuit (CREATOR-APPROVED FICTION).** Independent growers, cooks and confectioners developed a regional exhibition and apprenticeship program celebrating Ecuadorian cacao. Several participants developed successful specialty businesses. Players may enter culinary competitions, develop products or travel for cultural exchanges. No actual brand or festival is replaced.
+
+**EC-F03 | 2008–2014 | The Highland Research Access Hearings (CREATOR-APPROVED FICTION).** Independent Ecuadorian researchers and distinct community representatives participated in the previously approved Andean Field Records Dispute (SA-F02). Negotiations concerned consent, publication and access to privately collected research. Some agreements succeeded while others did not. The actual constitution and named Indigenous organizations are not altered.
+
+**EC-F04 | 2011–2015 | The Deep Shelf Survey (CREATOR-APPROVED FICTION).** A civilian oceanographic expedition studying an unspecified offshore area documented unusual but naturally explicable seabed formations and developed improved underwater imaging techniques. It supports maritime exploration and scientific discovery without inventing an anomaly, changing protected areas or assigning a site in the Galápagos.
+
+**EC-F05 | 2016–2020 | The Rebuild Bench Initiative (CREATOR-APPROVED FICTION).** Independent tradespeople, architects and vocational educators in unnamed communities organized practical training and lawful rebuilding assistance following the real earthquake. The project created apprenticeship opportunities without replacing official relief programs or inventing new disaster statistics.
+
+**EC-F06 | 2018–2023 | The Canopy Line Demonstration (CREATOR-APPROVED FICTION).** Civil engineers and mountain rescue volunteers developed a modest training facility for safe access to difficult terrain and emergency communications. Its civilian research and training successes support technical and rescue campaigns. No existing transport system or protected land is assigned.
+
+**EC-F07 | 2021–2025 | The Obsidian Harbor Cases (CREATOR-APPROVED FICTION).** Investigators in unspecified fictional jurisdictions examined allegations of extortion and financial corruption involving fictional suspects, without establishing a named criminal faction. Some charges resulted in convictions while others remain unresolved. Witness support, forensic accounting and public-interest journalism provide Core campaign angles. No actual harbor, official, company, criminal group or cross-border cartel alliance is implicated.
+
+## Ecuador in January 2026
+
+Ecuador remains a functioning constitutional republic. Its economic, security and environmental challenges coexist with cultural enterprise, scientific research and community resilience. No national Blackbox allegiance, altered border or later-era outcome is established.
+
+## Sources and editorial status
+
+E1 US Department of State historical background: https://2009-2017.state.gov/outofdate/bgn/ecuador/131007.htm
+E2 US Department of State historical background (2000): https://1997-2001.state.gov/background_notes/ecuador_0010_bgn.html
+E3 UNESCO: https://whc.unesco.org/en/statesparties/ec
+E4 Ecuador Ministry of Foreign Affairs: https://www.cancilleria.gob.ec/2020/03/03/historia-de-la-cancilleria/
+E5 US Department of State peace process: https://1997-2001.state.gov/regions/wha/fs_0398_ecuador_peru.html
+E6 Central Bank of Ecuador: https://www.bce.fin.ec/en/central-bank-of-ecuador/history/
+E7 Constitution of 2008: https://www.constituteproject.org/constitution/Ecuador_2008
+E8 USGS: https://www.usgs.gov/news/featured-story/magnitude-78-earthquake-ecuador
+E9 IMF security analysis: https://www.elibrary.imf.org/view/journals/002/2024/358/article-A003-en.xml
+E10 Human Rights Watch country chapter (2025): https://www.hrw.org/world-report/2025/country-chapters/ecuador
+
+## Verification record — 28 November 2026
+
+Historical anchors checked against returned source excerpts: R01–02 https://2009-2017.state.gov/outofdate/bgn/ecuador/2906.htm ; R03 https://whc.unesco.org/en/statesparties/ec and https://whc.unesco.org/en/list/1/documents ; R04 https://digitallibrary.un.org/record/267517/files/A_53_790-EN.pdf and https://1997-2001.state.gov/regions/wha/fs_0398_ecuador_peru.html ; R05 https://www.bce.fin.ec/banco-central-del-ecuador/historia/ ; R06 https://www.wipo.int/wipolex/en/legislation/details/17115 ; R07 https://www.usgs.gov/news/featured-story/magnitude-78-earthquake-ecuador ; R08 https://www.hrw.org/news/2024/05/22/letter-president-noboa-internal-armed-conflict-and-human-rights-violations-ecuador . Clarified constitutional language status and contested legal characterization of the 2024 decree. Full source-text review remains outside this pass.
+
+Continuity: EC-F01 begins during the financial crisis, with dollarization adaptation from 2000; EC-F03 aligns exactly with SA-F02 (2008–2014); EC-F05 follows the April 2016 earthquake; EC-F07 overlaps the real security crisis but does not attribute it to fictional actors. All seven events end before the Core opening. Compared all seven national dossiers for exact fictional title duplication; none found. No new alliance with Colombian organizations or Blackbox established.
+
+Geographic attribution review: F01, F02, F03 and F05 use unnamed communities; F04 is an unlocated offshore survey outside any assigned protected site; F06 has no mapped training facility; F07 has no named harbor or assigned criminal territory. No invented place names, coordinates or boundaries exist to clear. Site-level map clearance remains pending when sites are developed.
+
+Name screening: exact English title queries for seven events and historical screening queries for a now-retired faction name were submitted to public search. Returned material was sparse or unrelated; no exact conflict was identified, but external title/alias screening remains inconclusive, not a legal or comprehensive clearance. Spanish event-title screening and full repository collision review remain open. Seven fictional developments were creator-approved on 28 November 2026. No mechanics changed.
+
+
+**OF02 naming reconciliation (2026-12-05):** Creator-approved regional names supersede earlier English working names; event IDs, documented activity periods and independence remain unchanged. Earlier screening notes relate to superseded names; new-name external collision clearance remains outstanding.
+
+**OF02 roster reduction (2026-12-05):** Creator-directed removal of the named faction associated with EC-F07. Retain the underlying investigations and dates; do not treat the removed identities as active or historical canonical organizations.
+
+
+---
+
+Source: [History/Core/Regional/G03-GF-PUBLIC-HISTORY.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/main/History/Core/Regional/G03-GF-PUBLIC-HISTORY.md) · blob `967eee28e6d9271e961fb40ba407852e3717e473`.
+
+# G03-GF — French Guiana: Equatorial Science and Industry
+**HW-08 initial territorial dossier | Public | 1 January 2026 | Moderate Divergence**
+
+French Guiana is part of France, not a separate sovereign state. Coastal settlements, the space sector, interior river communities and tropical forests provide distinct campaign settings. A G04 France cross-reference remains required.
+
+## Historical foundations
+
+**GF-R01 | Precolonial era–1763 | Indigenous societies and colonial settlement (REAL).** Indigenous societies preceded European settlement. French colonial settlement developed over the seventeenth and eighteenth centuries, including the disastrous Kourou colonization expedition of 1763.
+
+**GF-R02 | 1848 | Abolition (REAL).** France definitively abolished slavery in its colonies in 1848.
+
+**GF-R03 | 1852–1953 | Penal colonies (REAL).** Transportation of prisoners to French Guiana began in 1852. The penal system included the Salvation Islands; transportation ended in 1938 and the last former prisoners departed in 1953.
+
+**GF-R04 | 1900 | Brazilian boundary arbitration (REAL).** Swiss arbitration resolved the principal Franco-Brazilian boundary dispute in favor of Brazil.
+
+**GF-R05 | 1946–2016 | Administrative integration (REAL).** French Guiana became an overseas department on 19 March 1946. On 1 January 2016 the departmental and regional authorities were consolidated into a single territorial collectivity.
+
+**GF-R06 | 1964–1979 | Space centre (REAL).** Kourou was selected for the French space centre in 1964; its first rocket launch followed on 9 April 1968 and the first Ariane launch on 24 December 1979. Actual missions and institutions remain unchanged.
+
+**GF-R07 | 2017 | Social movement and Guiana Agreement (REAL).** Major demonstrations and strikes culminated in the Guiana Agreement of 21 April 2017.
+
+**GF-R08 | 2021–2025 | Suriname boundary negotiations (REAL).** A partial boundary protocol was signed on 15 March 2021. The development-stage review records suspension of Surinamese ratification proceedings in November 2025; the protocol's legal status and primary records require final reconciliation. The disputed southern area between the Litani and Marouini remains unresolved at the Core opening. See SR-R10. Neither sovereignty nor administration is fictionally changed.
+
+## Independent fictional developments
+
+**GF-F01 | 1996–2003 | The Missing Telemetry Archive (CREATOR-APPROVED FICTION).** Missing experimental records and the unexplained disappearance of an independent research engineer leave an unresolved investigation. The fictional coastal research facility is unrelated to actual missions or agencies.
+
+**GF-F02 | 2001–2008 | The Equatorial Materials Program (CREATOR-APPROVED FICTION).** Independent industrial researchers develop corrosion-resistant materials for tropical industrial and aerospace environments.
+
+**GF-F03 | 2005–2012 | The Forest Acoustics Expedition (CREATOR-APPROVED FICTION).** Researchers document previously unrecorded animal vocalizations and develop environmental monitoring technology in unnamed, appropriately authorized research areas.
+
+**GF-F04 | 2009–2016 | The Mosaic Atelier Movement (CREATOR-APPROVED FICTION).** Independent artisans advance architecture, textile design, culinary arts and traditional craftsmanship through local collaboration.
+
+**GF-F05 | 2013–2019 | The Payload Attribution Affair (CREATOR-APPROVED FICTION).** Invented aerospace subcontractors dispute intellectual property ownership amid allegations of industrial espionage. No actual company, agency or mission is implicated.
+
+**GF-F06 | 2017–2022 | The Interior Connectivity Partnership (CREATOR-APPROVED FICTION).** Independent engineering and telecommunications initiatives improve access to education and public services in unnamed remote river communities, with local consent.
+
+**GF-F07 | 2019–2025 | Réseau Delatour (CREATOR-APPROVED FICTION).** Named for its fictional founder's surname, an invented criminal organization is investigated for illicit gold commerce, document fraud and cross-border financial crime. It remains active at the Core opening, independent of Suriname's Paramaribo Exports. No actual community, company or criminal organization is implicated.
+
+**GF-F08 | 2021–2025 | The Tropical Habitat Laboratory (CREATOR-APPROVED FICTION).** Independent researchers develop modular, energy-efficient buildings suited to extreme humidity and remote environments.
+
+## January 2026 and editorial status
+
+All eight fictional developments creator-approved 28 November 2026. Mosaic Atelier Movement and Réseau Delatour replace the earlier working titles without changing storylines or dates. Targeted comparison against 18 historical documents found no exact duplicates. Regional continuity and preliminary geographic checks recorded in discussion; no precise fictional sites or coordinates assigned. No fictional criminal activities attributed to real aerospace facilities, Indigenous communities or protected sites. No classified affiliations, altered boundaries, compulsory collapse events or new mechanics. Full source-text verification, French-language and alias screening, trademark review, site-level cartography and G04 France cross-reference remain open.
+
+## Source leads for comprehensive audit
+
+French National Archives (https://www.archives-nationales.culture.gouv.fr/); French legal records (https://www.legifrance.gouv.fr/); CNES Guiana Space Centre (https://centrespatialguyanais.cnes.fr/); ESA (https://www.esa.int/); French foreign ministry treaty records (https://www.diplomatie.gouv.fr/); UN Reports of International Arbitral Awards (https://legal.un.org/riaa/). These are research leads, not a claim of full primary-source clearance.
+
+
+**OF02 naming reconciliation (2026-12-05):** Creator-approved regional names supersede earlier English working names; event IDs, documented activity periods and independence remain unchanged. Earlier screening notes relate to superseded names; new-name external collision clearance remains outstanding.
+
+
+---
+
+Source: [History/Core/Regional/G03-GY-PUBLIC-HISTORY.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/main/History/Core/Regional/G03-GY-PUBLIC-HISTORY.md) · blob `70ce654decca0073af444fc11d753f7a40a47912`.
+
+# G03-GY — Guyana: Rivers, Forests and the Atlantic
+**HW-08 initial national dossier | Public | 1 January 2026 | Moderate Divergence**
+
+Guyana's coastal settlements, interior forests, river transport, Caribbean cultural connections and emerging petroleum economy provide distinct civilian and investigative settings.
+
+## Historical foundations
+
+**GY-R01 | Precolonial era–1831 | Indigenous societies and colonial consolidation (REAL).** Indigenous peoples inhabited the region before European colonization. Dutch colonies passed to British control and were consolidated as British Guiana in 1831. [G1]
+
+**GY-R02 | 1834–1917 | Emancipation and indentured immigration (REAL).** Slavery was abolished in 1834, with apprenticeship ending in 1838. Indentured immigration, particularly from India, reshaped society; Indian indentured recruitment ended in 1917. [G1]
+
+**GY-R03 | 1899–1966 | Boundary arbitration and Geneva Agreement (REAL).** The award of 3 October 1899 established the boundary between British Guiana and Venezuela. The Geneva Agreement of 17 February 1966 provided a framework for addressing Venezuela's challenge. [G2]
+
+**GY-R04 | 1953–1966 | Constitutional struggles and independence (REAL).** Britain suspended the 1953 constitution. Subsequent political and constitutional developments culminated in independence on 26 May 1966. [G1]
+
+**GY-R05 | 1970–1992 | Republic and electoral transition (REAL).** Guyana became a republic in 1970 and adopted a new constitution in 1980. The October 1992 elections were internationally recognized as free and fair. [G1]
+
+**GY-R06 | 1996 | Iwokrama International Centre (REAL).** Guyana and the Commonwealth established the centre to advance rainforest conservation, research and sustainable development. [G3]
+
+**GY-R07 | 2015–2019 | Offshore petroleum (REAL).** The Liza discovery in 2015 preceded commercial production beginning on 20 December 2019. [G4]
+
+**GY-R08 | 2018–2025 | Essequibo proceedings (REAL).** Guyana filed its ICJ application on 29 March 2018; the Court confirmed jurisdiction over the validity of the award and related boundary question on 18 December 2020. Venezuela held a referendum in December 2023. The Court's provisional measures of 2023 and 1 May 2025 preserved the existing administrative situation and prohibited Venezuelan electoral activity in the territory administered by Guyana. The dispute remains unresolved at the Core opening. See VE-R08. [G2]
+
+## Independent fictional developments
+
+**GY-F01 | 1996–2003 | Interior Airstrip Mystery (CREATOR-APPROVED FICTION).** An invented interior airfield became associated with unresolved disappearances after conflicting flight and maintenance records came to light. Families and independent investigators preserved accounts that remain useful to a 2026 inquiry. This is not the actual 2005 abandoned-aircraft incident; no real airfield or victims are identified.
+
+**GY-F02 | 2003–2009 | River Foundry Cooperative (CREATOR-APPROVED FICTION).** Independent river transport mechanics and metalworkers pooled workshop resources to improve local repair capacity. Disagreements over shared tooling led to a narrower cooperative model, leaving a legacy of technical training and small enterprise.
+
+**GY-F03 | 2008–2014 | Deep Canopy Expedition (CREATOR-APPROVED FICTION).** A fictional research team documented biodiversity in an unnamed interior area through negotiated community access. Incomplete specimen records and disputed research credit offer scientific and archival investigations. No real protected area or Indigenous organization is assigned.
+
+**GY-F04 | 2015–2021 | Offshore Patent Affair (CREATOR-APPROVED FICTION).** Invented petroleum-service firms contested ownership of a monitoring technology as offshore activity expanded. Some civil claims were resolved; allegations of unauthorized disclosure remain open. No actual operator or field is implicated.
+
+**GY-F05 | 2017–2023 | Golden Tributary Cases (CREATOR-APPROVED FICTION).** Investigations into illicit gold commerce and exploitation in unnamed interior districts produced fictional prosecutions and unresolved financial records. No real community or criminal organization is accused.
+
+**GY-F06 | 2019–2024 | Demerara Artisan Renaissance (CREATOR-APPROVED FICTION).** Independent artisans, musicians and preservation specialists supported workshops and documentation of architectural craftsmanship in the Georgetown and Demerara region. The initiative offers cultural, historical and civilian professional campaigns. It is distinct from existing heritage projects.
+
+**GY-F07 | 2022–2025 | Atlantic Manifest Inquiry (CREATOR-APPROVED FICTION).** Discrepancies in fictional shipping and financial records prompted an inquiry into private intermediaries. Several cases concluded while disputed records remain available for Core investigations. No real port operator or company is implicated.
+
+## Guyana in January 2026
+
+Guyana administers Essequibo while Venezuela maintains its claim. Guyana also administers the New River Triangle (Tigri Area), claimed by Suriname; see SR-R10 in [Suriname](G03-SR-PUBLIC-HISTORY.md). No national boundary, administrative status or real geopolitical outcome is changed. The regional Atlantic Skills and Supply Network (SA-F03) provides a compatible civilian commercial background alongside Brazil and Suriname; no new membership or corporate affiliation is inferred. No classified connection, later-era outcome or rules change is established.
+
+## Sources and editorial status
+
+G1 US Department of State, Background Notes: Guyana (1997): https://1997-2001.state.gov/background_notes/guyana_0497_bgn.html
+G2 International Court of Justice, case 171 and 1 May 2025 order: https://www.icj-cij.org/case/171
+G3 Iwokrama International Centre: https://iwokrama.org/about/
+G4 Guyana EITI, Oil & Gas Sector: https://eiti.gy/oil-gas-sector/
+
+Creator approved all seven fictional developments on 28 November 2026, explicitly retaining Interior Airstrip Mystery and renaming Georgetown Heritage Revival to Demerara Artisan Renaissance. Preliminary external name and regional geographic screening recorded in discussion; exact-title comparison against existing G03 national dossiers found no duplicates among the 57 extracted existing titles. Brazil, Venezuela and the regional overview reviewed directly for continuity. Full corpus and formal trademark clearance, deeper source verification and precise fictional site placement remain open. No specific fictional coordinates assigned. Initial development-stage approval, not final publication clearance.
+
+
+---
+
+Source: [History/Core/Regional/G03-PE-PUBLIC-HISTORY.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/main/History/Core/Regional/G03-PE-PUBLIC-HISTORY.md) · blob `a3b8f66449dc2eec68c24ee4207419b6125d93ae`.
+
+# G03-PE — Peru: Inheritance and the Frontier
+**HW-08 initial national dossier | Public | 1 January 2026 | Moderate Divergence**
+
+Peru's coastal cities, Andean communities and Amazonian regions possess distinct histories and livelihoods. Its archaeological inheritance extends far beyond the Inca Empire; living Indigenous peoples are not merely custodians of ancient history.
+
+## Historical foundations
+
+**PE-R01 | Antiquity–sixteenth century | Ancient civilizations and conquest (REAL).** Caral-Supe preserves evidence of early urban civilization in the Americas. Later societies included the Moche and Chimú, followed by the expansion of the Inca Empire. Spanish conquest transformed political authority and society during the sixteenth century. [P1, P2]
+
+**PE-R02 | 1821–1824 | Independence (REAL).** José de San Martín proclaimed independence on 28 July 1821; the victory at Ayacucho in December 1824 decisively defeated the principal royalist army. [P3]
+
+**PE-R03 | 1879–1883 | War of the Pacific (REAL).** Peru and Bolivia fought Chile; the Treaty of Ancón in 1883 ended the war between Peru and Chile. The historical territorial settlement and subsequent negotiations remain intact. [P3]
+
+**PE-R04 | 1980–2003 | Internal conflict and transitional justice (REAL).** The armed conflict of 1980–2000 involved Shining Path and other armed actors, with grave abuses also committed by state forces. The Truth and Reconciliation Commission presented its final report in 2003. The documented suffering and responsibilities are preserved. [P4]
+
+**PE-R05 | 1992–1993 | Constitutional crisis and reform (REAL).** President Alberto Fujimori's 1992 self-coup preceded the 1993 constitution. Actual institutional history is preserved. [P5]
+
+**PE-R06 | 1998 | Peace with Ecuador (REAL).** The Brasilia agreements of 26 October 1998 resolved the longstanding border dispute. Consistent with EC-R04; no alternate boundary is introduced. [P6, Ecuador dossier E4–E5]
+
+**PE-R07 | 2007 | Pisco earthquake (REAL).** The August 2007 earthquake caused devastating damage in southern coastal Peru. Its actual human consequences and documented response remain unchanged. [P7]
+
+**PE-R08 | 1983–2014 | Heritage recognition (REAL).** Machu Picchu was inscribed on the World Heritage List in 1983, Caral-Supe in 2009, and the multinational Qhapaq Ñan Andean Road System in 2014. These recognitions preserve their actual cultural context. [P1, P2]
+
+## Original developments
+
+**PE-F01 | 1995–2002 | The Broken Kiln Investigation (CREATOR-APPROVED FICTION).** A fictional antiquities dealer's death prompted an inquiry into the disappearance of artifacts from unnamed privately held collections. Investigators recovered several objects, but disputed ownership and an unidentified collection remain unresolved. The case supports historical detective campaigns, art-crime investigation and restitution. No actual museum or archaeological site is implicated.
+
+**PE-F02 | 2002–2009 | The High Andes Transit Observatory (CREATOR-APPROVED FICTION).** Independent geologists and transport engineers developed practical landslide forecasting for remote communities. Several successful warnings earned the project public recognition. Its surviving research supports field science, emergency response and expeditions without assigning real infrastructure failures to fictional actors.
+
+**PE-F03 | 2008–2014 | The Mountain Survey Access Proceedings (CREATOR-APPROVED FICTION).** Peruvian research teams and community representatives participated in SA-F02, the Andean Field Records Dispute. Negotiations produced several distinct agreements over access and publication; no community surrendered authority over its cultural knowledge. The proceedings align with the Ecuadorian component without imposing a common national policy.
+
+**PE-F04 | 2010–2016 | The Unfinished Gallery Discovery (CREATOR-APPROVED FICTION).** A permitted archaeological expedition at an unnamed fictional site identified an ancient ceremonial complex with an unusual sequence of architectural alterations. Researchers proposed competing historical interpretations based on incomplete evidence. No supernatural explanation is established. The discovery created a durable research program and opportunities for exploration, conservation and museum work.
+
+**PE-F05 | 2013–2019 | The Pacific Table Movement (CREATOR-APPROVED FICTION).** Independent cooks and producers in unnamed coastal and highland communities organized exchanges celebrating regional ingredients and techniques. Several apprentices became successful restaurateurs, and the movement broadened access to culinary training. Actual Peruvian culinary institutions and traditions remain distinct.
+
+**PE-F06 | 2015–2021 | The Copper Reckoning (CREATOR-APPROVED FICTION).** An inquiry into fictional mining contractors uncovered financial irregularities and serious workplace safety violations. Legal proceedings established responsibility in several cases; workers obtained compensation and some firms were reorganized. Other claims remained unresolved. No actual mine, company, official or community is implicated.
+
+**PE-F07 | 2018–2025 | Hermanos Villacorta (CREATOR-APPROVED FICTION).** Founded by two fictional Villacorta brothers, an invented criminal association became the subject of investigations into extortion, illicit mineral commerce and narcotics offenses. Several members were convicted while others remain unidentified. Its public history supports financial crime, investigative journalism and witness protection campaigns in 2026. No real criminal group, named valley, mapped territory or Colombian/Ecuadorian alliance is established.
+
+**PE-F08 | 2020–2025 | The Long Reach Medical Initiative (CREATOR-APPROVED FICTION).** Independent clinicians and engineers tested portable diagnostic equipment and remote consultation services for underserved communities. Successful evaluation supported continued civilian use, although staffing and infrastructure remained uneven. No extraordinary technology or replacement of public healthcare is implied.
+
+## Peru in January 2026
+
+Peru remains a functioning republic facing political and institutional pressures. Lima supports legal, commercial and cultural campaigns; the Andes support archaeology, mining, research and rescue; coastal and Amazonian regions provide distinct civilian settings. No national Blackbox allegiance, altered border or mandatory later-era outcome is established.
+
+## Sources and editorial status
+
+P1 UNESCO, Caral-Supe: https://whc.unesco.org/en/list/1269/
+P2 UNESCO, Peru heritage inventory: https://whc.unesco.org/en/statesparties/pe/ and Machu Picchu: https://whc.unesco.org/en/list/274
+P3 US Department of State historical background: https://2009-2017.state.gov/outofdate/bgn/peru/123821.htm
+P4 Peru Truth and Reconciliation Commission: https://www.cverdad.org.pe/ingles/ifinal/conclusiones.php
+P5 National Security Archive: https://nsarchive.gwu.edu/briefing-book/peru/2023-08-28/perus-truth-and-reconciliation-commission-20-years-later
+P6 inherited Ecuador dossier E4–E5; direct treaty review pending.
+P7 Instituto Geofísico del Perú: https://www.gob.pe/institucion/igp/noticias/294466-pisco-2007-13-anos-de-un-sismo-devastador
+
+Creator approved PE-F01–08 on 28 November 2026. Targeted continuity review: PE-R06 matches EC-R04; PE-F03 matches SA-F02 and EC-F03. All fictional date ranges precede the Core opening. No named fictional site, coordinates or changed boundaries are assigned; site-level clearance remains pending. Exact title comparison across the eight national dossiers found 0 duplicate titles. UNESCO heritage dates corroborated by https://whc.unesco.org/en/statesparties/pe/ ; constitutional chronology by https://www.leyes.congreso.gob.pe/constituciones.aspx . Other historical anchors retain their initial source status; direct treaty and ancient chronology review remain open. Public English title search returned no useful clearance evidence; Spanish and authoritative alias checks remain pending. No mechanics changed.
+
+
+**OF02 naming reconciliation (2026-12-05):** Creator-approved regional names supersede earlier English working names; event IDs, documented activity periods and independence remain unchanged. Earlier screening notes relate to superseded names; new-name external collision clearance remains outstanding.
+
+
+---
+
+Source: [History/Core/Regional/G03-PY-PUBLIC-HISTORY.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/main/History/Core/Regional/G03-PY-PUBLIC-HISTORY.md) · blob `b10488bab54be8cd37c931b6d4abbeee5ddf4f5e`.
+
+# G03-PY — Paraguay: The River and the Interior
+**HW-08 initial national dossier | Public | 1 January 2026 | Moderate Divergence**
+
+Paraguay's landlocked position makes river commerce important without defining the country's entire identity. Asunción, the eastern agricultural districts, the Paraná border economy and the Chaco have different development priorities. Spanish and Guaraní are official languages; the country's Indigenous peoples have distinct histories and interests that cannot be represented by a single national cultural description.
+
+## Historical foundations
+
+**PY-R01 | 1811–1870 | Independence and the War of the Triple Alliance (REAL).** Paraguay achieved independence in 1811. The war of 1864–1870 against Brazil, Argentina and Uruguay devastated the country and shaped subsequent reconstruction. Its documented causes and consequences remain intact. [P1]
+
+**PY-R02 | 1932–1935 | Chaco War (REAL).** Paraguay and Bolivia fought over the Chaco; the conflict ended in 1935. The subsequent territorial settlement is preserved. [P1]
+
+**PY-R03 | 1973 | Itaipú Treaty (REAL).** Paraguay and Brazil signed the treaty governing joint hydroelectric development on the Paraná on 26 April 1973. The binational enterprise was established in 1974. The actual treaty and institution are not fictional Blackbox projects. [P2]
+
+**PY-R04 | 1989–1992 | Political transition and constitutional reform (REAL).** Alfredo Stroessner's dictatorship ended in 1989. Paraguay became a founding member of Mercosur in 1991 and adopted its new constitution in June 1992. Article 140 recognizes Spanish and Guaraní as official languages. [P1, P3, P4]
+
+## Local initiative and contested development
+
+**PY-F01 | 1996–2003 | The River Carriers' Mutual (CREATOR-APPROVED FICTION).** Independent barge operators and small exporters in fictional river settlements pooled resources for accident insurance after several firms found conventional coverage unaffordable. A disagreement over claims threatened the arrangement; members ultimately adopted independent review and retained individual ownership of their businesses. The mutual remains a modest alternative for some operators in 2026. Claims records and disputed cargo ownership provide commercial and investigative campaign opportunities. No actual carrier or port is implicated.
+
+**PY-F02 | 2005–2012 | The Two-Language Legal Access Project (CREATOR-APPROVED FICTION).** Independent legal-aid practitioners, translators and educators developed plain-language explanations of contracts in Spanish and Guaraní. Some employers welcomed clearer documentation; other commercial participants resisted the additional expense. The project gradually expanded into community mediation and vocational instruction, without replacing courts or granting its members public authority. Its surviving materials support civilian campaigns about access to justice, land records and employment disputes. It does not presume that all Guaraní speakers or Indigenous communities have identical needs.
+
+**PY-F03 | 2013–2019 | The Chaco Field Station Controversy (CREATOR-APPROVED FICTION).** In invented western districts, agricultural enterprises and independent researchers disputed the terms of a proposed environmental monitoring network. Community representatives demanded participation in decisions about land access and the disclosure of local knowledge. Some stations opened following revised agreements, while others were abandoned. By 2026 researchers face competing commercial demands and must negotiate access rather than assume it. No actual landholder, Indigenous organization or research institution is accused of misconduct.
+
+**PY-F04 | 2020–2025 | The Eastern Power Access Demonstration (CREATOR-APPROVED FICTION).** Several fictional municipalities, vocational schools and small manufacturers tested shared facilities using electricity purchased through ordinary authorized channels. The project aimed to make refrigeration, fabrication and technical training accessible to firms that could not finance their own facilities. Disputes over fees and service priorities limited expansion, but several sites survived as independent enterprises. The arrangement does not modify Itaipú's treaty, ownership or generation history. Potential contacts with the Southern Basin Service Exchange (SA-F01) concern technical education only; membership is not established.
+
+## Paraguay in January 2026
+
+Paraguay remains a functioning constitutional republic. Asunción provides legal, commercial and administrative settings; eastern districts support industrial and agricultural campaigns; river communities offer transport, commerce and environmental investigations; the Chaco offers field research and locally negotiated development. Independent institutions coexist with unresolved disputes. No national Blackbox allegiance, border changes or compulsory later-era outcomes are established.
+
+## Sources and editorial status
+
+P1 OECD, *Public Governance Reviews: Paraguay*, historical overview: https://www.oecd.org/en/publications/oecd-public-governance-reviews-paraguay_9789264301856-en/full-report/component-5.html
+
+P2 Itaipú Binacional, treaty and institutional chronology: https://www.itaipu.gov.py/contactenos/preguntas-frecuentes
+
+P3 Biblioteca y Archivo Central del Congreso Nacional, Constitution of 1992: https://www.bacn.gov.py/leyesparaguayas/9580/constitucion-nacional
+
+P4 MERCOSUR founding texts: https://www.mercosur.int/en/documents/founding-texts (existing regional source anchor).
+
+P1–P3 search excerpts reviewed on 28 November 2026; P4 inherited from the regional dossier. The four fictional events were checked against each other and SA-F01 for chronological compatibility and were approved by the creator on 28 November 2026. Exact locations, institutional names, participants, full source review and cross-corpus reconciliation remain open. No mechanics changed.
+
+
+---
+
+Source: [History/Core/Regional/G03-REGIONAL-OVERVIEW.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/main/History/Core/Regional/G03-REGIONAL-OVERVIEW.md) · blob `ac5325ae9d5084c12f68c439472422b149c851f5`.
+
+# G03 — South America: Rivers, Corridors and Sovereignty
+**HW-08 initial regional overview | Public | 1 January 2026 | Moderate Divergence**
+
+South America contains twelve sovereign states, with French Guiana treated separately as a French overseas department and region. Its Atlantic, Pacific, Andean, Amazonian and Caribbean-facing communities possess different histories and economic interests. Indigenous societies and their living institutions precede colonial boundaries; Spanish, Portuguese, Dutch, British and French colonial legacies must be treated distinctly. National independence did not eliminate disputes over land, labour or political representation. The historical roots of those disputes cannot be reduced to the activities of modern security institutions.
+
+## Historical foundations
+
+**SA-R01 | 1983–1990 | Constitutional and democratic transitions (REAL).** Argentina returned to elected civilian government in 1983, Brazil and Uruguay in 1985, and Chile in 1990. Brazil adopted a new constitution in 1988. These transitions followed different national histories; they are not a single regional event engineered by outside actors. [S1]
+
+**SA-R02 | 26 March 1991 | Treaty of Asunción (REAL).** Argentina, Brazil, [Paraguay](G03-PY-PUBLIC-HISTORY.md) and Uruguay signed the agreement founding Mercosur. The actual agreement remains part of the setting. Commercial cooperation does not eliminate differences between the four economies or transfer all national authority to a regional institution. [S2]
+
+## Independent regional divergence
+
+**SA-F01 | 1997–2004 | The Southern Basin Service Exchange (CREATOR-APPROVED FICTION).** Independent engineering schools, municipal utilities and agricultural associations in Argentina, Uruguay and southern Brazil developed reciprocal training and maintenance arrangements after smaller communities struggled to retain qualified technicians. During financial disruption in the early 2000s, participating organizations disagreed over whether to prioritize affordable service or the solvency of local suppliers. Several withdrew; others negotiated a narrower arrangement covering training and mutual technical assistance. By 2026 the surviving exchange supports professional mobility and competing service businesses without constituting a new interstate authority. Its membership and fictional localities remain to be identified.
+
+**SA-F02 | 2008–2014 | The Andean Field Records Dispute (CREATOR-APPROVED FICTION).** Independent research teams and community organizations in Peru, Bolivia and Ecuador contested commercial restrictions on environmental survey records collected under fictional private contracts. Some communities sought public access; others objected to releasing sensitive knowledge of cultural sites or local resources. A series of contractual settlements produced different access arrangements rather than a single continental database. By 2026 the dispute remains relevant to research permissions, community consultation and the provenance of privately held records. No actual company, Indigenous organization or official is assigned misconduct.
+
+**SA-F03 | 2017–2024 | The Atlantic Skills and Supply Network (CREATOR-APPROVED FICTION).** Small maritime maintenance businesses, vocational educators and independent suppliers in Guyana, Suriname and northern Brazil established commercial training exchanges. Unequal access to financing and disagreements over recognition of qualifications limited expansion. Several local enterprises nevertheless secured new customers and trained workers who previously had to travel for specialist instruction. In January 2026 the network is a civilian commercial opportunity, not a government alliance. Caribbean connections may be developed against G02 without presuming shared membership.
+
+## January 2026
+
+Brazil's size and diverse economy do not make it the representative of all South American interests. The Southern Cone's commercial relationships, the Andean states' distinct political and environmental concerns, Colombia and Venezuela's Caribbean connections, and Guyana and Suriname's Atlantic and Caribbean ties provide different entry points for campaigns. Urban journalism, scientific fieldwork, cultural preservation, commercial arbitration, public health and infrastructure careers should receive attention alongside crime, diplomacy and security. Blackbox participation, opposition and independent national programs must be established country by country; none is inferred here. No change to real borders or mandatory later-era outcomes is introduced.
+
+## Coverage and next dossiers
+
+- [Brazil](G03-BR-PUBLIC-HISTORY.md), [Argentina](G03-AR-PUBLIC-HISTORY.md), [Chile](G03-CL-PUBLIC-HISTORY.md), [Paraguay](G03-PY-PUBLIC-HISTORY.md), [Uruguay](G03-UY-PUBLIC-HISTORY.md) — approved initial dossiers.
+- [Colombia](G03-CO-PUBLIC-HISTORY.md) — approved initial dossier; [Ecuador](G03-EC-PUBLIC-HISTORY.md) — approved initial dossier.
+- [Peru](G03-PE-PUBLIC-HISTORY.md) — approved; [Bolivia](G03-BO-PUBLIC-HISTORY.md) — approved; [Venezuela](G03-VE-PUBLIC-HISTORY.md) — approved.
+- [Guyana](G03-GY-PUBLIC-HISTORY.md) — approved; [Suriname](G03-SR-PUBLIC-HISTORY.md) — approved, with G02 cross-links.
+- [French Guiana](G03-GF-PUBLIC-HISTORY.md) — approved territorial profile, with G04 France cross-reference pending.
+
+All twelve sovereign national dossiers and French Guiana's territorial profile are approved; the restricted GM companion is creator-approved (GM-only). The three regional fictional developments are creator-approved. The comprehensive regional audit is underway. Regional cross-links, including EC-F03/SA-F02, have been checked at development stage; detailed localities, full name clearance and corpus reconciliation remain open. No rules changed.
+
+## Initial source notes
+
+S1 *Democracy in Brazil and the Southern Cone: Achievements and Problems*, Cambridge University Press, https://www.cambridge.org/core/journals/journal-of-interamerican-studies-and-world-affairs/article/abs/democracy-in-brazil-and-the-southern-cone-achievements-and-problems/8AB16CBCC64EBB6069095538DA862CE4 (source excerpt confirms the four transition years; Brazil's constitution corroborated by CRS 2025, cited in Brazil dossier).
+S2 MERCOSUR, founding texts, https://www.mercosur.int/en/documents/founding-texts (Treaty of Asunción date and founding signatories checked).
+
+
+---
+
+Source: [History/Core/Regional/G03-SR-PUBLIC-HISTORY.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/main/History/Core/Regional/G03-SR-PUBLIC-HISTORY.md) · blob `00959d0c3b9ca6cf87c03b97891ef132fa7e692e`.
+
+# G03-SR — Suriname: Rivers, Memory and Industry
+**HW-08 initial national dossier | Public | 1 January 2026 | Moderate Divergence**
+
+## Historical foundations
+
+**SR-R01 | Precolonial era–1667 | Indigenous societies and colonial rule (REAL).** Indigenous societies preceded European settlement; Dutch control was established in 1667.
+**SR-R02 | 1760–1767 | Maroon peace treaties (REAL).** Treaties with the Ndyuka (1760), Saamaka (1762) and Matawai (1767) recognized distinct communities.
+**SR-R03 | 1863 onward | Emancipation and immigration (REAL).** Slavery was abolished in 1863; state-supervised compulsory labor ended in 1873. Asian indentured immigration contributed to the country's multicultural society.
+**SR-R04 | 1916–1950s | Bauxite industry (REAL).** Bauxite development became economically important and supplied strategic resources during World War II.
+**SR-R05 | 1954–1975 | Autonomy and independence (REAL).** Constitutional autonomy within the Kingdom of the Netherlands preceded independence on 25 November 1975.
+**SR-R06 | 1980–1987 | Military rule and constitutional restoration (REAL).** The 1980 coup, December Murders of 1982 and 1987 constitution remain part of actual history.
+**SR-R07 | 1986–1992 | Interior War (REAL).** Armed conflict displaced civilians, including refugees into French Guiana; a peace agreement followed in 1992.
+**SR-R08 | 1998–2002 | Conservation and heritage (REAL).** The Central Suriname Nature Reserve was established in 1998 and inscribed by UNESCO in 2000; historic Paramaribo was inscribed in 2002.
+**SR-R09 | 2020–2025 | Offshore petroleum (REAL).** A major offshore discovery was announced on 7 January 2020; the GranMorgu investment decision followed on 1 October 2024. First oil from that project was projected for 2028 at the Core opening.
+**SR-R10 | Historical boundaries–2025 | Territorial relations (REAL).** Guyana administers the New River Triangle (Tigri Area), claimed by Suriname. Their maritime boundary was determined by arbitration on 17 September 2007. France and Suriname signed a maritime delimitation agreement in 2017 and a partial land boundary protocol on 15 March 2021; the development-stage review records suspension of Surinamese ratification proceedings in November 2025, subject to primary-source reconciliation. The area between the Litani and Marouini remains disputed. See GF-R08 in [French Guiana](G03-GF-PUBLIC-HISTORY.md). The Brazilian boundary follows the watershed. No fictional changes to claims, administration or boundaries are established.
+
+## Independent fictional developments
+
+**SR-F01 | 1996–2003 | The Silent Press Affair (CREATOR-APPROVED FICTION).** An investigative journalist disappeared while examining alleged corruption among invented mining contractors. Unresolved evidence resurfaced before 2026; no actual journalist or company is implicated.
+
+**SR-F02 | 2002–2009 | River Memory Custodians (CREATOR-APPROVED FICTION).** Participating Maroon and Indigenous communities developed community-controlled archives of oral history, language and cultural traditions. Access remains subject to local consent.
+
+**SR-F03 | 2005–2012 | The Botanical Inheritance Project (CREATOR-APPROVED FICTION).** Independent researchers and consenting communities explored medicinal plant research and disputed ownership of resulting intellectual property. No actual protected site or institution is assigned.
+
+**SR-F04 | 2009–2016 | Resonant Timber Collective (CREATOR-APPROVED FICTION).** Independent musicians and instrument makers combined local traditions with manufacturing and recording technology, creating new civilian professional opportunities.
+
+**SR-F05 | 2013–2019 | The Broken Concession Hearings (CREATOR-APPROVED FICTION).** Fictional mining concessions became the subject of environmental damage and negligence proceedings. Surviving records support investigations without implicating real concession holders.
+
+**SR-F06 | 2017–2022 | The Riverborne Classroom Initiative (CREATOR-APPROVED FICTION).** Independent educators and transport providers expanded access to vocational instruction in unnamed river communities. The initiative complements SA-F03 without implying shared membership.
+
+**SR-F07 | 2020–2025 | Paramaribo Exports (CREATOR-APPROVED FICTION).** A fictional criminal association engaged in financial crime, illicit gold commerce and commercial corruption. Investigations established individual wrongdoing while the association remained active at the January 2026 opening. No real organization or locality is implicated.
+
+**Historical origins (1981–2019; creator-approved expansion).** Paramaribo Exports was founded in Paramaribo in 1981 by four independent Surinamese businessmen as a legitimate partnership in agricultural exports, commodity trading and transportation, also handling construction materials and imports. During the 1990s it expanded into mineral commerce, equipment supply and regional trade; disagreements over transparency and commercial ethics emerged. In the 2000s original partners retired, sold interests or withdrew, and younger associates gained influence as financial misconduct, illicit gold commerce and corruption emerged. During the 2010s the enterprise evolved into a network of business interests and personal relationships, retaining its original name. Investigations during 2020–2025 exposed individual wrongdoing; the extent of centralized control and senior membership remains disputed in January 2026. Legitimate former associates are not presumed culpable. Founder names and precise legal succession remain open. All entities and wrongdoing described are fictional.
+
+**SR-F08 | 2021–2025 | The Pelagic Engineering Trials (CREATOR-APPROVED FICTION).** Independent maritime engineers tested offshore support and monitoring technology during petroleum development. The trials do not bring forward commercial production from GranMorgu.
+
+## January 2026 and editorial status
+
+The Atlantic Skills and Supply Network (SA-F03) remains a civilian commercial background linking Guyana, Suriname and northern Brazil. No automatic memberships, classified affiliations, altered borders or compulsory later-era outcomes are established. All eight fictional developments approved by the creator on 28 November 2026. Final names incorporate the approved replacements River Memory Custodians, Resonant Timber Collective and Paramaribo Exports. Exact-title comparison against 17 existing historical documents and registers found no matches. Site-level mapping, full corpus and trademark/alias clearance and deeper historical source verification remain for the comprehensive regional audit. No coordinates assigned.
+
+## Source leads for comprehensive audit
+
+Dutch National Archives (https://www.nationaalarchief.nl/); UNESCO Central Suriname Nature Reserve (https://whc.unesco.org/en/list/1017/) and Historic Inner City of Paramaribo (https://whc.unesco.org/en/list/940/); Permanent Court of Arbitration, Guyana v. Suriname (https://pca-cpa.org/); TotalEnergies GranMorgu project announcements (https://totalenergies.com/); French treaty and boundary records (https://www.diplomatie.gouv.fr/). Earlier development-stage checks are recorded in the conversation; these leads require full source-text reconciliation before publication.
+
+
+**OF02 naming reconciliation (2026-12-05):** Creator-approved regional names supersede earlier English working names; event IDs, documented activity periods and independence remain unchanged. Earlier screening notes relate to superseded names; new-name external collision clearance remains outstanding.
+
+
+---
+
+Source: [History/Core/Regional/G03-UY-PUBLIC-HISTORY.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/main/History/Core/Regional/G03-UY-PUBLIC-HISTORY.md) · blob `352df662aafd49905defcc9774e026e00be1ed9b`.
+
+# G03-UY — Uruguay: The Estuary and the Interior
+**HW-08 initial national dossier | Public | 1 January 2026 | Moderate Divergence**
+
+Uruguay's national identity is not reducible to its larger neighbors. Montevideo's port and cultural institutions, interior agricultural communities and Atlantic coast offer distinct settings.
+
+## Historical foundations
+
+**UY-R01 | 1825–1830 | Independence and constitutional foundation (REAL).** The 1825 declaration, 1828 peace convention establishing independence, and first constitution of 1830 remain intact. [U1]
+
+**UY-R02 | 1903–1915 | Batllista reform era (REAL).** José Batlle y Ordóñez served as president in 1903–1907 and 1911–1915; the period shaped Uruguay's civic and social institutions. [U1]
+
+**UY-R03 | 1973–1985 | Dictatorship and democratic restoration (REAL).** The civilian-military dictatorship began in 1973; elections in 1984 preceded restoration of elected civilian government in 1985. Documented human rights abuses and their consequences remain intact. [U1]
+
+**UY-R04 | 2008–2016 | Energy diversification (REAL).** The 2008 national energy policy promoted diversification and renewable energy, with substantial wind capacity added by 2016. Actual institutions and projects remain unchanged. [U2]
+
+## Original developments
+
+**UY-F01 | 1998–2004 | Estuary Instrument Cooperative (CREATOR-APPROVED FICTION).** Independent technicians in invented communities pooled calibration equipment for agricultural and maritime instruments. Some participated in the approved Southern Basin Service Exchange (SA-F01); no new national treaty or exclusive membership is implied. Disputed calibration certificates offer commercial investigations.
+
+**UY-F02 | 2006–2013 | Rural Cinema Circuit (CREATOR-APPROVED FICTION).** Independent projectionists and artists built a traveling film exhibition network, negotiated screening rights and preserved regional recordings. By 2026 its surviving collections support cultural campaigns and provenance mysteries. No real cultural institution is implicated.
+
+**UY-F03 | 2012–2018 | The Submerged Passage Expedition (CREATOR-APPROVED FICTION).** An independent team of maritime archaeologists, divers and historians surveyed a fictional wreck site in the Río de la Plata under appropriate heritage permissions. Their discovery of a previously undocumented merchant vessel and surviving cargo records opened a new avenue of research into regional trade. A traveling exhibition followed in 2018. By 2026, the expedition's legacy offers opportunities for underwater exploration, historical research and museum work. No actual wreck, discovery or heritage institution is implicated.
+
+**UY-F04 | 2019–2025 | Second-Life Components Trial (CREATOR-APPROVED FICTION).** Independent workshops tested repair and reuse of retired renewable-energy components under ordinary safety and commercial rules. Disagreement over warranties and ownership of salvaged materials led to revised contracts. Players may investigate disputed provenance, mediate claims or restore equipment. Actual energy infrastructure and policy remain unchanged.
+
+**UY-F05 | 2004–2008 | The Open Courtyard Movement (CREATOR-APPROVED FICTION).** Neighborhood theater groups, dance instructors and amateur sports organizers in invented urban neighborhoods began holding free outdoor performances and recreation days. The movement grew through voluntary participation, creating a tradition of annual public festivals and intergenerational mentorship. Players may organize performances, build community relationships or participate in competitive cultural events. No existing festival is replaced.
+
+**UY-F06 | 2010–2011 | The Eastern Lagoon Emergency (CREATOR-APPROVED FICTION).** An unusually severe localized storm in an invented Atlantic coastal district isolated several communities and disrupted essential services. Civilian volunteers and public emergency responders coordinated evacuation, temporary shelter and restoration of transport links. The experience inspired recurring local preparedness exercises. Campaigns may revisit the event or involve emergency response and community recovery in 2026. No actual disaster, casualty figures or named agency are altered.
+
+**UY-F07 | 2016–2024 | The Field Sensor Breakthrough (CREATOR-APPROVED FICTION).** A small team of independent electronics designers and agricultural technicians developed an inexpensive, repairable soil-moisture monitoring system for family farms. Successful field trials led to modest regional exports and practical training opportunities. By 2026 players can participate in prototype testing, agricultural innovation or commercial expansion. The technology uses ordinary contemporary electronics and establishes no extraordinary scientific capabilities or Blackbox affiliation.
+
+## Uruguay in January 2026
+
+A functioning constitutional republic, Uruguay supports urban cultural, agricultural, maritime, scientific and technical campaigns. No national Blackbox allegiance, changed borders, or later-era outcomes are established.
+
+## Sources and editorial status
+
+U1 US Department of State, historical background: https://2009-2017.state.gov/outofdate/bgn/uruguay/187431.htm ; https://2009-2017.state.gov/outofdate/bgn/uruguay/9872.htm
+
+U2 OECD, Investment Policy Reviews: Uruguay: https://www.oecd.org/en/publications/oecd-investment-policy-reviews-uruguay_1135f88e-en/full-report/uruguay-in-transition-ongoing-reform-of-the-state_f2747ce4.html
+
+U3 IEA, National Energy Policy: https://www.iea.org/policies/5282-national-energy-policy
+
+U4 Academic historical analysis: https://academic.oup.com/icon/article/19/3/997/6365276
+
+Verification 28 November 2026: UY-R01–03 dates corroborated by US Department of State historical background and historical scholarship; UY-R04 corroborated by OECD and IEA. Exact English title searches were submitted for UY-F01–07; no exact conflicting titles appeared in the returned results. This is preliminary public-web screening, not legal trademark clearance, Spanish-language clearance or a complete repository-wide collision audit. The fictional wreck is not identified with any real wreck. All seven events fall within Core and retain separate factual/fictional status. UY-F01–07 approved by the creator on 28 November 2026, including the replacement F03 and additional F05–07; exact locations, names and comprehensive corpus reconciliation remain open. No mechanics changed.
+
+
+---
+
+Source: [History/Core/Regional/G03-VE-PUBLIC-HISTORY.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/main/History/Core/Regional/G03-VE-PUBLIC-HISTORY.md) · blob `121a4fa13d28a445e97b0160527060d7b4a6d044`.
+
+# G03-VE — Venezuela: The Weight of Petroleum
+**HW-08 initial national dossier | Public | 1 January 2026 | Moderate Divergence**
+
+Venezuela's Caribbean coastline, Andean communities, petroleum districts, Llanos and southern highlands support distinct livelihoods. Its political and economic crises have shaped everyday life without extinguishing its cultural and professional traditions.
+
+## Historical development
+
+**VE-R01 | 1811–1830 | Independence and republican foundation (REAL).** Venezuela declared independence on 5 July 1811 and separated from Gran Colombia in 1830. [V1]
+
+**VE-R02 | 1958 | Democratic transition (REAL).** The fall of Marcos Pérez Jiménez and the Punto Fijo Pact established a new period of civilian electoral government. The arrangement excluded some political movements and did not eliminate social inequalities. [V1]
+
+**VE-R03 | 1975–1976 | Music education and petroleum nationalization (REAL).** José Antonio Abreu founded the youth orchestra program known as El Sistema in 1975. Venezuela nationalized its oil industry in 1976. These distinct developments illustrate cultural ambition alongside petroleum-dependent economic policy. [V2, V3]
+
+**VE-R04 | 1989–1999 | Political and constitutional change (REAL).** Economic austerity precipitated the 1989 Caracazo protests and violent repression. Hugo Chávez won the 1998 presidential election; a new constitution followed in 1999. [V1, V4]
+
+**VE-R05 | 1994 | Canaima heritage recognition (REAL).** UNESCO inscribed Canaima National Park on the World Heritage List in 1994. Its landscape and the histories of Indigenous communities remain independent of fictional anomaly research. [V5]
+
+**VE-F01 | 1996–2004 | The Pressure Vessel Inquiry (CREATOR-APPROVED FICTION).** A fatal industrial accident at an invented privately operated fabrication yard exposed disagreements over inspection responsibility. Families and former employees pursued compensation and an independent technical review. The inquiry established responsibility for several failures, but conflicting testimony left questions about earlier management decisions. By 2026 its surviving records support industrial investigations and occupational safety campaigns. No actual petroleum facility, corporation or accident is implicated.
+
+**VE-R06 | 2002–2003 | Political confrontation and oil strike (REAL).** The failed April 2002 coup and subsequent petroleum-sector strike intensified polarization and disrupted economic activity. The actual participants and outcomes remain unchanged. [V1, V4]
+
+**VE-F02 | 2005–2012 | The Northern Sound Conservatory (CREATOR-APPROVED FICTION).** Independent instrument makers and sound engineers developed a small training institution combining acoustic craftsmanship with recording technology. Its graduates found work in theaters, broadcasting and independent music production. The institution is separate from El Sistema and supports campaigns centered on artistic achievement and technical careers.
+
+**VE-F03 | 2008–2015 | The Missing Concession Files (CREATOR-APPROVED FICTION).** A dispute over fictional industrial service concessions prompted a journalist and several former administrators to examine discrepancies in public documentation. Some findings led to successful civil proceedings; others remained allegations. Several witnesses subsequently withdrew from public life. The inquiry offers a historical foundation for political thrillers and investigative journalism without attributing invented wrongdoing to actual officials.
+
+**VE-R07 | 2013–2025 | Economic crisis and migration (REAL).** Following Chávez's death in 2013, Nicolás Maduro assumed the presidency. Declining petroleum output, economic policy failures, falling oil prices, institutional conflict and later international sanctions contributed in different ways to a prolonged crisis. Millions left Venezuela. The disputed 2024 presidential election and subsequent repression documented by UN investigators remain part of real history. [V4, V6, V7]
+
+**VE-F04 | 2014–2020 | The Household Refrigeration Workshops (CREATOR-APPROVED FICTION).** Independent technicians in unnamed communities restored refrigeration equipment for households and small clinics facing unreliable supplies and rising costs. Several workshops remained viable through paid repair services and vocational training. Their successes were local, not a solution to the national crisis. This provides ordinary civilian, medical and technical campaign opportunities.
+
+**VE-F05 | 2016–2023 | The Families Across Water Project (CREATOR-APPROVED FICTION).** Venezuelan families, legal advocates and Caribbean community organizations developed an independent support network for separated relatives and migrants. Its work included legitimate documentation assistance, education and reunification support. Some projects survived while others lost funding. No actual aid organization or migration route is assigned; migration is not equated with criminal activity.
+
+**VE-F06 | 2018–2025 | The Estuary Accounts Affair (CREATOR-APPROVED FICTION).** A fictional commercial intermediary and several unrelated private enterprises became subjects of investigations into bribery, financial crime and improper industrial contracts. Some defendants were convicted in fictional proceedings while other allegations remain unresolved. The affair offers forensic accounting, diplomatic and investigative campaigns without implicating actual firms or governments.
+
+**VE-R08 | 1899–2025 | Essequibo territorial dispute (REAL).** Venezuela disputes the 1899 arbitral award establishing the boundary with British Guiana. The International Court of Justice case brought by Guyana remains unresolved at the Core opening, following provisional measures in 2023 and 2025. Guyana administers the disputed territory. Neither the claim nor the administrative status is changed in this setting. [V8]
+
+**VE-F07 | 2021–2025 | The Southern Escarpment Survey (CREATOR-APPROVED FICTION).** Independent geologists and documentary filmmakers explored an unnamed fictional research area outside assigned protected or disputed territory. They documented unusual but naturally explicable erosion features and produced a public educational film. Their work supports exploration, scientific fieldwork and media campaigns. No actual tepui, Indigenous land or protected site is assigned.
+
+**VE-F08 | 2022–2025 | Cártel Valderrama (CREATOR-APPROVED FICTION).** Named for its fictional founder's surname, a fictional criminal association became the subject of investigations concerning extortion and illicit commercial activity. Several cases established individual responsibility, while the wider organizational structure remains disputed. Its surviving associates offer an unresolved Core antagonist. No actual armed group, criminal territory, port or alliance with Colombian organizations is established.
+
+## Venezuela in January 2026
+
+Venezuela retains functioning state institutions amid severe political, economic and humanitarian pressures. Petroleum workers, educators, musicians, medical professionals, journalists and families maintain different priorities and experiences. Campaigns can explore political conflict, financial investigations, humanitarian assistance, science and ordinary livelihoods. No national Blackbox allegiance, altered border or compulsory later-era outcome is established.
+
+## Sources and editorial status
+
+V1 United Nations, Venezuela common core document (2011): https://digitallibrary.un.org/record/751265/files/HRI_CORE_VEN_2011-EN.pdf ; US Department of State historical background (2012): https://2009-2017.state.gov/outofdate/bgn/venezuela/201213.htm
+V2 UNESCO, José Antonio Abreu (2018): https://www.unesco.org/es/articles/jose-antonio-abreu-la-batuta-de-los-jovenes-desfavorecidos
+V3 Council on Foreign Relations, Venezuela: The Rise and Fall of a Petrostate: https://www.cfr.org/backgrounders/venezuela-crisis
+V4 Congressional Research Service, Venezuela: Background and U.S. Relations: https://www.congress.gov/crs_external_products/R/PDF/R44841/R44841.23.pdf
+V5 UNESCO, Canaima National Park: https://whc.unesco.org/en/list/701
+V6 UNHCR, Venezuela situation, Global Appeal 2025: https://reporting.unhcr.org/sites/default/files/2024-11/Venezuela%20-%20Situation%20Overview.pdf
+V7 UN independent fact-finding mission, September 2024 and September 2025: https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session57/advance-versions/a-hrc-57-57-en.pdf ; https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/ffmv/a-hrc-60-61-unofficialtranslation.pdf
+V8 ICJ President's statement, 8 May 2025: https://api.icj-cij.org/sites/default/files/press-releases/0/000-20250508-sta-01-00-enc4.pdf
+
+Initial historical source excerpts reviewed 28 November 2026. Full source-text and treaty verification remains open. Eight fictional developments were creator-approved on 28 November 2026. See G03-GY-PUBLIC-HISTORY.md for the Guyanese counterpart to VE-R08. Exact fictional titles and organization aliases require external screening. No named fictional settlement, coordinates or altered boundary is established; site-level map clearance remains pending. No mechanics changed.
+
+
+**OF02 naming reconciliation (2026-12-05):** Creator-approved regional names supersede earlier English working names; event IDs, documented activity periods and independence remain unchanged. Earlier screening notes relate to superseded names; new-name external collision clearance remains outstanding.
