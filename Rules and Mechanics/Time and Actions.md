@@ -147,4 +147,4 @@ Opening an unlocked door, working a switch or lever, hauling oneself over a low 
 
 ## 6. Acceptance
 
-Reference tests (`tests/block1-reference.test.mjs`) check that each new action is on the list, that all new numbers are marked, that the Help cap equals the R02 cap, and the Aim, Help and Hunker probability effects. Not playtested. F36 must test whether Aim is worth a main action and whether Hide is too strong or too weak against groups.
+Verify the action list, numerical rule status, R02 assistance cap and consistency of action probabilities. Not playtested. F36 must test whether Aim is worth a main action and whether Hide is too strong or too weak against groups.
