@@ -138,3 +138,41 @@ Source baseline: Stormchyld2/Blackbox-Protocol at c7802a998b21f92d883dadb69f96e5
 | `audit/f28-resolve` | #81 |
 
 **Not excluded:** open PR branches `chatgpt/r11-market-defaults` (#42), `chatgpt/rf07-paper-reference` (#185), `chatgpt/master-inventory-reference` (#186); remaining unreviewed branches and GM Command/Blackbox OS, Publisher, website and Dice Tray sources. No claim of exhaustive branch or file reconciliation yet.
+
+### Branch scan block — 2026-12-10
+
+Verified zero commits ahead of main (ignore as independent sources; reopen if branch head changes):
+
+- `chatgpt/block-3-rules`
+- `chatgpt/block-4-rules`
+- `chatgpt/blocks-5-7-gameplay`
+- `chatgpt/c5-repository-organization`
+- `chatgpt/gm18-campaign-continuity`
+- `chatgpt/publication-readiness-stage1`
+- `claude/cica-b1-baseline`
+- `claude/cica-b2-docs`
+- `claude/cica-b3-disclosure`
+- `claude/cica-b4-verification`
+- `claude/cica-b5-canonical`
+- `claude/cica-b5c-history-survey`
+- `claude/cica-b7-scenarios`
+- `claude/cica-b7b-combat-scenarios`
+- `claude/cica-d14-falls`
+- `claude/cica-governance`
+
+Compared but not excluded: the following diverged branches require merged-PR and tip verification or content reconciliation:
+
+- `audit/d5-amend`
+- `audit/d5-sl-market`
+- `audit/d13-verification`
+- `audit/dz-history`
+- `audit/r11-apply`
+- `audit/r11-reconciliation`
+- `audit/register-refresh`
+- `claude/cica-d1`
+- `claude/cica-d4-bvu`
+- `claude/cica-d13-kits`
+- `claude/cica-d13-labor`
+- `claude/cica-d13-rev`
+- `claude/cica-d13`
+- `claude/cica-n011`
