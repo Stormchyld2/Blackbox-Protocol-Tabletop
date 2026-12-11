@@ -422,3 +422,8 @@ Owner approved the four fictional historical incidents (Ashfall 1994, Saltline 1
 ### 05B supplemental continuity checkpoint — 2026-12-11
 
 Source inventory: 205 lines, blob ed2ce6cd38162aeda40aac51202a067ee54f18d9. Destination commit d39bc987efe6faaf2264cef815f4abd79bb16433 verified by readback. Recovered selected institutional continuity, proposed historical dates and character, corporate limitations, publication boundaries and unresolved relationships; existing 05C/05D retain authority. No additional canon promotions. Remaining detailed incident narratives, operational descriptions, Part III specifics and final development-direction section remain deferred in original source. Full parity not established; Step 2 stays open. No original source changes.
+
+
+### 05B legacy and GM guidance checkpoint — 2026-12-11
+
+Corporate History commit 5460555d600f2adb24c05f904cf8318686615eab verified by readback. Recovered selected non-operational narrative guidance and proposed legacy material from Part III (lines 159–183); no canon promotions or new mechanics. Source remains unchanged. Section accounting: lines 1–11 source status superseded only for four approved historical incidents; lines 12–88 institutional context addressed by earlier recoveries; lines 89–158 detailed origin and incident narratives not fully migrated; lines 159–183 selected narrative material recovered, not full text; lines 184–199 reconciliation and governance references addressed in prior checkpoint; lines 200–205 development-direction content remains deferred. These are section-level dispositions, not passage-level parity certification. Step 2 remains open; deferred source content is not deleted or represented as migrated.
