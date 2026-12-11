@@ -487,3 +487,14 @@ Recovered 9 remaining G03 public regional dossiers into `History/Core History.md
 - `History/Core/Regional/G03-SR-PUBLIC-HISTORY.md` — `00959d0c3b9ca6cf87c03b97891ef132fa7e692e`
 - `History/Core/Regional/G03-UY-PUBLIC-HISTORY.md` — `352df662aafd49905defcc9774e026e00be1ed9b`
 - `History/Core/Regional/G03-VE-PUBLIC-HISTORY.md` — `121a4fa13d28a445e97b0160527060d7b4a6d044`
+
+
+### Recovery-first global public history batch — 2026-12-11
+
+Recovered 5 public historical manuscripts into `History/Core History.md`; 0 exact existing copies skipped. Destination readback matched submission at commit `750f562da7bccc86ac3aaf332b36c5ad48ff1ac8`. Source statuses retained, links and editorial reconciliation deferred. The mixed-era master timeline and short biographical register remain pending for appropriate era/audience placement; no original sources changed. Sources:
+
+- `History/Shared/01-GLOBAL-EVENTS.md` — `21c1a96bd9896af0f9ad9d57d097aaab88ed359c`
+- `History/Shared/01A-GLOBAL-EVENTS-IN-DEPTH.md` — `2fbc568a617accaa985be821fa6f62a238581f9a`
+- `History/Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md` — `1e2c1ba14e68a3e94662ebbbf86d6ad7f5d6851b`
+- `History/Shared/04-HISTORICAL-LOCATIONS.md` — `45033bab1f95e79f32fb486eade3f6a81bd65a00`
+- `History/Shared/04A-HISTORICAL-LOCATIONS-IN-DEPTH.md` — `87486abcb776a422d8c425c1b87ba6ac99fcca3d`
