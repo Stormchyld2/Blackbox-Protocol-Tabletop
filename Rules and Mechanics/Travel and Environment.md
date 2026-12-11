@@ -93,7 +93,7 @@ A mount or draft animal needs **4 food ration units per day** (a person needs 1,
 
 ## 6a. Animal water reference table (author-approved 2026-12-10, RF-104)
 
-This is the one authoritative daily water table for animals. F20A reads the same values for livestock and derives annual need from them; no other table or number may be used. The data is `World/Equipment-and-Commerce/ANIMAL-WATER-REFERENCE.json` and the tool is `tools/integrity/animal_water.py`. The values are **standardized gameplay references, not universal physiological requirements**; they come from extension and veterinary sources (NDSU AS1763, OMAFRA, USDA NRCS, eXtension, PetMD) and sit inside the sourced range of each species.
+This is the one authoritative daily water table for animals. F20A reads the same values for livestock and derives annual need from them; no other table or number may be used. The data is `World/Equipment-and-Commerce/ANIMAL-WATER-REFERENCE.json`. The values are **standardized gameplay references, not universal physiological requirements**; they come from extension and veterinary sources (NDSU AS1763, OMAFRA, USDA NRCS, eXtension, PetMD) and sit inside the sourced range of each species.
 
 | Animal | US quarts per day |
 |---|---|
