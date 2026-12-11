@@ -23,7 +23,7 @@ Cooperation, disputes, succession, split, merger, dissolution and rebuilding rec
 
 ## Initial reference verification (2026-11-26)
 
-`tests/f23-factions-reference.test.mjs` adds ten passing equivalent-JavaScript reference fixtures for distinct faction objectives, evidenced progress clocks, prerequisite-gated completion, one-owner asset transfers, replay prevention, action access/cost declarations, F24 queue handoff, optional overlapping membership and retry after rejected events. These tests are illustrative foundation invariants, not a production faction engine, full Node CI run or human tabletop playtest. The fixture's four-step clock is an example only; the actual optional clock target is declared per project and is not a universal four-step rule.
+The four-step progress clock is an example only; the actual optional clock target is declared per project and is not a universal four-step rule. Human tabletop playtesting remains outstanding.
 
 **Cross-system authority:** F16 owns personal reputation and authority, F17 physical assets and transfers, F22 facilities and service, F24 scheduled world events, F11 elapsed time and F18 trade. F23 tracks faction objectives, relationships and provenance, but does not duplicate stock, assign a global influence score (standing is always per audience) or turn a service deficit into compulsory hostility. Hidden objectives remain GM-only until observable effects are disclosed.
 
@@ -31,11 +31,11 @@ Cooperation, disputes, succession, split, merger, dissolution and rebuilding rec
 
 ## Continuity verification and F24 handoff (2026-11-26)
 
-`tests/f23-factions-continuity-reference.test.mjs` adds ten passing equivalent-JavaScript reference fixtures (20 F23 fixtures total) covering succession, split and merger identity, single-owner asset provenance, rejected-event retry, cross-faction worker time exclusivity, GM-only information projection and event history. The simplified split fixture transfers named members out of the predecessor; the governing F23 rule still permits overlapping membership where fiction warrants, so the fixture is not a universal mandatory removal policy. Merger leadership must be established by fiction/GM adjudication rather than silently inherited. Asset transfers in these fixtures are in-memory reference operations, not production F17 atomicity.
+For succession, splits and mergers, preserve identity, single-owner asset provenance, event history, GM-only information boundaries and exclusive worker time. F23 permits overlapping membership where fiction warrants; member removal is not mandatory. Merger leadership must be established by fiction and GM adjudication rather than silently inherited.
 
 **F23 reference disposition:** conditionally passed for currently modeled invariants, not production- or human-playtest-complete. F24 must schedule and resolve independent faction actions using stable IDs, actual prerequisites and a single shared world clock; F23 retains faction purpose, leadership, relationships and knowledge visibility. F16 retains individual reputation, F17 asset authority, F21/F22 labor/facility authority, and F18 trade. F24 must not duplicate faction asset changes or expose GM-only objectives merely because an event was queued.
 
-**Open gates:** real transactional split/merger migrations, disputed ownership, cross-faction diplomacy and player agency, faction-specific calendars and action costs, F24 event-resolution integration, canonical data migration, Node CI and F36 human testing.
+**Open gates:** split/merger procedures, disputed ownership, cross-faction diplomacy and player agency, faction-specific calendars and action costs, F24 event-resolution consistency and F36 human testing.
 
 
 ---
@@ -127,6 +127,6 @@ These are cues for the GM, not scripts; the helper still has their own goals and
 
 ## 8. Acceptance
 
-`tests/block1-nice-reference.test.mjs` checks the command limit across PRE 1 to 99 and the cost ratios. Not playtested; F36 must test whether helpers crowd the table or make parties safer than the design intends.
+Not playtested; F36 must test whether helpers crowd the table or make parties safer than the design intends.
 
 **Publication reference:** GM Handbook Block 4 includes a worked helper example; proposed ratios, limits and standing thresholds unchanged.
