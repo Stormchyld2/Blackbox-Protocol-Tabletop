@@ -393,3 +393,14 @@ The tabletop vault is the intended sole authoritative source for the complete pa
 - Verify destination content against source after migration, including paper-play completeness, cross-subject references and audience boundaries. Record any omissions, exclusions or deferred items explicitly; do not certify a subject with unexplained gaps. Keep original sources unchanged.
 - Finish the open corporate reconciliation first, recording owner-approved fictional incident names, years and broad historical outcomes as GM-only canon, and explicitly account for any deferred material. Then apply the subject-first workflow to remaining subjects and revisit earlier migrations for parity and classification.
 - Before authority cutover, perform a separate completeness pass from the source inventory rather than relying on prior migration claims. Resolve or explicitly disclose every remaining gap and obtain owner authorization. No software implementation, new mechanics or scope expansion is authorized.
+
+
+## Owner directive — recovery-first migration (2026-12-11)
+
+Continue from the current checkpoint; do not restart, roll back, or repeat completed audits. This directive supersedes earlier sequencing requirements, including rule 14 and the subject-first directive, where they require editorial reconciliation before advancing.
+
+1. Find outstanding tabletop sources in the existing repository and branch inventory; retain verified exclusions and original sources unchanged.
+2. Recover in practical batches into the existing subject folders. Preserve approval status, source references, existing audience labels, and unique tabletop content within scope. Keep unresolved competing versions clearly identified, not silently overwritten. Do not transfer software implementation or sensitive operational details; account for excluded material through source references and appropriate non-operational narrative context.
+3. Verify that the intended transfer arrived and update the single Migration Register with source, destination, and any deferred issues. Do not delay the next recovery batch for paragraph-level publication classification, editorial normalization, or conflict resolution that can safely wait.
+4. Carry the outstanding Step 2 classification and editorial checks forward as explicit deferred items; do not represent deferred work as complete. Continue collecting remaining tabletop subjects without reopening completed work.
+5. After recovery, reconcile conflicts, complete publication-audience review and independently verify paper-play completeness before owner-authorized authority cutover. Existing canon, mechanics, paper-only scope, and source-preservation safeguards remain unchanged.
