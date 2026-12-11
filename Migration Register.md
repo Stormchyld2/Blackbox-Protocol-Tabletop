@@ -378,3 +378,8 @@ Owner reconfirmed seven attributes. F07.2 four lines absent in Character Creatio
 ## Phase 7.1B — Game Foundations (2026-12-10)
 
 Compared F01 (35 nonblank lines), F02 (40), FOUNDATION-SUMMARY (53), CANON-AND-SESSION-ZERO (41) against destination. Eight unmatched lines involve mixed or software-specific passages. Applied 18 targeted paper-scope editorial replacements in Game Foundations.md, commit 8e26d013cd62080ad0c16a8c8ee773a3e9c643d6; exact readback verified. Approved design principles, manual play, campaign continuity, materials and Session Zero retained. Historical source text remains in pinned original. No numerical or approval changes. Current preset precedence and cross-reference validation remain pending; this is not full foundation certification.
+
+
+## Paper-only editorial cleanup checkpoint — 2026-12-11
+
+Owner requires exclusively paper tabletop gameplay documents. All 26 rules documents screened at the prior verification baseline; remaining identified technical citations corrected, with targeted readback checks. Final correction commits: ae8b6da (Agriculture), c7c6046 (Inventory Rules), cbf5e4c (Social Interaction), 0c20abd (Time and Actions), 26c142b (README). Psychology also rechecked. Governance directive bcf87d3 verified. Preserve in-world technology and fictional character occupations; historical source provenance and exclusion records remain in governance only. No new mechanics or intentional balance or approval changes. No original repositories modified. Identified paper-scope cleanup findings closed; exhaustive semantic verification, source-rule parity, cross-rule dependencies and human playtesting remain open. Resume substantive Phase 7.1 reconciliation rather than repeat preliminary screening.
