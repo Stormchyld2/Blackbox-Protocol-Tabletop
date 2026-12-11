@@ -1,0 +1,168 @@
+# Survival
+
+Migration draft. Original approval and playtest statuses retained. All numerical values are fictional tabletop references. Approved later rulings govern earlier working defaults. Historical analysis and unresolved findings are not new rules. Cross-subject references and final mechanical reconciliation remain pending.
+
+Source: [Rules/World-Systems/F20-Survival-and-Resources.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Rules/World-Systems/F20-Survival-and-Resources.md) · blob `7fce02c0808e4b7cb5b484c8358f66b2d2feabf3`.
+
+# F20 Survival and Resources
+
+Canonical DESIGN-NOTES F20; existing F04–F14 mechanics remain authoritative. Delegated working foundation, not final publication or human-tested rules.
+
+## Resource accounting
+Track food, water, shelter, sanitation, agriculture, livestock, preservation, energy and sustainable production as fictional systems. Resource types finite, renewable, recoverable, manufacturable, environmental. Source/lot ID, location, unit, usable stock, reserved stock, quality, expiry, replenishment, consumption and loss. F17 owns physical inventory; F20 records resource flows referencing same ledger. F21/F22 own production projects and facilities. No four-slot inventory limit adopted.
+## Abstract consumption (current deprivation reference below governs)
+For immediate tabletop use, delegated fictional daily food and water demand each1 abstract ration unit per character per eligible day, not physical quantities or real survival guidance. GM declares altered demand before interval based on fictional conditions. Allocate available stock once; unmet demand records shortage, never negative stock. At each distinct daily shortage review use the current deprivation reference below and DESIGN-NOTES 7.3; the former flat five-stamina-per-unmet-category shortcut is superseded. Apply actual shortage loss within available stamina and retain protected recovery accounting; no automatic HP loss or mortality timetable. Ongoing shortage may block recovery where fiction warrants; F13 governs actual harm and care. Shelter/sanitation/energy failures create declared contextual conditions or feasibility constraints, not universal daily damage. No duplicate penalty for same effect. These new defaults require F36 calibration.
+## Production and losses
+Stock balance opening+received+produced−consumed−lost−transferred; reservations not consumption. Validate nonnegative and consistent units, atomic transfers. Production requires declared inputs, labor, time, capacity, season and yield; no harvest before completion. Spoilage/contamination flag unusable stock, record loss once; no real-world treatment instructions. Renewable flow limited by declared capacity; no infinite replenishment. Example opening10+production4−consumption6−loss1=7.
+## Modes and records
+Standard abstract rations and conditions; Advanced quantities, quality, expiry and seasonal needs; Simulation optional detailed yields, labor and supply balances. Resource tracker, seasonal calendar, production ledger and shortage event IDs. Research-backed physical quantities, yields, exposure and deprivation calibration remain production tasks; F36 tests resource pressure and agency.
+
+## Approved calibration (2026-11-25)
+User-approved numbers for this foundation are recorded in Development/DESIGN-NOTES.md, Outstanding work 7.3. That section is authoritative where it fills values this file left to calibration.
+
+## Reference verification and integration boundaries (2026-11-26)
+
+`tests/f20-resources-reference.test.mjs` adds ten reference fixtures covering conservation, reservation exclusion, one-time loss and consumption, completed production and declared capacity, fictional abstract daily demand, duplicate shortage prevention, stamina clamping, and explicit package-to-ration conversions. All ten fixture functions passed equivalent JavaScript execution; full repository Node execution, a production ledger and human tabletop playtests have not been certified. These tests are reference behavior only, not researched real-world resource quantities.
+
+F17 remains the sole physical stock authority; F20 resource records reference its lots and transactions rather than maintaining an independent duplicate inventory. F18 reservations do not consume stock, and F19 travel costs must not duplicate the same F20 daily ration allocation. F11 owns day boundaries and project time; F13 owns stamina/harm and recovery; F21/F22 own projects and facilities. A finished production event may credit only its declared output after inputs, time, capacity and labor are validated. The fictional one-unit food/water daily demand and current deprivation lookup remain subject to F36 balance testing; historical reference fixtures do not certify the revised lookup; no automatic HP damage or mortality clock is introduced.
+
+**Remaining acceptance gates:** atomic cross-lot transfers and shared-stock concurrency, release of reservations, quality/expiry and spoilage eligibility, production input provenance, daily demand under partial-day travel and changing party sizes, shortage/recovery interactions, scenario economy calibration, full Node CI execution and human playtesting. F20 is ready to continue at reference-verification level only.
+
+## Advanced resource-ledger acceptance (2026-11-26)
+
+`tests/f20-resource-ledger-advanced.test.mjs` adds ten more passing reference fixtures (20 F20 fixtures total) for reservation release, over-release and replay rejection, sequential competing claims, same-unit cross-lot transfers, expiry and quality eligibility, reserved-stock protection during spoilage, changing fictional party demand, and failed-event retry. These fixtures exercise sequential operations, **not simultaneous concurrent writers**, and do not certify production atomicity or durable persistence.
+
+**Implementation boundary:** a reservation reduces available stock but does not deduct physical quantity. Releasing a reservation restores availability without manufacturing stock. Physical transfers preserve quantity and require matching units or an explicitly approved conversion. Expiry and quality must be assessed before usable consumption; the reference fixture excludes degraded lots pending GM determination, rather than establishing a universal rule that all degraded goods are unusable. Resource and shortage event IDs are committed only after successful validation. A separate daily review ID must be stable for each campaign-day interval; actual calendar ownership remains F11. Do not assume partial-day or travel rations are extra charges without a declared distinct consumption event.
+
+**Still open:** real concurrent-transaction isolation, lot-level provenance and conversion policy, shared party resource allocation, scenario-driven quality adjudication, F13 recovery interactions, F36 calibration and human playtests. No new fixed real-world ration amounts or universal spoilage rates are adopted.
+
+## Cross-foundation closure for F21 handoff (2026-11-26)
+
+**Disposition:** F20 foundation reference verification complete for its currently implemented fixtures (20/20 passing by equivalent JavaScript execution); **not** production- or playtest-complete. F11 controls daily intervals, F13 stamina and recovery, F17 physical stock and ownership, F18 stock reservations and sales, F19 route elapsed time and declared travel costs, and F21/F22 project inputs, output and facility capacity. A F21 project must consume its declared input lots through F17/F20 exactly once, and must not create a second resource ledger or replenish stock before its completion gate. Failed or abandoned work must release only unconsumed reservations; spent inputs remain spent. Project output is a new lot only after requirements and completion are met; repair changes an existing instance. F20's fictional daily shortage is evaluated per category per unique review, never as an extra copy of the same F19 travel consumption.
+
+**Open gates remain:** actual simultaneous writers and durable atomicity, lot quality adjudication and expiry, partial-day/party-size scheduling, calibrated yields and demand, production provenance, production integration, and F36 human tabletop testing. F21 reference verification may proceed without declaring those completed.
+
+## Current deprivation reference (2026-11-30 balance revision)
+DESIGN-NOTES 7.3 governs daily deprivation and protected shortage stamina; it supersedes the earlier provisional shortage summary above. Standard uses the approved whole-day lookup in DESIGN-NOTES 7.3 (and 4.2C): count whole days a category went unsupplied (half a ration or more counts as supplied); every four consecutive fully supplied days remove one counted day; thresholds water 2/3/5 days and food 4/7/21 days; flat 5 stamina per unmet category per day. Advanced/Simulation retain fractional accounting. See GM-09. Playtest required.
+
+## Block 5: survival at the table (author direction 2026-12-09)
+Standard procedure. It uses the approved one ration of food and one of water per character per eligible day and the current deprivation lookup above; no value, threshold or consequence changes.
+
+1. **One number per resource.** Write the group's food and water as **days of supply** (stock divided by people). No meal, container or household consumption record is kept unless a shortage or a decision depends on it.
+2. **One daily step.** At each day boundary subtract one day of food and one of water. If both categories are covered, nothing else happens and nothing is rolled. If a category falls short, run the deprivation lookup above once for that category and day (shortage ticks, stamina cost, recovery blocked where the fiction warrants); consequences when supplies run out or conditions worsen are exactly as approved.
+3. **Hazards.** Exposure, disease, exhaustion and environmental hazards act when the fiction and the declared conditions bring them in (shelter, sanitation or energy failure, weather, a contaminated source); time passing alone causes no extra roll.
+4. **Three kinds of action.** *Routine*: the character is qualified, has the equipment and faces no meaningful uncertainty, so it is resolved with no roll. *Consequential*: failure, time pressure, danger, scarcity or real uncertainty exists, so use the established D100 procedure once for that uncertainty. *Extended*: the activity truly needs several stages or changing conditions, so keep the existing staged procedure (F19D, F21, F22D). Competency gates, difficulty and meaningful failure are unchanged; travel, expedition and survival competency requirements remain.
+5. **Eras stay distinct.** *Core:* ordinary food, water, shelter and services are covered by the lifestyle (F18A section 0), so no supply tracking while access is normal; track days of supply only when a disruption, emergency, injury or unusual trip makes access uncertain. *Signal Lost:* track days of supply wherever access is disrupted or restricted; shortages, outages and restricted access follow F18C and F22B and persist until events change them. *Dead Zone:* days of food and water are always tracked and planned for any expedition together with load and equipment condition; scarce supplies, equipment degradation, isolation and failed resupply keep their full pressure.
+6. **Keeping the days-of-supply number.** It is a derived view, never a second ledger: **physical stock is owned by F17**, and days of supply is that stock divided by the people it feeds. (a) Days remaining is derived from the authoritative F17 stock. (b) Resupply and transfers change the F17 stock once; then read the days-remaining line again. (c) A change in group size recalculates days remaining from the same stock and the new head count. (d) Under the approved Standard deprivation procedure (DESIGN-NOTES 7.3), half a ration or more counts as supplied. Advanced and Simulation keep their F17 lots and fractional accounting, and F19 travel consumption stays a declared supply cost that subtracts days as above.
+7. **Water planning unit (provisionally approved 2026-12-09).** For Standard planning, **one US quart of water is one water ration unit.** It is a planning convention used only to relate container capacities to ration units (a one-quart bottle holds 1, a 32 fl oz bottle 1, a 16 fl oz bottle one half, a five-gallon jug 20); the ration stays an abstract daily need, not a claim about physiological requirement or real survival guidance. It changes no demand, doubling rule, deprivation threshold or consumption rule; its one mass use is the simplified gameplay mass of **2.1 lb per US quart** counted in Advanced and Simulation carried load only (author-approved 2026-12-10; a gameplay simplification, not a redefinition of the quart; the carry-capacity document section 7 item 3). Standard counts items, not pounds. The same unit is the water unit of F19A section 6 for animals (daily amounts are the F19A section 6a table).
+8. **Packaged food (author-approved 2026-12-10, C1 and C2).** A package is never assumed to be one ration unit. A packaged food adds ration units to stock only through an approved conversion: ration units = the package's edible energy in kcal divided by 2,000 (F20A 5a), recorded in `World/Equipment-and-Commerce/PACKAGED-FOOD-RATIONS.json` or the F20A tables. The emergency food rations pack (EQ-077) is **1.8 ration units** (nine 400 kcal bars; the bars are servings, and the three-day label is an advertised duration, neither is a ration count). The canned food case (EQ-078, twelve cans) is **2.0655 ration units**, 0.172125 a can (the standardized kidney-bean reference, 344.25 kcal a can; representative cans range from 0.099 to 0.251, so the reference is a median, not an average); a specific product with established nutritional values may use its own conversion. A package with no approved row is added only by a conversion the author has approved; the GM invents none. Keep fractions: Standard still counts half a ration as supplied and Advanced and Simulation keep fractional accounting. Add the package to F17 stock once; days of supply is stock divided by people; each day removes one ration unit per person; a partly eaten package keeps its gross catalogue mass for load until it is empty.
+Paper play needs only the group's days-of-supply line, the stamina and shortage fields of the sheet, and dice.
+
+
+---
+
+Source: [Rules/World-Systems/F20B-Dead-Zone-Subsistence-Economy-Intent.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Rules/World-Systems/F20B-Dead-Zone-Subsistence-Economy-Intent.md) · blob `77edc4f2b3f0a5218ecc94080ce03fd6edc3b9c3`.
+
+# F20B Dead Zone Subsistence Economy: Design Intent and Affordability Reconciliation
+
+Status: **Approved setting and design intent (2026-12-09, DR-26 Option A); no value changed.** The intent is the approved setting. The calculations below are an analysis of the existing reference values; they are **not** proof that those values are balanced, and findings RF-21 to RF-24 and RF-75 to RF-78 stay open (RF-70 is closed as an accepted design decision, below). Era: Dead Zone only; Core and Signal Lost wages are in dollars and are not covered.
+
+## 1. Economic design intent (approved setting)
+The Dead Zone economy is primarily a **subsistence and mixed-production economy**.
+- Many households produce some or most of their own food; farming, household labor, trade and barter are important sources of livelihood.
+- Paid wage labor may **supplement** household production.
+- **Landless workers and households need explicit consideration.** Nothing here says every household farms, and no rule guarantees a landless character access to land, a plot, tools or seed.
+- Wage employment **alone** is not assumed to support an entire household under the existing reference values.
+
+This records the setting. It does not claim the calculations are balanced, and it adds no mechanic.
+
+**Output-to-wage ratios (RF-70, Option A approved 2026-12-09).** Agricultural production primarily supports household subsistence. Access to productive land is controlled by established settlement and GM procedures. Paid employment provides compensation under the existing wage rules. Agricultural output is not automatically converted into cash income, and farm labor hired by another household is compensated under the applicable existing wage and employment procedures. The ratios in F20A 9a (owner about 24.9 times, tenant about 18.7 times the level 1 daily wage) are a **production comparison, not an income comparison**; they do not show equivalent personal income, cash earnings or realized profit. Land ownership does not guarantee profit and production cannot always be sold. The disparity is accepted as consistent with this subsistence economy, where land, seed, tools and other resources constrain production. Findings on wages, rents, employment availability and household affordability stay open, as do capital depreciation, operating costs, risk frequency and surplus-sale procedures.
+
+## 2. Values kept unchanged
+The 1 BVU per ration anchor; Dead Zone wages of 2, 3, 5, 8 and 12 BVU a day; agricultural yields and land values; the 25% landlord share; construction labor costs; facility costs; rents; equipment and kit values; household food requirements.
+
+## 3. Reproduced affordability results (`tools/integrity/wage_food_review.py`)
+Units: 1 BVU = one ration (anchor); grain 1.3333 BVU a ration at catalogue prices; level 1 wage 2 BVU a paid day, at most **159.6 paid days a year** (F20A: 266 usable days less the 40% household share; a year of 319.2 BVU; corrected from 266 paid days on 2026-12-09, RF-86); food is eaten on 365 days.
+
+| Result | Value | Basis |
+|---|---:|---|
+| One level 1 worker, grain for one person | 486.67 of 319.20 BVU = **152.5%** (residual -167.47; 91.5% and +45.33 on the superseded 266-day basis) | individual |
+| Household of four, grain for four, one level 1 earner | 1946.67 BVU = **6.10 times** the level 1 earnings (609.9%; 3.66 times at 266 days, superseded) | household |
+| Household of four, one earner at level 1, 2, 3, 4, 5: earnings as a share of grain cost | 16.4%, 24.6%, 41.0%, 65.6%, 98.4% (27.3% to 164.0% at 266 days, superseded) | household |
+| Wage needed a working day to feed four | 12.20 BVU (grain at catalogue price), 9.15 BVU (grain at the anchor) | household, 159.6 paid days against 365 eating days (7.32 and 5.49 at 266 days, superseded) |
+| Farm net output per worker-year against the level 1 annual wage | **14.5 times** (10.9 times after the 25% share) | DR-13 basis, recorded as made: it compares a farm worker's 159.6 field-days with 266 paid days; with equal days the ratio is 24.2 to 24.9 times (RF-70, F20D 12); not changed by RF-86 |
+| Effect of the landlord share | none on the gap: total net output stays 24.2 times the wage per field-day at every share | DR-13 sensitivity |
+
+**Individual against household.** The 91.5% result is one person's grain; the 3.7 times result is four people's. They are different bases and must not be compared with each other. **DR-11 housing example.** The 133.0% figure (rent 41.5% plus grain 91.5% at 266 paid days; 221.7% with rent 69.2% and grain 152.5% at 159.6 paid days before N-2; 174.1% with rent 21.6% after it) combines the rent of the **five-person** family house (69 BVU a year, 13.80 per person, after N-2 removed the separate upkeep charge; it was 221 and 44.20) with the grain of **one** person. It is an annual, same-worker comparison, but the household bases do not match. Like for like, five people's grain is 2433.33 BVU and rent plus that grain is 783.9% of one level 1 wage at 159.6 paid days (470.4% at 266 days; 831.6% and 498.9% before N-2). The 133.0% figure is retained as recorded (RF-61) and is not used to reach any conclusion here.
+
+## 4. Gameplay scenarios (executable under existing rules?)
+| Scenario | Result from existing data | Executable | Gaps recorded |
+|---|---|---|---|
+| 1. Landless level 1 worker | full employment (159.6 paid days) earns 319.20 BVU against 486.67 of grain (residual -167.47); half employment earns 159.60 (residual -327.07) | partly | no rule for how many paid days can be found; no shelter or non-food cost rule |
+| 2. Landless household of four, one earner | needs 1946.67 BVU of grain a year, 6.10 times the level 1 earnings of 319.20; level 3 covers 41.0%, level 4 covers 65.6% | arithmetic only | no rule for dependants' labor, a second earner, gleaning or shared meals; wage-only household subsistence unresolved |
+| 3. Farming household with land | 2 workers, household of four, 3.11 cultivated acres: production 1752 against need 1460, spare days 224 (F20A section 8); on leased land at the 25% share the household keeps 1314 and is short 146 until it works about 4.15 acres | yes for an owner or custodian | tenant sizing undefined (RF-75); land access is not guaranteed (RF-77) |
+| 4. Agriculture plus paid work | spare 224 days at level 1 earns 448 BVU and at level 2 672 BVU (F20A spare days; same basis as RF-24) | partly | availability, season and continuity of paid work undefined (RF-76) |
+| 5. Food-production interruption | poor year: 1051 produced against 1,460 needed, unmet 409 rations (a shortage, not a debt); buying it costs 545.33 BVU at 1.3333 per ration against 448 BVU of level 1 spare-day wages; one normal year rebuilds a store of 263 | yes | no relief or credit procedure; no Dead Zone seasonal price rule (RF-28) |
+
+## 5. Cross-system check
+Agriculture, wages, food prices, property, construction and survival were checked for consistency (see `consistency` in the tool output): the units and the 266 and 365 day bases agree. The new inconsistencies are the tenant sizing (F20A assumes the household keeps the harvest, F22G takes 25%), and F23A's hirer provisions against F22D crew costs that count wages only.
+
+## 6. Findings
+Existing and unchanged: **RF-70 is closed as an accepted design decision (2026-12-09, Option A)**; RF-21 to RF-24 (affordability), RF-25 and RF-28 stand; DR-11 (RF-56 to RF-61), DR-12 (RF-62 to RF-68) and DR-13 (RF-69 to RF-74) findings stand. **Wage-only household subsistence remains unresolved.** New in DR-26: RF-75 tenant sizing (F20A against F22G); RF-76 no rule for the availability and continuity of paid work (blocking for economic-system validation); RF-77 no rule for land or plot access for landless households; RF-78 F23A hirer provisions not reflected in F22D crew costs. Nothing is closed or downgraded because the design intent is now confirmed.
+
+## 7. Supplemental mechanisms
+Two unapproved mechanisms are compared in F20C. Neither is authorized.
+
+
+---
+
+Source: [Rules/World-Systems/F20C-Dead-Zone-Supplemental-Subsistence-Proposals.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Rules/World-Systems/F20C-Dead-Zone-Supplemental-Subsistence-Proposals.md) · blob `5d8cb525b9681e3ca2ff3627f9cc1e4d9370b448`.
+
+# F20C Dead Zone Supplemental Subsistence Mechanisms: Proposals B1 and B2
+
+Status: **Proposed (P), not canonical; not authorized for implementation (DR-26 follow-up, 2026-12-09).** Both proposals are for the author's decision. They introduce no executable rule, no rate, no wage change and no ration entitlement. Every figure below comes from existing canonical data through `tools/integrity/wage_food_review.py`; every assumption that would be needed is labeled **ASSUMPTION** and needs approval. Dead Zone only.
+
+## 1. The problem both address
+Wage employment alone does not support a household at the reference values (F20B): one level 1 earner, paid for at most 159.6 days (RF-86, 2026-12-09), covers 16.4% of the grain of a household of four (27.3% at the superseded 266 paid days). B1 adds food to hired work; B2 counts a household's own production. They are alternatives and can be combined.
+
+## 2. Proposal B1: in-kind compensation
+**Reusable mechanics.** F23A already says a hirer supplies one food and one water ration unit a day to a hireling, and that Dead Zone pay is usually goods or supply lots. F18 obligations record the hire. The F20 ration and the 1 BVU anchor give the valuation.
+
+**Questions and what the data shows.**
+- **Included or added.** If the ration is **included** in the existing wage, a level 1 worker's pay is unchanged in value: 319.2 BVU becomes about 159.6 cash plus 159.6 rations (the earlier 532, 266 and 266 assumed 266 paid days). Nothing is gained. If it is **added**, total pay is 478.8 BVU at the anchor.
+- **Valuation.** At the anchor a ration is 1 BVU (159.6 BVU a year of work); at catalogue grain prices it is 1.3333 BVU (213). ASSUMPTION: which valuation applies.
+- **Worker and household.** Cash alone buys 239 rations; with an added ration on each of 159.6 working days a household of four reaches 399 of 1,460 (27.3%, against 16.4% now). B1 alone does **not** feed a household; it feeds the worker for 159.6 of 365 days (205 days, 274 BVU, still bought).
+- **Employers.** A farm employer nets 48.4 rations a field-day and can supply one easily. A non-farm employer buys at 1.3333 BVU a ration, 33.3% above the anchor, and no rule says how an employer holds a food stock.
+- **Construction crews.** An added ration per crew-day raises crew cost by 40.0% (level 1 blended wage) down to 16.4% (level 5). For the 2,000-hour family house (1525 BVU labor, 250 crew-days) it adds 250 BVU (16.4%) at the anchor or 333 BVU (21.9%) at catalogue prices. Every construction, rent and facility figure built on crew cost would change if adopted.
+- **Landless workers.** B1 helps only while employed; availability of paid work is undefined (RF-76).
+- **Mandatory, optional or occupation-dependent.** No source decides. ASSUMPTION for approval: one of the three.
+
+## 3. Proposal B2: household production
+**Reusable mechanics.** F20A: the household ration and 60 worker-days of obligations; crop rates per acre and area-based sizing; the 5b shortage ledger (a shortage is never debt) and recovery; livestock; F20 deprivation (no new hunger system); F22E bases of holding; F22F agriculture and food capacities; F22G land use value.
+
+**Questions and what the data shows.**
+- **Household labor.** F20A counts workers and spare days (two workers: 224 spare days a year). A landless household's dependants have no recorded labor.
+- **Land and equipment access.** No rule makes land available to a landless household (RF-77). Tools and seed follow the catalogue.
+- **Production inputs and rates.** Only the existing F20A rates apply. A plot of 0.25, 0.5 and 1 cultivated acre gives 144, 288 and 576 net rations (9.9%, 19.7%, 39.4% of 1,460) for 3.0, 6.0 and 11.9 field-days. With one level 1 wage (159.6 paid days), a landless household of four needs about **2.12 cultivated acres** (acre-share basis; 2.17 on the ration-share basis) to close the gap.
+- **Seasons.** The winter quarter has no field work; a plot's peak quarter is 35% of its field-days.
+- **Storage and shortage.** The F20A 5b ledger applies unchanged.
+- **Tenants.** On land leased at the 25% share the household keeps 1314 of the 1752 rations the F20A 3.11-acre farm makes, short 146 of 1,460; it needs about 4.15 acres (RF-75). ASSUMPTION: the share is paid in kind from the net harvest.
+- **Households without farmland.** B2 does nothing for them unless a plot is available; gardens, livestock on common land or seasonal labor need separate land and labor assumptions.
+
+## 4. Comparison
+| | B1 in-kind compensation | B2 household production |
+|---|---|---|
+| Fixes | worker's own food while employed | a household's own food where land exists |
+| Household of four, one level 1 earner | 27.3% of need | needs about 2.12 acres with the wage |
+| Landless with no work and no plot | nothing | nothing |
+| Existing values changed | crew costs, rents, facility costs, kits move if adopted | none |
+| New numbers needed | which valuation; mandatory, optional or occupation-dependent | land access rule; tenant sizing |
+| Reuses | F23A, F18 obligations, F20 ration | F20A, F20, F22E, F22F, F22G |
+| Main risk | cost ripple through construction and rents | no land for the people who most need it |
+
+## 5. Gaps both proposals leave
+Availability of paid work (RF-76), land access (RF-77), tenant sizing (RF-75), crew provisions (RF-78), and the wage-only household problem itself (RF-22) are not resolved by either. Neither proposal is approved; the author decides.
+
+## 6. Decision DR-26B (2026-12-09)
+**B2 household production is approved as the preferred supplemental subsistence direction; B1 in-kind compensation is deferred** and kept as a possible future employment-contract mechanic. Do not add daily rations to wages, change crew costs or change rental calculations. The B2 procedure is written as provisional documentation in F20D. Neither proposal's numbers are authorized.
+
