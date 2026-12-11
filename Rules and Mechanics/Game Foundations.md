@@ -53,7 +53,6 @@ G01 consult existing rules; G02 no duplicate systems; G03 identify dependencies;
 - **Psychology:** F14's pressure/stress and recovery rules preserve agency; no mandatory sanity or involuntary personality control.
 - **Complexity:** Standard/Advanced/Simulation remain design goals, but a foundation preset is not evidence that every optional implementation has been calibrated or playtested (F28).
 - **Publishing:** F29 locks the initial twelve publication titles. The Player's Handbook/core manuscript is in development; manuscript completeness and human playtesting are not certified. Existing simulations and targeted mathematical checks are not human playtests.
-- **Digital:** Offline-first, tabletop-independent intent remains; software design documents F31–F35 do not establish completed applications. Preserve the manual/digital parity requirement.
 - **Remaining work:** Regression, ammunition/environmental calibration, cross-references, manuscript completion, GM references and human tabletop playtesting remain subject to the current roadmap and evidence. This reconciliation changes documentation status only, not game rules.
 
 
@@ -69,7 +68,7 @@ Source: [Rules/Foundation/F02-SETTING-STRUCTURE.md](https://github.com/Stormchyl
 - Approved: three settings form a forward-only campaign timeline (Blackbox Protocol → Signal Lost → Dead Zone); new campaigns may start in any setting; collapse remains optional for contemporary campaigns. Reconstruction does not reverse the timeline.
 - Approved: transitioning characters face meaningful deficits in skills and abilities required by unfamiliar circumstances. Prior experience is not automatically equivalent to new competencies. Dead Zone must provide broader opportunities to learn diverse survival, production and reconstruction skills. Distinguish native starting characters from transitioning survivors. Exact deficit, retraining, transfer and advancement mechanics pending.
 - Approved: starting skill percentage equals half governing attribute before occupational bonuses and personal skill points. Exact rounding, attribute allocation and caps pending.
-- Approved: flexible career paths, grounded professional advantages, D20 secondary circumstance system, deterioration and reconstruction as meaningful gameplay. GM tracks world state with printable tabletop trackers and eventual GM Command automation.
+- Approved: flexible career paths, grounded professional advantages, D20 secondary circumstance system, deterioration and reconstruction as meaningful gameplay. GM tracks world state with printable tabletop trackers.
 - User proposes separate Dead Zone starting rules and a cross-setting transition guide; working title Transition Handbook proposed, final scope/name pending.
 - Fourteen main occupations requested earlier; specific roster, backgrounds, universal skill list, signature perk rules, pressure and injury mechanics remain unresolved. Return to F02 before continuing F08.
 
@@ -166,7 +165,7 @@ Session Zero is a conversation, held before play, where the group agrees how the
 | Optional horror and anomalies | Whether anomalies are in play and which readings (grounded, ambiguous, supernatural) | F25, ANOMALY-CATALOGUE |
 | Campaign objectives | Short case, long campaign, sandbox; whether the group wants a transition between eras | F26, F02.05 |
 | Character continuity | New characters or persistent ones; how deaths, retirement and successors are handled; carrying records between eras | F10, Section 5 |
-| Table logistics | Physical or digital dice, BlackBox software use, schedule | F31 |
+| Table logistics | Dice and schedule | F31 |
 
 ### Output
 A one-page **campaign agreement**: era and date, tone, modes and modules, boundaries, resource tier (constrained, ordinary or well-supported, Section 2.6), objectives, and any house rules. The GM keeps it and updates it when the group changes it (F27 campaign overrides).
@@ -209,11 +208,6 @@ User authorizes recommended options and supporting principles consistent with es
 - F28: independently configurable Standard/Advanced/Simulation and introductory/custom presets.
 - F29: twelve initial publications only; defer expansions until completed.
 - F30: original IP, verify third-party rights; commercial homebrew licensing unresolved.
-- F31: offline-first local-authoritative modular software; audit CindrixOps reuse candidates.
-- F32: GM Command comprehensive campaign, evidence, map, NPC, world, resource and homebrew management.
-- F33: OS player browser/phone, sheets, dice, inventory, evidence, messages, missions, notes; separate fictional communications from actual connectivity.
-- F34: GM-controlled shared display, maps, evidence, mission boards, bulletins, multimedia; browser display and compatible casting.
-- F35: local Wi-Fi, QR join, synchronization, reconnection, permissions, no mandatory internet.
 - F36: probability analysis, scenario testing, diverse groups, tabletop first, integrated digital testing later.
 - F37: all twenty approved guardrails; authoritative mechanics, dependencies, research, versioning, no duplication or silent changes.
 Exact procedures, numerical balance, research, software implementation and publication manuscripts remain unfinished. No new specialized publications authorized.
