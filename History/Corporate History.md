@@ -6870,3 +6870,24 @@ A fourth tension runs through the corporate workforce. Cindrix's ordinary employ
 The detailed 2026 family roster, proposed legal shareholding and voting structure, institute directors, and named leadership of the three ideological schools are developed in **`05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md`**. That document distinguishes new working proposals from Malcolm's already approved chronology. Consult it before inventing further Halden heirs, Cindrix control percentages or institute officers.
 
 **GM ONLY — END**
+
+---
+
+**GM ONLY — BEGIN**
+
+## Cindrix classified history — approved historical incidents
+
+Source: [05B — Cindrix classified operations](https://github.com/Stormchyld2/Blackbox-Protocol/blob/main/History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md), blob `ed2ce6cd38162aeda40aac51202a067ee54f18d9`; reconciled against [GM master history](https://github.com/Stormchyld2/Blackbox-Protocol/blob/main/History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md), blob `c04c4936e07d01588ff5f42f35c41cfce8ebdf2d`.
+
+Owner approval, 2026-12-11: the following fictional incident names, years and broad historical outcomes are established GM-only canon. This supersedes the earlier Proposed label for these fields only. Cindrix's previously approved institutional lineage and contractor relationship remain unchanged.
+
+| Incident | Year | Established historical narrative |
+|---|---:|---|
+| Operation Ashfall | 1994 | A crisis involving unsecured radiological material following the dissolution of the Soviet Union. |
+| Operation Saltline | 1999 | Diplomatic and communications intervention prevented a fictional maritime confrontation from escalating. |
+| Operation Northlight | 2006 | An international investigation addressed a criminal trafficking network threatening civilian infrastructure. |
+| Operation Quiet Ledger | 2014 | A hostage crisis involved engineers responsible for essential water and electrical services in the fictional city of Sarai. |
+
+These incidents establish historical context and potential investigative storylines, not mandatory campaign events or new gameplay mechanics. Other proposed details retain their original status; detailed operational material and other unreviewed sections of 05B remain in the unchanged source, explicitly deferred. This is a historical reconciliation, not full dossier parity. Public-facing knowledge remains governed by existing disclosure rules.
+
+**GM ONLY — END**
