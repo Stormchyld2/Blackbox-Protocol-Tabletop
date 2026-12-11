@@ -32,8 +32,8 @@ Initial source discovery from `tests/fixtures/canonical-manifest.json` (blob `5f
 | `Mechanics/Crafting-and-Construction/F22H-Construction-Materials-and-Equipment.md` | Inventory (era-specific item records); Rules and Mechanics/Construction.md | Pending |
 | `Mechanics/Crafting-and-Construction/PROGRESSIVE-CRAFTING-PLAN.md` | Rules and Mechanics/Crafting.md; Inventory (item records only) | Pending |
 | `Mechanics/Equipment-and-Economy/F17A-Carry-Capacity-and-Encumbrance.md` | Rules and Mechanics/Inventory Rules.md | Source text verified — final reconciliation pending |
-| `Mechanics/Equipment-and-Economy/F18A-Lifestyle-and-Income-Calibration.md` | Rules and Mechanics/Economics and Trade.md | Pending |
-| `Mechanics/Equipment-and-Economy/F18B-Cindrix-Financial-and-Purchase-Financing.md` | Rules and Mechanics/Economics and Trade.md | Pending |
+| `Mechanics/Equipment-and-Economy/F18A-Lifestyle-and-Income-Calibration.md` | Rules and Mechanics/Economics and Trade.md | Source text verified — final reconciliation pending |
+| `Mechanics/Equipment-and-Economy/F18B-Cindrix-Financial-and-Purchase-Financing.md` | Rules and Mechanics/Economics and Trade.md | Tabletop sections verified; dashboard detail retained in original; final reconciliation pending |
 | `Mechanics/Travel-and-Survival/F19B-Travel-Speed-and-Exertion-Calibration.md` | Rules and Mechanics/Travel and Environment.md | Pending |
 | `Mechanics/Travel-and-Survival/F20A-Disease-Catalogue.md` | Rules and Mechanics/Disease.md | Pending |
 | `Publications/Anomaly-Compendium/ANOMALY-COMPENDIUM.md` | Publications or Adventures (review; derivative only) | Pending |
@@ -111,8 +111,8 @@ Initial source discovery from `tests/fixtures/canonical-manifest.json` (blob `5f
 | `Rules/World-Systems/F17B-Dead-Zone-Campaign-Date-Applicability.md` | Rules and Mechanics/Inventory Rules.md | Source text verified — final reconciliation pending |
 | `Rules/World-Systems/F17C-Dead-Zone-Local-Candidates.md` | Rules and Mechanics/Inventory Rules.md | Source text verified — final reconciliation pending |
 | `Rules/World-Systems/F17D-Availability-Codes-and-Era-Access.md` | Rules and Mechanics/Inventory Rules.md | General tabletop access rules migrated; item-specific examples retained in source; final reconciliation pending |
-| `Rules/World-Systems/F18-Economics-and-Trade.md` | Rules and Mechanics/Economics and Trade.md | Pending |
-| `Rules/World-Systems/F18C-Signal-Lost-Market-Procedure.md` | Rules and Mechanics/Economics and Trade.md | Pending |
+| `Rules/World-Systems/F18-Economics-and-Trade.md` | Rules and Mechanics/Economics and Trade.md | Tabletop sections verified; software-specific passages retained in original; final reconciliation pending |
+| `Rules/World-Systems/F18C-Signal-Lost-Market-Procedure.md` | Rules and Mechanics/Economics and Trade.md | Source text verified — final reconciliation pending |
 | `Rules/World-Systems/F19-Travel-and-Environment.md` | Rules and Mechanics/Travel and Environment.md | Pending |
 | `Rules/World-Systems/F19A-Mounts-and-Animal-Travel.md` | Rules and Mechanics/Travel and Environment.md | Pending |
 | `Rules/World-Systems/F19C-Core-Environmental-Hazards.md` | Rules and Mechanics/Travel and Environment.md | Pending |
@@ -193,3 +193,7 @@ The 11 previously migrated subjects were compared against pinned source text. Ch
 ## Inventory rules verification
 
 F17–F17D consolidated in Rules and Mechanics/Inventory Rules.md. Committed file verified against intended text; F17A–C preserved verbatim, F17 software-only sections and F17D item-specific restricted-equipment examples remain in the original source. Actual item catalogues and cross-subject references still pending. No new rules or price values assigned.
+
+## Economics and trade verification
+
+F18–F18C consolidated into Rules and Mechanics/Economics and Trade.md. Committed content verified by readback; F18A and F18C preserved verbatim. Three application-specific paragraphs in F18/F18B were replaced with tabletop wording or source pointers. Original source remains intact. No prices, terms, numerical defaults or approval statuses changed intentionally. Final review must confirm the excluded paragraphs contain no unique gameplay requirements, reconcile historical references, and verify consistency with the three era inventories and character creation.
