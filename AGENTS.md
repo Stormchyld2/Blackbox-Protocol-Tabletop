@@ -176,3 +176,41 @@ Compared but not excluded: the following diverged branches require merged-PR and
 - `claude/cica-d13-rev`
 - `claude/cica-d13`
 - `claude/cica-n011`
+
+### Branch scan next block — 2026-12-10
+
+Verified zero commits ahead of main; exclude as independent sources, subject to existing reopening rules:
+
+- `claude/cica-quickstart-gap`
+- `claude/cica-readiness-baseline`
+- `claude/pregens-full-points`
+- `claude/pregens-ten`
+- `claude/project-thread-00of8o`
+- `claude/project-thread-3lt361`
+- `claude/project-thread-9232ms`
+- `claude/project-thread-ak6lux`
+- `claude/project-thread-axneo3`
+- `claude/project-thread-f27rz6`
+- `claude/project-thread-j8v34g`
+- `claude/project-thread-nmafnk`
+- `claude/project-thread-nmafnk-audit`
+- `claude/project-thread-nmafnk-f10b-rulings`
+- `claude/project-thread-nmafnk-mortality`
+- `claude/project-thread-nqqwnb`
+- `claude/project-thread-qf5pg4`
+- `claude/project-thread-qvjp39`
+- `claude/project-thread-v7rgpa`
+- `claude/project-thread-vx9mwb`
+- `core-inventory-catalogue-consolidation`
+- `dead-zone-catalogue-consolidation`
+- `dice-tray`
+- `expanding-history`
+
+Compared but not excluded; require merged-PR and tip verification or content reconciliation:
+
+- `claude/cica-qs-a`
+- `claude/cica-qs-d`
+- `claude/cica-recon-1`
+- `claude/project-thread-klos3r`
+- `ge03-manuscript`
+- `ge03-manuscript-development`
