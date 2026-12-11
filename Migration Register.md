@@ -31,7 +31,7 @@ Initial source discovery from `tests/fixtures/canonical-manifest.json` (blob `5f
 | `Mechanics/Crafting-and-Construction/F22D-Construction-Scale-Extension-and-Facility-Mapping.md` | Rules and Mechanics/Construction.md | Pending |
 | `Mechanics/Crafting-and-Construction/F22H-Construction-Materials-and-Equipment.md` | Inventory (era-specific item records); Rules and Mechanics/Construction.md | Pending |
 | `Mechanics/Crafting-and-Construction/PROGRESSIVE-CRAFTING-PLAN.md` | Rules and Mechanics/Crafting.md; Inventory (item records only) | Pending |
-| `Mechanics/Equipment-and-Economy/F17A-Carry-Capacity-and-Encumbrance.md` | Rules and Mechanics/Inventory Rules.md | Pending |
+| `Mechanics/Equipment-and-Economy/F17A-Carry-Capacity-and-Encumbrance.md` | Rules and Mechanics/Inventory Rules.md | Source text verified — final reconciliation pending |
 | `Mechanics/Equipment-and-Economy/F18A-Lifestyle-and-Income-Calibration.md` | Rules and Mechanics/Economics and Trade.md | Pending |
 | `Mechanics/Equipment-and-Economy/F18B-Cindrix-Financial-and-Purchase-Financing.md` | Rules and Mechanics/Economics and Trade.md | Pending |
 | `Mechanics/Travel-and-Survival/F19B-Travel-Speed-and-Exertion-Calibration.md` | Rules and Mechanics/Travel and Environment.md | Pending |
@@ -107,10 +107,10 @@ Initial source discovery from `tests/fixtures/canonical-manifest.json` (blob `5f
 | `Rules/World-Systems/F15C-Infiltration-and-Heist.md` | Rules and Mechanics/Investigation.md | Pending |
 | `Rules/World-Systems/F16-Social-Interaction-and-Reputation.md` | Rules and Mechanics/Social Interaction.md | Source text verified — final reconciliation pending |
 | `Rules/World-Systems/F16A-Law-and-Legal-Consequences.md` | Rules and Mechanics/Social Interaction.md | Source text verified — final reconciliation pending |
-| `Rules/World-Systems/F17-Equipment-and-Inventory.md` | Rules and Mechanics/Inventory Rules.md | Pending |
-| `Rules/World-Systems/F17B-Dead-Zone-Campaign-Date-Applicability.md` | Rules and Mechanics/Inventory Rules.md | Pending |
-| `Rules/World-Systems/F17C-Dead-Zone-Local-Candidates.md` | Rules and Mechanics/Inventory Rules.md | Pending |
-| `Rules/World-Systems/F17D-Availability-Codes-and-Era-Access.md` | Rules and Mechanics/Inventory Rules.md | Pending |
+| `Rules/World-Systems/F17-Equipment-and-Inventory.md` | Rules and Mechanics/Inventory Rules.md | Tabletop sections verified; software-only detail retained in source; final reconciliation pending |
+| `Rules/World-Systems/F17B-Dead-Zone-Campaign-Date-Applicability.md` | Rules and Mechanics/Inventory Rules.md | Source text verified — final reconciliation pending |
+| `Rules/World-Systems/F17C-Dead-Zone-Local-Candidates.md` | Rules and Mechanics/Inventory Rules.md | Source text verified — final reconciliation pending |
+| `Rules/World-Systems/F17D-Availability-Codes-and-Era-Access.md` | Rules and Mechanics/Inventory Rules.md | General tabletop access rules migrated; item-specific examples retained in source; final reconciliation pending |
 | `Rules/World-Systems/F18-Economics-and-Trade.md` | Rules and Mechanics/Economics and Trade.md | Pending |
 | `Rules/World-Systems/F18C-Signal-Lost-Market-Procedure.md` | Rules and Mechanics/Economics and Trade.md | Pending |
 | `Rules/World-Systems/F19-Travel-and-Environment.md` | Rules and Mechanics/Travel and Environment.md | Pending |
@@ -189,3 +189,7 @@ The destination is public. Do not migrate GM-only or restricted source material 
 ## Retroactive verification — 2026-12-10
 
 The 11 previously migrated subjects were compared against pinned source text. Character Creation and Attributes together account for every nonblank source line in F07.2–F07.12 (heading normalization only). Foundation Summary was restored and both F16 documents were migrated into Social Interaction, with source-text readback verification. Skills and Competencies remain incomplete; no abbreviated roster may be declared complete. Occupational structured fields and character sheet requirements remain unresolved. Original repository unchanged. Final mechanical reconciliation, link repair and disclosure review are still required. Follow AGENTS.md before proceeding.
+
+## Inventory rules verification
+
+F17–F17D consolidated in Rules and Mechanics/Inventory Rules.md. Committed file verified against intended text; F17A–C preserved verbatim, F17 software-only sections and F17D item-specific restricted-equipment examples remain in the original source. Actual item catalogues and cross-subject references still pending. No new rules or price values assigned.
