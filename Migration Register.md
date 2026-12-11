@@ -56,8 +56,8 @@ Initial source discovery from `tests/fixtures/canonical-manifest.json` (blob `5f
 | `Publications/Players-Handbook/Front-Matter/F01-recovered-classified-document.md` | Publications or Adventures (review; derivative only) | Pending |
 | `Publications/Players-Handbook/Front-Matter/F03-credits-copyright-publication.md` | Publications or Adventures (review; derivative only) | Pending |
 | `Publications/Players-Handbook/Front-Matter/F05-creators-foreword.md` | Publications or Adventures (review; derivative only) | Pending |
-| `Publications/Players-Handbook/Front-Matter/F07-how-to-use-this-book.md` | Rules and Mechanics/Character Creation.md | Pending |
-| `Publications/Players-Handbook/Front-Matter/F08-what-you-need-to-play.md` | Rules and Mechanics/Occupations.md | Pending |
+| `Publications/Players-Handbook/Front-Matter/F07-how-to-use-this-book.md` |  Publications/Player Handbook (derivative) | Pending — not character creation authority |
+| `Publications/Players-Handbook/Front-Matter/F08-what-you-need-to-play.md` |  Publications/Player Handbook (derivative) | Pending — not occupation authority |
 | `Publications/Players-Handbook/Layout/00-front-matter.md` | Publications or Adventures (review; derivative only) | Pending |
 | `Publications/Players-Handbook/Layout/01-how-to-play.md` | Publications or Adventures (review; derivative only) | Pending |
 | `Publications/Players-Handbook/Layout/02-characters.md` | Publications or Adventures (review; derivative only) | Pending |
@@ -135,7 +135,7 @@ Initial source discovery from `tests/fixtures/canonical-manifest.json` (blob `5f
 | `Rules/World-Systems/F26-Adventures-and-Campaign-Design.md` | Game Master/Campaign Management.md | Pending |
 | `World/Characters/CHARACTER-COMPANION.md` | Characters or Game Master (subject review pending) | Pending |
 | `World/Characters/NPC-ARCHETYPES.md` | Characters or Game Master (subject review pending) | Pending |
-| `World/Characters/PREGENERATED-CHARACTERS.md` | Rules and Mechanics/Character Creation.md | Pending |
+| `World/Characters/PREGENERATED-CHARACTERS.md` |  Characters/Pregenerated Characters.md | Pending — derivative character records |
 | `World/Equipment-and-Commerce/ANIMAL-WATER-REFERENCE.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Pending |
 | `World/Equipment-and-Commerce/CATALOGUE-AUTHORITY-INDEX.md` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Pending |
 | `World/Equipment-and-Commerce/CORE-INVENTORY-CATALOGUE.json` | Inventory/Core Inventory.md; Inventory/Signal Lost Inventory.md | Pending |
@@ -217,3 +217,14 @@ Eight pinned Markdown sources consolidated into three subject files. Six reprodu
 ## Combat and investigation migration
 
 Two subject files established; committed text verified by readback. F15 investigation/evidence source preserved verbatim. Seven other Markdown sources are partial extracts, not complete migrations. Detailed equipment tables, operational examples and associated procedures remain in the original source; abstract game procedures require further reconciliation. FIREARM-COMBAT-STATS.json remains pending abstraction review. No new game values assigned. All 26 planned rules subject files now exist, but the folder is not complete and source authority has not transferred.
+
+## Supplemental authority discovery — 2026-12-10
+
+| Source | Destination | Status |
+|---|---|---|
+| `Development/DESIGN-NOTES.md` | Existing subject files only; no standalone duplicate decision register | Pending — source authority and unique tabletop content reconciliation |
+| `Rules/Optional-and-Configuration/F28-module-manifest.v1.json` | Rules and Mechanics/Optional Rules.md | Pending — source authority and unique tabletop content reconciliation |
+
+## Rules-folder audit — 2026-12-10
+
+Re-read all 26 destination files on main; all exist. This is a source-reference and content-gap screening, not a complete line-by-line audit. Confirmed partial areas: F09/F09B, 550 competency records and 2,750 progression rows, structured occupation profiles, F12/F15 extracts, structured crafting and construction material/recipe records, F27/F28 and module manifest, glossary, authoritative calibration/decision sections in DESIGN-NOTES, F10C sheet fields, inventory and food/resource supporting tables. Original relative links persist in multiple subjects and require repair. Mixed historical software/test prose remains in multiple files, especially Optional Rules. No authority transferred. Do not proceed to worldbuilding until unique tabletop rules and required supporting records have been reconciled or explicitly assigned to later approved subject files; do not copy implementation or confidential content. Source discovery extends beyond the original 171 manifest-derived rows; repository-wide completeness is not established by this screening. No gameplay values changed by this audit.
