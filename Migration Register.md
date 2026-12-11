@@ -498,3 +498,8 @@ Recovered 5 public historical manuscripts into `History/Core History.md`; 0 exac
 - `History/Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md` — `1e2c1ba14e68a3e94662ebbbf86d6ad7f5d6851b`
 - `History/Shared/04-HISTORICAL-LOCATIONS.md` — `45033bab1f95e79f32fb486eade3f6a81bd65a00`
 - `History/Shared/04A-HISTORICAL-LOCATIONS-IN-DEPTH.md` — `87486abcb776a422d8c425c1b87ba6ac99fcca3d`
+
+
+### Recovery-first mixed-era historical references — 2026-12-11
+
+Recovered `History/Shared/00-MASTER-HISTORICAL-TIMELINE.md` (blob `d795f456d8b8f5d156c57b33afb62039dc8af781`); `History/Shared/02-NOTABLE-PEOPLE.md` (blob `6e917c1681861e0d5def9fd6282da1cbf0c26c48`) into `History/Core History.md` as conservatively GM-only cross-era reference blocks, not Core player knowledge. Destination readback matched submission at commit `5f236eb542c1b1244906b5ddabc94dbcdfebbd6b`. Source statuses retained; newer approved incident canon takes precedence over older proposed labels. Final era placement, link repair and passage-level player-publication classification deferred. Original sources unchanged. All seven identified timeline/events/people/locations manuscripts now recovered; remaining history sources and branches still in scope.
