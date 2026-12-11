@@ -17,7 +17,7 @@ Standard narrative blocks with declared duration and supply costs; Advanced segm
 
 ## Cross-foundation reconciliation and verification (2026-11-26)
 
-**Reference verification: conditionally passed.** `tests/f19-travel-reference.test.mjs` covers eight travel-time, load, interruption and exertion cases; `tests/f19-environment-resources-reference.test.mjs` covers eight resource and environmental-event cases. Their test functions have been executed in an equivalent JavaScript harness with 16/16 passing. The full repository Node test-runner, production implementation, scenario balance calibration and human tabletop playtests remain open; these fixtures are not evidence of final playtest certification.
+**Reference review:** travel time, load, interruptions, exertion, resources and environmental events require scenario balance calibration and human tabletop playtesting.
 
 **Authority boundaries:** F11 advances elapsed campaign time, including stops and detours. F17/F17A determine carried mass, effective carrying capacity and applicable load class; F19B applies its approved foot-travel speed factor once, not to vehicle travel and not twice for the same burden. F20 owns supply lots, units, reservations and actual consumption: a completed travel segment may charge only its declared resource cost, and an interrupted or blocked future segment may not charge its supplies in advance. Abstract daily food/water demand is a separate F20 interval and must not be deducted a second time as a travel expense for the same units. F13 owns stamina and harm; F19 exertion clamps stamina at zero but does not convert to HP damage. Exposure, psychological stress and hazard injury require their applicable governing procedures, not automatic weather-label damage. Record unique segment and hazard IDs to prevent replay; validate hazard effect authority before recording an event as processed.
 
@@ -124,7 +124,7 @@ This is the one authoritative daily water table for animals. F20A reads the same
 
 ## 8. Acceptance
 
-`tests/block1-nice-reference.test.mjs` checks the stamina examples, the load figures and the animal table's arithmetic. Not playtested; F36 must test whether mounted travel makes long journeys trivial, and whether feed costs are a meaningful decision.
+Not playtested; F36 must test whether mounted travel makes long journeys trivial, and whether feed costs are a meaningful decision.
 
 
 ---
@@ -221,7 +221,7 @@ Quick table for the GM: foot Steady road 4 km/h, 32 km/day. Trail 24. Rough 16. 
 
 ## 7. Acceptance
 
-`tests/block2-calibration-reference.test.mjs` checks the speed, duration and stamina arithmetic in the example and table, and that a Steady road day costs less than the average S. Not playtested. F36 must test whether the stamina costs make hard travel a real choice without making ordinary travel a bookkeeping chore, and whether 32 km per day is the right feel for the setting.
+Not playtested. F36 must test whether stamina costs make hard travel a real choice without making ordinary travel a bookkeeping chore, and whether 32 km per day fits the setting.
 
 ## Fractional-hour exertion accounting — owner-approved 2026-11-30
 Stamina remains integer. For continuous strategic travel accumulate actual movement duration times the applicable stamina/hour rate, including existing burden and weather modifiers before rounding. At each meaningful checkpoint charge only ceil(cumulative exact expenditure) minus expenditure already charged for that activity. Finalize once at the end of the continuous activity; route segmentation or checkpoint interruption alone does not restart rounding. A genuine end of travel and subsequent new activity begins a new accounting interval. Do not count stops as movement; ordinary incidental movement does not invoke strategic exertion. Stop strenuous activity at zero stamina; never convert excess into HP damage. Recovery remains F13, including protected shortage loss. Whole-hour tables unchanged. Four consecutive 15-minute Steady segments cost 2 total, not 4. At 15/30/45/60 minutes cumulative unburdened costs are Steady 1/1/2/2, Hard 2/3/4/5, Forced 3/5/8/10. Standard uses declared meaningful travel blocks; precise tracking may retain cumulative rate-seconds and prior charge on the existing route record. No new pool. F36 playtest required.
@@ -261,7 +261,7 @@ A character fails an avoidance check for a Moderate environmental hazard. D20 12
 
 ## Acceptance
 
-`tests/block3-reference.test.mjs` checks example arithmetic and the hazard references. Not playtested; F36 must test warning clarity, repeated-exposure pacing and avoidance choices.
+Not playtested; F36 must test warning clarity, repeated-exposure pacing and avoidance choices.
 
 
 ---
