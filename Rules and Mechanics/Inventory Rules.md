@@ -1,0 +1,274 @@
+# Inventory Rules
+
+Migration draft. Source approval and playtest status retained. Item records belong in the three era inventory files, not here. The original software-only provisions and item-specific restricted-equipment examples remain in the pinned source. Historical references to JSON catalogue authority describe the original repository; no canonical switch has occurred. Cross-subject links and final mechanical reconciliation remain pending.
+
+Source: [Rules/World-Systems/F17-Equipment-and-Inventory.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Rules/World-Systems/F17-Equipment-and-Inventory.md) · blob `5d6a2f62d1e4197e9d1c53dcd7e872a06c223471`.
+
+# F17 Equipment and Inventory
+
+Canonical DESIGN-NOTES F17; existing F04–F14 mechanics remain authoritative. Delegated working foundation, not final publication or human-tested rules.
+
+## Item and stock model
+Stable item definition ID, instance/lot ID, owner, custodian, location, access, condition, quantity/unit, mass/bulk, compatibility, requirements, availability, cost basis and rule references. Ownership does not imply possession or usability. Shared stock is one authoritative ledger, not copied into personal inventory. Transfer atomically debits source and credits destination; reservations reduce available quantity but not physical stock; consumption reduces stock once. No negative quantities, duplicate transactions or unit mixing without explicit conversion.
+## Capability and load
+Reference carrying load STR×0.5 kg using effective STR; not hard maximum. **Unit reconciliation (approved Design Notes §7.1):** equipment item masses and inventory load totals are recorded in pounds and ounces. Convert the derived carrying reference to pounds for comparison: STR×0.5×2.2046226218 lb (approximately STR×1.10231 lb). The kg expression is the original mechanical definition, not a mandate to record item masses in metric. Convert only once; do not compare raw pound totals to the unconverted kg reference. Sum carried mass including containers and contents once; do not count remote stock. F17A owns the approved carrying capacity, Athletics adjustment and four encumbrance bands for Advanced/Simulation; its derived travel classes retain ratio <=1 normal, >1 burdened, >1.5 heavily burdened. Standard uses item counts and GM feasibility judgments. F19B owns travel effects. Zero reference with positive load requires adjudication, no division by zero. Condition labels usable/degraded/unusable; explicit wear events only, maintenance requires time/resources and applicable skill. No universal degradation rate. F12 abstract harm/protection rules remain authoritative; equipment assignments require calibrated catalogue.
+## Modes and records
+Standard counts relevant items/uses; Advanced mass, compatibility and maintenance; Simulation component lots, reservations and logistics. Starting kit per F07/F08; no duplicate secondary kit or transition refill. Example owned device with depleted power remains owned but unavailable for use. Inventory sheet, item cards, maintenance and shared stores ledger. F18 price basis, F20 consumables, F21 repairs. Catalogue statistics and price research remain production work.
+
+## Approved calibration (2026-11-25)
+User-approved numbers for this foundation are recorded in Development/DESIGN-NOTES.md, Outstanding work 7.1. That section is authoritative where it fills values this file left to calibration.
+
+## Combat statistics (approved 2026-11-30, playtest required)
+Per-entry combat numbers (harm profile, range-band modifiers, capacity, reload and rapid-fire tags, armor ratings and coverage) are owned by F12A; vehicle Hull values by F12B. Equipment records here and in the catalogue keep price, mass, availability and condition and point to those files rather than copying the numbers.
+
+**Travel effects:** F19B already owns the approved foot-travel speed and stamina consequences of the F17 load bands. No second burden modifier or new load threshold is added by Block 3.
+
+## Campaign inventory and supply — tabletop scope
+
+The approved source separates campaign inventory from catalogue reference data. Core uses commercial retailers, Signal Lost uses the same modern item definitions with disrupted access and supply, and Dead Zone uses its own local goods and supplier records. Seller stock and availability are separate from item identity; no purchase or transfer duplicates goods. The GM controls campaign-specific supply and prices. Automated retailer restocking, application notifications and synchronization are optional software features, not tabletop requirements. The original approved digital requirements remain in the pinned source; this migration does not replace them.
+
+## Block 4: what to track on paper (author direction 2026-12-09)
+Track the things that drive decisions: weapons and armor with their condition step, ammunition by count of rounds or magazines, power sources and fuel, medical supplies, valuable materials and resources, and anything unique or hard to replace. Ordinary kit gear and routine consumables covered by a lifestyle are not itemized; the occupation kit stands as one entry. Compare carried load to the reference once when the load changes meaningfully (the carry-capacity rules), not item by item every scene. Nothing is tracked twice: an item is in one place, with one owner. Printed sheets, notes and dice are enough; GM Command and Blackbox OS may automate this but are never required. The shared-stock and retailer-restock records above are optional detail for automated play.
+
+**Block 5 additions (author direction 2026-12-09).** *One record per item:* an item is written once, in one place, with one owner or custodian; a duplicate entry is deleted, not reconciled. *Ordinary kit:* the occupation kit and everyday gear are a single entry and are not itemized unless one piece matters (it is lost, damaged or needed). *What stays tracked:* ammunition spent, weapon and armor condition and damage, specialized tools, medical supplies, fuel, power sources and valuable materials, because spending or damaging them drives decisions. *Load:* recompute carried load only when you pick up, drop or gain something that could change the load band, not every scene. No new statistic or value is added.
+
+
+---
+
+Source: [Mechanics/Equipment-and-Economy/F17A-Carry-Capacity-and-Encumbrance.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Mechanics/Equipment-and-Economy/F17A-Carry-Capacity-and-Encumbrance.md) · blob `bf2795a554525b32c9091e1e2cc7039481398bd7`.
+
+# F17A: Carry capacity, weight classes and encumbrance
+
+Fictional tabletop reference. Companion to F17 (load reference), F19B (approved foot-travel burden effects), F11 (movement allowance) and F12 (combat). **Status: Approved by Jason 2026-12-01 (bands, penalties, derived load class and the Athletics capacity bonus); numbers still need playtest.** Values marked (P) were proposed in the draft and are now approved as written. Nothing here changes an approved number: F17's capacity formula and the F19B travel factors are kept exactly as they are. This file adds the percentage bands and the combat and skill penalties that F17 and F19B left open, so the Equipment & Combat sheet has rules to print.
+
+## 1. What already exists (kept)
+- Carry capacity C = effective STR x 0.5 kg, recorded in pounds as **C = STR x 1.10231 lb** (F17, approved unit reconciliation). The sheet prints C to the ounce, rounded down. STR 30 gives 33 lb 1 oz, STR 50 gives 55 lb 1 oz, STR 80 gives 88 lb 2 oz (each rounded down, never up).
+- Load L = mass carried, containers and contents counted once, remote stock not counted (F17). Ratio R = L / C′, where C′ is the Athletics-adjusted capacity defined in section 4 (equal to C when no bonus applies).
+- F17 derived travel load classes (retained in the approved F17A rules): R <= 1 normal, > 1 burdened, > 1.5 heavily burdened. F19B (approved 2026-11-30) applies burdened x0.75 and heavily burdened x0.5 to foot-travel speed, once.
+- Modes: Standard counts items, not pounds; Advanced and Simulation track mass. Encumbrance is an **Advanced and Simulation** rule. In Standard the GM calls a load heavy only when it is plainly beyond what the character could carry (F17). Optional item bulk (0 to 3) stays as written in F17 and is not added to mass here.
+
+## 2. Encumbrance bands (P)
+The mockup's four percentage bands are adopted as the sheet's bands. Its 100 percent line is F17's "burdened" line, so the mockup's Overloaded band is F17's burdened and heavily burdened bands together. No F19B number moves.
+
+| Band | R (share of C) | Skill checks (D100) | Encounter movement | Foot travel (F19B, unchanged) |
+|---|---|---|---|---|
+| Unencumbered | up to 50% | none | normal | normal |
+| Encumbered | 51% to 75% | Stealth -10 | normal | normal |
+| Heavily Encumbered | 76% to 100% | Stealth and Athletics -10 | walk allowance -1 metre (minimum 1) | normal |
+| Overloaded | over 100% | Stealth and Athletics -20, Close Combat and Firearms -10 | walk allowance halved (round down, minimum 1), no sprint or run | burdened x0.75 up to 150%; heavily burdened x0.5 over 150% |
+
+Notes:
+1. Penalties use the ordinary +-10 modifier ladder (R03). They do not stack with each other: apply the single listed number per skill. Armor and weapon handling rules (F12A) are separate and unchanged.
+2. Over **200%** of C the character cannot move under their own power unaided. Between 150% and 200% they may take one movement per round and no main action that round besides dropping load.
+3. Dropping or stowing load re-computes the band immediately. Reading R is a GM and player bookkeeping step, not a roll.
+4. Weight does not change the armor value, harm or any F12 number.
+5. A mounted rider's, vehicle's or pack animal's capacity follows F19A and F12B, not this table.
+
+## 3. Weight class (P): replaced by a derived field
+The mockup's absolute classes (Light up to 60 lb, Standard 61 to 100, Heavy 101 to 150, Overload over 150) conflict with a capacity that scales with STR: a STR 50 character's capacity is 55 lb, so a 60 lb "Light" load is already Overloaded. Jason's ruling: drop the absolute classes. The sheet's weight-class spot is filled by a **derived Load class**: current load as a percentage of total capacity, and the band that percentage falls in (section 2). It is computed, never chosen.
+
+## 4. Training to carry more: Athletics capacity bonus (P)
+Jason asked that capacity be tied to a skill so a character can train to carry more. Athletics (STR) already covers lifting and hauling (F09B), so no new skill is added.
+
+**Total capacity C' = C x (1 + A)**, where A comes from the character's underlying Athletics rating (not the competency bonus, not temporary modifiers):
+
+| Athletics rating | A |
+|---|---|
+| 0 to 39 | +0% |
+| 40 to 54 | +5% |
+| 55 to 69 | +10% |
+| 70 to 84 | +15% |
+| 85 and over | +20% (cap) |
+
+Calculate C′ from the STR-based capacity and applicable Athletics multiplier; round the resulting capacity down to the ounce for the sheet. Use the same recorded total capacity for all load classifications. The bonus is a multiplier on STR-based capacity, so STR stays the base and the largest effect is +20% (STR 50: 55 lb 1 oz becomes at most 66 lb 1 oz).
+
+Interaction:
+- C' replaces C everywhere the ratio R = L / C' is used: the four bands in section 2, the F17 burdened (over 100%) and heavily burdened (over 150%) lines, the F19B travel factors (x0.75, x0.5) and the 200% no-movement line. The factors themselves do not change, only where the thresholds fall, so F19B stays untouched and the bonus is not a second burden modifier.
+- Starting Athletics is floor(STR/2), so an untrained STR 50 character (25) gets +0%. Reaching +5% (40) means 15 points of occupational, personal or advancement gains. The creation cap of 85 and advancement cap of 99 (F09) apply, so +20% is the end of a long road, advanced by the normal F10 marks (40 relevant active hours or a meaningful scenario each).
+- Competency levels do not add to capacity (they would stack with Athletics and break the cap). Attribute changes, injuries or conditions that change effective STR change C first, then A applies.
+- Temporary loss of Athletics (a contextual penalty) does not lower C'.
+- Does not apply to vehicles, mounts or shared stock (F19A, F12B, F17).
+
+## 5. Worked example
+A character with STR 50 and Athletics 25 (C' = 55 lb 1 oz). Protective vest 8 lb, rigid helmet 3 lb, work clothing 4 lb, Rook Patrol 7 lb 1 oz, backpack 3 lb and 15 lb of gear: L = 40 lb 1 oz, R = 72.8% (shown as 72%), Encumbered: Stealth -10. Adding 20 lb of water and supplies makes L = 60 lb 1 oz, R = 109%: Overloaded, Stealth and Athletics -20, Close Combat and Firearms -10, walk allowance halved, foot travel x0.75. After training Athletics to 70 (+15%), C' = 63 lb 5 oz and the same 60 lb 1 oz load is R = 94.9% (shown as 94%): Heavily Encumbered, with no travel penalty.
+
+## 6. Sheet fields (all fill in)
+| Field | Source |
+|---|---|
+| Base capacity | STR x 1.10231 lb, to the ounce |
+| Athletics tier and bonus | Athletics rating, table in section 4 |
+| Total capacity (lb, oz) | C' |
+| Current load (lb, oz) | Sum of carried item masses, including containers and contents |
+| Load class | Load as % of C' and the band name (replaces the weight-class row) |
+| Band tick boxes | The four bands of section 2, ticked by the derived band |
+| Penalties | Printed from the band: skill modifiers, walk allowance, foot-travel factor |
+
+## 7. Rulings (2026-12-01)
+1. Four percentage bands and penalties approved; Advanced and Simulation only; absolute weight-class row dropped in favour of the derived load class.
+2. Athletics capacity bonus approved: +5/10/15/20% at Athletics 40/55/70/85, cap +20%.
+3. **Carried food and water count toward Advanced and Simulation load (approved in principle 2026-12-09, PR 159).** Food and water a character carries contribute to carried load at the mass of the catalogue record that holds them (a pack, case, bottle or jug record with its listed mass), using only existing approved mass values. Standard is unchanged: it counts items, not pounds. **No food ration-unit mass is defined (water has its own simplified mass in (d)), and by author decision 2026-12-10 none will be (RF-103): food mass and food energy are separate.** A ration unit is 2,000 kcal of food energy, not a mass; different foods with the same energy weigh very different amounts, so no universal mass per ration unit exists and none is derived or assumed **Standard** keeps abstract ration accounting, days of supply and its existing inventory rules, and never needs mass. **Advanced** takes carried food mass from the inventory record of the food (the catalogue record, or the lot's recorded sale-unit mass) and takes ration quantities independently from the approved nutritional conversion (F20 item 8, F20A, the packaged-food and food-energy tables); neither is computed from the other. **Simulation** applies the same separation and keeps the storage, preservation, spoilage and consumption mechanics that apply to each lot. **Abstract or unidentified provisions** (food that enters inventory with no catalogue record) need an explicitly established physical mass wherever the complexity level counts mass, set through the existing GM-defined item and inventory procedures; where no record supplies a mass the GM does not invent one from rations. Consumption keeps the two synchronized lot by lot: eating removes rations from the lot, a loose lot's own units fall and its mass follows its own units, and a packaged lot keeps its gross catalogue mass until it is empty (rule (c)). The executable reference is `tools/integrity/food_inventory.py`. **Editorial rules (author direction 2026-12-09):** (a) a carried package counts **once at its existing gross catalogue mass** (container and contents together); a second container mass is never added. (b) Days of supply (F20) is **never used as a mass-conversion formula**: no mass per ration, per day or per person is derived from it. (c) A **partly consumed package keeps its catalogue mass for encumbrance until it is empty**, then leaves the load; this is the simplified accounting, and load is recomputed only when a meaningful change could shift the band, never meal by meal. (d) **Water mass (author-approved 2026-12-10).** Carried water counts in Advanced and Simulation load at **2.1 lb per US quart** (33.6 oz), a simplified gameplay mass, not a redefinition of the quart. One quart is one F20 water ration unit, so N carried water units are N quarts. A reusable container counts at its listed empty mass plus the quarts it actually holds times 2.1 lb, never more than its stated capacity; a five-gallon jug (20 quarts) holds at most 20. Count the water once: a record sold already filled counts at its gross catalogue mass under (a) and gets no water mass added, and water mass is never also derived from days of supply under (b). A container whose record states no capacity is not given an invented one. Recompute only when a meaningful change could shift the band, never per drink (c). Standard is unchanged (items, not pounds), and water consumption rates are unchanged. **Dead Zone water vessels (author-approved 2026-12-10).** Their reference capacities and empty masses are in `World/Equipment-and-Commerce/DZ-WATER-VESSELS.json`: water barrel 30 US gal (120 quarts), 78 lb empty; water container 1 US gal (4 quarts), 8 oz empty (a derived, creator-approved gameplay reference assumption, not an independently sourced physical specification); water storage vessel 5 US gal (20 quarts), 40 oz empty (full: 330 lb, 8.9 lb, 44.5 lb). A container is acquired empty unless its record or the declared fiction says otherwise; acquiring a container, acquiring water and holding a filled container are separate events; a transfer conserves quarts and cannot exceed the destination's free capacity; emptying a vessel removes the water mass and keeps the vessel's empty mass. (e) Food and water consumed by animals (F19A section 6) are supply costs, not load; water that is carried counts under (d) whoever will drink it. Standard play is unaffected.
+
+
+---
+
+Source: [Rules/World-Systems/F17B-Dead-Zone-Campaign-Date-Applicability.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Rules/World-Systems/F17B-Dead-Zone-Campaign-Date-Applicability.md) · blob `8ae40f38e62286d11a8fa3a43c79217c1118d5ed`.
+
+# F17B Dead Zone campaign-date applicability
+
+**Status:** Proposed (P), 2026-12-07, under the creator's decision to keep one authoritative Dead Zone catalogue (`data/dead-zone/DEAD-ZONE-CATALOGUE.json`, reference baseline 2051) with campaign-date applicability. Reference figures: `tools/integrity/dz_history.py`. Gaps: `Development/Audits/DZ-CHRONOLOGY-GAPS-2026-12-07.md`.
+
+**Rule.** The Dead Zone begins in 2046. A campaign set in 2046 to 2050 uses the same catalogue as a campaign in 2051, **filtered by the campaign year**. The 2051 reference never makes every product, manufacturer, supplier or settlement retroactively available. Availability codes (F17D) and every other rule are unchanged; this rule only decides what exists yet.
+
+## 1. What is filtered, and by what
+
+| Layer | Meaning | Filter in a campaign year Y |
+|---|---|---|
+| Surviving pre-collapse equipment | goods that existed before the collapse and still work | not date-filtered; present in the catalogue's product set from 2046, in finite supply and subject to F17D access |
+| Salvaged and restored equipment | pre-collapse goods recovered and repaired | needs the repair and recovery infrastructure of a settlement that exists in Y |
+| Post-collapse manufactured goods | local items made after the collapse | needs production in a settlement that exists in Y; production start dates are not established (see gaps), so no item is dated here |
+| Historically established settlements | a settlement in recognizable form | exists when its approved founding year is at most Y |
+| Historically established suppliers | a chain and its branches | a branch is eligible only if its own settlement and the settlement that founded its chain both exist in Y |
+| Manufacturing and repair infrastructure | a settlement's documented capability | exists with the settlement; no date beyond the founding year is established |
+| Actual local inventory and access | what is on a shelf and who may buy | never derived from this rule: F17 stock, F17D access, local authority |
+
+The settlement founding years are the approved dates in `History/Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md`. A settlement exists **from its founding year**; within a year this rule does not order events. Dates the canon does not establish are not guessed: they are registered as gaps and treated as unknown, which means a branch or item with an unestablished date is eligible only on the lower bound that is known (its settlement exists), and the GM does not supply the missing date.
+
+## 2. Owned equipment and era transitions
+
+A character keeps what they own. Historical restrictions govern **acquisition and provenance**, never confiscation, and a character who arrives from an earlier campaign year keeps their equipment even where it could not yet be bought. The rule also never lets a campaign year earlier than a settlement's founding use that settlement's supplier as a source.
+
+## 3. Representative dates
+
+The reference figures in `tools/integrity/dz_history.py` are checked at 2046, 2047, 2048, 2049, 2050 and 2051, and at each founding year's exact boundary (absent the year before, present in it).
+
+## 4. Archetypes whose Dead Zone eligibility is unresolved
+
+The catalogue section `referenceArchetypes` holds the nine archetypes the product set omitted. Each record keeps five things apart: catalogue identity, reference valuation (an anchor only), historical eligibility, local stock and acquisition authorization. Where canon shows the archetype existed before the collapse (the 2026 Core catalogue lists it), that provenance is recorded and surviving or restored units are distinguished from new manufacture; where Dead Zone availability or manufacture cannot be established the status stays **unresolved**, and unresolved eligibility **never permits ordinary marketplace acquisition**. A settlement's founding year is only a lower bound for that settlement's operations, not proof that a product was available from that date. Nothing is assigned to a supplier and no stock is generated. A character keeps any unit they own, and a scenario may establish provenance (F17D, section 2 above). The outstanding dependencies are registered as gaps for Global History.
+
+
+---
+
+Source: [Rules/World-Systems/F17C-Dead-Zone-Local-Candidates.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Rules/World-Systems/F17C-Dead-Zone-Local-Candidates.md) · blob `0fc5a057be3f63f1183590b38e7409bda6e92cc1`.
+
+# F17C — Dead Zone local candidates: assessment and activation (PROPOSED)
+
+Status: **Proposed (P), not canonical.** Developed under the author's decision of 2026-12-07 on the 173 Dead Zone local catalogue candidates. Data: [DZ-LOCAL-CANDIDATE-ASSESSMENT.proposed.json](../../World/Equipment-and-Commerce/DZ-LOCAL-CANDIDATE-ASSESSMENT.proposed.json), generated by `python3 -I tools/integrity/dz_local_candidates.py --write`. It replaces the unrestricted wording "production and actual availability remain GM-established" in the catalogue and the commerce channel file with a reference to this procedure. It sets **no price, no stock and no date**. F17D codes and F17B date filtering are unchanged.
+
+## 1. A distinct class, no R11 defaults
+The 173 items stay a **local-candidate** class. The Core and Signal Lost R11 availability defaults are **not** applied to them: those defaults describe goods in a market, while these are goods a settlement may or may not produce. Classification and availability are separate:
+
+- **Classification** says what kind of candidate an item is and what it needs. It is a property of the item and does not change by settlement or year.
+- **Availability** says whether a particular settlement has it in a particular campaign year. It is assessed, never assumed, and never becomes stock by itself: actual stock is an F17/F20 lot.
+
+| Candidate class (existing) | Items |
+|---|---:|
+| local_production_candidate | 114 |
+| salvage_or_repair | 28 |
+| seasonal_local_candidate | 9 |
+| specialist_gm_review | 4 |
+| specified_lot_gm_review | 18 |
+
+## 2. Item classification
+Each item records its **resource basis** (what it is made from or gathered from), the **capability** it needs, whether it needs **making or repair**, whether it is **seasonal**, its **channel**, and its **historical eligibility**. Resource basis is read from the item name by a stated keyword rule; where the name gives no evidence the basis stays **unresolved** and the item is listed, not guessed.
+
+| Resource basis | Items |
+|---|---:|
+| crop | 38 |
+| earth | 10 |
+| fish | 24 |
+| forest | 23 |
+| livestock | 14 |
+| medical | 5 |
+| metal | 36 |
+| preserve | 3 |
+| textile | 15 |
+| unresolved basis | 2 |
+| water | 3 |
+
+Historical eligibility is **unresolved for every item**: the production start date of a local item is not established (F17B registers 176 such gaps). The only date evidence used is that a settlement exists from its approved founding year.
+
+## 3. The assessment (seven factors)
+For a settlement S in campaign year Y, record evidence on each factor. Evidence comes from existing records; an absent record is "not shown", not a yes.
+
+1. **Settlement production:** the item's resource basis matches S's economic anchor in the catalogue.
+2. **Historical eligibility:** S exists in Y (F17B). The item's own production date stays unresolved.
+3. **Local resources:** the land, water, timber, stone or herds the item needs are recorded for S. No such data exist yet, so this factor is "not recorded" and the GM may add it as a documented fact.
+4. **Manufacturing and repair:** S has a documented making or repair capability where the item needs one.
+5. **Trade networks:** S has recorded supplier branches or routes.
+6. **Distribution and demand:** the item has a channel (local trade, repair and salvage, specialist trade) and demand in S.
+7. **F17D access:** local items carry no restricted code, so access is ordinary unless a rule says otherwise.
+
+## 4. Activation states
+| State | Meaning |
+|---|---|
+| **Active candidate** | production evidenced for S, any needed making capability evidenced, S exists in Y, branches and a channel recorded. The item may be offered locally; stock still comes from a recorded F17/F20 lot. |
+| **Latent** | production evidenced but a needed capability or route is missing. Offered only through a recorded project or trade. |
+| **Not shown** | no evidence S produces it. Not offered locally. |
+| **Unresolved** | the item's resource basis or another factor cannot be established from records. Listed for review; not offered until resolved. |
+| **Excluded** | S does not yet exist in Y. |
+
+A state moves only when a factor changes by a recorded fact: a founded settlement, a built facility (F22), a documented trade route, a campaign event. **Activation never creates stock, price or date.**
+
+## 5. The GM's authority
+The GM keeps authority over the campaign **within canon**. Where the records are silent the GM may decide a factor, but the decision is written on the settlement record with its source (a rule, the settlement's anchor, a chronology entry or a stated campaign choice), and it must not contradict the approved settlement history or economic anchor. The GM cannot mark an item Active with no evidence on factors 1, 2, 4, 5 and 6, and cannot place an item in a settlement before its founding year.
+
+## 6. Reference run (settlement-item pairs, from the tool)
+78 settlements times 173 candidates:
+
+| Year | Active candidate | Latent | Not shown | Unresolved | Excluded |
+|---|---:|---:|---:|---:|---:|
+| 2046 | 962 | 37 | 3789 | 56 | 8650 |
+| 2051 | 2636 | 242 | 10460 | 156 | 0 |
+
+Items with an unresolved resource basis: Repair materials, Wash basins.
+
+## 7. Open decisions
+Approve or change the seven factors and five states; the keyword rule for resource basis (the list of unresolved items is the evidence of its limits); whether local resource data should be added to settlement records; and the production start dates (F17B gaps). The procedure does not assess any real settlement's stock.
+
+## 8. Decision of 2026-12-09 (DR-18)
+The author approved the approach **in principle**: the 173 candidates remain a distinct class, classification and availability stay separate, and activation follows sections 3 to 5. Approval is not promotion: nothing here becomes canonical. Settlement authority and era restrictions are preserved, and any new numerical mechanic or substantive candidate rule still needs explicit authorization. No stock, price or date is created by activation.
+
+
+
+---
+
+Source: [Rules/World-Systems/F17D-Availability-Codes-and-Era-Access.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Rules/World-Systems/F17D-Availability-Codes-and-Era-Access.md) · blob `a3d277edd793d960302219df7aaf16d45321ac33`.
+
+# F17D Availability codes and era access
+
+**Status:** authoritative rule reference. Created 2026-12-06 under the owner ruling of the same date. The text below is copied verbatim from `World/Equipment-and-Commerce/EQUIPMENT-CATALOGUE.md` (where it was written 2026-11-25); no rule has changed. It is the rule owner for the availability codes (C, R, Ra, U), their order (Blackbox Protocol / Signal Lost / Dead Zone) and the per-era access procedure.
+
+**Classification of related files (owner ruling 2026-12-06):**
+- `World/Equipment-and-Commerce/EQUIPMENT-CATALOGUE.md` is an **authoritative supporting equipment reference**. It governs the 146 equipment archetypes, the EQ identifiers and the supporting availability-code definitions. It is **not** an inventory catalogue and must not duplicate product pricing, stock or inventory records.
+- The only authoritative inventory catalogues are `World/Equipment-and-Commerce/CORE-INVENTORY-CATALOGUE.json` and `data/dead-zone/DEAD-ZONE-CATALOGUE.json`. Per-item availability codes live in those catalogues and are interpreted by this document.
+- Dead Zone campaign-date applicability (what exists yet in a 2046 to 2051 campaign) is in `F17B-Dead-Zone-Campaign-Date-Applicability.md` (Proposed); it never changes a code.
+- Signal Lost market-state pricing and purchase limits (per market and category, never a blanket multiplier) are in `F18C-Signal-Lost-Market-Procedure.md` (Proposed); codes and access here are unchanged by it.
+- See `World/Equipment-and-Commerce/CATALOGUE-AUTHORITY-INDEX.md` and `Rules/World-Systems/F17-Equipment-and-Inventory.md`; economic effects of scarcity are in `Rules/World-Systems/F18-Economics-and-Trade.md`.
+
+## Availability codes
+C Common, R Restricted (needs a licence, credential, contact or seller), Ra Rare, U Unavailable. Order is Blackbox Protocol era / Signal Lost / Dead Zone. Defaults are per category; overrides are per item. All provisional until playtested.
+
+### Restricted-equipment access across all three eras — marketplace rules (2026-11-25)
+
+**Status: integrated catalogue access policy, editorially completed for Core/Signal Lost/Dead Zone; specific numeric acquisition difficulties and legal codes remain setting/jurisdiction-dependent.** This section implements F17 ownership/accessibility/availability and F18 local market/trade principles without introducing a new universal scarcity multiplier, automatic credential or criminality mechanic. Access applies to firearms, linked support weapons, magazines, specialty ammunition, protective gear, communications and other controlled equipment—not merely weapons. **Availability is not ownership and ownership is not permission or usability.**
+
+**Access classes and storefront behavior:**
+
+| Code | Meaning | Storefront display and transaction |
+|---|---|---|
+| C | Common | Display in ordinary inventory when local stock exists; purchase follows current local economy |
+| R | Restricted | Show product and prerequisites; sale is conditional on campaign-appropriate authorization, institutional allocation, or approved contact; no automatic purchase |
+| Ra | Rare | Show as scarce/special-order/known-source only; availability requires a specific seller, faction, salvage source or event; rare does **not** mean illegal |
+| U | Unavailable | No ordinary marketplace purchase; keep the item visible for catalogue/reference and existing-owned inventories; GM may introduce through scenario provenance |
+
+**Three-era interpretation:**
+
+| Era | Market authority and supply | Restricted stock | Currency and acquisition |
+|---|---|---|---|
+| **Blackbox Protocol (2026)** | Functioning commercial stores, institutional suppliers and location-specific legal controls | R requires a relevant in-world credential, approval, institutional issue or other lawful route as established by campaign location; Ra is special-order or exceptional | Use listed 2026 USD game price ranges, local stock and ordinary payment; no automatic bypass from having funds |
+| **Signal Lost** | Uneven commerce, disrupted transport, surviving authorities and faction-controlled distribution | Existing authorizations may remain meaningful where institutions function; elsewhere access follows actual controlling organization and stock | Currency may still circulate; shortages, barter and allocation vary by location, with no blanket scarcity multiplier |
+| **Dead Zone** | Settlement/faction stores, salvage, trade networks and limited production | No universal 2026 credential requirement; permission is controlled by settlement rules, faction relationships and custody; R and Ra remain meaningful as controlled/rare supply | Barter, obligations, local scrip or currency according to settlement; listed USD is reference value, **not** an automatic barter exchange rate |
+
+**Tabletop restricted goods:** Apply the item's fictional access code, the GM's campaign authorization, and actual local stock. Ownership, access, and availability are distinct; a refused transaction does not transfer funds or goods. Item-specific restricted-equipment transaction examples remain in the pinned source, not in this general tabletop reference.
+
+**Era-transition continuity:** At BP→SL→DZ transitions preserve the character's **owned** equipment, ammunition counts, physical condition, location, and acquisition history. Recompute only current **local access, available sellers, repairability and supply** under the new era and location. No magical confiscation, automatic restock, retroactive license, or conversion of a 2026 USD price to barter. Settlement/party shared stores retain a single authoritative stock count; withdrawals and transfers cannot duplicate inventory.
