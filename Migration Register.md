@@ -248,3 +248,20 @@ All eleven outstanding non-main sources are assigned below. This is a source-dis
 | Blackbox-GM-Command: `inventory-marketplace-integration` (#82) | Economics and Trade.md; Inventory Rules.md | Compare order, return, settlement and custody concepts with existing tabletop rules; exclude software implementation and retain unresolved decisions. |
 
 Branch accounting: 205 non-main branches screened, 194 excluded as independent tabletop sources, 11 retained and now assigned (four original divergent, four supplemental, three original open PRs). Assignment does not change exclusion counts or authorize merges. Main-branch supplemental source audit remains outstanding.
+
+## Supplemental main-branch source screening — 2026-12-10
+
+Recursive inventories: GM Command 622 files, Publisher 22, website 276, standalone Dice Tray 126; no truncation. This is targeted discovery and screening, not full file-by-file content certification. Candidate mappings below are pending unless explicitly noted.
+
+| Source group | Assigned subject | Disposition |
+|---|---|---|
+| GM Command main: approved OS decisions, Financial, Missions and Jobs, Shop and Trade | Economics and Trade; Inventory Rules; future adventure material | Compare compensation, credit, exchange and GM authority; exclude application behavior. |
+| GM Command main: Inventory Stock and Alerts | Inventory Rules; Economics and Trade | Compare dated implementation contract against later canonical restock decisions. |
+| GM Command main: Rules Coverage, Campaign Plan, Character Creator Plan, Optional Rules Plan, Evidence | Existing rules subjects; GM reference aids and character sheets | Reconcile canonical references, superseded decisions and generic disclosure; no implementation migration. |
+| GM Command main: generated reference and three catalogue/module JSON files | Competencies, Occupations, Optional Rules and era inventories as applicable | Check source revision and parity; generated records are not independent authority. |
+| Website main: world/core/global-events.md and historical-timeline.md | Core History (planned) | Different blobs from original repository; compare substantive public history; overview blob identical. |
+| Website main: corporation Markdown, supplier page, public game/book descriptions | Corporate History; Dead Zone Inventory; publication scope | Compare against original public canon, canonical supplier data and F29; no web layout migration. |
+| Publisher main: prototype manuscript fixtures | No gameplay destination | Read sample chapter and reference: explicitly synthetic layout fixtures, not approved rules; exclude these files. |
+| Standalone Dice Tray main: README and implementation | Game Foundations (reference only if needed) | README describes software and dice behavior; compare dice terminology against current canonical rules; no app migration. |
+
+Website public overview verified byte-identical by blob SHA. Global events and timeline differ from original public copies; do not infer direction of authority from length. Corporate records still need comparison. Main-branch software code and generated data have not undergone exhaustive semantic parity review. No gameplay files changed; no whole repository newly excluded.
