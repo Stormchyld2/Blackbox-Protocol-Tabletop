@@ -1,6 +1,6 @@
 # Resolution
 
-Migration status: verbatim source transcription below, pending reconciliation with the later condition-rating retirement, current attribute definitions, and other subsequent decisions. Do not treat historical pending references as new rules. No mechanical change made.
+Migration status: R01–R06 retained, subject to their existing approval and playtest status. The later N-011 ruling below controls the retired terminology.
 
 Source: [Rules/Foundation/R01-R06-CORE-RESOLUTION.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Rules/Foundation/R01-R06-CORE-RESOLUTION.md) · blob `ee75eb0fbe4e5367dedda1bc071e9f278ae171a4`.
 
@@ -50,3 +50,9 @@ Difficulty example base60 targets 90/80/70/60/50/40/30/20 across ladder; each ta
 | 90 | 50 | 72.63 | 22.12 | 0.25 | 5.00 |
 
 D20 independent outcome probabilities above; joint probability multiply, e.g. target60 success and major complication 0.60×0.15=9%. Probability enumeration is mathematical verification, not playtest. Test boundaries 1/99, overlapping modifiers, retries, helper limits, both-fail contests and project interruption.
+
+## N-011 — Condition Rating retirement (approved 2026-12-06)
+
+There is no standalone Condition Rating mechanic or character-sheet field. The existing rules own the relevant functions: [Injuries and Recovery](Injuries%20and%20Recovery.md) governs injury, deterioration, stabilization, treatment, recovery and incapacitation; [Psychology](Psychology.md) governs stress and resilience; [Travel and Environment](Travel%20and%20Environment.md) governs environmental exposure; [Survival](Survival.md) and [Disease](Disease.md) govern deprivation and illness. Era-specific access to care and resources follows the applicable owning rules. Do not introduce a replacement universal condition score. R05 removes the separate psychological pressure die; R04 remains an independently optional circumstance die. Other authorized dice procedures retain their own status.
+
+Source: [N-011 functional coverage decision](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Development/Audits/CONDITION-FUNCTIONAL-COVERAGE-2026-12-06.md).
