@@ -5024,3 +5024,300 @@ Vitalis remains an established participant in the American healthcare supply eco
 - **2020–2022:** Supplier diversification, reserve inventory expansion and strengthened emergency distribution capabilities.
 - **2023–2025:** Continued development of distribution resilience and institutional purchasing services.
 - **2026:** Established national medical equipment and healthcare supply distributor.
+
+
+---
+
+Source: [History/Website/Core/Corporations/BLACKGATE-ARMORY.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Website/Core/Corporations/BLACKGATE-ARMORY.md) · blob `2dcd5c42119f6a9988f5a77fd57661fbb2d1a6e8`.
+
+# Blackgate Armory
+
+*Tradition. Precision. Responsibility.*
+
+**Founded:** 1987
+**Founders:** Raymond Keller and Douglas Bennett
+**Headquarters:** Fort Worth, Texas, United States
+**Chief Executive Officer:** Nathan Keller
+**Ownership:** Privately held, family-controlled
+**Industry:** Firearms, sporting equipment and accessories
+**Primary Market:** United States
+
+## Corporate Overview
+
+Blackgate Armory is an established American specialist retailer serving the civilian firearms, hunting and recreational shooting markets.
+
+Since its establishment in 1987, the company has developed from a regional sporting equipment business into a multiregional retailer with established distribution capabilities and a reputation for specialist knowledge.
+
+Unlike general merchandise retailers that maintain sporting goods departments within a broader commercial catalogue, Blackgate concentrates on the requirements of hunters, recreational shooters, sporting organizations and customers seeking knowledgeable assistance.
+
+Its commercial identity emphasizes lawful commerce, responsible ownership, product knowledge and traditional customer service.
+
+The company's founding philosophy is reflected in its slogan, *Tradition. Precision. Responsibility.*
+
+## Founding and Early Development (1987–1991)
+
+Blackgate Armory was founded in Fort Worth, Texas, in 1987 by Raymond Keller, an experienced sporting goods retailer, and Douglas Bennett, a firearms maintenance specialist.
+
+The founders recognized an opportunity to establish a specialist business capable of providing more comprehensive customer assistance than conventional sporting goods departments.
+
+Keller brought experience in retail management, commercial purchasing and customer relationships, while Bennett contributed technical knowledge and familiarity with equipment maintenance.
+
+Their original location combined retail sales with maintenance services and product education.
+
+The company initially concentrated on serving local hunters, recreational shooters and sporting customers throughout the surrounding region.
+
+Its emphasis on knowledgeable assistance, responsible ownership and dependable customer service helped establish a loyal customer base.
+
+## Regional Expansion (1992–1999)
+
+By the early 1990s, Blackgate had established purchasing relationships with domestic manufacturers and independent distributors.
+
+Regional retail expansion began in 1992, with additional locations opening throughout Texas before the company expanded into neighboring states.
+
+Blackgate pursued measured commercial growth, concentrating on communities with established hunting, recreational shooting and outdoor sporting markets.
+
+As the retail network expanded, the company introduced standardized employee training and inventory management procedures to maintain consistent customer service.
+
+In 1997, Blackgate established centralized distribution capabilities, improving coordination between its retail locations and commercial suppliers.
+
+Differences in state firearms regulations and changing federal requirements also increased the importance of regulatory compliance.
+
+The company established a dedicated compliance department responsible for supporting lawful commercial operations across its expanding retail network.
+
+## Digital Commerce and Modernization (2000–2009)
+
+The beginning of the twenty-first century brought significant changes to the American retail industry as internet-based commerce became increasingly widespread.
+
+Blackgate introduced its first online product catalogue in 2002.
+
+Rather than replacing its physical retail locations, the digital platform provided customers with access to product information and supported coordination with the company's established retail and distribution network.
+
+Blackgate retained its emphasis on specialist assistance and compliance with applicable regulations.
+
+In 2005, Nathan Keller, the son of co-founder Raymond Keller, joined the company after studying business administration and gaining professional experience in commercial distribution.
+
+He subsequently held several operational positions, developing familiarity with the company's retail network, purchasing arrangements and distribution requirements.
+
+The economic difficulties surrounding the 2007–2009 financial crisis placed pressure on discretionary consumer spending throughout the sporting goods industry. For specialist retailers, maintaining established customer relationships and effective inventory management remained important commercial priorities.
+
+## Commercial Development and Leadership Transition (2010–2019)
+
+Throughout the 2010s, changing consumer preferences, technological developments and continued public debate surrounding firearms regulation influenced the American sporting equipment industry.
+
+Blackgate continued developing its commercial operations while maintaining its traditional focus on civilian sporting customers.
+
+Its expanding catalogue encompassed sporting equipment, accessories, maintenance products, storage equipment and protective supplies.
+
+Regulatory compliance remained an important component of corporate operations, particularly as the company served customers across multiple jurisdictions.
+
+In 2018, Nathan Keller became chief executive officer.
+
+Under his leadership, Blackgate modernized its inventory management systems, expanded its distribution capabilities and introduced more consistent customer service policies across its retail network.
+
+The leadership transition preserved the company's family-controlled ownership structure and established commercial identity.
+
+## Modern Commercial Operations (2020–2026)
+
+The global pandemic and subsequent supply-chain disruptions created significant challenges throughout the American retail industry.
+
+Sporting equipment retailers faced changing consumer demand, transportation difficulties and fluctuations in product availability.
+
+For Blackgate, these broader industry conditions emphasized the importance of dependable supplier relationships, inventory coordination and regulatory compliance.
+
+By January 2026, the company's principal commercial areas include:
+
+- Civilian firearms and sporting equipment.
+- Hunting and recreational shooting accessories.
+- Equipment maintenance products.
+- Secure storage products.
+- Protective and outdoor sporting equipment.
+- Customer education and product support.
+- Sporting organization accounts.
+
+Blackgate maintains a multiregional physical retail presence alongside nationwide distribution where legally permitted.
+
+Its business remains centered on specialist retail rather than manufacturing or defence contracting.
+
+## Commercial Relationships and Market Position
+
+Blackgate maintains commercial relationships with domestic manufacturers, independent distributors and suppliers operating within the American sporting goods industry.
+
+Its principal competitors include independent sporting goods stores, specialist firearms retailers and larger retailers carrying comparable product categories.
+
+Some areas of its catalogue overlap with Sentinel Supply Co., particularly protective equipment and field accessories.
+
+However, the two companies maintain distinct commercial identities.
+
+Sentinel primarily emphasizes professional equipment, emergency-services procurement and institutional customers, while Blackgate concentrates on civilian sporting and recreational markets.
+
+Blackgate remains an independent commercial organization rather than a subsidiary of a larger corporate group.
+
+## Corporate Leadership and Governance
+
+As of January 2026, Blackgate Armory remains a privately held, family-controlled company headquartered in Fort Worth, Texas.
+
+Nathan Keller serves as chief executive officer, overseeing corporate strategy, commercial development and the company's retail and distribution operations.
+
+His professional background in commercial distribution and operational management informs the company's continued modernization.
+
+Blackgate's corporate administration includes oversight of purchasing, inventory management, customer service and regulatory compliance.
+
+The company retains its founding emphasis on specialist knowledge, lawful commerce and responsible ownership.
+
+## Public Reputation in 2026
+
+Blackgate Armory enjoys an established reputation among civilian sporting customers for product knowledge, specialist assistance and traditional customer service.
+
+Its commercial identity is closely associated with hunting, recreational shooting and the lawful sporting equipment market.
+
+Like other companies operating within this industry, Blackgate occasionally faces public criticism associated with broader debates surrounding firearms ownership, regulation and public safety.
+
+The company's public position emphasizes responsible ownership, regulatory compliance and lawful commercial activity.
+
+Its specialist market position provides a recognizable identity but also exposes the company to changing regulations, fluctuations in consumer demand and competition from larger retailers.
+
+Blackgate remains an established secondary retailer within the American sporting goods economy. It is neither a major defence contractor nor a weapons manufacturer.
+
+## Historical Milestones
+
+- **1987:** Raymond Keller and Douglas Bennett establish Blackgate Armory in Fort Worth, Texas.
+- **1992:** Regional retail expansion begins.
+- **1997:** Centralized distribution capabilities are established.
+- **2002:** Blackgate introduces its first online product catalogue.
+- **2005:** Nathan Keller joins the company.
+- **2010s:** Continued development of specialist retail operations and regulatory compliance.
+- **2018:** Nathan Keller becomes chief executive officer.
+- **2020–2022:** Industry-wide supply-chain disruptions affect sporting equipment retail.
+- **2026:** Established independent, family-controlled specialist retailer serving civilian sporting markets.
+
+
+---
+
+Source: [History/Website/Core/Corporations/AEGIS-ZERO.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Website/Core/Corporations/AEGIS-ZERO.md) · blob `7312cc21b8d60bd46de0653b5e09165c5acd48a0`.
+
+# Aegis-Zero Cybersecurity Solutions OÜ
+
+*Security Without Compromise*
+
+## Corporate profile
+
+Founded in Tallinn, Estonia, in 2010 by Erik Vaher, Tomasz Radecki and Luc Moreau. Independent, privately held, headquartered in Tallinn, with international operations. CEO Tomasz Radecki; CTO Anika Weber. Active January 2026. No parent corporation or stock exchange listing.
+
+## Corporate overview
+
+Aegis-Zero specializes in protection, assessment, recovery and preservation of digital information and electronic infrastructure. From a small association of software engineers, telecommunications specialists and security researchers, it grew into an international provider serving commercial, financial, industrial and government clients. Its expertise includes conventional networks, financial platforms, industrial control systems, telecommunications, embedded electronics and aging institutional systems. It accepts demanding assignments involving obsolete technology and maintains proprietary security research. Its concentration of sensitive information has prompted questions about transparency and research ownership.
+
+## Founding partners
+
+### Erik Vaher
+
+Born 1982 in Tallinn, Estonian SSR, Soviet Union, to a telecommunications maintenance worker and secondary educator. Estonia's restored independence shaped his childhood. He developed an interest in computing in the 1990s, studied computer science in Tallinn and entered commercial software in the early 2000s. His interests shifted toward security, privacy and institutional information protection. Through international technical communities he met his future partners. His online alias Aegis-Zero became the corporate name in 2010. First CEO until 2017, he resigned following disagreements over commercial direction and retains a minority interest without executive office in January 2026.
+
+### Tomasz Radecki
+
+Born 1980 in Gdańsk, Poland, in a family associated with industrial engineering and technical education. Studied applied mathematics and computer science, then worked in commercial software and financial information systems. Met Vaher through international research communities in the early 2000s. Advocated financing independent research through commercial contracts. Founding COO responsible for finances, development and expansion; succeeded Vaher as CEO in 2017 and expanded international operations.
+
+### Luc Moreau
+
+Born 1984 in Lyon, France. Studied electronics and telecommunications and worked maintaining electronic systems and commercial communications infrastructure. Met Vaher and Radecki in the early 2000s. Established the company's hardware and telecommunications research capabilities as founding CTO. Resigned in 2013 over research priorities and commercial expansion, returned to independent consulting and relinquished ownership in 2015. No formal affiliation in January 2026.
+
+## Origins — 2002–2009
+
+The founders developed complementary expertise through international technical research communities: Vaher in software and information protection, Radecki in commercial and financial systems, Moreau in hardware and communications. They believed institutions were adopting digital systems faster than they could secure them. The real 2007 Estonian cyberattacks highlighted digital resilience; neither the founders nor the later corporation are established participants. By 2009 the partners agreed to establish a commercial cybersecurity enterprise.
+
+## Establishment — 2010–2012
+
+Founded in a leased Tallinn office with administrative facilities, software workstations and a small electronics laboratory. Early clients included regional businesses, telecommunications providers and independent technology companies. Three initial divisions were Information Security, Commercial Security and Hardware Research. Assignments involving aging equipment and incompatible software built its reputation. European contracts expanded by 2012.
+
+## European expansion — 2013–2015
+
+Moreau resigned in 2013 after disagreements over research priorities and commercial expansion; Vaher initially mediated between him and Radecki. Moreau relinquished his minority interest in 2015. Warsaw became the first permanent foreign office in 2014, focusing on financial systems, commercial risk and European development. Industrial security research expanded in 2015 to manufacturing, utilities, transportation and institutional equipment.
+
+## Corporate restructuring — 2016–2019
+
+Specialized departments emerged in forensics, vulnerability research, industrial security and financial systems. Hamburg's hardware and embedded systems research facility opened in 2016, supporting contemporary and obsolete electronics. Vaher resigned as CEO in 2017 over commercial commitments, proprietary research and independence; Radecki succeeded him. Toronto opened in 2018 for North American consulting and financial security. The Legacy Systems and Data Recovery Division was established in 2019 to preserve archives, assess obsolete equipment and modernize aging systems.
+
+## Global development — 2020–2022
+
+The COVID-19 pandemic increased demand for security assessments, forensics and infrastructure protection; the company expanded its workforce and flexible international staffing. Singapore opened in 2021 for Asia-Pacific financial, technology and telecommunications clients. Dedicated critical infrastructure security expanded in 2022 across energy, transportation, water and communications, emphasizing operational resilience and prompting discussion of private providers' institutional role.
+
+## Contemporary development — 2023–January 2026
+
+The company expanded proprietary research and institutional services as an independent alternative to diversified technology corporations. The fictional 2023 European Security Research Dispute concerned ownership of research from an institutional assessment. Aegis-Zero maintained contractual compliance; confidential proceedings resolved the matter in 2024 without a public finding of corporate criminal liability. The fictional 2025 Institutional Data Protection Review examined retention, confidentiality and access policies among private providers. Aegis-Zero announced compliance and information governance revisions. No public criminal judgment establishes it as a criminal enterprise as of January 2026.
+
+## Executive leadership
+
+### Anika Weber — Chief Technology Officer
+
+Born 1991 in Hamburg. Studied computer engineering and worked in German industrial technology. Joined in 2016 at Hamburg; became CTO in 2021. Advocates independent research and reduced dependence on proprietary technology that operators cannot maintain.
+
+### Maya Deshmukh — Chief Research Officer
+
+Born 1989 in Pune, India. Studied computer science and entered commercial software. Joined in 2012, contributing to vulnerability research and information security; became CRO in 2020. Oversees research standards and development and advocates accountability for sensitive information.
+
+### Gabriel Serrano — Chief Financial Officer
+
+Born 1987 in Valencia, Spain. Studied economics and information systems and worked in financial technology. Joined in 2015 and became CFO in 2019. Oversees finances, investment, commercial risk and planning.
+
+### Katrin Saar — Chief Operating Officer
+
+Born 1978 in Tartu, Estonia. Background in business administration, telecommunications management and international operations. Joined in 2014 and became COO in 2017. Oversees personnel, regional offices and service delivery.
+
+### Daniel Fournier — Chief Legal and Compliance Officer
+
+Born 1976 in Bordeaux, France. Career in commercial law, intellectual property and international technology regulation. Joined in 2018; oversees contractual compliance, regulation, governance and legal risk.
+
+## Operational divisions
+
+- Cybersecurity Consulting — assessments, risk analysis, policy and consulting.
+- Vulnerability Research — authorized research, remediation assessment and proprietary security development.
+- Digital Forensics — evidence preservation, incident investigation and recovery.
+- Financial Systems Security — financial platforms, transaction integrity and fraud assessment.
+- Hardware Security — embedded electronics, equipment integrity and industrial electronics.
+- Telecommunications Security — communications infrastructure and equipment evaluation.
+- Critical Infrastructure Security — resilience and protection of essential industrial and public-service systems.
+- Legacy Systems and Data Recovery — archival recovery, obsolete equipment and modernization.
+
+These are internal divisions, not independent subsidiaries.
+
+## International facilities
+
+- Tallinn, Estonia (2010): headquarters, governance, principal research and information security.
+- Warsaw, Poland (2014): financial systems, European commercial operations and consulting.
+- Hamburg, Germany (2016): hardware, embedded electronics and industrial research laboratories.
+- Toronto, Canada (2018): North American contracts, forensics and assessments.
+- Singapore (2021): Asia-Pacific financial, telecommunications and technology clients.
+
+All facilities are fictional; exact street addresses are unassigned.
+
+## Governance and ownership
+
+A seven-member board oversees strategy, finance, executive appointments and risk, with audit, research governance, corporate risk and compensation committees. Radecki holds the largest individual ownership interest; Vaher retains a minority interest. Remaining ownership is distributed among private investors and selected senior personnel. Exact percentages and remaining directors are unassigned.
+
+## Corporate relationships
+
+Independent of existing major corporations. Potential, not established, commercial relationships include complementary or competing security services with Cindrix, research protection for Veydran, financial security for Vantrell, consulting and forensics for Northreach, and equipment procurement from CircuitPoint. No ownership, permanent alliance or specific contract is established. Government services confer no governmental or intelligence authority.
+
+## Corporate philosophy and reputation
+
+Public principles emphasize confidentiality, independent assessment, accountability, resilience, preservation, responsible research and professional independence. The company is respected for complex systems assessment, archival recovery and obsolete technology expertise, but critics question concentrated access to sensitive information and former employees have raised concerns about commercial priorities and research disclosure. It remains a respected international provider in January 2026.
+
+## Historical milestones
+
+- 2002–2006: Founders establish professional relationships.
+- 2007: Estonian cyberattacks highlight digital resilience.
+- 2009: Founders agree to establish company.
+- 2010: Founded in Tallinn.
+- 2013: Moreau resigns.
+- 2014: Warsaw office opens.
+- 2015: Industrial research expands; Moreau relinquishes ownership.
+- 2016: Hamburg facility opens.
+- 2017: Radecki succeeds Vaher.
+- 2018: Toronto office opens.
+- 2019: Legacy Systems and Data Recovery established.
+- 2020: Pandemic demand accelerates expansion.
+- 2021: Singapore office opens.
+- 2022: Critical infrastructure services expand.
+- 2023–2024: European Security Research Dispute and resolution.
+- 2025: Institutional Data Protection Review.
+- January 2026: Active independent international cybersecurity corporation.
