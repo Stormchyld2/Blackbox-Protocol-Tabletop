@@ -96,10 +96,10 @@ Initial source discovery from `tests/fixtures/canonical-manifest.json` (blob `5f
 | `Rules/Foundation/FOUNDATION-SUMMARY.md` | Rules and Mechanics/Game Foundations.md | Source text verified — final reconciliation pending |
 | `Rules/Foundation/R01-R06-CORE-RESOLUTION.md` | Rules and Mechanics/Resolution.md | Source text verified — final reconciliation pending |
 | `Rules/GLOSSARY-AND-RULES-INDEX.md` | Rules and Mechanics (subject review pending) | Pending |
-| `Rules/Optional-and-Configuration/F27-Homebrew-and-Extensibility.md` | Rules and Mechanics/Optional Rules.md | Pending |
-| `Rules/Optional-and-Configuration/F28-Complexity-and-Optional-Rules.md` | Rules and Mechanics/Optional Rules.md | Pending |
-| `Rules/Optional-and-Configuration/F28A-Hero-Resource-and-Shared-Resolve.md` | Rules and Mechanics/Optional Rules.md | Pending |
-| `Rules/Optional-and-Configuration/F28B-Tone-and-Lethality-Dials.md` | Rules and Mechanics/Optional Rules.md | Pending |
+| `Rules/Optional-and-Configuration/F27-Homebrew-and-Extensibility.md` | Rules and Mechanics/Optional Rules.md | Partial — tabletop extract committed and readback verified; mixed-source reconciliation and software cleanup pending |
+| `Rules/Optional-and-Configuration/F28-Complexity-and-Optional-Rules.md` | Rules and Mechanics/Optional Rules.md | Partial — tabletop extract committed and readback verified; mixed-source reconciliation and software cleanup pending |
+| `Rules/Optional-and-Configuration/F28A-Hero-Resource-and-Shared-Resolve.md` | Rules and Mechanics/Optional Rules.md | Source text verified — final reconciliation pending |
+| `Rules/Optional-and-Configuration/F28B-Tone-and-Lethality-Dials.md` | Rules and Mechanics/Optional Rules.md | Source text verified — final reconciliation pending |
 | `Rules/README.md` | Rules and Mechanics (subject review pending) | Pending |
 | `Rules/World-Systems/F15-Investigation-and-Evidence.md` | Rules and Mechanics/Investigation.md | Pending |
 | `Rules/World-Systems/F15A-Physical-Security-and-Entry.md` | Rules and Mechanics/Investigation.md | Pending |
@@ -128,10 +128,10 @@ Initial source discovery from `tests/fixtures/canonical-manifest.json` (blob `5f
 | `Rules/World-Systems/F22E-Ownership-and-Claims.md` | Rules and Mechanics/Property and Facilities.md | Source text verified — final reconciliation pending |
 | `Rules/World-Systems/F22F-Facility-Service-Capacity.md` | Rules and Mechanics/Property and Facilities.md | Source text verified — final reconciliation pending |
 | `Rules/World-Systems/F22G-Property-Valuation-and-Rental-Reference.md` | Rules and Mechanics/Property and Facilities.md | Source text verified — final reconciliation pending |
-| `Rules/World-Systems/F23-Factions-and-Organizations.md` | Rules and Mechanics/Factions and Followers.md | Pending |
-| `Rules/World-Systems/F23A-Followers-Allies-and-Hirelings.md` | Rules and Mechanics/Factions and Followers.md | Pending |
-| `Rules/World-Systems/F24-Persistent-World-Simulation.md` | Rules and Mechanics/World Simulation.md | Pending |
-| `Rules/World-Systems/F25-Anomalies-and-Optional-Horror.md` | Rules and Mechanics/Optional Rules.md | Pending |
+| `Rules/World-Systems/F23-Factions-and-Organizations.md` | Rules and Mechanics/Factions and Followers.md | Source text verified — final reconciliation pending |
+| `Rules/World-Systems/F23A-Followers-Allies-and-Hirelings.md` | Rules and Mechanics/Factions and Followers.md | Source text verified — final reconciliation pending |
+| `Rules/World-Systems/F24-Persistent-World-Simulation.md` | Rules and Mechanics/World Simulation.md | Source text verified — final reconciliation pending |
+| `Rules/World-Systems/F25-Anomalies-and-Optional-Horror.md` | Rules and Mechanics/Optional Rules.md | Source text verified — final reconciliation pending |
 | `Rules/World-Systems/F26-Adventures-and-Campaign-Design.md` | Game Master/Campaign Management.md | Pending |
 | `World/Characters/CHARACTER-COMPANION.md` | Characters or Game Master (subject review pending) | Pending |
 | `World/Characters/NPC-ARCHETYPES.md` | Characters or Game Master (subject review pending) | Pending |
@@ -209,3 +209,7 @@ Six pinned source documents consolidated into three subject files. Each committe
 ## Crafting, construction and property verification
 
 Eleven Markdown source documents consolidated into three subjects, readback verified. Ten sources reproduced verbatim; the progressive crafting plan excludes a software supplier-portal phrase. The structured crafting recipe, material, discipline, crosswalk and purchase records and construction material/equipment data remain pending reconciliation. No new mechanics, values or approval changes. These subjects are not certified complete; cross-subject links and source authority checks remain open.
+
+## Factions, world simulation and optional rules verification
+
+Eight pinned Markdown sources consolidated into three subject files. Six reproduced verbatim; F27 and F28 are tabletop extracts with software sections removed or restated. All destination writes were verified; F27/F28 remain partial until every omitted or modified passage is checked for unique gameplay requirements and remaining mixed software/audit prose is removed. No new mechanics or approval changes intended. Generic GM-only visibility rules are included, not actual confidential setting dossiers. Final mechanical reconciliation and supporting structured configuration coverage remain open.
