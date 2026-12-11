@@ -34,7 +34,7 @@ Initial source discovery from `tests/fixtures/canonical-manifest.json` (blob `5f
 | `Mechanics/Equipment-and-Economy/F17A-Carry-Capacity-and-Encumbrance.md` | Rules and Mechanics/Inventory Rules.md | Source text verified — final reconciliation pending |
 | `Mechanics/Equipment-and-Economy/F18A-Lifestyle-and-Income-Calibration.md` | Rules and Mechanics/Economics and Trade.md | Source text verified — final reconciliation pending |
 | `Mechanics/Equipment-and-Economy/F18B-Cindrix-Financial-and-Purchase-Financing.md` | Rules and Mechanics/Economics and Trade.md | Tabletop sections verified; dashboard detail retained in original; final reconciliation pending |
-| `Mechanics/Travel-and-Survival/F19B-Travel-Speed-and-Exertion-Calibration.md` | Rules and Mechanics/Travel and Environment.md | Pending |
+| `Mechanics/Travel-and-Survival/F19B-Travel-Speed-and-Exertion-Calibration.md` | Rules and Mechanics/Travel and Environment.md | Source text verified — final reconciliation pending |
 | `Mechanics/Travel-and-Survival/F20A-Disease-Catalogue.md` | Rules and Mechanics/Disease.md | Pending |
 | `Publications/Anomaly-Compendium/ANOMALY-COMPENDIUM.md` | Publications or Adventures (review; derivative only) | Pending |
 | `Publications/Dead-Zone/DEAD-ZONE.md` | Publications or Adventures (review; derivative only) | Pending |
@@ -113,10 +113,10 @@ Initial source discovery from `tests/fixtures/canonical-manifest.json` (blob `5f
 | `Rules/World-Systems/F17D-Availability-Codes-and-Era-Access.md` | Rules and Mechanics/Inventory Rules.md | General tabletop access rules migrated; item-specific examples retained in source; final reconciliation pending |
 | `Rules/World-Systems/F18-Economics-and-Trade.md` | Rules and Mechanics/Economics and Trade.md | Tabletop sections verified; software-specific passages retained in original; final reconciliation pending |
 | `Rules/World-Systems/F18C-Signal-Lost-Market-Procedure.md` | Rules and Mechanics/Economics and Trade.md | Source text verified — final reconciliation pending |
-| `Rules/World-Systems/F19-Travel-and-Environment.md` | Rules and Mechanics/Travel and Environment.md | Pending |
-| `Rules/World-Systems/F19A-Mounts-and-Animal-Travel.md` | Rules and Mechanics/Travel and Environment.md | Pending |
-| `Rules/World-Systems/F19C-Core-Environmental-Hazards.md` | Rules and Mechanics/Travel and Environment.md | Pending |
-| `Rules/World-Systems/F19D-Exploration-and-Extended-Activities.md` | Rules and Mechanics/Travel and Environment.md | Pending |
+| `Rules/World-Systems/F19-Travel-and-Environment.md` | Rules and Mechanics/Travel and Environment.md | Source text verified — final reconciliation pending |
+| `Rules/World-Systems/F19A-Mounts-and-Animal-Travel.md` | Rules and Mechanics/Travel and Environment.md | Source text verified — final reconciliation pending |
+| `Rules/World-Systems/F19C-Core-Environmental-Hazards.md` | Rules and Mechanics/Travel and Environment.md | Source text verified — final reconciliation pending |
+| `Rules/World-Systems/F19D-Exploration-and-Extended-Activities.md` | Rules and Mechanics/Travel and Environment.md | Source text verified — final reconciliation pending |
 | `Rules/World-Systems/F20-Survival-and-Resources.md` | Rules and Mechanics/Survival.md | Pending |
 | `Rules/World-Systems/F20A-Agricultural-Production-Procedure.md` | Rules and Mechanics/Agriculture.md | Pending |
 | `Rules/World-Systems/F20B-Dead-Zone-Subsistence-Economy-Intent.md` | Rules and Mechanics/Survival.md | Pending |
@@ -197,3 +197,7 @@ F17–F17D consolidated in Rules and Mechanics/Inventory Rules.md. Committed fil
 ## Economics and trade verification
 
 F18–F18C consolidated into Rules and Mechanics/Economics and Trade.md. Committed content verified by readback; F18A and F18C preserved verbatim. Three application-specific paragraphs in F18/F18B were replaced with tabletop wording or source pointers. Original source remains intact. No prices, terms, numerical defaults or approval statuses changed intentionally. Final review must confirm the excluded paragraphs contain no unique gameplay requirements, reconcile historical references, and verify consistency with the three era inventories and character creation.
+
+## Tabletop-only cleanup and travel verification
+
+Reviewed all 14 existing subject files for application-specific prose. Revised Game Foundations, Character Creation, Time and Actions, Economics and Trade, and Inventory Rules; readback matched the intended edits. Previous source-text verification predates these editorial changes; final source review must ensure no unique gameplay provisions were removed. F19–F19D are consolidated in Rules and Mechanics/Travel and Environment.md; all five original source texts were verified verbatim by readback. No new mechanics or numbers introduced. Cross-subject dependencies and playtest status remain open.
