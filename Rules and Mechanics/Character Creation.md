@@ -441,7 +441,7 @@ The trade is the same size in both directions, so no band is worth more. Moving 
 
 **What it does not do.** No age penalty to any roll, no maximum age, no attribute loss, no change to the 350 total or to the creation ceiling, and no effect on advancement, recovery, stress or Resolve numbers.
 
-**Status.** Jason chose to make this standard rather than a Session Zero option. The numbers (5 points, the band edges, the 25 cap) are still subject to playtest (F36). The character creator and printed sheet must implement the age trade and record starting age and the trade taken (GM Command creator work, not yet built).
+**Status.** Jason chose to make this standard rather than a Session Zero option. The numbers (5 points, the band edges, the 25 cap) are still subject to playtest (F36). Record starting age and the trade taken on the character sheet.
 
 ## 3. Death, retirement and the successor
 
