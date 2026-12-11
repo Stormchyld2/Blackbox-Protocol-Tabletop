@@ -21,7 +21,7 @@ User-approved numbers for this foundation are recorded in Development/DESIGN-NOT
 
 ## Reference verification (2026-11-26)
 
-`tests/f22-settlement-reference.test.mjs` adds ten passing reference fixtures for installed/staffing/input capacity limits, unavailable dependencies, demand shortfall, construction handover without instant operations, unique facility and population events, nonnegative population and exclusive worker time windows. All ten fixture functions passed equivalent JavaScript execution; full repository Node CI, durable shared-ledger integration and human tabletop playtests remain open. This is a simplified reference model, not a production settlement engine.
+Verify installed, staffing-supported and input-supported capacity, unavailable dependencies, demand shortfall, handover without instant operations, distinct facility and population events, nonnegative population and exclusive worker time. Human tabletop playtesting remains open.
 
 **Authority boundaries:** F21 governs project requirements, labor and construction completion; F22 records the resulting facility and independently assesses operational service. F17/F20 remain authoritative for physical materials and supplies; staffing must not be double-booked against F21 work. F11 controls time, F16 governance, F18 market exchange, F23 factions, F24 events and F13 harm. A service shortfall is recorded, not converted automatically into HP damage, population loss or a faction consequence.
 
@@ -29,11 +29,11 @@ User-approved numbers for this foundation are recorded in Development/DESIGN-NOT
 
 ## Advanced reference acceptance and F23 handoff (2026-11-26)
 
-`tests/f22-settlement-advanced-reference.test.mjs` adds ten passing equivalent-JavaScript reference fixtures (20 F22 fixtures total) covering project completion, inspection and access gates, failed-event retry, activation after handover, supply consumption, upkeep debits, cross-project worker exclusivity, disruption-driven reduced capacity, unavailable dependencies and duplicate-upkeep prevention. These fixtures use a simplified local supply object; **they do not certify integration with F17's production ledger or simultaneous writers**.
+Review completion, inspection, access, retry, activation after handover, supply consumption, upkeep, exclusive worker time, disruption and unavailable dependencies. Avoid duplicate upkeep and reconcile shared stock with F17.
 
 **F22 reference disposition:** conditionally passed for the modeled foundation invariants; not production- or tabletop-playtest-complete. F21 owns project completion and repair, F17/F20 own stock, F11 owns calendar intervals, F13 owns harm, F16 owns authority, F18 owns trade and F23 owns faction consequences. No service deficit automatically generates casualties, morale penalties, population change or political control. A completed facility retains identity during disruption and must be separately configured for operation. F23 may consume explicitly recorded facility-service facts without independently debiting F22 resources.
 
-**Open integration gates:** authoritative lot transactions and reservation release, multi-facility shared-stock competition and actual concurrency, staff assignment across F21/F22, facility-specific service-unit conversion, ongoing upkeep and recovery timelines, settlement-specific construction data, F36 balance calibration, full Node CI and human playtesting.
+**Open review gates:** stock transfers and reservation release, competing demands on shared stock, staff assignment across F21/F22, facility service-unit conversions, upkeep and recovery timelines, settlement-specific data, F36 balance and human playtesting.
 
 **Property application:** F22A applies F22 capacity and F21 project records to individual and shared premises, without a second facility or economy system.
 
