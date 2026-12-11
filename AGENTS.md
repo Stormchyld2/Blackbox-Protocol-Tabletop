@@ -325,3 +325,36 @@ The following 21 branches remain unexcluded pending merged-PR tip verification o
 | blackboxprotocol-ttrpg | `photography/run-46998890055-1` | 1 |
 
 Standalone Dice Tray has only main. No entire repository newly excluded; source content on main remains unverified. No gameplay content changed.
+
+### Supplemental branch reconciliation checkpoint — 2026-12-10
+
+Supersedes earlier pending classifications for these branches. Current branch tips identical to PR heads merged into respective main branches:
+
+| Repository | Branch | PR |
+|---|---|---:|
+| Blackbox-GM-Command | `chatgpt/campaign-versioned-persistence` | #55 |
+| Blackbox-GM-Command | `claude/creator-dashboard` | #64 |
+| Blackbox-GM-Command | `claude/creator-save-flow` | #65 |
+| Blackbox-GM-Command | `claude/creator-settings-dice` | #66 |
+| Blackbox-GM-Command | `claude/initiative-modifier` | #27 |
+| Blackbox-GM-Command | `claude/project-thread-57mkla` | #67 |
+| Blackbox-GM-Command | `claude/project-thread-b87dzf` | #73 |
+| Blackbox-GM-Command | `shared-inventory-engine` | #68 |
+| Blackbox-Publisher | `docs/publisher-foundation` | #1 |
+| Blackbox-Publisher | `prototype/vivliostyle` | #2 |
+
+Exclude `blackboxprotocol-ttrpg` branch `photography/run-46998890055-1` from tabletop source audit: complete changed-file listing contains only product image assets and image manifest; reopen if branch changes. No asset deletion.
+
+Remaining supplemental branches: nine GM Command branches below and Publisher `feature/publisher-workspace`. Changed-file lists screened, but implementation-only classification and substantive parity remain unverified. In particular GM Command `claude/project-thread-sfetx8` contains approved decisions and supplier data; Publisher workspace includes publication templates; architecture/handoff documents require scope review. Code-only changes are not automatically proof of no unique game rules.
+
+- `chatgpt/c5-source-compatibility`
+- `chatgpt/campaign-accessibility`
+- `chatgpt/campaign-recoverable-deletion`
+- `claude/project-thread-4j5hxc`
+- `claude/project-thread-lyxbhn`
+- `claude/project-thread-sfetx8`
+- `docs/inventory-marketplace-architecture`
+- `inventory-block-5-completion`
+- `inventory-marketplace-integration`
+
+Cumulative: 188 excluded of 205 non-main branches; 10 supplemental and four original divergent branches remain for content disposition, plus three original open PRs. No gameplay changes or merges.
