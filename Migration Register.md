@@ -523,3 +523,15 @@ Recovered 5 fictional organizational history dossiers into `History/Core History
 - `History/Core/Organizations/LUNG-SING-SOCIETY.md` — `6284ccadbb63266ce66c6abf73cec6d0da11d84b`
 - `History/Core/Organizations/ORLOV-CAPITAL.md` — `5b2e5a1bc77610a0e7f9387e9d172bf9d1295cde`
 - `History/Core/Organizations/VOLCHYA-BRATVA.md` — `88bceed0e12609badcc842f7a8a7e7a251e2df6f`
+
+
+### Recovery-first faction continuity batch — 2026-12-11
+
+Recovered 6 cross-era faction continuity records into `History/Signal Lost History.md`; 0 exact existing copies skipped. Destination readback matched submission at commit `9d0b89fd7c5711be30d03543fe9550a8d884a647`. Source approval, established outcomes and unresolved successor details preserved. Conservative GM-only boundaries applied pending era placement and publication classification; separate Core restricted dossiers and organization branch history remain pending. No source or rules changes. Sources:
+
+- `History/Signal-Lost/AEGIS-ZERO-CONTINUITY.md` — `16d97aa4028033e2613f3fb971e99418631f93c0`
+- `History/Signal-Lost/BLACK-WIRE-UNION-CONTINUITY.md` — `26efd0aa6910b5659f063545b8bd219bbaa87cb1`
+- `History/Signal-Lost/BRACA-VUKOVIC-CONTINUITY.md` — `298a40bdb0a62f98a494c16bd3f9cebcfd6e1de7`
+- `History/Signal-Lost/LUNG-SING-SOCIETY-CONTINUITY.md` — `0a501b3dd47ff2fc06e6c9ede6169f33436e86c3`
+- `History/Signal-Lost/ORLOV-CAPITAL-CONTINUITY.md` — `8526b8e1d33865fa24fb5d29bc10ff0e56abcb6c`
+- `History/Signal-Lost/VOLCHYA-BRATVA-CONTINUITY.md` — `08d785e811be468937869edae627a3c9510b572c`
