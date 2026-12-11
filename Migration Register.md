@@ -287,3 +287,42 @@ Original main tree verified untruncated: 1,037 files at pinned baseline c7802a99
 | Development/Software, dice-tray, scripts, tests, tools, workflows and implementation files | Excluded as migration targets | No further software audits. Existing authority references can be consulted only to locate written tabletop sources, not to recreate application behavior. |
 
 Live website access attempted 2026-12-10 and unavailable to browser retrieval; repository public copies remain identified, live comparison deferred to history reconciliation. No source copied or deleted. Next: reconcile existing tabletop rules subjects and supporting written data, then inventories and public history; publication and character sheet correction remain deferred.
+
+## Substantive comparison — Block 1 (2026-12-10)
+
+Pinned source revision `c7802a998b21f92d883dadb69f96e56fb7d1db89`. Destination main read before source comparison. 30 source documents/records reviewed in this block: 28 ordinary Markdown documents and two catalogue records (29 Markdown and one JSON total). Comparison checks each nonblank source line for literal occurrence in assigned destination text (F07.2–F07.12 across Attributes and Character Creation); catalogue comparison checks identifiers and row representation, not semantic field parity. Line presence is not proof of correct order, approval precedence, complete dependencies or gameplay readiness. No gameplay edits.
+
+| Source (original paths in register) | Source lines / records | Unmatched lines / finding | Disposition |
+|---|---:|---|---|
+| F01 | 35 | 1 software reference | Scope exclusion review |
+| F02 | 40 | 1 mixed passage | Verify tabletop meaning preserved |
+| FOUNDATION-SUMMARY | 53 | 5 software specifications | Excluded |
+| CANON-AND-SESSION-ZERO | 41 | 1 table logistics entry | Verify tabletop meaning preserved |
+| R01-R06 | 42 | 0 | Text present |
+| F07.1 | 158 | 0 | Text present |
+| F07.2-F07.12 | 74 | 0 | Text present |
+| F07A | 82 | 1 mixed age-trade/sheet status passage | Verify printed requirement and status preserved |
+| F07B | 22 | 0 | Text present |
+| F08 | 25 | 0 | Text present |
+| CAREER-INDEX | 556 | 0 | Text present |
+| OCCUPATION-PACKAGES | 3111 | 0 | Text present |
+| F10B | 64 | 0 | Text present |
+| F10C | 26 | 24 | Review-only sheet reconciliation; defer to Character Sheets, check unique paper field requirements |
+| OPEN-LEARNING-TRAINING-RULES | 17 | 0 | Text present |
+| TRAINING-PROGRESSION-REVISION | 14 | 0 | Text present |
+| F10 | 50 | 0 | Text present |
+| F10A | 42 | 0 | Text present |
+| F09 | 20 | 15 | Partial extract; distinguish historical audit prose from authoritative tabletop decisions |
+| F09B | 65 | 65 | Proposed examples not reproduced verbatim in Skills; compare existing paraphrases and retain abstract game coverage |
+| SKILL-NOTES (blob ae0330117c089369f6b0dc60b603da24bf483277) | 550 unique IDs, 2750 level rows | All 550 IDs found; 0 literal per-level rows in destination | Partial; recover eligible tabletop progression and assessment content, not new mechanics |
+| OCCUPATION-INDEX.json (blob 2ff65404c28a5cebeb7209cca0aef6c788a572fb) | 352 profiles, 335 careers, 862 tags | All 352 profile IDs found; no career/tag IDs found in Occupations.md | Structured-field parity unverified; compare semantic mapping before deciding what is missing |
+| F11 | 36 | 3 | Verify modified passages |
+| F11A | 62 | 0 | Text present |
+| F13 | 38 | 0 | Text present |
+| F13A | 50 | 0 | Text present |
+| F14 | 17 | 0 | Text present |
+| F14A | 67 | 0 | Text present |
+| F16 | 24 | 0 | Text present |
+| F16A | 64 | 0 | Text present |
+
+The 30-source count includes 28 ordinary Markdown documents plus SKILL-NOTES Markdown and OCCUPATION-INDEX JSON. 19 ordinary Markdown sources have zero unmatched lines; 9 ordinary Markdown sources have differences. No genuine design gap established by this block. Do not rebuild existing mechanics. Preserve original source, proposal status and disclosure restrictions. Remaining substantive comparison includes other canonical source documents, current decision records and assigned retained sources. No software audits or gameplay changes authorized.
