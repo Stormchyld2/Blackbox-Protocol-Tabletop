@@ -568,3 +568,8 @@ Recovered 6 GM-exclusive institutional history manuscripts into `History/Core Hi
 - `History/GM-Classified/HW-05-POLITICAL-CORRUPTION-OVERSIGHT-GM.md` — `37bdb6694a07cb719f3b23ac41f10f301be9a37e`
 - `History/GM-Classified/HW-06-ESTABLISHMENT-OF-BLACKBOX-PROTOCOL-GM.md` — `4cfe376656f0e5e3d0aa8806dc72ed558efda038`
 - `History/GM-Classified/HW-07-INSTITUTIONAL-AUTONOMY-FRAGMENTATION-GM.md` — `50280cded75efb5c3f5881907c7685acd9f97937`
+
+
+### Recovery-first organization branch manuscript — 2026-12-11
+
+Recovered `Development/Approved-Organization-Histories.md` from `Stormchyld2/Blackbox-Protocol`, branch `organizations-factions-development`, source blob `d148552b29e1c65592b71643c3a169d286ab9c2a`, into `History/Core History.md`. All 16 historical profiles retained as the source manuscript, including original approval record and draft/proposed labels. Destination blob readback verified at commit `c2c77a87fd6d05a43dd51515f738b9d62654151d`. Cross-era material temporarily bounded GM-only; older names, canon conflicts and publication classification deferred. No original source changes, new mechanics or software migration. This manuscript is recovered; other branch content disposition is not certified by this transfer.
