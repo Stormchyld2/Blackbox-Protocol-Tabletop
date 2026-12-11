@@ -547,3 +547,12 @@ Recovered 6 GM-exclusive fictional faction and organization dossiers into `Histo
 - `History/GM-Classified/LUNG-SING-SOCIETY-GM.md` — `10bca268aa88bb9997ca6517fcb861900746c7ed`
 - `History/GM-Classified/ORLOV-CAPITAL-GM.md` — `a23300f15f9da85438ef56bbf39ede42f21affc7`
 - `History/GM-Classified/VOLCHYA-BRATVA-GM.md` — `66307a7e7ee4d1ee9ec83b2bf90f3bd7a993c1b1`
+
+
+### Recovery-first HW public history batch — 2026-12-11
+
+Recovered 3 public HW historical companions into `History/Core History.md`; 0 exact existing copies skipped. Destination exact readback matched commit `64722f1604edfb627cea3e47afd88395cebe6c94`. Working-fiction status and editorial boundaries retained; GM companions and branch inventory remain pending. Original sources and mechanics unchanged. Sources:
+
+- `History/Core/HW-05-ACCOUNTABILITY-PUBLIC-HISTORY.md` — `9b9c2a05ef0bcd98d85ca3d55bf398e5479a963d`
+- `History/Core/HW-06-MERIDIAN-ACCORDS-PUBLIC-HISTORY.md` — `6179fd11af4f9a6202de8bdd97ee1fb4e7c51a33`
+- `History/Core/HW-07-INSTITUTIONAL-DEPENDENCE-PUBLIC-HISTORY.md` — `fec1bcca88654c40a68cff4d73dbb9dab1d34b96`
