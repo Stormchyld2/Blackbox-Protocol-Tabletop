@@ -262,3 +262,15 @@ Remaining diverged branches (not excluded):
 - `qs01-publication-reconciliation`
 
 PRs #42, #185, #186 rechecked and still open/unmerged; retain separately. Branch enumeration returned 177 unique branches including main, with no additional page. Corrected count: 176 non-main branches; 167 excluded, six unresolved diverged, three open PR branches. Earlier conversational cumulative counts were inconsistent and are superseded by this name-based inventory. Other repositories remain unverified.
+
+### Divergence investigation — 2026-12-10
+
+Superseding prior unresolved classifications: `audit/dz-history` (#80) and `claude/project-thread-klos3r` (#40/#41) are verified merged into main; current tips identical to latest merged PR head. Exclude as independent sources under rule 16.
+
+Retain for content reconciliation:
+- `organizations-factions-development`: approved organization histories source file exists on branch but not at same path on main; check canonical history locations and disclosure before migration.
+- `publication/core-quickstart-foundation`: three publication foundation documents exist on branch but not at same paths on main; compare current Quick Start sources, distinguish research/editorial planning from gameplay.
+- `ge03-manuscript-development`: historical manuscript chapter exists on branch but not at same path on main; compare successor history and publication locations.
+- `qs01-publication-reconciliation`: PR #47 closed unmerged; branch tip matches that PR. Mainline successor PR #60 merged, but content parity is unverified. Preserve branch pending comparison; do not adopt old rules over newer approved sources.
+
+Updated inventory: 169 exclusions, four unresolved divergent branches, three open PR branches, main separate. No gameplay content migrated in this investigation.
