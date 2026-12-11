@@ -265,3 +265,25 @@ Recursive inventories: GM Command 622 files, Publisher 22, website 276, standalo
 | Standalone Dice Tray main: README and implementation | Game Foundations (reference only if needed) | README describes software and dice behavior; compare dice terminology against current canonical rules; no app migration. |
 
 Website public overview verified byte-identical by blob SHA. Global events and timeline differ from original public copies; do not infer direction of authority from length. Corporate records still need comparison. Main-branch software code and generated data have not undergone exhaustive semantic parity review. No gameplay files changed; no whole repository newly excluded.
+
+## Tabletop source-location closure — 2026-12-10
+
+Original main tree verified untruncated: 1,037 files at pinned baseline c7802a998b21f92d883dadb69f96e56fb7d1db89. All top-level source groups screened by path. Supplemental main inventories and 205 non-main branch dispositions are recorded above. This closes broad location discovery at folder/source-group level, not exhaustive semantic content parity. Owner directs tabletop only and defers character-sheet correction. No further software audit workstream.
+
+| Original source group | Assigned subject or disposition | Notes |
+|---|---|---|
+| Rules/ (57 files) and Mechanics/ (30 files) | 26 existing Rules and Mechanics subjects | Existing register mappings; include glossary, session zero, remaining data and source authority. |
+| World/Equipment-and-Commerce/ (26), data/dead-zone/ (9), Mechanics supporting records | Three era inventory references and owning rules subjects | Use catalogue authority index; reconcile revisions, proposals and overlap; no software or restricted operational content. |
+| World/Characters/ (3) | Character Sheets and GM Resources | Pregens, NPC archetypes, character companion; verify status and disclosure later. |
+| Resources/Character-Sheets/ (20) | Character Sheets | December 6 five-page blank PDF is working paper sheet; six pregen PDFs, December 3 three-page PDF and trackers PDF retained as sources; structure and README are authority notes. Nine PDFs total. HTML/generators excluded from migration; mechanical and visual corrections deferred. |
+| Resources/GM-Support/ (19), Resources/Reference/ (5) | GM Resources and existing owning rules subjects | GM-01 through GM-18, open-world walkthrough, charts, mission boards, random tables and supporting content; disclosure and abstraction review. |
+| History/Core (43), Signal-Lost (8), Dead-Zone (5), Shared (15), Reference (21), Website (23) | Public history by era and subject | Preserve public canon and approved/proposed distinctions; compare website copies and live https://blackboxprotocol-ttrpg.com when accessible. |
+| History/GM-Classified (21); data/visibility (6) | Original restricted sources only | Do not copy confidential content or visibility implementation into public destination; retain source pointers and review publication boundaries separately. |
+| World/Setting (8), World/Travel (1) | History, worldbuilding and owning rules subjects | Reconcile organizations, regions, settlements, anomalies, hazards and transport against existing canonical records. |
+| Adventures/ (6), Publications/ (41) | Deferred adventures and manuscripts | Preserve original drafts, design notes, handouts, outlines, publication scope and status; no new production or confidential adventure disclosure. |
+| Resources/Artwork (5), Resources/Publication-Standards (1) | Deferred publication assets | Preserve existing art and print standards; no redesign now. |
+| Development/Playtesting (26), Audits (113), Archives (20), DESIGN-NOTES, owner decision log, gap register and remaining development records | Owning subjects and deferred playtest resources | Source pointers only; screen for unique approved tabletop decisions and human playtest forms, not software/test implementation; historical reports are not approval. |
+| Development/Licensing, Marketing, Roadmaps; marketing/ | Deferred publication and project records | Retain original sources; no software or marketing workflow migration. |
+| Development/Software, dice-tray, scripts, tests, tools, workflows and implementation files | Excluded as migration targets | No further software audits. Existing authority references can be consulted only to locate written tabletop sources, not to recreate application behavior. |
+
+Live website access attempted 2026-12-10 and unavailable to browser retrieval; repository public copies remain identified, live comparison deferred to history reconciliation. No source copied or deleted. Next: reconcile existing tabletop rules subjects and supporting written data, then inventories and public history; publication and character sheet correction remain deferred.
