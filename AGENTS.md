@@ -381,3 +381,15 @@ Use traditional Dungeons & Dragons and Call of Cthulhu publication organization 
 ## Owner clarification — paper-only scope
 
 No companion-product references, digital play modes, technical implementation history or technical testing instructions in gameplay documents. Preserve fictional occupations and in-world technology as game content. Retain source provenance and migration exclusions in governance records only. Do not remove or redesign approved mechanics during editorial cleanup.
+
+## Owner directive — subject-first completeness audit (2026-12-11)
+
+The tabletop vault is the intended sole authoritative source for the complete paper TTRPG after verified migration and owner-authorized cutover. This directive refines the workflow without narrowing scope or invalidating completed work.
+
+- Audit by subject across all relevant repositories, branches, pinned baselines, later approved changes and accessible owner decisions. Preserve existing verified exclusions and reopen them under rule 16; recheck previously empty repositories before final certification.
+- Before copying, inventory source passages, tables, identifiers, dependencies and approval status; compare substantive content against the destination. Account for each unique tabletop requirement and record its source revision and disposition in the existing Migration Register. A matching filename, citation, commit or test is not content parity.
+- Consolidate into the authoritative subject location without deleting unique material. Separate lore from rules and mechanics; use cross-references instead of competing rules. Preserve provisional and conflicting decisions with explicit status and provenance; do not silently resolve ambiguity or promote proposals.
+- Classify publication audience during reconciliation at passage level. Rule 13 supersedes earlier public-repository disclosure wording for fictional GM-only lore. Review mixed or ambiguous passages before Player Handbook use; GM-only tags are not access controls. Preserve non-fictional confidentiality and other applicable safety boundaries.
+- Verify destination content against source after migration, including paper-play completeness, cross-subject references and audience boundaries. Record any omissions, exclusions or deferred items explicitly; do not certify a subject with unexplained gaps. Keep original sources unchanged.
+- Finish the open corporate reconciliation first, recording owner-approved fictional incident names, years and broad historical outcomes as GM-only canon, and explicitly account for any deferred material. Then apply the subject-first workflow to remaining subjects and revisit earlier migrations for parity and classification.
+- Before authority cutover, perform a separate completeness pass from the source inventory rather than relying on prior migration claims. Resolve or explicitly disclose every remaining gap and obtain owner authorization. No software implementation, new mechanics or scope expansion is authorized.
