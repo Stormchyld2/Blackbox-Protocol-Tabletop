@@ -32,7 +32,7 @@ F17 remains the sole physical stock authority; F20 resource records reference it
 
 `tests/f20-resource-ledger-advanced.test.mjs` adds ten more passing reference fixtures (20 F20 fixtures total) for reservation release, over-release and replay rejection, sequential competing claims, same-unit cross-lot transfers, expiry and quality eligibility, reserved-stock protection during spoilage, changing fictional party demand, and failed-event retry. These fixtures exercise sequential operations, **not simultaneous concurrent writers**, and do not certify production atomicity or durable persistence.
 
-**Implementation boundary:** a reservation reduces available stock but does not deduct physical quantity. Releasing a reservation restores availability without manufacturing stock. Physical transfers preserve quantity and require matching units or an explicitly approved conversion. Expiry and quality must be assessed before usable consumption; the reference fixture excludes degraded lots pending GM determination, rather than establishing a universal rule that all degraded goods are unusable. Resource and shortage event IDs are committed only after successful validation. A separate daily review ID must be stable for each campaign-day interval; actual calendar ownership remains F11. Do not assume partial-day or travel rations are extra charges without a declared distinct consumption event.
+**Tabletop procedure:** a reservation reduces available stock but does not deduct physical quantity. Releasing a reservation restores availability without manufacturing stock. Physical transfers preserve quantity and require matching units or an explicitly approved conversion. Expiry and quality must be assessed before usable consumption; the reference fixture excludes degraded lots pending GM determination, rather than establishing a universal rule that all degraded goods are unusable. Resource and shortage event IDs are committed only after successful validation. A separate daily review ID must be stable for each campaign-day interval; actual calendar ownership remains F11. Do not assume partial-day or travel rations are extra charges without a declared distinct consumption event.
 
 **Still open:** real concurrent-transaction isolation, lot-level provenance and conversion policy, shared party resource allocation, scenario-driven quality adjudication, F13 recovery interactions, F36 calibration and human playtests. No new fixed real-world ration amounts or universal spoilage rates are adopted.
 
@@ -81,7 +81,7 @@ This records the setting. It does not claim the calculations are balanced, and i
 ## 2. Values kept unchanged
 The 1 BVU per ration anchor; Dead Zone wages of 2, 3, 5, 8 and 12 BVU a day; agricultural yields and land values; the 25% landlord share; construction labor costs; facility costs; rents; equipment and kit values; household food requirements.
 
-## 3. Reproduced affordability results (`tools/integrity/wage_food_review.py`)
+## 3. Reproduced affordability results
 Units: 1 BVU = one ration (anchor); grain 1.3333 BVU a ration at catalogue prices; level 1 wage 2 BVU a paid day, at most **159.6 paid days a year** (F20A: 266 usable days less the 40% household share; a year of 319.2 BVU; corrected from 266 paid days on 2026-12-09, RF-86); food is eaten on 365 days.
 
 | Result | Value | Basis |
@@ -120,7 +120,7 @@ Source: [Rules/World-Systems/F20C-Dead-Zone-Supplemental-Subsistence-Proposals.m
 
 # F20C Dead Zone Supplemental Subsistence Mechanisms: Proposals B1 and B2
 
-Status: **Proposed (P), not canonical; not authorized for implementation (DR-26 follow-up, 2026-12-09).** Both proposals are for the author's decision. They introduce no executable rule, no rate, no wage change and no ration entitlement. Every figure below comes from existing canonical data through `tools/integrity/wage_food_review.py`; every assumption that would be needed is labeled **ASSUMPTION** and needs approval. Dead Zone only.
+Status: **Proposed (P), not canonical; not approved for play (DR-26 follow-up, 2026-12-09).** Both proposals are for the author's decision. They introduce no executable rule, no rate, no wage change and no ration entitlement. Every figure below comes from existing canonical data ; every assumption that would be needed is labeled **ASSUMPTION** and needs approval. Dead Zone only.
 
 ## 1. The problem both address
 Wage employment alone does not support a household at the reference values (F20B): one level 1 earner, paid for at most 159.6 days (RF-86, 2026-12-09), covers 16.4% of the grain of a household of four (27.3% at the superseded 266 paid days). B1 adds food to hired work; B2 counts a household's own production. They are alternatives and can be combined.
