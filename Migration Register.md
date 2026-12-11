@@ -457,3 +457,18 @@ The independently differing website Cindrix Markdown blob 2530e7ca016d8c64bdcd1e
 ### Recovery-first G01 batch — 2026-12-11
 
 Step 2 outstanding editorial/audience checks and prior exclusions remain deferred, not certified closed. Recovered `History/Core/Regional/G01-REGIONAL-OVERVIEW.md` (blob `b0941264d431581f28fea596a772d075773a2bd2`); `History/Core/Regional/G01-CA-PUBLIC-HISTORY.md` (blob `84ab74f3808500c5b57c9b0d5aabbd043a9e8e16`); `History/Core/Regional/G01-US-PUBLIC-HISTORY.md` (blob `73fb87be28a8a4179691c137574a39908a9f7b26`) into `History/Core History.md`; destination exact readback verified at commit `52dd3c4fff2ecb7fb42778a25554143eea165998`. Original draft and working-fiction status retained; cross-references, conflicting older biographical wording and publication fact-checking deferred. No original source changes. G01 restricted companion remains separately pending. Next: G02 regional public dossiers.
+
+
+### Recovery-first regional batch A — 2026-12-11
+
+Recovered 9 public dossiers into `History/Core History.md`; 0 exact existing copies skipped. Destination readback matched submission at commit `cdf58fefb23ce7f6395ef90486874ccf33847e9d`. Source approval and working-fiction labels preserved. Authority conflicts (including older Northreach biography), links and publication review deferred. Original sources unchanged. Sources:
+
+- `History/Core/Regional/G02-CARIBBEAN-PUBLIC-HISTORY.md` — `f52f14cfec56d4dc6f0815f2bae4da7143a13fef`
+- `History/Core/Regional/G02-CENTRAL-AMERICA-PUBLIC-HISTORY.md` — `51579c29739ae044a4a132b71d8317802891d1f2`
+- `History/Core/Regional/G02-MX-PUBLIC-HISTORY.md` — `24d83ac213f96b70d8076658dee951f4e231bfc5`
+- `History/Core/Regional/G02-REGIONAL-OVERVIEW.md` — `08bc1310466f683c870f624c00dee17463804cb2`
+- `History/Core/Regional/G03-AR-PUBLIC-HISTORY.md` — `052ca1aca6e4f4f7e7efdb035aa24c67e44e9be7`
+- `History/Core/Regional/G03-BO-PUBLIC-HISTORY.md` — `3c295d3f6d4dfe8c03b552be2477778945c680a4`
+- `History/Core/Regional/G03-BR-PUBLIC-HISTORY.md` — `4a0380b9c6e35b1f402f5b71abf7f4691420cb30`
+- `History/Core/Regional/G03-CL-PUBLIC-HISTORY.md` — `142fc0192b3eacfd89a1f012f8410e93856ff31e`
+- `History/Core/Regional/G03-CO-PUBLIC-HISTORY.md` — `12225570be78998fd30ef8666668b1f3dc27dfbb`
