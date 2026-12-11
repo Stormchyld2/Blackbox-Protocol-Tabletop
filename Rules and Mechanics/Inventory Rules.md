@@ -1,6 +1,6 @@
 # Inventory Rules
 
-Migration draft. Source approval and playtest status retained. Item records belong in the three era inventory files, not here. The original software-only provisions and item-specific restricted-equipment examples remain in the pinned source. Historical references to JSON catalogue authority describe the original repository; no canonical switch has occurred. Cross-subject links and final mechanical reconciliation remain pending.
+Migration draft. Source approval and playtest status retained. Item records belong in the three era inventory files, not here. Item-specific restricted-equipment examples remain in the pinned source. Original catalogue authority remains unchanged. Cross-subject links and final mechanical reconciliation remain pending.
 
 Source: [Rules/World-Systems/F17-Equipment-and-Inventory.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Rules/World-Systems/F17-Equipment-and-Inventory.md) · blob `5d6a2f62d1e4197e9d1c53dcd7e872a06c223471`.
 
