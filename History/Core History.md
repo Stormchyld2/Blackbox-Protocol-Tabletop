@@ -2073,3 +2073,1162 @@ Initial historical source excerpts reviewed 28 November 2026. Full source-text a
 
 
 **OF02 naming reconciliation (2026-12-05):** Creator-approved regional names supersede earlier English working names; event IDs, documented activity periods and independence remain unchanged. Earlier screening notes relate to superseded names; new-name external collision clearance remains outstanding.
+
+
+---
+
+Source: [History/Shared/01-GLOBAL-EVENTS.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/main/History/Shared/01-GLOBAL-EVENTS.md) · blob `21c1a96bd9896af0f9ad9d57d097aaab88ed359c`.
+
+# Global historical events and consequences
+Player-safe historical expansion; real events are identified as real and fictional divergences as fictional. Fictional institutions did not cause real catastrophes.
+
+## 1962–1989
+**1962 Cuban Missile Crisis (real).** Nuclear brinkmanship exposes fragile communications and the consequences of mistaken assumptions. Kennedy and Khrushchev remain historical figures, not fictional conspirators. Public emergency-planning research increasingly considers distributed decision-making and preservation of civilian services. Public consequence: civil-defense planning gains legitimacy, though secrecy invites distrust.
+
+**1973 oil shock (real).** Energy prices expose the dependence of transportation, hospitals, and agriculture on fuel. Fictional continuity theorists advocate fuel reserves and multiple supply routes. Labor organizations warn that privately held reserves can give contractors excessive leverage.
+
+**1979 Iranian Revolution and Soviet intervention in Afghanistan (real).** Regional political changes and war reshape alliances, migration, and energy policy. Distinct communities experience these events differently; do not assign them to a Blackbox scheme.
+
+**1986 Chernobyl (real).** Delayed communication and radiological danger illustrate failures of emergency notification. Fictional architects debate independent verification networks, their cost, and the danger of bypassing elected oversight.
+
+**1989 Berlin Wall opens (real).** Changing security assumptions and the reorganization of institutions create both opportunity and uncertainty for public institutions and technical specialists.
+
+## 1990–2000
+**1991 Soviet dissolution (real).** The transition reshapes public institutions and prompts debate over emergency coordination.
+
+**1994 Rwanda genocide (real).** Humanitarian and diplomatic failures remain historical facts, not fictional program operations. Academic and public debate considers when coordination cannot substitute for political will.
+
+**1995 North Atlantic Relay Exercise (fictional).** A technical interoperability demonstration connects civilian and government communications teams. Published accounts praise redundancy but disagree over private ownership of maintenance records.
+
+**1997 Asian financial crisis (real).** Banking and currency shocks reveal cross-border dependencies. Fictional continuity contractors begin offering transaction and critical-service contingency planning.
+
+**1998 Port Meridian Contract Dispute (fictional).** Workers, contractors, officials, and journalists contest procurement access and record preservation. The public dispute continues for years.
+
+## 2001–2010
+**2001–2003 Meridian Records Petition (fictional).** Records-access litigation secures limited releases concerning Port Meridian; unresolved allegations remain distinct from documented findings.
+**2001 September 11 attacks (real).** Public security priorities change. Security and emergency-service contracting expands in the fictional setting; the attacks retain their real historical causes.
+
+**2004 Indian Ocean tsunami (real).** Humanitarian response and damaged infrastructure illustrate the need for local knowledge and coordination. The fictional Meridian Accords are an independent institutional development of the same period.
+
+**2005 Hurricane Katrina (real).** Evacuation, infrastructure, and accountability become central to emergency-management debate. Fictional professional associations call for auditable logistics chains.
+
+**2007–2009 financial crisis (real).** Budget pressure increases outsourcing while intensifying scrutiny of contractors. Displaced workers, homeowners, and small businesses are as important to this history as executives.
+
+**2009–2010 Service Independence Inquiry (fictional).** Separate British and Canadian public reviews examine whether essential services can continue when commercial providers change; some authorities revise procurement practices.
+
+
+
+The fictional Domestic Reservations Debate of 2004–2005 examined the limits of international emergency cooperation and domestic responsibility. The fictional Wren Sound service interruption in winter 2007 affected a British coastal district; local authorities maintained services with temporary outside assistance. Independent records were praised, while subcontractor responsibilities remained a subject of public scrutiny. These events are documented in the Core Meridian Accords public history.
+
+## 2011–2026
+**2011 Arab Spring and Fukushima (real).** Diverse political movements and a major nuclear disaster affect distinct countries; avoid one-size-fits-all narratives. Emergency communications, sovereignty, and transparency remain recurring public issues.
+
+**2012 Cascadia Continuity Review (fictional).** Pacific Northwest planners assess regional preparedness and the legal custody of infrastructure records.
+
+**2016 Harrowgate Affair (fictional).** Reporting exposes unlawful surveillance; court processes and public oversight establish some wrongdoing while leaving other allegations disputed.
+
+**2017 oversight debates (fictional).** Following Harrowgate, public debate continues over accountability and preservation of essential services.
+
+**2020 COVID-19 pandemic (real).** The pandemic affects health, labor, education, and supply chains. The fictional setting preserves the reality of personal loss and uneven institutional responses.
+
+**2022 full-scale Russian invasion of Ukraine (real).** War affects energy, displacement, and diplomacy. Fictional firms may respond commercially or through aid, without being written as the cause.
+
+**2024 Greybridge Hearings (fictional).** Testimony debates emergency-contract oversight and data retention; a public record provides conflicting but researchable accounts.
+
+**2026 Core baseline.** The world remains functioning and politically diverse. Players may discover historical consequences, but no future collapse is predetermined.
+
+## Research threads
+Each event supports archives, witness interviews, policy debates, local memorials, professional disagreements, and conflicting sources. A real disaster is never merely a clue planted by a fictional villain.
+
+
+## Accountability history source
+
+For the public historical accounts of the Meridian Records Petition (2001–2003) and Service Independence Inquiry (2009–2010), see [HW-05 — Accountability Public History](../Core/HW-05-ACCOUNTABILITY-PUBLIC-HISTORY.md). The dedicated history governs the detailed public account; unresolved allegations are not established findings.
+
+
+---
+
+Source: [History/Shared/01A-GLOBAL-EVENTS-IN-DEPTH.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/main/History/Shared/01A-GLOBAL-EVENTS-IN-DEPTH.md) · blob `2fbc568a617accaa985be821fa6f62a238581f9a`.
+
+# Blackbox Protocol: The World Before 2026
+## An in-depth public history of global events and their consequences, 1962–2026
+
+**Setting:** Blackbox Protocol (Core)
+**Status:** Expanded draft. This document builds on `01-GLOBAL-EVENTS.md`, which it supplements and does not replace. It sits beside the full player-safe manuscript, `History/Core/BLACKBOX-PROTOCOL-ALTERNATE-HISTORY.md`, which remains the authoritative Core public history. Where the two differ, the manuscript wins and the difference should be logged. Anything marked **(proposed)** is new in this draft and stays editable until reconciled.
+**Audience:** Player-safe. Everything here is knowable by an informed resident on **1 January 2026** from reporting, archives, court records, memorials and scholarship. Classified material belongs only in `BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md`.
+**Fiction notice:** Real events are labelled **(real)** and are described as they happened, as context. Invented events are labelled **(fictional)**. Every fictional company, agency, incident and person in this document did not cause, stage, worsen or secretly direct any real catastrophe, war, attack, disease or political event. No real person named here is implicated in any fictional wrongdoing.
+**Rules notice:** Setting history only. No mechanics are added or changed.
+
+---
+
+## How to read this history
+
+### Historical event provenance
+
+Fictional events include public contracts, exercises, accords, scandals and hearings. They accompany real history without secretly causing it.
+
+The Core world is Earth with an altered past. Almost everything that happened in the real world still happened. This document follows both strands at once:
+
+- **Real events** are the great shocks of the last six decades: crises, wars, disasters, revolutions, crashes and pandemics. They happened. They were caused by the people and forces that caused them in our world. In the setting, they matter because of what they taught people and how institutions responded.
+
+
+The rule that ties them together is simple: **a real disaster is never merely a clue planted by a fictional villain.**
+
+### The recurring argument
+
+Read end to end, this history is one long argument between two reasonable positions. One says that modern life depends on systems so complex and interconnected that they need coordinated, sometimes secret, emergency planning to survive a crisis. The other says that any power exercised in secret, by people no one elected, will sooner or later be abused. Every fictional event in this document is a round in that argument. Neither side ever wins it outright, and both sides are full of decent people.
+
+### What players can know
+
+Public knowledge in 2026 includes documented contractor misconduct, hearings, published agreements and oversight debates. Rumour is not evidence.
+
+---
+
+## Part I — The Shadow of the Bomb, 1962–1990
+
+### 1962 — The Cuban Missile Crisis (real)
+
+For thirteen days in October 1962, the United States and the Soviet Union stood closer to nuclear war than at any other moment of the Cold War. Soviet missiles had been placed in Cuba; the US imposed a naval quarantine; leaders on both sides negotiated through slow, indirect and sometimes garbled channels while military forces stood at high alert. The crisis ended with a public Soviet withdrawal from Cuba and a quieter American undertaking regarding missiles in Turkey.
+
+The lesson most widely drawn, in our world and the setting's, was about communication. Leaders with the power to destroy cities could not reliably tell what the other side intended, and messages took hours to cross. The direct hotline between Washington and Moscow followed in 1963.
+
+Public emergency planners increasingly study continuity of civilian services.
+
+**Public consequences in the setting.** Civil-defence planning gains legitimacy across the Western alliance. School drills, fallout-shelter signage, emergency broadcast systems and government continuity plans spread, as they did in our world. So does distrust: secret planning invites suspicion, and the suspicion never entirely fades.
+
+**Research threads.** Declassified planning papers from the 1960s, a retired civil-defence officer's memoir, and an old shelter inventory found in a county courthouse basement can all give characters a sense of how long the continuity argument has been running.
+
+### 1963–1974 — Public emergency planning (real context)
+
+Public debates concern redundant communications, civilian oversight, emergency succession and the responsibilities of infrastructure providers.
+
+### 1973 — The oil shock (real)
+
+In October 1973, Arab oil-producing states imposed an embargo on several countries, including the United States and the Netherlands, in connection with the Yom Kippur War, and oil prices quadrupled within months. Queues formed at petrol stations. Governments introduced speed limits, daylight-saving changes and rationing schemes. Inflation and recession followed across much of the industrialised world.
+
+**What the setting learned.** Fuel was not just a commodity; it was the thread holding together transport, agriculture, heating and medicine. Fictional continuity theorists push for strategic reserves and multiple supply routes, ideas that also took hold in our world through national petroleum reserves and international energy cooperation. In the setting, a sharper debate follows: if private companies hold emergency reserves under government contract, do they gain leverage over the governments that depend on them? Labour organisations and consumer advocates raise exactly that warning in public, and it becomes a standing theme.
+
+**Ordinary life.** Older characters in 2026 may remember the queues, or remember their parents talking about them. The memory surfaces whenever fuel prices spike.
+
+### 1975–1983 — Infrastructure resilience (real context)
+
+Public research continues into reliable communications, record preservation and coordination of essential services.
+
+### 1979 — The Iranian Revolution and the Soviet intervention in Afghanistan (real)
+
+The 1979 revolution in Iran overthrew the monarchy and established the Islamic Republic, reshaping regional politics and triggering a second oil shock. In December of the same year, Soviet forces entered Afghanistan, beginning a war that lasted until 1989, displaced millions of Afghans and became a defining strain on the late Soviet state.
+
+**What the setting learned.** These events changed alliances, migration and energy policy, and they were experienced very differently by Iranians, Afghans, Soviet conscripts, refugees in Pakistan and Iran, and people far away who simply saw prices rise. In the setting, as in our world, they belong to the people who lived them. **They are not part of any Blackbox scheme**, and a GM should resist any temptation to make them one.
+
+### 1986 — Chernobyl (real)
+
+In April 1986, a reactor at the Chernobyl nuclear power plant in Soviet Ukraine exploded during a safety test, releasing radioactive material across large parts of Europe. Soviet authorities were slow to acknowledge the scale of the disaster; the town of Pripyat was evacuated the following day, and radiation was first detected abroad by monitoring stations in Sweden. Firefighters, plant workers and the later "liquidators" who cleaned up the site paid an enormous price.
+
+**What the setting learned.** Delay kills. The failure that haunted Chernobyl's aftermath was not only technical but informational: people downwind did not know what was happening. In the setting, the disaster sparks a long public debate about **independent verification**, the idea that emergency information should not depend on a single authority's willingness to share it. Fictional planners propose independent monitoring and notification networks. Critics point out the cost and warn that systems built to bypass a failing government could also bypass a functioning one.
+
+### 1987–1988 — The Tanker War and Operation Earnest Will (real, with fictional commercial context)
+
+During the Iran–Iraq War (1980–1988), both sides attacked oil shipping in the Persian Gulf. From 1987 the United States reflagged Kuwaiti tankers and escorted them through the Gulf under Operation Earnest Will, the largest naval convoy operation since the Second World War.
+
+**In the setting**, this is where **Cindrix (fictional)** first works in a conflict zone, maintaining communications equipment and providing contracted security and logistics at support facilities. The war and the escort operation happened as history records; no fictional company caused or directed them.
+
+### 1989–1990 — The fall of the Berlin Wall (real)
+
+On 9 November 1989, East German authorities opened the border crossings in Berlin after weeks of mass protest. Within a year Germany was reunified, and across Central and Eastern Europe communist governments fell, mostly peacefully, to civic movements. Leaders such as Mikhail Gorbachev and Václav Havel are remembered for their real roles in that transformation.
+
+
+---
+
+## Part II — The Divergence, 1991–2000
+
+### 1991 — The Soviet dissolution (real)
+
+The Soviet Union dissolved in December 1991, after a failed August coup in Moscow and declarations of independence by its republics. Fifteen successor states emerged. The transition brought hope, hardship, hyperinflation in places, conflict in others, and a long reshaping of Europe and Central Asia.
+
+Public debate concerns the preservation of essential services amid institutional change.
+
+The Soviet collapse retains its real historical causes. Public controversies concern the lawful scope of exceptional coordination.
+
+### 1990–1991 — The Gulf War (real, with fictional commercial context)
+
+In August 1990, Iraq invaded Kuwait. A US-led coalition assembled forces in Saudi Arabia under Operation Desert Shield, and in January and February 1991 Operation Desert Storm expelled Iraqi forces from Kuwait after an air campaign and a short ground war.
+
+**In the setting** the war happens as history records. It is also the moment private contractors become a visible part of modern warfare's logistics. Among them is **Cindrix (fictional)**, a communications and electrical components supplier already established in the region since Earnest Will, which wins much larger contracts to supply and maintain communications equipment and to move and guard materiel with former service members hired as independent contractors. No fictional company or program caused or directed the war.
+
+### 1992–1994 — The new contractor economy (fictional, set against real change)
+
+The end of the Cold War released tens of thousands of engineers, analysts, logistics officers and security professionals into civilian markets in our world, and the setting is no different. New firms appear, established firms buy specialist divisions, and investors pour money into dual-use technology.
+
+Three companies that dominate the 2026 economy begin their rise in these years, through ordinary business rather than as fronts for anything:
+
+- **Cindrix (fictional)** grows through communications, systems integration and infrastructure services. It wins public praise for restoring communications during regional emergencies in the 1990s, a reputation it still trades on. Its slogan, *Everything. Within reach.*, comes much later, with its retail arm.
+- **Veydran (fictional)** expands into biotechnology, advanced materials and medical systems. Its research partnerships produce real medical advances.
+- **Vantrell Group (fictional)** builds a financing and acquisitions network. Some regulators scrutinise its methods from the start.
+
+None of the three is intrinsically good or evil. Each is a reliable employer in one place and a troubling influence in another.
+
+**Ordinary life.** Characters whose parents worked in defence or aerospace may remember lay-offs, relocations and the scramble for new careers. Many people of that generation ended up working for one of the new contractors without ever knowing what classified work, if any, their employer did.
+
+### 1994 — The Rwandan genocide (real)
+
+Between April and July 1994, around 800,000 people, mostly Tutsi along with moderate Hutu, were murdered in Rwanda. The international community, including UN peacekeepers on the ground, failed to stop the killing. The genocide is one of the defining moral failures of the late twentieth century.
+
+**In the setting** the genocide remains exactly what it was: a crime committed by its perpetrators and a failure of political will by those who could have intervened. **It is not a fictional program operation and no Blackbox system played any part.** Scholars in the setting cite it in a specific debate: whether better coordination and communication could ever substitute for the willingness to act. Most conclude it could not. This history treats the subject with care, and so should any table that touches it.
+
+### 1995 — The North Atlantic Relay Exercise (fictional)
+
+A multinational communications exercise shows that civilian and government teams from several countries can restore limited essential connectivity after simulated failures. Published accounts praise its redundancy. They also record a dispute over who owned the maintenance records for the shared equipment, a seemingly minor quarrel that later reporting traces forward into the custody problems of the 2010s. Engineers who took part are now in their fifties and sixties; some will talk.
+
+### 1996–1997 — The civilian boundary debate (fictional)
+
+Legislators, inspectors and civil-liberties groups raise concerns about procurement secrecy and private responsibilities. Oversight reforms vary by jurisdiction.
+
+
+### 1997 — The Asian financial crisis (real)
+
+Beginning with the collapse of the Thai baht in July 1997, currency and banking crises spread through Thailand, Indonesia, South Korea, Malaysia, the Philippines and beyond. Economies contracted sharply, unemployment rose and, in Indonesia, the crisis contributed to the fall of the Suharto government in 1998.
+
+**What the setting learned.** Money moves across borders faster than governments can respond. In the setting, fictional continuity contractors start offering transaction-continuity and critical-service contingency planning to banks and governments. Across Southeast Asia, the crisis is remembered less for contractors than for families who lost savings and businesses, and for the long recovery that followed. Filipino, Thai, Korean and Indonesian characters will each have their own family stories of these years.
+
+### 1998 — The Port Meridian Contract Dispute (fictional)
+
+A modernisation project at **Port Meridian (fictional)**, an international port, becomes a long public quarrel. Workers, rival bidders, local officials and journalists contest how the winning consortium got its advantage and why certain records were sealed. The port project itself is legitimate, and the new terminals still operate in 2026.
+
+**What the public knows.** Several officials were removed from their posts. A junior analyst tried to raise concerns and was blocked. Some records remain sealed. The complete record was not made public. Port Meridian is the first incident many 2026 journalists reach for when they want to illustrate secrecy protecting itself.
+
+### 1999–2000 — The millennium transition (real, with fictional participation)
+
+The worldwide effort to fix the "Y2K" date problem in computer systems involved governments, utilities, banks, airlines and technology firms in years of remediation and testing. When the date turned, very little went wrong, a success that some later dismissed as proof the problem had been exaggerated.
+
+Commercial specialists participate through ordinary contracts. Supporters cite Y2K as evidence of effective preparation; critics emphasize oversight.
+
+---
+
+## Part III — Security and Expansion, 2001–2010
+
+### 2001 — The September 11 attacks (real)
+
+On 11 September 2001, al-Qaeda carried out terrorist attacks against the United States. The attacks transformed security policy worldwide and led to the war in Afghanistan and, later, profound changes in surveillance, aviation security and intelligence cooperation.
+
+**In the setting** the attacks happened exactly as history records, and they were carried out by those who carried them out. **No fictional institution caused, permitted or staged them**, and this history does not entertain claims that it did. Such claims exist in the setting, as conspiracy theories exist in ours, and they are false.
+
+Demand surges for intelligence interoperability, emergency response and cross-agency coordination, prompting public debate over legal limits.
+
+### 2001–2003 — Meridian Records Petition (fictional)
+
+Records-access litigation concerning Port Meridian produces limited releases. Public reporting establishes that a junior analyst raised concerns and encountered institutional resistance, without establishing the analyst's identity or specific internal findings.
+
+### 2002–2003 — The security-contracting boom (real pattern, fictional detail)
+
+In our world, the early 2000s saw rapid growth in private security, logistics and intelligence-support contracting alongside the wars in Afghanistan (beginning October 2001) and Iraq (beginning March 2003). The setting follows that pattern, with greater dependence on private systems for coordination and technical services. Oversight reviews find inconsistent standards for contractor access to sensitive information. Across the Middle East, governments respond in different ways: some partner with foreign firms on border and infrastructure security; others object to foreign contractors near sensitive domestic systems.
+
+**Ordinary life.** A generation of veterans and contractors enters the 2026 workforce from these years. Some work in private security; some run small businesses; some carry injuries visible and invisible. Their experiences are diverse and should be treated as such.
+
+### 2004 — The Indian Ocean tsunami (real) and the Meridian Accords (fictional)
+
+On 26 December 2004, a magnitude 9.1 earthquake off Sumatra generated a tsunami that left approximately 228,000 people dead or missing and presumed dead across fourteen countries, with Indonesia's Aceh province, Sri Lanka, India and Thailand suffering most. The disaster prompted one of the largest humanitarian responses in history and led to the establishment of an Indian Ocean tsunami warning system in 2005, which became fully operational in 2011.
+
+**What the setting learned.** Warning systems save lives only if warnings reach people, and recovery depends on local knowledge as much as outside aid. Fishing communities, local officials and religious organisations led much of the immediate response.
+
+The same year, a limited group of governments signs the **Meridian Accords (fictional)**, setting standards for emergency information sharing and contractor-supported continuity coordination. The Accords are an independent institutional development of the period; they are **not** a response engineered by, or contingent on, the tsunami. They are not a world treaty and do not override national law. Several democracies decline to join or insist on parliamentary review, and regional powers outside the framework develop competing standards. Public knowledge in 2026 includes the Accords' published text and the fact that classified annexes exist. Their contents do not belong to players.
+
+### 2005 — Hurricane Katrina (real)
+
+In August 2005, Hurricane Katrina struck the US Gulf Coast. Levee failures flooded about 80 per cent of New Orleans. NOAA's revised assessment attributes 1,392 deaths to the hurricane, hundreds of thousands were displaced, and the slow, poorly coordinated government response became a national scandal and a lasting case study in emergency management.
+
+**What the setting learned.** Evacuation plans that assume everyone has a car fail the people without one. Accountability matters as much as capability. In the setting, fictional professional associations of emergency managers and logisticians call for **auditable logistics chains**, so that anyone could later reconstruct who sent what, where and when. The demand becomes a recurring reform theme.
+
+### 2006–2007 — Pacific Service Compatibility Declaration (fictional)
+
+Selected Japanese and Philippine service organizations develop compatibility practices independently of national policy.
+
+
+
+The fictional Domestic Reservations Debate of 2004–2005 examined the limits of international emergency cooperation and domestic responsibility. The fictional Wren Sound service interruption in winter 2007 affected a British coastal district; local authorities maintained services with temporary outside assistance. Independent records were praised, while subcontractor responsibilities remained a subject of public scrutiny. These events are documented in the Core Meridian Accords public history.
+
+### 2007–2009 — The global financial crisis (real)
+
+Falling US housing prices and losses on mortgage-related assets contributed to a financial crisis that intensified in September 2008 with the bankruptcy of Lehman Brothers. Governments bailed out banks; millions lost homes and jobs; recession spread worldwide, followed in Europe by a sovereign-debt crisis.
+
+**What the setting learned.** In the setting, emergency logistics and communications contracts stay stable while other sectors shrink, which accelerates consolidation. Well-capitalised firms, Vantrell Group foremost among them, buy smaller specialists along with their long-term government agreements. Some of those deals save jobs and services; others concentrate ownership and weaken competition. Public anger, much of it justified, grows at contractors who seem insulated from the risks ordinary households bear. Displaced workers, homeowners facing foreclosure and small businesses that failed are as central to this history as any executive.
+
+### 2009–2010 — The accountability wave (fictional, set against real cyber incidents)
+
+Legislative committees in several countries review contracting, data retention and emergency powers. Inspectors general uncover genuine waste and conflicts of interest, and real reforms follow. At the same time, real-world cyber incidents of the period show how vulnerable connected infrastructure has become. Security officials argue that dismantling coordination networks without replacements would make things worse. The decade ends on the contradiction that defines the setting: **the systems people distrust are the systems they increasingly depend on.**
+
+---
+
+### 2009–2010 — Service Independence Inquiry (fictional)
+
+Separate British and Canadian public reviews examine continuity of essential services when commercial providers change. Some authorities revise procurement practices; others face costs of independent technical capacity.
+
+## Part IV — The Age of Influence, 2011–2019
+
+### 2011 — The Arab Spring and Fukushima (real)
+
+From December 2010, mass protests spread across Tunisia, Egypt, Libya, Syria, Yemen, Bahrain and beyond. Outcomes varied enormously: a democratic transition in Tunisia, a revolution and later military takeover in Egypt, civil wars in Libya, Syria and Yemen. In March 2011, a magnitude 9.0 earthquake and tsunami struck northeastern Japan, killing nearly 20,000 people and causing meltdowns at the Fukushima Daiichi nuclear plant, which forced mass evacuations.
+
+**What the setting learned.** The Arab Spring showed how quickly networked communication could mobilise people, and how differently those movements unfolded in different countries; this history refuses any one-size-fits-all account of them, and so should a GM. Fukushima revived every debate Chernobyl had started about emergency communication, independent verification and public trust in official information. Neither event is connected to any fictional program.
+
+### 2011 onward — Networked public life (real, with fictional contribution)
+
+Smartphones, social media, cloud services and digital payments become central to daily life. Their benefits are uneven between cities and rural areas and across income groups.
+
+Smartphones, social media, cloud services and digital payments become central to daily life, with uneven access.
+
+### 2012 — The Cascadia Continuity Review (fictional)
+
+A major earthquake-response exercise in the Pacific Northwest, built around a simulated Cascadia Subduction Zone event, tests public-private emergency planning. Contractor-supported logistics speed medical supplies to some places, but incompatible databases delay help to isolated communities. The public review recommends open interoperability standards and stronger local authority, and several reforms follow. Emergency managers across the setting still cite Cascadia as the clearest lesson of the era: sophisticated central systems help, but resilience depends on local capacity and accountability.
+
+### 2013 — Surveillance and trust (real debate, fictional detail)
+
+In our world, 2013 brought large-scale disclosures about government surveillance programs and a global debate about privacy and security. The setting has its fictional counterparts: journalists and legal advocates investigate contractor access to information collected for security and infrastructure purposes. Some allegations are substantiated; others are disproven. Public trust suffers because legitimate secrecy makes verification so hard.
+
+### 2014–2015 — Corporate rivalry and regional realignment (fictional, set against real trends)
+
+Cindrix expands into infrastructure and communications management. Veydran strengthens medical and materials research. Vantrell Group finances energy, logistics and technology projects. They compete hard for contracts, talent and influence. In Europe, governments debate privacy rules and reliance on foreign technology. In the Asia-Pacific, maritime tensions and trade routes draw attention. African and Latin American governments pursue their own infrastructure strategies, sometimes accepting foreign financing and sometimes building regional alternatives. A company's reputation depends on what it actually does in a given place.
+
+### 2016 — The Harrowgate Affair (fictional)
+
+A whistleblower provides evidence of unlawful civilian monitoring by a contractor. Hearings, prosecutions and oversight reforms follow.
+
+**What the public learned.** The contractor's unlawful monitoring and the resulting prosecutions, resignations and oversight reforms. Harrowgate is the most famous fictional scandal of the Core era. Nearly every adult in 2026 has an opinion on it, and the whistleblower remains a hero to some and a traitor to others.
+
+### 2017 — Oversight debates (fictional)
+
+Public debate after Harrowgate continues over accountability, records preservation and the risk of disrupting essential services.
+
+### 2018–2019 — The legitimacy debate (fictional, set against real trends)
+
+Protests, elections, investigations, labour disputes and campaigns put institutional accountability at the centre of politics in several countries. Disinformation and genuine investigative reporting travel through the same channels, making it harder to tell documented wrongdoing from invention. Reform movements win contract cancellations and better disclosure rules. Some agencies and companies cooperate; others resist. The world is tense, but it is not uniformly getting worse.
+
+---
+
+## Part V — The Years of Strain, 2020–2025
+
+### 2020 — The COVID-19 pandemic (real)
+
+The COVID-19 pandemic killed millions of people worldwide, closed schools and workplaces, overwhelmed hospitals, disrupted supply chains and changed how people worked and lived. Vaccines were developed at unprecedented speed. Responses, and their results, varied greatly between countries.
+
+Public and commercial providers coordinate medical supplies, communications and transport with uneven results. Veydran and competing organizations contribute to medical research.
+
+**Local echo.** In west-central Texas, the community then called Heritage Ranch is better supplied than many neighbours during the shortages and sometimes helps them. Recruitment rises. Critics question whether members surrender too much independence; supporters point to real help. Neither view is settled in 2026.
+
+### 2021 — Recovery and uneven dependence (real trends, fictional context)
+
+Recovery varies sharply. Some communities see new investment; others struggle with debt, inflation, infrastructure backlogs and lost businesses. Cindrix promotes resilient communications; Veydran pursues medical and environmental research; Vantrell Group finances recovery projects. Inside each company, people argue about pricing, access, governance and political influence.
+
+### 2022 — The Russian invasion of Ukraine (real) and the Strait Lantern Disruption (fictional)
+
+In February 2022, Russia launched a full-scale invasion of Ukraine. The war killed and displaced enormous numbers of people, prompted sweeping sanctions and military aid, and reshaped European energy and security policy.
+
+**In the setting** the war happens as history records. Fictional firms may respond commercially or through aid, but **no fictional organisation caused or directs it**. The setting does not reduce real wars to a Blackbox conspiracy.
+
+Separately, the **Strait Lantern Disruption (fictional)** temporarily interrupts maritime communications along a busy Asia-Pacific shipping corridor. Investigators consider technical failure, criminal interference and state-sponsored action; the public record never settles on a cause. The Philippines, Japan and neighbouring states respond according to their own interests and domestic debates, and the event spurs investment in maritime safety and independent verification. For Filipino characters in particular, Strait Lantern is a live political memory: fishermen who lost navigation, coast guard officers who improvised, and arguments in Manila about who should be trusted with the region's communications.
+
+### 2023 — The sovereignty question (fictional detail, real trends)
+
+Several countries review foreign ownership of critical infrastructure and access to sensitive data. African governments and regional institutions negotiate tougher terms for energy, communications and mineral-processing investment. Latin American debates centre on ports, telecommunications, organised crime and local control of strategic industries. European procurement is shaped by data protection and industrial policy. No region is a mere battleground for outside powers; local leaders, unions, journalists and communities make consequential choices.
+
+### 2024 — The Greybridge Hearings (fictional)
+
+Parliamentary and congressional inquiries in several countries, grouped in international reporting as the **Greybridge Hearings**, examine emergency contracting, revolving-door appointments and improper access to public data. They find misconduct and effective oversight in roughly equal measure. Some companies lose contracts; others are cleared. The hearings document specific contracts and institutional responsibilities rather than establishing a universal explanation. The open question they leave is the one 2026 politics is still arguing about: should governments reduce dependence on private continuity systems even if the transition temporarily raises risk, or reform them while keeping them running?
+
+**Local echo.** The same year, a regional preparedness forum in Texas exposes disagreements inside Heritage Ranch over cooperation with outsiders, and in 2025 former members' complaints become a subject of local reporting. These are clues, not proof of anything.
+
+### 2025 — The uncertain peace and the Orion Data Dispute (fictional)
+
+The world enters 2025 with working institutions and unresolved tensions. International flashpoints remain active, economic competition sharpens and infrastructure security becomes a major public issue. Political coalitions break and reform. New civic groups appear alongside cynics who profit from distrust.
+
+The fictional Orion Data Dispute concerns records from a defunct contractor, incomplete provenance and competing claims of authenticity.
+
+---
+
+## Part VI — The World on 1 January 2026
+
+### A world that still works
+
+Ordinary life continues: schools open, aircraft fly, ports operate, farmers plant, businesses hire and courts sit. No future collapse is predetermined.
+
+
+### How the past shows up in 2026
+
+The events in this history are not just background. They live in the present in concrete ways:
+
+| Event | Where it surfaces in 2026 |
+|---|---|
+| Cuban Missile Crisis, Cold War civil defence | Old shelters, emergency broadcast tests, family stories, declassified papers |
+| 1962 | Cuban Missile Crisis | Public emergency preparedness |
+| 1963–74 | Hotline, détente, civil defence | Public oversight debates |
+| 1973 and 1979 | Oil shocks | Arguments about fuel reserves; who holds them and on what terms |
+| Chernobyl, Fukushima | Debates over independent monitoring and who to trust in an emergency |
+| Soviet dissolution, contractor economy | Corporate origin stories; retirees with long memories and NDAs |
+| Port Meridian (fictional) | The standard example of secrecy protecting itself; sealed records |
+| Indian Ocean tsunami, Katrina | Emergency-management doctrine; auditable logistics; local-first response |
+| Meridian Accords (fictional) | Published agreement; existence of restricted annexes publicly acknowledged |
+| Financial crisis | Distrust of contractors who seemed protected from risk; Vantrell Group's growth |
+| Cascadia Review (fictional) | The case for local capacity over central systems |
+| Harrowgate (fictional) | Court records, the whistleblower's legacy, reformed audit rules |
+| Post-Harrowgate oversight debates (fictional) | Public accountability arguments |
+| COVID-19 | Personal loss, supply-chain memory, preparedness communities' growth |
+| Strait Lantern (fictional) | Asia-Pacific maritime politics, unsolved cause |
+| Greybridge (fictional) | Live policy fight over reform versus replacement |
+| Orion Data Dispute (fictional) | Leaked files, forgeries, a race for the truth |
+
+### Regional lenses
+
+The setting's initial detail favours the United States, but the world is global and every region has its own experience of these decades.
+
+- **United States:** The primary campaign region. Small towns such as the approved Core starting town of **Briar Hollow, West Virginia**, and its unnamed county carry the memory of mine closures, the opioid crisis, the pandemic and the 2008 crash as much as any national event. Real places such as Clarksville, Tennessee, and Fort Campbell, Kentucky, may appear, with fictional people and incidents only.
+- **Europe and the North Atlantic:** Strong oversight traditions made Europe home to some of the fiercest opposition to the Meridian Accords. Energy security and privacy dominate politics.
+- **Russia, Eastern Europe and Central Asia:** The post-Soviet transition is lived history for anyone over forty. Experiences of the 1990s range from liberation to catastrophe.
+- **East and Southeast Asia:** The 1997 crisis, the 2004 tsunami, Fukushima and Strait Lantern shape public memory. In the Philippines, local disaster networks and maritime politics are central.
+- **South Asia:** The tsunami, rapid urban growth and digital-payment expansion shape the decades; local institutions drive outcomes.
+- **Middle East and North Africa:** The oil shocks, 1979, the security-contracting era and the Arab Spring are experienced locally and diversely. No single narrative fits.
+- **Sub-Saharan Africa:** Rwanda's memory, infrastructure-investment debates and the 2023 sovereignty negotiations. Local engineers, businesses and civic groups hold agency.
+- **Latin America and the Caribbean:** Ports, telecommunications, organised crime and local control of strategic industries; financial crises with their own regional histories.
+- **Oceania:** Island logistics, maritime communications and climate exposure.
+
+These lenses are starting points. Future regional chapters need locally grounded authoring and research before publication.
+
+---
+
+## Research method for players and GMs
+
+Every event in this history supports investigation. A good Core-era research thread has:
+
+- **a dated event** with a location and the people and institutions involved;
+- **at least two sources** that partly disagree, such as a court record and a memoir, or a news report and a union newsletter;
+- **a plausible way to learn about it**: an archive, a witness, a memorial, a professional association, a leaked file;
+- **a clear line between fact and inference.** A rumour is not evidence and not every mystery is a conspiracy.
+
+GMs should keep the fiction firewall intact at the table: real tragedies are honoured as real, fictional scandals stay fictional, and no real person is accused of fictional crimes.
+
+---
+
+## Chronology at a glance
+
+| Year | Real event | Fictional divergence |
+|---|---|---|
+
+
+| 1973 | Oil shock | Reserve and leverage debate |
+
+| 1979 | Iranian Revolution; Soviet intervention in Afghanistan | — |
+| 1986 | Chernobyl | Independent-verification debate |
+| 1987–88 | Tanker War; Operation Earnest Will | Cindrix's first conflict-zone contracting |
+| 1989 | Berlin Wall opens | Public debate over changing international institutions |
+| 1990–91 | Gulf War (Desert Shield, Desert Storm) | Cindrix contracting expands |
+| 1991 | Soviet Union dissolves | Public continuity debates |
+| 1992–94 | Post-Cold War demobilisation | Contractor economy; Cindrix, Veydran, Vantrell Group rise |
+| 1994 | Rwandan genocide | — (no fictional involvement) |
+| 1995 | — | North Atlantic Relay Exercise |
+| 1996–97 | — | Civilian boundary debate |
+| 1997 | Asian financial crisis | Transaction-continuity planning |
+| 1998 | — | Port Meridian Contract Dispute |
+
+| 2001 | September 11 attacks | Pressure to extend continuity systems |
+| 2001–03 | — | Meridian Records Petition |
+| 2002–03 | Security-contracting boom; Iraq War begins 2003 | Inconsistent contractor-access standards; Cindrix contractors in Iraq |
+| 2004 | Indian Ocean tsunami | Meridian Accords |
+| 2005 | Hurricane Katrina | Auditable-logistics movement |
+
+| 2007–09 | Global financial crisis | Consolidation; Vantrell Group expands |
+| 2008 | — | Heritage Ranch founded in Texas |
+| 2009–10 | Cyber incidents | Accountability wave; Service Independence Inquiry |
+| 2011 | Arab Spring; Fukushima | — |
+| 2012 | — | Cascadia Continuity Review |
+| 2013 | Surveillance disclosures | Contractor-access investigations |
+| 2016 | — | Harrowgate Affair |
+| 2017 | — | Post-Harrowgate oversight debates |
+| 2020 | COVID-19 pandemic | Mixed performance of continuity systems |
+| 2022 | Russian invasion of Ukraine | Strait Lantern Disruption |
+| 2023 | — | Sovereignty reviews |
+| 2024 | — | Greybridge Hearings |
+| 2025 | — | Orion Data Dispute |
+| **2026** | — | **Core baseline** |
+
+---
+
+## Reconciliation register for this draft
+
+Public events remain subject to the current creator-approved disclosure boundary. Proposed additions require reconciliation before publication.
+
+
+**New in this draft (proposed):** the framing of the setting's history as one "recurring argument" between continuity and accountability; the Port Meridian terminals still operating in 2026; North Atlantic Relay engineers as living witnesses; the specific "local echo" placements of Heritage events beside global ones; Strait Lantern as a live political memory for Filipino characters; the 2026 "where the past surfaces" table.
+
+
+
+
+## Accountability history source
+
+For the public historical accounts of the Meridian Records Petition (2001–2003) and Service Independence Inquiry (2009–2010), see [HW-05 — Accountability Public History](../Core/HW-05-ACCOUNTABILITY-PUBLIC-HISTORY.md). The dedicated history governs the detailed public account; unresolved allegations are not established findings.
+
+
+---
+
+Source: [History/Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/main/History/Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md) · blob `1e2c1ba14e68a3e94662ebbbf86d6ad7f5d6851b`.
+
+# Blackbox Protocol: People of Note
+## An in-depth public biographical register, Core baseline 1 January 2026
+
+**Setting:** Blackbox Protocol (Core)
+**Status:** Expanded draft. Supplements `02-NOTABLE-PEOPLE.md` and the people sections of `History/Core/BLACKBOX-PROTOCOL-ALTERNATE-HISTORY.md`; replaces neither. The manuscript wins any conflict. Birth years, home regions, relationships and contacts marked **(proposed)** are new in this draft and stay editable.
+**Audience:** Player-safe. Each entry records only what a well-read resident could learn by January 2026. Where the GM Secret History holds more about a person, this register says only that the public record is incomplete.
+**Fiction notice:** Real historical figures appear only in their real public roles. They are not implicated in any fictional program, scandal or wrongdoing, and no private biography is invented for them. Every other person here is fictional.
+**Rules notice:** Setting history only. Contact entries describe who a character might talk to, not new mechanics.
+
+---
+
+## How to use this register
+
+Every fictional figure here is written to the editorial biographical standard in `02`: a birth year or explicit "unspecified", a home region, career milestones, affiliations, public reputation, relationships, and at least two playable contacts or records. Each entry also carries:
+
+- **What people say**, the competing public views of the person;
+- **What the record shows**, what can actually be documented;
+- **At the table**, how characters might meet or use them.
+
+None of these people is a secret villain by default. Several have done things they regret, some have been accused of things they did not do, and all of them have reasons for what they say in public.
+
+---
+
+## Part I — Real historical figures
+
+These people appear in the setting exactly as they appear in history. Fictional scholars, journalists and officials study and argue about them, but none of them founded, ran, knew of or benefited from any Blackbox program. A GM should never write them into fictional misconduct.
+
+| Figure | Real public role | Why the setting remembers them |
+|---|---|---|
+| **John F. Kennedy** (1917–1963) | US President during the 1962 Cuban Missile Crisis | Fictional continuity scholars study the crisis as the founding case of command under uncertainty. |
+| **Nikita Khrushchev** (1894–1971) | Soviet leader during the same crisis | Studied alongside Kennedy as a decision-maker working through slow and uncertain channels. |
+| **Mikhail Gorbachev** (1931–2022) | Last leader of the Soviet Union; architect of glasnost and perestroika | His reforms and the Soviet dissolution are the backdrop to the 1991 divergence. |
+| **Nelson Mandela** (1918–2013) and **F. W. de Klerk** (1936–2021) | Leaders of South Africa's negotiated end to apartheid | Cited in civic debates as an example of transition through negotiation and institution-building. |
+| **Václav Havel** (1936–2011) | Dissident playwright, later President of Czechoslovakia and the Czech Republic | A touchstone in arguments about civil society versus state power. |
+| **Kofi Annan** (1938–2018) | UN Secretary-General, 1997–2006 | Associated with international coordination and UN reform debates. |
+| **Wangari Maathai** (1940–2011) | Kenyan environmental and civic organiser; Nobel Peace laureate | An example of resilience built by citizens rather than by governments or contractors. |
+| **Tim Berners-Lee** (born 1955) | Inventor of the World Wide Web | Anchors the networked society that later continuity systems have to serve. |
+| **Angela Merkel** (born 1954) and **Barack Obama** (born 1961) | German Chancellor and US President in the 2000s and 2010s | Their real political eras form the context of public policy debates. |
+
+**At the table.** A character writing a thesis, preparing testimony or giving a lecture might quote any of these people's real public words. They do not appear as NPCs with secret knowledge.
+
+---
+
+## Part II — The Blackbox-era public figures
+
+These are the people most associated in the public mind with the Blackbox legacy and its scandals. Between them they cover the main public episodes: Port Meridian, Harrowgate, the oversight reforms and the long argument about custody of records.
+
+### Nadia Serrano — the Harrowgate whistleblower
+
+**Born:** 1979 (proposed). **Home region:** Grew up in Albuquerque, New Mexico; lives in the Washington, D.C., area (proposed).
+**Affiliations:** Former technical auditor for a contractor operating a Blackbox-related system; now an independent compliance consultant (proposed).
+
+**Career.** Serrano trained in computer science and information assurance and spent most of her early career auditing access controls for large contractors. By the mid-2010s she was a technical auditor whose job was to check that the people using a sensitive system were allowed to. In 2016 she preserved access logs that she believed showed civilians being monitored far beyond lawful authority, and submitted them through protected reporting channels. When those channels did not act in time, she took them to independent investigators. The resulting scandal became the Harrowgate Affair.
+
+**What people say.** To supporters she is the person who proved that oversight rules could be enforced and paid for it with her career. To critics she bypassed procedures meant to protect sensitive systems and set a dangerous precedent. Some former colleagues admire her privately and will not say so publicly.
+
+**What the record shows.** Court records and hearing transcripts confirm that the logs she preserved were authentic and that significant parts of her complaint were substantiated. Some allegations attributed to her by later commentators were never hers. She has never claimed to know the origins of the systems she audited, and she repeats that point in interviews.
+
+**Since 2016.** She testified at two hearings, was named in civil litigation she eventually won, and now advises local governments and smaller firms on audit trails and whistleblower procedures. She declines most media requests. She is wary of anyone who claims to have "more Harrowgate documents", because forgeries have followed her for a decade.
+
+**Relationships.** Professional respect for **Elias Ward**, whose reporting she credits with protecting her by insisting on corroboration. Occasional co-panellist with **Leena Okafor** on record-custody reform.
+
+**At the table.**
+- **Contact:** Will talk to investigators with a credible, documented question about access controls. She will not talk to anyone who opens with conspiracy theories.
+- **Records:** Public hearing testimony (2016–2017); her published audit-practice guide (2021, proposed); civil court filings.
+- **Hook:** Someone is circulating a new "Serrano file" in 2025, apparently tied to the Orion Data Dispute. She says it is fake. Is it?
+
+### Elias Ward — the careful journalist
+
+**Born:** 1971 (proposed). **Home region:** Baltimore, Maryland (proposed).
+**Affiliations:** Former staff reporter at a national daily; now an independent investigative journalist and lecturer (proposed).
+
+**Career.** Ward started on a city desk covering procurement and courts, and built a reputation for patience rather than scoops. He covered the late stages of the Port Meridian dispute as a young reporter and the Greybridge Hearings as a veteran. His Harrowgate series of 2016 was carefully corroborated: every key claim had at least two independent supports. When copycat "Harrowgate documents" began circulating, he published a widely read guide to spotting fabricated records.
+
+**What people say.** Admired as the model of verification-first reporting. Criticised by some activists as too cautious, and by some officials as a man who made a career out of their worst day.
+
+**What the record shows.** His published corrections, four in thirty years (proposed), are a matter of public record, and he discusses them openly. He does not publish claims about undisclosed continuity arrangements without supporting evidence.
+
+**Not to be confused with** Elias Mercer of Heritage Ranch. The shared first name is a coincidence.
+
+**Relationships.** Long-standing source relationship with **Daniel Rusk**; mentor to **Nia Park** (from the Core world foundation notes); professional friendship with **Rina Mercado**.
+
+**At the table.**
+- **Contact:** Teaches a verification workshop. A character who attends may gain an introduction.
+- **Records:** The Harrowgate series archive; his fabricated-document guide; his notebooks, which he says he will donate to a university archive "when I stop needing them".
+- **Hook:** Ward has been sent a box of Orion documents and is sitting on them because he cannot verify them. He needs help, and he is very particular about who he trusts.
+
+### Martin Kessler — the guarded official
+
+**Born:** 1948 (proposed). **Home region:** Northern Virginia (proposed).
+**Affiliations:** Former senior continuity official; retired; occasional speaker at policy forums (proposed).
+
+**Career (public).** Kessler spent a long career in government continuity and emergency planning, rising to senior posts in the 1990s. Public records show he left sensitive work around the turn of the century. He resurfaced in the 2010s as a speaker at policy forums on institutional memory and the legal ambiguity of emergency powers.
+
+**What people say.** Some see him as an honest old hand warning about systems no one fully understands. Others think his careful, evasive answers mean he knows far more than he says. Online, he is the subject of elaborate theories.
+
+**What the record shows.** Very little. His public remarks are precise and sometimes evasive. He has never been charged with anything. Speculation about him far exceeds what is documented, and his guarded testimony **should not be treated as a confession**. The public record about his departure from sensitive work is incomplete. (GM: see the GM Secret History.)
+
+**Relationships.** Publicly cordial with former colleagues. Appears on panels with reformers and defenders of continuity systems alike.
+
+**At the table.**
+- **Contact:** Hard to reach; speaks at one or two forums a year. He answers questions about general principles and deflects questions about specific programs.
+- **Records:** Forum transcripts (2012–2025); his name on declassified 1990s organisational charts.
+- **Hook:** A historian working on the 1990s wants to interview him and has been refused three times. Kessler is in his late seventies; whatever he knows will not wait forever.
+
+### Leena Okafor — the reformer of records
+
+**Born:** 1969 (proposed). **Home region:** Born in Houston, Texas, to Nigerian-American parents; lives in Philadelphia (proposed).
+**Affiliations:** Former compliance analyst in procurement oversight; independent consultant to local governments on records and audit reform (proposed).
+
+**Career (public).** Okafor began her career in procurement oversight in the 1990s and later moved into compliance consulting. Her public work since the 2000s focuses on unglamorous things: who holds custody of a record, how long it must be kept, how an audit trail should be written so that someone twenty years later can follow it. Cities and counties hire her after something has gone wrong.
+
+**What people say.** Respected by auditors, archivists and reform-minded officials. Little known outside those circles. Some people who know her career say she does not like to talk about the early part of it, and that has led to speculation.
+
+**What the record shows.** Her consulting reports, conference papers and model retention schedules are public and widely used. She has never publicly discussed specific classified programs. (GM: see the GM Secret History for her earlier career.)
+
+**Not to be confused with** Dana Okafor, oversight counsel in the Core world foundation, or Samuel Okafor, the pregenerated nurse. No family relationship is established (proposed: none).
+
+**Relationships.** Professional ally of **Nadia Serrano** and **Adewale Bako**. Has testified before committees at which **Martin Kessler** also appeared; neither has ever publicly referred to the other.
+
+**At the table.**
+- **Contact:** Reachable through professional associations; generous with time for anyone fixing a records problem.
+- **Records:** Her model retention schedule (2009, proposed); consulting reports for several municipalities.
+- **Hook:** A county in the campaign hires her after losing a decade of maintenance records. She thinks it was negligence. The characters may find otherwise.
+
+### Daniel Rusk — the voice of the docks
+
+**Born:** 1960 (proposed). **Home region:** The fictional Port Meridian, where he worked for twenty-five years (proposed).
+**Affiliations:** Port-union representative; later a national advocate for worker protections in emergency contracting (proposed).
+
+**Career.** Rusk was a crane operator and shop steward when the Port Meridian modernisation project began. In the aftermath of the 1998 dispute, he became the public face of workers who had lost shifts, been reassigned or been asked to sign confidentiality agreements they did not understand. He spent the next decade pressing for records access and transparent chains of custody in emergency contracts. He testified at the Greybridge Hearings in 2024.
+
+**What people say.** To dockworkers, he is the man who kept asking questions. To some contractors, he is a professional agitator. Many neutral observers simply find him persuasive.
+
+**What the record shows.** His disputes with contractors are political, and he has never claimed that all contractors are corrupt. Union archives hold his correspondence, meeting minutes and an extensive file of records requests, many still unanswered.
+
+**Relationships.** Source and friend of **Elias Ward**. Admirer of **Leena Okafor**'s retention work.
+
+**At the table.**
+- **Contact:** Retired, talkative and still angry. He will help anyone who wants to understand Port Meridian, starting with the workers' side.
+- **Records:** Union newsletter archive; his personal file of records requests, 1998–2024.
+- **Hook:** A subcontract from 1998 that Rusk has been chasing for twenty-five years has turned up in the Orion documents.
+
+### Dr. Amara Bell — the logistics scholar
+
+**Born:** 1966 (proposed). **Home region:** Atlanta, Georgia (proposed).
+**Affiliations:** Professor of public-health logistics at a fictional university; adviser to emergency-management associations (proposed).
+
+**Career.** Bell's studies from 2005 to 2023 compare emergency supply chains across many disasters, including the Indian Ocean tsunami, Hurricane Katrina and the COVID-19 pandemic. Her central finding, that stockpiles fail without trusted last-mile distribution, is now standard teaching. She is known in professional circles, not in celebrity media.
+
+**What people say.** Colleagues regard her as rigorous and impatient with easy answers. Contractors sometimes find her findings inconvenient.
+
+**What the record shows.** Published research, conference keynotes and advisory reports. She has publicly criticised some Blackbox-derived systems for rigidity during the 2020 pandemic while crediting others with real successes.
+
+**Relationships.** Has co-authored with **Yuki Tanabe**. Has cited **Sofia Valdez**'s county-level work.
+
+**At the table.**
+- **Contact:** Can explain any campaign's supply problem in an afternoon; will want data in return.
+- **Records:** Her comparative study series; her pandemic-era advisory memos (2020–2021).
+- **Hook:** She has noticed a pattern in recent regional supply delays that does not fit any of her models.
+
+### Rina Mercado — the Philippine investigator
+
+**Born:** 1984 (proposed). **Home region:** Tacloban, Leyte; based in Manila (proposed).
+**Affiliations:** Independent investigative reporter; contributor to Philippine and international outlets (proposed).
+
+**Career.** Mercado grew up in Tacloban and covered the reconstruction that followed Typhoon Haiyan (real, 2013) as a young reporter. Her work examines public-private disaster contracts, coastal reconstruction and maritime supply chains, built on local sources and Filipino priorities. Her reporting on the aftermath of the 2022 Strait Lantern Disruption made her known regionally.
+
+**What people say.** Fearless to her readers; a nuisance to some contractors and local officials. She has received threats and published anyway.
+
+**What the record shows.** A body of careful, documented reporting. Her stories are entry points for international campaigns that do not depend on American institutions.
+
+**Relationships.** Professional friendship with **Elias Ward**; source relationships with fishing cooperatives and coast guard personnel.
+
+**At the table.**
+- **Contact:** Will trade information with characters who can help her verify claims abroad.
+- **Records:** Her reconstruction-contract series; Strait Lantern reporting.
+- **Hook:** A reconstruction contractor she investigated has reappeared under a new name, bidding on maritime communications work.
+
+### Adewale Bako — the engineer of repair
+
+**Born:** 1975 (proposed). **Home region:** Born in Ibadan, Nigeria; works between Lagos and international conferences (proposed).
+**Affiliations:** Civil-infrastructure engineer and consultant; frequent conference speaker (proposed).
+
+**Career.** Bako has spent his career on water, power and transport systems in West Africa and elsewhere. He argues for repairable systems, locally trained technicians and transparent maintenance contracts, and against dependence on proprietary continuity systems that only their vendors can fix. His talks are widely shared among engineers.
+
+**What people say.** Inspiring to young engineers and local officials; a sharp critic in the eyes of vendors.
+
+**What the record shows.** Engineering papers, talks and project reports. He was a prominent voice in the 2023 sovereignty debates over infrastructure investment.
+
+**Relationships.** Allied with **Leena Okafor** on maintenance records; has publicly debated Cindrix and Vantrell Group representatives.
+
+**At the table.**
+- **Contact:** Will help any community that wants to understand and maintain its own systems.
+- **Records:** His conference talks; a maintenance-contract template he publishes freely.
+- **Hook:** A city he advised cannot get the source documentation for a system it paid for.
+
+### Yuki Tanabe — the teacher of signals
+
+**Born:** 1973 (proposed). **Home region:** Sendai, Japan; spends part of each year in the US Pacific Northwest (proposed).
+**Affiliations:** Disaster-communications instructor; author of public training materials (proposed).
+
+**Career.** Tanabe trained volunteer radio teams after the 2011 Tōhoku earthquake and tsunami (real) and took part in international follow-ups to the fictional 2012 Cascadia Continuity Review. Their freely available training material on interoperable emergency communication is used by volunteer teams and municipal responders in many countries, including ORG-03-style networks.
+
+**What people say.** Universally liked among radio volunteers. Rarely controversial.
+
+**What the record shows.** Training manuals, workshop recordings and exercise reports.
+
+**Relationships.** Co-author with **Dr. Amara Bell**; has trained teams in Calder County (proposed).
+
+**At the table.**
+- **Contact:** Runs workshops; a character who completes one has met Tanabe.
+- **Records:** Their training manual; exercise after-action reports.
+- **Hook:** During a training exercise, Tanabe's team picked up a scheduled transmission in an old format they could not identify.
+
+---
+
+## Part III — Regional figures: Texas and Heritage Ranch
+
+### Elias Mercer — founder of Heritage Ranch
+
+**Born:** 1964. **Home region:** Rural west-central Texas.
+**Affiliations:** Founder and recognised leader of Heritage Ranch.
+
+**Career.** A former military logistics officer, Mercer bought an existing 135-acre working cattle ranch in 2008 expressly to build a survivalist compound. He planned residences, storage, workshops and preparedness infrastructure from the start, and kept the cattle operation as a source of both food and income. The community he built emphasises faith, work, practical skills, local charity and voluntary participation.
+
+**What people say.** Admirers call him a serious community builder who helps his neighbours. Critics point to the ranch's social isolation and the concentration of authority around him and his family.
+
+**What the record shows.** Decades of public talks, local press coverage and community events. At the 2024 regional preparedness forum he praised neighbouring communities and voluntary mutual aid. He has repeatedly said people should be free to leave and that help should never require conversion or submission. Nothing in the public record establishes the ranch as a criminal enterprise.
+
+**In January 2026.** Sixty-one or sixty-two. Still the recognised founder, but delegating much of daily life to his children.
+
+**At the table.**
+- **Contact:** Hospitable to respectful visitors; enjoys talking about cattle, logistics and scripture.
+- **Records:** Recordings of his talks; local newspaper profiles; the ranch's founding documents (as filed with the county, proposed).
+
+### Nathan Mercer — security and logistics
+
+**Born:** 1985. **Affiliations:** Heritage Ranch; organiser of security, emergency drills, transport and access.
+
+**Public profile.** By 2026 Nathan runs much of the ranch's security and logistics. He is competent, organised and increasingly uncompromising in what he says. He argues that porous boundaries invite theft and disorder. At the 2024 forum he called for stronger perimeter and supply-chain control. Some longtime members worry that his idea of security is more coercive than his father's. In Core he operates within the law and within his father's authority.
+
+**Known disputes.** A public disagreement with **Caleb Voss** over access restrictions on shared roads.
+
+**At the table.** Characters may meet him at a preparedness workshop or a road-access meeting. He respects competence and dislikes being questioned in public.
+
+### Rebecca Mercer — teacher and administrator
+
+**Born:** 1989. **Affiliations:** Heritage Ranch; teaching, worship, recruitment, family programmes and internal administration.
+
+**Public profile.** Rebecca is a skilled teacher, organiser and speaker. Supporters credit her with making the community more organised; critics argue that dissent is becoming less welcome. At the 2024 forum she argued that membership carries obligations beyond those of an ordinary club or church. Claims about her private intentions remain unproven in the public record.
+
+**At the table.** Characters may meet her at a recruitment event, a school board discussion or a community dinner. She is persuasive and listens carefully.
+
+### Pastor Miriam Cole — independent minister
+
+**Born:** 1958 (proposed). **Home:** A small town near the ranch (proposed).
+
+Cole leads an independent rural congregation. She has cooperated with Heritage Ranch on food and storm-relief drives and publicly disagrees with any suggestion that religious conformity should be a condition of receiving help. She is trusted across the county because she helps everyone.
+
+**At the table.** **Contact:** a natural first stop for characters new to the area. **Records:** her congregation's relief logs, which record who helped whom during storms and the pandemic.
+
+### Caleb Voss — cooperative organiser
+
+**Born:** 1977 (proposed). **Home:** A third-generation ranching family adjoining the county road (proposed).
+
+Voss organises a ranching cooperative that shares equipment and labour among independent farms. He defends his neighbours' autonomy and fair access to roads and markets. His public disagreement with Nathan Mercer over access restrictions is a grounded local conflict, not a conspiracy.
+
+**At the table.** **Contact:** knows every road and every family. **Records:** cooperative minutes; correspondence with the county about road access.
+
+### Sofia Valdez — emergency manager
+
+**Born:** 1981 (proposed). **Home:** County seat near the ranch (proposed).
+
+Valdez is a county-level emergency-management specialist and regular regional conference speaker. She welcomes volunteer capacity, including the ranch's, while insisting on inspection, accountability and lawful limits. She distinguishes legitimate volunteer preparedness from unaccountable private enforcement, and says so in public.
+
+**At the table.** **Contact:** the official most likely to listen to characters with a public-safety concern. **Records:** county exercise reports; correspondence with volunteer organisations.
+
+---
+
+## Part IV — Figures from the Core world foundation
+
+The Core world and campaign foundation notes propose several other recurring figures, including **Dana Okafor** (principled oversight counsel), **Victor Hale** (retired procurement specialist who rationalises a past omission) and **Nia Park** (reporter who verifies evidence before publication). Those notes remain the source for them; this register records only that they exist in the same public world as the figures above, and that **Nia Park** has trained under **Elias Ward** (proposed).
+
+---
+
+## Relationship web
+
+| Person | Strong ties | Tensions |
+|---|---|---|
+| Nadia Serrano | Elias Ward, Leena Okafor | Defenders of continuity systems; document forgers |
+| Elias Ward | Daniel Rusk, Rina Mercado, Nia Park | Activists who find him too slow |
+| Martin Kessler | Former colleagues (unnamed) | Historians and reformers seeking interviews |
+| Leena Okafor | Nadia Serrano, Adewale Bako | Unexplained silence about early career |
+| Daniel Rusk | Elias Ward | Port Meridian contractors |
+| Dr. Amara Bell | Yuki Tanabe, Sofia Valdez (by citation) | Vendors of rigid systems |
+| Rina Mercado | Elias Ward; Philippine fishing cooperatives | Reconstruction contractors |
+| Adewale Bako | Leena Okafor | Proprietary-system vendors |
+| Yuki Tanabe | Dr. Amara Bell; volunteer radio networks | — |
+| Elias Mercer | Pastor Miriam Cole (cooperative, cordial) | His children's direction, in emphasis |
+| Nathan Mercer | Ranch security staff | Caleb Voss |
+| Rebecca Mercer | Ranch teachers and families | Former members who left |
+| Miriam Cole | Most of the county | Conditional aid |
+| Caleb Voss | Independent farms | Nathan Mercer |
+| Sofia Valdez | Credible volunteer groups | Unaccountable private enforcement |
+
+---
+
+## Reconciliation register for this draft
+
+**Used as established:** all names, roles and public descriptions from `02` and the Core manuscript; Mercer birth years, 2008 founding, 135-acre parcel, 2024 forum positions and 2025 controversy; real figures in real roles only.
+
+**New and proposed:** birth years for all fictional non-Mercer figures; home regions; Serrano's post-2016 consulting and audit-practice guide; Ward's Port Meridian and Greybridge coverage, correction count and Orion box; Kessler's age and forum history; Okafor's family background and model retention schedule; Rusk's crane-operator background and Greybridge testimony; Mercado's Tacloban background and Haiyan coverage; Tanabe's Tōhoku and Cascadia work and Calder County training; Ward mentoring Nia Park; all hooks.
+
+**Firewall checks:** No GM-only facts about Kessler's or Okafor's earlier careers, Serrano's knowledge of program origins, or Mercer private motives appear. No Signal Lost or Dead Zone outcomes appear. Real figures carry no invented biography.
+
+
+---
+
+Source: [History/Shared/04-HISTORICAL-LOCATIONS.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/main/History/Shared/04-HISTORICAL-LOCATIONS.md) · blob `45033bab1f95e79f32fb486eade3f6a81bd65a00`.
+
+# Historical locations and geography
+Player-facing gazetteer. Do not invent coordinates or equate fictional regions with real counties.
+
+## Real historical anchors
+**Washington, D.C., United States:** National archives, legislative hearings, courts, and public debate over emergency powers.
+**Brussels, Belgium:** International policy discussions and institutional coordination; invented Blackbox meetings must be distinguished from actual EU or NATO proceedings.
+**Geneva, Switzerland:** Humanitarian and diplomatic institutions; a plausible conference setting, not a claim that real organizations endorsed Blackbox.
+**Berlin, Germany:** Cold War division and reunification create layers of physical infrastructure and archival memory.
+**Manila, Philippines:** Port commerce, disaster response, journalism, and municipal governance support Philippine-led campaigns.
+**Cascadia, United States/Canada:** Broad Pacific Northwest regional context for seismic risk and fictional continuity review.
+**Clarksville, Tennessee, United States, and Fort Campbell, Kentucky, United States:** Real civilian and military geography usable as background without attributing fictional wrongdoing to actual personnel.
+
+## Fictional historical sites
+**Port Meridian:** Historical designation tied to the 1998 contract dispute. Location and jurisdiction must be established in its own dossier before map placement.
+**Harrowgate:** Historical designation for the 2016 surveillance scandal. Not necessarily one town; avoid assigning an unsupported jurisdiction.
+**Greybridge:** Designation associated with the 2024 hearings; its exact institutional venue remains to be established.
+**Briar Hollow, West Virginia:** Approved fictional starter town in an intentionally unnamed county. Distinct from Calder County and Zero Day.
+**Calder County:** Established sample region containing Fenwick and Alder Crossing, with its own emergency infrastructure and Zero Day associations.
+**Aldane Coast:** Established fictional coast with Port Aldane and Kestrel Bay.
+**Ridgeback Highlands:** Established fictional mountain region with Hollis Gap and its hydroelectric infrastructure.
+
+## Heritage Ranch, Texas
+**Placement:** Fictional rural west-central Texas county, broadly between real Abilene and San Angelo, without assigning a real county.
+**Founding parcel:** Existing **135-acre cattle ranch**, acquired by Elias Mercer in 2008 for the express purpose of creating a survivalist compound. Livestock supports food independence and finances construction and operations.
+**Core facilities:** Ranch entrance with timber HERITAGE RANCH sign; cattle pasture and handling facilities; residences; meeting/worship space; maintenance shops; food storage; agricultural work areas; and security/communications infrastructure added as the project develops. Facility footprints and capacities require a separate map.
+**Regional relationships:** Independent farms, local roads, neighboring congregations, county offices, emergency volunteers, and small businesses. Land use must remain physically credible: 135 acres does not support an entire county's population.
+**2029 change:** Under Nathan and Rebecca, a new entrance bears THE HERITAGE SETTLEMENT.
+**Dead Zone:** Original parcel remains the historical capital; broader territorial control extends over additional holdings and subordinate settlements. It is not a 135-acre county.
+
+## Gazetteer editorial standard
+For every future site record specify real/fictional status, era, map reference when established, physical features, governance, economic role, named residents, at least two historical incidents, and publicly discoverable sources.
+
+
+---
+
+Source: [History/Shared/04A-HISTORICAL-LOCATIONS-IN-DEPTH.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/main/History/Shared/04A-HISTORICAL-LOCATIONS-IN-DEPTH.md) · blob `87486abcb776a422d8c425c1b87ba6ac99fcca3d`.
+
+# Blackbox Protocol: Places of History
+## An in-depth player-facing gazetteer of the Core world, 1 January 2026
+
+**Setting:** Blackbox Protocol (Core)
+**Status:** Expanded draft. Supplements `04-HISTORICAL-LOCATIONS.md`, the places section of `History/Core/BLACKBOX-PROTOCOL-ALTERNATE-HISTORY.md`, `World/Setting/CORE-WORLD-AND-CAMPAIGN-FOUNDATION.md` and `World/Setting/REGIONS-AND-SETTLEMENTS.md`; replaces none of them. Those sources win any conflict. Points of interest, residents and incidents marked **(proposed)** are new in this draft.
+**Audience:** Player-safe, as of 1 January 2026.
+**Fiction notice:** Real cities, regions and installations are used as geography and public context only. No real institution, agency, military unit, company or community is implied to have taken part in fictional programs or wrongdoing. No coordinates are invented, and no fictional region is identified with a real county.
+**Rules notice:** Setting history only. Service ratings, where mentioned, come from the regions file and are not changed here.
+
+---
+
+## How to use this gazetteer
+
+Each entry follows the gazetteer standard set in `04`:
+
+- **Status** (real or fictional) and **era** coverage;
+- **Map reference** where one exists, or a note that none is established;
+- **Physical features**;
+- **Governance**;
+- **Economic role**;
+- **Named residents** (fictional only);
+- **Two or more historical incidents** tied to the place;
+- **Publicly discoverable sources** a character can use.
+
+Entries are grouped by how they appear in play: real anchor cities, fictional historical designations, and fictional campaign locations.
+
+Core is the era that sets up the other two. Every place here is a functioning place in 2026. The gazetteer notes, without spoilers, what each place depends on, because those dependencies are what later campaigns test. Nothing here predicts what happens to any of them.
+
+---
+
+## Part I — Real anchor cities and regions
+
+These places exist. Characters can walk their real streets, visit their real archives and meet fictional residents there. Invented meetings, offices and incidents are always identified as invented.
+
+### Washington, D.C., United States — the Oversight Corridor
+
+**Status:** Real. **Era:** Core, with archival roots back to 1962.
+**Physical features:** The federal core, museums, research libraries and the neighbourhoods beyond them, where most residents actually live.
+**Governance:** Federal government; District government.
+**Economic role:** Government, contracting, advocacy, law, journalism, research.
+**Named residents (fictional):** **Dana Okafor**, principled committee counsel; **Victor Hale**, retired procurement specialist who rationalises a past omission; **Nia Park**, reporter who verifies before publishing (all from the Core world foundation); **Nadia Serrano**, who lives in the region (proposed).
+**Historical incidents (fictional):**
+- Committee hearings during the 1996–1997 Civilian Boundary Debate.
+- Harrowgate hearings and prosecutions, 2016–2018.
+- US sessions of the Greybridge Hearings, 2024.
+- An oversight committee receiving conflicting testimony about an old continuity-related contract (2025–2026, Core world foundation).
+**Sources:** Hearing transcripts; court dockets; national archives; advocacy-group reports; newspaper archives.
+**At the table:** Authenticate a document, protect a lawful whistleblower, identify a forged leak, represent an accused official.
+
+### Brussels, Belgium
+
+**Status:** Real. **Era:** Core.
+**Physical features:** A compact capital housing international institutions, think tanks, embassies and a large press corps.
+**Governance:** Belgian federal, regional and city governments; host to international bodies.
+**Economic role:** Diplomacy, policy, law, lobbying, media.
+**Historical incidents (fictional):**
+- Parliamentary challenges to the Meridian Accords from European members, 2004–2006 (debated in national capitals; Brussels-based commentators led the public argument, proposed).
+- European data-protection and procurement debates during the 2023 Sovereignty Reviews.
+**Rule:** Invented Blackbox-related meetings in Brussels must be distinguished from real EU or NATO proceedings, which have no role in fictional programs.
+**Sources:** Policy papers; press archives; conference programmes.
+
+### Geneva, Switzerland
+
+**Status:** Real. **Era:** Core.
+**Physical features:** A lakeside city of humanitarian and diplomatic institutions, conference centres and hotels.
+**Economic role:** Diplomacy, humanitarian coordination, finance, conferences.
+**Historical incidents (fictional):**
+- A recurring professional conference on emergency logistics where **Dr. Amara Bell** and **Adewale Bako** have both given keynotes (proposed).
+- Side meetings during humanitarian forums at which Meridian Accords implementation was discussed (proposed).
+**Rule:** A plausible conference setting; no claim that any real organisation endorsed Blackbox.
+**Sources:** Conference proceedings; humanitarian reports; press coverage.
+
+### Berlin, Germany
+
+**Status:** Real. **Era:** Core, with Cold War layers.
+**Physical features:** Remnants of the Wall, Cold War bunkers and infrastructure, archives of divided-era institutions, a modern capital built on top.
+**Economic role:** Government, culture, technology, tourism.
+**Historical incidents:**
+- **1989 (real):** The Wall opens; the end of division changes every security assumption.
+- **Early 1990s (fictional):** Planners worry about inherited infrastructure, archives and displaced technical staff, amid changing public institutions.
+**Sources:** Real public archives of the divided city; museums; fictional memoirs of continuity planners who visited (proposed).
+**At the table:** Archival research, heritage tourism, and the physical texture of Cold War continuity planning.
+
+### Manila, Philippines — the Harbor Ledger
+
+**Status:** Real. **Era:** Core.
+**Physical features:** A dense, dynamic capital on Manila Bay; port and ferry terminals; markets; universities; media offices.
+**Governance:** National government; Metro Manila cities; barangays at the neighbourhood level.
+**Economic role:** Commerce, shipping, government, education, media.
+**Named residents (fictional):** **Dr. Isabel Reyes**, communications researcher; **Ramon dela Cruz**, port safety investigator; **Celina Bautista**, cooperative organiser protecting fishing livelihoods (Core world foundation); **Rina Mercado**, investigative reporter (proposed base).
+**Historical incidents:**
+- **1997 (real):** The Asian financial crisis reaches the Philippines.
+- **2013 (real):** Typhoon Haiyan devastates the Visayas; reconstruction contracts become a subject of reporting.
+- **2022 (fictional):** The Strait Lantern Disruption; Manila debates who should be trusted with regional communications.
+- **2025–2026 (fictional):** Disputed cargo records threaten a locally managed coastal communications upgrade (Core world foundation).
+**Principle:** Filipino characters lead local decisions. A foreign contractor is a possible partner or obstacle, never the centre of the story.
+**Sources:** Port records; Philippine press archives; university research; Mercado's reporting.
+
+### Pittsburgh, Pennsylvania, United States — the River Exchange
+
+**Status:** Real. **Era:** Core.
+**Physical features:** Three rivers, bridges, former steel sites, universities, hospitals.
+**Economic role:** Healthcare, education, technology, logistics.
+**Historical incidents (fictional):** A bridge sensor failure and fraudulent invoices in an infrastructure project; the faulty equipment and the fraud need not share a culprit (Core world foundation).
+**Sources:** Engineering inspection reports; procurement filings; local press.
+
+### London, United Kingdom — the Ledger House
+
+**Status:** Real. **Era:** Core.
+**Physical features:** Financial districts, courts, universities, archives, historic neighbourhoods.
+**Economic role:** Finance, law, journalism, science, civil society.
+**Named residents (fictional):** **Amara Singh**, forensic accountant; **Peter Wren**, company secretary guarding lawful client confidentiality; **Dr. Oliver Price**, cybersecurity scholar (Core world foundation).
+**Historical incidents (fictional):**
+- Vantrell Group-linked acquisitions financed through London-listed vehicles during the 2007–2009 consolidation (proposed; lawful in themselves).
+- An acquisition that obscures who owns a data-storage subcontractor (Core world foundation).
+**Sources:** Company filings; court records; financial press.
+
+### Nairobi, Kenya — the Resilience Lab
+
+**Status:** Real. **Era:** Core.
+**Physical features:** Innovation hubs, research partnerships, transit corridors, markets.
+**Economic role:** Technology, research, logistics, regional partnerships.
+**Named residents (fictional):** **Wanjiku Mwangi**, systems engineer and project founder; **David Otieno**, procurement auditor; **Leila Hassan**, emergency-response coordinator (Core world foundation).
+**Historical incidents (fictional):**
+- Kenyan participation in the 2023 Sovereignty Reviews over communications investment terms (proposed).
+- A locally designed emergency communications pilot squeezed by conflicting investor terms (Core world foundation).
+**Principle:** Local innovation drives the story.
+
+### Cascadia, United States and Canada
+
+**Status:** Real region. **Era:** Core.
+**Physical features:** The Pacific Northwest coast and Cascade mountains, the Cascadia Subduction Zone offshore, ports, hydroelectric dams, forests, cities and isolated rural and tribal communities.
+**Economic role:** Ports, technology, timber, agriculture, hydroelectric power.
+**Historical incidents (fictional):** The 2012 Cascadia Continuity Review exercise and its unresolved dispute over private technical records.
+**Named residents (fictional):** **Yuki Tanabe** spends part of each year here (proposed).
+**Sources:** After-action reports; engineering papers; budget hearings; local preparedness plans.
+
+### Clarksville, Tennessee, and Fort Campbell, Kentucky, United States
+
+**Status:** Real. **Era:** Core.
+**Physical features:** A growing city on the Cumberland River and a major Army installation on the state line.
+**Economic role:** Military, veteran and family services, logistics, education, retail.
+**Use:** Real geography for fictional civilian, veteran, family and logistics stories. Fictional characters and incidents here imply no real military misconduct or endorsement. No fictional Blackbox incident is placed at Fort Campbell.
+**Sources:** Local press; veteran organisations; public information.
+
+---
+
+## Part II — Fictional historical designations
+
+These names belong to public history, but they are **designations, not settled map locations**. Their placement must be fixed in dedicated dossiers before anyone puts them on a map.
+
+### Port Meridian
+
+**Status:** Fictional. **Era:** Core; dispute in 1998.
+**Map reference:** None established. An international port; country and jurisdiction pending a location dossier.
+**Physical features (proposed):** A deep-water harbour; container terminals built in the 1998 modernisation and still working in 2026; older break-bulk piers; a union hall; a working waterfront neighbourhood.
+**Governance:** A port authority under national and municipal law (details pending).
+**Economic role:** Shipping, logistics, emergency logistics capacity.
+**Named residents (fictional):** **Daniel Rusk**, retired crane operator and union representative.
+**Historical incidents:**
+- 1998 contract dispute; bid protests; worker reassignments.
+- 2000–2003 records-access litigation.
+- 2024 Rusk testimony at Greybridge.
+**Sources:** Union archives; shipping manifests; litigation records; redacted review summaries.
+**At the table:** The best-documented public entry point to the Blackbox legacy.
+
+### Harrowgate
+
+**Status:** Fictional designation. **Era:** Core; scandal in 2016.
+**Map reference:** None. The name attaches to the scandal and its proceedings, not necessarily to one town.
+**What it is:** The label for the 2016 unlawful-surveillance scandal, its hearings, prosecutions and reforms.
+**Sources:** Court records; hearing transcripts; Elias Ward's series.
+**Rule:** Do not assign it a jurisdiction without a location dossier.
+
+### Greybridge
+
+**Status:** Fictional designation. **Era:** Core; hearings in 2024.
+**Map reference:** None. The name identifies the hearing series in several countries, not a city.
+**Sources:** Public transcripts; committee reports.
+**Rule:** Do not invent a city or national venue without a location record.
+
+---
+
+## Part III — Fictional campaign locations
+
+### Briar Hollow, West Virginia
+
+**Status:** Fictional town in a real state; county intentionally unnamed. **Era:** Core starting town (approved).
+**Map reference:** None established. Appalachian West Virginia.
+**Physical features:** Forest roads, a ridge overlook, an old rail spur, former industrial sites, a small town centre.
+**Governance:** Town government; countywide authorities, courts and records appear when needed. The county is never named.
+**Economic role:** Local businesses, public services, remnants of industry, commuting.
+**Named residents (fictional, Core world foundation):** **Sheriff Helen Mercer**, accountable to the community (no relation to the Texas Mercers); **Owen Pike**, surveyor whose records conflict with an online map; **Ruth Calder**, local historian who resists sensational claims (no relation to Calder County).
+**Points of interest:** County courthouse; volunteer fire hall; ridge overlook; old rail spur; family-owned diner.
+**Historical incidents:**
+- A historic utility easement recorded decades ago, now disputed (Core world foundation).
+- A land transfer and road closure that generate contradictory rumours (2025–2026).
+- A faded reference to an old federal continuity contract in county records, an optional thread (Core world foundation).
+**Sources:** County property records; Ruth Calder's local history files; the closure notice; old maps.
+**Dependencies (for later-era reference, not prediction):** one main access road, a county utility network and volunteer responders.
+**Distinct from:** Calder County, Port Meridian, Heritage Ranch and Zero Day.
+
+### Calder County (Region 1)
+
+**Status:** Fictional region. **Era:** All three; Core state described here.
+**Map reference:** Region R1 in the regions file.
+**Physical features:** A river valley with farmland and low hills; a state highway and rail line crossing at the county seat; four seasons with snowy winters.
+**Infrastructure:** A county grid with one substation per town; a county emergency radio and alert system on a hilltop site; treated river water; a regional hospital.
+**Governance:** County government and town councils.
+**Economic role:** Grain, dairy, timber, a quarry; farming, light industry, commuters.
+**Organisations:** ORG-01 holds the utility and alert contract; ORG-02 supplies guards and trucking; ORG-03 runs the county volunteer corps.
+**Settlements:**
+- **Fenwick (county seat):** about 12,000 people; town hall, county emergency operations centre, regional hospital of about 60 beds, high school, rail yard, warehouse district. Services all at 5–6. Hooks: Zero Day's briefing site; records fraud; a hospital supply shortage; a quiet rail-yard theft ring.
+- **Alder Crossing (farm town):** about 1,800 people; grain elevator, feed store, volunteer fire company, diner, elementary school. Services 5–6 except healthcare 3 (clinic two days a week). Hooks: feed-store gossip; a failing grain elevator; a stranded cross-country driver.
+**Historical incidents (proposed):**
+- The 1990s installation of the hilltop alert system under a county contract later taken over by ORG-01.
+- A spring flood in the late 2010s that tested the volunteer corps and alert system.
+- **Yuki Tanabe** running a radio training course for the volunteer corps.
+**Sources:** County minutes; ORG-01 contract filings; ORG-03 training records; local newspaper.
+**Dependencies:** fuel for the hospital generator, the rail line, the alert contract.
+
+### Aldane Coast (Region 2)
+
+**Status:** Fictional region. **Map reference:** Region R2.
+**Physical features:** A sheltered bay, rocky coast, deep-water port and inland marshes; mild, damp climate with autumn storms.
+**Infrastructure:** Port cranes and rail spur; municipal grid fed from the regional network; reservoir water; harbour radio station.
+**Economic role:** Shipping, fishing, cargo handling, salt, tourism.
+**Organisations:** ORG-02 runs port security and trucking; ORG-01 holds the water and port-controls contract; ORG-03 operates the harbour rescue corps.
+**Settlements:**
+- **Port Aldane:** about 60,000 people; container terminal, ferry, hospital, university campus, dense downtown. Services 5–6; strongly dependent on imports. Hooks: smuggling; a port-controls fault; missing cargo manifests; a research grant dispute.
+- **Kestrel Bay:** about 900 people; fish dock, cannery, store, lighthouse, volunteer rescue boat. Services 4–5; healthcare 2. Hooks: a storm-damaged pier; a feud between boat owners; a missing boat.
+**Historical incidents (proposed):**
+- A storm in the early 2020s that damaged Kestrel Bay's pier and tested the harbour rescue corps.
+- A dispute at the university over a research grant tied to port-controls work.
+**Dependencies:** imports, the port-controls contract, the reservoirs.
+**Distinct from:** Port Meridian. They are separate ports.
+
+### Ridgeback Highlands (Region 3)
+
+**Status:** Fictional region. **Map reference:** Region R3.
+**Physical features:** Steep valleys, forest, one paved pass, old mill buildings, cold winters.
+**Infrastructure:** A small hydro dam and local grid; one cellular tower; a radio relay on a ridge.
+**Economic role:** Timber, water power, small manufacturing, seasonal visitors.
+**Organisations:** ORG-01 maintains the dam and relay; ORG-03 runs mountain rescue; ORG-02 appears seasonally.
+**Settlement:**
+- **Hollis Gap:** about 2,500 people; sawmill, hydro dam, school, small clinic, general store, mountain rescue station. Services 5–6; transport depends on the pass. Hooks: a winter closure; a sawmill accident; hikers lost in a storm.
+**Historical incidents (proposed):**
+- The dam's construction in the mid-twentieth century and its later refurbishment under contract.
+- A winter in the 2010s when the pass closed for nine days and the town ran on its own power.
+**Dependencies:** the pass, the dam, the small maintenance crew.
+
+### Heritage Ranch, Texas
+
+**Status:** Fictional compound in a fictional county. **Era:** Founded 2008; Core state described here.
+**Map reference:** None. Rural west-central Texas, broadly between the real cities of Abilene and San Angelo. No real county is assigned.
+**Founding parcel:** An existing **135-acre working cattle ranch**, bought by Elias Mercer in 2008 expressly to build a survivalist compound. The cattle provide food self-reliance and income to fund construction and operations.
+**Physical features in 2026:** A timber entrance sign reading **HERITAGE RANCH**; cattle pasture and handling facilities; residences; a meeting and worship hall; maintenance workshops; food storage; gardens and fields; security and communications infrastructure added over time. Footprints and capacities need a separate map. Land use must stay credible: 135 acres cannot support a county's population.
+**Governance:** A private community under applicable law. Elias is the recognised founder; Nathan oversees security and logistics; Rebecca leads teaching, worship and administration.
+**Economic role:** Cattle, food production, workshops, local purchases and paid local work, preparedness instruction.
+**Named residents:** Elias, Nathan and Rebecca Mercer; members and families.
+**Neighbours:** Independent farms and **Caleb Voss**'s cooperative; **Pastor Miriam Cole**'s congregation; county offices and **Sofia Valdez**; volunteers; small businesses.
+**Historical incidents:**
+- 2008 founding.
+- 2012–2015 expansion; storm assistance to neighbours.
+- 2016–2019 road and boundary dispute.
+- 2020–2022 pandemic help and recruitment debate.
+- 2024 regional preparedness forum.
+- 2025 access and membership controversy.
+**Sources:** County filings; local press; forum recordings; Cole's relief logs; cooperative minutes.
+**At the table:** Attend a workshop, report on a zoning hearing, mediate a farm-access dispute, investigate an allegation responsibly or join a relief effort. Players need not oppose the ranch.
+
+---
+
+## Places at a glance
+
+| Place | Real / fictional | Map placement | Best Core use |
+|---|---|---|---|
+| Washington, D.C. | Real | Real | Hearings, archives, whistleblowers |
+| Brussels | Real | Real | Policy and Accords debates |
+| Geneva | Real | Real | Conferences |
+| Berlin | Real | Real | Cold War archives |
+| Manila | Real | Real | Ports, journalism, Strait Lantern |
+| Pittsburgh | Real | Real | Infrastructure fraud and safety |
+| London | Real | Real | Corporate ownership puzzles |
+| Nairobi | Real | Real | Local innovation versus investor terms |
+| Cascadia | Real | Real | Emergency planning lessons |
+| Clarksville / Fort Campbell | Real | Real | Veteran and family stories |
+| Port Meridian | Fictional | Pending dossier | Records and labour history |
+| Harrowgate | Fictional designation | None | Scandal research |
+| Greybridge | Fictional designation | None | Hearing transcripts |
+| Briar Hollow | Fictional town, real state | Pending | Starting town |
+| Calder County | Fictional | R1 | Zero Day, rural services |
+| Aldane Coast | Fictional | R2 | Ports and fishing |
+| Ridgeback Highlands | Fictional | R3 | Mountain town, dam |
+| Heritage Ranch | Fictional | Pending | Preparedness community |
+
+---
+
+## Reconciliation register for this draft
+
+**Used as established:** every place, resident, service level and hook from `04`, the Core manuscript, the Core world foundation and the regions file; Heritage founding facts and 2026 state.
+
+**New and proposed:** Brussels and Geneva incident placements; Rina Mercado's Manila base; London as a venue for lawful Vantrell Group financing; Kenyan participation in the Sovereignty Reviews; Port Meridian's physical description; Calder County's alert-system history, flood and Tanabe training; Aldane storm and grant dispute; Hollis Gap dam history and nine-day closure; "dependencies" notes.
+
+**Firewall checks:** No coordinates, no real county for Heritage or Briar Hollow, no jurisdiction for Harrowgate or Greybridge, no later-era states.
