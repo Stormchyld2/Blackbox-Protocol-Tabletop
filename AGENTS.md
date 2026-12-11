@@ -58,5 +58,23 @@ Source baseline: Stormchyld2/Blackbox-Protocol at c7802a998b21f92d883dadb69f96e5
 | `audit/property-maintenance` | #97 |
 | `audit/f20a-assumptions` | #96 |
 | `audit/f20a-revision` | #94 |
+| `chatgpt/rf07-glass-dollar` | #184 |
+| `chatgpt/rf07-pricing-approval` | #183 |
+| `claude/rf05-rf07-construction-pricing` | #182 |
+| `claude/rf103-close` | #181 |
+| `claude/rf104-shared-water-table` | #180 |
+| `claude/c2-canned-case` | #179 |
+| `claude/c5-food-energy-approval` | #178 |
+| `claude/c1-c4-ration-vessel-data` | #177 |
+| `claude/rf106-proposal-data-decisions` | #176 |
+| `claude/data-completion-c3-rf106` | #175 |
+| `claude/group4-dz-market` | #174 |
+| `claude/group3-property-upkeep` | #173 |
+| `claude/group5-ration-mass-animal-water` | #172 |
+| `claude/group2-property-economy` | #171 |
+| `claude/f28-f13-row-split` | #170 |
+| `claude/preset-penalty-clarification` | #169 |
+| `claude/trauma-kit-penalty-cap` | #168 |
+| `claude/combat-chain-corrections` | #167 |
 
 **Not excluded:** open PR branches `chatgpt/r11-market-defaults` (#42), `chatgpt/rf07-paper-reference` (#185), `chatgpt/master-inventory-reference` (#186); remaining unreviewed branches and GM Command/Blackbox OS, Publisher, website and Dice Tray sources. No claim of exhaustive branch or file reconciliation yet.
