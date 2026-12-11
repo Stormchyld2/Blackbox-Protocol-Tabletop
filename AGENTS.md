@@ -274,3 +274,11 @@ Retain for content reconciliation:
 - `qs01-publication-reconciliation`: PR #47 closed unmerged; branch tip matches that PR. Mainline successor PR #60 merged, but content parity is unverified. Preserve branch pending comparison; do not adopt old rules over newer approved sources.
 
 Updated inventory: 169 exclusions, four unresolved divergent branches, three open PR branches, main separate. No gameplay content migrated in this investigation.
+
+### Supplemental source discovery — 2026-12-10
+
+Open PR metadata and changed-file lists reviewed; no merge or approval transfer: #42 marketplace defaults (Proposed overlay), #185 paper-first construction pricing, #186 master inventory paper snapshot. Retain all three for subject-level authority and data reconciliation. Reported PR counts are not independently verified totals.
+
+Four remaining divergent source branches retained: organization histories (16 historical profiles, possible superseded names), GE03 manuscript (successor history identified, parity pending), Quick Start foundation (research/outlines/planning, check unique tabletop requirements), QS01 closed unmerged #47 (compare newer canonical rules and publication sources). Do not exclude until content disposition is verified.
+
+Additional repositories discovered; main recursive file inventories complete, no truncation. Initial branch enumeration: `Stormchyld2/Blackbox-GM-Command` 622 files/25 branches; `Stormchyld2/Blackbox-Publisher` 22 files/4 branches; `Stormchyld2/blackboxprotocol-ttrpg` 276 files/3 branches; `Stormchyld2/dice-tray-standalone` 126 files/1 branch. Total 1046 files on main and 29 non-main branches. Branch tip comparisons and substantive source review pending. No repository newly excluded. Software-only material remains outside the vault; existing disclosure gate applies.
