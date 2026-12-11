@@ -132,4 +132,4 @@ Questions of justice, punishment and policing can be sensitive. Session Zero (CA
 
 ## 9. Acceptance
 
-`tests/block1-nice-reference.test.mjs` checks the ladder's six steps, the standing bounds after consecutive events (clamped to −10 and +10) and the clock sizes. Not playtested; F36 must test whether legal consequences are interesting rather than punishing.
+Verify the ladder's six steps, standing bounds (clamped to −10 and +10) and clock sizes. Not playtested; F36 must test whether legal consequences are interesting rather than punishing.
