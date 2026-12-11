@@ -503,3 +503,12 @@ Recovered 5 public historical manuscripts into `History/Core History.md`; 0 exac
 ### Recovery-first mixed-era historical references — 2026-12-11
 
 Recovered `History/Shared/00-MASTER-HISTORICAL-TIMELINE.md` (blob `d795f456d8b8f5d156c57b33afb62039dc8af781`); `History/Shared/02-NOTABLE-PEOPLE.md` (blob `6e917c1681861e0d5def9fd6282da1cbf0c26c48`) into `History/Core History.md` as conservatively GM-only cross-era reference blocks, not Core player knowledge. Destination readback matched submission at commit `5f236eb542c1b1244906b5ddabc94dbcdfebbd6b`. Source statuses retained; newer approved incident canon takes precedence over older proposed labels. Final era placement, link repair and passage-level player-publication classification deferred. Original sources unchanged. All seven identified timeline/events/people/locations manuscripts now recovered; remaining history sources and branches still in scope.
+
+
+### Recovery-first Signal Lost and Dead Zone historical batch — 2026-12-11
+
+Recovered or confirmed the following source manuscripts in their era history files. Existing source approval and provisional labels retained; cross-reference repair, editorial reconciliation and separation of any mechanical requirements into authoritative rules remain deferred. Original source files unchanged. Faction continuity dossiers remain pending.
+
+- `History/Signal-Lost/07A-SIGNAL-LOST-HISTORY-IN-DEPTH.md` (blob `08b2028a894252c52f85cdab1d10f795b946ff10`) → `History/Signal Lost History.md`: verified, commit `b8521fce2171abed1e2f2c77261525319574c610`.
+- `History/Dead-Zone/DZ-INF-INFRASTRUCTURE-AND-RECONSTRUCTION.md` (blob `e39e1f9d67cbef1c894f78b427d3f6276ddc93c0`) → `History/Dead Zone History.md`: verified, commit `9bb6c2fe9bae6b8544479f19d6e1f7b10c14e16e`.
+- `History/Dead-Zone/DZ-INF-REGIONAL-SETTLEMENT-REGISTER.md` (blob `2d48393b20aeae0189d30b0de2ceb782281361d3`) → `History/Dead Zone History.md`: verified, commit `9bb6c2fe9bae6b8544479f19d6e1f7b10c14e16e`.
