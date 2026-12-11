@@ -6,7 +6,7 @@ Source: [Rules/Foundation/R01-R06-CORE-RESOLUTION.md](https://github.com/Stormch
 
 # R01–R06 Core resolution rules (rule owner)
 
-**Status:** authoritative rule owner for universal resolution, created 2026-12-06 (CICA Block 5). The rule text below is copied **verbatim** from `Development/DESIGN-NOTES.md` ("Core resolution specification — audit items 2.1–2.6"), where it was approved as delegated working rules subject to playtest. No rule has changed and no wording has been edited. `Development/DESIGN-NOTES.md` keeps its copy for provenance and history; `tests/canonical-integrity-resolution.test.mjs` fails if the two copies differ, so a change to R01–R06 must be made in both in the same commit with creator approval.
+**Status:** authoritative rule owner for universal resolution, created 2026-12-06 (CICA Block 5). The rule text below derives from `Development/DESIGN-NOTES.md` ("Core resolution specification — audit items 2.1–2.6"), where it was approved as delegated working rules subject to playtest. Changes require creator approval; source provenance is retained.
 
 **Mirrors and consumers:** Players Handbook chapter 2 (`Publications/Players-Handbook/Chapters/02-resolution.md`), `Resources/GM-Support/GM-01-DIFFICULTY-AND-CHECKS-REFERENCE.md` and `Resources/Reference/MANUAL-CHARTS.md` state these rules for readers; combat (`Mechanics/Combat-and-Health/`), psychology (`F14`) and project systems reference these rules rather than duplicate them.
 
