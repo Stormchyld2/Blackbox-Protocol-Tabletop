@@ -3513,7 +3513,7 @@ CAREER-INDEX.md supplies family-level search associations for every competency. 
 Rechecked all 352 proposed baseline profiles against corrected prerequisite graph; 0 additions/upgrades required. Previously proposed supporting competencies retained as optional historical learning only where credible; no automatic grant of obsolete requirements. Professional access may be met by era-neutral routes in DESIGN-NOTES CCDD-22. Individual profile relevance remains subject to audit.
 
 
-### Mathematical regression checkpoint
+### Mathematical review checkpoint
 
 All 352 profiles checked: 346 grant-bearing profiles and six status-only profiles; 1,370 listed baseline grants resolve to catalogue IDs with no within-profile duplicates. All 346 existing conditional CDR totals match complexity × 100 × (2^level − 1), and six status-only profiles now explicitly show zero automatic CDR. All 346 fixed primary allocations match their setting-specific five-skill weight sequence; six flexible allocations retain the same applicable weights. Across SKILL-NOTES.md all 2,750 level rows match approved thresholds, incremental hours, cumulative PCP, incremental and cumulative CDR, and proficiency bonuses (16,500 comparisons). No formula changes. Cross-profile merges use maximum validated level, not sum. Secondary allocations, individual eligibility and playtest balance remain separate validation concerns.
 
