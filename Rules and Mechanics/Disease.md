@@ -96,4 +96,4 @@ Illness, contagion and death are sensitive subjects. Session Zero (CANON-AND-SES
 
 ## 8. Acceptance
 
-`tests/block1-nice-reference.test.mjs` checks that D-01 to D-12 are all present with unique IDs, that every catalogue entry names a potency, and the resistance outcome enumeration at target 50. Not playtested; F36 must test whether illness adds decisions about care and supplies or only attrition.
+Not playtested; F36 must test whether illness adds decisions about care and supplies or only attrition.
