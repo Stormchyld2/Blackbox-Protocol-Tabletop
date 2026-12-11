@@ -6891,3 +6891,21 @@ Owner approval, 2026-12-11: the following fictional incident names, years and br
 These incidents establish historical context and potential investigative storylines, not mandatory campaign events or new gameplay mechanics. Other proposed details retain their original status; detailed operational material and other unreviewed sections of 05B remain in the unchanged source, explicitly deferred. This is a historical reconciliation, not full dossier parity. Public-facing knowledge remains governed by existing disclosure rules.
 
 **GM ONLY — END**
+
+---
+
+**GM ONLY — BEGIN**
+
+### Cindrix 05B — supplemental institutional continuity and unresolved proposals
+
+Source: 05B, blob `ed2ce6cd38162aeda40aac51202a067ee54f18d9`, sections introductory frame, Part 0 and reconciliation register. Read alongside 05C and 05D and the approved incident entry above.
+
+Established institutional frame: Cindrix was founded independently in 1984 and selected as principal private contractor to the Initiative in 1991. Its classified contracts contributed to its commercial growth; it is neither the Initiative itself nor an organization with unlimited governmental authority. Its employees and leaders have differing knowledge and moral positions. Its record includes genuine humanitarian contributions as well as questions of accountability and commercial privilege. Historical discoveries are adventure hooks, not required campaign outcomes.
+
+Proposed continuity details retained for review (not approved by the incident-level decision): a 1992 formation and post-2016 dissolution of Field Services Group 7 (Seven); the character Tom Brannigan; Cindrix participation in the 1995 North Atlantic Relay Exercise; partial continuity-contract funding of the 1998 marketplace network; involvement in Y2K continuity planning, subsequent Accords contracting and commercial expansion through 2015. Proposed links to later historical records and the 2017 audit require separate canon review. Harrowgate is attributed to another contractor in this source. Port Meridian (1998) default proposal identifies Cindrix as an unsuccessful bidder, with alternatives at GM discretion; the Continuity Zero relationship and ORG-01 link remain unresolved rather than established. Governance is controlled by 05D, not superseded by these proposals.
+
+Publication boundary: the public knows the ordinary corporate and wartime contracting history, not the four classified incidents. Knowledge varies among individuals; the setting does not presume universal complicity. Preserve this distinction during play and publication.
+
+Source disposition: the remaining detailed incident narratives, operational descriptions, Part III specifics and final development-direction section have not been migrated in full. This supplemental entry preserves selected historical and editorial content only; source parity and any remaining safe tabletop-relevant content still require review.
+
+**GM ONLY — END**
