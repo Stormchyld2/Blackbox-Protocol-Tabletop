@@ -17,7 +17,7 @@ Initial source discovery from `tests/fixtures/canonical-manifest.json` (blob `5f
 | `Mechanics/Characters/OPEN-LEARNING-TRAINING-RULES-2026-11-26.md` | Rules and Mechanics/Advancement and Training.md | Source text verified — final reconciliation pending |
 | `Mechanics/Characters/SKILL-NOTES.md` | Rules and Mechanics/Skills.md; Competencies.md (separate at migration) | Partial — 550 roster IDs present; full gameplay tables and assessment content pending |
 | `Mechanics/Characters/TRAINING-PROGRESSION-REVISION-2026-11-26.md` | Rules and Mechanics/Advancement and Training.md | Source text verified — final reconciliation pending |
-| `Mechanics/Combat-and-Health/F12A-Weapons-Ranges-and-Armor.md` | Rules and Mechanics/Combat.md (review disclosure and abstraction) | Pending |
+| `Mechanics/Combat-and-Health/F12A-Weapons-Ranges-and-Armor.md` | Rules and Mechanics/Combat.md (review disclosure and abstraction) | Partial — abstract tabletop extract verified; remaining game mechanics and source abstraction review pending |
 | `Mechanics/Combat-and-Health/F13-Damage-Injuries-and-Recovery.md` | Rules and Mechanics/Injuries and Recovery.md | Source text verified — final reconciliation pending |
 | `Mechanics/Combat-and-Health/F14-Psychological-Mechanics.md` | Rules and Mechanics/Psychology.md | Source text verified — final reconciliation pending |
 | `Mechanics/Combat-and-Health/FIREARM-COMBAT-STATS.json` | Rules and Mechanics/Combat.md (review disclosure and abstraction) | Pending |
@@ -86,9 +86,9 @@ Initial source discovery from `tests/fixtures/canonical-manifest.json` (blob `5f
 | `Rules/Characters/F10A-Everyday-Life-and-Personal-Development.md` | Rules and Mechanics/Advancement and Training.md | Source text verified — final reconciliation pending |
 | `Rules/Combat-and-Health/F11-Time-and-Action-Economy.md` | Rules and Mechanics/Time and Actions.md | Source text verified — final reconciliation pending |
 | `Rules/Combat-and-Health/F11A-Standard-Actions.md` | Rules and Mechanics/Time and Actions.md | Source text verified — final reconciliation pending |
-| `Rules/Combat-and-Health/F12-Combat.md` | Rules and Mechanics/Combat.md (review disclosure and abstraction) | Pending |
-| `Rules/Combat-and-Health/F12B-Conditions-Area-Effects-and-Vehicles.md` | Rules and Mechanics/Combat.md (review disclosure and abstraction) | Pending |
-| `Rules/Combat-and-Health/F12C-Minor-NPCs-NPC-Groups-and-Group-Conflict.md` | Rules and Mechanics/Combat.md (review disclosure and abstraction) | Pending |
+| `Rules/Combat-and-Health/F12-Combat.md` | Rules and Mechanics/Combat.md (review disclosure and abstraction) | Partial — abstract tabletop extract verified; remaining game mechanics and source abstraction review pending |
+| `Rules/Combat-and-Health/F12B-Conditions-Area-Effects-and-Vehicles.md` | Rules and Mechanics/Combat.md (review disclosure and abstraction) | Partial — abstract tabletop extract verified; remaining game mechanics and source abstraction review pending |
+| `Rules/Combat-and-Health/F12C-Minor-NPCs-NPC-Groups-and-Group-Conflict.md` | Rules and Mechanics/Combat.md (review disclosure and abstraction) | Partial — abstract tabletop extract verified; remaining game mechanics and source abstraction review pending |
 | `Rules/Combat-and-Health/F13A-Lingering-Injuries.md` | Rules and Mechanics/Injuries and Recovery.md | Source text verified — final reconciliation pending |
 | `Rules/Combat-and-Health/F14A-Fear-and-Pressure-Examples.md` | Rules and Mechanics/Psychology.md | Source text verified — final reconciliation pending |
 | `Rules/Foundation/F01-GAME-IDENTITY.md` | Rules and Mechanics/Game Foundations.md | Source text verified — final reconciliation pending |
@@ -101,10 +101,10 @@ Initial source discovery from `tests/fixtures/canonical-manifest.json` (blob `5f
 | `Rules/Optional-and-Configuration/F28A-Hero-Resource-and-Shared-Resolve.md` | Rules and Mechanics/Optional Rules.md | Source text verified — final reconciliation pending |
 | `Rules/Optional-and-Configuration/F28B-Tone-and-Lethality-Dials.md` | Rules and Mechanics/Optional Rules.md | Source text verified — final reconciliation pending |
 | `Rules/README.md` | Rules and Mechanics (subject review pending) | Pending |
-| `Rules/World-Systems/F15-Investigation-and-Evidence.md` | Rules and Mechanics/Investigation.md | Pending |
-| `Rules/World-Systems/F15A-Physical-Security-and-Entry.md` | Rules and Mechanics/Investigation.md | Pending |
-| `Rules/World-Systems/F15B-Technology-Intrusion.md` | Rules and Mechanics/Investigation.md | Pending |
-| `Rules/World-Systems/F15C-Infiltration-and-Heist.md` | Rules and Mechanics/Investigation.md | Pending |
+| `Rules/World-Systems/F15-Investigation-and-Evidence.md` | Rules and Mechanics/Investigation.md | Source text verified — final reconciliation pending |
+| `Rules/World-Systems/F15A-Physical-Security-and-Entry.md` | Rules and Mechanics/Investigation.md | Partial — abstract tabletop extract verified; remaining game mechanics and source abstraction review pending |
+| `Rules/World-Systems/F15B-Technology-Intrusion.md` | Rules and Mechanics/Investigation.md | Partial — abstract tabletop extract verified; remaining game mechanics and source abstraction review pending |
+| `Rules/World-Systems/F15C-Infiltration-and-Heist.md` | Rules and Mechanics/Investigation.md | Partial — abstract tabletop extract verified; remaining game mechanics and source abstraction review pending |
 | `Rules/World-Systems/F16-Social-Interaction-and-Reputation.md` | Rules and Mechanics/Social Interaction.md | Source text verified — final reconciliation pending |
 | `Rules/World-Systems/F16A-Law-and-Legal-Consequences.md` | Rules and Mechanics/Social Interaction.md | Source text verified — final reconciliation pending |
 | `Rules/World-Systems/F17-Equipment-and-Inventory.md` | Rules and Mechanics/Inventory Rules.md | Tabletop sections verified; software-only detail retained in source; final reconciliation pending |
@@ -213,3 +213,7 @@ Eleven Markdown source documents consolidated into three subjects, readback veri
 ## Factions, world simulation and optional rules verification
 
 Eight pinned Markdown sources consolidated into three subject files. Six reproduced verbatim; F27 and F28 are tabletop extracts with software sections removed or restated. All destination writes were verified; F27/F28 remain partial until every omitted or modified passage is checked for unique gameplay requirements and remaining mixed software/audit prose is removed. No new mechanics or approval changes intended. Generic GM-only visibility rules are included, not actual confidential setting dossiers. Final mechanical reconciliation and supporting structured configuration coverage remain open.
+
+## Combat and investigation migration
+
+Two subject files established; committed text verified by readback. F15 investigation/evidence source preserved verbatim. Seven other Markdown sources are partial extracts, not complete migrations. Detailed equipment tables, operational examples and associated procedures remain in the original source; abstract game procedures require further reconciliation. FIREARM-COMBAT-STATS.json remains pending abstraction review. No new game values assigned. All 26 planned rules subject files now exist, but the folder is not complete and source authority has not transferred.
