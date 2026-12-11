@@ -2,7 +2,7 @@
 
 Owner directive, 2026-12-10. These instructions govern all migration and future development.
 
-1. Tabletop first: printed rules, tables, character sheets and dice are sufficient. Software is optional and separate.
+1. Paper tabletop only: printed rules, tables, character sheets and physical dice are sufficient.
 2. One subject, one Markdown file, one authoritative location. Three inventory files together in Inventory; Core and Signal Lost share product identities, Dead Zone is independent. History has Corporate, Core, Signal Lost and Dead Zone files.
 3. Copy, never destroy. Preserve the original repository and pinned source baseline; do not change it as part of migration.
 4. Preserve complete gameplay content, tables, identifiers, numerical values, era applicability, dependencies and source provenance. No abbreviated migration presented as complete.
@@ -17,7 +17,7 @@ Owner directive, 2026-12-10. These instructions govern all migration and future 
 13. The destination is public: do not publish confidential GM material or unreleased secrets. Preserve references to unresolved disclosure review without exposing their contents.
 14. Before starting a new subject, verify the preceding migration and update the single Migration Register. Keep missing content visible; do not create competing registers or empty subject placeholders.
 
-15. No software implementation or interface documentation belongs in this tabletop vault. Exclude application screens, dashboards, UI/UX specifications, APIs, synchronization, networking, notifications, automation requirements, application architecture, build instructions and software test specifications. If a source contains both gameplay rules and software requirements, preserve the complete gameplay rules, values, tables and approval status while leaving implementation details in the original repository. This restriction applies retroactively to all migrated files. Optional digital play may be acknowledged as a game principle, but paper play must never depend on software. Record any exclusions and verify that no gameplay requirement was lost.
+15. No software implementation or interface documentation belongs in this tabletop vault. Exclude application screens, dashboards, UI/UX specifications, APIs, synchronization, networking, notifications, automation requirements, application architecture, build instructions and software test specifications. If a source contains both gameplay rules and software requirements, preserve the complete gameplay rules, values, tables and approval status while leaving implementation details in the original repository. This restriction applies retroactively to all migrated files. Do not mention optional digital play or companion products in gameplay documents. Paper play must be independently complete. Record any exclusions and verify that no gameplay requirement was lost.
 
 Source baseline: Stormchyld2/Blackbox-Protocol at c7802a998b21f92d883dadb69f96e56fb7d1db89. Open source PRs #42, #185 and #186 are outside that baseline and require separate reconciliation.
 
@@ -376,3 +376,8 @@ Canonical main supplier-branches.json read and parsed: 15 chains, 78 settlements
 ### Paper tabletop presentation standard — owner direction 2026-12-10
 
 Use traditional Dungeons & Dragons and Call of Cthulhu publication organization as presentation benchmarks only; retain Blackbox Protocol's own mechanics, canon, D100 resolution and approved publication lineup. Organize authoritative subject material for player rules, GM guidance, setting, equipment, adventures and printable references. Each applicable subsystem should explain its purpose, prerequisites, paper-play procedure, dice resolution, outcomes, reference tables, examples and era differences. Preserve existing content and approval status; do not invent missing mechanics during migration. Paper, pencils and dice must suffice. Software source inspection is permitted only to identify unique tabletop decisions; never migrate implementation, interface, engine, API, software tests or publishing infrastructure. Apply this scope retroactively. Keep confidential GM content out of the public destination pending disclosure review. Do not reorganize existing subjects or change publication scope without owner approval.
+
+
+## Owner clarification — paper-only scope
+
+No companion-product references, digital play modes, technical implementation history or technical testing instructions in gameplay documents. Preserve fictional occupations and in-world technology as game content. Retain source provenance and migration exclusions in governance records only. Do not remove or redesign approved mechanics during editorial cleanup.
