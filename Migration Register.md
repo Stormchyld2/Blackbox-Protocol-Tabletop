@@ -556,3 +556,15 @@ Recovered 3 public HW historical companions into `History/Core History.md`; 0 ex
 - `History/Core/HW-05-ACCOUNTABILITY-PUBLIC-HISTORY.md` — `9b9c2a05ef0bcd98d85ca3d55bf398e5479a963d`
 - `History/Core/HW-06-MERIDIAN-ACCORDS-PUBLIC-HISTORY.md` — `6179fd11af4f9a6202de8bdd97ee1fb4e7c51a33`
 - `History/Core/HW-07-INSTITUTIONAL-DEPENDENCE-PUBLIC-HISTORY.md` — `fec1bcca88654c40a68cff4d73dbb9dab1d34b96`
+
+
+### Recovery-first HW restricted history batch — 2026-12-11
+
+Recovered 6 GM-exclusive institutional history manuscripts into `History/Core History.md`, individually bounded GM-only; 0 exact existing copies skipped. Destination exact readback matched commit `fe106c8cf7b48bd2423e038be6651c773eeb86ae`. Original source statuses and newer canon precedence retained; editorial and link reconciliation deferred. No original, rules or software changes. Other classified sources remain pending. Sources:
+
+- `History/GM-Classified/HW-02-HALDEN-INSTITUTE-IDEOLOGICAL-HISTORY-GM.md` — `d58a2f02a4c09cda6f1445f91b912d958b865a74`
+- `History/GM-Classified/HW-03-LOOKING-GLASS-INTERNATIONAL-HISTORY-GM.md` — `372aab56bef011249e24e326823caed9669de529`
+- `History/GM-Classified/HW-04-BLACKBOX-INITIATIVE-FIRST-DECADE-GM.md` — `378e3cb7e58cc6993957b2ec8145de37e46a67a0`
+- `History/GM-Classified/HW-05-POLITICAL-CORRUPTION-OVERSIGHT-GM.md` — `37bdb6694a07cb719f3b23ac41f10f301be9a37e`
+- `History/GM-Classified/HW-06-ESTABLISHMENT-OF-BLACKBOX-PROTOCOL-GM.md` — `4cfe376656f0e5e3d0aa8806dc72ed558efda038`
+- `History/GM-Classified/HW-07-INSTITUTIONAL-AUTONOMY-FRAGMENTATION-GM.md` — `50280cded75efb5c3f5881907c7685acd9f97937`
