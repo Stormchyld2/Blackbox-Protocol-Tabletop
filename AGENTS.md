@@ -228,3 +228,37 @@ Diverged; do not exclude pending reconciliation:
 - `organizations-factions-development`
 - `publication/core-quickstart-foundation`
 - `qs01-publication-reconciliation`
+
+### Reconciliation checkpoint — 2026-12-10 (supersedes earlier pending classifications for listed branches)
+
+Each following branch was confirmed identical to the head SHA of its PR merged into main. Exclude as independent sources under rule 16.
+
+| Branch | Merged PR |
+|---|---:|
+| `claude/cica-d4-bvu` | #59 |
+| `claude/cica-qs-a` | #65 |
+| `claude/cica-qs-d` | #66 |
+| `claude/cica-recon-1` | #67 |
+| `claude/cica-d1` | #68 |
+| `claude/cica-d13` | #69 |
+| `claude/cica-n011` | #70 |
+| `claude/cica-d13-rev` | #71 |
+| `claude/cica-d13-labor` | #72 |
+| `claude/cica-d13-kits` | #73 |
+| `audit/register-refresh` | #74 |
+| `audit/r11-reconciliation` | #75 |
+| `audit/d5-sl-market` | #76 |
+| `audit/r11-apply` | #77 |
+| `audit/d5-amend` | #78 |
+| `audit/d13-verification` | #79 |
+| `ge03-manuscript` | #49 |
+
+Remaining diverged branches (not excluded):
+- `audit/dz-history`
+- `claude/project-thread-klos3r`
+- `ge03-manuscript-development`
+- `organizations-factions-development`
+- `publication/core-quickstart-foundation`
+- `qs01-publication-reconciliation`
+
+PRs #42, #185, #186 rechecked and still open/unmerged; retain separately. Branch enumeration returned 177 unique branches including main, with no additional page. Corrected count: 176 non-main branches; 167 excluded, six unresolved diverged, three open PR branches. Earlier conversational cumulative counts were inconsistent and are superseded by this name-based inventory. Other repositories remain unverified.
