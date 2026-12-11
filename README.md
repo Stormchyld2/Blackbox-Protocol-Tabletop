@@ -2,7 +2,7 @@
 
 **Status: migration in progress. Not yet the definitive game source.**
 
-A paper-first, Obsidian-compatible Markdown vault. No software, plugins or build process required to read or play the completed game.
+A paper tabletop roleplaying game reference. Printed rules, tables, character sheets and physical dice are sufficient for play.
 
 ## Permanent organization
 
