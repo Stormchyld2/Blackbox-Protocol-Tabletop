@@ -1,0 +1,187 @@
+# Migration Register
+
+Source baseline: `c7802a998b21f92d883dadb69f96e56fb7d1db89`.
+
+Initial source discovery from `tests/fixtures/canonical-manifest.json` (blob `5fc631d919f2f5483cbef7cf79320f6143e71c01`). This is not a complete repository inventory; History, non-manifest records and pending PRs require separate discovery. All rows below are candidate mappings, not evidence of migration or approval. Each source must be checked for authoritative sections, superseded text, dependencies and disclosure before copying. Final validation must account for every required source and unresolved mechanic. No content is marked migrated yet.
+
+| Source path | Candidate destination | Status |
+|---|---|---|
+| `Mechanics/Characters/CAREER-INDEX.md` | Rules and Mechanics/Occupations.md | Pending |
+| `Mechanics/Characters/F07.2-F07.12-Character-Creation-Requirements.md` | Rules and Mechanics/Character Creation.md | Pending |
+| `Mechanics/Characters/F08-Occupational-Framework.md` | Rules and Mechanics/Occupations.md | Pending |
+| `Mechanics/Characters/F09-Skills-and-Specializations.md` | Rules and Mechanics/Skills.md; Competencies.md (separate at migration) | Pending |
+| `Mechanics/Characters/F10B-Advancement-Checkpoints.md` | Rules and Mechanics/Advancement and Training.md | Pending |
+| `Mechanics/Characters/F10C-Training-Credit-Reconciliation-2026-12-01.md` | Rules and Mechanics/Advancement and Training.md | Pending |
+| `Mechanics/Characters/OCCUPATION-INDEX.json` | Rules and Mechanics/Occupations.md | Pending |
+| `Mechanics/Characters/OCCUPATION-PACKAGES.md` | Rules and Mechanics/Occupations.md | Pending |
+| `Mechanics/Characters/OPEN-LEARNING-TRAINING-RULES-2026-11-26.md` | Rules and Mechanics/Advancement and Training.md | Pending |
+| `Mechanics/Characters/SKILL-NOTES.md` | Rules and Mechanics/Skills.md; Competencies.md (separate at migration) | Pending |
+| `Mechanics/Characters/TRAINING-PROGRESSION-REVISION-2026-11-26.md` | Rules and Mechanics/Advancement and Training.md | Pending |
+| `Mechanics/Combat-and-Health/F12A-Weapons-Ranges-and-Armor.md` | Rules and Mechanics/Combat.md (review disclosure and abstraction) | Pending |
+| `Mechanics/Combat-and-Health/F13-Damage-Injuries-and-Recovery.md` | Rules and Mechanics/Injuries and Recovery.md | Pending |
+| `Mechanics/Combat-and-Health/F14-Psychological-Mechanics.md` | Rules and Mechanics/Psychology.md | Pending |
+| `Mechanics/Combat-and-Health/FIREARM-COMBAT-STATS.json` | Rules and Mechanics/Combat.md (review disclosure and abstraction) | Pending |
+| `Mechanics/Crafting-and-Construction/CONSTRUCTION-MATERIALS-FAMILIES.proposed.json` | Inventory (era-specific item records); Rules and Mechanics/Construction.md | Pending |
+| `Mechanics/Crafting-and-Construction/CRAFTING-MARKETPLACE-CROSSWALK.json` | Rules and Mechanics/Crafting.md; Inventory (item records only) | Pending |
+| `Mechanics/Crafting-and-Construction/CRAFTING-MATERIALS-AND-DISCIPLINES.json` | Rules and Mechanics/Crafting.md; Inventory (item records only) | Pending |
+| `Mechanics/Crafting-and-Construction/CRAFTING-PURCHASE-REFERENCES.json` | Rules and Mechanics/Crafting.md; Inventory (item records only) | Pending |
+| `Mechanics/Crafting-and-Construction/CRAFTING-RECIPES-CORE.json` | Rules and Mechanics/Crafting.md; Inventory (item records only) | Pending |
+| `Mechanics/Crafting-and-Construction/F21-Crafting-and-Manufacturing.md` | Rules and Mechanics/Crafting.md; Inventory (item records only) | Pending |
+| `Mechanics/Crafting-and-Construction/F22-Construction-and-Settlements.md` | Rules and Mechanics/Construction.md | Pending |
+| `Mechanics/Crafting-and-Construction/F22D-Construction-Scale-Extension-and-Facility-Mapping.md` | Rules and Mechanics/Construction.md | Pending |
+| `Mechanics/Crafting-and-Construction/F22H-Construction-Materials-and-Equipment.md` | Inventory (era-specific item records); Rules and Mechanics/Construction.md | Pending |
+| `Mechanics/Crafting-and-Construction/PROGRESSIVE-CRAFTING-PLAN.md` | Rules and Mechanics/Crafting.md; Inventory (item records only) | Pending |
+| `Mechanics/Equipment-and-Economy/F17A-Carry-Capacity-and-Encumbrance.md` | Rules and Mechanics/Inventory Rules.md | Pending |
+| `Mechanics/Equipment-and-Economy/F18A-Lifestyle-and-Income-Calibration.md` | Rules and Mechanics/Economics and Trade.md | Pending |
+| `Mechanics/Equipment-and-Economy/F18B-Cindrix-Financial-and-Purchase-Financing.md` | Rules and Mechanics/Economics and Trade.md | Pending |
+| `Mechanics/Travel-and-Survival/F19B-Travel-Speed-and-Exertion-Calibration.md` | Rules and Mechanics/Travel and Environment.md | Pending |
+| `Mechanics/Travel-and-Survival/F20A-Disease-Catalogue.md` | Rules and Mechanics/Disease.md | Pending |
+| `Publications/Anomaly-Compendium/ANOMALY-COMPENDIUM.md` | Publications or Adventures (review; derivative only) | Pending |
+| `Publications/Dead-Zone/DEAD-ZONE.md` | Publications or Adventures (review; derivative only) | Pending |
+| `Publications/Divergent-Futures/DIVERGENT-FUTURES.md` | Publications or Adventures (review; derivative only) | Pending |
+| `Publications/Equipment-Compendium/EQUIPMENT-COMPENDIUM.md` | Publications or Adventures (review; derivative only) | Pending |
+| `Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md` | Publications or Adventures (review; derivative only) | Pending |
+| `Publications/F29-Publication-Structure.md` | Publications or Adventures (review; derivative only) | Pending |
+| `Publications/F30-Licensing-and-Intellectual-Property.md` | Publications or Adventures (review; derivative only) | Pending |
+| `Publications/GM-Handbook/GM-HANDBOOK.md` | Publications or Adventures (review; derivative only) | Pending |
+| `Publications/Homebrew-Creators-Guide/HOMEBREW-CREATORS-GUIDE.md` | Publications or Adventures (review; derivative only) | Pending |
+| `Publications/Investigation-Handbook/INVESTIGATION-HANDBOOK.md` | Publications or Adventures (review; derivative only) | Pending |
+| `Publications/Players-Handbook/00-OUTLINE.md` | Publications or Adventures (review; derivative only) | Pending |
+| `Publications/Players-Handbook/CORE-RULEBOOK.md` | Publications or Adventures (review; derivative only) | Pending |
+| `Publications/Players-Handbook/Chapters/01-what-this-game-is.md` | Publications or Adventures (review; derivative only) | Pending |
+| `Publications/Players-Handbook/Chapters/01.01-welcome-to-blackbox-protocol.md` | Publications or Adventures (review; derivative only) | Pending |
+| `Publications/Players-Handbook/Chapters/01.02-what-is-a-tabletop-roleplaying-game.md` | Publications or Adventures (review; derivative only) | Pending |
+| `Publications/Players-Handbook/Chapters/02-resolution.md` | Publications or Adventures (review; derivative only) | Pending |
+| `Publications/Players-Handbook/Chapters/12-creating-a-character.md` | Publications or Adventures (review; derivative only) | Pending |
+| `Publications/Players-Handbook/Front-Matter/F01-recovered-classified-document.md` | Publications or Adventures (review; derivative only) | Pending |
+| `Publications/Players-Handbook/Front-Matter/F03-credits-copyright-publication.md` | Publications or Adventures (review; derivative only) | Pending |
+| `Publications/Players-Handbook/Front-Matter/F05-creators-foreword.md` | Publications or Adventures (review; derivative only) | Pending |
+| `Publications/Players-Handbook/Front-Matter/F07-how-to-use-this-book.md` | Rules and Mechanics/Character Creation.md | Pending |
+| `Publications/Players-Handbook/Front-Matter/F08-what-you-need-to-play.md` | Rules and Mechanics/Occupations.md | Pending |
+| `Publications/Players-Handbook/Layout/00-front-matter.md` | Publications or Adventures (review; derivative only) | Pending |
+| `Publications/Players-Handbook/Layout/01-how-to-play.md` | Publications or Adventures (review; derivative only) | Pending |
+| `Publications/Players-Handbook/Layout/02-characters.md` | Publications or Adventures (review; derivative only) | Pending |
+| `Publications/Players-Handbook/Layout/03-playing-the-game.md` | Publications or Adventures (review; derivative only) | Pending |
+| `Publications/Players-Handbook/Layout/04-gear-money-and-travel.md` | Publications or Adventures (review; derivative only) | Pending |
+| `Publications/Players-Handbook/Layout/05-development.md` | Publications or Adventures (review; derivative only) | Pending |
+| `Publications/Players-Handbook/Layout/06-running-the-game.md` | Publications or Adventures (review; derivative only) | Pending |
+| `Publications/Players-Handbook/Layout/07-blackbox-protocol-era.md` | Publications or Adventures (review; derivative only) | Pending |
+| `Publications/Players-Handbook/Layout/08-back-matter.md` | Publications or Adventures (review; derivative only) | Pending |
+| `Publications/Players-Handbook/Layout/README.md` | Publications or Adventures (review; derivative only) | Pending |
+| `Publications/Quick-Start-Rules/Manuscript/THE-LATE-RETURN.md` | Publications or Adventures (review; derivative only) | Pending |
+| `Publications/Quick-Start-Rules/QUICK-START-RULES.md` | Publications or Adventures (review; derivative only) | Pending |
+| `Publications/README.md` | Publications or Adventures (review; derivative only) | Pending |
+| `Publications/Signal-Lost/SIGNAL-LOST.md` | Publications or Adventures (review; derivative only) | Pending |
+| `Publications/Survival-Handbook/SURVIVAL-HANDBOOK.md` | Publications or Adventures (review; derivative only) | Pending |
+| `Publications/Transition-Handbook/TRANSITION-HANDBOOK.md` | Publications or Adventures (review; derivative only) | Pending |
+| `Publications/Zero-Day/Manuscript/DEAD-AIR.md` | Publications or Adventures (review; derivative only) | Pending |
+| `Publications/Zero-Day/Manuscript/HANDOUT-PAGES.md` | Publications or Adventures (review; derivative only) | Pending |
+| `Publications/Zero-Day/ZERO-DAY.md` | Publications or Adventures (review; derivative only) | Pending |
+| `Rules/CANON-AND-SESSION-ZERO.md` | Rules and Mechanics/Game Foundations.md | Pending |
+| `Rules/Characters/F07.1-Character-Creation-Sequence.md` | Rules and Mechanics/Character Creation.md | Pending |
+| `Rules/Characters/F07A-Personal-Identity-Age-and-Succession.md` | Rules and Mechanics/Character Creation.md | Pending |
+| `Rules/Characters/F07B-Languages.md` | Rules and Mechanics/Character Creation.md | Pending |
+| `Rules/Characters/F09B-General-Skill-Examples.md` | Rules and Mechanics/Skills.md; Competencies.md (separate at migration) | Pending |
+| `Rules/Characters/F10-Advancement-and-Career-Evolution.md` | Rules and Mechanics/Advancement and Training.md | Pending |
+| `Rules/Characters/F10A-Everyday-Life-and-Personal-Development.md` | Rules and Mechanics/Advancement and Training.md | Pending |
+| `Rules/Combat-and-Health/F11-Time-and-Action-Economy.md` | Rules and Mechanics/Time and Actions.md | Pending |
+| `Rules/Combat-and-Health/F11A-Standard-Actions.md` | Rules and Mechanics/Time and Actions.md | Pending |
+| `Rules/Combat-and-Health/F12-Combat.md` | Rules and Mechanics/Combat.md (review disclosure and abstraction) | Pending |
+| `Rules/Combat-and-Health/F12B-Conditions-Area-Effects-and-Vehicles.md` | Rules and Mechanics/Combat.md (review disclosure and abstraction) | Pending |
+| `Rules/Combat-and-Health/F12C-Minor-NPCs-NPC-Groups-and-Group-Conflict.md` | Rules and Mechanics/Combat.md (review disclosure and abstraction) | Pending |
+| `Rules/Combat-and-Health/F13A-Lingering-Injuries.md` | Rules and Mechanics/Injuries and Recovery.md | Pending |
+| `Rules/Combat-and-Health/F14A-Fear-and-Pressure-Examples.md` | Rules and Mechanics/Psychology.md | Pending |
+| `Rules/Foundation/F01-GAME-IDENTITY.md` | Rules and Mechanics/Game Foundations.md | Pending |
+| `Rules/Foundation/F02-SETTING-STRUCTURE.md` | Rules and Mechanics/Game Foundations.md | Pending |
+| `Rules/Foundation/FOUNDATION-SUMMARY.md` | Rules and Mechanics/Game Foundations.md | Pending |
+| `Rules/Foundation/R01-R06-CORE-RESOLUTION.md` | Rules and Mechanics/Resolution.md | Pending |
+| `Rules/GLOSSARY-AND-RULES-INDEX.md` | Rules and Mechanics (subject review pending) | Pending |
+| `Rules/Optional-and-Configuration/F27-Homebrew-and-Extensibility.md` | Rules and Mechanics/Optional Rules.md | Pending |
+| `Rules/Optional-and-Configuration/F28-Complexity-and-Optional-Rules.md` | Rules and Mechanics/Optional Rules.md | Pending |
+| `Rules/Optional-and-Configuration/F28A-Hero-Resource-and-Shared-Resolve.md` | Rules and Mechanics/Optional Rules.md | Pending |
+| `Rules/Optional-and-Configuration/F28B-Tone-and-Lethality-Dials.md` | Rules and Mechanics/Optional Rules.md | Pending |
+| `Rules/README.md` | Rules and Mechanics (subject review pending) | Pending |
+| `Rules/World-Systems/F15-Investigation-and-Evidence.md` | Rules and Mechanics/Investigation.md | Pending |
+| `Rules/World-Systems/F15A-Physical-Security-and-Entry.md` | Rules and Mechanics/Investigation.md | Pending |
+| `Rules/World-Systems/F15B-Technology-Intrusion.md` | Rules and Mechanics/Investigation.md | Pending |
+| `Rules/World-Systems/F15C-Infiltration-and-Heist.md` | Rules and Mechanics/Investigation.md | Pending |
+| `Rules/World-Systems/F16-Social-Interaction-and-Reputation.md` | Rules and Mechanics/Social Interaction.md | Pending |
+| `Rules/World-Systems/F16A-Law-and-Legal-Consequences.md` | Rules and Mechanics/Social Interaction.md | Pending |
+| `Rules/World-Systems/F17-Equipment-and-Inventory.md` | Rules and Mechanics/Inventory Rules.md | Pending |
+| `Rules/World-Systems/F17B-Dead-Zone-Campaign-Date-Applicability.md` | Rules and Mechanics/Inventory Rules.md | Pending |
+| `Rules/World-Systems/F17C-Dead-Zone-Local-Candidates.md` | Rules and Mechanics/Inventory Rules.md | Pending |
+| `Rules/World-Systems/F17D-Availability-Codes-and-Era-Access.md` | Rules and Mechanics/Inventory Rules.md | Pending |
+| `Rules/World-Systems/F18-Economics-and-Trade.md` | Rules and Mechanics/Economics and Trade.md | Pending |
+| `Rules/World-Systems/F18C-Signal-Lost-Market-Procedure.md` | Rules and Mechanics/Economics and Trade.md | Pending |
+| `Rules/World-Systems/F19-Travel-and-Environment.md` | Rules and Mechanics/Travel and Environment.md | Pending |
+| `Rules/World-Systems/F19A-Mounts-and-Animal-Travel.md` | Rules and Mechanics/Travel and Environment.md | Pending |
+| `Rules/World-Systems/F19C-Core-Environmental-Hazards.md` | Rules and Mechanics/Travel and Environment.md | Pending |
+| `Rules/World-Systems/F19D-Exploration-and-Extended-Activities.md` | Rules and Mechanics/Travel and Environment.md | Pending |
+| `Rules/World-Systems/F20-Survival-and-Resources.md` | Rules and Mechanics/Survival.md | Pending |
+| `Rules/World-Systems/F20A-Agricultural-Production-Procedure.md` | Rules and Mechanics/Agriculture.md | Pending |
+| `Rules/World-Systems/F20B-Dead-Zone-Subsistence-Economy-Intent.md` | Rules and Mechanics/Survival.md | Pending |
+| `Rules/World-Systems/F20C-Dead-Zone-Supplemental-Subsistence-Proposals.md` | Rules and Mechanics/Survival.md | Pending |
+| `Rules/World-Systems/F20D-Dead-Zone-Household-Food-Production.md` | Rules and Mechanics/Agriculture.md | Pending |
+| `Rules/World-Systems/F22A-Property-and-Headquarters.md` | Rules and Mechanics/Property and Facilities.md | Pending |
+| `Rules/World-Systems/F22B-Property-Acquisition-and-Operating-Costs.md` | Rules and Mechanics/Property and Facilities.md | Pending |
+| `Rules/World-Systems/F22C-Property-Maintenance-and-Deterioration.md` | Rules and Mechanics/Property and Facilities.md | Pending |
+| `Rules/World-Systems/F22E-Ownership-and-Claims.md` | Rules and Mechanics/Property and Facilities.md | Pending |
+| `Rules/World-Systems/F22F-Facility-Service-Capacity.md` | Rules and Mechanics/Property and Facilities.md | Pending |
+| `Rules/World-Systems/F22G-Property-Valuation-and-Rental-Reference.md` | Rules and Mechanics/Property and Facilities.md | Pending |
+| `Rules/World-Systems/F23-Factions-and-Organizations.md` | Rules and Mechanics/Factions and Followers.md | Pending |
+| `Rules/World-Systems/F23A-Followers-Allies-and-Hirelings.md` | Rules and Mechanics/Factions and Followers.md | Pending |
+| `Rules/World-Systems/F24-Persistent-World-Simulation.md` | Rules and Mechanics/World Simulation.md | Pending |
+| `Rules/World-Systems/F25-Anomalies-and-Optional-Horror.md` | Rules and Mechanics/Optional Rules.md | Pending |
+| `Rules/World-Systems/F26-Adventures-and-Campaign-Design.md` | Game Master/Campaign Management.md | Pending |
+| `World/Characters/CHARACTER-COMPANION.md` | Characters or Game Master (subject review pending) | Pending |
+| `World/Characters/NPC-ARCHETYPES.md` | Characters or Game Master (subject review pending) | Pending |
+| `World/Characters/PREGENERATED-CHARACTERS.md` | Rules and Mechanics/Character Creation.md | Pending |
+| `World/Equipment-and-Commerce/ANIMAL-WATER-REFERENCE.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Pending |
+| `World/Equipment-and-Commerce/CATALOGUE-AUTHORITY-INDEX.md` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Pending |
+| `World/Equipment-and-Commerce/CORE-INVENTORY-CATALOGUE.json` | Inventory/Core Inventory.md; Inventory/Signal Lost Inventory.md | Pending |
+| `World/Equipment-and-Commerce/DZ-FOOD-AFFORDABILITY.proposed.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Pending |
+| `World/Equipment-and-Commerce/DZ-FOOD-ENERGY-BASIS.proposed.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Pending |
+| `World/Equipment-and-Commerce/DZ-FOOD-PRICE-COMPARISON.proposed.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Pending |
+| `World/Equipment-and-Commerce/DZ-LOCAL-CANDIDATE-ASSESSMENT.proposed.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Pending |
+| `World/Equipment-and-Commerce/DZ-WATER-VESSELS.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Pending |
+| `World/Equipment-and-Commerce/EQ-146-VETERINARY-FIELD-KIT.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Pending |
+| `World/Equipment-and-Commerce/EQUIPMENT-CATALOGUE.md` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Pending |
+| `World/Equipment-and-Commerce/MARKET-PRODUCTS.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Pending |
+| `World/Equipment-and-Commerce/MARKET-RECONCILIATION-R7.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Pending |
+| `World/Equipment-and-Commerce/MARKET-RETAIL-ACCESS-R10.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Pending |
+| `World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Pending |
+| `World/Equipment-and-Commerce/MARKET-VEHICLES-R9.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Pending |
+| `World/Equipment-and-Commerce/MARKETPLACE-OPERATIONS.md` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Pending |
+| `World/Equipment-and-Commerce/MARKETPLACE-TOOLS-EXPANSION.md` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Pending |
+| `World/Equipment-and-Commerce/PACKAGED-FOOD-RATIONS.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Pending |
+| `World/Equipment-and-Commerce/RETAIL-EXPANSION-R6.md` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Pending |
+| `World/Equipment-and-Commerce/RETAIL-EXPANSION-R7.md` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Pending |
+| `World/Equipment-and-Commerce/RETAILER-REGISTRY.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Pending |
+| `World/Equipment-and-Commerce/STARTING-INVENTORIES.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Pending |
+| `World/Equipment-and-Commerce/STARTING-INVENTORIES.md` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Pending |
+| `World/Equipment-and-Commerce/VETERINARY-ARCHETYPE.proposed.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Pending |
+| `World/Setting/ANOMALY-CATALOGUE.md` | Worldbuilding (subject review pending) | Pending |
+| `World/Setting/CORE-WORLD-AND-CAMPAIGN-FOUNDATION.md` | Worldbuilding (subject review pending) | Pending |
+| `World/Setting/CORPORATE-AND-RETAIL-GUIDE.md` | Worldbuilding (subject review pending) | Pending |
+| `World/Setting/CRIMINAL-ORGANIZATION-CLASSIFICATION.md` | Worldbuilding (subject review pending) | Pending |
+| `World/Setting/DEAD-ZONE-WORLD-EXPANSION.md` | Worldbuilding (subject review pending) | Pending |
+| `World/Setting/HAZARDS-AND-ANIMALS.md` | Worldbuilding (subject review pending) | Pending |
+| `World/Setting/ORGANIZATIONS.md` | Worldbuilding (subject review pending) | Pending |
+| `World/Setting/REGIONS-AND-SETTLEMENTS.md` | Worldbuilding (subject review pending) | Pending |
+| `data/dead-zone/DEAD-ZONE-CATALOGUE.json` | Inventory/Dead Zone Inventory.md | Pending |
+| `data/dead-zone/commerce-channels.proposed.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Pending |
+| `data/dead-zone/equipment-catalogue.proposed.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Pending |
+| `data/dead-zone/proprietor-identities.proposed.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Pending |
+| `data/dead-zone/settlement-payments.proposed.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Pending |
+| `data/dead-zone/settlement-pricing.proposed.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Pending |
+| `data/dead-zone/supplier-branches.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Pending |
+| `data/dead-zone/supplier-master-inventories.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Pending |
+| `data/dead-zone/supplier-operations.proposed.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Pending |
+
+## Open work at baseline
+
+PR #185 and #186 are outside the pinned source baseline. Review for useful changes without merging automatically. Inventory will be separated into three files per the newer creator directive. Verify pending changes and final source coverage before changing authority.
+
+## Disclosure gate
+
+The destination is public. Do not migrate GM-only or restricted source material until repository access and publication boundaries are explicitly resolved.
