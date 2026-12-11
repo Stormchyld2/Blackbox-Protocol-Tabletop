@@ -76,5 +76,35 @@ Source baseline: Stormchyld2/Blackbox-Protocol at c7802a998b21f92d883dadb69f96e5
 | `claude/preset-penalty-clarification` | #169 |
 | `claude/trauma-kit-penalty-cap` | #168 |
 | `claude/combat-chain-corrections` | #167 |
+| `claude/m2-reconciliation` | #166 |
+| `claude/session-a1-kit` | #165 |
+| `claude/rf105-standard-deprivation` | #164 |
+| `claude/playtest-package` | #163 |
+| `claude/rf104-animal-water` | #162 |
+| `claude/rf103-editorial` | #161 |
+| `claude/post-simplification-impl` | #160 |
+| `claude/block6-integration` | #159 |
+| `claude/block5-survival-equipment` | #158 |
+| `claude/block4-crafting-economy` | #157 |
+| `claude/rf47-rf50-corrections` | #156 |
+| `claude/block3-construction-property-utilities` | #155 |
+| `claude/block2-sl-dz-basic-living` | #154 |
+| `claude/block1-core-income-housing` | #153 |
+| `claude/rf100-damage-events` | #152 |
+| `claude/property-economics-implementation` | #151 |
+| `claude/rf57-99-100-101-reconciliation` | #150 |
+| `claude/n1-n2-reconciliation` | #149 |
+| `claude/construction-upkeep-housing-investigation` | #148 |
+| `claude/rf08-rf01-implementation` | #147 |
+| `claude/rf08-rf01-investigation` | #146 |
+| `claude/history-corporate-matrix-registration` | #145 |
+| `claude/rf62-rf64-wage-investigation` | #144 |
+| `claude/mutation-suite-repair` | #143 |
+| `claude/final-audit-decouple` | #142 |
+| `claude/rf70-option-a-rf94-clarifications` | #141 |
+| `claude/rf94-decisions-rf70-reconciliation` | #140 |
+| `claude/rf86-rf94-labor-feasibility` | #139 |
+| `claude/dr17-eq146-vet-kit` | #138 |
+| `claude/dr25-f17d-rename` | #137 |
 
 **Not excluded:** open PR branches `chatgpt/r11-market-defaults` (#42), `chatgpt/rf07-paper-reference` (#185), `chatgpt/master-inventory-reference` (#186); remaining unreviewed branches and GM Command/Blackbox OS, Publisher, website and Dice Tray sources. No claim of exhaustive branch or file reconciliation yet.
