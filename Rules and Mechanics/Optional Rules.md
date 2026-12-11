@@ -475,7 +475,7 @@ Source review: Rules/World-Systems/F25-Anomalies-and-Optional-Horror.md, F26-Adv
 | F12C force clashes | Optional; numerical items 4–6 retained for provisional tabletop use; balance validation outstanding | Optional provisional abstraction with bounded approval | Independent GM opt-in; never an automatic Simulation requirement | Does not replace player-character scenes or authorize expansion into strategic/mass-combat rules. Future strategic-play supplement remains separate. |
 | F13A lingering injuries | Proposed, optional, playtest required | Proposed optional module | Off in all official presets; Custom cannot activate as approved canon | F13 remains authoritative for harm/recovery. Gentle death or F28B lethality choices do not ratify F13A. |
 | F14A fear and pressure examples | Proposed, playtest required | Proposed GM reference aid, not a separate pressure mechanic | Reference-only; no preset activates new checks or modifiers | F14 owns stress, intensity, checks and recovery. No extra check, permanent loss or compulsory behavior. |
-| F28A Resolve concept | Optional module concept approved 2026-11-30; numerical procedure remains proposed | Approved optional-module decision; proposed procedure | Off by default in every preset; explicit Session Zero opt-in only | R02 push, R04 circumstances and F14 stress remain distinct. Proposed pool, refresh, earning and spending numbers are not official mechanics. The F28B Forgiving dial intends Resolve on; until F28A is completed and approved, that is possible only as an explicit playtest (Custom) selection with table agreement, never as an automatic dial effect. |
+| F28A Resolve concept | Optional module concept approved 2026-11-30; numerical procedure remains proposed | Approved optional-module decision; proposed procedure | Off by default in every preset; explicit Session Zero opt-in only | R02 push, R04 circumstances and F14 stress remain distinct. Proposed pool, refresh, earning and spending numbers are not official mechanics. The Forgiving dial does not activate Resolve. Until F28A is completed and approved, Resolve is available only as explicit Custom playtest content with table agreement. |
 | F28B tone and lethality dials | Approved 2026-11-30 as drafted; balance numbers require playtest | Independent campaign-agreement configuration, not complexity | Selected independently of all six complexity presets | Dials may select existing approved rules and the specified bounded changes; they do not ratify F13A or F28A numerical proposals and do not alter D100/R03/harm/training arithmetic. |
 
 ### First-block reconciliation findings
@@ -1140,7 +1140,7 @@ Lethality is how close harm brings a character to death and how much it costs af
 | Stabilizing (F13) | Medicine check gets +10 *(P)* | As canon | As canon |
 | Stress | Unchanged (always fully recoverable) | Unchanged | Unchanged |
 
-The F28 manifest keeps the Resolve option proposed and off in every preset (Custom only as an explicit playtest), so choosing Forgiving does not switch Resolve on by itself; the dial then still sets the box count and the stabilization modifier. The approved dial settings identify intended module selections; they do not independently ratify F28A Resolve or F13A lingering-injury procedures, which remain proposed. Use those detailed procedures only as explicitly agreed playtest content or authorized house rules until approved. F07A's approved optional Gentle and No death alternatives govern the outcome at the configured deterioration limit when selected; the dial governs the box count and stabilization modifier.
+The controlling F28 rule keeps Resolve proposed and off in every preset (Custom only as an explicit playtest), so choosing Forgiving does not switch Resolve on by itself; the dial then still sets the box count and the stabilization modifier. The approved dial settings identify intended module selections; they do not independently ratify F28A Resolve or F13A lingering-injury procedures, which remain proposed. Use those detailed procedures only as explicitly agreed playtest content or authorized house rules until approved. F07A's approved optional Gentle and No death alternatives govern the outcome at the configured deterioration limit when selected; the dial governs the box count and stabilization modifier.
 
 Two safeguards hold on every setting.
 
@@ -1153,7 +1153,7 @@ Examples. A medic with Medicine 60 tries to stabilize a fallen character. At **F
 
 1. Boxes 4, 3 and 2 across the lethality settings; canon default is 3.
 2. +10 to stabilize at Forgiving.
-3. Resolve on at Forgiving, off elsewhere; lingering injuries on at Unforgiving.
+3. Resolve remains off regardless of the lethality dial; explicit Custom playtest selection only. The intended lingering-injury selection at Unforgiving does not approve the proposed F13A procedure.
 4. NPC morale at each setting is GM judgment, no new roll.
 5. The tone settings' pressure frequency guidance (no formula).
 
