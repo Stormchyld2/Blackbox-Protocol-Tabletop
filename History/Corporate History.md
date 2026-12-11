@@ -6909,3 +6909,15 @@ Publication boundary: the public knows the ordinary corporate and wartime contra
 Source disposition: the remaining detailed incident narratives, operational descriptions, Part III specifics and final development-direction section have not been migrated in full. This supplemental entry preserves selected historical and editorial content only; source parity and any remaining safe tabletop-relevant content still require review.
 
 **GM ONLY — END**
+
+---
+
+**GM ONLY — BEGIN**
+
+### Cindrix 05B — proposed legacy and narrative guidance
+
+Source: 05B, blob `ed2ce6cd38162aeda40aac51202a067ee54f18d9`, Part III (lines 159–183). The following legacy setting details remain Proposed: following the organization's dissolution, former personnel retired, moved into legitimate corporate roles or became estranged. Fragmentary historical records and conflicting institutional interests provide investigative storylines. A compliance manager favors documentation and accountability; an executive fears the exposure of old contracts. Most employees remain unaware. These are optional narrative elements, not established character identities or mandatory outcomes.
+
+GM guidance: portray the organization as fallible and morally mixed, not an omnipotent conspiracy. Keep fictional wrongdoing distinct from real institutions and people. Investigation should be grounded in verifiable evidence and witnesses rather than insinuation. Allow players to weigh humanitarian achievements against institutional wrongdoing. This is narrative guidance, not a new resolution mechanic; use the authoritative investigation rules.
+
+**GM ONLY — END**
