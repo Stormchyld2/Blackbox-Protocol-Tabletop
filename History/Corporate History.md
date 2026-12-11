@@ -1114,3 +1114,164 @@ Meridian remains an independent commercial supplier. Its business does not depen
 - 2017 — Brooks appointed CEO.
 - 2020–2022 — Institutional distribution and flexible commercial ordering expanded.
 - 2026 — Established professional foodservice supplier.
+
+
+---
+
+Source: [History/Core/05E-OTHER-CORPORATE-POWERS-AND-RETAILER-BIOS.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Core/05E-OTHER-CORPORATE-POWERS-AND-RETAILER-BIOS.md) · blob `3ba40a6371d398d23bdd73da59b3eeb9c6dbdcd1`. Partial recovery: lines 1–134 and 505–end; Northreach detailed dossier pending separate continuity and disclosure review.
+
+# Other Corporate Powers and Retailers — Starter Histories and Profiles
+
+**Setting:** Blackbox Protocol, Core (2026)  
+**Status:** Approved working corporate starter canon (2026-11-26). Existing founding dates, ownership, slogans and specialties come from `World/Setting/CORPORATE-AND-RETAIL-GUIDE.md` and `History/Core/05A-CORPORATE-HISTORY-IN-DEPTH.md`. The founder, executive, headquarters and governance register developed for this document is adopted as the working 2026 baseline; later changes require continuity review.  
+**Scope:** Companion to the completed Halden Institute / Cindrix historical dossier. This file deliberately does not repeat or expand that history. No mechanical rules, prices, bonuses, inventory records, legal cases or guaranteed future-era outcomes are established.
+
+
+## Corporate identity and governance register (2026)
+
+The existing retailer founding years and ownership types come from the corporate guide. Founder and executive surnames were checked against the established Halden/Cindrix cast to avoid accidental family-name reuse. The additional names, headquarters, board arrangements and Veydran/Vantrell founding years below are adopted here as **working canon**. Board names are intentionally limited to chairs and key executives; full director rosters are unnecessary for a starter biography.
+
+| Company | Founded / origin | Founder(s) | Headquarters | 2026 executive leadership | Governance |
+|---|---|---|---|---|---|
+| **Veydran Group** | **1974**; research venture | **Dr. Evelyn Veydran**, biochemist; **Dr. Martin Havelock**, biomedical engineer | **Cambridge, Massachusetts** | **Dr. Celia Veydran**, CEO; **Dr. Priya Menon**, chief scientific officer | Private, investor-backed parent; **9-director board**, chaired by **Dr. Celia Veydran**; independent clinical ethics and audit committees |
+| **Vantrell Group** | **1981**; investment partnership | **Nathaniel Vantrell**, institutional investor; **Elaine Rourke**, commercial finance specialist  | **New York, New York** | **Julian Vantrell**, grandson of founder Nathaniel Vantrell and CEO; **Marissa Chen**, CFO | Public holding company (ownership model established here); **11-director board**, chaired by independent **Eleanor Sloane** ; risk, audit and investment committees |
+| **Ridgeline Outfitters** | **1978 established**; two-guide outdoor shop | **Jack Hensley** and **Susan Whitcomb**  | **Boise, Idaho** | **Nora Hensley**, president and CEO | Privately held by founding families and management; **5-member advisory board**, chaired by **Susan Whitcomb**; not a public-company board |
+| **Sentinel Supply Co.** | **2004 established**; responder supply firm | **Daniel Reeves**, former emergency-services logistics supervisor; **Teresa Cole**, civilian field contractor | **Colorado Springs, Colorado** | **Teresa Cole**, CEO; **Michael Grant**, operations director | Privately held with outside minority investors; **5-director board**, chaired by **Daniel Reeves**; procurement and contract-compliance oversight |
+| **Ironfield Supply** | **1956 established**; hardware/agricultural supplier | **Walter Briggs**, machinery dealer | **Columbus, Ohio** | **Rebecca Briggs**, CEO; **Owen Patel**, COO | Publicly traded; **9-director board**, chaired by independent **Helen Shaw**; audit, compensation and governance committees |
+| **Harvest & Homestead** | **1983 established**; mail-order seeds | **Arthur Fenwick** and **Martha Fenwick**, agricultural suppliers | **Des Moines, Iowa** | **Laura Fenwick**, president and CEO | Family-controlled private corporation; **5-director board**, chaired by **Martha Fenwick**, with two outside directors |
+| **CircuitPoint** | **1992 established**; computer-components retailer | **Victor Lin**, electronics technician; **Amelia Ross**, small-business systems consultant | **Austin, Texas** | **Sophie Lin**, CEO; **David Ross**, chief merchandising officer | Publicly traded; **9-director board**, chaired by independent **Grace Whitaker**; audit, technology-risk and compensation committees |
+
+### Practical authority and succession
+
+**Veydran:** The board controls financing, acquisition strategy and executive appointments; the CEO directs commercial operations. The scientific officer manages research standards, while independent ethics review can halt studies that fail required protocols. Founder-family influence does not confer automatic access to restricted projects. A successor CEO is elected by the board, not inherited.
+
+**Vantrell:** Portfolio-company boards remain legally separate from Vantrell's parent board. The parent board supervises leverage, liquidity and concentration risk; its investment committee approves major transactions within delegated limits. An independent chair prevents the CEO from unilaterally directing the board. Ownership of an investment stake does not equal day-to-day command of that business.
+
+**Ridgeline:** The founding families retain strategic control through private share ownership; the advisory board recommends policy but does not supersede the company's lawful directors or owners. Management succession requires owner approval. Store managers retain discretion over local outdoor inventory and customer service.
+
+**Sentinel:** The five directors oversee contracts, compliance and capital; the CEO controls day-to-day sales and procurement. Contracting staff cannot independently commit the firm to security operations. Founder disagreement over government versus civilian customers creates a plausible ordinary business tension.
+
+**Ironfield:** Shareholders elect directors; the independent board appoints the CEO and supervises financial reporting. Regional management controls purchasing and service within corporate policy. The Briggs family is historically prominent but has no automatic majority or hereditary executive right.
+
+**Harvest & Homestead:** The Fenwick family retains a controlling interest, but outside directors review related-party transactions and major borrowing. Family succession is subject to board appointment and operating agreements. Cooperative suppliers are commercial partners, not subsidiaries by default.
+
+**CircuitPoint:** Shareholders elect the independent-majority board, which oversees the CEO and supply-chain risks. The founding families retain professional influence without presumed voting control. Technical staff and retail managers operate under commercial policies, not an intelligence chain of command.
+
+**Scale and plausibility:** These are starter profiles, not full biographies of every director. Named officers and headquarters are the 2026 working baseline; adjustments should be recorded as explicit continuity revisions. All companies operate under ordinary corporate law, contractual obligations and oversight; none gains power over the Blackbox Initiative by corporate title alone.
+
+## The two other major corporate powers
+
+### Veydran Group — Knowledge as influence
+
+**Starter:** Veydran developed from specialized scientific and medical research into a national biotechnology and healthcare enterprise. Its growth was driven by laboratory partnerships, proprietary methods, pharmaceutical development and investment in advanced materials. The company became influential not because most consumers recognized its name, but because hospitals, researchers and manufacturers relied on discoveries, patents and technical services originating in its network. Founded in **1974** in Cambridge, Massachusetts, by biochemist **Dr. Evelyn Veydran** and biomedical engineer **Dr. Martin Havelock**, it initially combined laboratory research with practical medical-device development. The founders built its reputation through university and hospital partnerships before it expanded into pharmaceutical and materials research.
+
+**Leadership and structure (2026):** **Dr. Celia Veydran** serves as CEO and chairs the nine-director parent board; **Dr. Priya Menon** is chief scientific officer. Independent audit and clinical-ethics committees provide oversight. The CEO controls operations, but scientific and ethical review retain independent escalation routes. The Veydran family name confers influence, not automatic authority over research access.
+
+**Corporate biography (2026):** Veydran presents itself as a disciplined research organization whose work can improve lives at scale. It supports genuine medical advances and employs clinicians, engineers, scientists and technicians with conflicting views about commercial secrecy. The central public criticism is that control of research, licensing and access to treatment can give a private firm influence over public health decisions. The company may work with Cindrix distribution channels or Vantrell financing, but neither relationship implies a hidden unified command.
+
+**Public reputation:** Innovative, technically formidable, sometimes inaccessible and guarded.  
+**Principal offerings:** Biotechnology, pharmaceuticals, genetics, medical technology, advanced materials and research services.  
+**Store or game role:** Source of specialized medical and scientific products, laboratory employers, contracts, research leads and ethical dilemmas; not a general merchandise retailer.  
+**Signal Lost / Dead Zone possibilities:** Protecting laboratories, personnel and intellectual property; isolated research facilities or medical enclaves. Survival and control remain scenario-dependent.
+
+### Vantrell Group — Ownership as influence
+
+**Starter:** Vantrell built its position through investment, banking, insurance, institutional financing and acquisitions. Its holdings grew particularly consequential as financial restructuring and consolidation created opportunities to purchase distressed assets and fund large projects. The existing setting identifies significant expansion during the 2007–2009 financial crisis, and the company traces its founding to a **1981** New York investment partnership established by **Nathaniel Vantrell** and **Elaine Rourke**. Nathaniel's grandson **Julian Vantrell** now leads the group as CEO, maintaining the family's public association with the firm without bypassing its independent board.
+
+**Leadership and structure (2026):** **Julian Vantrell**, Nathaniel Vantrell's grandson, is CEO, **Marissa Chen** CFO, and independent chair **Eleanor Sloane** leads the eleven-director public-company board. Audit, investment and risk committees scrutinize transactions and financing exposure. Its New York headquarters directs capital allocation, not the daily operations of independently governed portfolio companies.
+
+**Corporate biography (2026):** Vantrell is less familiar to ordinary shoppers than Cindrix or Veydran, yet its capital touches many businesses, properties and institutions. Its executives argue that patient financing preserves services and makes difficult projects possible. Critics point to conflicts of interest, political access, concentrated ownership and the power creditors exercise over communities. Vantrell can finance firms that compete with one another; that tension is an ordinary feature of its portfolio, not evidence of a secret alliance.
+
+**Public reputation:** Discreet, financially sophisticated, powerful and frequently scrutinized.  
+**Principal offerings:** Investment, banking, insurance, media interests, lobbying-related institutional influence, real estate and large-scale financing.  
+**Store or game role:** Employer, lender, insurer, landlord, contract sponsor or source of financial pressure rather than a physical-goods storefront.  
+**Signal Lost / Dead Zone possibilities:** Attempts to preserve assets and authority; successor ownership claims, resource enclaves or regional institutions. No outcome is guaranteed.
+
+## The five specialist retailers
+
+### Ridgeline Outfitters — Beyond the beaten path.
+
+**Founded:** 1978. **Ownership:** Independent, privately held. **House brand:** Trailforge.
+
+**Founders and leadership:** Wilderness guides **Jack Hensley** and **Susan Whitcomb** founded the company in **Boise, Idaho**. **Nora Hensley** serves as president and CEO in 2026. The privately held founding-family and management ownership group receives strategic advice from a five-member advisory board chaired by Susan Whitcomb; this is not a statutory public-company board. Owner approval governs leadership succession.
+
+**Starter:** Two wilderness guides opened Ridgeline as a small shop for people who actually used their gear in the field. Their emphasis on practical advice and equipment they trusted attracted hikers, hunters and backcountry travelers. Ridgeline expanded nationally without surrendering its independent identity, and resisted acquisition attempts.
+
+**Corporate biography (2026):** Ridgeline sells confidence through expertise rather than novelty. Customers expect staff who can explain equipment, and the company's reputation rests on practical durability. Its independence is a selling point, but also limits how quickly it can match the reach and pricing of much larger retailers. Stores can plausibly serve as gathering points for guides, outdoor workers and preparedness-minded customers without making the chain a survivalist conspiracy.
+
+**Store specialties:** Camping, hiking, fishing, hunting, navigation, outdoor clothing and wilderness survival.  
+**Signal Lost / Dead Zone possibilities:** Heavy demand for emergency equipment; surviving shops and former staff may become sources of field knowledge and outdoor supplies.
+
+### Sentinel Supply Co. — Equipped for the mission.
+
+**Founded:** 2004. **Ownership:** Independent; significant institutional and government contracts. **House brand:** Vanguard Field Systems.
+
+**Founders and leadership:** **Daniel Reeves**, an emergency-services logistics supervisor, and **Teresa Cole**, a civilian field contractor, established the firm in **Colorado Springs, Colorado**. In 2026 Cole is CEO, **Michael Grant** operations director, and Reeves chairs a five-director board. Private owners include minority outside investors; board oversight emphasizes procurement integrity and contract compliance.
+
+**Starter:** Former emergency-services personnel and civilian contractors founded Sentinel to supply responders, security organizations and agencies that needed dependable professional equipment. The company later broadened its catalog to civilian buyers while retaining a duty-oriented identity.
+
+**Corporate biography (2026):** Sentinel's customers pay for specialized selection and professional credibility. Its commercial advantage comes from understanding field requirements, though its contract relationships and higher prices attract scrutiny. The company supplies equipment; it is not automatically a private military force, and its ordinary employees are not presumed involved in misconduct.
+
+**Store specialties:** Professional communications, protective equipment, duty clothing, field medical and civilian operator gear.  
+**Signal Lost / Dead Zone possibilities:** Institutional orders may take precedence during shortages; former employees, stockrooms and facilities could support organized local communities.
+
+### Ironfield Supply — Built for the work.
+
+**Founded:** 1956. **Ownership:** Publicly traded. **House brand:** Hardline Tools.
+
+**Founder and leadership:** Machinery dealer **Walter Briggs** founded Ironfield in **Columbus, Ohio**. By 2026 **Rebecca Briggs** is CEO, **Owen Patel** COO, and independent **Helen Shaw** chairs its nine-director board. Shareholders elect directors; the Briggs surname does not establish majority ownership or hereditary control.
+
+**Starter:** Ironfield began as a regional hardware and agricultural machinery supplier. As construction, manufacturing and repair industries expanded, it acquired smaller hardware stores and industrial distributors, developing a national parts and equipment network.
+
+**Corporate biography (2026):** Ironfield's appeal is straightforward: working tools, available parts and practical prices. Contractors, mechanics, farmers and homeowners use its stores for repairs that cannot wait. Its scale creates purchasing advantages but can also strain local relationships when smaller suppliers disappear. Its commercial identity is rooted in trades and maintenance, not the classified history of Cindrix.
+
+**Store specialties:** Tools, machinery, construction materials, automotive parts and welding equipment.  
+**Signal Lost / Dead Zone possibilities:** Repair and infrastructure demand reshapes stock; depots may become workshops, reconstruction hubs or regional trade points.
+
+### Harvest & Homestead — Grow. Build. Sustain.
+
+**Founded:** 1983. **Ownership:** Family-controlled private corporation. **House brand:** Hearthroot.
+
+**Founders and leadership:** Agricultural suppliers **Arthur Fenwick** and **Martha Fenwick** founded the company in **Des Moines, Iowa**. **Laura Fenwick** is president and CEO in 2026; Martha chairs the five-director board, which includes two outside directors. The Fenwick family retains controlling ownership, while outside review addresses related-party transactions and major borrowing.
+
+**Starter:** Harvest & Homestead began as a mail-order seed and agricultural supply company serving gardeners and small farms. It expanded into livestock needs, preservation supplies, rural equipment and sustainable living while maintaining relationships with regional producers and cooperatives.
+
+**Corporate biography (2026):** Its brand promises practical self-reliance rather than luxury. Customers value knowledgeable agricultural advice and continuity of seasonal supply, while the company must balance national growth against the regional producers who built its reputation. It serves both working farms and households trying to grow or preserve more of their own food.
+
+**Store specialties:** Agriculture, seeds, livestock, preservation, renewable energy and homesteading.  
+**Signal Lost / Dead Zone possibilities:** Seed, feed and preservation demand rises; supplier relationships may evolve into agricultural cooperatives and local trading networks.
+
+### CircuitPoint — Technology without limits.
+
+**Founded:** 1992. **Ownership:** Publicly traded technology retailer. **House brand:** Voltaris Technologies.
+
+**Founders and leadership:** Electronics technician **Victor Lin** and small-business systems consultant **Amelia Ross** opened the business in **Austin, Texas**. In 2026 **Sophie Lin** is CEO, **David Ross** chief merchandising officer, and independent **Grace Whitaker** chairs a nine-director board. Shareholders elect the directors; founding-family involvement does not imply voting control.
+
+**Starter:** CircuitPoint opened as a computer-components shop serving enthusiasts, technicians and small businesses. As personal computing and networking expanded, the company broadened into consumer electronics, professional computing, storage, cameras and diagnostics.
+
+**Corporate biography (2026):** CircuitPoint distinguishes itself through technical selection and knowledgeable staff. It serves consumers as well as organizations maintaining communications and information systems. International manufacturing and complex supply chains make the business vulnerable to shortages, even as its technicians become more valuable when replacement equipment is difficult to obtain.
+
+**Store specialties:** Computers, cameras, storage, networking, electronic components and diagnostics.  
+**Signal Lost / Dead Zone possibilities:** Imported components become scarce and repairs increasingly important; remaining stock may support communications recovery and electronics maintenance.
+
+## Marketplace identity and canon boundaries
+
+| Entity | Player-facing role | Identity to preserve |
+|---|---|---|
+| Veydran Group | Science and medical enterprise | Influence through knowledge; not a general retailer |
+| Vantrell Group | Finance and institutional ownership | Influence through capital; not a general retailer |
+| Ridgeline Outfitters | Outdoor and wilderness specialist | Independent field-tested equipment |
+| Sentinel Supply Co. | Professional responder and field supplier | Institutional-grade equipment and contracts |
+| Ironfield Supply | Hardware, trades and industrial supplier | Practical tools, machinery and repair |
+| Harvest & Homestead | Agriculture and self-reliance retailer | Rural supply and producer relationships |
+| CircuitPoint | Electronics and computing retailer | Components, diagnostics and specialist knowledge |
+
+**Cindrix Market remains the separate general marketplace**; its established 1998 launch and the 1984 parent-company history belong to the completed Halden/Cindrix dossier. These seven organizations are not automatically owned by Cindrix, secretly connected to Looking Glass or implicated in the Blackbox Initiative. Routine supplier, financing and distribution agreements are not evidence of conspiracy.
+
+**Editorial safeguards:** Keep the approved store names, dates, ownership, house brands and product categories unchanged. The corporate guide's occasional references to “Sentinel Tactical” or “CircuitPoint Electronics” are not grounds to rename the established storefronts; the canonical retail headings used here are **Sentinel Supply Co.** and **CircuitPoint**. The founders, executive names, headquarters, board arrangements and Veydran/Vantrell founding years in this document are the adopted **working 2026 canon**. Vantrell's publicly traded holding-company model is established here; other previously established ownership classifications remain unchanged. Era outcomes are scenario options, not fixed history. Equipment rules and catalogues remain governed by their existing source documents.
+
+**Next-use note:** These entries are sufficient as initial player-facing corporate biographies and marketplace introductions. Only add more detail when a particular campaign, mission, store interface or faction record requires it.
+
+
+## CircuitPoint — approved commercial scope (history consolidation)
+**Commercial scope (approved):** CircuitPoint operates physical civilian stores, online ordering, enterprise technology distribution and institutional procurement. Its customers include private businesses, Northreach Global Security, civilian government agencies, military organizations and authorized defence contractors. It supplies computing, storage, networking, communications infrastructure, electronics, diagnostic equipment and associated technical services through ordinary commercial channels, including direct contracts or authorized intermediaries as appropriate. Northreach's supplier relationship does not imply corporate ownership, exclusivity or preferential treatment through the Whitaker family. CircuitPoint remains an independent publicly traded technology retailer and supplier, not a private military company or weapons manufacturer. Specific contracts, dates, procurement arrangements and later-era outcomes remain to be developed.
