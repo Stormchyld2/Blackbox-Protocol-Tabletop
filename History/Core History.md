@@ -4802,3 +4802,144 @@ Regional recognition reflects decades of investigations and allegations. Interna
 Core public history ends January 2026. Distinguish allegations from confirmed facts; restricted hierarchy and later-era history are separate. Website publication deferred pending reconciliation.
 
 **GM ONLY — END**
+
+
+---
+
+**GM ONLY — BEGIN**
+
+Source: [History/GM-Classified/AEGIS-ZERO-GM.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/main/History/GM-Classified/AEGIS-ZERO-GM.md) · blob `d576eb1759e649396d75e333a68555c9aa61ce84`.
+
+Restricted historical reference; preserve original canon and publication boundaries.
+
+# Aegis-Zero — GM classified
+
+Black-Wire Union was founded in 2006 by Erik Vaher, Tomasz Radecki and Luc Moreau. Aegis-Zero, established in 2010, is a genuine cybersecurity corporation with a concealed relationship to Black-Wire. Its legitimate workforce is not collectively complicit. Certain members illicitly sell confidential vulnerabilities entrusted to the company for remediation. Associated criminal activities include unattributed breaches, algorithmic market manipulation, unauthorized hardware compromise, illegal line tapping, legacy data theft, industrial espionage, financial crime, extortion and information brokerage. Attribution is difficult, not impossible.
+
+Founding principle: Information is power. No institution has the right to monopolize it. The network increasingly contradicts its own information sovereignty philosophy.
+
+Vaher withdrew from active leadership in 2017, Moreau in 2013. Radecki remains active and favors financial independence through commercial power. Weber favors technical independence and preservation; Deshmukh questions harm and accountability; Serrano prioritizes financial gain. Katrin Saar and Daniel Fournier have no established involvement. Other directors, investors and employees are not presumed complicit.
+
+Optional campaign premises: confidential report disclosure, market irregularities, contested obsolete archives, former researcher testimony, independent audit discrepancies, founder's past. The concealed connection is not automatically disclosed to players.
+
+**GM ONLY — END**
+
+
+---
+
+**GM ONLY — BEGIN**
+
+Source: [History/GM-Classified/BLACK-WIRE-UNION-GM.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/main/History/GM-Classified/BLACK-WIRE-UNION-GM.md) · blob `fec140407bc653580cf8d31c5e600b4c43ee8a08`.
+
+Restricted historical reference; preserve original canon and publication boundaries.
+
+# Black-Wire Union — GM classified
+
+Founded in Tallinn in 2006 by Erik Vaher (1982, Tallinn; software architecture, alias Aegis-Zero), Tomasz Radecki (1980, Gdańsk; applied mathematics and financial systems) and Luc Moreau (1984, Lyon; electronics and telecommunications). They met through international technical communities in 2002–2005. Vaher emphasized accountability and independence, Radecki economic independence, Moreau accessible and maintainable technology. Their six principles are information sovereignty, institutional accountability, technological independence, preservation of knowledge, economic independence and opposition to information monopolies. Motto: Information is power. No institution has the right to monopolize it. Union denotes independent specialists united by shared principles.
+
+The founders established genuine cybersecurity corporation Aegis-Zero in 2010. Certain members illicitly commercialize confidential vulnerabilities entrusted to it for remediation. Legitimate employees are not presumed complicit. Black-Wire remains a separate criminal network with independent associates, no permanent headquarters or formal absolute leader. Moreau withdrew in 2013 and relinquished corporate ownership in 2015; Vaher withdrew from active leadership in 2017, retaining minority corporate ownership. Both are alive in January 2026; neither is established as continuing active criminal leadership.
+
+## Senior leadership and interests
+
+Radecki, Aegis-Zero CEO since 2017, remains the most influential active founder and advocates financial power as institutional independence. Anika Weber (1991, Hamburg; joined 2016; corporate CTO) favors technical preservation and independence. Maya Deshmukh (1989, Pune; joined 2012; corporate CRO) favors accountability and ideological restoration, questioning harm. Gabriel Serrano (1987, Valencia; joined 2015; corporate CFO) prioritizes commercial gain. These are competing interests, not separate factions. Katrin Saar and Daniel Fournier have no established involvement. The organization contradicts its own privacy and anti-monopoly principles.
+
+## Confirmed fictional case involvement
+
+- 2008 Seldmark: unauthorized acquisition; early commercial shift; Vaher questions justification, Radecki sees economic value.
+- 2009 Baltic: inquiry pressures founders and contributes to establishment of Aegis-Zero.
+- 2011 Edran: major financial crime expansion; Radecki gains influence.
+- 2013 Kessler: participation in financial misconduct; harm to ordinary businesses contributes to Moreau's withdrawal.
+- 2014 Continental: responsible for several incidents, not unrelated crimes incorrectly attributed to it.
+- 2015 Bellacourt: proprietary scientific research theft; no Veydran involvement established.
+- 2016 Norviken: hardware-related involvement; Weber's personal participation unassigned.
+- 2018 Ardel: responsible for part of illegal surveillance and illicit information exchange.
+- 2019 Rothmere: historical data theft expands legacy information interests; replaces proposed Meridian Records Investigation name.
+- 2021 Veldemar: illicit sale of confidential findings entrusted to Aegis-Zero for remediation; most staff unaware.
+- 2022 International Financial Integrity Inquiry: participation in financial misconduct and automated market manipulation; Serrano supports expansion, Deshmukh questions harm.
+- 2025 Hensvik: several Black-Wire activities investigated; Radecki prioritizes continuity, Serrano finances, Weber preservation, Deshmukh questions membership.
+
+No involvement in real 2007 Estonian attacks. No established knowledge of Looking Glass or Blackbox Initiative, no established ties to Halden, Cindrix, Veydran, Vantrell, Northreach or other named criminal organizations. Potential clients are generic commercial intermediaries, corrupt officials, criminal networks, intelligence brokers and collectors; no named contracts. Technical expertise and international relationships are strengths; infrastructure dependence, weak cohesion, financial dependence and lack of territorial authority are vulnerabilities. Optional campaign premises include confidential vulnerability disclosure, unexplained breaches, market irregularities, contested archives, equipment interference, intercepted communications, former founders, internal disputes, corporate audits and privacy-versus-preservation dilemmas. Reveal concealed corporate ties through investigation, not automatic disclosure.
+
+## Editorial controls
+
+All twelve incidents are fictional composites; no verified one-to-one unresolved real case is claimed. Private source register and individual source/attribution checks remain outstanding. Screen names and identifying circumstances before publication. Public dossier must not disclose founder identities, corporate ties, executive complicity or future dissolution. Preserve actual historical responsibility and distinguish allegations from convictions.
+
+**GM ONLY — END**
+
+
+---
+
+**GM ONLY — BEGIN**
+
+Source: [History/GM-Classified/BRACA-VUKOVIC-GM.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/main/History/GM-Classified/BRACA-VUKOVIC-GM.md) · blob `ae1c8f38805502372ec3b0d31b5dcd34c92b4f51`.
+
+Restricted historical reference; preserve original canon and publication boundaries.
+
+# The Vuković Brothers — restricted Core dossier
+
+Creator-approved 2026-12-05. GM only.
+
+Milan and Dragan retain advisory influence; Nikola is principal leader since 2018, with Petar as senior family associate and Stefan Marković as senior adviser. Jelena directs separate lawful commercial interests, not criminal leadership. Three competing interests coexist: Milan and older associates favor traditional identity; Nikola and Petar favor criminal expansion but differ in ambition; Jelena seeks lawful commercial independence and employee protection. These are not separate formal factions in January 2026. Nikola lacks the founders' unquestioned loyalty. Exact membership and assets remain unassigned. See History/Core/Organizations/BRACA-VUKOVIC.md for approved biographies and chronology.
+
+**GM ONLY — END**
+
+
+---
+
+**GM ONLY — BEGIN**
+
+Source: [History/GM-Classified/LUNG-SING-SOCIETY-GM.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/main/History/GM-Classified/LUNG-SING-SOCIETY-GM.md) · blob `10bca268aa88bb9997ca6517fcb861900746c7ed`.
+
+Restricted historical reference; preserve original canon and publication boundaries.
+
+# Lung Sing Society — restricted Core dossier
+
+Creator-approved 2026-12-05. GM only.
+
+Chan Ka-lun principal leader; Chan Ka-wai senior member; Wong Chi-fai senior adviser; Leung Kwok-hung retired founding adviser with historical influence. Lam Mei-yan independent legitimate commercial administrator outside criminal hierarchy. Three competing interests: Ka-lun institutional continuity and gradual adaptation; Ka-wai financial and digital modernization; Leung and Wong founding traditions. No formal independent factions as of January 2026. Institutional identity and regional relationships are strengths; dependence on densely populated urban commerce and financial infrastructure is a vulnerability. Exact membership and assets unassigned.
+
+**GM ONLY — END**
+
+
+---
+
+**GM ONLY — BEGIN**
+
+Source: [History/GM-Classified/ORLOV-CAPITAL-GM.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/main/History/GM-Classified/ORLOV-CAPITAL-GM.md) · blob `a23300f15f9da85438ef56bbf39ede42f21affc7`.
+
+Restricted historical reference; preserve original canon and publication boundaries.
+
+# Orlov Capital — restricted Core dossier
+
+Creator-approved 2026-12-05. GM only.
+
+Orlov Capital is a genuine investment corporation with embedded criminal activity among certain senior executives. Primary financial crime (including money laundering and fraud); secondary political corruption and industrial espionage; associated bribery and commercial corruption. Viktor and certain senior associates knowingly participated in financial misconduct and improper commercial relationships. Gromov is an influential associate. Andrei knows of established criminal conduct and seeks institutional preservation. Elena and Melnikov are not established criminal leaders. Ordinary employees are not presumed complicit.
+
+## Concealed Brotherhood influence
+2010–2015: Volchya Bratva becomes aware of governance disputes and regulatory scrutiny. 2016–2018: informal relationships develop with certain senior associates. 2019–2020: Brotherhood influence grows among compromised executives amid succession and pandemic pressures. 2021–2023: investment losses, disputes and investigations deepen vulnerability. 2024–January 2026: Brotherhood exploits instability and becomes a significant concealed influence. No completed takeover, established ownership or public confirmation as of January 2026.
+
+Viktor knows of Brotherhood involvement but believes independence can be preserved. Andrei fears loss of autonomy. Elena recognizes serious financial and governance irregularities. Melnikov prioritizes productive enterprises and employees. Gromov supports closer Brotherhood relations. Mikhail Volkov sees long-term institutional value; Dmitri favors more immediate consolidation. These interests are not independent factions. Exact degree of control after January 2026 remains unresolved.
+
+Public warning signs support investigative campaigns involving financial investigators, journalists, whistleblowers and commercial disputes; discovery is not predetermined. The corporation's dependence on finance, legal ownership, transportation and international markets creates structural vulnerability despite productive assets. See public dossier for chronology and biographies.
+
+**GM ONLY — END**
+
+
+---
+
+**GM ONLY — BEGIN**
+
+Source: [History/GM-Classified/VOLCHYA-BRATVA-GM.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/main/History/GM-Classified/VOLCHYA-BRATVA-GM.md) · blob `66307a7e7ee4d1ee9ec83b2bf90f3bd7a993c1b1`.
+
+Restricted historical reference; preserve original canon and publication boundaries.
+
+# Volchya Bratva — restricted Core dossier
+
+Creator-approved 2026-12-05. GM only.
+
+Aleksandr Volkov is retired founder with advisory influence; Mikhail principal leader since 2018; Dmitri senior member and Viktor Sokolov senior adviser. Irina Antonova administers independent lawful interests outside criminal leadership. Mikhail favors stability and continuity; Dmitri expansion and regional dominance; Sokolov founding traditions and cohesion. Disagreements have not produced formal fragmentation. Institutional identity beyond individual leaders is a principal strength. Exact membership and assets remain unassigned. See expanded Core dossier for biographies and chronology.
+
+## Orlov Capital relationship
+2010–2015: Brotherhood recognizes Orlov's governance and regulatory difficulties. 2016–2018: informal relationships emerge with senior associates. 2019–2020: influence grows among compromised executives. 2021–2023: Orlov losses and investigations deepen vulnerability. 2024–January 2026: Brotherhood exploits instability; concealed influence is significant but no completed takeover or established ownership. Mikhail favors long-term institutional value; Dmitri favors more immediate consolidation. See ORLOV-CAPITAL-GM.md for corresponding leadership positions. Degree of control after January 2026 remains unresolved.
+
+**GM ONLY — END**
