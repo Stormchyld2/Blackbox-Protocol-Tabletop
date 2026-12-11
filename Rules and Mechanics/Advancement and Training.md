@@ -270,7 +270,7 @@ Credit documented relevant hours during safe travel, base operations, field miss
 Open learners must satisfy the same sequential level, supporting prerequisites (or approved scoped equivalency), resources, safety, mandatory actual supervised/credential hours where specified, and competency-specific assessments. Accumulated hours establish eligibility to attempt assessment, not automatic proficiency, CDR, professional licensing, or institutional authorization. Neither career label nor formal school is a blanket prerequisite unless a specific competency's access rules genuinely require it. No global CDR level gates.
 
 ## Reference
-Canonical hour formula and complexity matrix: `Mechanics/Characters/TRAINING-PROGRESSION-REVISION-2026-11-26.md`. Historical `LEARNING-AUDIT.md` and `LEARNING-REGRESSION.md` numbers are prior snapshots and must not be mistaken for new-system validation.
+Canonical hour formula and complexity matrix: `Mechanics/Characters/TRAINING-PROGRESSION-REVISION-2026-11-26.md`. Historical figures do not establish current playtest acceptance.
 
 ## Integration status
 The authoritative source catalogue is `Mechanics/Characters/SKILL-NOTES.md`, containing 550 competency records and 2,750 level rows. All level rows use the approved effective-hour and cumulative-active-day progression; the retired global minimum-character-CDR column is absent. Occupational and manuscript concordance and observed human playtesting remain outstanding.
