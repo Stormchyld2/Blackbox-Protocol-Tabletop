@@ -106,5 +106,35 @@ Source baseline: Stormchyld2/Blackbox-Protocol at c7802a998b21f92d883dadb69f96e5
 | `claude/rf86-rf94-labor-feasibility` | #139 |
 | `claude/dr17-eq146-vet-kit` | #138 |
 | `claude/dr25-f17d-rename` | #137 |
+| `claude/final-audit-2026-12-09` | #136 |
+| `claude/dr14-dr17-dr18-dr20` | #135 |
+| `claude/rf87-rf90-partial-labor` | #134 |
+| `claude/rf93-dr-matrix` | #133 |
+| `claude/rf86-rf70-labor-budget` | #132 |
+| `claude/dr26c-household-cycle` | #131 |
+| `claude/dr26b-household-production` | #130 |
+| `claude/dr26-subsistence-intent` | #129 |
+| `claude/dr13-land-value` | #128 |
+| `claude/dr12-core-wage-mapping` | #127 |
+| `claude/dr11-rent-reference` | #126 |
+| `claude/dr10-facility-capacity` | #125 |
+| `claude/dr09-size-classes` | #124 |
+| `ge06-public-reconciliation` | #123 |
+| `ge05-manuscript` | #122 |
+| `claude/dr08-infrastructure-rates` | #121 |
+| `claude/dr07-era-site-factors` | #120 |
+| `claude/dr06-crew-mix` | #119 |
+| `claude/dr05-f22c-gaps` | #118 |
+| `audit/final-audit-readiness` | #113 |
+| `audit/final-register` | #112 |
+| `audit/kit-corrections` | #93 |
+| `audit/proposed-classes` | #92 |
+| `audit/property` | #90 |
+| `audit/kit-table` | #89 |
+| `audit/d10-d11` | #85 |
+| `audit/s4-deps` | #84 |
+| `audit/dz-occupations` | #83 |
+| `audit/dz-nine` | #82 |
+| `audit/f28-resolve` | #81 |
 
 **Not excluded:** open PR branches `chatgpt/r11-market-defaults` (#42), `chatgpt/rf07-paper-reference` (#185), `chatgpt/master-inventory-reference` (#186); remaining unreviewed branches and GM Command/Blackbox OS, Publisher, website and Dice Tray sources. No claim of exhaustive branch or file reconciliation yet.
