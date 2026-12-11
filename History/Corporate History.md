@@ -6921,3 +6921,28 @@ Source: 05B, blob `ed2ce6cd38162aeda40aac51202a067ee54f18d9`, Part III (lines 15
 GM guidance: portray the organization as fallible and morally mixed, not an omnipotent conspiracy. Keep fictional wrongdoing distinct from real institutions and people. Investigation should be grounded in verifiable evidence and witnesses rather than insinuation. Allow players to weigh humanitarian achievements against institutional wrongdoing. This is narrative guidance, not a new resolution mechanic; use the authoritative investigation rules.
 
 **GM ONLY — END**
+
+---
+
+**GM ONLY — BEGIN**
+
+### Cindrix 05B — early history, incident aftermath and development direction
+
+Source: 05B, blob `ed2ce6cd38162aeda40aac51202a067ee54f18d9`, Part I, Part II and final development section. Earlier approved institutional chronology and the December 11 incident-level approval control; additional narrative details below retain Proposed status unless expressly identified as approved direction.
+
+**Early history:** Cindrix entered conflict-zone contracting during Operation Earnest Will (1987–1988), was established during the 1990–1991 Gulf War, and subsequently became a government continuity contractor. The proposed formation of Seven in 1992 remains subject to approval; it was not synonymous with Cindrix as a whole.
+
+**Proposed incident aftermath and investigative themes:**
+
+- Ashfall: the material was secured and the threatened sale did not occur. The proposed aftermath includes deaths, misleading accounts to bereaved families, and an employment controversy. A reluctant veteran and an inconsistent historical record offer narrative clues.
+- Saltline: the confrontation de-escalated and public reporting described a diplomatic resolution. Questions of authorization and institutional accountability remain proposed, as does a connection to later legacy records. Unfamiliar historical artifacts can prompt investigation.
+- Northlight: the threatened attacks did not occur; subsequent arrests were publicly attributed to ordinary prosecutions. Proposed consequences include internal legal objections and unresolved corporate accountability. Historical records and missing inventory provide narrative clues.
+- Quiet Ledger: the engineers were freed and essential services continued; local authorities received public credit. The proposed aftermath includes controversy over compliance with government policy. A conference recording and inconsistent billing records can support investigation.
+
+These are setting and adventure themes, not new mechanics or established details beyond the approved incident-level narrative.
+
+**Approved development direction:** By January 2026, Cindrix and Northreach Global Security are prominent allied international contractors in the fictional setting. Their organizations and facilities are independently governed; partnership does not establish common command or identity with Blackbox personnel. Details of Cindrix's international presence remain open for regional history development. Northreach's Belize regional headquarters remains independently governed, subject to established corporate continuity. A smaller independent recurring antagonist organization remains to be developed; its identity, origin, ownership, leadership, history and relationships are unresolved. Antagonism is based on fictional organizational choices rather than nationality or collective guilt. Other independent organizations remain part of the setting. This direction does not resolve Seven's proposed dissolution or equate it with the whole corporation.
+
+**Disposition:** Historical narrative and non-operational investigative themes are recovered at summary level. Detailed operational descriptions are intentionally not reproduced; the original source remains intact. This is not a claim of full-text parity.
+
+**GM ONLY — END**
