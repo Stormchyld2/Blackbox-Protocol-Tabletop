@@ -245,7 +245,7 @@ The character creation sequence is considered complete when it:
 4. Prevents unauthorized or duplicate grants.
 5. Supports dependency-aware character revision.
 6. Produces mechanically valid character records.
-7. Supports both manual and digital character creation.
+7. Supports character creation using printed rules and character sheets.
 8. Establishes a consistent starting state for subsequent advancement.
 
 
@@ -344,7 +344,7 @@ Required test coverage:
 
 Completion gate: canonical references reconciled, numerical examples verified, applicable tests executed and passing, discrepancies corrected, and roadmap status updated. This draft alone does not satisfy that gate.
 
-## Canonical reconciliation — controlling implementation references
+## Canonical reconciliation — controlling rules references
 
 The following clarifications supersede any ambiguous wording above and in F07.1. Source: Development/DESIGN-NOTES.md, delegated character mechanics, Section 3 derived-stat revision, CCDD-12/19/20/22 and subsequent creation audit resolutions. The source rules remain authoritative.
 
@@ -354,7 +354,7 @@ The following clarifications supersede any ambiguous wording above and in F07.1.
 - Competencies: complexity c=1–7; acquired level L=0–5; occupational level O<=L. Personal cost c×[M(L)-M(O)], M(0)=0, M(L)=2^(L-1) otherwise. Budget BP10/SL15/DZ20; unspent competency points expire. Validate access, sequential and supporting prerequisites (including approved target-specific equivalency) using validated grants and earlier eligible purchases. No global cumulative CDR entry threshold applies (F09, approved 2026-11-26). Personal IV/V require documented history and GM approval. Occupational history grants are not retroactively CDR-gated. No independent legacy specialization track; contextual bonus B(L)=5×max(0,L−1), highest applicable only. CDR=sum(100×c×(2^L−1)) over unique acquired IDs; non-spendable. Slots use current era base 2/3/4 plus highest threshold bonus from CCDD-12; career retraining subset 1/1/2. No CDR conversion to skill points.
 - Derived statistics use effective attributes: health max=max(1,floor((STR+CON)/10)) for living characters; stamina=floor((CON+WIL)/2); resilience=floor((WIL+CON)/2); initiative=floor((DEX+PER)/2) (the Initiative stat; in an encounter each participant rolls a D20 and adds IM=floor((Initiative−50)/10), so the roll sets the turn order, F11 4.1, approved 2026-12-01); movement index=floor((STR+DEX+CON)/3); base carrying reference=STR×1.10231 lb, rounded down to the ounce (F17A owns Athletics adjustment and load bands); recovery index=floor((2×CON+WIL)/3). Stamina and resilience are distinct; resilience is not spendable. Recalculation never restores current pools; clamp to reduced maxima. Stress starts at zero unless agreed history.
 - Native creation uses origin-era budgets. Transitional characters retain history, attributes, skills, competencies, CDR and actual surviving possessions; never receive a second creation budget. Document chronological training, adaptation and advancement with actual in-world time and evidence. Current era determines active slot capacity. No automatic skill loss or free later-era knowledge.
-- No mandatory alignment, party composition or future occupation skill locks. Player controls identity and goals. Pregens follow the same rules. Manual tabletop and digital creation must agree.
+- No mandatory alignment, party composition or future occupation skill locks. Player controls identity and goals. Pregens follow the same rules. Printed character creation uses the same canonical rules.
 
 ## Numerical verification fixtures
 
@@ -368,7 +368,7 @@ C. BP-origin character entering DZ retains original BP budget10, earned levels a
 
 ## Validation disposition
 
-Canonical reconciliation and arithmetic fixtures address the identified draft conflicts. Catalogue-level character examples, executable regression suite, integrated balance/playtesting and final publication acceptance remain open. Do not represent these fixtures as complete playable character sheets or executed software tests.
+Canonical reconciliation and arithmetic fixtures address the identified draft conflicts. Catalogue-level character examples, cross-rule verification, balance/playtesting and final publication acceptance remain open. Do not represent these fixtures as complete playable character sheets .
 
 ## Language capability
 Record languages using DESIGN-NOTES §3.3 and the player-facing F07B reference. No additional creation budget or automatic literacy. Jason's ruling 2026-12-01: languages, Resolve, the identity prompts and the cash/bank split belong on the printed character sheet (a multipage Blackbox Protocol sheet that Jason is designing; Signal Lost and Dead Zone will get separate sheets with their own fields).
