@@ -1092,7 +1092,7 @@ These close the places where 5.1 to 5.5 left the table to improvise. They change
 
 ## 8. Acceptance
 
-`tests/block1-reference.test.mjs` and `tests/canonical-integrity-resolve.test.mjs` enumerate the Edge effect against the R06 category table across targets 1 to 99, checks the clamp and the halving rule, and checks that Resolve caps hold. Not playtested; F36 must test whether Edge is used too often, too rarely, or only at the last moment.
+Review Edge against R06 across targets 1 to 99, including clamp, halving and Resolve caps. Not playtested; F36 must test whether Edge is used too often, too rarely, or only at the last moment.
 
 
 ---
@@ -1163,4 +1163,4 @@ Add two lines to the Session Zero campaign agreement: **Tone: ____ (Grounded, Te
 
 ## 6. Acceptance
 
-`tests/block2-calibration-reference.test.mjs` checks the box counts, the stabilize arithmetic and that the default column equals the approved canon. Not playtested. F36 must test whether two boxes makes the game feel lethal without becoming a coin flip, and whether four boxes removes all tension from a fall.
+Verify box counts, stabilization arithmetic and the approved default column. Not playtested. F36 must test whether two boxes makes the game feel lethal without becoming a coin flip, and whether four boxes removes all tension from a fall.
