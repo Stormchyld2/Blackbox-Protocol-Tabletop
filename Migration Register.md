@@ -472,3 +472,18 @@ Recovered 9 public dossiers into `History/Core History.md`; 0 exact existing cop
 - `History/Core/Regional/G03-BR-PUBLIC-HISTORY.md` — `4a0380b9c6e35b1f402f5b71abf7f4691420cb30`
 - `History/Core/Regional/G03-CL-PUBLIC-HISTORY.md` — `142fc0192b3eacfd89a1f012f8410e93856ff31e`
 - `History/Core/Regional/G03-CO-PUBLIC-HISTORY.md` — `12225570be78998fd30ef8666668b1f3dc27dfbb`
+
+
+### Recovery-first regional batch B — 2026-12-11
+
+Recovered 9 remaining G03 public regional dossiers into `History/Core History.md`; 0 exact existing copies skipped. Destination readback matched submission at commit `854f29f9f9c3c4cb52da23e1756ed8e20dd36f63`. Source approval and draft labels retained. Together with G01 and batch A this accounts for all 21 public Markdown dossiers in the inspected original main-branch History/Core/Regional directory, not worldwide regional coverage or all branches. Restricted companions, cross-references and final editorial reconciliation remain pending. Original sources unchanged. Sources:
+
+- `History/Core/Regional/G03-EC-PUBLIC-HISTORY.md` — `ffa6e742eb76e1b32bc659efe1e6a0fabafda097`
+- `History/Core/Regional/G03-GF-PUBLIC-HISTORY.md` — `967eee28e6d9271e961fb40ba407852e3717e473`
+- `History/Core/Regional/G03-GY-PUBLIC-HISTORY.md` — `70ce654decca0073af444fc11d753f7a40a47912`
+- `History/Core/Regional/G03-PE-PUBLIC-HISTORY.md` — `a3b8f66449dc2eec68c24ee4207419b6125d93ae`
+- `History/Core/Regional/G03-PY-PUBLIC-HISTORY.md` — `b10488bab54be8cd37c931b6d4abbeee5ddf4f5e`
+- `History/Core/Regional/G03-REGIONAL-OVERVIEW.md` — `ac5325ae9d5084c12f68c439472422b149c851f5`
+- `History/Core/Regional/G03-SR-PUBLIC-HISTORY.md` — `00959d0c3b9ca6cf87c03b97891ef132fa7e692e`
+- `History/Core/Regional/G03-UY-PUBLIC-HISTORY.md` — `352df662aafd49905defcc9774e026e00be1ed9b`
+- `History/Core/Regional/G03-VE-PUBLIC-HISTORY.md` — `121a4fa13d28a445e97b0160527060d7b4a6d044`
