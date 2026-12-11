@@ -26,11 +26,11 @@ Initial source discovery from `tests/fixtures/canonical-manifest.json` (blob `5f
 | `Mechanics/Crafting-and-Construction/CRAFTING-MATERIALS-AND-DISCIPLINES.json` | Rules and Mechanics/Crafting.md; Inventory (item records only) | Pending |
 | `Mechanics/Crafting-and-Construction/CRAFTING-PURCHASE-REFERENCES.json` | Rules and Mechanics/Crafting.md; Inventory (item records only) | Pending |
 | `Mechanics/Crafting-and-Construction/CRAFTING-RECIPES-CORE.json` | Rules and Mechanics/Crafting.md; Inventory (item records only) | Pending |
-| `Mechanics/Crafting-and-Construction/F21-Crafting-and-Manufacturing.md` | Rules and Mechanics/Crafting.md; Inventory (item records only) | Pending |
-| `Mechanics/Crafting-and-Construction/F22-Construction-and-Settlements.md` | Rules and Mechanics/Construction.md | Pending |
-| `Mechanics/Crafting-and-Construction/F22D-Construction-Scale-Extension-and-Facility-Mapping.md` | Rules and Mechanics/Construction.md | Pending |
-| `Mechanics/Crafting-and-Construction/F22H-Construction-Materials-and-Equipment.md` | Inventory (era-specific item records); Rules and Mechanics/Construction.md | Pending |
-| `Mechanics/Crafting-and-Construction/PROGRESSIVE-CRAFTING-PLAN.md` | Rules and Mechanics/Crafting.md; Inventory (item records only) | Pending |
+| `Mechanics/Crafting-and-Construction/F21-Crafting-and-Manufacturing.md` | Rules and Mechanics/Crafting.md; Inventory (item records only) | Source text verified — final reconciliation pending |
+| `Mechanics/Crafting-and-Construction/F22-Construction-and-Settlements.md` | Rules and Mechanics/Construction.md | Source text verified — final reconciliation pending |
+| `Mechanics/Crafting-and-Construction/F22D-Construction-Scale-Extension-and-Facility-Mapping.md` | Rules and Mechanics/Construction.md | Source text verified — final reconciliation pending |
+| `Mechanics/Crafting-and-Construction/F22H-Construction-Materials-and-Equipment.md` | Inventory (era-specific item records); Rules and Mechanics/Construction.md | Source text verified — final reconciliation pending |
+| `Mechanics/Crafting-and-Construction/PROGRESSIVE-CRAFTING-PLAN.md` | Rules and Mechanics/Crafting.md; Inventory (item records only) | Migrated text verified — supplier portal phrase excluded; final reconciliation pending |
 | `Mechanics/Equipment-and-Economy/F17A-Carry-Capacity-and-Encumbrance.md` | Rules and Mechanics/Inventory Rules.md | Source text verified — final reconciliation pending |
 | `Mechanics/Equipment-and-Economy/F18A-Lifestyle-and-Income-Calibration.md` | Rules and Mechanics/Economics and Trade.md | Source text verified — final reconciliation pending |
 | `Mechanics/Equipment-and-Economy/F18B-Cindrix-Financial-and-Purchase-Financing.md` | Rules and Mechanics/Economics and Trade.md | Tabletop sections verified; dashboard detail retained in original; final reconciliation pending |
@@ -122,12 +122,12 @@ Initial source discovery from `tests/fixtures/canonical-manifest.json` (blob `5f
 | `Rules/World-Systems/F20B-Dead-Zone-Subsistence-Economy-Intent.md` | Rules and Mechanics/Survival.md | Source text verified — final reconciliation pending |
 | `Rules/World-Systems/F20C-Dead-Zone-Supplemental-Subsistence-Proposals.md` | Rules and Mechanics/Survival.md | Source text verified — final reconciliation pending |
 | `Rules/World-Systems/F20D-Dead-Zone-Household-Food-Production.md` | Rules and Mechanics/Agriculture.md | Source text verified — final reconciliation pending |
-| `Rules/World-Systems/F22A-Property-and-Headquarters.md` | Rules and Mechanics/Property and Facilities.md | Pending |
-| `Rules/World-Systems/F22B-Property-Acquisition-and-Operating-Costs.md` | Rules and Mechanics/Property and Facilities.md | Pending |
-| `Rules/World-Systems/F22C-Property-Maintenance-and-Deterioration.md` | Rules and Mechanics/Property and Facilities.md | Pending |
-| `Rules/World-Systems/F22E-Ownership-and-Claims.md` | Rules and Mechanics/Property and Facilities.md | Pending |
-| `Rules/World-Systems/F22F-Facility-Service-Capacity.md` | Rules and Mechanics/Property and Facilities.md | Pending |
-| `Rules/World-Systems/F22G-Property-Valuation-and-Rental-Reference.md` | Rules and Mechanics/Property and Facilities.md | Pending |
+| `Rules/World-Systems/F22A-Property-and-Headquarters.md` | Rules and Mechanics/Property and Facilities.md | Source text verified — final reconciliation pending |
+| `Rules/World-Systems/F22B-Property-Acquisition-and-Operating-Costs.md` | Rules and Mechanics/Property and Facilities.md | Source text verified — final reconciliation pending |
+| `Rules/World-Systems/F22C-Property-Maintenance-and-Deterioration.md` | Rules and Mechanics/Property and Facilities.md | Source text verified — final reconciliation pending |
+| `Rules/World-Systems/F22E-Ownership-and-Claims.md` | Rules and Mechanics/Property and Facilities.md | Source text verified — final reconciliation pending |
+| `Rules/World-Systems/F22F-Facility-Service-Capacity.md` | Rules and Mechanics/Property and Facilities.md | Source text verified — final reconciliation pending |
+| `Rules/World-Systems/F22G-Property-Valuation-and-Rental-Reference.md` | Rules and Mechanics/Property and Facilities.md | Source text verified — final reconciliation pending |
 | `Rules/World-Systems/F23-Factions-and-Organizations.md` | Rules and Mechanics/Factions and Followers.md | Pending |
 | `Rules/World-Systems/F23A-Followers-Allies-and-Hirelings.md` | Rules and Mechanics/Factions and Followers.md | Pending |
 | `Rules/World-Systems/F24-Persistent-World-Simulation.md` | Rules and Mechanics/World Simulation.md | Pending |
@@ -205,3 +205,7 @@ Reviewed all 14 existing subject files for application-specific prose. Revised G
 ## Survival, disease and agriculture verification
 
 Six pinned source documents consolidated into three subject files. Each committed file was read back and every source document was confirmed verbatim within its assigned subject. Distinct approval and proposal statuses preserved, including unresolved subsistence affordability and agricultural dependencies. No application interface specifications added. Historical test references are not new software requirements or a claim of gameplay completeness. Cross-subject links, supporting data, and final tabletop reconciliation remain open.
+
+## Crafting, construction and property verification
+
+Eleven Markdown source documents consolidated into three subjects, readback verified. Ten sources reproduced verbatim; the progressive crafting plan excludes a software supplier-portal phrase. The structured crafting recipe, material, discipline, crosswalk and purchase records and construction material/equipment data remain pending reconciliation. No new mechanics, values or approval changes. These subjects are not certified complete; cross-subject links and source authority checks remain open.
