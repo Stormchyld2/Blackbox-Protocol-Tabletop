@@ -364,3 +364,7 @@ Re-screened original branch positions 1–30 against pinned original main c7802a
 ## Historical deduplication — block 8B
 
 Re-screened original branch positions 31–60 against pinned original main using block 8A filter and exact blob identity within each six-branch batch. Positions 31–36: 420 occurrences, 130 distinct, 290 repeated; 37–42: 414/131/283; 43–48: 679/275/404; 49–54: 629/383/246; 55–60: 189/75/114. Block total 2331 occurrences, at most 994 distinct, at least 1337 repeated. Cumulative positions 1–60: 4555 occurrences, at most 1772 distinct, at least 2783 repeated (61.1%). Cross-batch union not computed; no global unique count claimed. All trees complete. No source deletion, gameplay changes, software migration, or semantic disposition. Next positions 61–90.
+
+## Historical deduplication — block 8C
+
+Re-screened original branch positions 61–90 against pinned original main using block 8A filter and exact blob identity within each six-branch batch. Positions 61–66: 207 occurrences, 136 distinct, 71 repeated; 67–72: 420/102/318; 73–78: 384/103/281; 79–84: 390/93/297; 85–90: 310/146/164. Block total 1711 occurrences, at most 580 distinct, at least 1131 repeated. Cumulative positions 1–90: 6266 occurrences, at most 2352 distinct, at least 3914 repeated (62.5%). Cross-batch union not computed; no global unique count claimed. All trees complete. No source deletion, gameplay changes, software migration, or semantic disposition. Next positions 91–120.
