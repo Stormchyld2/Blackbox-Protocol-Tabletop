@@ -491,7 +491,7 @@ The Session Zero agreement (CANON-AND-SESSION-ZERO) is where the table chooses a
 
 ## 6. Acceptance
 
-`tests/block1-nice-reference.test.mjs` checks the standing carry-over arithmetic, the lead-in hours and that the attribute total is preserved by the aging review. Not playtested.
+Not playtested; verify standing carry-over, lead-in hours and preservation of the attribute total during aging review.
 
 
 Source: [Rules/Characters/F07B-Languages.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Rules/Characters/F07B-Languages.md) · blob `cea55d9b5c8190bc4950588d774a0ac432ebdae8`.
@@ -531,4 +531,4 @@ Repeatable language row: language name/identifier | spoken/receptive rating | re
 
 ## Acceptance
 
-`tests/block3-reference.test.mjs` checks modality ceiling arithmetic and source pointers. Not playtested; F36 must test whether language-dependent scenes remain playable without arbitrary barriers.
+Not playtested; F36 must test whether language-dependent scenes remain playable without arbitrary barriers.
