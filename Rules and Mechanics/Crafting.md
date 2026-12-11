@@ -1,6 +1,6 @@
 # Crafting
 
-Migration draft. Original approval and playtest statuses retained. All values are fictional tabletop references. Later approved rulings govern earlier working defaults. Historical analysis and test notes do not establish completeness or impose software requirements. The 17 discipline definitions, 85 material records, 50 proposed recipes and purchase/package crosswalks remain pending structured-data reconciliation; this file is not a complete crafting reference.
+Migration draft. Original approval and playtest statuses retained. All values are fictional tabletop references. Later approved rulings govern earlier working defaults. Historical analysis does not establish gameplay completeness. The 17 discipline definitions, 85 material records, 50 proposed recipes and purchase/package crosswalks remain pending structured-data reconciliation; this file is not a complete crafting reference.
 
 Source: [Mechanics/Crafting-and-Construction/F21-Crafting-and-Manufacturing.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Mechanics/Crafting-and-Construction/F21-Crafting-and-Manufacturing.md) · blob `878a88301acb092b7d95ad1e2a8634604f9027ba`.
 
