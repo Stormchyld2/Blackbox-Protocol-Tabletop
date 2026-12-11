@@ -373,3 +373,8 @@ Re-screened original branch positions 61–90 against pinned original main using
 ## Phase 7.1A — foundational reconciliation (2026-12-10)
 
 Owner reconfirmed seven attributes. F07.2 four lines absent in Character Creation are preserved in Attributes, with controlling cross-reference; no restoration required. F07A age-trade status and printed-sheet recording requirement survive the paper-focused rewrite; sheet correction deferred. R01–R06: 42/42 nonblank source lines present; precedence review remains open. F09 approved supporting-prerequisite equivalency and CDR revision restored verbatim from pinned source in Skills.md, commit 016c6bcb52f55aeca5942f85a01e83dd2f097c50, exact readback verified. Historical audit prose not promoted to rules. Remaining: foundation mixed passages, F09B examples, competency-level and occupation-field parity, other subject reconciliation. No new mechanics, software or authority transfer.
+
+
+## Phase 7.1B — Game Foundations (2026-12-10)
+
+Compared F01 (35 nonblank lines), F02 (40), FOUNDATION-SUMMARY (53), CANON-AND-SESSION-ZERO (41) against destination. Eight unmatched lines involve mixed or software-specific passages. Applied 18 targeted paper-scope editorial replacements in Game Foundations.md, commit 8e26d013cd62080ad0c16a8c8ee773a3e9c643d6; exact readback verified. Approved design principles, manual play, campaign continuity, materials and Session Zero retained. Historical source text remains in pinned original. No numerical or approval changes. Current preset precedence and cross-reference validation remain pending; this is not full foundation certification.
