@@ -2,24 +2,24 @@
 
 Source baseline: `c7802a998b21f92d883dadb69f96e56fb7d1db89`.
 
-Initial source discovery from `tests/fixtures/canonical-manifest.json` (blob `5fc631d919f2f5483cbef7cf79320f6143e71c01`). This is not a complete repository inventory; History, non-manifest records and pending PRs require separate discovery. All rows below are candidate mappings, not evidence of migration or approval. Each source must be checked for authoritative sections, superseded text, dependencies and disclosure before copying. Final validation must account for every required source and unresolved mechanic. No content is marked migrated yet.
+Initial source discovery from `tests/fixtures/canonical-manifest.json` (blob `5fc631d919f2f5483cbef7cf79320f6143e71c01`). This is not a complete repository inventory; History, non-manifest records and pending PRs require separate discovery. All rows below are candidate mappings, not evidence of migration or approval. Each source must be checked for authoritative sections, superseded text, dependencies and disclosure before copying. Final validation must account for every required source and unresolved mechanic. Migration status is recorded below. Source-text verification does not establish final mechanics, dependency closure or disclosure clearance.
 
 | Source path | Candidate destination | Status |
 |---|---|---|
-| `Mechanics/Characters/CAREER-INDEX.md` | Rules and Mechanics/Occupations.md | Pending |
-| `Mechanics/Characters/F07.2-F07.12-Character-Creation-Requirements.md` | Rules and Mechanics/Character Creation.md | Pending |
-| `Mechanics/Characters/F08-Occupational-Framework.md` | Rules and Mechanics/Occupations.md | Pending |
-| `Mechanics/Characters/F09-Skills-and-Specializations.md` | Rules and Mechanics/Skills.md; Competencies.md (separate at migration) | Pending |
-| `Mechanics/Characters/F10B-Advancement-Checkpoints.md` | Rules and Mechanics/Advancement and Training.md | Pending |
-| `Mechanics/Characters/F10C-Training-Credit-Reconciliation-2026-12-01.md` | Rules and Mechanics/Advancement and Training.md | Pending |
-| `Mechanics/Characters/OCCUPATION-INDEX.json` | Rules and Mechanics/Occupations.md | Pending |
-| `Mechanics/Characters/OCCUPATION-PACKAGES.md` | Rules and Mechanics/Occupations.md | Pending |
-| `Mechanics/Characters/OPEN-LEARNING-TRAINING-RULES-2026-11-26.md` | Rules and Mechanics/Advancement and Training.md | Pending |
-| `Mechanics/Characters/SKILL-NOTES.md` | Rules and Mechanics/Skills.md; Competencies.md (separate at migration) | Pending |
-| `Mechanics/Characters/TRAINING-PROGRESSION-REVISION-2026-11-26.md` | Rules and Mechanics/Advancement and Training.md | Pending |
+| `Mechanics/Characters/CAREER-INDEX.md` | Rules and Mechanics/Occupations.md | Source text verified — final reconciliation pending |
+| `Mechanics/Characters/F07.2-F07.12-Character-Creation-Requirements.md` | Rules and Mechanics/Character Creation.md | Source coverage verified across Character Creation and Attributes; links and duplicate rules pending |
+| `Mechanics/Characters/F08-Occupational-Framework.md` | Rules and Mechanics/Occupations.md | Source text verified — final reconciliation pending |
+| `Mechanics/Characters/F09-Skills-and-Specializations.md` | Rules and Mechanics/Skills.md; Competencies.md (separate at migration) | Partial — framework present, corrections pending |
+| `Mechanics/Characters/F10B-Advancement-Checkpoints.md` | Rules and Mechanics/Advancement and Training.md | Source text verified — final reconciliation pending |
+| `Mechanics/Characters/F10C-Training-Credit-Reconciliation-2026-12-01.md` | Rules and Mechanics/Advancement and Training.md | Reviewed — sheet requirements must be preserved in Character Sheets |
+| `Mechanics/Characters/OCCUPATION-INDEX.json` | Rules and Mechanics/Occupations.md | Pending — compare structured profile fields with Markdown |
+| `Mechanics/Characters/OCCUPATION-PACKAGES.md` | Rules and Mechanics/Occupations.md | Source text verified — final reconciliation pending |
+| `Mechanics/Characters/OPEN-LEARNING-TRAINING-RULES-2026-11-26.md` | Rules and Mechanics/Advancement and Training.md | Source text verified — final reconciliation pending |
+| `Mechanics/Characters/SKILL-NOTES.md` | Rules and Mechanics/Skills.md; Competencies.md (separate at migration) | Partial — 550 roster IDs present; full gameplay tables and assessment content pending |
+| `Mechanics/Characters/TRAINING-PROGRESSION-REVISION-2026-11-26.md` | Rules and Mechanics/Advancement and Training.md | Source text verified — final reconciliation pending |
 | `Mechanics/Combat-and-Health/F12A-Weapons-Ranges-and-Armor.md` | Rules and Mechanics/Combat.md (review disclosure and abstraction) | Pending |
-| `Mechanics/Combat-and-Health/F13-Damage-Injuries-and-Recovery.md` | Rules and Mechanics/Injuries and Recovery.md | Pending |
-| `Mechanics/Combat-and-Health/F14-Psychological-Mechanics.md` | Rules and Mechanics/Psychology.md | Pending |
+| `Mechanics/Combat-and-Health/F13-Damage-Injuries-and-Recovery.md` | Rules and Mechanics/Injuries and Recovery.md | Source text verified — final reconciliation pending |
+| `Mechanics/Combat-and-Health/F14-Psychological-Mechanics.md` | Rules and Mechanics/Psychology.md | Source text verified — final reconciliation pending |
 | `Mechanics/Combat-and-Health/FIREARM-COMBAT-STATS.json` | Rules and Mechanics/Combat.md (review disclosure and abstraction) | Pending |
 | `Mechanics/Crafting-and-Construction/CONSTRUCTION-MATERIALS-FAMILIES.proposed.json` | Inventory (era-specific item records); Rules and Mechanics/Construction.md | Pending |
 | `Mechanics/Crafting-and-Construction/CRAFTING-MARKETPLACE-CROSSWALK.json` | Rules and Mechanics/Crafting.md; Inventory (item records only) | Pending |
@@ -77,24 +77,24 @@ Initial source discovery from `tests/fixtures/canonical-manifest.json` (blob `5f
 | `Publications/Zero-Day/Manuscript/DEAD-AIR.md` | Publications or Adventures (review; derivative only) | Pending |
 | `Publications/Zero-Day/Manuscript/HANDOUT-PAGES.md` | Publications or Adventures (review; derivative only) | Pending |
 | `Publications/Zero-Day/ZERO-DAY.md` | Publications or Adventures (review; derivative only) | Pending |
-| `Rules/CANON-AND-SESSION-ZERO.md` | Rules and Mechanics/Game Foundations.md | Pending |
-| `Rules/Characters/F07.1-Character-Creation-Sequence.md` | Rules and Mechanics/Character Creation.md | Pending |
-| `Rules/Characters/F07A-Personal-Identity-Age-and-Succession.md` | Rules and Mechanics/Character Creation.md | Pending |
-| `Rules/Characters/F07B-Languages.md` | Rules and Mechanics/Character Creation.md | Pending |
-| `Rules/Characters/F09B-General-Skill-Examples.md` | Rules and Mechanics/Skills.md; Competencies.md (separate at migration) | Pending |
-| `Rules/Characters/F10-Advancement-and-Career-Evolution.md` | Rules and Mechanics/Advancement and Training.md | Pending |
-| `Rules/Characters/F10A-Everyday-Life-and-Personal-Development.md` | Rules and Mechanics/Advancement and Training.md | Pending |
-| `Rules/Combat-and-Health/F11-Time-and-Action-Economy.md` | Rules and Mechanics/Time and Actions.md | Pending |
-| `Rules/Combat-and-Health/F11A-Standard-Actions.md` | Rules and Mechanics/Time and Actions.md | Pending |
+| `Rules/CANON-AND-SESSION-ZERO.md` | Rules and Mechanics/Game Foundations.md | Source text verified — final reconciliation pending |
+| `Rules/Characters/F07.1-Character-Creation-Sequence.md` | Rules and Mechanics/Character Creation.md | Source text verified — final reconciliation pending |
+| `Rules/Characters/F07A-Personal-Identity-Age-and-Succession.md` | Rules and Mechanics/Character Creation.md | Source text verified — final reconciliation pending |
+| `Rules/Characters/F07B-Languages.md` | Rules and Mechanics/Character Creation.md | Source text verified — final reconciliation pending |
+| `Rules/Characters/F09B-General-Skill-Examples.md` | Rules and Mechanics/Skills.md; Competencies.md (separate at migration) | Partial — 30 skill names and scopes present; examples pending |
+| `Rules/Characters/F10-Advancement-and-Career-Evolution.md` | Rules and Mechanics/Advancement and Training.md | Source text verified — final reconciliation pending |
+| `Rules/Characters/F10A-Everyday-Life-and-Personal-Development.md` | Rules and Mechanics/Advancement and Training.md | Source text verified — final reconciliation pending |
+| `Rules/Combat-and-Health/F11-Time-and-Action-Economy.md` | Rules and Mechanics/Time and Actions.md | Source text verified — final reconciliation pending |
+| `Rules/Combat-and-Health/F11A-Standard-Actions.md` | Rules and Mechanics/Time and Actions.md | Source text verified — final reconciliation pending |
 | `Rules/Combat-and-Health/F12-Combat.md` | Rules and Mechanics/Combat.md (review disclosure and abstraction) | Pending |
 | `Rules/Combat-and-Health/F12B-Conditions-Area-Effects-and-Vehicles.md` | Rules and Mechanics/Combat.md (review disclosure and abstraction) | Pending |
 | `Rules/Combat-and-Health/F12C-Minor-NPCs-NPC-Groups-and-Group-Conflict.md` | Rules and Mechanics/Combat.md (review disclosure and abstraction) | Pending |
-| `Rules/Combat-and-Health/F13A-Lingering-Injuries.md` | Rules and Mechanics/Injuries and Recovery.md | Pending |
-| `Rules/Combat-and-Health/F14A-Fear-and-Pressure-Examples.md` | Rules and Mechanics/Psychology.md | Pending |
-| `Rules/Foundation/F01-GAME-IDENTITY.md` | Rules and Mechanics/Game Foundations.md | Pending |
-| `Rules/Foundation/F02-SETTING-STRUCTURE.md` | Rules and Mechanics/Game Foundations.md | Pending |
-| `Rules/Foundation/FOUNDATION-SUMMARY.md` | Rules and Mechanics/Game Foundations.md | Pending |
-| `Rules/Foundation/R01-R06-CORE-RESOLUTION.md` | Rules and Mechanics/Resolution.md | Pending |
+| `Rules/Combat-and-Health/F13A-Lingering-Injuries.md` | Rules and Mechanics/Injuries and Recovery.md | Source text verified — final reconciliation pending |
+| `Rules/Combat-and-Health/F14A-Fear-and-Pressure-Examples.md` | Rules and Mechanics/Psychology.md | Source text verified — final reconciliation pending |
+| `Rules/Foundation/F01-GAME-IDENTITY.md` | Rules and Mechanics/Game Foundations.md | Source text verified — final reconciliation pending |
+| `Rules/Foundation/F02-SETTING-STRUCTURE.md` | Rules and Mechanics/Game Foundations.md | Source text verified — final reconciliation pending |
+| `Rules/Foundation/FOUNDATION-SUMMARY.md` | Rules and Mechanics/Game Foundations.md | Source text verified — final reconciliation pending |
+| `Rules/Foundation/R01-R06-CORE-RESOLUTION.md` | Rules and Mechanics/Resolution.md | Source text verified — final reconciliation pending |
 | `Rules/GLOSSARY-AND-RULES-INDEX.md` | Rules and Mechanics (subject review pending) | Pending |
 | `Rules/Optional-and-Configuration/F27-Homebrew-and-Extensibility.md` | Rules and Mechanics/Optional Rules.md | Pending |
 | `Rules/Optional-and-Configuration/F28-Complexity-and-Optional-Rules.md` | Rules and Mechanics/Optional Rules.md | Pending |
@@ -105,8 +105,8 @@ Initial source discovery from `tests/fixtures/canonical-manifest.json` (blob `5f
 | `Rules/World-Systems/F15A-Physical-Security-and-Entry.md` | Rules and Mechanics/Investigation.md | Pending |
 | `Rules/World-Systems/F15B-Technology-Intrusion.md` | Rules and Mechanics/Investigation.md | Pending |
 | `Rules/World-Systems/F15C-Infiltration-and-Heist.md` | Rules and Mechanics/Investigation.md | Pending |
-| `Rules/World-Systems/F16-Social-Interaction-and-Reputation.md` | Rules and Mechanics/Social Interaction.md | Pending |
-| `Rules/World-Systems/F16A-Law-and-Legal-Consequences.md` | Rules and Mechanics/Social Interaction.md | Pending |
+| `Rules/World-Systems/F16-Social-Interaction-and-Reputation.md` | Rules and Mechanics/Social Interaction.md | Source text verified — final reconciliation pending |
+| `Rules/World-Systems/F16A-Law-and-Legal-Consequences.md` | Rules and Mechanics/Social Interaction.md | Source text verified — final reconciliation pending |
 | `Rules/World-Systems/F17-Equipment-and-Inventory.md` | Rules and Mechanics/Inventory Rules.md | Pending |
 | `Rules/World-Systems/F17B-Dead-Zone-Campaign-Date-Applicability.md` | Rules and Mechanics/Inventory Rules.md | Pending |
 | `Rules/World-Systems/F17C-Dead-Zone-Local-Candidates.md` | Rules and Mechanics/Inventory Rules.md | Pending |
@@ -185,3 +185,7 @@ PR #185 and #186 are outside the pinned source baseline. Review for useful chang
 ## Disclosure gate
 
 The destination is public. Do not migrate GM-only or restricted source material until repository access and publication boundaries are explicitly resolved.
+
+## Retroactive verification — 2026-12-10
+
+The 11 previously migrated subjects were compared against pinned source text. Character Creation and Attributes together account for every nonblank source line in F07.2–F07.12 (heading normalization only). Foundation Summary was restored and both F16 documents were migrated into Social Interaction, with source-text readback verification. Skills and Competencies remain incomplete; no abbreviated roster may be declared complete. Occupational structured fields and character sheet requirements remain unresolved. Original repository unchanged. Final mechanical reconciliation, link repair and disclosure review are still required. Follow AGENTS.md before proceeding.
