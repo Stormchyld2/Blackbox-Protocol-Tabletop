@@ -64,7 +64,7 @@ Boundary tests cover HP3/8/16/20, severity thresholds, deterioration, stabilizat
 ## Optional less-lethal table (approved 2026-12-01; playtest required)
 At Session Zero, a table may choose a less-lethal campaign (the Gentle and No death variants in F07A section 3.1, approved as optional rules on 2026-12-01) and record it alongside the F28B lethality dial. Favor feasible noninjurious objectives, restraint, surrender and withdrawal under F12; genuinely noninjurious effects use stamina, not HP. For mortality alternatives use F07A's optional Gentle or No death choices only by explicit table agreement; these alternatives were approved on 2026-12-01 and remain subject to playtest. The F28B dial governs instability settings, and the chosen F07A alternative governs the outcome where enabled. Neither intent nor a label converts a harmful act into safe harm. Default F13 harm, recovery and mortality remain unchanged.
 
-**Judgment-call register:** (P) Cross-reference and explicit agreement procedure only; no new mechanic or number. **Acceptance:** `tests/block3-reference.test.mjs` checks the owner pointers. Not playtested; F36 must test whether the variant supports the agreed tone without removing meaningful consequences.
+**Judgment-call register:** (P) Cross-reference and explicit agreement procedure only; no new mechanic or number. **Acceptance:** Not playtested; F36 must test whether the variant supports the agreed tone without removing meaningful consequences.
 
 
 ---
@@ -143,4 +143,4 @@ A character takes 8 penetrating harm in one event (critical), is stabilized with
 
 ## 7. Acceptance
 
-`tests/block1-nice-reference.test.mjs` checks that the D20 table covers 1 to 20 exactly once, and the progress arithmetic for the worked example. Not playtested; F36 must test whether lingering injuries slow play or add stories.
+Not playtested; F36 must test whether lingering injuries slow play or add stories.
