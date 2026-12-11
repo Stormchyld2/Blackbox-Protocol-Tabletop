@@ -6,7 +6,7 @@ Source: [Rules/Combat-and-Health/F11-Time-and-Action-Economy.md](https://github.
 
 # F11 — Time and Action Economy
 
-Canonical sources: DESIGN-NOTES.md F02, F11, Section 3 derived movement, Section 4 encounter/recovery, CCDD-12 and F10. This is a delegated working implementation reference. Section 4 initiative, surprise, delay/ready and joiner rules were added 2026-11-29 under Jason's direction. **Jason ruled on 2026-12-01 that initiative is a rolled D20 plus the Initiative modifier, and that the roll sets the turn order for play: rolled initiative is canon.** The surprise, delay/ready and joiner rules and the numerical values remain provisional until playtested (F36).
+Canonical sources: DESIGN-NOTES.md F02, F11, Section 3 derived movement, Section 4 encounter/recovery, CCDD-12 and F10. This is a delegated working rules reference. Section 4 initiative, surprise, delay/ready and joiner rules were added 2026-11-29 under Jason's direction. **Jason ruled on 2026-12-01 that initiative is a rolled D20 plus the Initiative modifier, and that the roll sets the turn order for play: rolled initiative is canon.** The surprise, delay/ready and joiner rules and the numerical values remain provisional until playtested (F36).
 
 ## 1. Shared clock
 One authoritative in-world calendar and elapsed clock per campaign. Record epoch/date, current instant, elapsed duration, event history and scheduled events. Use calendar and elapsed blocks. Calendar months follow campaign calendar, not fixed 30-day substitutes; F10 separately requires at least30 days for attribute development. Real-world discussion, session gaps do not advance fiction automatically. GM authorizes advancement, players declare actions. Historical corrections are audited, not ordinary backward time travel.
@@ -55,7 +55,7 @@ Available active time is elapsed interval minus sleep, duties, travel, recovery 
 ## 7. Modes
 Standard: calendar, meaningful blocks, essential deadlines, abstract encounter positions. Advanced: individual schedules, interruptions, resource reservations and precise elapsed hours. Simulation: detailed event and resource ledger, optional fine-grained schedules. Same action budgets, eligibility and outcomes; detail does not create extra rewards. GM can change detail at a scene boundary without resetting clock or progress.
 
-## 8. Printable and digital records
+## 8. Printable records
 Calendar: campaign/date/time, event ID, due time, visibility, status, consequence. Encounter tracker: round, initiative roll/IM/score and PER, main/movement/reaction spent, awareness and surprised flag, readied response, delay, elapsed. Downtime sheet: participant, interval, exclusive/passive, project, resource, credited time, evidence, interruption. Project sheet: F10 schema, remaining work, dependencies, assessment.
 
 ## 9. Acceptance
