@@ -26,7 +26,7 @@ Advanced persistent condition requires player and GM agreement following major e
 Standard stress and current band; Advanced distinct events and agreed persistent conditions; Simulation longitudinal record and resource access. Same numeric rules. Record character, event ID, intensity, declared stakes, WIL target, roll/category, prior/result stress, resilience, applicable band, affected tasks, recovery interval ID, support date and consent, condition review and GM adjudication. Keep sensitive fictional notes access-controlled by table agreement. No automatic reset on era or mode transition.
 
 ## Analytical balance
-For possible WIL target T, expected stress increment before clamp is [floor(I/2)*(T-floor(T/2)) + I*(99-T) + I+5]/100, except T=1 where natural01 replaces ordinary success. More generally enumerate categories explicitly. At T50, intensity5/10/20 expected increments3.05/6.3/12.55 respectively (see regression enumeration for exact values). Recovery rates intentionally differ between quiet hours and full sleep; choose one route per interval, never stack. F36 must test frequency, recovery availability, player agency, condition relevance and pacing. No human gameplay or clinical validation claimed.
+For possible WIL target T, expected stress increment before clamp is [floor(I/2)*(T-floor(T/2)) + I*(99-T) + I+5]/100, except T=1 where natural01 replaces ordinary success. More generally enumerate categories explicitly. At T50, intensity5/10/20 expected increments3.05/6.3/12.55 respectively. Recovery rates intentionally differ between quiet hours and full sleep; choose one route per interval, never stack. F36 must test frequency, recovery availability, player agency, condition relevance and pacing. No human gameplay or clinical validation claimed.
 
 ## Acceptance
 Reference tests cover all target/roll/intensity combinations, stress bounds, resilience thresholds including coincident bands, recovery eligibility and duplicate support/event protection. F25 anomaly and F16 social consequences remain separate. No canonical numeric changes.
@@ -128,4 +128,4 @@ GM-04 carries a short pointer to this table. The printable GM table for intensit
 
 ## 7. Acceptance
 
-`tests/block1-reference.test.mjs` checks that the table has examples in all three tiers, that the worked results match the F14 formulas, and that the intensity steps stay within 5 to 20. No human playtesting has taken place.
+No human playtesting has taken place.
