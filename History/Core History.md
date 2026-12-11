@@ -589,6 +589,8 @@ By January 2026, the Institute continues to operate under its own governance. It
 
 A further question for researchers examining the Institute's public legacy is whether technical success and political success are necessarily the same thing. Restoring an essential service can be a considerable achievement even if the arrangements supporting it later become difficult to replace. The public debate over research independence therefore includes the responsibility of sponsors and the ability of local institutions to evaluate advice. It does not establish that the Institute controlled the decisions of its sponsors.
 
+The institute retains its headquarters in Minneapolis as of January 2026 (creator-approved location, 2026-12-09; see 05G).
+
 
 ---
 
