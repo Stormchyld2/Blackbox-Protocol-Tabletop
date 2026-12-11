@@ -50,3 +50,11 @@ Source: [Rules/Characters/F09B-General-Skill-Examples.md](https://github.com/Sto
 | **Intimidation** (PRE) | Threatening, bluffing strength, coercing |
 | **Leadership** (PRE) | Directing others, rallying, giving orders under pressure |
 | **Deception** (PRE) | Lying, disguise, misdirection, false identity |
+
+## Approved supporting-prerequisite equivalency — 2026-11-26
+
+A supporting prerequisite may be fulfilled by the recorded required competency level **or** a GM-approved, target-specific equivalency assessment demonstrating the same knowledge and performance. Document prerequisite ID/required level, target competency ID/level, evidence, assessor and outcome. Professional experience or a higher related competency is evidence to examine, not automatic exemption. Passing satisfies only that prerequisite for that target; no level, task bonus, CDR, credited hours, license or institutional access is granted. Failed assessment requires further demonstrated competence or normal training. Target's sequential level, resources, supervision, hours and final assessment remain mandatory. See DESIGN-NOTES approved rule. The removal of global CDR eligibility gates has since been approved and is now the active rule; prerequisite equivalency remains a separate scoped mechanism.
+
+## Approved CDR revision — 2026-11-26
+
+Supersedes older F09 statements: **there is no global cumulative CDR minimum for any competency level**. CDR awards, complexity, hours, PCP and CDR-based extra learning slots are unchanged. Catalogue tables no longer contain obsolete gate values. All target-level prerequisites (or approved scoped equivalency), access, training, supervision, evidence and assessments remain mandatory. Historical audits of CDR eligibility are not current eligibility tests.
