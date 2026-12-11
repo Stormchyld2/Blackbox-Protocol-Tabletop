@@ -4432,3 +4432,373 @@ Core sections are player-facing candidates; the 2051 roster is era-restricted. A
 Before final publication each invented figure should receive verified birth year or an explicitly unspecified date, home region, career milestones, affiliations, public reputation, relationships, and at least two playable contacts or records. Do not manufacture biographies for real people beyond their historical record.
 
 **GM ONLY — END**
+
+
+---
+
+**GM ONLY — BEGIN**
+
+Source: [History/Core/Organizations/BLACK-WIRE-UNION.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/main/History/Core/Organizations/BLACK-WIRE-UNION.md) · blob `9b4e5e68222b9346b1c333438c4bbee6675a6c21`.
+
+Recovery copy; public and restricted character details require final audience reconciliation. Original status retained.
+
+# Black-Wire Union — Core public history
+
+Black-Wire Union (Black-Wire, BWU) is a reported international criminal network, believed established in 2006 in Tallinn. Its founders and current leadership are publicly unconfirmed. No permanent headquarters or territorial authority is established. Active January 2026. Primary activity organized cybercrime; secondary financial crime, industrial espionage and digital extortion; associated illicit information brokerage, vulnerability trafficking, hardware compromise, illegal surveillance and legacy information theft. Its attributed philosophy is information sovereignty: opposition to institutional monopolies over information, accountability, privacy, technological independence, preservation of knowledge and economic independence. Public accounts disagree whether ideology or profit predominates.
+
+## Historical development
+
+Early reports describe independent technical associations in the 2000s. No involvement in the real 2007 Estonian cyberattacks is established. Commercial information theft and financial misconduct became increasingly prominent in 2010–2015; industrial and hardware-related investigations followed in 2016–2019. Increased digital dependence in 2020–2022 coincided with financial and information-security inquiries. By January 2026, investigators suspect an internationally distributed network, but its full membership, leadership and institutional relationships remain unknown. Individual convictions do not establish responsibility for every associated incident.
+
+## Fictional historical cases
+
+The following fictional composite incidents are part of the alternate-history setting, not allegations about real institutions. Public attribution remains unresolved at the organizational level.
+
+### 2008 — Seldmark Research Breach
+Northern European Seldmark Industrial Research lost confidential manufacturing research, technical assessments and commercial agreements. Contractual disputes and suspended partnerships followed; full responsibility was not established.
+
+### 2009 — Baltic Commercial Data Inquiry
+Baltic transportation, industrial and financial enterprises investigated unauthorized circulation of commercial records. Several technically experienced individuals were identified, but no unified international network was established.
+
+### 2011 — Edran Exchange Irregularities
+Central European Edran Commercial Exchange suspended trading after unexplained losses involving industrial commodity contracts and environmental compliance credits. Criminal misconduct was established; not all responsible parties were identified.
+
+### 2013 — Kessler Distribution Fraud
+North American Kessler Industrial Distribution suffered unauthorized financial transactions, delayed supplier payments and operational disruption. Some funds were recovered; the full criminal association remained unidentified.
+
+### 2014 — Continental Data Inquiry
+Western and Central European authorities examined commercial information theft involving engineering, manufacturing and financial advisers. Individual proceedings followed; public awareness of the alleged Black-Wire network increased.
+
+### 2015 — Bellacourt Pharmaceutical Breach
+Western European Bellacourt Pharmaceutical Research lost confidential research and manufacturing documentation, resulting in intellectual property disputes, development delays and regulatory scrutiny. The ultimate recipient remained unknown.
+
+### 2016 — Norviken Equipment Investigation
+Scandinavian Norviken Instrument Systems customers reported equipment irregularities and confidentiality concerns. Unauthorized electronic interference was established, without widespread physical destruction or loss of life. Responsibility remained unresolved.
+
+### 2018 — Ardel Communications Inquiry
+Western European Ardel Telecommunications Services investigated unauthorized access to confidential commercial communications. Interception was established, but its full extent and responsibility remained unresolved.
+
+### 2019 — Rothmere Records Investigation
+North American Rothmere Technical Archives discovered unauthorized acquisition of historical engineering and discontinued industrial research records. Their ultimate destination was not established.
+
+### 2021 — Veldemar Security Disclosure
+European Veldemar Enterprise Systems discovered confidential security findings in unauthorized commercial circulation. Affected institutions reviewed research ownership and confidentiality. Responsible parties remained publicly unidentified.
+
+### 2022 — International Financial Integrity Inquiry
+Regulators examined automated market irregularities affecting Carven Financial Markets and associated participants. Individual proceedings and additional oversight followed; the full international association remained unidentified.
+
+### 2025 — Hensvik Commercial Records Investigation
+European authorities examined unauthorized circulation of confidential financial records, corporate research and communications involving Hensvik Commercial Advisory. Individual proceedings followed, but complete organizational leadership and responsibility remain unresolved in January 2026.
+
+## Public reputation and reach
+
+Reported associations span Estonia, Poland, France, Germany, Spain, India and limited North American and Asia-Pacific connections. No sovereign territory, government authority, permanent alliances or named clients are established. Public reporting associates the network with difficult-to-attribute incidents, but it is neither omnipotent nor responsible for all unsolved cybercrime. No publicly confirmed founder or executive identities are assigned.
+
+## Editorial status
+
+Creator-approved fictional dossier and twelve composite incidents. Names, individual historical inspirations and regional reconciliation require final screening before publication. Website publication deferred until organization/faction reconciliation.
+
+**GM ONLY — END**
+
+
+---
+
+**GM ONLY — BEGIN**
+
+Source: [History/Core/Organizations/BRACA-VUKOVIC.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/main/History/Core/Organizations/BRACA-VUKOVIC.md) · blob `aa5642e71a80c4366110b0b6fb8420d00f868a9a`.
+
+Recovery copy; public and restricted character details require final audience reconciliation. Original status retained.
+
+# Braća Vuković — The Vuković Brothers
+
+Creator-approved expanded Core history, 2026-12-05. Fictional organization. External name collision screening pending before publication.
+
+## Profile
+Established 1994, Belgrade, Federal Republic of Yugoslavia. Headquarters Belgrade, Serbia. Founders Milan and Dragan Vuković. Family-founded criminal syndicate originating in industrial equipment and commercial transportation. Primary activity arms trafficking; secondary drug trafficking; associated financial crime and commercial corruption. Principal leader Nikola Vuković (publicly suspected, GM-confirmed). Southeastern and Central European commercial associations; international connections. Active January 2026.
+
+## Overview
+The brothers established a family commercial enterprise during the political instability, economic hardship and regional conflict following Yugoslavia's breakup. Legitimate industrial supply and transportation interests became increasingly associated with allegations of illicit arms commerce. Over three decades the enterprise evolved into an internationally connected syndicate. Narcotics-related diversification divided the founding and younger generations. Its identity rests on family and longstanding personal associations rather than ideology or territorial sovereignty. Both founders remain influential in January 2026.
+
+## Founders
+### Milan Vuković
+Born 1958, Kragujevac, Serbia, Yugoslavia, eldest of two sons of an industrial manufacturing worker and administrative employee. Entered military service in 1977; professional responsibilities included administration, personnel management and logistics coordination. Left service in 1992 amid institutional deterioration. Worked intermittently in commercial administration before founding the partnership in 1994. Senior partner, emphasizing discipline, financial restraint and family loyalty. Reserved and uncompromising, he opposed narcotics diversification. Withdrew from daily leadership in 2018; remains an influential adviser in January 2026.
+
+### Dragan Vuković
+Born 1962, Kragujevac. Entered commercial transportation and industrial equipment after education; worked in industrial supply, maintenance and freight administration during the 1980s. Economic disruption encouraged independent enterprise. Combined resources with Milan in 1994. Directed commercial development, investment and business relationships. His broader commercial ambitions increasingly differed from Milan's narrower focus. Gradually withdrew from executive responsibilities during 2016–2021; retains family influence and interests in legitimate enterprises.
+
+## Establishment — 1994–1999
+The Belgrade partnership supplied industrial equipment, replacement machinery components and commercial transportation to workshops, manufacturers and regional businesses. Inflation, sanctions and political uncertainty contributed to early financial instability. By 1996 it had a more consistent commercial presence extending beyond Belgrade. Associates became implicated in illicit arms commerce in the latter half of the decade. A fictional 1998 inquiry examined commercial documentation and unauthorized transactions without establishing the full extent of the brothers' involvement. The family entered the new millennium with a controversial reputation.
+
+## Commercial expansion — 2000–2005
+Political change created a different commercial environment. The family expanded industrial supply, commercial property investments and neighboring-country relationships. Arms commerce allegations persisted. The fictional 2003 Belgrade Commercial Records Inquiry examined financial irregularities at associated independent businesses and resulted in proceedings against two fictional associates; neither founder was convicted through those proceedings. Milan favored a narrow focus; Dragan sought broader commercial diversification. By 2005 the family name was associated with legitimate enterprise and suspected organized crime.
+
+## International development — 2006–2010
+Commercial interests extended throughout Southeastern and Central Europe. The 2008 financial crisis pressured investments and caused shareholder and partner disputes, exposing dependence on the founders. Younger family members assumed administrative responsibilities as succession planning began. By 2010 the enterprise was less dependent on its original industrial equipment business.
+
+## Generational transition — 2011–2015
+Milan's eldest son Nikola assumed greater family responsibilities; Dragan's daughter Jelena became involved in legitimate commercial interests. Younger associates advocated narcotics diversification, opposed by Milan. A fictional 2013 investigation of former commercial associates intensified scrutiny and exposed divisions. Some individuals withdrew while others remained loyal to the founders. By 2015 the organization faced its greatest internal transition since establishment.
+
+## Leadership restructuring — 2016–2020
+Milan began transferring responsibility to Nikola in 2016 and withdrew from daily leadership in 2018. Nikola emerged as principal leader. Dragan reduced daily commercial management; Jelena assumed responsibility for lawful enterprises and emphasized their legal independence from criminal associates. Disputes over narcotics continued. The 2020 pandemic disrupted commerce and international relationships. By year's end the syndicate was second-generation, with founders increasingly advisory.
+
+## Contemporary organization — 2021–January 2026
+Nikola strengthened his position while longstanding associates continued to respect Milan's authority. Narcotics involvement remained divisive. Fictional financial investigations in 2022–2023 examined associated individuals and businesses. In 2024 Jelena advocated greater independence for legitimate enterprises while Nikola prioritized broader family influence. In January 2026 the organization remains active amid generational divisions, legal scrutiny and uncertainty. Its reputation exceeds publicly established membership and resources.
+
+## Leadership and notable members
+- Nikola Vuković (born 1984, Belgrade): Milan's eldest son; commercial management studies; involved in family affairs since mid-2000s. Principal leader since 2018, commercially ambitious, respectful but increasingly strained relationship with Milan.
+- Jelena Vuković (born 1988, Belgrade): Dragan's daughter; economics and business administration studies; director of legitimate family commercial interests. Advocates lawful business independence; family membership does not establish criminal responsibility.
+- Petar Vuković (born 1991, Belgrade): Nikola's younger brother; senior family associate, more confrontational, disputes priorities with older members and combines loyalty with rivalry toward Nikola.
+- Stefan Marković (born 1973, Niš): senior adviser associated with family since late 1990s; longstanding relationship with Milan; favors stability and doubts younger leadership's direction.
+
+## Organizational structure
+Public accounts describe a family-centered association with longstanding non-family associates; exact hierarchy and membership are disputed. GM-confirmed hierarchy is separately recorded. Jelena's lawful commercial responsibilities are distinct from criminal leadership.
+
+## Geographic presence
+Serbia: historical foundation and principal influence. Montenegro: longstanding commercial associations. Bosnia and Herzegovina: regional commercial relationships. North Macedonia: limited historical business associations. Hungary: Central European commercial interests. Austria: financial and commercial relationships. Germany: established business associations. Other countries: limited international connections, not permanent territorial control. No sovereign authority or presumed control of legitimate businesses or governments.
+
+## Activities and relationships
+Arms trafficking is the defining activity; narcotics trafficking is a later secondary interest associated with the second generation. Financial crime and commercial corruption are associated activities. No established permanent alliances or rivalries with the Wolf Brotherhood, South American cartels or other named criminal organizations. No established affiliation with Cindrix, Veydran, Vantrell, Northreach, Halden Institute or Blackbox.
+
+## Public reputation
+Public recognition varies between commercial heritage and allegations of organized crime. Investigative journalism and proceedings against individual associates contribute to controversy. Extent of involvement, membership and internal leadership remain disputed publicly. Employment or family membership alone is not evidence of crime. All organization-specific investigations are fictional; no real cases are attributed to the family.
+
+## Milestones
+- 1958 / 1962 — Milan / Dragan born.
+- 1977 / 1992 — Milan enters / leaves military service.
+- 1994 — Partnership founded in Belgrade.
+- 1998 — First significant fictional inquiry.
+- 2003 — Belgrade Commercial Records Inquiry.
+- 2008 — Financial crisis pressures investments.
+- 2011–2015 — Second generation rises; narcotics divisions emerge.
+- 2016 — Leadership transition begins.
+- 2018 — Nikola assumes principal leadership.
+- 2020 — Pandemic disruption.
+- 2022–2023 — Renewed financial investigations.
+- 2024 — Legitimate commercial independence disputes intensify.
+- January 2026 — Second-generation syndicate active.
+
+## Publication boundary
+English publications use The Vuković Brothers, retaining Braća Vuković as native name. Public reporting distinguishes allegations from confirmed facts. Restricted hierarchy and future-era history are separate records. Website publication deferred pending faction reconciliation.
+
+**GM ONLY — END**
+
+
+---
+
+**GM ONLY — BEGIN**
+
+Source: [History/Core/Organizations/LUNG-SING-SOCIETY.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/main/History/Core/Organizations/LUNG-SING-SOCIETY.md) · blob `6284ccadbb63266ce66c6abf73cec6d0da11d84b`.
+
+Recovery copy; public and restricted character details require final audience reconciliation. Original status retained.
+
+# Lung Sing Society — 龍昇會
+
+Creator-approved fictional Core dossier, 2026-12-05. Approximate meaning Society of the Rising Dragon; pronunciation Loong Sing. Name and character collision screening pending publication.
+
+## Profile and overview
+Founded 1976, Kowloon, British Hong Kong; headquarters Kowloon, Hong Kong. Principal founder Chan Wai-ming. Criminal syndicate inspired by historical triad traditions but independent of real organizations. Primary racketeering; secondary illegal gambling and financial crime; associated extortion, organized theft and commercial corruption. Active January 2026, second-generation leadership. Hong Kong, Macau and limited overseas associations. Originated as a working-class criminal association, not a legitimate enterprise; loyalty, seniority and continuity underpin institutional identity. Traditional leadership faces younger members' interest in financial and digital commerce.
+
+## Founders
+### Chan Wai-ming
+Born 1948 Kowloon; father commercial transportation worker, mother garment manufacturing employee. Left school in teens; warehouse and transportation employment. Associated with local criminal groups in late 1960s and early 1970s; reputation for relationships and resolving disputes. Founded Society in 1976 with two associates. Principal leader until retirement in 2012 due to declining health; died 2018 aged approximately 70.
+
+### Leung Kwok-hung
+Born 1950 Kowloon, small commercial enterprise family; bookkeeping and commercial administration employment. Met Chan early 1970s, co-founded Society 1976. Advocated financial stability and continuity; senior adviser after Chan retired. Alive and largely withdrawn January 2026.
+
+### Ho Man-kit
+Born 1952 Hong Kong Island; transportation and industrial employment. Associated with Chan and Leung early 1970s; co-founder 1976. Confrontational personality and disagreements over expansion during 1980s. Withdrew from senior leadership 1991; died 2006.
+
+## Establishment — 1976–1980
+During industrial and urban development, the Society emerged from longstanding personal and neighborhood relationships. Racketeering, extortion and illegal gambling defined its early identity. Chan emphasized institutional continuity beyond individual leaders. By 1980 recognizable but relatively limited regional influence in Kowloon.
+
+## Expansion — 1981–1990
+Commercial growth accompanied expansion of criminal interests, financial misconduct and commercial corruption. Fictional 1986 Kowloon Commercial Inquiry examined extortion and commercial misconduct, resulting in individual convictions without establishing full hierarchy. Chan favored stability, Leung commercial involvement and Ho aggressive expansion. Disagreements intensified by 1990.
+
+## Institutional transition — 1991–2000
+Ho withdrew in 1991, temporarily weakening the Society. Leadership prioritized existing relationships during uncertainty preceding the July 1, 1997 handover. Society continued under changing institutions; Asian financial crisis pressured associated commercial interests. By 2000 survived internal disputes and external economic change. Real handover and financial crisis remain unchanged.
+
+## Commercial diversification — 2001–2005
+Broader commercial and financial associations developed; younger members favored financial activities. SARS in 2003 disrupted commerce. Fictional 2004 Harbour Commercial Records Inquiry examined financial discrepancies, illegal gambling and commercial misconduct; individual convictions highlighted financial crime. Chan remained principal leader, Leung influential adviser.
+
+## Regional development — 2006–2010
+Additional associations in Macau and elsewhere did not establish territorial control or ownership of legitimate businesses. Ho died 2006. Global financial crisis in 2008 pressured associated enterprises. Younger members questioned traditional identity; Chan prepared eldest son for leadership.
+
+## Succession — 2011–2015
+Chan retired in 2012; eldest son Chan Ka-lun assumed leadership, with Leung providing continuity. Ka-lun favored diversification while preserving tradition; younger brother Ka-wai advocated greater change. Fictional 2014 Kowloon Financial Investigation examined financial misconduct and commercial corruption without comprehensive public determination of hierarchy.
+
+## Institutional pressures — 2016–2020
+Founder died 2018. Broader political and institutional changes in 2019–2020 created commercial uncertainty; Society remained independent with no established affiliation to political movements, protest organizations or government institutions. Pandemic disrupted businesses and regional relationships, intensifying internal disagreements.
+
+## Contemporary organization — 2021–January 2026
+Younger associates favored digital commerce and finance; older members feared erosion of cohesion. Fictional 2023 and 2025 investigations examined illegal gambling, financial misconduct and commercial corruption. Active second-generation syndicate with uncertain long-term stability.
+
+## Leadership and notable members
+- Chan Ka-lun (1975, Kowloon): eldest son, business administration education, principal leader since 2012 (GM-confirmed, public hierarchy disputed); gradual modernization and historical continuity.
+- Chan Ka-wai (1982, Kowloon): younger son, senior member, regards traditional structure as outdated; disagreements with brother.
+- Leung Kwok-hung (1950, Kowloon): retired founding adviser, respected historical influence.
+- Wong Chi-fai (1967, Hong Kong Island): associated since late 1980s, close to founders, senior adviser and mediator.
+- Lam Mei-yan (1984, Kowloon): accounting and business administration experience, independent administrator of legitimate commercial interests; outside confirmed criminal leadership.
+
+## Structure and geography
+Public accounts dispute membership, hierarchy and financial influence. Kowloon historical headquarters; Hong Kong Island commercial and financial associations; New Territories longstanding regional relationships; Macau limited commercial and gambling-related associations; Southeast Asia limited international commercial relationships. No territorial control or implication of actual businesses or communities.
+
+## Activities and relationships
+Racketeering primary; illegal gambling and financial crime secondary; extortion, organized theft and commercial corruption associated. Not established as major narcotics, arms or human trafficking organization. No established permanent alliances or rivalries with Vuković Brothers, Orlov Capital, Volchya Bratva or South American organizations; no established affiliation with Cindrix, Veydran, Vantrell, Northreach, Halden or Blackbox.
+
+## Public reputation
+Decades of investigations, individual convictions and allegations; longevity and multigenerational identity distinguish Society. Internal disputes largely unknown publicly. All organization-specific investigations fictional.
+
+## Milestones
+1948 founder born; 1976 established; 1986 Kowloon Commercial Inquiry; 1991 Ho withdraws; 1997 handover; 1997–1998 Asian financial crisis; 2003 SARS; 2004 Harbour Commercial Records Inquiry; 2006 Ho dies; 2008 financial crisis; 2012 Ka-lun succeeds; 2014 Kowloon Financial Investigation; 2018 founder dies; 2020 pandemic; 2023–2025 renewed investigations; January 2026 active.
+
+## Publication boundary
+Core public history ends January 2026. Confirmed hierarchy and future history separate. Reference imagery not approved publication assets; website deferred.
+
+**GM ONLY — END**
+
+
+---
+
+**GM ONLY — BEGIN**
+
+Source: [History/Core/Organizations/ORLOV-CAPITAL.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/main/History/Core/Organizations/ORLOV-CAPITAL.md) · blob `5b2e5a1bc77610a0e7f9387e9d172bf9d1295cde`.
+
+Recovery copy; public and restricted character details require final audience reconciliation. Original status retained.
+
+# Orlov Capital — Орлов Капитал
+
+Creator-approved expanded fictional Core dossier, 2026-12-05. Name collision screening pending before publication.
+
+## Profile and overview
+Founded 1992 in Moscow, Russian Federation; headquarters Moscow. Privately held, family-controlled investment and asset management enterprise. Founder and chairman Viktor Orlov; CEO Andrei Orlov. Genuine productive businesses coexist with allegations of financial crime, political corruption, industrial espionage, commercial fraud and money laundering. Criminal responsibility is not presumed for employees or associated businesses. Active January 2026, with Russian, Eastern and Central European and Central Asian commercial interests.
+
+## Founding partners
+### Viktor Sergeyevich Orlov
+Born 1956, Yaroslavl, son of a mechanical engineer and educational administrator. Completed economics and industrial administration studies in 1978. Held Soviet industrial administrative positions during the 1980s, including financial planning, procurement administration and commercial management. Late Soviet reforms encouraged private enterprise. Founded Orlov Capital in 1992; ambitious, calculating and private. CEO until 2019, then chairman with substantial ownership influence.
+
+### Leonid Mikhailovich Karelin
+Born 1954, Moscow, professional household; economics and accounting education. Industrial financial administrator in the 1980s, met Orlov through work. Co-founded enterprise in 1992, overseeing finances and emphasizing stability. Disagreements over commercial practices intensified in the 2000s; resigned in 2008 and subsequently relinquished ownership interests. Died in 2021 after prolonged illness.
+
+### Natalia Aleksandrovna Lebedeva
+Born 1960, Moscow; legal studies and commercial and administrative law career. Joined founding partnership in 1992 after meeting Orlov and Karelin in late Soviet years. Established formal governance and legal administration. Disagreed with controversial relationships; withdrew from executive responsibilities in 2013 and ended advisory role in 2017.
+
+## Establishment — 1992–1995
+The founders relied on professional experience and limited initial resources to invest in fictional manufacturing and commercial enterprises, industrial restructuring and asset management. Mixed investment performance accompanied growth. By 1995 the company had recognizable private investment presence; public reporting raised questions about preferential arrangements without comprehensive criminal findings.
+
+## Expansion and controversy — 1996–2000
+Portfolio expanded into property, manufacturing and transportation. Relationships with private investors and public administrators raised conflict-of-interest concerns. A fictional 1997 industrial ownership dispute led to prolonged civil proceedings but no founder convictions. The 1998 Russian financial crisis caused substantial losses; Karelin advocated restraint, Orlov broader ambitions. The enterprise survived with more centralized leadership.
+
+## Consolidation — 2001–2005
+Industrial services, property and transportation investments expanded. Formal governance separated holding-company investments from daily enterprise administration. The fictional 2004 Moscow Investment Records Inquiry examined financial discrepancies and led to proceedings against individual associates, without establishing enterprise-wide criminal responsibility. Founding partners increasingly disagreed over direction.
+
+## International expansion — 2006–2010
+Investment relationships extended into Eastern and Central Europe and Central Asia, including manufacturing, agriculture and property. Regulatory scrutiny increased. The 2008 crisis intensified disputes over financial commitments and controversial relationships; Karelin resigned late that year. By 2010 founder dependence had increased despite survival of two financial crises.
+
+## Diversification — 2011–2015
+Research, technology and agricultural investments expanded. Allegations of unauthorized access to proprietary information emerged; the company denied such conduct was corporate policy. Governance disputes and regulatory scrutiny increased. Lebedeva resigned in 2013. A fictional 2015 commercial research dispute with an unnamed European research company continued into 2018; no established Blackbox corporation is implicated.
+
+## Generational transition — 2016–2020
+Founding-generation departures and succession disagreements intensified. Lebedeva ended advisory involvement in 2017. Elena became CFO in 2018; Andrei became CEO in 2019, favoring modernization, while Viktor retained chairmanship and influence over major investments. Pandemic disruption in 2020 exposed dependence on financial institutions, international markets and infrastructure.
+
+## Contemporary organization — 2021–January 2026
+Karelin died in 2021. Economic restrictions and political uncertainty after 2022 pressured investments. Andrei advocated restructuring; Viktor resisted abandoning established arrangements. Investment losses, commercial disputes and fictional financial investigations in 2023 and 2025 intensified scrutiny. By January 2026 the company remains operational and productive but faces divided leadership and uncertainty over its financial condition.
+
+## Public warning signs
+Executive departures with limited explanation, delayed financial reports, investment performance concerns, unexpected divestments, disputes between Viktor and Andrei, renewed governance and financial inquiries, withdrawals by longstanding commercial partners, and appointments of advisers with limited documented backgrounds collectively suggest declining institutional stability. Individually these are not proof of criminal activity or outside control. No confirmed public Brotherhood affiliation or ownership.
+
+## Leadership
+- Viktor Sergeyevich Orlov (1956, Yaroslavl): founder and chairman, retains ownership influence and regards enterprise preservation as his legacy.
+- Andrei Viktorovich Orlov (1981, Moscow): eldest son; economics and business administration studies; joined in 2005, CEO since 2019; favors modernization and restructuring.
+- Elena Viktorovna Orlova (1985, Moscow): daughter; accounting and corporate finance education; joined 2010, CFO since 2018; emphasizes stability, accountability and productive assets.
+- Konstantin Andreyevich Melnikov (1968, Nizhny Novgorod): industrial management background; joined 2001, executive director of industrial holdings, focused on productive enterprises.
+- Pavel Dmitrievich Gromov (1974, Moscow): joined 2004, director of corporate affairs and longstanding associate of Viktor; public scrutiny does not establish full involvement.
+
+## Governance and divisions
+Seven-member board chaired by Viktor; family retains controlling influence with executive and independent directors. CEO Andrei oversees finance (Elena), industrial holdings (Melnikov) and corporate affairs (Gromov). Internal business classifications, not separate corporations: Investment Management; Industrial Holdings; Commercial Properties; Agricultural Investments; Transportation Holdings; Financial Services; Corporate Research Investments.
+
+## Geographic presence
+Moscow headquarters; Yaroslavl historical industrial interests; Nizhny Novgorod manufacturing and industrial services; Saint Petersburg commercial property; Kazan regional industrial interests; Belarus commercial associations; Kazakhstan agricultural and industrial investments; limited Central European investments. Fictional associations imply neither territorial control nor wrongdoing by actual businesses.
+
+## Public reputation and relationships
+Supporters cite productive investment and employment; critics cite controversial acquisitions, political influence and financial misconduct allegations. Legitimate operations are genuine, not merely fronts. Public accounts dispute the extent of criminal involvement. No publicly established permanent alliance, ownership or formal rivalry with Volchya Bratva. No established affiliation with Cindrix, Veydran, Vantrell, Northreach, Halden Institute or Blackbox, or other named criminal factions. All organization-specific disputes and inquiries are fictional.
+
+## Milestones
+1956 Viktor born; 1978 completes studies; 1992 founded; 1997 ownership dispute; 1998 financial crisis; 2004 records inquiry; 2006–2007 international expansion; 2008 crisis and Karelin resignation; 2013 Lebedeva withdraws; 2015 research dispute; 2017 advisory relationship ends; 2018 Elena CFO; 2019 Andrei CEO; 2020 pandemic disruption; 2021 Karelin dies; 2023–2025 renewed investigations; January 2026 active amid increasing corporate instability.
+
+## Publication boundary
+Public dossier ends January 2026. Confirmed criminal conduct and concealed external influence belong in restricted records. Website publication deferred pending reconciliation.
+
+**GM ONLY — END**
+
+
+---
+
+**GM ONLY — BEGIN**
+
+Source: [History/Core/Organizations/VOLCHYA-BRATVA.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/main/History/Core/Organizations/VOLCHYA-BRATVA.md) · blob `88bceed0e12609badcc842f7a8a7e7a251e2df6f`.
+
+Recovery copy; public and restricted character details require final audience reconciliation. Original status retained.
+
+# Volchya Bratva — The Wolf Brotherhood (Волчья братва)
+
+Creator-approved expanded Core dossier, 2026-12-05. Independent fictional organization; previously reported fictional name overlap explicitly accepted by creator. Character name screening pending; no legal clearance implied.
+
+## Profile and overview
+Founded 1982 in Oryol, Russian SFSR, Soviet Union; headquarters Oryol, Russia. Principal founder Aleksandr Volkov; co-founders Sergei Antonov and Yuri Belov. Criminal syndicate from inception, unlike the commercial origins of the Vuković Brothers. Primary activity racketeering; secondary extortion, contract killing and organized theft; associated financial crime and commercial corruption. Principal leader Mikhail Volkov (publicly suspected; GM-confirmed). Active January 2026. Western Russian regional influence and Eastern and Central European commercial associations. Wolf symbolism represents loyalty, endurance and solidarity; membership is not restricted to blood relatives. Institutional continuity distinguishes the Brotherhood from temporary criminal partnerships.
+
+## Founding members
+### Aleksandr Viktorovich Volkov
+Born 1954, Oryol, to a railway maintenance worker and textile employee. Vocational education; compulsory military service 1972–1974; subsequently industrial maintenance employment. Associated with organized theft and illicit commerce in the late 1970s. Known for loyalty, decisiveness and managing competing interests. Established the Brotherhood in 1982 as a permanent institution. Principal leader for more than three decades. Serious stroke in 2017 reduced his involvement; eldest son Mikhail succeeded him in 2018. Alive and largely retired January 2026.
+
+### Sergei Pavlovich Antonov
+Born 1952, Bryansk, industrial manufacturing family. Warehouse administration and commercial distribution background. Met Volkov in the late 1970s; founding associate with administrative experience and restrained temperament, advocating compromise. Influential throughout the 1980s and 1990s. Died of natural causes in 2009, accelerating generational transition.
+
+### Yuri Nikolayevich Belov
+Born 1956, Kursk, railway community; industrial employment after education. Associated with Volkov and Antonov from 1980, co-founded Brotherhood in 1982. Confrontational personality and growing personal ambitions contributed to disagreements with Antonov and Volkov. Departed with associates in 1997; died in 2001 under publicly unresolved circumstances.
+
+## Establishment and Soviet origins — 1982–1991
+Established in Oryol as a small regional criminal association centered on personal loyalty, organized theft, extortion and racketeering. Volkov emphasized continuity beyond individual members. The fictional 1987 Oryol Commercial Theft Inquiry resulted in individual convictions without establishing the full leadership structure. Late Soviet economic and institutional uncertainty placed pressure on commercial systems. The association entered the 1990s with nearly a decade of continuity.
+
+## Post-Soviet expansion — 1992–1999
+The December 1991 Soviet dissolution, private enterprise and economic disruption changed the environment. Influence expanded beyond Oryol; racketeering, extortion, financial misconduct and organized theft became increasingly associated with the emerging private economy. Antonov favored restraint, Belov personal independence, Volkov unified leadership. In 1997 Belov withdrew with longstanding associates after irreconcilable disagreements, temporarily weakening the Brotherhood. The 1998 Russian financial crisis caused associated business failures and restructuring. Volkov and Antonov restored leadership stability by 1999.
+
+## Consolidation — 2000–2005
+The Brotherhood reduced dependence on founding relationships and developed enduring institutional identity. Commercial associations extended into property and industrial services without implying criminal responsibility of every employee or enterprise. Belov's 2001 death revived interest in the earlier dispute. The fictional 2004 Western District Commercial Inquiry examined extortion and financial misconduct; individual convictions contributed to recognition of an established syndicate. Volkov remained principal leader and Antonov senior adviser.
+
+## International development — 2006–2010
+Broader international associations developed while Oryol remained the historical and administrative center. The 2008 global financial crisis pressured associated enterprises and generated disagreements over commitments. Antonov died in 2009. Volkov increasingly relied on younger associates and family; Mikhail assumed greater responsibilities. By 2010 the Brotherhood was multigenerational with the founder retaining final authority.
+
+## Generational transition — 2011–2015
+Mikhail increasingly represented the organization internally; younger brother Dmitri developed influence among younger members. Viktor Sokolov mediated between the founder and sons. Traditional regional interests competed with ambitions for commercial and international expansion. The fictional 2014 Oryol Financial Records Investigation examined commercial corruption allegations without establishing responsibility for every associate. Aleksandr reduced daily involvement by 2015.
+
+## Leadership succession — 2016–2020
+Aleksandr's serious stroke in 2017 substantially reduced direct leadership. Mikhail succeeded him in 2018, the first leader outside the founding generation. Longstanding members questioned his authority; Dmitri supported succession but disagreed over direction. Sokolov represented founding-generation continuity. The 2020 pandemic disrupted international commercial relationships and exposed dependence on external institutions.
+
+## Contemporary organization — 2021–January 2026
+Mikhail prioritized cohesion and regional influence. International economic disruption affected associated enterprises. Fictional investigations in 2023 and 2025 renewed scrutiny of racketeering, extortion and financial misconduct. Brothers' disagreements persisted without immediate separation. Aleksandr retained historical influence. Strengths include continuity, regional identity and experienced leadership; weaknesses include rivalry, legal scrutiny and complex commercial dependencies.
+
+## Leadership and notable members
+- Mikhail Aleksandrovich Volkov (1978, Oryol): eldest son; commercial administration studies; witnessed late Soviet decline and 1990s expansion; principal leader since 2018, favoring stability and institutional continuity.
+- Dmitri Aleksandrovich Volkov (1983, Oryol): younger son; senior member favoring expansion; family loyalty and rivalry coexist.
+- Viktor Ivanovich Sokolov (1965, Bryansk): associated since late 1980s; close to Volkov and Antonov; senior adviser and mediator between brothers.
+- Irina Sergeyevna Antonova (1980, Oryol): Antonov's daughter; economics and accounting education; assumed legitimate family commercial interests after his death. Independent commercial administrator, not established as criminal leadership.
+
+## Structure
+Family influence and longstanding personal relationships underpin central leadership, but membership extends beyond the family. Public accounts dispute exact hierarchy, membership and resources; restricted confirmed hierarchy is recorded separately.
+
+## Geographic presence
+Oryol: headquarters and principal influence. Bryansk: longstanding personal and commercial associations. Kursk: founding-generation connections. Tula: regional commercial relationships. Moscow: commercial and financial associations. Belarus: limited historical commercial relationships. Eastern Europe: international associations. Central Europe: limited commercial interests. These fictional associations do not establish territorial control or wrongdoing by actual local organizations.
+
+## Activities and external relationships
+Traditional organized crime remains defining; racketeering primary, extortion, contract killing and organized theft secondary, financial crime and commercial corruption associated. No specialization in narcotics or arms trafficking. Orlov Capital remains a separate operating corporation in January 2026; no publicly confirmed Brotherhood affiliation, ownership or permanent alliance. No established permanent alliances with the Vuković Brothers or South American cartels; no affiliation with Cindrix, Veydran, Vantrell, Northreach, Halden Institute or Blackbox.
+
+## Public reputation
+Regional recognition reflects decades of investigations and allegations. International accounts disagree about size, leadership and influence. Individual convictions contribute to reputation without establishing the full structure. Longevity across leadership generations distinguishes the Brotherhood. All organization-specific inquiries are fictional; no real cases or persons are implicated.
+
+## Milestones
+1954 founder born; 1972–1974 military service; 1982 establishment; 1987 Oryol Commercial Theft Inquiry; 1991 Soviet dissolution; 1992–1996 regional expansion; 1997 Belov departure; 1998 financial crisis; 2001 Belov death; 2004 Western District Commercial Inquiry; 2009 Antonov death; 2014 Oryol Financial Records Investigation; 2017 founder stroke; 2018 Mikhail succession; 2020 pandemic disruption; 2023–2025 renewed investigations; January 2026 active second-generation syndicate.
+
+## Publication boundary
+Core public history ends January 2026. Distinguish allegations from confirmed facts; restricted hierarchy and later-era history are separate. Website publication deferred pending reconciliation.
+
+**GM ONLY — END**
