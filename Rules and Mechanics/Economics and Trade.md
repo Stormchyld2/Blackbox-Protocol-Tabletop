@@ -151,7 +151,7 @@ Net monthly income − lifestyle cost − significant debt payments = **monthly 
 
 ## 6. Acceptance
 
-`tests/block2-calibration-reference.test.mjs` checks the remainder examples, that the lifestyle ladder is strictly increasing, and that $2,500 is one Modest month or less. Not playtested. F36 must test whether a Standard table finds the five costs plausible and whether Poverty to Comfortable gaps feel right to players who know their own budgets.
+Not playtested. F36 must test whether a Standard table finds the five costs plausible and whether Poverty to Comfortable gaps feel right to players who know their own budgets.
 
 ## Purchase financing integration
 See F18B. Scheduled financing is included once in significant debt payments, not in lifestyle cost a second time. For example a $24,000 vehicle at the proposed 10% down/10% flat charge/48-month terms costs $495 monthly; $4,000 net less $2,600 Modest lifestyle and $495 debt leaves $905. Existing income/lifestyle calibration unchanged.
@@ -205,7 +205,7 @@ Source: [Rules/World-Systems/F18C-Signal-Lost-Market-Procedure.md](https://githu
 
 # F18C Signal Lost market procedure and GM worksheet
 
-**Status:** Proposed (P). First written 2026-12-07 (D5); amended the same day under the creator's decisions, which fixed the five-state price progression and the market-state reconciliation, rejected universal weekly purchase limits, and approved the 75% merchant rate as an adjustable baseline. Limits, thresholds and the anti-exploit rules below are proposed defaults for playtesting (F36). Reference arithmetic: `tools/integrity/sl_market.py`.
+**Status:** Proposed (P). First written 2026-12-07 (D5); amended the same day under the creator's decisions, which fixed the five-state price progression and the market-state reconciliation, rejected universal weekly purchase limits, and approved the 75% merchant rate as an adjustable baseline. Limits, thresholds and the anti-exploit rules below are proposed defaults for playtesting (F36). 
 
 **Scope.** Signal Lost only. Prices, funds, wages and purchases stay in dollars (cents) as in F18. Signal Lost inherits the Core daily reference wage table in nominal dollars (F22G 9a, 2026-12-09); the GM's recorded wage for a position overrides it, and no market state, scarcity or crisis factor changes a wage automatically. Dead Zone's separate economy (D4/D13), its units and its merchant capacities never apply here. Availability codes and access stay in F17D; seller stock and weekly restock timing stay in F17. This procedure supplies what those documents left open: what a market's supply condition costs, how much a buying group may take, and what a market pays when it buys.
 
