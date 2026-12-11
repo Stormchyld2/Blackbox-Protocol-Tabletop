@@ -4943,3 +4943,179 @@ Aleksandr Volkov is retired founder with advisory influence; Mikhail principal l
 2010–2015: Brotherhood recognizes Orlov's governance and regulatory difficulties. 2016–2018: informal relationships emerge with senior associates. 2019–2020: influence grows among compromised executives. 2021–2023: Orlov losses and investigations deepen vulnerability. 2024–January 2026: Brotherhood exploits instability; concealed influence is significant but no completed takeover or established ownership. Mikhail favors long-term institutional value; Dmitri favors more immediate consolidation. See ORLOV-CAPITAL-GM.md for corresponding leadership positions. Degree of control after January 2026 remains unresolved.
 
 **GM ONLY — END**
+
+
+---
+
+Source: [History/Core/HW-05-ACCOUNTABILITY-PUBLIC-HISTORY.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/main/History/Core/HW-05-ACCOUNTABILITY-PUBLIC-HISTORY.md) · blob `9b9c2a05ef0bcd98d85ca3d55bf398e5479a963d`.
+
+# HW-05 — The Right to Ask
+## Public history of accountability and the continuity economy, 1996–January 2026
+
+The growth of long-term technical contracting in the 1990s raised questions that could not be answered solely by demonstrating that a service worked. Public institutions remained responsible for their decisions even when a private supplier provided much of the expertise required to carry them out. Workers, legislators, auditors and commercial competitors increasingly asked whether those responsibilities could still be exercised independently.
+
+The Civilian Boundary Debate of 1996–1997 produced different answers across jurisdictions. Some authorities strengthened procurement and review requirements. Others accepted narrower reforms because of the costs of maintaining independent technical capacity or the legitimate sensitivity of certain records. The result was an uneven public-service landscape.
+
+### Port Meridian, 1998–2003
+
+The modernization of fictional Port Meridian brought genuine improvements to the port. It also produced a long dispute about procurement, working conditions and access to information.
+
+Rival bidders questioned whether the winning consortium had enjoyed an improper advantage. Port workers faced reassignments and uncertainty about the terms of their employment. Daniel Rusk, a crane operator and shop steward, became a prominent representative of workers seeking answers. Their objections did not amount to opposition to every modernization project.
+
+An administrative review resulted in the removal of several officials from their positions. Public reporting established that a junior analyst had raised concerns during procurement and encountered institutional resistance. The analyst's identity and specific internal findings were not publicly established. The complete record was not made public. The fictional Meridian Records Petition of 2001–2003 secured limited releases as part of the broader records-access litigation, but many questions remained unresolved.
+
+### Meridian Records Petition, 2001–2003
+
+The petition formed part of the continuing effort to obtain records concerning the Port Meridian modernization dispute. Workers and competing bidders had different interests, but both needed access to reliable documentation to evaluate decisions affecting them. The administrative review and the records-access litigation were distinct processes: removal of officials did not itself settle every disputed procurement or employment question.
+
+Limited releases obtained during 2001–2003 gave the public a firmer basis for examining the controversy. They did not constitute a complete account of the procurement process or establish every allegation. The practical lesson was that records needed to remain accessible for lawful review even after a contract had been awarded or a project completed.
+
+By January 2026, the petition remained a useful public example of the importance of records custody, independent review and the distinction between documented findings and unresolved allegations.
+
+The dispute became a lasting example of the difference between a project delivering useful results and a public institution demonstrating that its decisions were properly made.
+
+### The changing security environment
+
+After 2001, demand for emergency coordination and security-related services increased. Governments and contractors expanded their work, while public debate concerning the boundaries of that work became more urgent.
+
+The Meridian Accords of 2004 established limited international arrangements concerning emergency cooperation. Their public provisions could be debated without access to the contents of restricted annexes. Some governments accepted particular arrangements; others demanded stronger safeguards or declined participation.
+
+A subsequent review of Port Meridian was reported to have criticized the original handling of the matter. The full review was not released. Professional discussion increasingly emphasized the importance of preserving records independently of the organizations whose work they documented.
+
+### The Accountability Wave, 2009–2010
+
+The financial crisis sharpened public questions about companies that held durable public-service contracts while other businesses and households struggled. Investigations identified genuine waste and conflicts of interest. Some reforms improved public oversight.
+
+The fictional Service Independence Inquiry of 2009–2010 produced comparative findings from separate British and Canadian public reviews. Its central concern was whether essential services could be maintained when the relationship with a commercial provider changed. Some authorities revised their procurement practices; others found it difficult to finance independent technical capability.
+
+### Service Independence Inquiry, 2009–2010
+
+The inquiry was a comparative body of findings from separate British and Canadian public reviews, not a single international tribunal. It examined whether public authorities could maintain essential services when a supplier withdrew, changed ownership or ceased to meet contractual obligations.
+
+The central issue was practical independence: whether authorities retained sufficient records, technical understanding and access to alternative providers to manage a change in contractual arrangements. Maintaining that capability carried costs, particularly during the financial crisis. Reliance on a specialist supplier could be efficient without necessarily being sustainable under every circumstance.
+
+Some authorities revised procurement practices in response to the reviews; others struggled to fund independent capacity. The findings provided a public basis for assessing service continuity and accountability without establishing that outsourcing was inherently improper. No uniform national implementation or named statutory reform is established by the existing record.
+
+The inquiry did not resolve every controversy surrounding outsourcing. Its lasting importance was the creation of public criteria against which later decisions could be judged.
+
+### Harrowgate and Greybridge
+
+In 2016 the Harrowgate Affair exposed unlawful monitoring by a contractor. The reporting and evidence that brought the misconduct to public attention led to prosecutions, resignations and changes in oversight requirements. The scandal did not establish the truth of every subsequent allegation about restricted information services.
+
+The Greybridge Hearings of 2024 returned attention to emergency-contract oversight and the custody of records. Rusk's testimony drew on his experience at Port Meridian. Other witnesses brought different professional and institutional perspectives. Their disagreements concerned how public services should be maintained without sacrificing the accountability of those responsible for them.
+
+By January 2026, this history is accessible through court records, published inquiries, union archives, professional literature and journalism. It provides substantial opportunities for citizens and professionals to examine the institutions on which they depend. It also demonstrates that reform is possible, even when its results are incomplete.
+
+The same questions of accountability apply to international assistance and security work. A useful service does not excuse misconduct by an official responsible for it, and an allegation concerning one contractor does not establish the guilt of every employee. The consequences of a disputed intervention may outlast the immediate emergency, particularly where local authorities must reconsider the relationships established during recovery. Such questions belong to the wider public debate over foreign assistance, sovereignty and the responsibilities of personnel working abroad. Particular cases require their own evidence.
+
+## Editorial boundary
+
+Player-safe companion to HW-05. The classified decision chain, specific internal objections and evidence beyond the publicly reported fact that a junior analyst raised concerns, named restricted reviews and Kessler's private motivations remain in the GM account. Okafor is not publicly identified as the Port Meridian analyst. Public allegations are not treated as proven beyond established findings. New fictional public developments are working branch canon. No future collapse is implied.
+
+
+---
+
+Source: [History/Core/HW-06-MERIDIAN-ACCORDS-PUBLIC-HISTORY.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/main/History/Core/HW-06-MERIDIAN-ACCORDS-PUBLIC-HISTORY.md) · blob `6179fd11af4f9a6202de8bdd97ee1fb4e7c51a33`.
+
+# HW-06 — Cooperation Without Surrender
+## Public history of the Meridian Accords, 2003–2010
+
+In the years following 2001, governments and public-service organizations increasingly considered how emergency assistance could be coordinated across institutional and national boundaries. Modern infrastructure depended on suppliers, technical specialists and transport networks that did not necessarily operate within the same jurisdiction as the people relying on their services.
+
+The political question was not simply whether cooperation was desirable. It was how public authorities could obtain assistance without surrendering responsibility for the decisions they made.
+
+### The Meridian Accords, 2004
+
+The fictional Meridian Accords established a limited framework for international cooperation in disaster resilience, infrastructure protection and emergency information sharing. The published agreement recognized the continuing responsibilities of participating governments and the importance of maintaining records sufficient for authorized review.
+
+The Accords were not a world treaty and did not establish a government above the participating states. Governments could accept limited commitments or decline particular arrangements. The existence of restricted annexes was known publicly, but their contents were not generally available.
+
+The agreement attracted support from public-service organizations that faced significant cross-border dependencies. It also attracted opposition from those concerned that long-term reliance on commercial providers could weaken public control over essential services.
+
+The real Indian Ocean tsunami occurred later in 2004 and remains a separate historical event. The humanitarian response to that disaster involved affected communities, national governments and international organizations with many different responsibilities and relationships. It should not be understood solely through the history of the Accords.
+
+### National reservations, 2004–2005
+
+The fictional Domestic Reservations Debate took different forms in different countries. Questions about records custody, contractor responsibilities and the scope of domestic authority appeared in parliamentary discussion and professional commentary.
+
+Some institutions sought stronger guarantees before participating. Others accepted the framework because it provided a practical means of arranging assistance. The resulting pattern of commitments was uneven.
+
+These differences became part of the agreement's public legacy. A government supporting international cooperation did not necessarily endorse every possible extension of the framework, and refusal to join did not imply opposition to disaster preparedness.
+
+### Independent cooperation in the Pacific
+
+Civilian organizations outside the Accords continued to develop their own approaches to maintaining essential services. The fictional Pacific Service Compatibility Declaration of 2006–2007 emerged from an independent tradition of professional cooperation among selected Japanese and Philippine service organizations.
+
+Its participants emphasized local maintenance capability, independent documentation and the ability to choose suitable commercial providers. The declaration did not establish a new government or constitute national policy. Its importance lay in demonstrating that international cooperation could develop through different institutional traditions.
+
+### Wren Sound, 2007
+
+The fictional coastal district of Wren Sound in Britain experienced a prolonged winter service interruption in 2007. Local public authorities and service providers organized the response, supported by temporary outside technical assistance.
+
+The recovery was a practical example of international cooperation complementing local preparedness. Public reviewers praised the availability of independently retained records, while identifying questions about the responsibilities of subcontractors after the temporary work ended.
+
+The episode became part of the wider professional discussion about how public institutions could benefit from outside expertise without becoming unnecessarily dependent upon it.
+
+### The economic pressures of 2007–2010
+
+The global financial crisis changed the commercial environment in which these arrangements operated. Some specialist suppliers were acquired by larger companies, preserving useful expertise and employment. Other acquisitions reduced the number of independent providers available to public authorities.
+
+Public reviews during the Accountability Wave of 2009–2010 identified genuine waste and conflicts of interest and produced meaningful reforms in selected jurisdictions. The debate continued over how to preserve essential services while maintaining the ability to scrutinize and, where necessary, replace the organizations responsible for them.
+
+By 2026, the public legacy of the Meridian Accords includes both successful cooperation and unresolved questions about institutional dependence. Published agreements, parliamentary records, professional research and local accounts provide different perspectives on that history. None establishes a complete account of restricted government programs.
+
+The responsibilities of people deployed to assist another jurisdiction formed a practical part of this wider debate. Outside technical, medical or protective personnel could make useful contributions without acquiring the authority of the institutions they assisted. Cooperation depended on the responsibilities of the sending and receiving authorities, the scope of the assignment and appropriate review. A shared professional procedure was not equivalent to a common international command.
+
+## Editorial boundary
+
+Player-safe companion to HW-06. The public agreement, general reservations, Wren Sound and independent Pacific declaration are suitable public history. Restricted annex contents, internal procedural designation history, implementation reviews and the Halden memorandum dependency remain in GM or editorial sources. The exact fictional treaty text and additional country participation remain to be developed. Real historical events retain their actual causes and consequences. No future collapse implied.
+
+
+---
+
+Source: [History/Core/HW-07-INSTITUTIONAL-DEPENDENCE-PUBLIC-HISTORY.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/main/History/Core/HW-07-INSTITUTIONAL-DEPENDENCE-PUBLIC-HISTORY.md) · blob `fec1bcca88654c40a68cff4d73dbb9dab1d34b96`.
+
+# HW-07 — The Institutions We Depend On
+## Public history of institutional dependence and reform, 2008–January 2026
+
+Modern public services increasingly depend on organizations whose responsibilities extend across commercial and administrative boundaries. A municipality may retain full authority over a service while relying on outside specialists to maintain it. A national department may possess the right to change a provider while lacking the personnel and records needed to do so without interruption.
+
+These circumstances are not necessarily evidence of wrongdoing. They nevertheless became important subjects of public debate during the 2010s.
+
+### Cascadia and the importance of local capacity
+
+The fictional Cascadia Continuity Review of 2012 followed a regional earthquake-response exercise in the Pacific Northwest. The exercise demonstrated the benefits of contractor-supported logistics, while exposing difficulties in coordinating assistance to some isolated communities.
+
+The subsequent Local Service Recovery Program of 2013–2014 supported selected fictional municipalities in improving training, records and administrative relationships with regional service providers. Its participants demonstrated that stronger local capacity could complement outside expertise.
+
+The independent Cross-Border Responsibility Forum of 2014–2015 brought selected European and North American civilian professionals together to examine similar questions. Its recommendations were voluntary and adopted unevenly.
+
+### Harrowgate and the limits of trust
+
+The Harrowgate Affair of 2016 exposed unlawful monitoring by a contractor. Technical auditor Nadia Serrano and independent investigators helped establish the misconduct, while journalist Elias Ward published corroborated findings. Hearings, prosecutions, resignations and changes in oversight followed. Some allegations were disproven.
+
+For affected civilians, the affair was a violation of their rights, not simply an administrative dispute. For public authorities, it raised questions about how activities could be reviewed when responsibility was divided among several institutions.
+
+### Reform and recovery
+
+Public debates during 2018–2019 produced contract cancellations and stronger disclosure requirements in some jurisdictions. Other organizations retained existing arrangements while making improvements. The history of reform was uneven rather than uniformly unsuccessful.
+
+The global public-health emergency of 2020 further demonstrated the importance of local knowledge, reliable supply relationships and functioning public institutions. Communities differed considerably in the resources available to them.
+
+The fictional Community Supply Autonomy Review of 2021, undertaken by selected Canadian and Philippine civilian professional organizations, examined the relationship between outside assistance and local capacity. Its public findings emphasized the importance of maintaining qualified personnel, reliable records and independent supplier relationships. The review did not represent a common national policy or restricted international program.
+
+### The contemporary debate
+
+Questions of ownership, public authority and contractor responsibility remained prominent in the early 2020s. The Greybridge Hearings of 2024 identified instances of misconduct as well as examples of effective oversight. Some companies lost contracts; others were cleared.
+
+Selected fictional municipalities subsequently undertook Continuity Exit Demonstrations in 2024–2025, evaluating whether essential services could remain functional when commercial arrangements changed. Some completed successful transfers or improved independent documentation. Others retained existing providers after examining the costs and practical constraints.
+
+The Orion Data Dispute, beginning in 2025, complicated public understanding of historical continuity arrangements. Authentic records circulated alongside uncertain and fabricated material. The dispute remained unresolved at the beginning of 2026.
+
+The contemporary world is not defined by universal institutional failure. Its public services, businesses and communities continue to operate, with differing degrees of resilience and independence. The ability of people to scrutinize their institutions, maintain essential services and develop alternatives remains an important part of its political life.
+
+The longer-term consequences of international assistance are another aspect of institutional dependence. A successful recovery may strengthen a community's ability to manage its own affairs; an arrangement that remains indispensable after an emergency may instead restrict the choices of later administrations. Changes in political leadership can alter the character of relationships that once benefited both parties. The public history of particular interventions must distinguish documented outcomes from later allegations. Neither successful assistance nor subsequent controversy establishes that every participating institution shared the same objectives.
+
+## Editorial boundary
+
+Player-safe companion to HW-07. Restricted historical events, internal institutional relationships and classified evidence remain GM-only; public accounts do not establish their existence or findings. New public events are working fictional history. No future collapse is established.
