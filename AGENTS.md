@@ -214,3 +214,17 @@ Compared but not excluded; require merged-PR and tip verification or content rec
 - `claude/project-thread-klos3r`
 - `ge03-manuscript`
 - `ge03-manuscript-development`
+
+### Final initial branch comparison block — 2026-12-10
+
+Verified zero commits ahead of main; exclude as independent sources:
+- `ge03-public-history-reconciliation`
+- `ge04-manuscript`
+- `players-handbook`
+- `qs01-publication-reconciliation-mainline`
+- `retail-expansion`
+
+Diverged; do not exclude pending reconciliation:
+- `organizations-factions-development`
+- `publication/core-quickstart-foundation`
+- `qs01-publication-reconciliation`
