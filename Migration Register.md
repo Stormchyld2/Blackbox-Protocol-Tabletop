@@ -512,3 +512,14 @@ Recovered or confirmed the following source manuscripts in their era history fil
 - `History/Signal-Lost/07A-SIGNAL-LOST-HISTORY-IN-DEPTH.md` (blob `08b2028a894252c52f85cdab1d10f795b946ff10`) → `History/Signal Lost History.md`: verified, commit `b8521fce2171abed1e2f2c77261525319574c610`.
 - `History/Dead-Zone/DZ-INF-INFRASTRUCTURE-AND-RECONSTRUCTION.md` (blob `e39e1f9d67cbef1c894f78b427d3f6276ddc93c0`) → `History/Dead Zone History.md`: verified, commit `9bb6c2fe9bae6b8544479f19d6e1f7b10c14e16e`.
 - `History/Dead-Zone/DZ-INF-REGIONAL-SETTLEMENT-REGISTER.md` (blob `2d48393b20aeae0189d30b0de2ceb782281361d3`) → `History/Dead Zone History.md`: verified, commit `9bb6c2fe9bae6b8544479f19d6e1f7b10c14e16e`.
+
+
+### Recovery-first Core faction history batch — 2026-12-11
+
+Recovered 5 fictional organizational history dossiers into `History/Core History.md`; conservatively marked GM-only pending public/GM passage reconciliation. Destination exact readback verified, commit `fac825ebd8f39c0cd88a85983b7061e47ba0659c`. Existing canon and source statuses retained. No original changes; separate restricted dossiers remain pending. Sources:
+
+- `History/Core/Organizations/BLACK-WIRE-UNION.md` — `9b4e5e68222b9346b1c333438c4bbee6675a6c21`
+- `History/Core/Organizations/BRACA-VUKOVIC.md` — `aa5642e71a80c4366110b0b6fb8420d00f868a9a`
+- `History/Core/Organizations/LUNG-SING-SOCIETY.md` — `6284ccadbb63266ce66c6abf73cec6d0da11d84b`
+- `History/Core/Organizations/ORLOV-CAPITAL.md` — `5b2e5a1bc77610a0e7f9387e9d172bf9d1295cde`
+- `History/Core/Organizations/VOLCHYA-BRATVA.md` — `88bceed0e12609badcc842f7a8a7e7a251e2df6f`
