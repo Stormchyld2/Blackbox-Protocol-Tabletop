@@ -282,3 +282,46 @@ Open PR metadata and changed-file lists reviewed; no merge or approval transfer:
 Four remaining divergent source branches retained: organization histories (16 historical profiles, possible superseded names), GE03 manuscript (successor history identified, parity pending), Quick Start foundation (research/outlines/planning, check unique tabletop requirements), QS01 closed unmerged #47 (compare newer canonical rules and publication sources). Do not exclude until content disposition is verified.
 
 Additional repositories discovered; main recursive file inventories complete, no truncation. Initial branch enumeration: `Stormchyld2/Blackbox-GM-Command` 622 files/25 branches; `Stormchyld2/Blackbox-Publisher` 22 files/4 branches; `Stormchyld2/blackboxprotocol-ttrpg` 276 files/3 branches; `Stormchyld2/dice-tray-standalone` 126 files/1 branch. Total 1046 files on main and 29 non-main branches. Branch tip comparisons and substantive source review pending. No repository newly excluded. Software-only material remains outside the vault; existing disclosure gate applies.
+
+### Supplemental repository branch comparison — 2026-12-10
+
+Compared all 29 identified non-main branches against their respective main branches. Eight zero-ahead branches are excluded as independent sources under rule 16; their incorporated content on main remains in scope.
+
+Blackbox-GM-Command:
+- `chatgpt/inventory-block-2-retailers`
+- `f28-versioned-module-manifest`
+- `inventory-atomic-trade`
+- `inventory-block-4-migration`
+- `inventory-block-5-marketplace`
+- `inventory-campaign-persistence`
+- `inventory-canonical-catalogue`
+
+blackboxprotocol-ttrpg: `wa01-world-archive` (zero ahead).
+
+The following 21 branches remain unexcluded pending merged-PR tip verification or substantive content disposition. Ahead counts are commit graph counts, not evidence of missing tabletop rules.
+
+| Repository | Branch | Ahead |
+|---|---|---:|
+| Blackbox-GM-Command | `chatgpt/c5-source-compatibility` | 1 |
+| Blackbox-GM-Command | `chatgpt/campaign-accessibility` | 6 |
+| Blackbox-GM-Command | `chatgpt/campaign-recoverable-deletion` | 8 |
+| Blackbox-GM-Command | `chatgpt/campaign-versioned-persistence` | 9 |
+| Blackbox-GM-Command | `claude/creator-dashboard` | 5 |
+| Blackbox-GM-Command | `claude/creator-save-flow` | 1 |
+| Blackbox-GM-Command | `claude/creator-settings-dice` | 1 |
+| Blackbox-GM-Command | `claude/initiative-modifier` | 1 |
+| Blackbox-GM-Command | `claude/project-thread-4j5hxc` | 5 |
+| Blackbox-GM-Command | `claude/project-thread-57mkla` | 8 |
+| Blackbox-GM-Command | `claude/project-thread-b87dzf` | 2 |
+| Blackbox-GM-Command | `claude/project-thread-lyxbhn` | 1 |
+| Blackbox-GM-Command | `claude/project-thread-sfetx8` | 36 |
+| Blackbox-GM-Command | `docs/inventory-marketplace-architecture` | 2 |
+| Blackbox-GM-Command | `inventory-block-5-completion` | 114 |
+| Blackbox-GM-Command | `inventory-marketplace-integration` | 6 |
+| Blackbox-GM-Command | `shared-inventory-engine` | 5 |
+| Blackbox-Publisher | `docs/publisher-foundation` | 11 |
+| Blackbox-Publisher | `feature/publisher-workspace` | 20 |
+| Blackbox-Publisher | `prototype/vivliostyle` | 1 |
+| blackboxprotocol-ttrpg | `photography/run-46998890055-1` | 1 |
+
+Standalone Dice Tray has only main. No entire repository newly excluded; source content on main remains unverified. No gameplay content changed.
