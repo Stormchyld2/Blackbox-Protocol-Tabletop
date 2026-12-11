@@ -930,3 +930,634 @@ Initial source discovery supports selected milestones; full entry-by-entry sourc
 
 ### Post-2001 divergence development note
 Develop separate original events producing relative US geopolitical weakening, uneven domestic insecurity and independent US/international antagonists, including consequences of limited fictional foreign interventions. Do not alter September 11 or the documented wars. See [Post-2001 Divergence and Global Antagonists](../../Shared/POST-2001-DIVERGENCE-AND-ANTAGONISTS.md). Existing Redwater and Inland Freight independence remains intact; specific new events and organizations are not yet established.
+
+
+---
+
+Source: [History/Core/Regional/G02-CARIBBEAN-PUBLIC-HISTORY.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/main/History/Core/Regional/G02-CARIBBEAN-PUBLIC-HISTORY.md) · blob `f52f14cfec56d4dc6f0815f2bae4da7143a13fef`.
+
+# G02 — Caribbean: Islands, Nations and the Sea Between
+**HW-08 initial sovereign-country dossiers | Public | January 2026**
+
+The Caribbean's shared maritime geography does not erase different histories of Indigenous settlement, European colonization, enslavement, emancipation, migration, language and independence. Its governments and commercial institutions are not interchangeable. Tourism, research, manufacturing, agriculture, energy, finance and diaspora relationships provide stories beyond security and disasters.
+
+**CBREG-R01 | 1973 | Caribbean Community (REAL).** The Treaty of Chaguaramas established CARICOM. The founding members included Barbados, Guyana, Jamaica and Trinidad and Tobago. Guyana and Suriname receive national coverage in G03 while retaining Caribbean institutional links. No fictional organization replaces CARICOM. [B1]
+
+**CBREG-R02 | 1981 | Eastern Caribbean cooperation (REAL).** The Treaty establishing the Organisation of Eastern Caribbean States provided a regional framework for cooperation among participating states and territories. [B2]
+
+## Cuba
+
+**CU-R01 | 1902–1962 | Republic, revolution and Cold War (REAL).** The republic was established in 1902 after US occupation following the war with Spain. The 1959 revolution transformed the country's political order. The 1962 missile crisis remains entirely factual; it is an established reference point for the fictional civil-defence research tradition. [B3, B4]
+
+**CU-R02 | 2015 | Diplomatic restoration (REAL).** Cuba and the United States restored diplomatic relations in July 2015. The actual event remains unchanged. [B3]
+
+**CU-F01 | 2017–2021 | The Maritime Technical Exchange (WORKING FICTION).** Fictional Cuban civilian specialists and independent Caribbean professional organizations developed an exchange concerning marine equipment maintenance and coastal research. Some exchanges survived diplomatic disagreements, demonstrating the practical value of professional relationships independent of broader government policy. No real university or agency is assigned membership. The program was not a Blackbox initiative.
+
+## Haiti
+
+**HT-R01 | 1791–1804 | Revolution and independence (REAL).** The successful struggle against slavery and colonial rule established Haiti's independence in 1804. Its importance to Atlantic history extends far beyond its subsequent political difficulties. The financial burdens and international relationships that followed independence require further Haitian-led historical research. [B5]
+
+**HT-R02 | 2004–2010 | International mission and earthquake (REAL).** The UN stabilization mission followed the 2004 political crisis. The devastating earthquake of January 2010 caused enormous human suffering and physical destruction. These events retain their documented histories; the fictional continuity framework neither caused nor replaces them. [B6]
+
+**HT-F01 | 2013–2018 | The Independent Records Cooperative (WORKING FICTION).** Fictional Haitian professionals and community organizations developed a cooperative service for preserving business, educational and civic records. Participating organizations retained control of their own documents and responsibilities. Some expanded their operations through diaspora investment; others struggled with financing and staffing. The cooperative remains one example of independent Haitian institutional development, not a foreign governing body.
+
+**HT-R03 | 2024 | Transitional governance arrangement (REAL).** Haitian stakeholders reached an agreement on transitional governance in March 2024, with CARICOM and international facilitation. The actual crisis and arrangement are not replaced by fictional Blackbox authority. [B7]
+
+## Dominican Republic
+
+**DO-R01 | 1844–1865 | Independence and restoration (REAL).** The Dominican Republic declared independence from Haiti in 1844 and restored independence from Spain in 1865 after a period of annexation. The shared island's distinct histories are preserved. [B8]
+
+**DO-R02 | 2007 | CAFTA-DR implementation (REAL).** The agreement entered into force for the Dominican Republic and United States in March 2007. [B9]
+
+**DO-F01 | 2012–2017 | The Eastern Commercial Training Compact (WORKING FICTION).** Fictional Dominican manufacturers, maintenance firms and educators created commercial training arrangements to improve the availability of local technical staff. Participants differed over employment conditions and commercial ownership. The compact produced some durable independent businesses and new professional opportunities without resolving every labor dispute.
+
+## Jamaica
+
+**JM-R01 | 1962–1973 | Independence and Caribbean cooperation (REAL).** Jamaica gained independence in August 1962 and became a founding member of CARICOM in 1973. [B1]
+
+**JM-F01 | 2008–2013 | The Independent Recording Rights Dispute (WORKING FICTION).** Fictional musicians, producers and publishers challenged restrictive commercial arrangements involving a fictional overseas distributor. A negotiated settlement enabled some independent catalogues to remain under local ownership. Others entered revised distribution agreements. The dispute created new commercial opportunities for producers and archives without altering the careers of actual artists.
+
+**JM-R02 | 2018 | Reggae heritage recognition (REAL).** UNESCO inscribed reggae music of Jamaica on its Representative List of the Intangible Cultural Heritage of Humanity. The actual recognition and cultural tradition remain intact. [B10]
+
+## The Bahamas
+
+**BS-R01 | 1973–1983 | Independence and CARICOM membership (REAL).** The Bahamas became independent in 1973 and joined CARICOM in 1983; its relationship with regional market integration differs from that of participating common-market states. [B1, B11]
+
+**BS-F01 | 2015–2020 | The Out-Island Service Contracts (WORKING FICTION).** Fictional island service businesses negotiated shared commercial arrangements for equipment maintenance and transport. The agreements improved access to qualified specialists in some communities, but others retained existing providers. The resulting competition remains relevant to lawful business and community-resilience campaigns.
+
+## Barbados
+
+**BB-R01 | 1966–1973 | Independence and CARICOM (REAL).** Barbados gained independence in 1966 and was a founding CARICOM member. [B1, B11]
+
+**BB-F01 | 2014–2019 | The Regional Professional Records Exchange (WORKING FICTION).** Fictional Barbadian accountants, lawyers and independent commercial associations developed voluntary professional standards for transferring business records between service providers. The work strengthened regional professional relationships, while differences over commercial confidentiality remained.
+
+**BB-R02 | November 2021 | Republic (REAL).** Barbados transitioned to a republic on 30 November 2021. The actual constitutional development remains unchanged. [B12]
+
+## Trinidad and Tobago
+
+**TT-R01 | 1962–1973 | Independence and CARICOM (REAL).** Trinidad and Tobago gained independence in August 1962 and became a founding CARICOM member. [B1]
+
+**TT-F01 | 2011–2016 | The Industrial Maintenance Consortium Dispute (WORKING FICTION).** Fictional energy-service and engineering businesses disagreed over an investment proposal that would consolidate specialist maintenance work. Some favored access to capital and wider markets; others feared loss of technical independence. The revised arrangements preserved several competing providers and supported locally led training. No actual energy company or facility is assigned wrongdoing.
+
+## Antigua and Barbuda
+
+**AG-R01 | 1981 | Independence (REAL).** Independence followed British colonial rule; the country's participation in eastern Caribbean cooperation belongs to its actual institutional history. [B2, B11]
+
+**AG-F01 | 2016–2021 | The Independent Marine Services Association (WORKING FICTION).** Fictional marine maintenance businesses and vocational educators created a shared training initiative. Its members developed competing enterprises rather than a monopoly. The initiative supports contemporary maritime business campaigns and is not a classified program.
+
+## Dominica
+
+**DM-R01 | 1978 | Independence (REAL).** Dominica became independent in 1978 and belongs to the eastern Caribbean regional tradition. [B2, B11]
+
+**DM-F01 | 2012–2016 | The Mountain Service Partnership (WORKING FICTION).** Fictional local businesses and community organizations established a voluntary maintenance and transport partnership serving remote districts. The project improved access to services in selected areas; disagreements about costs and representation limited its reach. It remains a locally led initiative, with no assigned Blackbox relationship.
+
+## Grenada
+
+**GD-R01 | 1974 | Independence (REAL).** Grenada attained independence in 1974. Its later revolution and 1983 intervention remain actual history and require separate factual entries in the next research pass. [B11]
+
+**GD-F01 | 2009–2014 | The Growers' Commercial Arbitration (WORKING FICTION).** Fictional agricultural producers and distributors disputed a proposed long-term purchasing arrangement. A negotiated settlement preserved alternative buyers for participating growers. The outcome strengthened selected local businesses without establishing a uniform national policy.
+
+## Saint Kitts and Nevis
+
+**KN-R01 | 1983 | Independence (REAL).** The federation became independent in 1983, maintaining its own constitutional identity. [B11]
+
+**KN-F01 | 2015–2019 | The Inter-Island Business Records Initiative (WORKING FICTION).** Independent fictional professional associations developed common documentation practices to reduce commercial disputes across the two islands. Participation remained voluntary; the initiative did not alter the federation's political arrangements.
+
+## Saint Lucia
+
+**LC-R01 | 1979 | Independence (REAL).** Saint Lucia became independent in 1979 and participates in eastern Caribbean cooperation. [B2, B11]
+
+**LC-F01 | 2010–2015 | The Coastal Apprenticeship Exchange (WORKING FICTION).** Fictional tourism, agricultural and maintenance businesses developed apprenticeships for local workers. Some employers withdrew over costs, while others found that locally trained staff improved their ability to compete. The exchange became a source of recurring commercial relationships.
+
+## Saint Vincent and the Grenadines
+
+**VC-R01 | 1979 | Independence (REAL).** Independence in 1979 established the country's modern sovereign status. [B11]
+
+**VC-F01 | 2016–2022 | The Inter-Island Supply Association (WORKING FICTION).** Independent fictional agricultural and transport businesses negotiated shared commercial services for smaller communities. Some members gained more reliable access to equipment and customers, while others disputed the distribution of costs. The association remains voluntary and locally governed.
+
+## Territorial coverage boundary
+
+Puerto Rico and the US Virgin Islands, British Caribbean territories (including Bermuda as an associated Atlantic scope item), French Caribbean territories, and the Dutch Caribbean require distinct non-sovereign jurisdiction profiles. No political status is changed by this draft. The register must track these separately from the thirteen sovereign island states. Guyana and Suriname are geographically South American and are assigned G03; their Caribbean connections remain cross-referenced.
+
+## Source register
+B1 CARICOM, History of the Caribbean Community: https://caricom.org/history-of-the-caribbean-community/
+B2 Treaty establishing the OECS: https://caricom.org/documents/legaldocuments/9240-treaty-oecs.htm
+B3 US Office of the Historian, Cuba: https://history.state.gov/countries/cuba
+B4 US Office of the Historian, Cuban Missile Crisis: https://history.state.gov/departmenthistory/short-history/cubanmissile
+B5 UN, Victory over Slavery: Haiti and Beyond (2014): https://www.un.org/en/rememberslavery/observance/2014
+B6 UN Peacekeeping, MINUSTAH: https://peacekeeping.un.org/en/node/104023
+B7 UN in Haiti, 12 March 2024 statement: https://haiti.un.org/en/263149-statement-attributable-spokesperson-secretary-general-%E2%80%93-haiti
+B8 US Office of the Historian, Dominican Republic: https://history.state.gov/countries/dominican-republic%3B
+B9 USTR, Free Trade Agreements: https://ustr.gov/issue-areas/industry-manufacturing/industrial-tariffs/free-trade-agreements
+B10 UNESCO, Reggae music of Jamaica: https://ich.unesco.org/en/RL/reggae-music-of-jamaica-01398
+B11 UN Decolonization, former Trust and Non-Self-Governing Territories: https://www.un.org/dppa/decolonization/history/former-trust-and-nsgts
+B12 Barbados Government Information Service, Barbados National Day (2022): https://gisbarbados.gov.bb/blog/barbados-national-day-celebrating-everything-bajan/
+
+Thirteen original national events are working fiction. This is initial coverage, not publication-ready country history. Detailed local history, Indigenous and Afro-Caribbean perspectives, cultural chronologies, territorial jurisdiction, national source review and fictional name checks remain required. No actual disaster or armed conflict is rewritten.
+
+
+---
+
+Source: [History/Core/Regional/G02-CENTRAL-AMERICA-PUBLIC-HISTORY.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/main/History/Core/Regional/G02-CENTRAL-AMERICA-PUBLIC-HISTORY.md) · blob `51579c29739ae044a4a132b71d8317802891d1f2`.
+
+# G02 — Central America: Seven Histories of Sovereignty
+**HW-08 initial country dossiers | Public | January 2026**
+
+The region contains seven distinct sovereign states. The former Central American federation, peace negotiations of the late twentieth century and subsequent regional integration provide shared context, not identical national experiences. Belize's British colonial history and Panama's distinct relationship with Colombia and the canal require separate treatment.
+
+**CAREG-R01 | 1987 | Esquipulas II (REAL).** The five participating Central American governments agreed on a regional peace process. The agreement belongs to the actual history of diplomatic efforts to end armed conflict. [A1]
+
+**CAREG-R02 | 1991 onward | Regional integration (REAL).** The Tegucigalpa Protocol provided an institutional basis for Central American integration. Its actual membership arrangements and legal history remain intact. Later fictional partnerships do not replace it. [A2]
+
+## Belize
+
+**BZ-R01 | 1981 | Independence (REAL).** Former British Honduras became independent in 1981. Its history and English-speaking institutional tradition distinguish it from its neighbors. The territorial dispute with Guatemala remains a real subject of diplomacy; no fictional resolution is imposed. [A3, A4]
+
+**BZ-R02 | 1996 | Barrier Reef World Heritage inscription (REAL).** The Belize Barrier Reef Reserve System gained World Heritage recognition. Its marine habitats and the livelihoods of coastal residents provide a historical foundation for conservation and tourism. [A5]
+
+**BZ-F01 | 2011–2015 | The Coastal Stewardship Contracts (WORKING FICTION).** A group of fictional fishing, tourism and coastal maintenance businesses opposed a commercial redevelopment proposal that would have limited their access to shared facilities. Their objections concerned ownership and employment as much as conservation. Negotiated revisions preserved access and created opportunities for independent environmental monitoring. The outcome was a locally led success, although disputes over the distribution of tourism income continued. No actual protected area or public agency is implicated.
+
+Belize in 2026 offers coastal research, tourism, business and environmental investigation campaigns. Exact fictional sites remain unassigned.
+
+### The regional security and services compound
+
+**BZ-R03 | 1994–2011 | British defense training presence and reduction (REAL).** The British Army Training Support Unit Belize was formed in 1994 and operated at Price Barracks alongside the Belize Defence Force. Britain substantially reduced its training presence in 2011. In actual history the training presence was reactivated in 2016; the alternate history below deliberately diverges from that development. Historical source review remains pending; consult the UK Parliament and Defence Infrastructure Organisation records cited in the previous draft, and verify the chronology before publication.
+
+**BZ-F02 | 2012–2025 | Transfer and redevelopment of former British facilities (WORKING FICTION; approved Canadian ownership direction).** In the alternate setting, a severe domestic emergency in Britain following the 2011 reduction leads to the withdrawal of its remaining training presence rather than the actual later reactivation. The nature and precise dates of the British crisis remain for G04/HW-09. Belize retains sovereignty and its own defense facilities. Under a separate fictional agreement, relinquished British facilities return to Belizean control, and Northreach Global Security Ltd. (NGS), an independent Canadian security and defence company founded in Ottawa in 2003, acquires or leases the former British portion for commercial redevelopment. No real transaction is asserted.
+
+The company develops its permanent Central American and Caribbean Regional Headquarters, with administrative and liaison offices, professional training, engineering workshops, medical care, logistics support, staff accommodation and regional maritime services. It supports employment, local suppliers, commerce, protective services and humanitarian assistance. Public debate concerns foreign investment, employment, environmental responsibility and private security authority. It is neither a sovereign enclave nor a replacement for Belizean institutions. Maritime services need not occupy the former training site itself.
+
+The working development sequence is transfer around 2015, major redevelopment in 2016–2019, and modernization in 2020–2025. The company is independently Canadian-owned, aligned commercially with Cindrix and a potential partner of US authorities and Blackbox, not a subsidiary or subordinate of any of them. The company is privately held and founded by retired Lieutenant-Colonel Daniel Bellerose, a former Joint Task Force 2 officer, with an internationally recruited workforce. Its motto is 'Beyond Borders. Without Compromise.' The founder's detailed biography, shareholding details, exact transfer instrument and facility name remain open. This replaces the earlier proposed American ownership, Stann Creek/Blackwater Point locality and 2005–2006 compound foundation; the approved permanent campus functions remain. The former British facilities are a fictionalized setting location, not a description of an actual base layout or current ownership.
+
+## Guatemala
+
+**GT-R01 | 1821–1839 | Independence and the federation (REAL).** Independence from Spain and participation in the Central American federation form part of Guatemala's state history. Maya peoples and their histories long predate the republic. [A3, A6]
+
+**GT-R02 | 1962–1996 | Internal armed conflict and peace (REAL).** Decades of internal conflict ended with the 1996 Agreement on a Firm and Lasting Peace, following negotiations involving the government and the URNG. The actual conflict, grave human rights abuses and peace process remain unchanged. [A7]
+
+**GT-F01 | 2003–2008 | The Highland Market Agreements (WORKING FICTION).** Fictional producer associations in separate highland districts sought stronger control over commercial terms and local transport access. Their organizers held different views about cooperative ownership, outside investment and the responsibilities of municipal institutions. Agreements with independent buyers established new markets for some producers, while other communities declined participation.
+
+The lasting importance was the development of locally controlled distribution businesses, not the resolution of Guatemala's land and social inequalities. Specific Maya nations, language communities and municipalities must be established through locally grounded research before placement. No Blackbox connection is assigned.
+
+**GT-F02 | 2016–2019 | The Regional Accounts Inquiry (WORKING FICTION).** Independent reporters and commercial auditors documented irregularities involving an invented redevelopment consortium. The ensuing legal cases exposed misconduct by particular managers and cleared others. Cooperatives and small businesses used the findings to renegotiate relationships. This is a separate original event, not an alteration of real investigations or a claim against real officials.
+
+## El Salvador
+
+**SV-R01 | 1992 | Chapultepec Agreement (REAL).** The peace agreement ended the country's civil war and provided for political participation, institutional reform and demobilization. Its documented parties and outcomes remain factual. [A1, A8]
+
+**SV-R02 | 2006 | CAFTA-DR implementation (REAL).** The agreement entered into force for El Salvador and the United States in March 2006. The trade framework remains unchanged. [A9]
+
+**SV-F01 | 2009–2014 | The Workshop Renewal Program (WORKING FICTION).** Independent urban repair businesses and vocational educators developed a commercial training arrangement after several fictional employers ceased operations. Some participants obtained contracts from regional manufacturers; others established neighborhood businesses. The program was neither a national cure for unemployment nor a security operation. By 2026, its graduates are a recognizable source of practical expertise for local enterprises.
+
+**SV-F02 | 2017–2020 | The Municipal Protection Controversy (WORKING FICTION).** Several fictional municipal authorities faced questions over privately contracted protective services after residents reported intimidation and disputed commercial conduct. Investigations identified specific violations. Some contracts were terminated and others revised. The controversy intensified debate over security, civilian rights and municipal accountability without altering the documented actions of real governments.
+
+## Honduras
+
+**HN-R01 | 1821 onward | Independence and federation (REAL).** Honduras became independent from Spain in 1821 and participated in the Central American federation. [A10]
+
+**HN-R02 | 1998 | Hurricane Mitch (REAL).** The storm caused devastating damage, displacement and disruption. Its actual course and human consequences remain unchanged; no fictional organization caused or secretly directed it. [A11]
+
+**HN-R03 | 2006 | CAFTA-DR implementation (REAL).** The agreement entered into force for Honduras and the United States in April 2006. [A9]
+
+**HN-F01 | 2010–2015 | The Valley Producers' Exchange (WORKING FICTION).** Small fictional agricultural businesses developed independent purchasing and repair arrangements after recurring commercial disputes with a regional distributor. The exchange expanded opportunities for local mechanics, warehouse workers and farmers. Several firms left after disagreements about governance, but the surviving network retained useful capacity. It later developed limited trade relationships with the Southern Markets Partnership in Mexico (MX-F04), with membership details open.
+
+**HN-F02 | 2018–2022 | The Inland Commercial Security Cases (WORKING FICTION).** An invented criminal organization coerced businesses in several fictional transport districts. Local investigators, workers and independent commercial associations contributed to public inquiries. Specific participants were convicted and several businesses recovered. Other districts remained affected by distrust and security costs in 2026. No actual gang, public agency or community is implicated, and no operational criminal methods are established.
+
+## Nicaragua
+
+**NI-R01 | 1979 | Revolution (REAL).** The fall of the Somoza regime and establishment of a Sandinista-led government changed Nicaragua's political history. Subsequent conflict, competing domestic movements and international involvement remain matters of actual history. [A12]
+
+**NI-R02 | 2006 | CAFTA-DR implementation (REAL).** The agreement entered into force for Nicaragua and the United States in April 2006. [A9]
+
+**NI-F01 | 2011–2016 | The Lakeside Commercial Arbitration (WORKING FICTION).** A fictional group of agricultural and transport firms disputed the obligations of an investment consortium. The firms differed over whether outside capital should be retained under revised terms or replaced by local investment. A partial settlement preserved productive employment and independent maintenance capacity. The dispute did not resolve broader national political differences.
+
+By January 2026, the commercial history offers investigation, business and diplomatic stories. The actual political history of Nicaragua, including recent events, requires a dedicated source review; no invented conduct is assigned to actual leaders.
+
+## Costa Rica
+
+**CR-R01 | 1821–1848 | Independence and separate statehood (REAL).** Costa Rica's political development included the breakup of the Central American federation and formal declaration of independence in 1848. [A13]
+
+**CR-R02 | 2009 | CAFTA-DR implementation (REAL).** The agreement entered into force for Costa Rica and the United States in January 2009. [A9]
+
+**CR-F01 | 2007–2012 | The Biological Field Research Exchange (WORKING FICTION).** Fictional Costa Rican researchers and independent conservation organizations established a regional professional exchange for field observation, data stewardship and scientific training. The participants resisted exclusive claims over jointly collected research and negotiated arrangements allowing local investigators to retain their work.
+
+The initiative attracted visiting researchers and created opportunities for technical employment. It also produced disagreements about commercialization and intellectual property. Its success demonstrates scientific agency independent of Blackbox. No real protected area, university or discovery is falsely credited.
+
+**CR-F02 | 2020–2024 | The Independent Clinical Supply Partnership (WORKING FICTION).** Selected fictional health-service and distribution organizations established voluntary purchasing and professional training arrangements. Some reduced their dependence on individual suppliers, while others retained established commercial relationships. This is a separate post-2020 fictional initiative, not a rewrite of pandemic outcomes.
+
+## Panama
+
+**PA-R01 | 1903–1999 | Independence and canal sovereignty (REAL).** Panama separated from Colombia in 1903. The 1977 canal treaties provided for transfer of control, completed in December 1999. The canal's actual political history and transfer remain unchanged. [A14]
+
+**PA-F01 | 2004–2008 | The Isthmian Maintenance Review (WORKING FICTION).** Fictional commercial service providers serving independent logistics businesses examined the risks of relying on a small number of technical suppliers. Several developed transferable documentation and training practices. The resulting businesses competed for work across the region. No actual canal authority or shipping facility is assigned participation.
+
+**PA-F02 | 2019–2023 | The Isthmian Commercial Liability Dispute (WORKING FICTION).** A fictional cross-border investment partnership faced claims over its obligations following commercial losses. Panamanian lawyers, accountants and competing investors argued over the allocation of responsibility. A partial settlement protected some legitimate employment but left unresolved claims. Public proceedings created an enduring interest in the ownership of strategic service businesses. See the established 2023 Sovereignty Reviews; no direct classified connection is established.
+
+## Source register
+A1 United Nations Peacemaker, Central American peace agreements search (Esquipulas II and Chapultepec): https://peacemaker.un.org/en/areas-of-work/peace-agreements-database-and-language-of-peace-tool/peace-agreements-search?field_country_entity_target_id=El+Salvador
+A2 UN Treaty Collection, Tegucigalpa Protocol: https://treaties.un.org/Pages/showDetails.aspx?objid=08000002800b8159
+A3 US Office of the Historian, Central American Federation: https://history.state.gov/countries/central-american-federation
+A4 UN Decolonization, former territories: https://www.un.org/dppa/decolonization/history/former-trust-and-nsgts ; US Office of the Historian, Belize: https://history.state.gov/countries/belize
+A5 UNESCO, Belize Barrier Reef Reserve System: https://whc.unesco.org/en/list/764
+A6 US Office of the Historian, Guatemala: https://history.state.gov/countries/guatemala
+A7 UN, Guatemala peace process: https://www.un.org/en/yearbook/un-and-guatemala-peace-process
+A8 UN Peacemaker, Chapultepec Agreement: https://peacemaker.un.org/es/node/9167
+A9 USTR, Free Trade Agreements: https://ustr.gov/issue-areas/industry-manufacturing/industrial-tariffs/free-trade-agreements
+A10 US Office of the Historian, Honduras: https://history.state.gov/countries/honduras
+A11 World Bank, Strengthening Climate and Disaster Resilience in Honduras (2022): https://www.worldbank.org/en/results/2022/12/21/strengthening-climate-and-disaster-resilience-in-honduras
+A12 US Office of the Historian, Central America and Carter administration: https://history.state.gov/milestones/1977-1980/central-america-carter
+A13 US Office of the Historian, Costa Rica: https://history.state.gov/countries/costa-rica
+A14 US Office of the Historian, Panama and canal treaties: https://history.state.gov/countries/panama ; https://history.state.gov/milestones/1977-1980/panama-canal
+
+Twelve original events are working fiction. Initial source excerpts reviewed; full national narratives, local-language sources, contemporary politics, Indigenous and Afro-descendant histories, geographic placement, names and cultural chronologies remain to be deepened. No new rules or actual conflict outcomes changed.
+
+
+---
+
+Source: [History/Core/Regional/G02-MX-PUBLIC-HISTORY.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/main/History/Core/Regional/G02-MX-PUBLIC-HISTORY.md) · blob `24d83ac213f96b70d8076658dee951f4e231bfc5`.
+
+# G02-MX — Mexico: The Terms of Interdependence
+**HW-08 initial national dossier | Public | 1 January 2026 | Moderate Divergence**
+
+Mexico is a North American power with a history and political identity of its own. The relationship with the United States is important, but the country's relationships with Central America, the Caribbean and the Pacific are equally relevant to its contemporary choices. Its communities include diverse Indigenous nations and languages, major industrial cities, agricultural districts, mining regions, coastal settlements and a large metropolitan economy.
+
+## Historical roots and continental integration
+
+**MX-R01 | 1810–1848 | Independence and territorial change (REAL).** The struggle for independence began in 1810 and independent Mexico emerged in 1821. War with the United States and the 1848 Treaty of Guadalupe Hidalgo changed the territory of both countries. The actual territorial settlement is preserved. These events inform subsequent debates about sovereignty rather than establishing permanent hostility between the two populations. [M1]
+
+**MX-R02 | 1994–1995 | NAFTA and the peso crisis (REAL).** NAFTA entered into force in January 1994. Later that year a currency and financial crisis placed enormous pressure on Mexican businesses and households. Neither the trade agreement nor the financial crisis is a fictional operation. Industrial regions, agricultural producers and service businesses experienced the decade differently. [M2, M3]
+
+**MX-F01 | 1996–2000 | The Independent Tooling Agreements (WORKING FICTION).** Several Mexican-owned precision manufacturing businesses, confronted with expensive imported support services, established cooperative arrangements for training and machinery maintenance. Their organizers argued that participation in continental manufacturing should not require permanent dependence on foreign technical staff. Some export customers welcomed the improved local capacity; others preferred familiar suppliers.
+
+The arrangements did not constitute a national industrial policy. They created a durable cluster of competing specialist businesses and a tradition of vocational exchange. By 2026, technicians trained through participating firms work in other industrial districts and supply businesses on both sides of the border. Their commercial success is an example of independent Mexican technological development, not a secret Blackbox initiative.
+
+## Security and the politics of ownership
+
+**MX-F02 | 2007–2011 | The Sierra Corridor Cases (WORKING FICTION).** An invented commercial-criminal network exploited disputes involving freight companies and indebted businesses in several fictional inland districts. Its coercion harmed transport workers and independent producers. Separate local security associations formed in response; some worked within existing law, others became the subject of criminal proceedings themselves.
+
+Investigators, journalists, courts and business associations pursued different remedies. Several enterprises associated with proven wrongdoing were dismantled, while innocent firms recovered access to commercial markets. The wider legacy was a more uneven security environment and a stronger demand for lawful investigation and protective services. The name is a working geographic designation, not a claim about a real locality or criminal group.
+
+The cases precede the American Inland Freight Crisis (US-F10). Commercial intersections between the two are an open question rather than an established transnational conspiracy. No Blackbox affiliation is established.
+
+**MX-F03 | 2014–2017 | The Pacific Freight Ownership Dispute (WORKING FICTION).** A proposed consolidation of privately operated warehouse and technical services near fictional Pacific distribution districts prompted objections from workers and smaller transport firms. Mexican investors disagreed among themselves over the value of foreign capital and independent management.
+
+A revised commercial settlement preserved competing providers and imposed clearer obligations in participating contracts. Some proposals were abandoned; others brought useful investment. The dispute strengthened the position of independent Mexican service firms in subsequent regional negotiations. No actual port, agency or corporation is assigned wrongdoing.
+
+**MX-R03 | July 2020 | Continental trade transition (REAL).** USMCA entered into force, replacing NAFTA. Its actual terms remain recognizable. The fictional industrial arrangements described above operate within, not in place of, the real trade framework. [M2]
+
+**MX-F04 | 2022–2025 | The Southern Markets Partnership (WORKING FICTION).** Independent Mexican and Central American agricultural and maintenance businesses established voluntary commercial exchanges intended to improve access to regional customers. Some participating cooperatives found new markets and reduced dependence on individual buyers; others struggled to meet commercial requirements.
+
+The partnership was neither an alternative government nor an exclusive trade bloc. Its participants continue to pursue their own objectives in 2026, and disagreements about contract terms remain ordinary business questions. Potential cross-references: GT-F01, HN-F01 and G01 Civic Recovery Compacts, without assuming shared membership.
+
+## Mexico in January 2026
+
+Mexico City provides opportunities in finance, research, journalism, government and cultural life. Northern industrial cities connect manufacturing with continental trade; central regions support diverse urban and agricultural economies; Pacific and Gulf coastal communities have distinct commercial relationships. Southern regions require locally grounded treatment of Indigenous governance, land, language and development. These orientations do not describe every resident or locality.
+
+In the alternate setting, some fictional districts experience greater organized criminal pressure and demand for professional security than their factual counterparts, while other districts benefit from industrial development. National government remains functional. Mexican diplomatic and commercial decisions are not determined by Washington or Blackbox.
+
+## Sources and limits
+M1 US Department of State, Office of the Historian, Mexico: https://history.state.gov/countries/mexico
+M2 US Trade Representative, Free Trade Agreements (historical effective dates): https://ustr.gov/issue-areas/industry-manufacturing/industrial-tariffs/free-trade-agreements
+M3 World Bank, Until Debt Do Us Part, subnational debt and insolvency study (2013), Mexico discussion: https://documents1.worldbank.org/curated/en/627741468322492935/pdf/Until-debt-do-us-part-subnational-debt-insolvency-and-markets.pdf (search excerpt reviewed; full chapter verification pending).
+Further entries on precolonial civilizations, the Revolution, constitution, cultural history, contemporary political institutions and Indigenous-authored perspectives are required. Four original events are working fiction; exact actors and localities remain open. No new rules.
+
+
+---
+
+Source: [History/Core/Regional/G02-REGIONAL-OVERVIEW.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/main/History/Core/Regional/G02-REGIONAL-OVERVIEW.md) · blob `08bc1310466f683c870f624c00dee17463804cb2`.
+
+# G02 — The Continental Bridge and Caribbean Sea
+**HW-08 regional overview | Public | January 2026**
+
+Mexico, Central America and the Caribbean contain twenty-one sovereign states within this work package, as well as territories with distinct constitutional relationships. Mexico is part of North America; the seven Central American states link continental and maritime economies; the thirteen sovereign island states have different political and historical traditions. Guyana and Suriname receive their country dossiers in G03, with their Caribbean relationships retained.
+
+Actual continental trade agreements, Central American peace processes, the Panama Canal transfer and CARICOM remain part of this world's history. The original divergences introduced here concern regional industrial development, criminal pressure, ownership disputes, local service capacity, cultural enterprise and independent scientific research. They do not imply a common government, regional villain or shared Blackbox command.
+
+Mexico's Sierra Corridor Cases precede the American Inland Freight Crisis, but a connection remains unproven. The Mexican Southern Markets Partnership has limited relationships with Honduras's Valley Producers' Exchange; the precise commercial participants remain open. The established 2023 Sovereignty Reviews provide a broader context for fictional disputes over strategic service ownership.
+
+The Caribbean's diverse economies support maritime business, agriculture, research, education, media, finance and cultural careers. Civilian professional cooperation is as important to this setting as its conflicts. The Cuban Missile Crisis and Haitian earthquake remain actual events, not secret operations.
+
+Belize's fictional regional security and services compound (BZ-F02) provides an additional center of commercial, maritime and diplomatic activity in the alternate setting. Its Canadian multinational operator remains independent, subject to host-country authority, and is not an automatic antagonist. Panama retains its distinct canal and commerce history. The compound is not located in Dominica. Its origin is a fictional transfer and redevelopment of relinquished British facilities after the actual 2011 reduction; the British emergency and transfer details remain working history.
+
+## Dossiers
+- [Mexico](G02-MX-PUBLIC-HISTORY.md)
+- [Central America](G02-CENTRAL-AMERICA-PUBLIC-HISTORY.md)
+- [Caribbean sovereign states](G02-CARIBBEAN-PUBLIC-HISTORY.md)
+
+## Editorial coverage
+All 21 sovereign states receive initial entries; depth is uneven and not yet comparable to a full encyclopedia. Non-sovereign territorial histories, local-language sources, detailed contemporary politics, named actors and geographic placement remain outstanding. The GM companion holds proposed intervention and antagonist development, not public canon. No change to actual borders or political status.
+
+
+---
+
+Source: [History/Core/Regional/G03-AR-PUBLIC-HISTORY.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/main/History/Core/Regional/G03-AR-PUBLIC-HISTORY.md) · blob `052ca1aca6e4f4f7e7efdb035aa24c67e44e9be7`.
+
+# G03-AR — Argentina: The Cost of Recovery
+**HW-08 initial national dossier | Public | 1 January 2026 | Moderate Divergence**
+
+Argentina's political and economic life extends beyond Buenos Aires. The agricultural Pampas, industrial Córdoba, northwestern communities, Andean provinces and Patagonia have distinct interests in trade, water, transport, education and access to capital. Indigenous communities have their own histories and claims; neither national institutions nor foreign investors speak for them automatically.
+
+## Historical foundations
+
+**AR-R01 | 1816–1853 | Independence and constitutional government (REAL).** Independence was declared at Tucumán on 9 July 1816. The constitution adopted in 1853 provided a basis for federal organization, although national consolidation continued afterward. [A1]
+
+**AR-R02 | 1976–1983 | Dictatorship, war and democratic restoration (REAL).** The 1976 military coup inaugurated a dictatorship responsible for severe human-rights abuses. The 1982 Falklands/Malvinas War ended in Argentine defeat; elected civilian government returned in 1983. The actual war, human consequences and continuing sovereignty dispute are preserved, without invented covert responsibility. [A1, A2]
+
+**AR-R03 | 1991–1994 | Regional integration and constitutional reform (REAL).** Argentina signed the Treaty of Asunción on 26 March 1991 and approved constitutional reform on 22 August 1994. Mercosur remains an actual institution rather than an alternate alliance. [A1, A3]
+
+## Recovery and provincial independence
+
+**AR-F01 | 1998–2005 | The Provincial Workshop Trusts (CREATOR-APPROVED FICTION).** Several fictional machinery workshops and transport repair businesses arranged shared access to expensive diagnostic equipment. The subsequent financial crisis threatened the arrangement as members lost access to credit. Some closed; others transferred equipment into jointly managed facilities with elected oversight. By 2005 the surviving trusts maintained apprenticeship places and served independent farmers and transport firms. Their contacts with the Southern Basin Service Exchange (SA-F01) concern training and maintenance, not common ownership. In 2026 disputed title to a workshop's equipment may put a community's livelihoods at risk.
+
+**AR-R04 | 2001–2002 | Economic crisis (REAL).** Argentina suffered a severe economic and political crisis, sovereign default in December 2001 and the end of the convertibility regime in early January 2002. The actual crisis is not an engineered Blackbox operation. Its consequences for households, employment and savings remain part of the historical setting. [A1, A2]
+
+**AR-F02 | 2009–2014 | The Provincial Water Allocation Hearings (CREATOR-APPROVED FICTION).** In invented western irrigation districts, competing agricultural, municipal and industrial users disputed the accuracy of privately commissioned water surveys. Provincial proceedings exposed incompatible assumptions in the assessments. Some contracts were renegotiated and monitoring made more accessible; disagreements persisted during dry seasons. Community representatives retained distinct positions rather than a single unified agenda. By 2026 independent hydrologists and legal advocates can find work testing disputed claims. No actual province, official or enterprise is accused of wrongdoing.
+
+## Science, public memory and commercial conflict
+
+**AR-F03 | 2015–2019 | The Traveling Sound Archive (CREATOR-APPROVED FICTION).** Provincial musicians, recording technicians and librarians organized a mobile recording and preservation project after independent recordings became difficult to access through commercial distribution. Disputes over consent, payment and ownership led to a licensing arrangement allowing performers to retain control while libraries hosted agreed public material. Some artists declined participation. The archive supports regional cultural enterprise and journalism in 2026; it is independent of government intelligence programs.
+
+**AR-R05 | 2018–2020 | SAOCOM satellite launches (REAL).** Argentina's SAOCOM-1A and SAOCOM-1B radar Earth-observation satellites launched on 7 October 2018 and 30 August 2020 respectively. Their actual scientific development remains independent of fictional Blackbox technology. [A4]
+
+**AR-F04 | 2021–2025 | The Southern Freight Guarantee Cases (CREATOR-APPROVED FICTION).** A fictional group of commercial intermediaries failed to honor guarantees owed to independent freight operators serving invented Patagonian districts. Some businesses failed, while others recovered through litigation and negotiated settlements. A continuing dispute concerns responsibility for unpaid claims and the reliability of remaining records. This is a bounded commercial dispute with potential criminal investigation if evidence supports wrongdoing; no real company is implicated, and no link to the American Inland Freight Crisis or Northreach is established.
+
+## Argentina in January 2026
+
+Argentina remains a functioning federal republic. Buenos Aires supports finance, law, journalism and culture; Córdoba offers engineering and research; western provinces offer agricultural and environmental work; Patagonia provides remote travel, scientific fieldwork and maritime opportunities. The fictional developments introduce local successes and unresolved disputes without changing national borders or imposing a future collapse. National Blackbox participation remains unestablished; see the approved regional restricted companion for GM-only boundaries.
+
+## Sources and editorial status
+
+A1 European Parliamentary Research Service, *Argentina's Parliament and other political institutions* (2021), https://www.europarl.europa.eu/RegData/etudes/BRIE/2021/698047/EPRS_BRI%282021%29698047_EN.pdf
+
+A2 Congressional Research Service, *Argentina: Political and Economic Conditions and U.S. Relations* (2006), https://www.everycrsreport.com/reports/RS21113.html
+
+A3 MERCOSUR founding texts, https://www.mercosur.int/en/documents/founding-texts
+
+A4 World Meteorological Organization OSCAR, SAOCOM programme, https://space.oscar.wmo.int/satelliteprogrammes/view/saocom
+
+Initial date verification completed 28 November 2026 against the European Parliamentary Research Service chronology, MERCOSUR founding texts, IMF Independent Evaluation Office (https://www.imf.org/external/np/ieo/2004/arg/eng/index.htm), and CONAE launch announcements (https://www.argentina.gob.ar/noticias/exitoso-lanzamiento-del-satelite-saocom-1a ; https://www.argentina.gob.ar/noticias/argentina-lanzo-el-satelite-saocom-1b-y-completo-la-mision-espacial-mas-importante-del-pais). The five historical entries and four fictional entries were checked for date consistency; AR-F01 is compatible with SA-F01 and the 2001–2002 crisis. AR-F01–04 are creator-approved on 28 November 2026. Block 2A historical-anchor verification completed below. Broader thematic research remains open. Exact fictional sites, actors, name clearance and broader corpus reconciliation remain open. No new mechanics or later-era outcomes.
+
+## Comprehensive audit — Block 2A, Argentina (28 November 2026)
+
+All five real-history anchors corroborated against available authoritative source excerpts; exact dates clarified without changing fictional events or IDs.
+
+- AR-R01: Argentine embassy historical overview, independence and 1853 constitution: https://etail.cancilleria.gob.ar/en/about-argentina ; official constitutional text: https://www.argentina.gob.ar/normativa/nacional/ley-24430-804/texto
+- AR-R02: archived US State Department background notes on dictatorship and 1982 war: https://1997-2001.state.gov/background_notes/argentina_0199_bgn.html ; Argentine embassy overview above and EPRS chronology (A1) corroborate democratic restoration.
+- AR-R03: MERCOSUR founding texts (A3); Argentine government 1994 reform history: https://www.argentina.gob.ar/noticias/una-nueva-constitucion-para-un-nuevo-pais
+- AR-R04: IMF Independent Evaluation Office report summary, default and end of convertibility: https://www.imf.org/external/np/ieo/2004/arg/eng/index.htm
+- AR-R05: CONAE launch chronology: https://www.argentina.gob.ar/misiones-satelitales/contribucion-argentina-al-sistema-siasge ; https://www.argentina.gob.ar/noticias/nuevos-productos-saocom-para-la-gestion-de-los-recursos-hidricos
+
+Scope: anchor-level factual and date verification, not exhaustive primary-source historiography. Separate territorial/cartographic and corpus audits remain open. No new fiction or affiliations.
+
+
+---
+
+Source: [History/Core/Regional/G03-BO-PUBLIC-HISTORY.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/main/History/Core/Regional/G03-BO-PUBLIC-HISTORY.md) · blob `3c295d3f6d4dfe8c03b552be2477778945c680a4`.
+
+# G03-BO — Bolivia: Beneath the Highlands
+**HW-08 initial national dossier | Public | 1 January 2026 | Moderate Divergence**
+
+Bolivia encompasses the Altiplano, Andean valleys, Amazonian lowlands and the Chaco. Sucre is the constitutional capital; La Paz is the seat of government. Mining and agriculture have shaped different regional economies, and Indigenous political and cultural institutions remain central to national life.
+
+## Historical development
+
+**BO-R01 | Precolonial era–sixteenth century | Tiwanaku and colonial mining (REAL).** Tiwanaku was a major pre-Inca center near Lake Titicaca. Spanish colonial development subsequently transformed the region, with Potosí becoming a major silver-mining center. The histories of forced labor and exploitation remain factual. [B1, B2]
+
+**BO-R02 | 1825–1839 | Independence and confederation (REAL).** Bolivia became independent on 6 August 1825. The Peru-Bolivian Confederation existed from 1836 to 1839. [B3, B4]
+
+**BO-R03 | 1879–1904 | Loss of the Pacific coast (REAL).** Bolivia fought Chile alongside Peru in the War of the Pacific. The 1904 treaty with Chile formalized the territorial settlement. No alternate access corridor or border is established. [B3, B4]
+
+**BO-R04 | 1932–1935 | Chaco War (REAL).** Bolivia and Paraguay fought over the Chaco; the war ended in 1935. This is the same conflict recorded in PY-R02. [B3]
+
+**BO-R05 | 1952–1982 | Revolution and political transformation (REAL).** The 1952 National Revolution introduced broad suffrage, agrarian reform and nationalization of major mines. Subsequent military governments and political struggles preceded the restoration of civilian democratic government in 1982. [B5, B6]
+
+**BO-F01 | 1995–2002 | The Abandoned Shaft Inquiry (CREATOR-APPROVED FICTION).** An accident at a fictional disused mining property brought renewed attention to workers who had disappeared during an earlier privately managed closure. A local magistrate commissioned a fresh examination of the site, and several families finally received answers. Other disappearances remained unresolved. The surviving evidence provides a foundation for historical criminal investigations and underground exploration without attributing wrongdoing to actual mines or officials.
+
+**BO-R06 | 2000–2009 | Social mobilization and constitutional change (REAL).** Protests over water and natural gas policy contributed to profound political change in the early 2000s. Evo Morales took office in 2006; the 2009 constitution established the plurinational constitutional framework. The actual movements, institutions and political disagreements retain their documented history. [B5, B6]
+
+**BO-F02 | 2004–2011 | The Altitude Medicine Fellowship (CREATOR-APPROVED FICTION).** Physicians and physiologists from several independent institutions developed a clinical training fellowship focused on high-altitude illness and the difficulties of providing medical care far from major hospitals. Its early graduates established rural practices and research careers. By 2026 the fellowship's professional network supports medical expeditions and remote emergency care.
+
+**BO-F03 | 2008–2014 | The Plateau Survey Agreements (CREATOR-APPROVED FICTION).** Bolivian researchers and community representatives participated in the Andean Field Records Dispute (SA-F02). Some negotiated local custody of environmental records and restrictions on commercial reuse, while others declined participation. These agreements did not establish a single national policy. This is the Bolivian component of the same regional development recorded in EC-F03 and PE-F03.
+
+**BO-F04 | 2011–2017 | The Travelling Forge Exhibition (CREATOR-APPROVED FICTION).** Metalworkers and technical educators organized traveling demonstrations of traditional and modern fabrication. A generation of apprentices gained access to professional instruction, and several independent businesses emerged. The exhibition became a meeting place for craftspeople and engineers without replacing existing Bolivian festivals.
+
+**BO-F05 | 2014–2020 | The White Basin Patent Contest (CREATOR-APPROVED FICTION).** Independent engineers developed a modest improvement in mineral-processing instrumentation. A fictional foreign investor and the inventors disputed ownership of the resulting patents. A court settlement preserved part of the designers' licensing rights, enabling a small domestic manufacturing enterprise. No actual lithium producer, salt flat concession or national resource policy is implicated.
+
+**BO-R07 | 2019–2020 | Political crisis and elections (REAL).** The disputed 2019 election, subsequent political crisis, Morales's resignation and the 2020 election remain factual history; competing interpretations of the crisis must not be presented as settled fictional fact. [B5]
+
+**BO-F06 | 2018–2025 | The Eastern Frontier Disappearances (CREATOR-APPROVED FICTION).** Families and journalists brought attention to several unrelated missing-person cases in unnamed eastern communities. Investigations established criminal responsibility in some cases, while others remained open. A fictional association of commercial intermediaries became the subject of separate inquiries into exploitation and illicit commerce. The association's connection to individual disappearances is not presumed. The cases support procedural and humanitarian campaigns without assigning criminal territory to real communities.
+
+**BO-F07 | 2021–2025 | The Independent Current Demonstration (CREATOR-APPROVED FICTION).** Engineers and local tradespeople tested small-scale power systems in unnamed remote settlements. Several installations proved reliable enough to sustain refrigeration, workshops and communications during ordinary service interruptions. Other installations failed to meet expectations. The surviving program offers practical engineering and community development opportunities in Core, without extraordinary technology or a predetermined collapse.
+
+## Bolivia in January 2026
+
+The Plurinational State remains a functioning country with significant political, economic and infrastructure challenges. Campaigns can address resource ownership, archaeology, labor history, medicine, missing persons, industrial enterprise and community resilience. No national Blackbox allegiance, fictional border or compulsory later-era outcome is established.
+
+## Sources and editorial status
+
+B1 UNESCO, Bolivia heritage inventory: https://whc.unesco.org/en/statesparties/bo/
+B2 UNESCO, City of Potosí: https://whc.unesco.org/en/list/420/
+B3 US Department of State, Bolivia background (March 2007): https://2009-2017.state.gov/outofdate/bgn/bolivia/82261.htm
+B4 Library of Congress, Country Profile: Bolivia (2006): https://tile.loc.gov/storage-services/master/frd/copr/Bolivia.pdf
+B5 Congressional Research Service, Bolivia: An Overview (24 November 2020): https://www.everycrsreport.com/files/2020-11-24_IF11325_e23223850057b65f6d3e04b163a37c184a7117c8.pdf
+B6 United Nations, Bolivia core human-rights document: https://digitallibrary.un.org/record/544846/files/HRI_CORE_1_Add.54_Rev.2-EN.pdf
+
+Source excerpts reviewed for the principal historical anchors; direct treaty and constitutional review and contemporary historical coverage remain pending. Seven original events are creator-approved on 28 November 2026. Dates are compatible with SA-F02 and the previously drafted Peru, Ecuador and Paraguay histories. No fictional named settlement, coordinate, criminal territory or administrative boundary is assigned. Title screening, site-level verification when locations are established, and broader corpus audit remain open. No mechanics changed.
+
+
+---
+
+Source: [History/Core/Regional/G03-BR-PUBLIC-HISTORY.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/main/History/Core/Regional/G03-BR-PUBLIC-HISTORY.md) · blob `4a0380b9c6e35b1f402f5b71abf7f4691420cb30`.
+
+# G03-BR — Brazil: The Price of Independence
+**HW-08 initial national dossier | Public | 1 January 2026 | Moderate Divergence**
+
+Brazil's continental scale makes its national history inseparable from the different experiences of its regions. Portuguese is the principal national language, but Indigenous languages and distinct cultural traditions remain important. São Paulo's industrial economy, Brasília's public institutions, coastal cities, agricultural districts and Amazonian communities offer different opportunities and pressures. None is representative of the whole country.
+
+## Historical foundations
+
+**BR-R01 | 1822–1889 | Independence, abolition and republic (REAL).** Brazil declared independence on 7 September 1822. Slavery was legally abolished on 13 May 1888, and the republic was proclaimed on 15 November 1889. The consequences of slavery, unequal land ownership and political exclusion did not disappear with these legal changes.
+
+**BR-R02 | 1964–1988 | Military rule and constitutional transition (REAL).** Military government followed the 1964 coup. Civilian government returned on 15 March 1985 and a new constitution was promulgated on 5 October 1988. The period and its human consequences remain factual, not fictional covert operations.
+
+**BR-R03 | 1991–1994 | Regional integration and monetary reform (REAL).** Brazil signed the founding Treaty of Asunción on 26 March 1991. The Real Plan introduced the real on 1 July 1994 as part of the effort to stabilize prices. Neither development is attributed to Blackbox.
+
+## An increasingly independent technical economy
+
+**BR-F01 | 1998–2005 | The Interior Engineering Cooperative (CREATOR-APPROVED FICTION).** In fictional industrial municipalities of southeastern Brazil, workshops and technical schools formed a cooperative to repair specialized imported machinery locally. An early disagreement over proprietary training materials nearly dissolved the undertaking. Smaller firms eventually negotiated access to shared instruction while retaining separate commercial ownership. By 2005 the cooperative had become a source of skilled maintenance personnel rather than a dominant manufacturer. Its members maintain professional exchanges with the Southern Basin Service Exchange (SA-F01), but neither organization controls the other. A 2026 investigation might concern disputed certification, a defective replacement component or the ownership of a retired engineer's records.
+
+**BR-R04 | 2004 | Amazon deforestation action plan (REAL).** Brazil launched the Action Plan for the Prevention and Control of Deforestation in the Legal Amazon (PPCDAm). Its actual policy history remains distinct from the invented events below.
+
+**BR-F02 | 2006–2013 | The Survey Archive Cases (CREATOR-APPROVED FICTION).** A group of independent Brazilian survey contractors disputed the ownership of records collected for privately financed environmental and infrastructure assessments. In several invented localities, community representatives objected both to the withholding of findings relevant to their land and to the unauthorized publication of sensitive local knowledge. Researchers and lawyers pursued separate settlements; some records became available for legitimate public review, while others remained protected by negotiated restrictions. The outcome strengthened a small market for independent archival verification. The cases began before and overlapped with the Andean Field Records Dispute (SA-F02), providing a possible professional connection, not a common conspiracy. No actual Indigenous organization, research institution or public official is implicated.
+
+## Public trust and commercial pressure
+
+**BR-R05 | 2014–2016 | International sporting events (REAL).** Brazil hosted the 2014 FIFA World Cup and Rio de Janeiro hosted the 2016 Olympic and Paralympic Games. Actual events and their documented controversies remain intact.
+
+**BR-F03 | 2015–2019 | The Coastal Indemnity Hearings (CREATOR-APPROVED FICTION).** Following unrelated commercial failures among fictional coastal freight and equipment-service companies, disputed insurance claims left several small employers unable to pay staff. An independent inquiry found inconsistent maintenance documentation and conflicting interpretations of contract obligations. Some claims were settled and businesses recovered; other firms ceased trading. Public debate concerned the practical ability of workers and small suppliers to challenge large commercial counterparties. In 2026 surviving documentation offers material for investigative journalism, civil litigation and professional fraud inquiries. No real port or corporation is accused of wrongdoing.
+
+**BR-F04 | 2018–2024 | The River Clinics Exchange (CREATOR-APPROVED FICTION).** Independent clinicians, educators and transport cooperatives in fictional northern communities developed a voluntary arrangement to share equipment maintenance, professional training and medical supply coordination. The COVID-19 pandemic placed additional pressure on the arrangement; shortages and geographic isolation did not disappear, but several participating clinics retained useful services and technical expertise. By 2024 the exchange had developed relationships with civilian maintenance specialists associated with the Atlantic Skills and Supply Network (SA-F03). Its local members retain decision-making authority. No universal medical coverage or foreign command is implied.
+
+**BR-R06 | 2020–January 2026 | COVID-19 pandemic and continuing effects (REAL).** Brazil confirmed its first case on 26 February 2020. The actual pandemic and its human consequences remain historical fact. The fictional River Clinics Exchange is a separate local response, not a replacement account of national policy.
+
+## Brazil in January 2026
+
+Brazil remains a functioning federal republic. São Paulo offers industrial, commercial and investigative opportunities; Brasília provides administrative and diplomatic settings; Rio de Janeiro and coastal cities offer cultural, maritime and commercial settings. Northern river communities offer research, healthcare, transport and conservation campaigns that must respect local autonomy and geography. The alternate setting contains both successful independent institutions and localized disputes over commercial influence. No national Blackbox allegiance, contractor monopoly, border change or predetermined collapse is established.
+
+## Source and editorial notes
+
+Historical date verification, 28 November 2026 (source excerpts reviewed):
+- BR-R01–02: Congressional Research Service, 5 August 2025, https://www.everycrsreport.com/files/2025-08-05_R46236_42b0252a7b481181077e313085c1ebd931e54742.html
+- BR-R03: Mercosur, https://www.mercosur.int/en/documents/founding-texts ; Banco Central do Brasil, https://www.bcb.gov.br/en/banknotesandcoins
+- BR-R04: Brazilian environment ministry, https://www.gov.br/mma/pt-br/assuntos/controle-ao-desmatamento-queimadas-e-ordenamento-ambiental-territorial/controle-do-desmatamento-1/planos-estaduais/planos-estaduais
+- BR-R05: FIFA, https://inside.fifa.com/en/tournaments/mens/worldcup/2014brazil/news/germans-reign-as-brazil-thrills-the-world-2404806 ; IOC, https://www.olympics.com/ioc/2016-host-city-election ; IPC, https://www.paralympic.org/rio-2016/results
+- BR-R06: PAHO, https://www.paho.org/en/news/26-2-2020-paho-director-calls-countries-americas-intensify-covid-19-preparedness-and-response-activities
+- Geography: IBGE, https://educa.ibge.gov.br/jovens/conheca-o-brasil/territorio/19637-divisao-territorial.html
+
+The provisional Aruana title was removed because Aruanã is an actual municipality in Goiás (https://www.ibge.gov.br/cidades-e-estados/go/aruana.html). BR-F02 retains its ID and narrative; no real locality is implicated. The factual dates in the six entries have been checked against source excerpts; full historical context, local-language research, named actors, geographic placement, full canon/name audit and classified participation remain outstanding. BR-F01–04 are creator-approved fiction as of 28 November 2026. No mechanics changed.
+
+## Comprehensive audit — Block 2, Brazil (28 November 2026)
+
+All six existing historical anchors corroborated at the claim/date level against authoritative source excerpts. Precise dates added to BR-R01–03; BR-R04–06 retained. No fictional narrative or event ID changed.
+
+- BR-R01: National Museum/UFRJ chronology (https://obrasraras.museunacional.ufrj.br/o/Rev_Nac_Edu_15/16-Notas%20e%20informa%C3%A7%C3%B5es.pdf); original abolition law (https://www.planalto.gov.br/ccivil_03/leis/lim/lim3353.htm); National Archives imperial chronology (https://mapa.an.gov.br/index.php/assuntos/79-producao/80-cronologia/509-periodo-imperial-1822-a-1889).
+- BR-R02: Federal Senate transition history (https://www12.senado.leg.br/noticias/infomaterias/2025/03/a-redemocratizacao-em-dez-atos) and constitutional records (https://www25.senado.leg.br/web/atividade/anais/anais-das-constituintes).
+- BR-R03: Mercosur founding texts (https://www.mercosur.int/pt-br/documentos/textos-fundacionais); central bank Real Plan history (https://www.bcb.gov.br/controleinflacao/planoreal).
+- BR-R04: Environment ministry monitoring system (https://sisppcdam.mma.gov.br/) and 2023 ICMBio account (https://www.gov.br/icmbio/pt-br/assuntos/noticias/ultimas-noticias/novo-ppcdam-esta-aberto-para-consulta-publica).
+- BR-R05: FIFA tournament account (https://inside.fifa.com/en/tournaments/mens/worldcup/2014brazil/news/germans-reign-as-brazil-thrills-the-world-2404806); IPC Rio 2016 overview confirms both Olympic and Paralympic hosting (https://www.paralympic.org/rio-2016). Direct IOC access blocked; IPC provides corroboration.
+- BR-R06: PAHO contemporaneous confirmation (https://www.paho.org/pt/node/69303) and continuing disease context (https://www.paho.org/en/news/23-2-2024-qa-sars-cov-2-latin-america-and-caribbean-4-years-later).
+
+Scope: existing anchor verification, not exhaustive historiography or publication clearance. Later thematic research, names, exact locations and broader corpus audit remain open. Brazil portion of Block 2 complete.
+
+
+---
+
+Source: [History/Core/Regional/G03-CL-PUBLIC-HISTORY.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/main/History/Core/Regional/G03-CL-PUBLIC-HISTORY.md) · blob `142fc0192b3eacfd89a1f012f8410e93856ff31e`.
+
+# G03-CL — Chile: Between the Mountains and the Sea
+**HW-08 initial national dossier | Public | 1 January 2026 | Moderate Divergence**
+
+Chile's long Pacific coastline and Andean geography create distinct regional concerns. Northern mining and astronomy, central urban economies, southern forestry and agriculture, and the maritime communities of Patagonia offer different livelihoods. Rapa Nui has its own Polynesian history and cultural identity; mainland institutions cannot be assumed to represent its residents' interests. Mapuche and other Indigenous peoples retain distinct identities and political concerns.
+
+## Historical foundations
+
+**CL-R01 | 1810–1826 | Independence (REAL).** The independence process began in 1810, with independence proclaimed in 1818 and remaining Spanish rule in Chiloé ending in 1826. Chile's national development retains its documented historical foundations. [C1]
+
+**CL-R02 | 1973–1990 | Dictatorship and democratic restoration (REAL).** The September 1973 coup overthrew Salvador Allende's government. Military dictatorship followed, with systematic human-rights abuses. The 1988 plebiscite and 1989 elections preceded civilian government in 1990. Actual responsibility and human consequences remain unchanged. [C2]
+
+## Independent developments
+
+**CL-F01 | 1999–2007 | The Southern Passage Rescue Service (CREATOR-APPROVED FICTION).** Fishing associations and independent passenger operators in fictional southern coastal settlements pooled funds for civilian search-and-rescue training and emergency communications. Larger operators initially resisted contributing to services used by their competitors. A revised agreement separated voluntary membership from emergency assistance, while preserving the authority of public maritime agencies. By 2026 the service supports local employment, maritime safety and occasional disputes over responsibility for missing vessels. It is not a private navy.
+
+**CL-F02 | 2008–2015 | The Desert Water Accord (CREATOR-APPROVED FICTION).** In a fictional northern mining district, a dispute over competing water needs delayed an industrial expansion. Local residents, agricultural producers and mine employees disagreed over acceptable costs and employment risks. Negotiated restrictions and independent monitoring allowed a smaller project to proceed, but some households remained dissatisfied with its effects. The accord is a local contractual settlement, not a national law. Its unresolved questions provide work for hydrologists, investigators and community advocates.
+
+**CL-R03 | 2013 | ALMA inauguration (REAL).** The international Atacama Large Millimeter/submillimeter Array was formally inaugurated on 13 March 2013. Its scientific purpose and international partnership are preserved; no fictional intelligence role is assigned. [C3]
+
+**CL-F03 | 2014–2020 | The Night Sky Access Dispute (CREATOR-APPROVED FICTION).** Independent observatories and fictional tourism businesses contested a commercial development that threatened the quality of astronomical observations. Residents sought employment and access to public education rather than a blanket prohibition on development. A negotiated relocation of some proposed facilities and a community astronomy program provided a partial resolution. Neither ALMA nor any actual institution is implicated. The resulting independent educational network offers civilian research and exploration opportunities in Core.
+
+**CL-F04 | 2021–2025 | The Pacific Cable Compensation Cases (CREATOR-APPROVED FICTION).** A series of fictional commercial communications outages affected small coastal businesses and remote education providers. Disagreement over contractual responsibility led to arbitration, independent technical assessments and compensation for some customers. Several providers introduced alternative service arrangements, while others remained dependent on existing infrastructure. In January 2026, unresolved claims offer investigative and technical campaign opportunities. No actual cable route, provider, sabotage method or foreign sponsor is established.
+
+## Chile in January 2026
+
+Chile remains a functioning republic. Santiago offers government, finance and media campaigns; the northern regions provide industrial and scientific settings; Valparaíso and other coastal communities support maritime commerce; southern communities offer fieldwork and rescue scenarios. The four fictional events have distinct local causes and do not establish affiliation with Blackbox or Northreach. No changed national borders or later-era outcomes.
+
+## Sources and editorial status
+
+C1 Biblioteca Nacional de Chile, Memoria Chilena, *Revolución y Guerra de Independencia en Chile (1808–1826)*: https://www.memoriachilena.gob.cl/602/w3-article-692.html
+
+C2 Biblioteca del Congreso Nacional de Chile, *Historia Política, Periodo 1973–1990*: https://www.bcn.cl/historiapolitica/hitos_periodo/detalle_periodo.html?per=1973-1990 ; Memoria Chilena, *Sistema político*: https://www.memoriachilena.gob.cl/602/w3-article-96993.html
+
+C3 European Southern Observatory, ALMA inauguration announcement: https://www.eso.org/public/announcements/ann13027/
+
+Initial source excerpts reviewed for the three historical anchors. Four original events were creator-approved on 28 November 2026. Exact fictional locations, participants, broader name clearance, fuller historical coverage and national participation in competing programs remain open. No mechanics changed.
+
+
+---
+
+Source: [History/Core/Regional/G03-CO-PUBLIC-HISTORY.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/main/History/Core/Regional/G03-CO-PUBLIC-HISTORY.md) · blob `12225570be78998fd30ef8666668b1f3dc27dfbb`.
+
+# G03-CO — Colombia: Beyond the Cartel Era
+**HW-08 initial national dossier | Public | 1 January 2026 | Moderate Divergence**
+
+Colombia's Caribbean and Pacific coasts, Andean cities, coffee-growing districts, eastern plains and Amazonian communities support different forms of commerce, culture and political life. Organized crime is a major historical and campaign subject, not a universal explanation for Colombian society.
+
+## Historical foundations
+
+**CO-R01 | 1810–1903 | Independence and republican development (REAL).** The independence movement began in 1810; the Republic of Colombia commonly called Gran Colombia was founded in 1819. Its dissolution around 1830 and subsequent constitutional development culminated in the 1886 constitution. Panama's later separation in 1903 remains historical fact. [C1, C2]
+
+**CO-R02 | 1940s–1970s | La Violencia and political transition (REAL).** Partisan violence devastated communities in the late 1940s and 1950s. The National Front power-sharing arrangement operated from 1958 to 1974. The emergence of guerrilla organizations and the ensuing armed conflict retain their documented historical context. [C1]
+
+**CO-R03 | 1970s–1990s | Cartel ascendancy and fragmentation (REAL).** The international narcotics trade expanded, with the Medellín cartel prominent in the 1980s and the Cali cartel in the early 1990s. Their competition, corruption, violence against civilians and institutions, and eventual dismantling remain factual. Smaller criminal organizations subsequently competed for influence; neither cartel is assigned a fictional Blackbox origin or survival. [C3, C4]
+
+**CO-R04 | 1991 | Constitutional reform (REAL).** The new constitution restructured political and legal institutions. The actual constitutional process and its relationship with contemporary political violence remain intact. [C4]
+
+**CO-R05 | 2011 | Coffee Cultural Landscape (REAL).** UNESCO inscribed the Coffee Cultural Landscape of Colombia as a World Heritage property, recognizing the country's longstanding agricultural traditions and distinctive cultural landscape. [C5]
+
+**CO-R06 | 2016 | Peace agreement (REAL).** The government and FARC-EP signed a revised final peace agreement on 24 November 2016; it entered into force on 1 December following congressional ratification. Implementation, transitional justice, the experiences of victims and continuing insecurity remain distinct from fictional developments. The agreement did not end every form of armed violence. [C6]
+
+**CO-R07 | 2016–2018 | Colombia BIO expeditions (REAL).** Colombian scientific institutions and universities undertook biodiversity exploration through the Colombia BIO initiative. The program remains a real scientific achievement independent of fictional anomaly research. [C7]
+
+## Original developments
+
+**CO-F01 | 1997–2006 | Cártel de los Barragán (CREATOR-APPROVED FICTION).** Following the fragmentation of the large historical cartels, a fictional narcotics organization arose in invented inland districts. Its leadership pursued influence through intimidation and corruption, drawing opposition from local prosecutors, civic groups and rival criminals. A series of convictions weakened its central leadership by 2006; survivors and victims retain different accounts of the period. The name derives from the fictional founding Barragán family. No actual cartel is depicted as its parent organization. Its legacy supports cold-case investigations, victim advocacy and historical campaigns.
+
+**CO-F02 | 2001–2010 | Salcedo (CREATOR-APPROVED FICTION).** Named for its fictional founder's surname, a separate fictional criminal organization acquired influence over businesses in invented coastal communities through extortion and illicit commerce. Competition with Cártel de los Barragán produced a period of insecurity and displacement. Investigations and internal fragmentation diminished its influence by 2010, although some former associates remained active independently. The two organizations are not national powers; no actual ports, routes or businesses are implicated.
+
+**CO-F03 | 2007–2012 | The Lantern Docket Inquiry (CREATOR-APPROVED FICTION).** Investigators and independent reporters exposed apparent links between fictional municipal officeholders, commercial contractors and organized crime. Court proceedings established some allegations while rejecting others. The cases prompted local civic reform and generated a surviving record useful to legal, journalistic and forensic campaigns. No actual politician or official is accused.
+
+**CO-F04 | 2009–2016 | The Mountain Cup Renaissance (CREATOR-APPROVED FICTION).** Independent growers, roasters and culinary educators in invented coffee districts developed a regional competition and apprenticeship circuit emphasizing distinctive local products. Successful participants established small businesses and professional exchanges. Players may compete, establish businesses or develop contacts through agricultural and culinary campaigns. Actual coffee institutions and UNESCO status remain intact.
+
+**CO-F05 | 2012–2019 | The Highland Rehabilitation Workshop (CREATOR-APPROVED FICTION).** Colombian clinicians, engineers and patient advocates established an independent project developing affordable, maintainable rehabilitation equipment. Successful clinical evaluation enabled modest expansion and technical training. The project supports medical, engineering and community campaigns and makes no claim of extraordinary technology.
+
+**CO-F06 | 2017–2021 | The Return Road Initiative (CREATOR-APPROVED FICTION).** Displaced families in invented districts organized local reconstruction, schooling and livelihood projects with lawful assistance. Outcomes varied according to local conditions; some families returned, others chose permanent relocation. The initiative is distinct from official peace-agreement programs and supports humanitarian, legal and community-centered campaigns.
+
+**CO-F07 | 2019–2025 | The Glass Ledger Prosecutions (CREATOR-APPROVED FICTION).** A series of fictional financial investigations examined suspected laundering of narcotics proceeds and public-contract corruption involving unrelated private enterprises. Convictions in some cases and unresolved allegations in others produced lasting political debate. The investigations provide campaign opportunities in forensic accounting, witness support and public-interest journalism without detailing criminal methods or implicating actual firms.
+
+**CO-F08 | 2022–2025 | Extortion and Narcotics Investigations (CREATOR-APPROVED FICTION).** Several independent investigations examined fictional extortion and narcotics offenses. The extent of coordination among suspects remains disputed in the public record. Cases remain unresolved at the January 2026 Core opening, without an established named faction, predetermined outcome or nationwide control. No actual criminal organization or Blackbox affiliation is established.
+
+## Colombia in January 2026
+
+Colombia remains a functioning constitutional republic with diverse regions, major urban economies, cultural industries, scientific institutions and unresolved security and social challenges. Campaigns can address organized crime, financial investigations, public corruption, journalism, humanitarian recovery, medicine, agricultural enterprise and technical innovation. Cartel histories are presented through their effects on communities and institutions rather than as a model for criminal operations.
+
+## Sources and editorial status
+
+C1 US Department of State, historical background: https://2009-2017.state.gov/outofdate/bgn/colombia/168550.htm
+C2 Norwegian Agency for Development Cooperation, country evaluation brief: https://www.norad.no/contentassets/2e78cd85c6554abfab36f7194f612367/8.20-country-evaluation-brief---colombia
+C3 Congressional Research Service, Colombia: The Problem of Illegal Narcotics and U.S.-Colombian Relations: https://www.everycrsreport.com/reports/98-152F.html
+C4 Inter-American Development Bank, effects of the 1991 constitution: https://publications.iadb.org/publications/english/document/Political-Institutions-and-Policy-Outcomes-in-Colombia-The-Effects-of-the-1991-Constitution.pdf
+C5 UNESCO: https://whc.unesco.org/en/list/1121/
+C6 UN Peacemaker, agreement database: https://peacemaker.un.org/en/areas-of-work/peace-agreements-database-and-language-of-peace-tool/peace-agreements-search?field_country_entity_target_id=Colombia
+C7 Colombian Ministry of Science: https://minciencias.gov.co/portafolio/colombia-bio/expedicion-bio
+
+## Geographic clearance — 28 November 2026
+
+Scope: all eight fictional developments reviewed for named settlements, administrative units, coordinates, borders and attribution to real localities. No fictional settlement names, coordinates, or mapped boundaries have been assigned. Broad geographic descriptions are setting guidance, not map pins.
+
+- CO-F01: unnamed inland districts; no real municipality assigned.
+- CO-F02: unnamed coastal communities; no real port assigned.
+- CO-F03: unspecified fictional municipal jurisdiction; no actual office or jurisdiction assigned.
+- CO-F04: unnamed coffee districts; no actual farm or UNESCO property assigned.
+- CO-F05: unspecified workshop location; no actual clinic or campus assigned.
+- CO-F06: unnamed reconstruction districts; no actual displaced community assigned.
+- CO-F07: unspecified jurisdictions and enterprises; no actual address assigned.
+- CO-F08: no headquarters, territory or mapped locality assigned.
+
+Result: passes the initial geographic attribution and map-readiness review for an unlocated public-history dossier; there are no invented toponyms or coordinates to clear against gazetteers. This is not final site-level clearance. Retain the existing real geography and administrative boundaries. Do not plot fictional sites on a real map until their names and proposed locations are independently checked against official geographic records, existing setting maps and local land use. No new locations are created by this audit.
+
+## Verification record — 28 November 2026
+
+Historical anchors CO-R01–07 corroborated against source excerpts, including the following additional references:
+
+- National Front and cartel chronology: https://www.everycrsreport.com/reports/RL30330.html and https://nsarchive.gwu.edu/briefing-book/colombia/2022-08-24/bloody-expensive-and-prolonged-coercive-effort
+- Peace agreement: https://peacemaker.un.org/en/node/9804 and https://dppa.un.org/en/news/eight-years-of-building-peace-in-colombia
+- Colombia BIO: https://minciencias.gov.co/sala_prensa/arranco-la-expedicion-bio and https://www.minambiente.gov.co/colombia-bio-inicia-sus-expediciones-2018-en-el-rio-apaporis/
+- Coffee heritage: UNESCO C5.
+
+Continuity: all eight fictional developments conclude by December 2025; Cártel de los Barragán and Salcedo overlap during 2001–2006, and the later investigations do not require either to survive as a unified cartel. The CO-F08 investigations remain unresolved at the Core opening. Exact English event titles do not duplicate titles or text in the five previously completed national dossiers (BR, AR, CL, PY, UY). No direct cross-border dependencies are established.
+
+Preliminary public-web screening: eight English titles and provisional Spanish search equivalents were queried. No exact conflicting titles were identified in returned excerpts; a partial match for Cártel de los Barragán appeared in a generic fiction-name generator. Spanish queries returned weak or unrelated results, so local-language clearance remains inconclusive. These are not legal trademark checks, authoritative criminal-group alias checks or exhaustive repository-wide clearance. Exact locations and full corpus reconciliation remain open. All eight fictional developments were approved by the creator on 28 November 2026. Outstanding clearance limitations remain recorded. No national borders, real institutional histories, later-era outcomes or game mechanics changed.
+
+
+**OF02 naming reconciliation (2026-12-05):** Creator-approved regional names supersede earlier English working names; event IDs, documented activity periods and independence remain unchanged. Earlier screening notes relate to superseded names; new-name external collision clearance remains outstanding.
+
+**OF02 roster reduction (2026-12-05):** Creator-directed removal of the named faction associated with CO-F08. Retain the underlying investigations and dates; do not treat the removed identities as active or historical canonical organizations.
