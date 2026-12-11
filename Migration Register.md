@@ -368,3 +368,8 @@ Re-screened original branch positions 31–60 against pinned original main using
 ## Historical deduplication — block 8C
 
 Re-screened original branch positions 61–90 against pinned original main using block 8A filter and exact blob identity within each six-branch batch. Positions 61–66: 207 occurrences, 136 distinct, 71 repeated; 67–72: 420/102/318; 73–78: 384/103/281; 79–84: 390/93/297; 85–90: 310/146/164. Block total 1711 occurrences, at most 580 distinct, at least 1131 repeated. Cumulative positions 1–90: 6266 occurrences, at most 2352 distinct, at least 3914 repeated (62.5%). Cross-batch union not computed; no global unique count claimed. All trees complete. No source deletion, gameplay changes, software migration, or semantic disposition. Next positions 91–120.
+
+
+## Phase 7.1A — foundational reconciliation (2026-12-10)
+
+Owner reconfirmed seven attributes. F07.2 four lines absent in Character Creation are preserved in Attributes, with controlling cross-reference; no restoration required. F07A age-trade status and printed-sheet recording requirement survive the paper-focused rewrite; sheet correction deferred. R01–R06: 42/42 nonblank source lines present; precedence review remains open. F09 approved supporting-prerequisite equivalency and CDR revision restored verbatim from pinned source in Skills.md, commit 016c6bcb52f55aeca5942f85a01e83dd2f097c50, exact readback verified. Historical audit prose not promoted to rules. Remaining: foundation mixed passages, F09B examples, competency-level and occupation-field parity, other subject reconciliation. No new mechanics, software or authority transfer.
