@@ -2220,3 +2220,7 @@ After 2d590f1. F22D §7a implements owner R-03.1/2/5/6. PP-015 resolved. Losing 
 §7b is provisional. Checked all 14 facility mappings and two generic cases. Seven shares sum to each base total across four profiles. The same 128-unit house survives labor changes across eras. Bulk lots remain proposed. Pinned afcd9d7 displayed lines sum to 3,051 vs reported 3,050. No universal calibration follows. Missing physical lists, infrastructure quantities and unsupported assemblies remain open.
 
 F22A/C/F/G review clarifies PP-018/019/020 and PA-09. Tested 99/100/200 and backlog against R 200, staffing bottleneck and service outage. RF-58 settled, RF-59/60 closed by scope. Preserve RF-29/32/51/52/55/56/61/63/65–68 review. RF-57 floor procedure applies. No activation of hypothetical rents, proposals or transfer of authority.
+
+### R-04 — Connect seasonal deadlines to household production — 2026-12-12
+
+After 8ca684d. F20A Agriculture §§1–4, F20D §§13/15/16 and D-94A now govern step 4 explicitly. PA-06/PP-022 partial. Verified four × 39.78 plus 0.48 = 159.6, household 106.4 gives 266. Checked 35 + 2 + 2.78 against quarter capacity. Half spring planting remains half after late labor. Missing planting gives no support despite annual hours. No new allocation rule. Existing quarter windows are executable with documented requirements. Missing crop/activity splits for arbitrary plots, unresolved peak timing, intra-quarter deadlines and extra penalties remain RF-94 issues. No implied approval of D-94B/C.

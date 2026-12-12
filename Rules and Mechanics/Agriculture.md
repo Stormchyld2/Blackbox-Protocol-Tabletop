@@ -224,7 +224,7 @@ The cycle is **one year** (365 eating days; F20A's 266 usable days a working mem
 1. **Members and needs.** need = sum of members' ration requirements for the year (a household of four needs 1,460).
 2. **Land, stocks and employment.** Land: owned acres plus tenant acres allocated in the plot record. Stocks: the opening store. Employment: positions recorded and open. Anything not recorded is zero.
 3. **Assign non-overlapping labor.** Per working member: household tasks, maintenance, field days and paid days within the budget. An assignment that exceeds the budget is rejected for that member.
-4. **Production from completed work.** The cultivated area is split by the F20A diet shares; required field-days by quarter are the F20A figures; production is the net yield of the area the completed work supports: the fraction min(completed field-days / required, one worker-quarter capacity of 39.8 days a field worker / peak quarter requirement). Inadequate labor therefore reduces the worked area; it never yields unlimited production (the labor-supported-area rule, approved 2026-12-09, section 13).
+4. **Production from completed work.** Use §§15–16 and the window worksheet below for timed play. The §13 annual fraction alone is an earlier approximation. Apply the RF-87 peak limit once, then use unchanged F20A yields on supported area only.
 5. **Tenant obligations.** Step 1 of section 3 on the tenant acres' harvest only.
 6. **Wages and other confirmed resources.** Days worked in a recorded position, inside its days and expiry, at its recorded wage. Days outside earn nothing.
 7. **Purchases.** Money (opening money plus wages) buys rations at the applicable price, no more than the seller has.
@@ -318,7 +318,7 @@ No yield, field-day figure, wage, price or capacity value is altered.
 - **Worked example.** 2.59 acres need 29.3 field-days. With half completed (14.7 days) the supported fraction is 0.500, supported area 1.30 acres, production 730 rations against 1,460; a quarter of the labor supports 0.65 acres (365); no labor, no production. Ten acres, one farmer: 113.0 days required, but the peak-quarter capacity supports only 0.817 (8.17 acres, 4,598 rations); with two farmers all 10 acres are supported (5,629).
 - **Rounding.** Supported acres are shown to 0.01 acre and production to 0.1 ration. Nothing is rounded inside the calculation; the cycle's existing rounding-down of food quantities is unchanged.
 - **One day, one use.** A day assigned to one plot is not available to another plot, and a day assigned to a paid position is not a field day; a member whose assignments plus household work exceed 266 days is rejected for that member (a member assigned 150 field and 100 paid days is rejected and none of those days counts).
-- **Not defined (RF-94).** The rule uses the annual total with the peak-quarter capacity limit; it does not track which quarter the completed days were worked in.
+- **Seasonal precedence.** The annual example above cannot establish timely work. Apply D-94A in §16. Its examples take precedence when the same total days fall in different quarters.
 
 **Competencies (RF-90).** Competencies G-011 to G-018, DZ-G-011 to DZ-G-014 and G-199 apply to GM-adjudicated agricultural tasks only (a specific difficult task, such as treating a blight or diagnosing soil), resolved with the existing competency mechanics and common I to V rubric. They give no automatic yield bonus, labor-speed multiplier, acreage increase or penalty, and the F20A reference production, field-day figures and this procedure stay competency-neutral.
 
@@ -349,7 +349,7 @@ Reading the rows: 1 and 2 are paid-only (maintenance comes out of the same 159.6
 **RF-70 effect (accepted 2026-12-09 as a design decision).** Equal-day ratios stay 24.9 times (owner) and 18.7 times (tenant); the correction removes the period mismatch that produced the earlier 14.5 and 10.9 times (159.6 field-days against 266 paid days) but does not remove the disparity, which is accepted as consistent with the subsistence economy; the ratios are a production comparison, not income (F20A 9a).
 
 ## 15. Quarterly labor ledger (RF-94, 2026-12-09)
-**Ledger.** One row per worker and quarter: the quarter ceiling (39.78, F20A's about 40 field-days; there is no 39.9 convention), paid days, field days, other productive days, the plot the field days serve, field work completed and field work remaining for that quarter. Rules checked by the tool: no quarter exceeds 39.78 days; field days are zero in winter and at most 39.8 in a growing quarter; a worker's annual total is the sum of the quarters plus the residual line and at most 159.6; the **residual line** displays the 0.48 day (159.6 less four quarters of 39.78) that the quarter figure does not reach; it can hold paid or other productive days but no field days, is neither discarded nor added to capacity, and no rounding convention is created; household work is charged once (106.4); a declared annual total must equal the quarter sum; days cannot be assigned to two activities (the sum is the test); unused days do not carry between quarters; production above what the completed labor supports is refused.
+**Ledger.** One row per worker and quarter: the quarter ceiling (39.78, F20A's about 40 field-days; there is no 39.9 convention), paid days, field days, other productive days, the plot the field days serve, field work completed and field work remaining for that quarter. Check each line: no quarter exceeds 39.78 days; field days are zero in winter and at most 39.78 in a growing quarter (39.8 displayed); a worker's annual total is the sum of the quarters plus the residual line and at most 159.6; the **residual line** displays the 0.48 day (159.6 less four quarters of 39.78) that the quarter figure does not reach; it can hold paid or other productive days but no field days, is neither discarded nor added to capacity, and no rounding convention is created; household work is charged once (106.4); a declared annual total must equal the quarter sum plus the separate productive residual used; days cannot be assigned to two activities (the sum is the test); unused days do not carry between quarters; production above what the completed labor supports is refused.
 
 **Seasonal requirements established by F20A.** Winter has no field work; spring plants and tends, summer tends and harvests grain, autumn harvests potatoes and beans (F20A 1); about 40 (39.8) field-days a member in each growing quarter; field days by crop (F20A 2) and the plant, tend and harvest shares. These give four **requirement windows**: planting (second quarter), tending (second and third quarters together; F20A states no split between them), grain harvest (third quarter), potato and bean harvest (fourth quarter). For 2.59 acres they are 8.80, 7.67, 5.61 and 7.24 field-days (29.3 in all). Winter has no window.
 
@@ -368,8 +368,35 @@ Reading the rows: 1 and 2 are paid-only (maintenance comes out of the same 159.6
 
 The annual rule never gives less than the window rule. Where they differ, the difference is the late credit, which D-94A removes.
 
-**D-94B (not approved, 2026-12-09).** F20A does not establish an equal spring and summer split of tending, and none, 50/50 or any other percentage, is introduced. The missing seasonal allocation rule stays an unresolved RF-94 dependency (S7). D-94A does not depend on it, because tending is one two-quarter window. The ledger places tending only as far as the quarter ceiling allows (spring first, the rest in summer); that is arithmetic, not a rule. The peak-quarter capacity check (RF-87, `agri_model.labor_by_quarter`) still divides tending equally as an existing tool convention; it is not approved and is part of S7.
+**D-94B (not approved, 2026-12-09).** F20A does not establish an equal spring and summer split of tending, and none, 50/50 or any other percentage, is introduced. The missing seasonal allocation rule stays an unresolved RF-94 dependency (S7). D-94A does not depend on it, because tending is one two-quarter window. Report actual days in each quarter. A peak example based on an assumed equal split cannot settle a disputed peak requirement.
 
 **D-94C (not approved as a convention, 2026-12-09).** Kept as established: 159.6 annual productive days, about 40 (39.78, shown 39.8) field-days in a growing quarter, no carry of unused days. 39.9 days a quarter is not canonical and is removed; no rounding convention is created. A quarter holds at most 39.78 days, the 0.48 residual is displayed and reconciled as its own line, and quarterly allocations never exceed a worker's annual 159.6.
 
 **RF-94 stays open and nonblocking** until S1 to S7 are resolved.
+
+### 16a. Seasonal worksheet for the ten-step household cycle
+
+Use the F20A Agriculture calendar wherever the production procedure applies. The F20D household settlement below is for Dead Zone. A season closes when the campaign calendar exits that quarter. No additional date inside the quarter is imposed.
+
+**First, reserve time.** Use one row per worker per quarter, sharing the same dates with settlement projects and paid work. Start with 266 usable days less 106.4 household days per worker. Allocate the household's 60 maintenance days once across workers inside the remaining budget. Include qualifying home maintenance there. Do not charge it a second time. Record other settlement work, care, construction and wage commitments against the same available days. Reassign a conflict before crediting work. An absent worker or an unfilled position supplies no labor.
+
+| Worker / quarter | Maintenance | Paid | Other incl. settlement | Plot / activity | Field days | Total used / 39.78 | Free |
+|---|---:|---:|---:|---|---:|---:|---:|
+| ___ | ___ | ___ | ___ | ___ | ___ | ___ | ___ |
+
+Keep a separate annual line for up to 0.48 paid or other nonfield productive days. Four full rows plus that line give 159.6. There is no field carry. Workers may cover shortages from real uncommitted capacity in the correct window, subject to access and §13. Credit each person's time once.
+
+**Then, record each plot.** Name the crop, authorized area, method, tenant terms and required days. Use F20A §§2–4 for crop totals, method and regional conditions. Crop diet shares are ration shares. Use documented activity requirements. A crop's annual days alone cannot supply missing activity shares.
+
+| Activity | Creditable window | Close | Required | Timely completed | Short | Fraction |
+|---|---|---|---:|---:|---:|---:|
+| Plant | Q2 spring | end Q2 | ___ | ___ | ___ | ___ |
+| Tend | Q2 spring + Q3 summer combined | end Q3 | ___ | ___ + ___ | ___ | ___ |
+| Harvest grain | Q3 summer | end Q3 | ___ | ___ | ___ | ___ |
+| Harvest potatoes and beans | Q4 autumn | end Q4 | ___ | ___ | ___ | ___ |
+
+Q1 winter has zero field days. At each close sum only matching activity and plot entries in the stated window. Cap credit at the requirement. Time actually spent late still consumes labor but earns no retroactive credit. For each applicable positive requirement divide credited by required. Omit inapplicable windows. An unknown required value is not an inapplicable window. Take the smallest applicable fraction, capped at one and by the established RF-87 peak capacity fraction. If a missing requirement or peak assumption could change the result, leave that result pending. Do not use the annual average or an equal tending split to fill a gap.
+
+**Check by hand.** With the §15 example and sufficient peak capacity, spring planting of 4.40 against 8.80 and all other windows met supports half of the planned area. Another 4.40 of planting in summer changes nothing. A worker already committed to 35 paid days and 2 maintenance days in spring can supply only 2.78 more days that quarter. The other 1.62 of that 4.40 needs another eligible worker or a real reassignment before spring closes. The displayed window requirements total 29.32, shown as 29.3. Keep the original precision for settlement.
+
+**Close the ledger.** Record actual harvest against the plot. Apply supported area and the declared crop condition once. Ordinary seed and storage deductions are already in net yields. Record the tenant share on tenant harvest only, carrying indivisible fractions under RF-88. Count only delivered stock. Reconcile harvest entries against the annual total rather than adding production again. Post actual wages and supported purchases, allocate food and use F20 for unmet needs. Apply the 10% carry loss only to unallocated stores carried forward. Do not post forecast food, turn shortages into debt or count annual allocations again during daily play.
