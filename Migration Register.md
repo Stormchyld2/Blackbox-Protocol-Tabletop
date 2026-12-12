@@ -922,3 +922,12 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `Resources/GM-Support/GM-10-ECONOMY-SCARCITY-AND-MONTHLY-FINANCES.md` — `b34bd99537c31959881f383b97d086a604d9f9b0`
 
 Destination `Rules and Mechanics/Economics and Trade.md`, commit `37d6eb2e6bd5f972a6ecc444ab7e0d3e234d59de`. Complete file readback matched the submitted text at the commit and on main. F18 and §7.2. Omitted automatic account tracking. Preserved tabletop content and source status as a desk aid within the owning subject. Source paths kept in governance or replaced by subject references. No rule precedence or calibration conflicts resolved. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover GM-11 random tables reference — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `Resources/GM-Support/GM-11-RANDOM-TABLES-AND-GENERATORS.md` — `2060a1ca380b1b7db624b81f633c793ca9181dc7`
+
+Destination `Game Master/Game Master Rules.md`, commit `20639babdee20e68d573d9ce07ed9438bf17345c`. Complete file readback matched the submitted text at the commit and on main. Proposed RT-01 through RT-10 and generators. Excluded lookup software and test instructions. Preserved tabletop content and source status as a desk aid within the owning subject. Source paths kept in governance or replaced by subject references. No rule precedence or calibration conflicts resolved. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
