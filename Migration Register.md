@@ -723,3 +723,13 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `Resources/GM-Support/GM-17-OPTIONAL-CIRCUMSTANCES-AND-ACTIVITY-EXAMPLES.md` — `513b4144df033437b9ce67260a68e8ea68b98569`
 
 Destination `Game Master/Game Master Rules.md`, commit `42336f00c77d703e8dc7a9e5e155c7df09a28abc`. Complete file readback matched the submitted text at the commit and on main. Complete paper guidance, examples and status markers. Approved scope, proposed publication guidance. Retained the instruction to protect GM-only knowledge. No new mandatory rolls or defaults. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover five-page character sheet structure and tracker field references — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `Resources/Character-Sheets/FIVE-PAGE-SHEET-STRUCTURE.md` — `58a8d33061306284c41469b114b02fae8bd5a8d0`
+- `Resources/Character-Sheets/README.md` — `a296d041ea46185d9315291a7563c30791e15c19`
+
+Destination `Characters/Character Sheets.md`, commit `dccc900f3793c284b511ade9ab6440f54de2821e`. Complete file readback matched the submitted text at the commit and on main. Structure, approved placements, F17 tracking note, tracker categories and field references only. No generated sheets or build instructions copied. Original mockup missing. Historical page 1 list and conditional addition text conflict with N-011 retirement of Condition Rating. Preserved both, no new field. Older three-page and Quick Start printable assets and physical validation remain outstanding. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
