@@ -940,3 +940,12 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `Resources/GM-Support/GM-12-REWARDS-AND-TREASURE-GUIDANCE.md` — `d61d9203d8b5c16c4f70fcd25be73e01fb37e49f`
 
 Destination `Game Master/Campaign Management.md`, commit `769963bee1eaf35cdd4f90effd6d4392faa3dd0d`. Complete file readback matched the submitted text at the commit and on main. Proposed guidance, including the $520 calibration example. Excluded automated test instructions. Preserved tabletop content and source status as a desk aid within the owning subject. Source paths kept in governance or replaced by subject references. No rule precedence or calibration conflicts resolved. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover F17C local candidate assessments — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `World/Equipment-and-Commerce/DZ-LOCAL-CANDIDATE-ASSESSMENT.proposed.json` — `91f165a8c3f661a71c3e8e0b4c260f81b641a360`
+
+Destination `Rules and Mechanics/Inventory Rules.md`, commit `be2fea7a0ab25fdf0d3f233c95b9e05668722c12`. Complete file readback matched the submitted text at the commit and on main. All 173 unique items, activation factors and 2046 and 2051 state counts. Repair materials and wash basins lack a resource basis. All production start dates unresolved, all defaults unassessed. No stock implied or R11 defaults applied. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
