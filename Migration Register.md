@@ -1552,3 +1552,17 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `World/Equipment-and-Commerce/CORE-INVENTORY-CATALOGUE.json` — `63b82a3880bbf67edaf39915110e631823aff0d3`
 
 Destination `Inventory/Core Inventory.md`, commit `b5f135590507d8bcaea7da919c2e038ab0e469f5`. Complete file readback matched the submitted text at the commit and on main. 13 specialty tool records and three consolidation records. Kept distinct from the 16 proposed purchase references. No formal listing approval or stock inferred. F21 adequacy unchanged. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover the GM Handbook examples and associated scope briefs — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `Publications/GM-Handbook/GM-HANDBOOK.md` — `a4776debf0ce09c12bf849c4ef59f14fc5f5fae1`
+- `Publications/Dead-Zone/DEAD-ZONE.md` — `a4ebfbd10f288e3ee322ff80fcba1e702806b470`
+- `Publications/Signal-Lost/SIGNAL-LOST.md` — `ed5c881a71926d7189515eb7430e2c8a3f0dc740`
+- `Publications/Transition-Handbook/TRANSITION-HANDBOOK.md` — `e08404a3ca72c307a08a24d312239c41ca6ba9dc`
+- `Publications/Investigation-Handbook/INVESTIGATION-HANDBOOK.md` — `10d3017071a2311a097d9b998869f86533a1745a`
+- `Publications/Homebrew-Creators-Guide/HOMEBREW-CREATORS-GUIDE.md` — `acc852b7ef58c5b758ef7057b6446b05f7283545`
+
+Destination `Publications/Game Master Handbook.md`, commit `05fed4094ea377520a4f1a98f110175aae261afe`. Complete file readback matched the submitted text at the commit and on main. GM draft and proposed placement kept GM-only. Related design inputs cover era transitions, investigation and homebrew. No new mechanics, publication or license. Omitted digital options, cross-repository paths, test commands and repetitive production boilerplate. Historical twelve-title scope versus later additions remains open. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
