@@ -2,7 +2,33 @@
 
 **Sheet key for all three eras.** Copy permanent attribute scores into Base. Enter 0 for Modifier unless an authorized temporary effect applies. Calculate effective scores as Base + Modifier for direct checks and derived statistics. Skill bases use the permanent score. Keep situational penalties on the check.
 
-Status: **Re-checked against current canon on 2026-12-01 (seven attributes, current derived formulas, occupation profiles, baseline grants, kits and the CDR revision); no statistic changed, then on 2026-12-01 six pregens spent their remaining personal competency points so all ten are complete from the start. Approved by Jason 2026-12-01.** The 2026-11-25 validation text below remains as historical record. All ten use the Blackbox Protocol era creation procedure: attributes 350 (15–80), BP primary occupation 100 points (the profile's ordered +30/+25/+20/+15/+10), personal general 100 (max 20 each), underlying skill cap 85, base skill = half the governing attribute’s Base, occupational baseline grants as free competencies, personal competency budget 10 (cost = complexity × [M(L) − M(O)]), supporting prerequisites and assessment eligibility (revised CCDD-19; no global character-CDR gate). Names and short concepts are original and fictional; players can change names, pronouns and details. No party roles are implied. Numeric balance is provisional; **no human playtest has occurred**. Characters use the equipment kit for their occupation from STARTING-INVENTORIES.md (ordinary resource tier).
+## Native creation ledger for all 17 sheets
+
+Each printed Base score **already includes** the complete primary allocation. Read both columns in STR / CON / DEX / INT / PER / WIL / PRE order. The first column of scores uses 30 each plus 135 discretionary points with no reclamation. Add the [primary row](../Rules%20and%20Mechanics/Occupational%20Attribute%20Development.md) once to reproduce the printed 350. Secondary histories change no attribute. Complete their skills as instructed on B and C sheets.
+
+| Primary | Before award (345) | Permanent additions (5) |
+|---|---|---|
+| O-001 | 45 / 50 / 45 / 59 / 58 / 49 / 39 | 0 / 0 / 0 / 1 / 2 / 1 / 1 |
+| O-110 | 40 / 45 / 50 / 63 / 54 / 50 / 43 | 0 / 0 / 0 / 2 / 1 / 0 / 2 |
+| O-229 | 58 / 58 / 50 / 45 / 50 / 54 / 30 | 2 / 2 / 0 / 0 / 0 / 1 / 0 |
+| O-291 | 49 / 48 / 58 / 40 / 50 / 50 / 50 | 1 / 2 / 2 / 0 / 0 / 0 / 0 |
+| O-148 | 58 / 55 / 53 / 49 / 50 / 45 / 35 | 2 / 0 / 2 / 1 / 0 / 0 / 0 |
+| O-057 | 40 / 48 / 44 / 65 / 55 / 60 / 33 | 0 / 2 / 1 / 0 / 0 / 0 / 2 |
+| O-018 | 55 / 55 / 50 / 40 / 53 / 48 / 44 | 0 / 0 / 0 / 0 / 2 / 2 / 1 |
+| O-180 | 54 / 63 / 50 / 40 / 53 / 55 / 30 | 1 / 2 / 0 / 0 / 2 / 0 / 0 |
+| O-201 | 58 / 58 / 44 / 60 / 40 / 55 / 30 | 2 / 2 / 1 / 0 / 0 / 0 / 0 |
+| O-251 | 40 / 45 / 55 / 55 / 55 / 47 / 48 | 0 / 0 / 0 / 0 / 0 / 3 / 2 |
+| O-163 | 58 / 55 / 53 / 49 / 50 / 45 / 35 | 2 / 0 / 2 / 1 / 0 / 0 / 0 |
+| O-068 | 39 / 48 / 45 / 65 / 55 / 58 / 35 | 1 / 2 / 0 / 0 / 0 / 2 / 0 |
+| O-113 | 40 / 45 / 50 / 63 / 55 / 48 / 44 | 0 / 0 / 0 / 2 / 0 / 2 / 1 |
+| O-197 | 54 / 63 / 50 / 40 / 53 / 55 / 30 | 1 / 2 / 0 / 0 / 2 / 0 / 0 |
+| O-075 | 40 / 48 / 44 / 65 / 55 / 60 / 33 | 0 / 2 / 1 / 0 / 0 / 0 / 2 |
+| O-176 | 58 / 55 / 53 / 49 / 50 / 45 / 35 | 2 / 0 / 2 / 1 / 0 / 0 / 0 |
+| O-218 | 58 / 58 / 44 / 60 / 40 / 55 / 30 | 2 / 2 / 1 / 0 / 0 / 0 / 0 |
+
+Dana’s O-001 adds INT +1, PER +2, WIL +1 and PRE +1. Her printed INT 60 gives an underlying Computing base of 30. Do not enter these points as temporary Modifiers.
+
+Status: **Re-checked against current canon on 2026-12-01 (seven attributes, current derived formulas, occupation profiles, baseline grants, kits and the CDR revision); no statistic changed, then on 2026-12-01 six pregens spent their remaining personal competency points so all ten are complete from the start. Approved by Jason 2026-12-01.** The 2026-11-25 validation text below remains as historical record. All ten use the Blackbox Protocol era creation procedure: attributes 350 (minimum 15 plus primary award, maximum 80), BP primary occupation 100 points (the profile's ordered +30/+25/+20/+15/+10), personal general 100 (max 20 each), underlying skill cap 85, base skill = half the governing attribute’s Base, occupational baseline grants as free competencies, personal competency budget 10 (cost = complexity × [M(L) − M(O)]), supporting prerequisites and assessment eligibility (revised CCDD-19; no global character-CDR gate). Names and short concepts are original and fictional; players can change names, pronouns and details. No party roles are implied. Numeric balance is provisional; **no human playtest has occurred**. Characters use the equipment kit for their occupation from STARTING-INVENTORIES.md (ordinary resource tier).
 
 Not included: the GM-validated starting funds, contact name and access record (2.5 and 2.6 say these come from history and campaign approval); each sheet lists what the player and GM must fill in.
 
@@ -440,7 +466,7 @@ All six named presets exist. Standard/Advanced/Simulation illustrative rows addr
 
 **NONCANONICAL — PLAYTEST ONLY.** Complete the backgrounds and personal competency choices at the table before play. These are new characters in their starting era. An existing character changing eras receives no new creation points.
 
-**Finish each sheet (F07.2 and F08).** Record the character’s actual history for each secondary background below. Assign its +10, +5 and +5 to three distinct relevant skills. Secondary backgrounds grant skill points only. They add no credentials, contacts, advantages, kits or automatic competencies.
+**Finish each sheet (F07.2 and F08).** Record the character’s actual history for each secondary background below. Assign its +10, +5 and +5 to three distinct relevant skills. Secondary backgrounds here grant skill points only. Their attribute contribution is zero. They add no credentials, contacts, advantages, kits or automatic competencies.
 
 **Carry and kit mass.** The printed carry value is base capacity C. Kit examples use the heaviest model for each item. Count only the actual items carried. Standard counts items. For Advanced or Simulation, after allocating backgrounds, use the final underlying Athletics rating and F17A §4. Calculate C′ from STR × 1.10231 lb × (1 + Athletics bonus) and round down to ounces only at the end.
 

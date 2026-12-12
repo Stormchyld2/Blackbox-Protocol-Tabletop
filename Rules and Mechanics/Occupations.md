@@ -1,5 +1,9 @@
 # Occupations
 
+## Primary attribute allocation
+
+Each profile here includes the row with its O-ID in the [primary allocation chart](Occupational%20Attribute%20Development.md). Establish backgrounds first. At native creation apply all five Base points from the primary once inside 350. Secondary backgrounds add zero attribute points. Keep all independently approved background benefits. Skill choices and alternatives do not alter the row. For a custom primary record the GM’s closest documented reference O-ID for attributes alone. Leave unmatched cases pending approval. No later occupation, retraining or transition changes the award.
+
 Migration in progress. Proposed grants and career associations retain their existing status; structured occupation-index fields not duplicated in the Markdown packages still need comparison.
 
 Source: [Mechanics/Characters/F08-Occupational-Framework.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Mechanics/Characters/F08-Occupational-Framework.md) · blob `807037ce31959ee77e3e4ca3ac51ba42e0d2e5c7`.
@@ -46,7 +50,7 @@ Source: [Mechanics/Characters/OCCUPATION-PACKAGES.md](https://github.com/Stormch
 
 ## Occupational packages and career tracks — working data
 
-Delegated draft, not validated professional credentials. Source roster: DESIGN-NOTES Section 2.2. Each setting entry has a stable profile ID; same family/name shares track identity. Listed grants are proposed qualified baseline, not automatic authority. General foundations II, matched discipline III; restricted grants require documented authorized history and GM validation, otherwise omit. Trainee reduces baseline to I only where credible; experienced/specialist/supervisor tiers require individual documented upgrades, not blanket promotion. Prior careers merge max level. No grants for status-only backgrounds without documented history. Career targets are recommendations, not prerequisites. This generated mapping is a first pass requiring individual review; do not treat as final occupational data.
+Delegated draft, not validated professional credentials. Source roster: DESIGN-NOTES Section 2.2. Each setting entry has a stable profile ID; same family/name shares track identity. Listed grants are proposed qualified baseline, not automatic authority. General foundations II, matched discipline III; restricted grants require documented authorized history and GM validation, otherwise omit. Trainee reduces baseline to I only where credible; experienced/specialist/supervisor tiers require individual documented upgrades, not blanket promotion. Prior careers merge max level. No competency grants for status-only backgrounds without documented history. Their primary Base allocation still applies. Career targets are recommendations, not prerequisites. This generated mapping is a first pass requiring individual review; do not treat as final occupational data.
 
 ### O-001 — Private Investigator (Blackbox Protocol)
 Family: Investigator. Specializations: Missing persons, surveillance, background investigations.

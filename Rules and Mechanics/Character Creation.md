@@ -25,20 +25,20 @@ All character creation mechanics must conform to the established foundation rule
 |---|---|---|---|
 | 01 | 7.1.3 | Campaign configuration | Applicable campaign rules and restrictions |
 | 02 | 7.1.4 | Character concept | Identity, background and intended role |
-| 03 | 7.1.5 | Attribute allocation | Valid starting attributes |
-| 04 | 7.1.6 | Occupational selection | Occupation and qualification record |
-| 05 | 7.1.7 | Occupational grants | Granted skills, competencies and specializations |
-| 06 | 7.1.8 | Personal skill allocation | Additional skills and alternative selections |
-| 07 | 7.1.9 | Competency development | Additional eligible competencies |
-| 08 | 7.1.10 | Specialization selection | Qualified specialized applications |
-| 09 | 7.1.11 | Personal history | Education, experience and relationships |
-| 10 | 7.1.11 | Occupational advantages | Verified occupational benefits |
-| 11 | 7.1.12 | Derived statistics | Calculated character statistics |
+| 03 | 7.1.6 | Establish primary and permitted secondary backgrounds | Primary O-ID or GM-approved custom reference |
+| 04 | 7.1.5 | Start at 30 each, spend 135 plus reclamation, add the full primary row | 345 before award, 350 after, verify limits and any age trade |
+| 05 | 7.1.12 | Calculate derived statistics | Recorded inputs and results |
+| 06 | 7.1.7 | Calculate skill bases, then apply occupational skill points | Ratings and pending grants |
+| 07 | 7.1.8 | Allocate personal skill points | Valid underlying ratings |
+| 08 | 7.1.9 | Resolve granted and purchased competencies | Evidence and prerequisites checked |
+| 09 | 7.1.10 | Specializations and qualifications | Eligible applications and limits |
+| 10 | 7.1.11 | Personal history | Education, experience and relationships |
+| 11 | 7.1.11 | Occupational advantages | Verified occupational benefits |
 | 12 | 7.1.13 | Starting resources | Equipment, possessions and available resources |
 | 13 | 7.1.14 | Character validation | Validated character record |
 | 14 | 7.1.16 | Character finalization | Playable character sheet |
 
-**Numbering note.** Stages 01–14 are the fourteen creation steps; sections 7.1.3–7.1.16 describe them (stages 09 and 10 are both described in 7.1.11). Sections 7.1.1, 7.1.2, 7.1.15 (dependency management) and 7.1.17 (acceptance criteria) are not stages. Always cite a stage as "stage NN" and a section as "7.1.N"; for example, validation is stage 13 and section 7.1.14.
+**Numbering note.** Stages 01–14 are the fourteen creation steps; sections 7.1.3–7.1.16 describe them (stages 10 and 11 are both described in 7.1.11). Sections 7.1.1, 7.1.2, 7.1.15 (dependency management) and 7.1.17 (acceptance criteria) are not stages. Always cite a stage as "stage NN" and a section as "7.1.N"; for example, validation is stage 13 and section 7.1.14.
 
 ### 7.1.3 Campaign Configuration
 
@@ -69,7 +69,7 @@ Narrative descriptions do not independently grant mechanical benefits. Any mecha
 
 ### 7.1.5 Attribute Allocation
 
-Starting attributes must be allocated according to the established attribute generation rules. For Blackbox Protocol, Signal Lost and Dead Zone alike, the seven attributes (STR, CON, DEX, INT, PER, WIL, PRE) each start at **30**; the player distributes **140** additional points, and may reclaim up to 15 points from any attribute (down to 15) at 1:1, adding each reclaimed point to the spendable pool. The final total is exactly **350** and every attribute is **15 to 80**. Details and a worked example are in F07.2. After allocation the player records the character's starting age and may make the one age trade for that band (F07A 2.4: up to 5 points, total and range unchanged).
+Starting attributes must be allocated according to the established attribute generation rules. For Blackbox Protocol, Signal Lost and Dead Zone alike, the seven attributes (STR, CON, DEX, INT, PER, WIL, PRE) each start at **30**; the player distributes **135** discretionary points and may reclaim up to 15 points from any attribute (down to 15) at 1:1, adding each reclaimed point to the spendable pool. At 345 add the five permanent Base points from the primary selected in stage 03. Use the [primary chart](Occupational%20Attribute%20Development.md) once. Secondaries add zero. Keep all reserved points intact. Move discretionary points to make room first. The final total is exactly **350** and every attribute is **at least 15 plus its primary award and at most 80**. Details and a worked example are in F07.2. After allocation the player records the character's starting age and may make the one age trade for that band (F07A 2.4: up to 5 points, total and range unchanged).
 
 All attribute values must remain within permitted starting limits. Attribute expenditures, adjustments and exceptions must be recorded.
 
@@ -79,7 +79,7 @@ Changes to attributes require revalidation of all affected skills, competencies,
 
 ### 7.1.6 Occupational Selection
 
-The player selects an occupation from the canonical occupation database.
+Choose the primary and permitted secondary backgrounds before assigning attributes. For a custom primary, record one GM-approved canonical O-ID closest to the documented work solely for the full attribute row. No mixing or optimization. Preserve independently approved custom skills, competencies, qualifications and benefits. Without a suitable reference leave the draft pending approval.
 
 The selected occupation establishes the character's professional foundation, including applicable qualifications, skill grants, competency grants, specialization opportunities and occupational advantages.
 
@@ -89,7 +89,7 @@ Additional occupations or professional backgrounds may only be selected where ex
 
 ### 7.1.7 Occupational Grant Application
 
-All mandatory occupational grants must be applied before discretionary character development.
+Use the stage order in 7.1.2. Compute each skill base as floor(governing Base / 2). Apply mandatory occupational skill points before personal skill points. Record other grants now and validate them at stages 08–09 before discretionary choices of the same type. The five Base points never change grant levels, stacking, costs, training, assessment requirements, CDR or slots. Use actual final ratings for eligibility and checks without compensation.
 
 Each grant must retain its originating occupation identifier and applicable rule reference.
 
@@ -255,7 +255,7 @@ Source: [Mechanics/Characters/F07.2-F07.12-Character-Creation-Requirements.md](h
 
 Status: F07.1 approved by Jason 2026-12-01; these subsections implement it and carry the canonical numbers. Catalogue-level examples and playtest acceptance (F36) are still pending.
 Companion: F07.1-Character-Creation-Sequence.md.
-These subsections follow the approved creation sequence. They do not supersede existing foundation mechanics.
+These subsection numbers are stable references. Follow the stage order in 7.1.2. They do not supersede existing foundation mechanics.
 
 ## F07.2 — Attribute Allocation
 
@@ -263,7 +263,7 @@ See [Attributes](Attributes.md) for the controlling allocation rules.
 
 ## F07.3 — Occupation Selection
 
-Select from the canonical occupation records available under campaign configuration. Record the occupation identifier, version, relevant qualifications and selected alternatives. Distinguish historical experience from present authority, licensing and access. Apply mandatory grants exactly once using their source identifiers. Where qualification evidence is required, retain its status and supporting record. An unavailable occupation cannot be silently substituted. Changing occupations removes only grants attributable to the former selection and revalidates dependent choices under the canonical rules.
+Select from the canonical occupation records available under campaign configuration. Record the occupation identifier, version, relevant qualifications and selected alternatives. Distinguish historical experience from present authority, licensing and access. Apply mandatory grants exactly once using their source identifiers. Where qualification evidence is required, retain its status and supporting record. An unavailable occupation cannot be silently substituted. When revising a draft, remove only grants attributable to the former selection, rebuild the allocation using the new primary alone and revalidate dependent choices. After finalization no career change, retraining, new background, qualification, competency or transition grants or replaces these points. Use normal advancement.
 
 Acceptance: repeated application does not duplicate grants; a disallowed occupation fails; unrelated personal selections survive an occupation change unless their prerequisites cease to hold.
 
@@ -305,7 +305,7 @@ Acceptance: unsupported benefits are rejected; a verified advantage retains its 
 
 ## F07.10 — Character Validation
 
-Validate in dependency order: ruleset and campaign, identifiers, attributes, occupation, grants, skills, competencies, specializations, derived statistics, resources, background claims and exceptions. Report findings with affected record, violated rule, severity and corrective action. Errors block finalization. Warnings require resolution or an authorized exception where permitted; informational findings do not block. Preserve invalid selections in draft state for correction rather than silently deleting them. Revalidate after corrections. Finalization records the ruleset version, resolved selections and validation outcome.
+Validate in dependency order: ruleset and campaign, identifiers, primary and secondary backgrounds, attribute ledger and limits, derived statistics, skill bases, occupational and personal skill allocations, competency grants and purchases, specializations and qualifications, resources, background claims and exceptions. Report findings with affected record, violated rule, severity and corrective action. Errors block finalization. Warnings require resolution or an authorized exception where permitted; informational findings do not block. Preserve invalid selections in draft state for correction rather than silently deleting them. Revalidate after corrections. Finalization records the ruleset version, resolved selections and validation outcome.
 
 Acceptance: invalid identifiers, duplicate unauthorized grants, missing prerequisites, stale calculations and excess expenditures are detected; a valid record finalizes; repeated validation without changes is deterministic.
 
@@ -315,7 +315,7 @@ The following are procedural examples, not numerically validated character sheet
 
 ### Example A — Agricultural worker
 
-Select an available agricultural occupation and document prior experience. Allocate attributes using the authorized method. Apply the selected record's mandatory grants and resolve its permitted alternatives. Spend discretionary resources on eligible personal skills and competencies. Verify any occupation advantage. Calculate derived statistics from the resulting values. Assign only authorized starting resources. Validate and finalize.
+Select an available agricultural occupation and document prior experience. Establish any permitted secondaries. Allocate attributes under F07.2. Calculate derived statistics and underlying skill bases. Apply the selected record’s mandatory skill grants and resolve its permitted alternatives. Spend discretionary resources on eligible personal skills and competencies. Verify any occupation advantage. Recheck derived statistics against the resulting values. Assign only authorized starting resources. Validate and finalize.
 
 ### Example B — Administrative worker
 
@@ -348,7 +348,7 @@ Completion gate: canonical references reconciled, numerical examples verified, a
 
 The following clarifications supersede any ambiguous wording above and in F07.1. Source: Development/DESIGN-NOTES.md, delegated character mechanics, Section 3 derived-stat revision, CCDD-12/19/20/22 and subsequent creation audit resolutions. The source rules remain authoritative.
 
-- Attributes: STR, CON, DEX, INT, PER, WIL, PRE. Start each at 30, distribute 140 additional points, reclaim up to 15 per attribute at 1:1. Final total exactly 350, each 15–80. Injuries do not grant points. No occupational attribute minimum. Natural ceiling 100 after creation.
+- Attributes: STR, CON, DEX, INT, PER, WIL, PRE. Start each at 30, spend 135 plus up to 15 reclaimed per attribute at 1:1, then add the primary O-ID’s five permanent Base points. Final total exactly 350, each 15 plus award through 80. Injuries do not grant points. No occupation selection minimum. Protect 15 plus the row value per attribute through the starting age trade. Natural ceiling 100 after creation.
 - General skills: 30 canonical skills; base floor(underlying governing attribute/2). Occupational total 100: BP primary 100 (30/25/20/15/10); SL primary 80 (25/20/15/10/10) and secondary 20; DZ primary 60 (20/15/10/10/5) and two secondary 20 each. Secondary distribution 10/5/5. Combined occupational cap 30 per skill; redistribute excess in relevant skills in increments of five. Personal general pool 100, maximum 20 per skill except one skill may receive up to 25 for a character aged 50+ under F07A §2.4; underlying creation cap 85. Reallocate excess, do not convert pools. Custom occupations and unemployed characters use documented campaign-approved background allocation, not an automatic full professional package.
 - Occupations are backgrounds, not classes. Support documented prior careers and campaign-approved experience tiers (trainee through executive leadership where applicable). Secondary general-skill backgrounds do not automatically grant full credentials, advantages or equipment. Grant actual documented occupational competencies without an artificial competency count ceiling. Merge duplicate canonical competency IDs by highest justified level, not addition; validate prerequisite closure or documented equivalent prior learning. Record credentials and actual appointment separately.
 - Competencies: complexity c=1–7; acquired level L=0–5; occupational level O<=L. Personal cost c×[M(L)-M(O)], M(0)=0, M(L)=2^(L-1) otherwise. Budget BP10/SL15/DZ20; unspent competency points expire. Validate access, sequential and supporting prerequisites (including approved target-specific equivalency) using validated grants and earlier eligible purchases. No global cumulative CDR entry threshold applies (F09, approved 2026-11-26). Personal IV/V require documented history and GM approval. Occupational history grants are not retroactively CDR-gated. No independent legacy specialization track; contextual bonus B(L)=5×max(0,L−1), highest applicable only. CDR=sum(100×c×(2^L−1)) over unique acquired IDs; non-spendable. Slots use current era base 2/3/4 plus highest threshold bonus from CCDD-12; career retraining subset 1/1/2. No CDR conversion to skill points.
@@ -361,7 +361,7 @@ The following clarifications supersede any ambiguous wording above and in F07.1.
 
 These fixtures test arithmetic, not complete catalogue-approved characters.
 
-A. Attribute vector STR20 CON25 DEX50 INT80 PER70 WIL60 PRE45 totals350; all seven in range. Derived values without modifiers: health4, stamina42, resilience42, initiative60, movement31, base carrying22 lb 0 oz (F17A; before Athletics adjustment), recovery36. A skill governed by INT starts at40; occupational25 and personal20 yield85. Adding one further point violates the creation ceiling. BP occupational distribution sums100; SL 80+20=100; DZ60+20+20=100.
+A. For O-001, reclaim 10 STR and 5 CON. Spend 150 discretionary points (135 + 15) as DEX +20, INT +49, PER +38, WIL +29 and PRE +14. The subtotal is 345. Add INT +1, PER +2, WIL +1 and PRE +1 once. STR 20, CON 25, DEX 50, INT 80, PER 70, WIL 60 and PRE 45 total 350. Attribute vector STR20 CON25 DEX50 INT80 PER70 WIL60 PRE45 totals350; all seven in range. Derived values without modifiers: health4, stamina42, resilience42, initiative60, movement31, base carrying22 lb 0 oz (F17A; before Athletics adjustment), recovery36. A skill governed by INT starts at40; occupational25 and personal20 yield85. Adding one further point violates the creation ceiling. BP occupational distribution sums100; SL 80+20=100; DZ60+20+20=100.
 
 B. CCDD-12 illustrative BP personal purchases: complexity1 level II costs2; complexity2 level I costs2; complexity3 level II costs6; total10. CDR contributions300+200+900=1400; BP capacity2 absent other grants. These are arithmetic fixtures; actual purchases require catalogue prerequisites, access and applicable approval; no global cumulative CDR gate. Duplicate justified occupational grants II and IV merge to IV. A complexity3 occupational II to personal III upgrade costs6 and adds1200 CDR, not the full acquisition cost or full CDR again.
 
@@ -427,7 +427,7 @@ Only in campaigns that cover many in-world years (for example a Core campaign th
 ### 2.4 Starting age bands (standard, approved by Jason 2026-12-01)
 **Rationale.** Age has a small mechanical effect, but it is a trade and never a loss. A bonus or penalty on top of the 350 total would double count the attribute allocation and make some ages strictly better, so the proposal moves points that are already budgeted, costs nothing in total, and is optional for the player. Age then changes the shape of a character, and it ties into the aging review in 2.3 instead of competing with it.
 
-**The rule.** After attribute allocation (F07.2) and before derived statistics, the player records the character's starting age and may make **one age trade** for that band. The total stays **350**, every attribute stays within **15 to 80**, and the trade is recorded on the sheet. The player may take less than the maximum or none.
+**The rule.** After attribute allocation (F07.2) and before derived statistics, the player records the character's starting age and may make **one age trade** for that band. The total stays **350**, every attribute stays between **15 plus its primary award and 80**, and the trade is recorded on the sheet. The player may take less than the maximum or none.
 
 | Starting age | Age trade (up to 5 points) | Experience tweak |
 |---|---|---|
@@ -484,7 +484,7 @@ The Session Zero agreement (CANON-AND-SESSION-ZERO) is where the table chooses a
 1. Prompts have no mechanical effect; the optional link to Resolve is only via F28A.
 2. **Approved 2026-12-01:** age has a small mechanical effect through the 2.4 starting-age trade; the earlier no-effect statement is superseded in this respect.
 3. Optional long-campaign aging review: every 10 years at 50+, move up to 5 attribute points, total stays 350.
-3A. Starting age bands (2.4): one trade of up to 5 attribute points at creation, 350 unchanged, 15 to 80 unchanged; 50+ may take one personal skill to 25. **Standard, approved by Jason 2026-12-01**; numbers still need playtest.
+3A. Starting age bands (2.4): one trade of up to 5 attribute points at creation, 350 unchanged, protected minimum 15 plus primary award per attribute, maximum 80; 50+ may take one personal skill to 25. **Standard, approved by Jason 2026-12-01**; numbers still need playtest.
 4. The three death variants (Standard, Gentle, No death), with Standard the default under F13. **Gentle and No death approved by Jason 2026-12-01 as optional rules** a table chooses at Session Zero; the wording and the Standard default are unchanged.
 5. Successor: standard creation, same budget, no carried CDR, up to 14 days of training lead-in.
 6. Standing carries over at half absolute value, rounded toward zero.

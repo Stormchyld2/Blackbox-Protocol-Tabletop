@@ -516,7 +516,7 @@ Start with a short concept: a name, an age, where they come from, what they did 
 
 The GM may build a scene from a bond or a complication, offered and never forced. Your character's personality and goals always belong to you.
 
-**Age.** Player characters are adults. Age is part of the character's history and how they present, and it has one small effect on the sheet: a trade. After you set your attributes (12.3), you may make **one age trade** for your starting age band. It moves up to 5 points between attributes, never changes the 350 total, and keeps every attribute between 15 and 80. Take less, or none, if you like.
+**Age.** Player characters are adults. Age is part of the character's history and how they present, and it has one small effect on the sheet: a trade. After you set your attributes (12.3), you may make **one age trade** for your starting age band. It moves up to 5 points between attributes, never changes the 350 total, and keeps every attribute between 15 plus its primary award and 80. Take less, or none, if you like.
 
 | Starting age | Age trade (up to 5 points) | Also |
 |---|---|---|
@@ -532,14 +532,14 @@ A character's history does not hand out mechanical benefits by itself. A benefit
 ## 12.3 Attributes
 Every character has seven attributes: **STR, CON, DEX, INT, PER, WIL** and **PRE**. They are described in Chapter 3.
 
-1. Write 30 next to each attribute. That is 210 points.
-2. You have **140 additional points** to spend on any attribute.
+1. Establish your primary and any permitted secondary backgrounds first (12.5). Find the primary O-ID in the [primary chart](../Rules%20and%20Mechanics/Occupational%20Attribute%20Development.md). Write 30 next to each attribute. That is 210 points.
+2. You have **135 discretionary points** to spend on any attribute.
 3. You may **reclaim** points from any attribute, down to a minimum of 15, at one for one. Every point you reclaim adds one point to the pool you can spend. You may reclaim up to 15 from each attribute.
-4. When you are done, the seven attributes total **exactly 350** and every attribute is between **15 and 80**.
+4. At 345, add the primary row’s five points to Base once. Never reclaim or reassign them. Move discretionary points to leave room under 80. Secondary backgrounds add zero. Before and after any starting age trade, require **350** and **15 plus the award through 80** per attribute. For example, a +3 award requires a minimum of 18.
 
-There is no attribute minimum for an occupation. Injuries and disadvantages never give extra points. After creation an attribute can grow slowly through play, to a natural ceiling of 100 (Chapter 11).
+There is no minimum attribute prerequisite for choosing an occupation. Injuries and disadvantages never give extra points. After creation an attribute can grow slowly through play, to a natural ceiling of 100 (Chapter 11).
 
-**Example.** STR 20, CON 25, DEX 50, INT 80, PER 70, WIL 60, PRE 45. The player reclaimed 10 from STR and 5 from CON, which made 155 points to spend: DEX +20, INT +50, PER +40, WIL +30 and PRE +15. Total 350, all within range. This is a clever, observant, physically weak character.
+**Example.** For O-001, reclaim 10 STR and 5 CON. Spend 150 discretionary points (135 + 15) as DEX +20, INT +49, PER +38, WIL +29 and PRE +14. The subtotal is 345. Add INT +1, PER +2, WIL +1 and PRE +1 once. STR 20, CON 25, DEX 50, INT 80, PER 70, WIL 60 and PRE 45 total 350.
 
 Choose attributes first. Everything you pick later depends on them, and changing an attribute afterwards means rechecking each skill and competency that relies on it.
 
@@ -563,9 +563,11 @@ Stamina and resilience can have the same value but they are different things. If
 **Stress and conditions** start at zero, unless the table agrees on a history that explains otherwise.
 
 ## 12.5 Occupation
-Choose an occupation from the occupation list. Occupations are backgrounds, not classes: there are fourteen families (Investigator, Law Enforcement, Military, Medical, Scientist, Technology Specialist, Engineer, Tradesperson, Outdoorsman, Agriculturalist, Emergency Responder, Criminal, Academic and Researcher, Civilian) and hundreds of specific occupations. You may pick any plausible occupation for your concept, and an occupation does not lock you out of any skill later.
+Use this list before 12.3 to choose backgrounds. After 12.4 calculate underlying skill bases, then apply skill points. Occupations are backgrounds, not classes: there are fourteen families (Investigator, Law Enforcement, Military, Medical, Scientist, Technology Specialist, Engineer, Tradesperson, Outdoorsman, Agriculturalist, Emergency Responder, Criminal, Academic and Researcher, Civilian) and hundreds of specific occupations. You may pick any plausible occupation for your concept, and an occupation does not lock you out of any skill later.
 
 An occupation grants:
+
+- **Five points within the 350 budget** for the native primary only, already applied in 12.3.
 
 - **Occupational skill points.** Five ordered skills receive bonus points (below).
 - **Granted competencies.** The competencies listed in the occupation's profile, at their documented levels, free of the personal budget (12.7).
@@ -589,11 +591,11 @@ The skills are named in the occupation's profile, in order. Signal Lost and Dead
 | Signal Lost | 80 (25 / 20 / 15 / 10 / 10) | One of 20 (10 / 5 / 5) |
 | Dead Zone | 60 (20 / 15 / 10 / 10 / 5) | Two of 20 each (10 / 5 / 5) |
 
-A secondary background represents real history and grants skill points only. It does not grant credentials, a kit, an advantage or a contact. The same skill can receive occupational points from several slots, but the combined occupational bonus in one skill is at most **30**; spread any excess among other relevant skills in steps of five.
+A secondary background represents real history. It supplies its existing skill points and zero attribute points. It does not grant credentials, a kit, an advantage or a contact. The same skill can receive occupational points from several slots, but the combined occupational bonus in one skill is at most **30**; spread any excess among other relevant skills in steps of five.
 
 **Alternative skills.** If the profile's skill does not fit your version of the occupation, the GM may approve an **occupation-relevant alternative** that replaces exactly one of the five skills, at that slot's points. It is a swap, not an extra grant: the replaced skill gets nothing from that slot and the alternative gets exactly those points. Totals, distinct skills and the 30 cap still apply. Write down the slot, the replacement skill, why, and that the GM approved it. A skill listed in a profile as a suggested alternative still needs the GM's agreement.
 
-**Custom, unemployed and student characters.** If no listed occupation fits, or the character is between jobs, a student or retired, work from actual prior experience with the GM. Use the same budget and distribution with the five skills that match what they did. No fictional credentials are required.
+**Custom, unemployed and student characters.** If no listed occupation fits, or the character is between jobs, a student or retired, work from actual prior experience with the GM. Use the same budget and distribution with the five skills that match what they did. No fictional credentials are required. For a custom primary the GM records one canonical O-ID closest to the documented work for attributes only. Use that full row without mixing or optimizing. Retain independently approved custom skills, competencies, qualifications and benefits. Leave an unmatched primary pending approval.
 
 ### Professional advantage
 Pick **one** grounded advantage, with the GM's agreement: a **professional contact** (one named, willing person with defined access and limits), **institutional access** (a specific authorized facility or service while the institution exists), a **practiced workflow** (once per in-world day, halve the setup time for a routine task you know), **resource familiarity** (recognizing the ordinary supplies of your profession on sight), or a **mentor** (one named instructor). Advantages never guarantee success, never allow rerolls and never grant free gear. Write down the source, scope, conditions and expiry. Access can lapse; knowledge does not.
@@ -666,9 +668,9 @@ Everyone also carries the era's basics. In the Blackbox Protocol era that is a s
 Before play begins, go through the list in order. The GM reviews it with you.
 
 1. The era and any campaign restrictions are written down.
-2. Seven attributes, total 350, each 15 to 80, with the age trade (if any) recorded and within its band.
+2. Confirm the primary O-ID and any secondary histories. Seven attributes, 210 + 135 + 5 = 350, each at least 15 plus its primary award and at most 80, with the age trade (if any) recorded and within its band.
 3. Derived statistics match the formulas.
-4. Occupation chosen; skill slots total 100 (or 80 + 20, or 60 + 20 + 20); combined occupational bonus per skill at most 30; any alternative approved and recorded.
+4. Verify skill bases against final Base. Occupational skill slots total 100 (or 80 + 20, or 60 + 20 + 20); combined occupational bonus per skill at most 30; any alternative approved and recorded.
 5. Personal skill points total 100, at most 20 per skill, no skill above 85.
 6. Granted competencies recorded; personal competency points do not exceed the budget; prerequisites hold.
 7. One advantage recorded with its scope.
@@ -684,7 +686,9 @@ A finished character record carries: identity and history, the campaign and era,
 ## 12.12 Worked example: Dana Reyes
 Dana is the first of the pregenerated characters, a private investigator who used to examine insurance claims.
 
-**Attributes.** STR 45, CON 50, DEX 45, INT 60, PER 60, WIL 50, PRE 40. They total 350, all between 15 and 80.
+**Primary occupation.** Dana uses Private Investigator (O-001). Her subtotal is 45 / 50 / 45 / 59 / 58 / 49 / 39. Add INT +1, PER +2, WIL +1 and PRE +1 once.
+
+**Attributes.** STR 45, CON 50, DEX 45, INT 60, PER 60, WIL 50, PRE 40. They total 350 and respect every protected minimum and the ceiling of 80.
 
 **Derived.** Health floor(95 / 10) = 9. Stamina floor(100 / 2) = 50. Resilience 50. Initiative floor(105 / 2) = 52, so IM = floor(2 / 10) = 0. Movement index floor(140 / 3) = 46, so Dana walks floor(46 / 5) = 9 m per round. Recovery floor(150 / 3) = 50. Carrying reference 49 lb 9 oz (45 × 1.10231 lb = 49.604 lb, rounded down to the ounce).
 
@@ -709,10 +713,10 @@ Dana is the first of the pregenerated characters, a private investigator who use
 | Step | What to record | The numbers |
 |---|---|---|
 | 1 Era and campaign | Era, tier, optional rules | Ask the GM |
-| 2 Concept | Name, age, history, prompts | Prompts optional; age trade of up to 5 attribute points by band |
-| 3 Attributes | STR CON DEX INT PER WIL PRE | Start 30, spend 140, reclaim up to 15 each, total 350, range 15–80 |
+| 2 Concept | Name, age, primary and secondary backgrounds, prompts | Prompts optional; age trade of up to 5 attribute points by band |
+| 3 Attributes | STR CON DEX INT PER WIL PRE | 30 each, spend 135 plus reclamation (up to 15 each), add five from primary, total 350, protect 15 + award, maximum 80 |
 | 4 Derived | Seven statistics | Formulas in 12.4 |
-| 5 Occupation | Five ordered skills, competencies, one advantage | BP 100: 30/25/20/15/10; combined cap 30 |
+| 5 Occupational skills | Calculate skill bases, then apply five ordered slots | BP 100: 30/25/20/15/10; combined cap 30 |
 | 6 Personal skills | Anything else | 100, max 20 per skill, ceiling 85 |
 | 7 Competencies | Granted plus personal | Budget 10; cost c × [M(L) − M(O)] |
 | 8 Languages | Per language | Ratings 0–5, GM approval |

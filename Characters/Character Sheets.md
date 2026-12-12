@@ -4,6 +4,8 @@ Status: **Creator-authorized Quick Start structure, 2026-12-06.** The original v
 
 **Page 1 attribute fields (owner revision, 2026-12-12).** Give STR, CON, DEX, INT, PER, WIL and PRE two entries each, **Base** (permanent score including earned advancement) and **Modifier** (net authorized temporary adjustment, signed, default 0). Apply stacking limits first. Keep situational check penalties off this line unless a rule explicitly changes the attribute. Read the effective score by adding them, e.g. 65 + 3 = 68. A separate Effective field is unnecessary. Track adjustment sources and expiry under conditions. Refresh affected derived values when either entry changes. See [Attributes](../Rules%20and%20Mechanics/Attributes.md). On legacy forms with a stored effective total, relabel the second field Modifier before entering a signed adjustment. For an existing total, subtract Base once to convert it (68 − 65 = +3).
 
+**Creation notes for all eras.** Keep the two attribute fields. In background notes record primary O-ID (for a custom primary, the GM’s reference ID and rationale), the [five-point row](../Rules%20and%20Mechanics/Occupational%20Attribute%20Development.md), discretionary spend and reclamation per attribute, subtotal 345, Base total 350 and any age trade. Check 15 + award through 80 per score before and after the trade. Mark the native award used. Secondaries add zero. Retain the ledger separately from current Base and temporary Modifier on advancement or transition.
+
 | Page | Title | Contents |
 |---|---|---|
 | 1 | Primary character sheet | Identification; attributes; skills; derived statistics; optional Resolve; conditions; initiative; other frequently referenced statistics |
@@ -34,7 +36,7 @@ Five trackers cover encounter, development projects, adaptation milestones, surv
 | Sheet area | Source |
 |---|---|
 | Identity, origin and campaign era, occupation ID, career ID | Section 5.4, Section 6.1 |
-| Attributes (350, 15–80, cap 100, monthly advancement) | Approved character foundation, Section 5.6 |
+| Attributes (210 + 135 + 5 = 350, protected minimum 15 + award, maximum 80, cap 100, monthly advancement) | Approved character foundation, Section 5.6 |
 | Derived statistics and formulas | Section 3.4 |
 | Health track, 0 HP, deterioration boxes, recovery | F13/F28B/F07A; selected mortality and lethality configuration |
 | Stress and bands | Section 4.4 |

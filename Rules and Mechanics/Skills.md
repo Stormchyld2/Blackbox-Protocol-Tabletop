@@ -1,6 +1,6 @@
 # Skills
 
-Across all eras, use the permanent score for underlying skill bases. A temporary attribute Modifier never rewrites learned points. For a declared alternative attribute apply floor(effective alternative/2) − floor(default Base/2) once. Keep check penalties separate. See [Attributes](Attributes.md) and [Resolution](Resolution.md).
+Across all eras, use the permanent score for underlying skill bases. The permanent score includes its share of the primary’s five points at native creation. Apply the row before halving. For example, 59 + 1 gives Base 60 and skill base 30. Secondary backgrounds never increase Base. A temporary attribute Modifier never rewrites learned points. For a declared alternative attribute apply floor(effective alternative/2) − floor(default Base/2) once. Keep check penalties separate. See [Attributes](Attributes.md) and [Resolution](Resolution.md).
 
 Migration in progress. Existing general skill names and governing attributes are preserved. Example task descriptions remain in the source for editorial review; no difficulty changes are introduced.
 

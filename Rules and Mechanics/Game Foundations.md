@@ -251,8 +251,9 @@ Status: **Approved sequencing 2026-11-25; approved definitions plus marked Propo
 | Alternative attribute | A justified different governing attribute for one task; adjustment floor(alt/2) − floor(default/2). | 3.1, R03 |
 | Armor rating | 0–3 protection against the harm types it covers; several worn pieces add together, capped at 3 (approved; playtest required). | 4.2 |
 | Assistance | Up to two helpers each +5 (total +10). | R02 |
-| Attribute | One of STR, CON, DEX, INT, PER, WIL, PRE; creation Base total 350, range 15–80. | 1.1 |
-| Base | Permanent attribute including earned advancement. | F07 |
+| Attribute | One of STR, CON, DEX, INT, PER, WIL, PRE; creation Base total 350 (210 + 135 discretionary + five primary), each 15 + award through 80. | 1.1 |
+| Occupational attribute points | Full [primary O-ID row](Occupational%20Attribute%20Development.md) at native creation only. Secondary contribution zero. | F07/F08 |
+| Base | Permanent attribute including primary points and earned advancement. | F07 |
 | Modifier (attribute) | Net authorized temporary adjustment after stacking limits. Situational check penalties stay separate unless explicitly authorized. | F07 |
 | Effective attribute | Base + Modifier, calculated for direct checks and attribute inputs to derived statistics below. | F07, R01 |
 | Blackbox Protocol era | The contemporary era (default year 2026). | 9.1 |

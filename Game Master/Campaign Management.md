@@ -105,8 +105,8 @@ Printable single-page aid, for the opening session. **Status: Proposed.** It rep
 
 ## 2. Party
 Check against canonical creation (F07); do not rebuild the sheet here.
-- [ ] Attributes: seven Base scores totaling 350 at creation, each 15 to 80. Record net temporary Modifiers separately. Use Base + Modifier for derived numbers (Section 3.4).
-- [ ] Occupation and package chosen; general skills show base (half the permanent attribute, rounded down) plus allocated points, none above 85.
+- [ ] Establish primary and secondary backgrounds first. Check the [primary row](../Rules%20and%20Mechanics/Occupational%20Attribute%20Development.md) once inside 350 (210 + 135 + 5), each score at least 15 plus its award and at most 80 before and after the starting age trade. Record net temporary Modifiers separately. Use Base + Modifier for derived numbers (Section 3.4).
+- [ ] After checking derived statistics, confirm general skills show base (half the permanent attribute, rounded down) plus allocated points, none above 85.
 - [ ] Competencies and training slots recorded (F09, CCDD).
 - [ ] Starting equipment: occupational kit and starting inventory (F17, STARTING-INVENTORIES) with no free cash conversion.
 - [ ] Starting funds $2,500 split between cash and bank (F18) or a Means rating, never both. Lifestyle chosen (F18A): ______
