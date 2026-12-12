@@ -2,11 +2,16 @@
 
 ## Reading the sheet — owner ruling, 2026-12-12
 
-Record **Base** and **Modifier** for each attribute. Base is the current underlying score after allocation, any legal age trade and permanent advancement. Modifier is the signed total of applicable authorized adjustments. Write 0 when none apply. Keep the sources and durations with the relevant conditions.
+In Core, Signal Lost and Dead Zone, record two fields per attribute.
 
-**Effective = Base + Modifier.** A Base of 65 with +3 gives 68. With −3 it gives 62. When the adjustment ends, remove it and refresh dependent values. Never add an adjustment already included in Base.
+- **Base** is the permanent value, including any legal creation trade and earned advancement. Temporary effects never change Base.
+- **Modifier** is the net temporary numerical adjustment explicitly authorized for that attribute. Apply the governing stacking restrictions before totaling it. Count each effect once. Write 0 when none apply. Keep the sources and durations with the relevant conditions.
 
-Use the effective score for raw attribute checks and derived statistics, including carry capacity. Apply a check’s difficulty separately and only once. Use Base for creation limits and the underlying general skill base (65 gives floor(65/2) = 32). The alternative-attribute rule still compares half the effective alternative with half the underlying default, rounding each down. No extra modifier is generated from the score.
+**Effective Attribute = Base + Modifier.** Calculate it when needed. No third field or ability-score conversion is required. A Base of 65 with +3 gives 68. With −3 it gives 62. When the adjustment ends, remove it and refresh dependent values. Never add an adjustment already included in Base.
+
+Use the effective score for raw attribute checks and derived statistics, including carry capacity. Apply a check’s difficulty separately and only once. Use Base for creation limits and the underlying general skill base (65 gives floor(65/2) = 32). The alternative-attribute rule still compares half the effective alternative with half the underlying default, rounding each down. Situational skill penalties, difficulty, assistance, competency bonuses and the initiative modifier stay in their own procedures. Only an explicit rule can change an attribute. For example, a −10 skill penalty leaves Base 65 and Modifier +3 unchanged. Clamp the final D100 target as usual. Recalculating a maximum never refills a pool.
+
+For a worked dependency check, take DEX 65 with +3 and PER 52 with 0. Initiative is floor((68 + 52)/2) = 60, so IM is +1. When +3 expires, Initiative returns to 58 and IM to 0. Keep the same encounter die (F11).
 
 Migration in progress. Allocation authority is preserved below.
 
