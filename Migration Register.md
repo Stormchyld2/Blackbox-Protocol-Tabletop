@@ -1005,3 +1005,12 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `Development/Audits/H05-06B-REGIONAL-PRODUCTION-REGISTER.md` — `7f7d06141779cbdd14f008f6f937a22bb18bdd6e`
 
 Destination `History/Dead Zone History.md`, commit `54590ce5afde2c1e2f977eeae8b71fff315ca531`. Complete file readback matched the submitted text at the commit and on main. Distinct paper lookup from existing 08A/08B histories. 78 settlement IDs. No production quantities or current stock established. Excluded audit workflow and automated verification instructions. Supplier allocation, historical eligibility and prices remain separate. Temporary GM boundaries for historical reference. Prior visibility hold lifted by explicit owner authorization. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover H05.06C trade and transport evidence — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `Development/Audits/H05-06C-TRADE-AND-TRANSPORT-REGISTER.md` — `4bcb074cac46ec4cb69b4589c26811c9e844619a`
+
+Destination `History/Dead Zone History.md`, commit `57f968d88539c006d174703166d3b6bc6d2ad855`. Complete file readback matched the submitted text at the commit and on main. Distinct paper lookup from existing 08A/08B histories. 78 settlement IDs and 21 corridor rows. No verified routes or operating capacity. Excluded audit workflow and automated verification instructions. Supplier allocation, historical eligibility and prices remain separate. Temporary GM boundaries for historical reference. Prior visibility hold lifted by explicit owner authorization. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
