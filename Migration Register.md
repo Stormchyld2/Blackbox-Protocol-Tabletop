@@ -1241,3 +1241,193 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `Mechanics/Characters/OCCUPATION-INDEX.json` — `2ff65404c28a5cebeb7209cca0aef6c788a572fb`
 
 Destination `Rules and Mechanics/Occupations.md`, commit `b65378dfd0ead96a03ea33aa0dce530fad51806a`. Complete file readback matched the submitted text at the commit and on main. 287 scenarios with governing skills, origin, context, reference deficits, bases, feasibility, milestone counts and demonstrations. Identical Section 5 rule stated once. Mixed entries held for safety or scope screening, including benign material. No new deficits applied. Deferred IDs — O-002, O-004, O-012, O-013, O-021, O-036, O-037, O-038, O-039, O-040, O-041, O-042, O-043, O-045, O-046, O-047, O-050, O-055, O-056, O-062, O-063, O-065, O-071, O-082, O-083, O-085, O-086, O-091, O-092, O-093, O-096, O-100, O-101, O-104, O-107, O-110, O-113, O-125, O-128, O-129, O-130, O-155, O-162, O-172, O-176, O-179, O-181, O-183, O-188, O-200, O-208, O-234, O-244, O-245, O-247, O-251, O-254, O-255, O-259, O-263, O-264, O-307, O-326, O-334, O-348. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover occupation training examples and resource cross-references — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `Mechanics/Characters/OCCUPATION-INDEX.json` — `2ff65404c28a5cebeb7209cca0aef6c788a572fb`
+
+Destination `Rules and Mechanics/Advancement and Training.md`, commit `f2e9758ba1435f0991c9af578befd017e4d68a88`. Complete file readback matched the submitted text at the commit and on main. 1023 of 1370 linked practice records, with 310 distinct matching scopes and requirements. Joined by occupation, competency ID and level. Shared requirements stated once. CCDD-19 threshold language versus later global gate retirement unresolved. Deferred mixed records for safety or scope screening, including benign content. IDs by occupation follow.
+
+- O-001 — G-161
+- O-002 — P-011, P-004, G-162
+- O-004 — P-013, G-162, P-004
+- O-006 — P-016, G-162, P-011, P-004
+- O-012 — P-017, P-011, P-004, G-162
+- O-013 — G-162
+- O-014 — G-163
+- O-016 — G-163
+- O-018 — P-001, G-161
+- O-019 — P-001, G-034
+- O-020 — P-011, P-004, G-162
+- O-021 — P-001, P-003, P-010, G-101, G-161, G-124
+- O-023 — P-001
+- O-025 — P-001, G-161
+- O-026 — P-001, G-161
+- O-027 — P-048, G-169
+- O-028 — G-161, G-124, G-093, G-101
+- O-029 — G-106
+- O-031 — G-161
+- O-032 — G-126
+- O-033 — G-106
+- O-034 — G-161
+- O-035 — P-021, G-167
+- O-036 — P-027, P-022, P-039, G-141, P-026
+- O-037 — P-021, G-167, G-101
+- O-038 — P-028, P-041, P-043, G-119
+- O-039 — P-081, G-120, G-050, P-021, G-113, G-116
+- O-040 — P-023, G-091, G-093, G-092
+- O-041 — P-024, G-181, G-137, G-182
+- O-042 — G-101, P-029, G-106, G-108
+- O-043 — P-021, P-119, G-169, G-093
+- O-044 — P-021
+- O-045 — P-040, P-030, G-187, P-022
+- O-046 — P-050, P-048, G-167, G-169
+- O-047 — P-024, G-181, G-167, G-187
+- O-048 — P-030, G-187, G-170, G-150
+- O-049 — G-170
+- O-050 — G-141, G-143, G-187, G-124
+- O-051 — G-027
+- O-052 — G-167
+- O-053 — G-181, G-137, G-040, G-143
+- O-054 — G-167
+- O-055 — G-106, P-052, P-053, G-112
+- O-056 — G-106, P-052, P-053, G-112
+- O-057 — G-106, G-103
+- O-059 — P-070, P-053, G-137, P-060, G-112, G-104, G-103
+- O-061 — P-053, G-112
+- O-062 — P-019, G-162, G-118, G-112
+- O-063 — G-106
+- O-064 — G-106, G-114
+- O-065 — P-065, G-118, G-112, G-145
+- O-066 — G-101, G-106
+- O-067 — G-106
+- O-068 — G-106, G-103
+- O-069 — G-106
+- O-071 — P-069, G-117, G-106, G-119
+- O-072 — P-070, G-137, SL-G-018, P-060, P-053, G-112, G-104, G-103
+- O-073 — G-106, P-060, P-053, G-112
+- O-074 — G-101
+- O-075 — G-106
+- O-076 — G-106
+- O-077 — G-003, G-112
+- O-079 — G-106
+- O-080 — G-114
+- O-081 — DZ-G-058, G-106
+- O-082 — G-114, P-131, G-119, G-118
+- O-083 — G-112, P-131, G-118
+- O-088 — P-069, G-119, G-114, G-116
+- O-089 — G-114, P-131
+- O-090 — G-003, G-112, P-131
+- O-091 — P-131, G-118, P-136, G-119
+- O-092 — G-116
+- O-093 — G-077, G-112, G-118
+- O-094 — P-069, G-106
+- O-095 — G-114
+- O-096 — P-133, G-168, G-115, G-118
+- O-098 — G-118
+- O-099 — G-114
+- O-101 — G-077, G-112
+- O-104 — G-162
+- O-107 — P-105, G-086, G-087, P-106, G-081
+- O-108 — G-075
+- O-109 — G-075
+- O-112 — G-075
+- O-115 — G-094, G-075
+- O-117 — G-075
+- O-120 — G-075
+- O-122 — G-075
+- O-123 — G-075, G-064
+- O-126 — G-064
+- O-129 — P-085, G-112, G-116, G-118
+- O-130 — G-112
+- O-135 — P-087, G-077
+- O-139 — G-186
+- O-143 — G-064
+- O-146 — G-075
+- O-148 — G-064
+- O-149 — G-064
+- O-150 — G-060
+- O-152 — G-042, G-060
+- O-153 — G-075, G-064
+- O-154 — G-052, G-060
+- O-155 — G-048, G-050, G-047
+- O-156 — G-060
+- O-159 — G-064
+- O-160 — G-064
+- O-162 — G-075
+- O-163 — G-064
+- O-164 — G-060
+- O-166 — G-052, DZ-G-029, G-060
+- O-168 — DZ-G-028
+- O-170 — G-064
+- O-171 — G-048
+- O-172 — DZ-G-027, DZ-G-093, G-060
+- O-175 — G-048
+- O-176 — G-064
+- O-178 — DZ-G-029, G-052, G-060
+- O-179 — G-060
+- O-180 — G-027
+- O-181 — G-027
+- O-182 — G-027
+- O-183 — G-027
+- O-184 — G-115, G-031, G-027
+- O-185 — G-167
+- O-186 — G-027
+- O-187 — G-027
+- O-188 — G-027
+- O-190 — G-027
+- O-193 — G-027
+- O-194 — G-027
+- O-196 — DZ-G-075
+- O-197 — G-027
+- O-198 — G-027
+- O-200 — G-027
+- O-204 — G-018, G-137
+- O-209 — G-019, G-003
+- O-210 — G-114
+- O-221 — DZ-G-010, DZ-G-015
+- O-223 — G-018, DZ-G-013
+- O-228 — G-114
+- O-229 — G-166
+- O-234 — P-074, G-168, G-167
+- O-236 — G-168
+- O-245 — SL-G-004
+- O-247 — G-167, G-168
+- O-251 — G-040, G-137, G-140
+- O-254 — G-081, G-087, G-086
+- O-259 — G-040, SL-G-017, G-137
+- O-263 — DZ-G-076, G-040, G-137
+- O-264 — G-027
+- O-265 — G-027
+- O-268 — G-163
+- O-270 — G-126
+- O-273 — G-200
+- O-274 — G-200
+- O-275 — G-126
+- O-278 — G-126
+- O-283 — G-126
+- O-289 — G-126
+- O-291 — G-003
+- O-292 — G-003
+- O-293 — G-003
+- O-303 — P-119
+- O-308 — G-152
+- O-310 — G-126
+- O-313 — G-167
+- O-317 — G-003
+- O-318 — G-003
+- O-319 — G-003
+- O-322 — SL-G-020
+- O-329 — G-003
+- O-330 — G-003, G-064, G-060
+- O-331 — G-003
+- O-332 — G-003
+- O-341 — G-003
+- O-342 — G-167
+- O-348 — G-126
+- O-349 — G-027
+
+ Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
