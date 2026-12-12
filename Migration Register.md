@@ -686,3 +686,13 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `Rules/World-Systems/F26-Adventures-and-Campaign-Design.md` — `9964a587fcbeb2b7ff55c67cd01012b96fc46b77`
 
 Destination `Game Master/Campaign Management.md`, commit `09d97d33a1d356963bc60cbac3f0baa099bcedd2`. Complete file readback matched the submitted text at the commit and on main. Delegated foundation, teaching outline, campaign records, employment policy and overlay references retained. Extracted tabletop consequences from verification passages. Omitted software board generation, interface decisions, fixture details and build checks. F36, accessible routes, branching, print and human acceptance remain open. No individual mission approved. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover Session Zero and first-session worksheets — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `Resources/GM-Support/GM-16-SESSION-ZERO.md` — `ffdf1d79b32bd55fa9c93b998fe01cdd42e1e58d`
+- `Resources/GM-Support/GM-14-FIRST-SESSION-CHECKLIST.md` — `9d3b857bdcca01716d77e1a6c11cf30fd24e9cc6`
+
+Destination `Game Master/Campaign Management.md`, commit `1d43c3aca658f952b9e460f611c8deec608ee626`. Complete file readback matched the submitted text at the commit and on main. GM-16 procedure, questions, continuity options and GM-14 five sections retained. Proposed aids. Removed tool choices, test scripts and phase metadata. Resource tier follows DESIGN-NOTES 2.6. Human and physical trials pending. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
