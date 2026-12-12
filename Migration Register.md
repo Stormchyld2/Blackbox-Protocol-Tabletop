@@ -742,3 +742,12 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `World/Characters/PREGENERATED-CHARACTERS.md` — `26d187134b3b41cd35a9f78f8934385ae2abcb89`
 
 Destination `Characters/Pregenerated Characters.md`, commit `71bf9810a12796f9e11c4743df844dfbe0f9a05b`. Complete file readback matched the submitted text at the commit and on main. All ten 2026-12-01 profiles, competency corrections, custody and load qualifications, and historical arithmetic report. Excluded script paths and execution descriptions. GM validation and playtests remain separate. No approval inferred for derivative sheets. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover twelve NPC archetypes across three tiers — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `World/Characters/NPC-ARCHETYPES.md` — `478845f326406b4a02d030144872e046270cc2df`
+
+Destination `Game Master/NPCs.md`, commit `a7eac11fec500a535baa8a87775038eb4234482a`. Complete file readback matched the submitted text at the commit and on main. Full profile tables and generation conventions, 36 baseline profiles. Format and content direction approved, values provisional. No human playtest or approval of additional archetypes claimed. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
