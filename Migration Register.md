@@ -1232,3 +1232,12 @@ Destination `Rules and Mechanics/Occupations.md`, commit `f5fd9ad022563d9c6c9fba
 - Authority — O-021, O-065, O-082, O-129, O-234, O-251, O-254, O-263
 
  Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover occupation-specific adaptation examples — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `Mechanics/Characters/OCCUPATION-INDEX.json` — `2ff65404c28a5cebeb7209cca0aef6c788a572fb`
+
+Destination `Rules and Mechanics/Occupations.md`, commit `b65378dfd0ead96a03ea33aa0dce530fad51806a`. Complete file readback matched the submitted text at the commit and on main. 287 scenarios with governing skills, origin, context, reference deficits, bases, feasibility, milestone counts and demonstrations. Identical Section 5 rule stated once. Mixed entries held for safety or scope screening, including benign material. No new deficits applied. Deferred IDs — O-002, O-004, O-012, O-013, O-021, O-036, O-037, O-038, O-039, O-040, O-041, O-042, O-043, O-045, O-046, O-047, O-050, O-055, O-056, O-062, O-063, O-065, O-071, O-082, O-083, O-085, O-086, O-091, O-092, O-093, O-096, O-100, O-101, O-104, O-107, O-110, O-113, O-125, O-128, O-129, O-130, O-155, O-162, O-172, O-176, O-179, O-181, O-183, O-188, O-200, O-208, O-234, O-244, O-245, O-247, O-251, O-254, O-255, O-259, O-263, O-264, O-307, O-326, O-334, O-348. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
