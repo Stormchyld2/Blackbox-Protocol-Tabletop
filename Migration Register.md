@@ -1054,3 +1054,12 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `data/dead-zone/proprietor-identities.proposed.json` — `d6ae719e59010627356a3745e1eb966082a0e866`
 
 Destination `Inventory/Dead Zone Inventory.md`, commit `60275445f156c5bb0d7c1ce5be041e98fb8f884a`. Complete file readback matched the submitted text at the commit and on main. 283 branch records and 283 proposed contacts matched by branch, region, settlement, chain, role, operating form and contact ID. Repeated access and stock constraints stated once. Unestablished identity and proposed names kept separate. Name collisions remain unchecked. No stock or legal ownership inferred. GM-only. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover proposed commerce channels and coverage — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `data/dead-zone/commerce-channels.proposed.json` — `3c74a7e929cb070d3ee69f5ffb458d6a0d80cebe`
+
+Destination `Inventory/Dead Zone Inventory.md`, commit `74d8d5b5bde05844b5bde6f238bf5425733f8c8b`. Complete file readback matched the submitted text at the commit and on main. 804 unique item IDs grouped by channel, GM review, stock status and reason. 283 branch records matched the branch and settlement pairs. All five coverage sums match source totals. Missing cells remain dashes. No legacy catalogues, price changes or inventory guarantees. GM-only. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
