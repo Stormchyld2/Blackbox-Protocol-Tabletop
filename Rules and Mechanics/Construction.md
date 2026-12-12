@@ -237,12 +237,12 @@ For detailed procurement, leave undefined quantities open. The provisional labor
 
 | Item | Materials already named in existing or Proposed records, and what is undefined |
 |---|---|
-| hand-dug well, lined | lining stone MAT-050 and mortar MAT-049 exist; binder MAT-100 is Proposed (F22H); quantity per foot undefined |
-| water distribution, trenched | pipe MAT-093 and MAT-094 are Proposed (F22H), not approved; quantity per foot of line undefined |
-| latrine pit and shelter | timber MAT-001 and nail MAT-016 exist; no lining or fixture requirement stated; MAT-096 toilet fixture is Proposed |
-| septic or sanitation system | no tank record; MAT-093 and MAT-094 pipe and MAT-096 fixture are Proposed; no quantities |
-| small power installation | building wire MAT-095 is Proposed; power source, battery and control equipment appear only in market catalogues and F22D does not say whether they are part of the installation |
-| power wiring run | building wire MAT-095 is Proposed (1 BVU per foot is a Proposed value); quantity per foot of run undefined |
+| hand-dug well, lined | lining stone MAT-050 and mortar MAT-049 exist; binder MAT-100 is a DR-14 form; quantity per foot undefined |
+| water distribution, trenched | pipe MAT-093 and MAT-094 have approved forms under DR-14; quantity per foot of line undefined |
+| latrine pit and shelter | timber MAT-001 and nail MAT-016 exist; no lining or fixture requirement stated; MAT-096 is a DR-14 fixture form |
+| septic or sanitation system | no tank record; MAT-093 and MAT-094 pipe and MAT-096 fixture have approved forms; no quantities |
+| small power installation | building wire MAT-095 has a DR-14 form. The power source, battery and control equipment appear only in market catalogues and F22D does not say whether they are part of the installation |
+| power wiring run | building wire MAT-095 has a reference of 1 BVU per foot under RF-05; quantity per foot of run undefined |
 | gravel track or road | gravel MAT-048 exists (trade unit cubic yard in F22H); depth of surfacing undefined, so volume cannot be computed |
 | post-and-rail fence | timber MAT-001 (board foot is a Proposed trade unit) and nail MAT-016 exist; posts and rails per foot undefined; no fence wire record |
 

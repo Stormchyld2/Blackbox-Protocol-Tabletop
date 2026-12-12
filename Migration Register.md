@@ -2238,3 +2238,37 @@ After 1dc3153. Game Master Rules now joins independently retained F11 §§4–5,
 ### R-03 — Align infrastructure lookups with approved forms and prices — 2026-12-12
 
 Cross-check after a661751. F22D §§1–4 and 6.4 now direct play to the extended scales, optional F22C maintenance, F22F functions, D1 leads, DR-14 forms and RF-05/07 prices. In particular MAT-095 has an established reference per foot but no approved quantity per foot of infrastructure. RF-38/42/43 calibration, quantities and method applicability remain distinct. No new infrastructure costs or approval of unavailable equipment.
+
+### R-03 infrastructure references and preliminary remediation matrix — 2026-12-12
+
+Work baseline d277dc5388bd69896cb64a5c7dd039fdbb196d20. Retain the original audit at 031e9c2. This entry supersedes earlier pending labels only within the stated decisions. Following 0ba0073 the six corresponding infrastructure rows now carry the form and pricing distinctions explicitly. Source authority and exclusions remain unchanged.
+
+#### Remediation matrix PA-01 through PA-10
+
+| ID and original gap | Authority | Implemented and verified | Residual consequence | Status |
+|---|---|---|---|---|
+| PA-01 individual assessments | F09/F10, R-01.1–3 | 5761b13. Checked 550 × 5 for progression, prerequisites and rubric mapping. Expanded exception ranges match exactly 240 absent summaries. | Individual assessments unavailable. Check 17 additional dependent chains. Missing mandatory evidence leaves a project pending. No player technical demonstrations. | Partial, PP-006 open |
+| PA-02 encounter and specialist omissions | F11 §§4–5, F12, F15, R02, GM-06 | a661751 shared time, interruption and evidence handoff. Two rounds plus three seconds give 15 seconds for all participants. | Excluded F12 and F15 material, A2.2 omission and unconfirmed GM-02 preclude full exercise coverage. | Partial, restricted |
+| PA-03 five-pound rice | R-02, Agriculture §5c-ii, F18C §3 | 90abf00 through d277dc5, 1dc3153. 4.13903037625 per dry bag. Four fit a remaining 19.2, five do not. | Actual stock, access and previous purchases still matter. | Resolved at rule level |
+| PA-04 package yields | R-02, F17/F20/F21 | 2d590f1 crosswalk. 45 of 45 references mapped to nine relevant proposed projects. One pack at 27 oz cannot meet 32 oz. | Lot identity, usable counts, viable seed and crop rates unresolved. D8 pending. | Partial |
+| PA-05 construction gates and quantities | R-03, F22D, DR-14, F22H §9 | 8ca684d, 0ba0073 and current rows. No required lead means no affected work. Checked 14 named and two generic budgets. Changing a 38.4 share to 39.4 failed the total check. | Detailed bills, unsupported assemblies and rates still block affected procurement. | PP-015 resolved, PP-016 partial |
+| PA-06 seasonal capacity | RF-87, D-94A, F20D §§15–16 | 7d0a6fb seasonal ledger. Four quarterly ceilings plus residual fit 266 including household work. Late effort cannot cure a missed planting window. | Unspecified activity shares and timing can prevent exact supported area. | Partial, PP-022 open |
+| PA-07 third-day water | F19/F20, 6167cf1 | 1dc3153 verified two days leave one water day. Only a detour consumes it. | No shortage on the supplied last day. Human timing untested. | Corrected fixture |
+| PA-08 duplicate purchase | F17/F18, 6167cf1 | 1dc3153 verified B1.4 quotes, B1.5 settles once or no exchange. | No outstanding transaction defect identified in that sequence. | Corrected fixture |
+| PA-09 maintenance, utilities and affordability | F22C §6d, F22F D3/D4, F22G §§13–17 | 8ca684d and 1dc3153 separate optional upkeep, services, obligations and housing. R 200 at 99 vs 100 changes step to backlog. Unavailable required water stops service. | Facility calibration, specialist staffing and low-tier wage review outstanding. Missing unit values leave valuation floors. | Partial, PP-018–020 |
+| PA-10 competing authority and visibility | F17B, F18, F18C, RF-106, F22G §9a | 1dc3153. Compared all 173 local units, reconciled three aliases and separated 123 distinct review differences by field. | Revision citations, publication clearance, provisional classifications and 40 holds remain. No inferred seller stock. | Partial, PP-029 open |
+
+#### Consolidated author decision register
+
+| Decision | Scope and evidence needed | Until decided |
+|---|---|---|
+| AD-1 | Individual assessment authority where independently permitted evidence cannot be established. Any substitute would require separate authorship and approval. | Preserve missing cases and all restrictions. No certification by hours alone. |
+| AD-2 | Adopt crop-specific seed rates or verified product conventions only with supporting data. Decide D8 recipe and held output status separately. | Count actual identified stock. No generic viable yield or new product. |
+| AD-3 | Calibrate CMU scale, four profiles, building assignments, shed/cabin areas and bulk lots against approved itemized examples. Resolve the one-BVU source difference, uncertain infrastructure rates and missing bills including tanks and fencing. | Use §7 ordinary scope and actual quantities. No CMU exchange rate. |
+| AD-4 | Decide crop activity shares, timing within quarters, any extra missed-window effects and peak allocation where observed work is insufficient. | D-94A only. No equal split, extra penalty or added field capacity. |
+| AD-5 | Review maintenance threshold balance, utility defaults, competency mapping, productive-value cap and wage calibration including RF-32/61. | Keep the current rules and optional detail separate. No new maintenance charge. |
+| AD-6 | Determine authority for conflicting legacy revisions, disputed audience fields, holds and remaining proposed market assumptions. | Retain each review field and the restrictive disclosure boundary. No blanket release. |
+
+**Paper readiness.** Core can use posted purchases, lifestyle and the common evidence procedure. Signal Lost adds access, market limits and accepted settlement. Dead Zone uses the separate BVU, lot, household and facility records. Character Sheets pp. 1–5 support initiative and conditions, advancement, stock, funds and interests respectively, with existing activity and encounter trackers. No new required sheet, executable, account or external calculation service. Physical fit is untested. The added GM passages are paired. No reassignment of publication audience.
+
+**Next verification.** Independent review can begin now on retained procedures with the matrix as exceptions. Before unrestricted coverage, resolve the evidence, takeoff and seasonal dependencies above or explicitly bound those exercises. For human sessions prepare paper sheets and trackers, record access and seller stock, select supported training and project examples and retain elapsed-time and consumption ledgers. Exclude A2.2, log unavailable prerequisites, compare actual timing and do not score unrun scenes. No human results, publication clearance or authority cutover claimed.
