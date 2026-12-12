@@ -1695,3 +1695,12 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `Rules/Combat-and-Health/F12-Combat.md` — `d083350a4e316d9e64b6fbeda8d585f18229e8a1`
 
 Destination `Rules and Mechanics/Combat.md`, commit `15f805a613e8509dcc387a94872705918fcee602`. Complete file readback matched the submitted text at the commit and on main. Both sections verbatim, including action costs, tie outcomes, escape, four chase bands and the no-automatic-damage rule. Supplies the F12B references for held and restrained states and vehicle chases. Other mixed F12 material remains partial. No equipment procedures transferred. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover Divergent Futures campaign material requirements — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `Publications/Divergent-Futures/DIVERGENT-FUTURES.md` — `42a9d233846d1012cb4814e09e834b90574c7e23`
+
+Destination `Game Master/Campaign Management.md`, commit `0c714b7a996267f574f1e5a0ca8509b4a0683e0c`. Complete file readback matched the submitted text at the commit and on main. GM publication brief only. Preserves shared-start preference, printable materials, character options and recovery paths. No new campaign, release or change of authority. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
