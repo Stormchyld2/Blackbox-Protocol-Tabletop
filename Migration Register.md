@@ -2091,3 +2091,7 @@ No changes to the supplied allocation chart, competency or advancement mechanics
 ### CC-02 — Personal Traits — 2026-12-12
 
 F07A and the page 5 specification now allow a blank Personality Traits field or two to four player-chosen traits, including original descriptions. Players may revise them during play. No occupational restriction, creation cost, mechanical bonus, penalty or required behavior. Existing findings and printable forms remain unchanged.
+
+### CC-03 — Personality Trait Catalogue — 2026-12-12
+
+Author approved the [F07A catalogue](Rules%20and%20Mechanics/Character%20Creation.md#personality-traits) for Core, Signal Lost and Dead Zone. Replaced the short sample list with 60 unique traits in six categories of ten and four illustrative behaviors. The existing page 5 field supports CC-02 unchanged. Players retain control and can leave it blank, choose or write two to four traits and revise them during play. No mechanical dependencies or changes to Resolve. All outstanding remediation findings remain open where previously recorded.

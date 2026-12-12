@@ -407,18 +407,31 @@ Use the existing prompts to describe who this person is away from work. Write a 
 
 #### Personality Traits
 
-You may leave **Personality Traits** on page 5 blank or record **two to four** traits. Choose from the examples below, write your own or mix both. Your occupation never determines your traits. You can revise them as your character changes during play.
+In Core, Signal Lost and Dead Zone, you may leave **Personality Traits** on page 5 blank or record **two to four** traits. Choose from any category, write your own or mix both. The categories only help you browse. You can revise your traits as your character changes during play.
 
-Traits cost no creation points and give no mechanical bonuses, penalties or automatic rewards. You decide how your character acts in every scene. A cautious character can still take a risk for a friend.
+| Temperament | Social | Principles | Outlook | Habits | Emotional |
+|---|---|---|---|---|---|
+| Calm | Outgoing | Honorable | Optimistic | Methodical | Compassionate |
+| Impatient | Reserved | Loyal | Pessimistic | Spontaneous | Sensitive |
+| Patient | Diplomatic | Principled | Realistic | Organized | Resentful |
+| Impulsive | Confrontational | Honest | Idealistic | Disorganized | Forgiving |
+| Cautious | Friendly | Deceptive | Pragmatic | Disciplined | Jealous |
+| Adventurous | Aloof | Generous | Curious | Carefree | Affectionate |
+| Stubborn | Humorous | Self-interested | Skeptical | Industrious | Detached |
+| Adaptable | Competitive | Fair-minded | Hopeful | Perfectionist | Empathetic |
+| Assertive | Cooperative | Humble | Cynical | Easily distracted | Anxious |
+| Hesitant | Independent | Arrogant | Ambitious | Dependable | Cheerful |
 
-| Trait | What it might look like |
+**Roleplaying examples.** The GM may use traits to suggest situations and opportunities. You decide how your character responds, even when that means acting contrary to a recorded trait.
+
+| Trait | Example behavior |
 |---|---|
-| Curious | Collects questions in the margins of a notebook. |
-| Reserved | Shares personal news with one trusted friend first. |
-| Generous | Notices who has been left out of an invitation. |
-| Cautious | Likes to have a second plan. |
-| Playful | Invents names for familiar landmarks. |
-| Principled | Remembers promises even when others forget. |
+| Loyal | Stands by friends during difficult circumstances. |
+| Skeptical | Questions unsupported claims. |
+| Stubborn | Reluctant to abandon a decision. |
+| Compassionate | Concerned about the suffering of others. |
+
+Traits are independent of occupation, attributes, skills and competencies. They neither cost nor award creation points. They give no modifiers, bonuses, penalties, competencies, qualifications or specializations. They never restrict occupational selection or advancement and never automatically award Resolve or other resources.
 
 The optional Resolve module retains its own conditions. Where applicable, reference persistent psychological conditions already established under F14 and their current status. A trait never creates a condition.
 
