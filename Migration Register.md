@@ -886,3 +886,12 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `Resources/GM-Support/GM-06-INVESTIGATION-AND-EVIDENCE-REFERENCE.md` — `f83b60a2bdc1307967bd38037a554cc1fc0c1a13`
 
 Destination `Rules and Mechanics/Investigation.md`, commit `9545d63e6379cf4a503e6584cea620e42fb44a1c`. Complete file readback matched the submitted text at the commit and on main. F15, R01–03 and F26. Retained the player handout disclosure restriction. Preserved tabletop content and source status as a desk aid within the owning subject. Source paths kept in governance or replaced by subject references. No rule precedence or calibration conflicts resolved. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover GM-07 social interaction reference — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `Resources/GM-Support/GM-07-SOCIAL-INTERACTION-REFERENCE.md` — `380bebf98cf65a59294f52eb447679e9ff4b1b84`
+
+Destination `Rules and Mechanics/Social Interaction.md`, commit `b3d6c1294cb9cf2efb79448568e9c3d624014f26`. Complete file readback matched the submitted text at the commit and on main. F16, R01–03, F18 and F23–24. Preserved tabletop content and source status as a desk aid within the owning subject. Source paths kept in governance or replaced by subject references. No rule precedence or calibration conflicts resolved. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
