@@ -645,3 +645,14 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `World/Travel/CORE-TRAVEL-AND-TRANSPORTATION.md` — `648485e5004131657e11d108feed6be9631ce2ea`
 
 Destination `Rules and Mechanics/Travel and Environment.md`, commit `9507399318db7a407b5ab8c2fb0a4310447fec68`. Complete file readback matched the submitted text at the commit and on main. Complete three-era travel source including calculation, planning averages, examples and journey times. Expanded averages remain provisional. Vehicle calibration and consistency with F19A/B remain open. Separate pending item: F25 catalogue transfer blocked by public-repository review. No anomaly content transferred. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover Player Handbook foreword and table materials — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `Publications/Players-Handbook/Front-Matter/F05-creators-foreword.md` — `7bf48f1b41513a777da5fb1020b1b143fbc35430`
+- `Publications/Players-Handbook/Front-Matter/F07-how-to-use-this-book.md` — `c3de01ca4433e2562377f767d020c5a28c3b73db`
+- `Publications/Players-Handbook/Front-Matter/F08-what-you-need-to-play.md` — `027d5340d08f6b6521fa651212b824e7fc4a541e`
+
+Destination `Publications/Player Handbook.md`, commit `d45b1a8a44f67c191317a97e132ccebef8871c96`. Complete file readback matched the submitted text at the commit and on main. F05 intact. F07 book promotion and F08 digital modes excluded. Preserved paper requirements and optional materials. F01 disclosure and F03 publication metadata deferred. Derivative manuscript only. Chapter references and consistency with owning rules remain unverified. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
