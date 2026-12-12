@@ -69,7 +69,7 @@ Source: [Rules/Foundation/F02-SETTING-STRUCTURE.md](https://github.com/Stormchyl
 ### Preliminary cross-cutting decisions
 - Approved: three settings form a forward-only campaign timeline (Blackbox Protocol → Signal Lost → Dead Zone); new campaigns may start in any setting; collapse remains optional for contemporary campaigns. Reconstruction does not reverse the timeline.
 - Approved: transitioning characters face meaningful deficits in skills and abilities required by unfamiliar circumstances. Prior experience is not automatically equivalent to new competencies. Dead Zone must provide broader opportunities to learn diverse survival, production and reconstruction skills. Distinguish native starting characters from transitioning survivors. Exact deficit, retraining, transfer and advancement mechanics pending.
-- Approved: starting skill percentage equals half governing attribute before occupational bonuses and personal skill points. Exact rounding, attribute allocation and caps pending.
+- Approved: starting skill percentage equals floor(governing attribute’s Base/2) before occupational bonuses and personal skill points. See [Attributes](Attributes.md) and [Skills](Skills.md) for current limits.
 - Approved: flexible career paths, grounded professional advantages, D20 secondary circumstance system, deterioration and reconstruction as meaningful gameplay. GM tracks world state with printable tabletop trackers.
 - User proposes separate Dead Zone starting rules and a cross-setting transition guide; working title Transition Handbook proposed, final scope/name pending.
 - Fourteen main occupations requested earlier; specific roster, backgrounds, universal skill list, signature perk rules, pressure and injury mechanics remain unresolved. Return to F02 before continuing F08.
@@ -251,7 +251,10 @@ Status: **Approved sequencing 2026-11-25; approved definitions plus marked Propo
 | Alternative attribute | A justified different governing attribute for one task; adjustment floor(alt/2) − floor(default/2). | 3.1, R03 |
 | Armor rating | 0–3 protection against the harm types it covers; several worn pieces add together, capped at 3 (approved; playtest required). | 4.2 |
 | Assistance | Up to two helpers each +5 (total +10). | R02 |
-| Attribute | One of STR, CON, DEX, INT, PER, WIL, PRE; creation total 350, range 15–80. | 1.1 |
+| Attribute | One of STR, CON, DEX, INT, PER, WIL, PRE; creation Base total 350, range 15–80. | 1.1 |
+| Base | Permanent attribute including earned advancement. | F07 |
+| Modifier (attribute) | Net authorized temporary adjustment after stacking limits. Situational check penalties stay separate unless explicitly authorized. | F07 |
+| Effective attribute | Base + Modifier, calculated for direct checks and attribute inputs to derived statistics below. | F07, R01 |
 | Blackbox Protocol era | The contemporary era (default year 2026). | 9.1 |
 | Carry reference | STR × 1.10231 lb (original definition STR × 0.5 kg); not a hard maximum. | 3.4 |
 | CCDD | Career and Competency Development system. | CCDD-01 |
@@ -286,7 +289,7 @@ Status: **Approved sequencing 2026-11-25; approved definitions plus marked Propo
 | Round | Six seconds. | 4.1 |
 | Shortage counter | Per-category count of unmet daily needs. | 7.3 |
 | Signal Lost | Crisis and infrastructure deterioration era. | F02.01 |
-| Skill | One of 30 general skills; base = half governing attribute. | 1.3 |
+| Skill | One of 30 general skills; base = floor(governing attribute’s Base/2). | 1.3 |
 | Stamina | floor((CON+WIL)/2), spendable physical reserve. | 3.4 |
 | Stress | 0–100 pressure record, separate from HP and stamina. | 4.4 |
 | Dead Zone | Sustained collapse and reconstruction era. | F02.01 |
