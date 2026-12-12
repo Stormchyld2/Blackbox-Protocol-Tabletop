@@ -986,3 +986,13 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `data/dead-zone/settlement-payments.proposed.json` — `bc19802979c2d7b2c57fdfa92b519ed4be39c8ae`
 
 Destination `Inventory/Dead Zone Inventory.md`, commit `9f6a7a244ae8edf724f7d3df40a9b0f0f7db54c9`. Complete file readback matched the submitted text at the commit and on main. Matched all 78 settlement IDs, names, regions and economic anchors to the directory. Retained payment methods, currency IDs, primary modes, issuer scope, redemption and consent constraints. Uniform terms stated once. No universal exchange rate or price adopted. Proposed only. Commercial publication approval, operations and private identities remain separate. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover the optional F25 anomaly catalogue — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `World/Setting/ANOMALY-CATALOGUE.md` — `f5af9bdd01427189c219c4e529d82b7cfbb625b6`
+- `Publications/Anomaly-Compendium/ANOMALY-COMPENDIUM.md` — `b87cb3bc19b757afd4d38ae8f15c4734b65dd21f`
+
+Destination `Rules and Mechanics/Optional Rules.md`, commit `08963df0ea02123f5141b6afd9ec323a4d55ee7a`. Complete file readback matched the submitted text at the commit and on main. Owner explicitly authorized public migration of fictional GM material on 2026-12-12, with publication boundaries preserved. Supersedes prior visibility hold. All twelve dossiers, original status, template, six categories, F14 clarification and proposed interpretation guidance retained. Omitted digital enhancement, redundant scope, production and test instructions. Artwork and handouts pending. No human playtest claimed. Mixed dossier material bounded GM-only. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
