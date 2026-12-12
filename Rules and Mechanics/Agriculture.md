@@ -116,6 +116,18 @@ The author approved the energy bases in 5c on condition that each record was ver
 | DZ-LOCAL-142 | Smoked fish | lb | chinook salmon, smoked (lox) 0.26535153645 |
 | DZ-LOCAL-155 | Vinegar | US qt | cider vinegar 0.10038 |
 
+## 5c-ii. R-02 — Additional food conversions (author-approved 2026-12-12)
+
+These are fictional gameplay reference conventions under the existing 2,000 kcal energy-equivalent method. Keep exact fractions; the reference pound is 453.59237 g. No price or nutritional adequacy change.
+
+| Catalogue ID | Reference | Ration equivalents |
+|---|---|---|
+| EXP-0017 | Five-pound net bag, dry long-grain white rice; 365 kcal/100 g standardized energy basis | 4.13903037625 per bag |
+| DZ-LOCAL-059 | Unidentified whole fish, 45% edible yield, 100 kcal/100 g edible flesh | 0.10205828325 per gross lb |
+| DZ-LOCAL-140 | Unidentified in-shell mollusks, 15% edible yield, 80 kcal/100 g edible meat | 0.0272155422 per gross lb |
+
+The rice energy basis and generic fish and mollusk values are adopted game reference assumptions. Identified species-specific approved edible-energy values supersede generic values when applicable; apply edible yield only once. The existing edible fish and shucked shellfish conversions remain unchanged. In-shell weight must be recorded; no default sale package size is created. Crustaceans need their own applicable reference. Cooking water contributes no energy. Use these quantities in the F18C purchase ceiling and F20 consumption ledger; no additional stock or nutrition benefit is created.
+
 ## 5d. Food price policy and comparison (approved 2026-12-08; the comparison table is PROPOSED)
 **Policy.** All catalogue food prices and BVU valuations are retained. The approved anchor is unchanged: **1 BVU is the reference value of a standard adult daily food ration.** The anchor is not redefined around the market price of grain. Energy-ration equivalence, nutritional adequacy and market exchange value are three separate concepts. Grain (1.33 BVU per energy-ration equivalent) serves as the **reference subsistence cost comparison**; it is not a nutritionally complete diet and not a mandatory pricing standard for other foods.
 
