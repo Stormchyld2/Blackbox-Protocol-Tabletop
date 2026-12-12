@@ -949,3 +949,12 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `World/Equipment-and-Commerce/DZ-LOCAL-CANDIDATE-ASSESSMENT.proposed.json` — `91f165a8c3f661a71c3e8e0b4c260f81b641a360`
 
 Destination `Rules and Mechanics/Inventory Rules.md`, commit `be2fea7a0ab25fdf0d3f233c95b9e05668722c12`. Complete file readback matched the submitted text at the commit and on main. All 173 unique items, activation factors and 2046 and 2051 state counts. Repair materials and wash basins lack a resource basis. All production start dates unresolved, all defaults unassessed. No stock implied or R11 defaults applied. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover the R9 vehicle profile overlay — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `World/Equipment-and-Commerce/MARKET-VEHICLES-R9.json` — `1ea3603ba9304bf97c176db32e0c17eab9b5a60d`
+
+Destination `Rules and Mechanics/Inventory Rules.md`, commit `7aac4494747ac2da77fd3dbc84c583494b277457`. Complete file readback matched the submitted text at the commit and on main. All 130 records. 82 existing candidates, 15 towed assets, 17 specialist fits and 16 without approved profiles. Dashes preserve empty values. No new profiles or automatic approvals. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
