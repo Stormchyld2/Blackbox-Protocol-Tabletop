@@ -1566,3 +1566,12 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `Publications/Homebrew-Creators-Guide/HOMEBREW-CREATORS-GUIDE.md` — `acc852b7ef58c5b758ef7057b6446b05f7283545`
 
 Destination `Publications/Game Master Handbook.md`, commit `05fed4094ea377520a4f1a98f110175aae261afe`. Complete file readback matched the submitted text at the commit and on main. GM draft and proposed placement kept GM-only. Related design inputs cover era transitions, investigation and homebrew. No new mechanics, publication or license. Omitted digital options, cross-repository paths, test commands and repetitive production boilerplate. Historical twelve-title scope versus later additions remains open. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover the Player Handbook credits and reader notices — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `Publications/Players-Handbook/Front-Matter/F03-credits-copyright-publication.md` — `0712825786647a687654d15f2714ec9d517c32a7`
+
+Destination `Publications/Player Handbook.md`, commit `6129b2fa317ccc4198548a378f9a8829a81a0334`. Complete file readback matched the submitted text at the commit and on main. Preserved F03 front matter including copyright, creator credit, fictional setting and reader notices. Appended for recovery only, front matter ordering pending. Stated intention for a separate SRD is not a license grant or an SRD release. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
