@@ -482,3 +482,19 @@ Use F19B for other pace and transport values. Blocked terrain is impassable unti
 | 45 | 2 | 4 | 8 |
 | 60 | 2 | 5 | 10 |
 Unburdened cumulative costs, not additive per row. Apply existing modifiers before rounding; charge only the increase in rounded cumulative expenditure at each checkpoint of a continuous activity. Four 15-minute Steady segments cost 2 total. Stops do not count as movement. At zero stamina stop strenuous travel; F13 recovery unchanged. See F19B for exact accounting and scope.
+
+
+---
+
+**GM ONLY — BEGIN**
+
+## Vehicle record format
+Vehicles are equipment (A1) with extra fields. Mass, price and capacity values come from the research layer in the equipment catalogue (still TBR); the gameplay layer below is fictional.
+- Fields: ID, name, category, passengers, cargo mass, **speed band** (slow, ordinary, fast), terrain suitability (road, rough, off-road, water), fuel or power use (units per day of travel, tracked as uses, F20), required skill (Vehicle Operation, or Animal Husbandry for animals), repair scale (B2 project scale), harm profile for collisions (Section 4.2 environmental, D20 harm profile by speed band: slow Low, ordinary Moderate, fast High to Extreme), armor, condition (usable, degraded, unusable).
+- Travel uses F19 as written: the GM declares segment speed before departure. No default speeds are approved yet, so none are given here, and no new travel rules are introduced.
+- Initial vehicles are the EQ-001+ transport entries (bicycle through riding horse).
+
+
+Approved direction, 2026-11-25. Provisional historical format. See the separate travel calibration for later guidance.
+
+**GM ONLY — END**
