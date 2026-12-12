@@ -689,6 +689,24 @@ Use Block 4 for ordinary work. The proposed crosswalk below and the proposed Cor
 | SKU-EQ-072 | EQ-072 | MAT-063 | 1 | count | conditional | verify actual food-contact suitability, clean condition and compatible intended use; reusable equipment remains the same F17 instance; no extra lot created | 2250 | existing whole container quote, not a new generic material price |
 | SKU-EQ-073 | EQ-073 | MAT-063 | 1 | count | conditional | verify actual food-contact suitability, clean condition and compatible intended use; reusable equipment remains the same F17 instance; no extra lot created | 2500 | existing whole container quote, not a new generic material price |
 
+### R-02 package accounting clarification — author-approved 2026-12-12
+
+The following fictional inventory conventions govern the listed generic packages. Verified lot-specific net quantities supersede defaults. Only compatible, identified contents may be credited to an otherwise eligible approved recipe. No price, recipe output or new material authorization is established. Record consumption once; do not retain both a complete package and its consumed or separated contents as additional stock.
+
+| Archetype | Reference accounting |
+|---|---|
+| EQ-078 | Twelve cans; default usable food 12 oz per can (144 oz per case), only for compatible ingredients. Existing ration equivalents unchanged. |
+| EQ-077 | Nine bars; default usable food 3 oz per bar (27 oz per pack). Existing ration equivalents unchanged. |
+| EQ-089 | Four identified packets per generic set. Viable seed count and crop-specific planting capacity remain separate requirements. |
+| EQ-124 | 800 oz net usable feed per identified compatible 50 lb bag; no human ration credit. |
+| EQ-129 | 640 oz net mature compost per identified 40 lb compost bag; fertilizer does not qualify as compost. |
+| EQ-143 | Identified compatible contents only; no automatic component count from package mass. |
+| EQ-046 | One roll and separately recorded consumable contents; no automatic count or interchangeability. |
+| EQ-008 | One equipment kit; only identified eligible contents are recorded separately, without duplicate credit. |
+| EQ-071 | One installed functional element; no automatic spare. Record verified compatible replacements separately. |
+
+The legacy unresolved SKU table below retains original provenance. The fixed conventions above supersede only the corresponding generic quantity gaps. Any item-specific uncertainty, unknown contents, missing compatibility evidence, viable seed counts and recipe requirements remain unresolved until independently established. These conventions are not real-world product specifications.
+
 ### Unresolved package references
 
 | Sku | Archetype | Candidate materials | Status | Reason |
