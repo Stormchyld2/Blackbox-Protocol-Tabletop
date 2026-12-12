@@ -134,3 +134,523 @@ Stable recipe ID/version, discipline, era feasibility, output EQ/SKU or material
 7. Integrate Core, Signal Lost, Dead Zone and Equipment/Survival compendiums; publication integration remains pending.
 
 Open decisions: exact competency mappings, durability calibration, material catalogue, actual recipes and prices, supplier acceptance thresholds, corporate survival, and publication chapter placement. No recipes or new mechanical bonuses are authorized by this mapping alone.
+
+
+---
+
+## Crafting disciplines and material lots — Proposed
+
+- **Status** — proposed content; no new mechanics or prices
+
+### Units
+
+- **Oz** — mass ounce; 16 oz = 1 lb
+- **Fl oz** — US fluid ounce; never convert to mass without explicit supported conversion
+- **Count** — whole item; package conversion must be explicit
+
+### Disciplines
+
+#### CRD-01 · Carpentry and woodworking
+
+- **ID** — CRD-01
+- **Name** — Carpentry and woodworking
+- **Scope** — Product woodworking distinct from structural assembly.
+
+##### Competencies
+
+| ID | Name |
+|---|---|
+| G-055 | Woodworking |
+| G-041 | Carpentry |
+| G-048 | Hand tool use |
+| G-058 | Adhesives and fastening |
+| DZ-G-091 | Manual sawmilling |
+
+##### Equipment refs
+
+| ID | Name |
+|---|---|
+| TL-0014 | Hardline Tools 25 ft tape measure |
+| TL-0016 | Hardline Tools 12-inch combination square |
+| TL-0017 | Hardline Tools 24-inch bar clamp |
+| TL-0020 | Hardline Tools 1-inch wood chisel set |
+| TL-0022 | Hardline Tools 18-inch hand saw |
+| EQ-029 | Claw hammer |
+| EQ-030 | Hand saw |
+
+#### CRD-02 · Blacksmithing
+
+- **ID** — CRD-02
+- **Name** — Blacksmithing
+- **Scope** — Forge and suitable supervised facility required separately; nonweapon scope.
+
+##### Competencies
+
+| ID | Name |
+|---|---|
+| G-052 | Blacksmithing fundamentals |
+| G-051 | Metalworking fundamentals |
+| G-060 | Workshop safety |
+| DZ-G-029 | Hand tool manufacturing |
+
+##### Equipment refs
+
+| ID | Name |
+|---|---|
+| TL-0003 | Hardline Tools 16 oz ball-peen hammer |
+| TL-0018 | Hardline Tools 6-inch bench vise |
+| TL-0019 | Hardline Tools 12-inch flat file |
+
+#### CRD-03 · Metalworking and fabrication
+
+- **ID** — CRD-03
+- **Name** — Metalworking and fabrication
+- **Scope** — Welding only when appropriate facility and qualification established; no operational instructions.
+
+##### Competencies
+
+| ID | Name |
+|---|---|
+| G-051 | Metalworking fundamentals |
+| G-054 | Sheet metal fabrication |
+| G-053 | Welding fundamentals |
+| G-060 | Workshop safety |
+
+##### Equipment refs
+
+| ID | Name |
+|---|---|
+| TL-0018 | Hardline Tools 6-inch bench vise |
+| TL-0019 | Hardline Tools 12-inch flat file |
+| TL-0023 | Hardline Tools 12-inch hacksaw frame |
+| TL-0034 | Forgewell portable welding machine |
+| TL-0035 | Forgewell welding helmet |
+| TL-0036 | Forgewell steel welding clamp set |
+
+#### CRD-04 · Leatherworking
+
+- **ID** — CRD-04
+- **Name** — Leatherworking
+- **Scope** — Leather-specific hand tools/patterns not established by field sewing kit alone.
+
+##### Competencies
+
+| ID | Name |
+|---|---|
+| G-057 | Leatherworking |
+| DZ-G-037 | Traditional tanning |
+| DZ-G-016 | Working animal harness maintenance |
+
+##### Equipment refs
+
+| ID | Name |
+|---|---|
+| TL-0074 | Trailforge field sewing repair kit |
+| TL-0024 | Hardline Tools 6-inch utility knife |
+
+#### CRD-05 · Sewing and textiles
+
+- **ID** — CRD-05
+- **Name** — Sewing and textiles
+- **Scope** — Core repair scope; garment manufacture needs appropriate specialty.
+
+##### Competencies
+
+| ID | Name |
+|---|---|
+| G-056 | Sewing and textile repair |
+| DZ-G-034 | Hand spinning |
+| DZ-G-035 | Hand weaving |
+| DZ-G-038 | Clothing manufacture |
+
+##### Equipment refs
+
+| ID | Name |
+|---|---|
+| TL-0074 | Trailforge field sewing repair kit |
+| TL-0024 | Hardline Tools 6-inch utility knife |
+
+#### CRD-06 · Electronics
+
+- **ID** — CRD-06
+- **Name** — Electronics
+- **Scope** — Low-risk external accessory or de-energized service only; conceptual knowledge not repair qualification.
+
+##### Competencies
+
+| ID | Name |
+|---|---|
+| G-071 | Electrical fundamentals |
+| G-075 | Electrical troubleshooting fundamentals |
+| G-072 | Battery systems |
+
+##### Equipment refs
+
+| ID | Name |
+|---|---|
+| TL-0079 | Voltaris Technologies 32-bit precision driver kit |
+| TL-0080 | Voltaris Technologies plastic spudger set |
+| TL-0083 | Voltaris Technologies digital multimeter |
+| TL-0088 | Voltaris Technologies 24-inch ESD work mat |
+| TL-0092 | Voltaris Technologies precision tweezer set |
+
+#### CRD-07 · Mechanical repair
+
+- **ID** — CRD-07
+- **Name** — Mechanical repair
+- **Scope** — Select actual fault/task specialty; inventory skill not repair qualification.
+
+##### Competencies
+
+| ID | Name |
+|---|---|
+| G-064 | Mechanical troubleshooting |
+| G-067 | Lubrication and bearings |
+| G-059 | Small appliance repair |
+| G-062 | Small engine maintenance |
+| G-068 | Bicycle maintenance |
+| G-070 | Spare parts management |
+| G-197 | Consumer product repair |
+
+##### Equipment refs
+
+| ID | Name |
+|---|---|
+| EQ-053 | Toolbox (full set) |
+| TL-0011 | Hardline Tools 14-piece combination wrench set |
+| TL-0012 | Hardline Tools 40-piece socket and ratchet set |
+| TL-0018 | Hardline Tools 6-inch bench vise |
+
+#### CRD-08 · Automotive repair
+
+- **ID** — CRD-08
+- **Name** — Automotive repair
+- **Scope** — Routine servicing and non-safety-critical tasks; vehicle-specific parts and authorized facility.
+
+##### Competencies
+
+| ID | Name |
+|---|---|
+| G-061 | Automotive maintenance |
+| G-064 | Mechanical troubleshooting |
+| G-067 | Lubrication and bearings |
+
+##### Equipment refs
+
+| ID | Name |
+|---|---|
+| TL-0012 | Hardline Tools 40-piece socket and ratchet set |
+| TL-0013 | Hardline Tools 1/2-inch torque wrench |
+| TL-0046 | Axleford OBD-II diagnostic scanner |
+| TL-0048 | Axleford oil filter wrench set |
+
+#### CRD-09 · Cooking and food production
+
+- **ID** — CRD-09
+- **Name** — Cooking and food production
+- **Scope** — Food safety gate where appropriate; fictional resource results not preservation instructions.
+
+##### Competencies
+
+| ID | Name |
+|---|---|
+| G-001 | Culinary fundamentals |
+| G-002 | Baking |
+| G-003 | Food safety |
+| G-005 | Food preservation |
+| G-006 | Butchery and meat preparation |
+| G-008 | Bulk meal preparation |
+| DZ-G-085 | Food dehydration systems |
+| DZ-G-012 | Traditional dairying |
+
+##### Equipment refs
+
+| ID | Name |
+|---|---|
+| EQ-076 | Cookset |
+| EQ-126 | Food dehydrator |
+| EQ-127 | Canning and preserving kit |
+| TL-0065 | Hearthroot canning jar lifter and funnel kit |
+
+#### CRD-10 · Brewing and fermentation
+
+- **ID** — CRD-10
+- **Name** — Brewing and fermentation
+- **Scope** — Use food fermentation only; G-005 supports preservation, not automatic fermentation proficiency.
+
+##### Competencies
+
+| ID | Name |
+|---|---|
+| DZ-G-007 | Traditional fermentation |
+| G-003 | Food safety |
+| G-005 | Food preservation |
+
+##### Equipment refs
+
+| ID | Name |
+|---|---|
+| EQ-127 | Canning and preserving kit |
+
+#### CRD-11 · Agriculture and horticulture
+
+- **ID** — CRD-11
+- **Name** — Agriculture and horticulture
+- **Scope** — F20 crop production, F21 only applicable processing; seeds are inputs, not instant harvest.
+
+##### Competencies
+
+| ID | Name |
+|---|---|
+| G-011 | Vegetable gardening |
+| G-012 | Field crop cultivation |
+| G-013 | Soil management |
+| G-014 | Plant propagation |
+| G-015 | Plant pest management |
+| G-016 | Orchard management |
+| G-017 | Greenhouse cultivation |
+| G-199 | Community gardening |
+| DZ-G-001 | Seed saving and seed banking |
+| DZ-G-002 | Crop rotation and intercropping |
+
+##### Equipment refs
+
+| ID | Name |
+|---|---|
+| EQ-089 | Seed packet set |
+| EQ-120 | Hand tool set (garden) |
+| TL-0051 | Hearthroot round-point shovel |
+| TL-0053 | Hearthroot garden hoe |
+| TL-0056 | Hearthroot 8-inch pruning shears |
+| TL-0062 | Hearthroot soil moisture and pH tester |
+
+#### CRD-12 · Animal husbandry
+
+- **ID** — CRD-12
+- **Name** — Animal husbandry
+- **Scope** — F20 animal production; species-specific feed, actual animals, time; no universal yield.
+
+##### Competencies
+
+| ID | Name |
+|---|---|
+| G-018 | Poultry keeping |
+| G-019 | Livestock care |
+| G-020 | Beekeeping |
+| DZ-G-009 | Livestock breeding management |
+| DZ-G-010 | Pasture and forage management |
+| DZ-G-012 | Traditional dairying |
+| DZ-G-013 | Small-scale hatchery management |
+| DZ-G-014 | Animal feed production |
+| DZ-G-015 | Herd health observation |
+
+##### Equipment refs
+
+| ID | Name |
+|---|---|
+| EQ-124 | Livestock feed (bag) |
+| TL-0066 | Hearthroot 12-inch livestock hoof trimmer |
+
+#### CRD-13 · Pottery and ceramics
+
+- **ID** — CRD-13
+- **Name** — Pottery and ceramics
+- **Scope** — Workbench insufficient without proper pottery tools and facility.
+
+##### Competencies
+
+| ID | Name |
+|---|---|
+| DZ-G-027 | Ceramics and pottery |
+| DZ-G-093 | Clay resource assessment |
+| DZ-G-028 | Brick and tile making |
+
+##### Equipment refs
+
+| ID | Name |
+|---|---|
+| TL-0037 | Forgewell 48-inch portable workbench |
+
+#### CRD-14 · Soap and candle making
+
+- **ID** — CRD-14
+- **Name** — Soap and candle making
+- **Scope** — Soap specialty DZ-G-096 also governs prepared-wax candle work (D10, 2026-12-07, proposed); G-003 is not soap/candle qualification; only safe prepared-base project proposals.
+
+##### Competencies
+
+| ID | Name |
+|---|---|
+| DZ-G-096 | Traditional soap making |
+| G-060 | Workshop safety |
+
+##### Equipment refs
+
+| ID | Name |
+|---|---|
+| TL-0037 | Forgewell 48-inch portable workbench |
+
+#### CRD-15 · Construction and masonry
+
+- **ID** — CRD-15
+- **Name** — Construction and masonry
+- **Scope** — F22 construction authority; F21 component projects only.
+
+##### Competencies
+
+| ID | Name |
+|---|---|
+| G-041 | Carpentry |
+| G-042 | Masonry |
+| G-045 | Painting and finishing |
+| G-046 | Insulation and weatherproofing |
+| G-050 | Site measurement |
+| DZ-G-028 | Brick and tile making |
+| DZ-G-050 | Earthen construction |
+| DZ-G-051 | Dry stone construction |
+
+##### Equipment refs
+
+| ID | Name |
+|---|---|
+| TL-0002 | Hardline Tools 24 oz framing hammer |
+| TL-0014 | Hardline Tools 25 ft tape measure |
+| TL-0015 | Hardline Tools 48-inch box level |
+| TL-0016 | Hardline Tools 12-inch combination square |
+
+#### CRD-16 · Basketry and cordage
+
+- **ID** — CRD-16
+- **Name** — Basketry and cordage
+- **Scope** — Rope repair and assembly distinct from manufacture; no safety rating inferred.
+
+##### Competencies
+
+| ID | Name |
+|---|---|
+| DZ-G-031 | Basketry |
+| DZ-G-030 | Traditional rope making |
+| DZ-G-094 | Natural fiber cordage production |
+| SL-G-003 | Ropework and knotcraft |
+
+##### Equipment refs
+
+| ID | Name |
+|---|---|
+| EQ-045 | Rope 15 m |
+| TL-0075 | Trailforge camp cordage repair kit |
+
+#### CRD-17 · General handicrafts
+
+- **ID** — CRD-17
+- **Name** — General handicrafts
+- **Scope** — Task-specific competency, no blanket craft permission.
+
+##### Competencies
+
+| ID | Name |
+|---|---|
+| G-048 | Hand tool use |
+| G-055 | Woodworking |
+| G-057 | Leatherworking |
+| G-056 | Sewing and textile repair |
+| G-058 | Adhesives and fastening |
+| DZ-G-039 | Paper making |
+
+##### Equipment refs
+
+| ID | Name |
+|---|---|
+| TL-0017 | Hardline Tools 24-inch bar clamp |
+| TL-0024 | Hardline Tools 6-inch utility knife |
+| TL-0074 | Trailforge field sewing repair kit |
+
+### Materials
+
+| ID | Name | Family | Unit | Status | Availability | Lot required | Availability category | Availability basis |
+|---|---|---|---|---|---|---|---|---|
+| MAT-001 | Untreated softwood stock | Wood | oz | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-002 | Untreated hardwood stock | Wood | oz | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-003 | Plywood stock | Wood | oz | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-004 | Wood offcuts | Wood | oz | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-005 | Wood dowel stock | Wood | oz | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-006 | Mild steel stock | Metal | oz | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-007 | Steel sheet stock | Metal | oz | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-008 | Aluminum stock | Metal | oz | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-009 | Aluminum sheet stock | Metal | oz | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-010 | Copper stock | Metal | oz | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-011 | Compatible sorted metal scrap | Metal | oz | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-012 | Wood screw | Hardware | count | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-013 | Machine screw | Hardware | count | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-014 | Nut | Hardware | count | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-015 | Washer | Hardware | count | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-016 | Nail | Hardware | count | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-017 | Rivet | Hardware | count | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-018 | Hinge | Hardware | count | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-019 | Bracket | Hardware | count | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-020 | Compatible bearing | Hardware | count | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-021 | Compatible replacement fastener | Hardware | count | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-022 | Woven cotton cloth | Textile and leather | oz | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-023 | Heavy canvas cloth | Textile and leather | oz | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-024 | Wool fabric | Textile and leather | oz | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-025 | Synthetic fabric | Textile and leather | oz | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-026 | Prepared leather stock | Textile and leather | oz | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-027 | Textile offcuts | Textile and leather | oz | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-028 | Sewing thread | Textile and leather | oz | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-029 | Prepared natural fiber | Textile and leather | oz | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-030 | Yarn | Textile and leather | oz | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-031 | Prepared basketry reed | Textile and leather | oz | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-032 | Compatible prepared wood adhesive | Adhesives and finish | oz | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-033 | Compatible prepared general adhesive | Adhesives and finish | oz | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-034 | Prepared surface finish | Adhesives and finish | oz | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-035 | Prepared paint | Adhesives and finish | oz | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-036 | Prepared soap base | Adhesives and finish | oz | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-037 | Prepared candle wax | Adhesives and finish | oz | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-038 | Compatible external enclosure | Electronics and service parts | count | proposed | C/Ra | Yes | specialist_power | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-039 | Compatible replacement connector | Electronics and service parts | count | proposed | C/Ra | Yes | specialist_power | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-040 | Compatible detachable cable | Electronics and service parts | count | proposed | C/Ra | Yes | specialist_power | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-041 | Compatible service replacement module | Electronics and service parts | count | proposed | C/Ra | Yes | specialist_power | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-042 | Compatible filter element | Electronics and service parts | count | proposed | C/Ra | Yes | specialist_power | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-043 | Compatible gasket | Electronics and service parts | count | proposed | C/Ra | Yes | specialist_power | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-044 | Compatible drive belt | Electronics and service parts | count | proposed | C/Ra | Yes | specialist_power | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-045 | Compatible noncritical replacement part | Electronics and service parts | count | proposed | C/Ra | Yes | specialist_power | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-046 | Prepared clay stock | Masonry and ceramics | oz | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-047 | Sand stock | Masonry and ceramics | oz | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-048 | Gravel stock | Masonry and ceramics | oz | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-049 | Prepared mortar material | Masonry and ceramics | oz | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-050 | Stone stock | Masonry and ceramics | oz | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-051 | Prepared ceramic glaze | Masonry and ceramics | oz | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-052 | Grain | Food and processing | oz | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-053 | Flour | Food and processing | oz | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-054 | Dried beans | Food and processing | oz | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-055 | Fresh produce | Food and processing | oz | proposed | C/Ra | Yes | cold_chain | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-056 | Prepared food ingredient | Food and processing | oz | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-057 | Food-grade salt | Food and processing | oz | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-058 | Food-grade sugar | Food and processing | oz | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-059 | Cooking oil | Food and processing | oz | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-060 | Milk | Food and processing | oz | proposed | C/Ra | Yes | cold_chain | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-061 | Egg contents | Food and processing | oz | proposed | C/Ra | Yes | cold_chain | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-062 | Prepared food fermentation starter | Food and processing | oz | proposed | C/Ra | Yes | cold_chain | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-063 | Food-grade empty container | Food and garden containers | count | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-064 | Compatible container lid | Food and garden containers | count | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-065 | Planting pot | Food and garden containers | count | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-066 | Seedling tray cell | Food and garden containers | count | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-067 | Seed packet | Food and garden containers | count | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-068 | Viable seed | Food and garden containers | count | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-069 | Seedling | Food and garden containers | count | proposed | C/Ra | Yes | cold_chain | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-070 | Growing medium | Agriculture and husbandry | oz | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-071 | Mature compost | Agriculture and husbandry | oz | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-072 | Mulch | Agriculture and husbandry | oz | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-073 | Suitable animal feed | Agriculture and husbandry | oz | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-074 | Suitable animal bedding | Agriculture and husbandry | oz | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-075 | Harvested forage | Agriculture and husbandry | oz | proposed | C/Ra | Yes | cold_chain | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-076 | Potable water | Water and liquid service inputs | fl_oz | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-077 | Nonpotable process water | Water and liquid service inputs | fl_oz | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-078 | Compatible service lubricant | Water and liquid service inputs | fl_oz | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-079 | Compatible cleaning solution | Water and liquid service inputs | fl_oz | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-080 | Compatible abrasive sheet | Miscellaneous workshop | count | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-081 | Compatible sanding pad | Miscellaneous workshop | count | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-082 | Compatible cleaning cloth | Miscellaneous workshop | count | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-083 | Compatible replacement tool handle | Miscellaneous workshop | count | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-084 | Prepared wick | Miscellaneous workshop | count | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+| MAT-085 | Paper sheet | Miscellaneous workshop | count | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
