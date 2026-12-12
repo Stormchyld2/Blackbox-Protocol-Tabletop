@@ -654,3 +654,78 @@ Open decisions: exact competency mappings, durability calibration, material cata
 | MAT-083 | Compatible replacement tool handle | Miscellaneous workshop | count | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
 | MAT-084 | Prepared wick | Miscellaneous workshop | count | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
 | MAT-085 | Paper sheet | Miscellaneous workshop | count | proposed | C/C | Yes | durable_general | R11 category rule (proposed); replaces the placeholder 'contextual GM-established; no fixed era stock' |
+
+
+---
+
+## Container and package crosswalk — Proposed
+
+- **Status** — proposed crosswalk; no inventory or price changes
+- **Source count** — 945
+- **Unmapped policy** — All other listings remain existing equipment/products; no automatic material conversion. A verified quantity, unit, condition, actual lot and compatibility are required before transfer or consumption. No duplicate stock, no gross package mass as net ingredient mass.
+- **Unconditional consumable conversions** — None
+
+### Conditional container references
+
+| Sku | Archetype | Material | Quantity | Unit | Status | Condition | Price cents | Price scope |
+|---|---|---|---|---|---|---|---|---|
+| SKU-0285 | EQ-072 | MAT-063 | 1 | count | conditional | verify actual food-contact suitability, clean condition and compatible intended use; reusable equipment remains the same F17 instance; no extra lot created | 1299 | existing whole container quote, not a new generic material price |
+| SKU-0286 | EQ-072 | MAT-063 | 1 | count | conditional | verify actual food-contact suitability, clean condition and compatible intended use; reusable equipment remains the same F17 instance; no extra lot created | 1899 | existing whole container quote, not a new generic material price |
+| SKU-0287 | EQ-072 | MAT-063 | 1 | count | conditional | verify actual food-contact suitability, clean condition and compatible intended use; reusable equipment remains the same F17 instance; no extra lot created | 2599 | existing whole container quote, not a new generic material price |
+| SKU-0288 | EQ-072 | MAT-063 | 1 | count | conditional | verify actual food-contact suitability, clean condition and compatible intended use; reusable equipment remains the same F17 instance; no extra lot created | 3199 | existing whole container quote, not a new generic material price |
+| SKU-0289 | EQ-073 | MAT-063 | 1 | count | conditional | verify actual food-contact suitability, clean condition and compatible intended use; reusable equipment remains the same F17 instance; no extra lot created | 1699 | existing whole container quote, not a new generic material price |
+| SKU-0290 | EQ-073 | MAT-063 | 1 | count | conditional | verify actual food-contact suitability, clean condition and compatible intended use; reusable equipment remains the same F17 instance; no extra lot created | 2199 | existing whole container quote, not a new generic material price |
+| SKU-0291 | EQ-073 | MAT-063 | 1 | count | conditional | verify actual food-contact suitability, clean condition and compatible intended use; reusable equipment remains the same F17 instance; no extra lot created | 2799 | existing whole container quote, not a new generic material price |
+| SKU-0292 | EQ-073 | MAT-063 | 1 | count | conditional | verify actual food-contact suitability, clean condition and compatible intended use; reusable equipment remains the same F17 instance; no extra lot created | 3299 | existing whole container quote, not a new generic material price |
+| SKU-EQ-072 | EQ-072 | MAT-063 | 1 | count | conditional | verify actual food-contact suitability, clean condition and compatible intended use; reusable equipment remains the same F17 instance; no extra lot created | 2250 | existing whole container quote, not a new generic material price |
+| SKU-EQ-073 | EQ-073 | MAT-063 | 1 | count | conditional | verify actual food-contact suitability, clean condition and compatible intended use; reusable equipment remains the same F17 instance; no extra lot created | 2500 | existing whole container quote, not a new generic material price |
+
+### Unresolved package references
+
+| Sku | Archetype | Candidate materials | Status | Reason |
+|---|---|---|---|---|
+| SKU-0353 | EQ-089 | MAT-067 · MAT-068 | unresolved | Assorted seed packets: packet count and viable seed count unspecified; no mass-to-seed conversion. |
+| SKU-0354 | EQ-089 | MAT-067 · MAT-068 | unresolved | Assorted seed packets: packet count and viable seed count unspecified; no mass-to-seed conversion. |
+| SKU-0355 | EQ-089 | MAT-067 · MAT-068 | unresolved | Assorted seed packets: packet count and viable seed count unspecified; no mass-to-seed conversion. |
+| SKU-0356 | EQ-089 | MAT-067 · MAT-068 | unresolved | Assorted seed packets: packet count and viable seed count unspecified; no mass-to-seed conversion. |
+| SKU-EQ-089 | EQ-089 | MAT-067 · MAT-068 | unresolved | Assorted seed packets: packet count and viable seed count unspecified; no mass-to-seed conversion. |
+| SKU-0491 | EQ-124 | MAT-073 | unresolved | One bag of livestock feed; listed package weight 800 oz does not establish net edible feed quantity or species suitability. |
+| SKU-0492 | EQ-124 | MAT-073 | unresolved | One bag of livestock feed; listed package weight 800 oz does not establish net edible feed quantity or species suitability. |
+| SKU-0493 | EQ-124 | MAT-073 | unresolved | One bag of livestock feed; listed package weight 800 oz does not establish net edible feed quantity or species suitability. |
+| SKU-0494 | EQ-124 | MAT-073 | unresolved | One bag of livestock feed; listed package weight 800 oz does not establish net edible feed quantity or species suitability. |
+| SKU-EQ-124 | EQ-124 | MAT-073 | unresolved | One bag of livestock feed; listed package weight 800 oz does not establish net edible feed quantity or species suitability. |
+| SKU-0511 | EQ-129 | MAT-071 | unresolved | Bag of soil amendment; fertilizer is not interchangeable with mature compost; verify composition and net contents. |
+| SKU-0512 | EQ-129 | MAT-071 | unresolved | Bag of soil amendment; fertilizer is not interchangeable with mature compost; verify composition and net contents. |
+| SKU-0513 | EQ-129 | MAT-071 | unresolved | Bag of soil amendment; fertilizer is not interchangeable with mature compost; verify composition and net contents. |
+| SKU-0514 | EQ-129 | MAT-071 | unresolved | Bag of soil amendment; fertilizer is not interchangeable with mature compost; verify composition and net contents. |
+| SKU-EQ-129 | EQ-129 | MAT-071 | unresolved | Bag of soil amendment; fertilizer is not interchangeable with mature compost; verify composition and net contents. |
+| SKU-0566 | EQ-143 | MAT-045 · MAT-021 | unresolved | Assorted repair supplies: verify contents, compatibility and quantity before allocation. |
+| SKU-0567 | EQ-143 | MAT-045 · MAT-021 | unresolved | Assorted repair supplies: verify contents, compatibility and quantity before allocation. |
+| SKU-0568 | EQ-143 | MAT-045 · MAT-021 | unresolved | Assorted repair supplies: verify contents, compatibility and quantity before allocation. |
+| SKU-0569 | EQ-143 | MAT-045 · MAT-021 | unresolved | Assorted repair supplies: verify contents, compatibility and quantity before allocation. |
+| SKU-EQ-143 | EQ-143 | MAT-045 · MAT-021 | unresolved | Assorted repair supplies: verify contents, compatibility and quantity before allocation. |
+| SKU-0181 | EQ-046 | MAT-021 | unresolved | Tape roll and assorted ties; ties are not interchangeable with arbitrary fasteners; count and type unspecified. |
+| SKU-0182 | EQ-046 | MAT-021 | unresolved | Tape roll and assorted ties; ties are not interchangeable with arbitrary fasteners; count and type unspecified. |
+| SKU-0183 | EQ-046 | MAT-021 | unresolved | Tape roll and assorted ties; ties are not interchangeable with arbitrary fasteners; count and type unspecified. |
+| SKU-0184 | EQ-046 | MAT-021 | unresolved | Tape roll and assorted ties; ties are not interchangeable with arbitrary fasteners; count and type unspecified. |
+| SKU-EQ-046 | EQ-046 | MAT-021 | unresolved | Tape roll and assorted ties; ties are not interchangeable with arbitrary fasteners; count and type unspecified. |
+| SKU-0309 | EQ-078 | MAT-056 | unresolved | Twelve cans explicitly listed; contents, net mass and ingredient compatibility unspecified; sealed cans not empty containers. |
+| SKU-0310 | EQ-078 | MAT-056 | unresolved | Twelve cans explicitly listed; contents, net mass and ingredient compatibility unspecified; sealed cans not empty containers. |
+| SKU-0311 | EQ-078 | MAT-056 | unresolved | Twelve cans explicitly listed; contents, net mass and ingredient compatibility unspecified; sealed cans not empty containers. |
+| SKU-0312 | EQ-078 | MAT-056 | unresolved | Twelve cans explicitly listed; contents, net mass and ingredient compatibility unspecified; sealed cans not empty containers. |
+| SKU-EQ-078 | EQ-078 | MAT-056 | unresolved | Twelve cans explicitly listed; contents, net mass and ingredient compatibility unspecified; sealed cans not empty containers. |
+| SKU-0305 | EQ-077 | MAT-056 | unresolved | Ration assortment not a generic recipe ingredient or automatically convertible into ration units. |
+| SKU-0306 | EQ-077 | MAT-056 | unresolved | Ration assortment not a generic recipe ingredient or automatically convertible into ration units. |
+| SKU-0307 | EQ-077 | MAT-056 | unresolved | Ration assortment not a generic recipe ingredient or automatically convertible into ration units. |
+| SKU-0308 | EQ-077 | MAT-056 | unresolved | Ration assortment not a generic recipe ingredient or automatically convertible into ration units. |
+| SKU-EQ-077 | EQ-077 | MAT-056 | unresolved | Ration assortment not a generic recipe ingredient or automatically convertible into ration units. |
+| SKU-0029 | EQ-008 | MAT-040 | unresolved | Antenna and cable kit; detachable cable type/count and suitability require verification; do not duplicate kit. |
+| SKU-0030 | EQ-008 | MAT-040 | unresolved | Antenna and cable kit; detachable cable type/count and suitability require verification; do not duplicate kit. |
+| SKU-0031 | EQ-008 | MAT-040 | unresolved | Antenna and cable kit; detachable cable type/count and suitability require verification; do not duplicate kit. |
+| SKU-0032 | EQ-008 | MAT-040 | unresolved | Antenna and cable kit; detachable cable type/count and suitability require verification; do not duplicate kit. |
+| SKU-EQ-008 | EQ-008 | MAT-040 | unresolved | Antenna and cable kit; detachable cable type/count and suitability require verification; do not duplicate kit. |
+| SKU-0281 | EQ-071 | MAT-042 | unresolved | Filter device is not a replacement filter element; compatibility and removable contents require verification. |
+| SKU-0282 | EQ-071 | MAT-042 | unresolved | Filter device is not a replacement filter element; compatibility and removable contents require verification. |
+| SKU-0283 | EQ-071 | MAT-042 | unresolved | Filter device is not a replacement filter element; compatibility and removable contents require verification. |
+| SKU-0284 | EQ-071 | MAT-042 | unresolved | Filter device is not a replacement filter element; compatibility and removable contents require verification. |
+| SKU-EQ-071 | EQ-071 | MAT-042 | unresolved | Filter device is not a replacement filter element; compatibility and removable contents require verification. |
