@@ -677,3 +677,12 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `Publications/Players-Handbook/Chapters/12-creating-a-character.md` — `754f3ec68c10c1118dd4a4df913b21fa65245c3c`
 
 Destination `Publications/Player Handbook.md`, commit `a21685f0e47b674ad7881021180edffe78ee5732`. Complete file readback matched the submitted text at the commit and on main. Chapter 2 covers R01–R06 and remaining resolution defaults §1.4. Chapter 12 covers F07.1–12, F07A/B, F08, F09, F18, F28A, DESIGN-NOTES 1.5 and 2.3–2.6, CCDD-12/20 and starting inventories. F07.1 and standard F07A age bands approved 2026-12-01. Kept provisional numbers, Proposed language rules, worked examples and tables. Removed software review and digital parity text only. Chapters 3–11 absent from this batch. Derivative manuscript only. Chapter references and consistency with owning rules remain unverified. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover F26 adventure and campaign procedures — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `Rules/World-Systems/F26-Adventures-and-Campaign-Design.md` — `9964a587fcbeb2b7ff55c67cd01012b96fc46b77`
+
+Destination `Game Master/Campaign Management.md`, commit `09d97d33a1d356963bc60cbac3f0baa099bcedd2`. Complete file readback matched the submitted text at the commit and on main. Delegated foundation, teaching outline, campaign records, employment policy and overlay references retained. Extracted tabletop consequences from verification passages. Omitted software board generation, interface decisions, fixture details and build checks. F36, accessible routes, branching, print and human acceptance remain open. No individual mission approved. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
