@@ -1072,3 +1072,12 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `Resources/Reference/MISSION-BOARDS.md` — `7bc089ef106021d97285971d293fa5f86d7b96ff`
 
 Destination `Game Master/Campaign Management.md`, commit `016e2117a8051e095d483809f732f44077278827`. Complete file readback matched the submitted text at the commit and on main. Ten sample missions per era. Core and Signal Lost boards approved, resolution notes retain draft labels. Dead Zone missions remain proposed. Mixed GM content bounded. Existing sample settlements and organizations referenced. No board generation or employment guarantee. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover the proposed Core campaign foundation — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `World/Setting/CORE-WORLD-AND-CAMPAIGN-FOUNDATION.md` — `9d22e298b11c07276dea1a6c5666f51b2589b965`
+
+Destination `Game Master/Campaign Management.md`, commit `d35e40aaddc2d84719fd84863c3bf75a99ecd028`. Complete file readback matched the submitted text at the commit and on main. Kept the twelve sections and editorial qualifications, including public versus GM publication rules. Mixed proposals held inside GM boundaries. Named incidents, people, locations and campaign premises have not received new approval. No continuity decisions made. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
