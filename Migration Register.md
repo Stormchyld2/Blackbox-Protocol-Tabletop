@@ -1653,3 +1653,8 @@ Destination `Rules and Mechanics/Competencies.md`, commit `392178b1ae3cc96bdb189
 ### Record skipped competency assessment transfer — 2026-12-12
 
 **Blocked and skipped — not migrated.** `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89` → `Mechanics/Characters/SKILL-NOTES.md` (blob `ae0330117c089369f6b0dc60b603da24bf483277`) → `Rules and Mechanics/Competencies.md` on main. Automatic approval review rejected the public update over mixed software and cybersecurity content and the full roster in the destination. The filtered attempt also failed. No assessment batch committed. All 550 detailed resource and evidence entries, the 2,750 assessment clauses and associated overlap notes remain outstanding. The verified numerical progression at `392178b` is distinct. Original preserved. Do not count exclusions as recovered.
+
+
+### Record skipped F09B examples — 2026-12-12
+
+**Blocked — not migrated.** `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89` → `Rules/Characters/F09B-General-Skill-Examples.md` (blob `98045f33a69bffe426b1ba12e52e5323939054ee`) → `Rules and Mechanics/Skills.md`. Automatic approval review rejected the public full-file write because the existing skill catalogue contains mixed weapons and computing entries. All 30 proposed example rows and six worked checks remain outside this batch. Existing framework unchanged. Original preserved.
