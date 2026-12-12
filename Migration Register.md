@@ -1686,3 +1686,12 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `Rules/Combat-and-Health/F12B-Conditions-Area-Effects-and-Vehicles.md` — `b53012a98ff445c5f74c07fd59cbfed689baa605`
 
 Destination `Rules and Mechanics/Combat.md`, commit `eb1b21fc40b19b43eb231f0e06b618ab0765df2b`. Complete file readback matched the submitted text at the commit and on main. Section 1 including 12 conditions, five consciousness rules and the December 10 feasibility and cap sequence. Section 4 includes nine vehicle records, driving, Hull states and separate damage accounting. Partial only. Sections 2–3, attack and collision procedures, full judgment register and tests not included. The older F12B pointer remains historical. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover F12 opposed checks for holds and chases — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `Rules/Combat-and-Health/F12-Combat.md` — `d083350a4e316d9e64b6fbeda8d585f18229e8a1`
+
+Destination `Rules and Mechanics/Combat.md`, commit `15f805a613e8509dcc387a94872705918fcee602`. Complete file readback matched the submitted text at the commit and on main. Both sections verbatim, including action costs, tie outcomes, escape, four chase bands and the no-automatic-damage rule. Supplies the F12B references for held and restrained states and vehicle chases. Other mixed F12 material remains partial. No equipment procedures transferred. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
