@@ -1033,3 +1033,24 @@ Required skill (typical): Resource Management. Default availability C/C/C.
 | EQ-145 | Fuel (small lot) | trade good | C/R/Ra | 6 lb 8 oz | $3–$6 | Game-reference estimate, 2026-11-25; One gallon of fuel with lightweight container allowance |
 
 
+
+
+---
+
+## Equipment Compendium — reference boundaries
+
+**Status:** Approved publication concept; **working 145-item game-reference catalogue and Core equipment draft exist**, but the Equipment Compendium is not a finished, playtest-certified manuscript.
+
+The draft count is historical. See the separate EQ-146 classification.
+
+
+Record each item by stable EQ ID, unit and quantity, mass in pounds/ounces, relevant compatibility, availability by era, condition and maintenance needs. The F17 carrying-load *reference* is derived in kilograms and converted to pounds when comparing against item masses; it is not a second item-unit system. The three-era availability codes are gameplay abstractions, not predictions of real-world stock or future prices.
+
+Distinguish ownership, custody, location and authorized access. Employer-issued or shared stock is not automatically personal property; transfers, reservations and consumption must reconcile to one authoritative ledger.
+
+### Core equipment manual — playtest draft, 2026-11-25
+
+
+Equipment is recorded by stable catalogue ID, name, unit, quantity, compatibility, owner/custodian, location, access, condition and maintenance state as required by F17 and Design Notes §7.1. The authoritative item-record mass uses **US customary pounds and ounces per unit**. Use pounds for load calculations, converting ounces to fractional pounds as needed (16 oz = 1 lb). Dimensions use inches and feet, and distances use feet or miles as appropriate. No metric conversion is required. Optional bulk 0–3 is used only in Advanced or Simulation, not automatically in Standard. The contemporary Blackbox Protocol era is the reference for the listed **fictional game-estimate USD price bands**; these are not verified retail quotations. The Signal Lost and Dead Zone eras use the catalogue's availability codes and established campaign economy rather than invented future prices. An item's description is not permission to bypass a skill check or create an unlisted bonus.
+
+**Availability:** C = Common; R = Restricted (requires appropriate game-world access); Ra = Rare; U = Unavailable. A listing is not a guarantee that a merchant has stock. The GM establishes access and actual stock according to the era and scenario.
