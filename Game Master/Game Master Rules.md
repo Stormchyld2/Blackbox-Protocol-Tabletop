@@ -51,6 +51,21 @@ Next meaningful date or choice: ______
 
 Routine work requires no roll. Do not count active hours twice, turn negotiation consent into a progress meter, or award advancement merely for completing an objective. Use F19D and F10A examples for resolution. This worksheet is optional and adds no mechanics.
 
+## Switching between a case and an encounter (F11, F12, F15, GM-06)
+
+**GM ONLY — BEGIN**
+
+Use this desk reference in all three eras. It joins the existing activity sheet, encounter tracker and evidence card. The initiative roll is approved. F11 §4 retains its stated playtest status for the modifier values, surprise, delay, ready and late arrivals. Do not make optional rules prerequisites.
+
+1. **Before the interruption.** Note the shared time, question, declared duration, progress actually earned, held resources and next deadline. Apply [Investigation](../Rules%20and%20Mechanics/Investigation.md) and [Resolution](../Rules%20and%20Mechanics/Resolution.md). Give obvious accessible facts. For an uncertain specialist task verify scope and prerequisites, then use the existing lead check or extended task. A later scene does not grant another roll for the same interval.
+2. **Change scale.** When the order of actions matters, set the fictional stakes and participants under F12. Use [Time and Actions](../Rules%20and%20Mechanics/Time%20and%20Actions.md) §§4–5. On the encounter tracker write each participant's awareness, original D20, current Initiative, modifier, score and action use. Order by score, then Initiative, then effective PER. Remaining ties act simultaneously. Keep the die for this encounter. Recalculate the modifier from effective values if they change. Track one main action, movement and reaction per round under F11. No banking.
+3. **Return to the case.** End when the stakes resolve or opposition ends, including by agreement. Post the group's elapsed rounds once. For a partial last round use six seconds unless the GM records a shorter actual interval. Check deadlines, update conditions and spent resources, then resume eligible unfinished activity with its remaining work. Separate a character's observation from an inference or verified conclusion on the GM-06 card. Keep private truth off player records.
+4. **Check access to the next clue.** Two copies of one unavailable record share a bottleneck. A witness and an independently available public notice can preserve separate routes. If a specialist requirement is unavailable, retain the unresolved task and use another established route for an essential conclusion. Do not infer success or award a competency. Preserve the original scope of F15A–C.
+
+**Example.** A researcher has finished one interval with two progress toward six when a dispute interrupts the next interval. Two full rounds of negotiation and a recorded three-second final interval add 15 seconds for the whole table. The dispute ends by agreement. If access still exists, resume the remaining work with two progress. A subsequent standard success at the end of that interval brings the total to three. The statement made during the dispute is evidence of what was said, not independent confirmation of its truth.
+
+**GM ONLY — END**
+
 ## Property and organization record (F22A, F23A)
 Use the existing project ledger for construction and repairs, NPC cards for individuals, and GM-10 for financial records.
 
