@@ -4080,3 +4080,348 @@ All 550 competencies have discovery associations to occupational families. These
 ## Occupation differentiation and credential review (2026-11-26)
 
 Shared primary general-skill allocations are not, by themselves, a defect in this classless prior-experience system. Compare the complete occupation package—baseline competency IDs and levels, specialization emphasis, qualifications, and access restrictions—before proposing point changes. Never rebalance an occupation merely to make its skill signature unique. Physician O-055 and Surgeon O-056 may receive documented prior-experience specialty grants only after their qualifications, training evidence, and prerequisite equivalencies are adjudicated; Level III is not a license, prescribing authority, independent practice authorization, or automatic bypass of supervised learning. Do not add a new character-creation cost or training gate without an approved design decision. Starting inventories remain proposed and require GM access approval; see role-specific guidance in `STARTING-INVENTORIES.json` for O-001, O-055 and O-056. Full individual semantic review of the 352 profiles and specialization tags remains open.
+
+
+---
+
+## Career and occupation cross-reference
+
+No label grants competency or bonus. Non-exact labels remain descriptive-only by default; candidate links require individual semantic review before promotion.
+
+| Career ID | Name | Family | Occupation profiles |
+|---|---|---|---|
+| CAREER-001 | Private Investigator | Investigator | O-001 |
+| CAREER-002 | Criminal Detective | Investigator | O-002 |
+| CAREER-003 | Intelligence Analyst | Investigator | O-003 |
+| CAREER-004 | Forensic Investigator | Investigator | O-004 |
+| CAREER-005 | Investigative Journalist | Investigator | O-005 |
+| CAREER-006 | Fraud Investigator | Investigator | O-006 |
+| CAREER-007 | Corporate Investigator | Investigator | O-007 |
+| CAREER-008 | Crisis Investigator | Investigator | O-008 |
+| CAREER-009 | Intelligence Coordinator | Investigator | O-009 |
+| CAREER-010 | Independent Correspondent | Investigator | O-010 |
+| CAREER-011 | Supply Investigator | Investigator | O-011 |
+| CAREER-012 | Missing Persons Specialist | Investigator | O-012 |
+| CAREER-013 | Settlement Investigator | Investigator | O-013 |
+| CAREER-014 | Independent Investigator | Investigator | O-014 |
+| CAREER-015 | Intelligence Gatherer | Investigator | O-015 |
+| CAREER-016 | Historical Investigator | Investigator | O-016 |
+| CAREER-017 | Community Chronicler | Investigator | O-017 |
+| CAREER-018 | Police Officer | Law Enforcement | O-018 |
+| CAREER-019 | Sheriff's Deputy | Law Enforcement | O-019 |
+| CAREER-020 | Federal Agent | Law Enforcement | O-020 |
+| CAREER-021 | Tactical Police Officer | Law Enforcement | O-021 |
+| CAREER-022 | Corrections Officer | Law Enforcement | O-022 |
+| CAREER-023 | Conservation Officer | Law Enforcement | O-023 |
+| CAREER-024 | Probation Officer | Law Enforcement | O-024 |
+| CAREER-025 | Crisis Sheriff | Law Enforcement | O-025 |
+| CAREER-026 | Emergency Peace Officer | Law Enforcement | O-026 |
+| CAREER-027 | Protective Services Officer | Law Enforcement | O-027 |
+| CAREER-028 | Community Patrol Officer | Law Enforcement | O-028 |
+| CAREER-029 | Detention Officer | Law Enforcement | O-029 |
+| CAREER-030 | Settlement Marshal | Law Enforcement | O-030 |
+| CAREER-031 | Community Constable | Law Enforcement | O-031 |
+| CAREER-032 | Regional Peacekeeper | Law Enforcement | O-032 |
+| CAREER-033 | Settlement Warden | Law Enforcement | O-033 |
+| CAREER-034 | Frontier Law Officer | Law Enforcement | O-034 |
+| CAREER-035 | Infantry Service Member | Military | O-035 |
+| CAREER-036 | Military Officer | Military | O-036 |
+| CAREER-037 | Special Operations Veteran | Military | O-037 |
+| CAREER-038 | Military Intelligence Specialist | Military | O-038 |
+| CAREER-039 | Military Engineer | Military | O-039 |
+| CAREER-040 | Military Communications Specialist | Military | O-040 |
+| CAREER-041 | Military Logistics Specialist | Military | O-041 |
+| CAREER-042 | Military Medic | Military | O-042 |
+| CAREER-043 | Military Aviation Specialist | Military | O-043 |
+| CAREER-044 | National Guard Service Member | Military | O-044 |
+| CAREER-045 | Military Crisis Coordinator | Military | O-045 |
+| CAREER-046 | Independent Security Contractor | Military | O-046 |
+| CAREER-047 | Military Support Specialist | Military | O-047 |
+| CAREER-048 | Civil Defense Coordinator | Military | O-048 |
+| CAREER-049 | Community Defender | Military | O-049 |
+| CAREER-050 | Militia Officer | Military | O-050 |
+| CAREER-051 | Frontier Scout | Military | O-051 |
+| CAREER-052 | Independent Mercenary | Military | O-052 |
+| CAREER-053 | Defense Logistics Specialist | Military | O-053 |
+| CAREER-054 | Veteran Instructor | Military | O-054 |
+| CAREER-055 | Physician | Medical | O-055 |
+| CAREER-056 | Surgeon | Medical | O-056 |
+| CAREER-057 | Nurse | Medical | O-057 |
+| CAREER-058 | Paramedic | Medical | O-058 |
+| CAREER-059 | Pharmacist | Medical | O-059 |
+| CAREER-060 | Psychologist | Medical | O-060 |
+| CAREER-061 | Psychiatrist | Medical | O-061 |
+| CAREER-062 | Medical Examiner | Medical | O-062 |
+| CAREER-063 | Dentist | Medical | O-063 |
+| CAREER-064 | Veterinary Physician | Medical | O-064 |
+| CAREER-065 | Medical Laboratory Technician | Medical | O-065 |
+| CAREER-066 | Field Medic | Medical | O-066 |
+| CAREER-067 | Triage Physician | Medical | O-067 |
+| CAREER-068 | Emergency Nurse | Medical | O-068 |
+| CAREER-069 | Mobile Healthcare Provider | Medical | O-069 |
+| CAREER-070 | Crisis Counselor | Medical | O-070 |
+| CAREER-071 | Public Health Specialist | Medical | O-071 |
+| CAREER-072 | Emergency Pharmacist | Medical | O-072 |
+| CAREER-073 | Settlement Physician | Medical | O-073 |
+| CAREER-074 | Frontier Medic | Medical | O-074 |
+| CAREER-075 | Settlement Nurse | Medical | O-075 |
+| CAREER-076 | Midwife | Medical | O-076 |
+| CAREER-077 | Apothecary | Medical | O-077 |
+| CAREER-078 | Community Mental Health Practitioner | Medical | O-078 |
+| CAREER-079 | Community Dentist | Medical | O-079 |
+| CAREER-080 | Livestock Healthcare Practitioner | Medical | O-080 |
+| CAREER-081 | Sanitation Specialist | Medical | O-081 |
+| CAREER-082 | Biologist | Scientist | O-082 |
+| CAREER-083 | Chemist | Scientist | O-083 |
+| CAREER-084 | Physicist | Scientist | O-084 |
+| CAREER-085 | Geologist | Scientist | O-085 |
+| CAREER-086 | Environmental Scientist | Scientist | O-086 |
+| CAREER-087 | Meteorologist | Scientist | O-087 |
+| CAREER-088 | Epidemiologist | Scientist | O-088 |
+| CAREER-089 | Botanist | Scientist | O-089 |
+| CAREER-090 | Food Scientist | Scientist | O-090 |
+| CAREER-091 | Laboratory Scientist | Scientist | O-091 |
+| CAREER-092 | Disaster Scientist | Scientist | O-092 |
+| CAREER-093 | Water Quality Scientist | Scientist | O-093 |
+| CAREER-094 | Emergency Epidemiologist | Scientist | O-094 |
+| CAREER-095 | Applied Agricultural Scientist | Scientist | O-095 |
+| CAREER-096 | Environmental Hazard Specialist | Scientist | O-096 |
+| CAREER-097 | Independent Research Scientist | Scientist | O-097 |
+| CAREER-098 | Applied Scientist | Scientist | O-098 |
+| CAREER-099 | Naturalist | Scientist | O-099 |
+| CAREER-100 | Agricultural Scientist | Scientist | O-100 |
+| CAREER-101 | Water Scientist | Scientist | O-101 |
+| CAREER-102 | Weather Observer | Scientist | O-102 |
+| CAREER-103 | Settlement Researcher | Scientist | O-103 |
+| CAREER-104 | Anomaly Researcher | Scientist | O-104 |
+| CAREER-105 | Software Developer | Technology Specialist | O-105 |
+| CAREER-106 | IT Administrator | Technology Specialist | O-106 |
+| CAREER-107 | Cybersecurity Analyst | Technology Specialist | O-107 |
+| CAREER-108 | Telecommunications Technician | Technology Specialist | O-108 |
+| CAREER-109 | Electronics Technician | Technology Specialist | O-109 |
+| CAREER-110 | Radio Communications Specialist | Technology Specialist | O-110 |
+| CAREER-111 | Digital Intelligence Specialist | Technology Specialist | O-111 |
+| CAREER-112 | Automation Technician | Technology Specialist | O-112 |
+| CAREER-113 | Emergency Communications Technician | Technology Specialist | O-113 |
+| CAREER-114 | Offline Systems Administrator | Technology Specialist | O-114 |
+| CAREER-115 | Grid Communications Technician | Technology Specialist | O-115 |
+| CAREER-116 | Independent Broadcaster | Technology Specialist | O-116 |
+| CAREER-117 | Electronics Recovery Technician | Technology Specialist | O-117 |
+| CAREER-118 | Emergency Information Specialist | Technology Specialist | O-118 |
+| CAREER-119 | Signal Keeper | Technology Specialist | O-119 |
+| CAREER-120 | Electronics Tinkerer | Technology Specialist | O-120 |
+| CAREER-121 | Knowledge Systems Technician | Technology Specialist | O-121 |
+| CAREER-122 | Instrument Technician | Technology Specialist | O-122 |
+| CAREER-123 | Technology Restoration Specialist | Technology Specialist | O-123 |
+| CAREER-124 | Settlement Broadcaster | Technology Specialist | O-124 |
+| CAREER-125 | Civil Engineer | Engineer | O-125 |
+| CAREER-126 | Mechanical Engineer | Engineer | O-126 |
+| CAREER-127 | Electrical Engineer | Engineer | O-127 |
+| CAREER-128 | Structural Engineer | Engineer | O-128 |
+| CAREER-129 | Chemical Engineer | Engineer | O-129 |
+| CAREER-130 | Environmental Engineer | Engineer | O-130 |
+| CAREER-131 | Industrial Engineer | Engineer | O-131 |
+| CAREER-132 | Energy Engineer | Engineer | O-132 |
+| CAREER-133 | Infrastructure Engineer | Engineer | O-133 |
+| CAREER-134 | Emergency Power Engineer | Engineer | O-134 |
+| CAREER-135 | Water Systems Engineer | Engineer | O-135 |
+| CAREER-136 | Structural Assessment Engineer | Engineer | O-136 |
+| CAREER-137 | Emergency Manufacturing Engineer | Engineer | O-137 |
+| CAREER-138 | Transportation Infrastructure Engineer | Engineer | O-138 |
+| CAREER-139 | Reconstruction Engineer | Engineer | O-139 |
+| CAREER-140 | Off-Grid Energy Engineer | Engineer | O-140 |
+| CAREER-141 | Hydraulic Engineer | Engineer | O-141 |
+| CAREER-142 | Settlement Engineer | Engineer | O-142 |
+| CAREER-143 | Mechanical Systems Engineer | Engineer | O-143 |
+| CAREER-144 | Industrial Restoration Engineer | Engineer | O-144 |
+| CAREER-145 | Carpenter | Tradesperson | O-145, O-167 |
+| CAREER-146 | Electrician | Tradesperson | O-146 |
+| CAREER-147 | Plumber | Tradesperson | O-147 |
+| CAREER-148 | Automotive Mechanic | Tradesperson | O-148 |
+| CAREER-149 | Heavy Equipment Mechanic | Tradesperson | O-149 |
+| CAREER-150 | Welder | Tradesperson | O-150 |
+| CAREER-151 | Machinist | Tradesperson | O-151 |
+| CAREER-152 | Mason | Tradesperson | O-152, O-168 |
+| CAREER-153 | HVAC Technician | Tradesperson | O-153 |
+| CAREER-154 | Blacksmith | Tradesperson | O-154, O-166 |
+| CAREER-155 | Locksmith | Tradesperson | O-155 |
+| CAREER-156 | Tailor | Tradesperson | O-156 |
+| CAREER-157 | Leatherworker | Tradesperson | O-157, O-173 |
+| CAREER-158 | Woodworker | Tradesperson | O-158 |
+| CAREER-159 | Emergency Repair Technician | Tradesperson | O-159 |
+| CAREER-160 | Generator Mechanic | Tradesperson | O-160 |
+| CAREER-161 | Emergency Carpenter | Tradesperson | O-161 |
+| CAREER-162 | Utility Technician | Tradesperson | O-162 |
+| CAREER-163 | Salvage Mechanic | Tradesperson | O-163 |
+| CAREER-164 | Emergency Fabricator | Tradesperson | O-164 |
+| CAREER-165 | Textile Repair Specialist | Tradesperson | O-165 |
+| CAREER-169 | Fabricator | Tradesperson | O-169 |
+| CAREER-170 | Millwright | Tradesperson | O-170 |
+| CAREER-171 | Cooper | Tradesperson | O-171 |
+| CAREER-172 | Potter | Tradesperson | O-172 |
+| CAREER-174 | Weaver | Tradesperson | O-174 |
+| CAREER-175 | Wheelwright | Tradesperson | O-175 |
+| CAREER-176 | General Mechanic | Tradesperson | O-176 |
+| CAREER-177 | Handyman | Tradesperson | O-177 |
+| CAREER-178 | Toolmaker | Tradesperson | O-178 |
+| CAREER-179 | Glassworker | Tradesperson | O-179 |
+| CAREER-180 | Wilderness Guide | Outdoorsman | O-180, O-197 |
+| CAREER-181 | Hunter | Outdoorsman | O-181, O-193 |
+| CAREER-182 | Fisherman | Outdoorsman | O-182, O-198 |
+| CAREER-183 | Trapper | Outdoorsman | O-183, O-194 |
+| CAREER-184 | Park Ranger | Outdoorsman | O-184 |
+| CAREER-185 | Forestry Worker | Outdoorsman | O-185 |
+| CAREER-186 | Outdoor Survival Instructor | Outdoorsman | O-186 |
+| CAREER-187 | Expedition Specialist | Outdoorsman | O-187 |
+| CAREER-188 | Wilderness Scout | Outdoorsman | O-188 |
+| CAREER-189 | Search and Rescue Guide | Outdoorsman | O-189 |
+| CAREER-190 | Emergency Forager | Outdoorsman | O-190 |
+| CAREER-191 | Evacuation Guide | Outdoorsman | O-191 |
+| CAREER-192 | Remote Camp Specialist | Outdoorsman | O-192 |
+| CAREER-195 | Forager | Outdoorsman | O-195 |
+| CAREER-196 | Pathfinder | Outdoorsman | O-196 |
+| CAREER-199 | Woodsman | Outdoorsman | O-199 |
+| CAREER-200 | Frontier Explorer | Outdoorsman | O-200 |
+| CAREER-201 | Crop Farmer | Agriculturalist | O-201 |
+| CAREER-202 | Livestock Farmer | Agriculturalist | O-202 |
+| CAREER-203 | Rancher | Agriculturalist | O-203 |
+| CAREER-204 | Poultry Farmer | Agriculturalist | O-204 |
+| CAREER-205 | Horticulturist | Agriculturalist | O-205 |
+| CAREER-206 | Orchardist | Agriculturalist | O-206 |
+| CAREER-207 | Beekeeper | Agriculturalist | O-207, O-225 |
+| CAREER-208 | Agricultural Technician | Agriculturalist | O-208 |
+| CAREER-209 | Homesteader | Agriculturalist | O-209, O-217 |
+| CAREER-210 | Aquaculture Farmer | Agriculturalist | O-210 |
+| CAREER-211 | Emergency Food Producer | Agriculturalist | O-211 |
+| CAREER-212 | Community Gardener | Agriculturalist | O-212 |
+| CAREER-213 | Independent Livestock Keeper | Agriculturalist | O-213 |
+| CAREER-214 | Agricultural Recovery Specialist | Agriculturalist | O-214 |
+| CAREER-215 | Seed Steward | Agriculturalist | O-215 |
+| CAREER-216 | Emergency Irrigation Specialist | Agriculturalist | O-216 |
+| CAREER-218 | Subsistence Farmer | Agriculturalist | O-218 |
+| CAREER-219 | Market Gardener | Agriculturalist | O-219 |
+| CAREER-220 | Livestock Keeper | Agriculturalist | O-220 |
+| CAREER-221 | Shepherd | Agriculturalist | O-221 |
+| CAREER-222 | Dairy Farmer | Agriculturalist | O-222 |
+| CAREER-223 | Poultry Keeper | Agriculturalist | O-223 |
+| CAREER-224 | Orchard Keeper | Agriculturalist | O-224 |
+| CAREER-226 | Seed Keeper | Agriculturalist | O-226 |
+| CAREER-227 | Agricultural Cooperative Manager | Agriculturalist | O-227 |
+| CAREER-228 | Aquaculture Keeper | Agriculturalist | O-228 |
+| CAREER-229 | Firefighter | Emergency Responder | O-229 |
+| CAREER-230 | Search and Rescue Specialist | Emergency Responder | O-230 |
+| CAREER-231 | Emergency Management Specialist | Emergency Responder | O-231 |
+| CAREER-232 | Emergency Dispatcher | Emergency Responder | O-232 |
+| CAREER-233 | Humanitarian Aid Worker | Emergency Responder | O-233 |
+| CAREER-234 | Hazardous Materials Technician | Emergency Responder | O-234 |
+| CAREER-235 | Disaster Relief Coordinator | Emergency Responder | O-235 |
+| CAREER-236 | Utility Emergency Responder | Emergency Responder | O-236 |
+| CAREER-237 | Disaster Response Coordinator | Emergency Responder | O-237 |
+| CAREER-238 | Evacuation Coordinator | Emergency Responder | O-238 |
+| CAREER-239 | Emergency Shelter Manager | Emergency Responder | O-239 |
+| CAREER-240 | Relief Distribution Specialist | Emergency Responder | O-240 |
+| CAREER-241 | Community Rescue Worker | Emergency Responder | O-241 |
+| CAREER-242 | Crisis Communications Dispatcher | Emergency Responder | O-242 |
+| CAREER-243 | Community Fire Warden | Emergency Responder | O-243 |
+| CAREER-244 | Settlement Emergency Coordinator | Emergency Responder | O-244 |
+| CAREER-245 | Rescue Specialist | Emergency Responder | O-245 |
+| CAREER-246 | Humanitarian Organizer | Emergency Responder | O-246 |
+| CAREER-247 | Community Safety Inspector | Emergency Responder | O-247 |
+| CAREER-248 | Disaster Recovery Coordinator | Emergency Responder | O-248 |
+| CAREER-249 | Burglar | Criminal | O-249 |
+| CAREER-250 | Con Artist | Criminal | O-250 |
+| CAREER-251 | Smuggler | Criminal | O-251, O-263 |
+| CAREER-252 | Criminal Fixer | Criminal | O-252 |
+| CAREER-253 | Organized Crime Associate | Criminal | O-253 |
+| CAREER-254 | Cybercriminal | Criminal | O-254 |
+| CAREER-255 | Illegal Gambling Operator | Criminal | O-255 |
+| CAREER-256 | Fence | Criminal | O-256 |
+| CAREER-257 | Black Market Trader | Criminal | O-257 |
+| CAREER-258 | Underground Fixer | Criminal | O-258 |
+| CAREER-259 | Independent Smuggler | Criminal | O-259 |
+| CAREER-260 | Opportunistic Criminal | Criminal | O-260 |
+| CAREER-261 | Criminal Organizer | Criminal | O-261 |
+| CAREER-262 | Black Market Merchant | Criminal | O-262 |
+| CAREER-264 | Raider | Criminal | O-264 |
+| CAREER-265 | Outlaw | Criminal | O-265 |
+| CAREER-266 | Criminal Broker | Criminal | O-266 |
+| CAREER-267 | Underground Organizer | Criminal | O-267 |
+| CAREER-268 | Historian | Academic & Researcher | O-268, O-287 |
+| CAREER-269 | Archaeologist | Academic & Researcher | O-269 |
+| CAREER-270 | Anthropologist | Academic & Researcher | O-270 |
+| CAREER-271 | Professor | Academic & Researcher | O-271 |
+| CAREER-272 | Teacher | Academic & Researcher | O-272 |
+| CAREER-273 | Librarian | Academic & Researcher | O-273 |
+| CAREER-274 | Archivist | Academic & Researcher | O-274 |
+| CAREER-275 | Linguist | Academic & Researcher | O-275 |
+| CAREER-276 | Sociologist | Academic & Researcher | O-276 |
+| CAREER-277 | Political Scientist | Academic & Researcher | O-277 |
+| CAREER-278 | Theologian | Academic & Researcher | O-278 |
+| CAREER-279 | Knowledge Preservation Specialist | Academic & Researcher | O-279 |
+| CAREER-280 | Emergency Educator | Academic & Researcher | O-280 |
+| CAREER-281 | Crisis Social Researcher | Academic & Researcher | O-281 |
+| CAREER-282 | Records Coordinator | Academic & Researcher | O-282 |
+| CAREER-283 | Interpreter | Academic & Researcher | O-283 |
+| CAREER-284 | Knowledge Keeper | Academic & Researcher | O-284 |
+| CAREER-285 | Settlement Teacher | Academic & Researcher | O-285 |
+| CAREER-286 | Vocational Instructor | Academic & Researcher | O-286 |
+| CAREER-288 | Settlement Archivist | Academic & Researcher | O-288 |
+| CAREER-289 | Cultural Scholar | Academic & Researcher | O-289 |
+| CAREER-290 | Independent Scholar | Academic & Researcher | O-290 |
+| CAREER-291 | Chef | Civilian | O-291 |
+| CAREER-292 | Baker | Civilian | O-292, O-330 |
+| CAREER-293 | Butcher | Civilian | O-293, O-331 |
+| CAREER-294 | Restaurant Manager | Civilian | O-294 |
+| CAREER-295 | Business Owner | Civilian | O-295 |
+| CAREER-296 | Accountant | Civilian | O-296 |
+| CAREER-297 | Attorney | Civilian | O-297 |
+| CAREER-298 | Administrator | Civilian | O-298 |
+| CAREER-299 | Retail Worker | Civilian | O-299 |
+| CAREER-300 | Warehouse Worker | Civilian | O-300 |
+| CAREER-301 | Logistics Coordinator | Civilian | O-301 |
+| CAREER-302 | Truck Driver | Civilian | O-302 |
+| CAREER-303 | Pilot | Civilian | O-303 |
+| CAREER-304 | Maritime Worker | Civilian | O-304 |
+| CAREER-305 | Artist | Civilian | O-305 |
+| CAREER-306 | Author | Civilian | O-306 |
+| CAREER-307 | Musician | Civilian | O-307, O-346 |
+| CAREER-308 | Photographer | Civilian | O-308 |
+| CAREER-309 | Social Worker | Civilian | O-309 |
+| CAREER-310 | Clergy Member | Civilian | O-310 |
+| CAREER-311 | Homemaker | Civilian | O-311 |
+| CAREER-312 | Student | Civilian | O-312 |
+| CAREER-313 | General Laborer | Civilian | O-313, O-342 |
+| CAREER-314 | Government Administrator | Civilian | O-314 |
+| CAREER-315 | Unemployed | Civilian | O-315 |
+| CAREER-316 | Retiree | Civilian | O-316 |
+| CAREER-317 | Emergency Kitchen Manager | Civilian | O-317 |
+| CAREER-318 | Community Cook | Civilian | O-318 |
+| CAREER-319 | Food Preservation Specialist | Civilian | O-319 |
+| CAREER-320 | Emergency Logistics Coordinator | Civilian | O-320 |
+| CAREER-321 | Independent Transporter | Civilian | O-321 |
+| CAREER-322 | Community Organizer | Civilian | O-322 |
+| CAREER-323 | Relief Administrator | Civilian | O-323 |
+| CAREER-324 | Independent Merchant | Civilian | O-324 |
+| CAREER-325 | Community Caregiver | Civilian | O-325, O-343 |
+| CAREER-326 | Displaced Civilian | Civilian | O-326 |
+| CAREER-327 | Crisis Administrator | Civilian | O-327 |
+| CAREER-328 | Community Counselor | Civilian | O-328 |
+| CAREER-329 | Settlement Cook | Civilian | O-329 |
+| CAREER-332 | Food Preserver | Civilian | O-332 |
+| CAREER-333 | Merchant | Civilian | O-333 |
+| CAREER-334 | Caravan Master | Civilian | O-334 |
+| CAREER-335 | Teamster | Civilian | O-335 |
+| CAREER-336 | Boatman | Civilian | O-336 |
+| CAREER-337 | Quartermaster | Civilian | O-337 |
+| CAREER-338 | Settlement Administrator | Civilian | O-338 |
+| CAREER-339 | Community Leader | Civilian | O-339 |
+| CAREER-340 | Mediator | Civilian | O-340 |
+| CAREER-341 | Innkeeper | Civilian | O-341 |
+| CAREER-344 | Artisan | Civilian | O-344 |
+| CAREER-345 | Storyteller | Civilian | O-345 |
+| CAREER-347 | Spiritual Leader | Civilian | O-347 |
+| CAREER-348 | Settlement Diplomat | Civilian | O-348 |
+| CAREER-349 | Independent Survivor | Civilian | O-349 |
+| CAREER-350 | Refugee | Civilian | O-350 |
+| CAREER-351 | Apprentice | Civilian | O-351 |
+| CAREER-352 | Retired Specialist | Civilian | O-352 |
