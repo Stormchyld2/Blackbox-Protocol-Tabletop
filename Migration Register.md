@@ -714,3 +714,12 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `Resources/GM-Support/OPEN-WORLD-CAMPAIGN-WALKTHROUGH.md` — `4f4502c4520e5666f604f6b905cae55d2ea36702`
 
 Destination `Game Master/Campaign Management.md`, commit `f72f514443a68ee0c98dd85b56b6a7c165ffc72f`. Complete file readback matched the submitted text at the commit and on main. Draft only. Four sessions, alternate eras, desk checks, both creation paths and refusal branch retained. Removed software and runtime references. No live or print test. Illustrative prices and outcomes do not establish canon. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover GM-17 optional circumstances and everyday activities — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `Resources/GM-Support/GM-17-OPTIONAL-CIRCUMSTANCES-AND-ACTIVITY-EXAMPLES.md` — `513b4144df033437b9ce67260a68e8ea68b98569`
+
+Destination `Game Master/Game Master Rules.md`, commit `42336f00c77d703e8dc7a9e5e155c7df09a28abc`. Complete file readback matched the submitted text at the commit and on main. Complete paper guidance, examples and status markers. Approved scope, proposed publication guidance. Retained the instruction to protect GM-only knowledge. No new mandatory rolls or defaults. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
