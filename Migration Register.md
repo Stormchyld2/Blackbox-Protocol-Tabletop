@@ -1758,3 +1758,56 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 At `8be425c`, all 113 included data and header lines from the selected Manual Charts and B.1 tables matched `Rules and Mechanics/Advancement and Training.md`. The four omitted transition rows and the older hour bases remain outside that transfer. MC-08 table 9 is retired. MC-09 and MC-10 are pointers and illustration briefs. No revival of retired eligibility rules.
 
 `Publications/Players-Handbook/00-OUTLINE.md` and `Publications/Players-Handbook/Layout/` are derivative planning and layout references. Historical open questions remain in source without adjudication. F29 production structure, F30 rights administration and application design outside the B.1 printed table are excluded from gameplay transfers. No independent paper-play certification or Step 2 sign-off. Blocked material remains unmigrated. Originals retained.
+
+
+### Consolidated migration exceptions and missing content — 2026-12-12
+
+**Recovery checkpoint `43a89b7` · main · partial.** This is a status report against the existing inventory and verified batch entries for `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`. No repeated discovery, branch audit, source deletion, rule changes or authority transfer. Later verified transfers supersede earlier pending labels only for the portions they explicitly cover. Original files and earlier batch entries retain the detailed provenance. Counts below overlap and must not be added together.
+
+#### Blocked transfers — no credit for excluded content
+
+Automatic approval review rejected these public full-file writes. Leave them skipped. A rejection of a file does not determine the status of every passage in it.
+
+| Pinned source → intended destination | Still missing | What survived |
+|---|---|---|
+| Mechanics/Characters/SKILL-NOTES.md → Rules and Mechanics/Competencies.md | 550 detailed assessment and resource records, 2,750 assessment clauses, overlap notes. Mixed software and cybersecurity material and existing roster flagged. | Roster plus 2,750 **numeric** progression rows verified through seven shared tables. |
+| Rules/Characters/F09B-General-Skill-Examples.md → Rules and Mechanics/Skills.md | All 30 proposed skill example rows and six worked checks. Existing weapons and computing entries flagged. | Existing F09 framework remains. |
+| World/Equipment-and-Commerce/RETAILER-REGISTRY.json and MARKETPLACE-TOOLS-EXPANSION.md → Rules and Mechanics/Inventory Rules.md | Sixteen retailer planning targets and proposed department and tool guidance. Weapon-related material flagged. | Retailer identities, earlier specialty supplement and Compendium extracts are separate. Targets confer no stock. |
+| Resources/Reference/MANUAL-CHARTS.md (blob `7cb647a723a0faf95ae22ec0530a87487a1443d7`) → Rules and Mechanics/Advancement and Training.md | MC-11 Section 5 origin-era qualification, particularly the documented Signal Lost training condition. Mixed technical, software and medical content in the destination triggered rejection. | Confirmed destination unchanged from `43a89b7`. Prior chart and transition batches stand. Do not infer absence of every underlying rule. |
+
+#### Partial transfers and item-level exclusions
+
+| Subject | Outstanding scope |
+|---|---|
+| Occupations | Six field groups have held entries across alternative skills, advantages, specialist training, experience, credentials and authority. 1,940 field groups recovered across 351 profiles. No added section for O-234. 65 adaptation scenarios withheld, 287 transferred. 347 of 1,370 linked practice records withheld. Mixed fields include incidental benign content. |
+| Core and Signal Lost | 215 of 2,274 Core products and 215 of 2,360 listings excluded. Signal Lost shares that excluded set. No separate count for the same identities. |
+| Dead Zone | 181 legacy product IDs and 549 supplier links withheld. 450 records and 2,417 links retained. DZ-LOCAL-030, 112 and 147 are aliases without separate prices. No inferred stock. |
+| Equipment and crafting | 120 supporting archetypes transferred, EQ-146 handled separately. Fifteen other mixed EQ entries listed below by reference. Weapon-specific records excluded. Ten conditional container records leave 45 references unresolved. Construction field parity, tooling candidates, calibration, D8 approvals and output coverage remain open. |
+| Rules and exercises | F12 and F12A equipment and operational passages, firearm statistics and related reference tables excluded. F12B sections 2–3, attack and collision procedures and full judgment list omitted. F12C task examples omitted. F15A–C are partial abstract extracts. Sensitive physical security, technical intrusion and operational examples remain outside the transfer. A2.2 exercise omitted. MC-08 table 1 excludes Close Combat, Firearms, Archery and Computing. No GM-02 transfer established by the recorded desk-aid batches. |
+
+**Detailed exceptions by ID.** The following earlier entries in this register are part of this report. They record the precise field, linked competency and product lists without introducing a second inventory.
+
+- Recover occupation variation, qualification and advantage fields — 2026-12-12
+- Recover occupation-specific adaptation examples — 2026-12-12
+- Recover occupation training examples and resource cross-references — 2026-12-12
+- Recover shared Core product and retailer references — 2026-12-12
+- Recover legacy supplier eligibility and quote references — 2026-12-12
+- Recover 120 supporting equipment archetypes — 2026-12-12
+
+#### Conflicts and unresolved decisions
+
+- **Character creation.** Historical sheet fields conflict with N-011 retirement of Condition Rating. Preserve the ruling and the sheet discrepancy. Verify age-trade recording and proposed age 50+ exceptions. O-201–O-228 and O-335 have differing ordinary kits. O-080 lacks an EQ-146 price. Competing veterinary kits retain 96 oz / 13 h / 8.12 BVU and 60 oz / 9 h / 5.62 BVU, with different components and access.
+- **Progression and optional rules.** CCDD-19 threshold text persists beside retirement of global eligibility gates. MC-08 transition headings and origin-era totals need comparison. Table 5 legacy hour bases differ from MC-03 for complexities 6–7. Table 9 is retired. Check R01–R06 precedence, preset wording, F27 mixed package controls and F28 dependencies. Five export-only rows and two software selections excluded. Resolve concept approval does not approve numerical or team procedures.
+- **Food and travel.** RF-103 ration and water mass, RF-104 animal water realism, RF-105 tick versus whole-day language. The seven animal water values already match. C2 lists 1.6 lb alongside 756 g. C5 filename/status and overlapping category counts remain open. DR-04 dried food, shellfish, non-food costs, price factors, earning and employment assumptions need review. Source evidence was retained without independent external validation.
+- **Markets.** Historical 145 versus 146 equipment counts, load units, wallet and Means language, F18/F18B financing and release status differ. F17C production dates, defaults and two resource bases remain unestablished. R9 includes 16 assets without approved profiles. Three Core source revisions differ in the Dead Zone legacy batch. Pricing GM flags disagree with equipment on 12 entries and channels on 111. Preserve 40 barter holds and distinguish RF-106 class rulings from overall proposal status.
+- **History and setting.** Keep regional examples distinct from global allocations. Settlement boundaries, contact and faction name collisions, ownership, corporate family continuity, proposed 05B details, GE03 overlap, HW-17/18 and historical variants remain open. Four incident-level approvals and 20 public dossiers do not establish complete passage parity. Earlier possible omissions concern tsunami warning dates, Katrina supply accountability and connected infrastructure. Cindrix, website timeline and embedded variants remain comparison issues. IM01–IM08 are recorded directly above as historical questions only.
+- **Adventure and publication.** Zero Day versus Dead Air naming and era, four suggested roles versus later roster, H-4 blank and GM amount, Quick Start approved six versus pending program label, missing GM fill-ins and QS-Q1 remain open. Preserve the original twelve-title plan and later supplement decision separately. Placement of The Late Return and front matter, manuscript links, historical credits, rights and name clearance remain open.
+
+#### Missing sources, production gaps and deferred review
+
+- The inventory has Player Handbook chapter sources for 1, 2 and 12. No standalone chapters 3–11 appear there. Outlines and layout plans do not fill manuscript gaps. Divergent Futures has a brief, no completed four-campaign manuscript. The Equipment Compendium remains a draft. The character sheet mockup and GM-18 historical eight-of-ten report are reported missing. Older three-page and Quick Start print assets, derivative pregen sheets and physical validation remain outstanding.
+- Software, implementation, generated builds, tests, UI, unrelated repositories, private information, production logistics and license administration stay out. Retired R6–R10 overlays and legacy product drafts are provenance only. Do not confuse historical R9 reference recovery with active approval. Repeated material and already matched tables were not transferred again.
+- Archived and mixed development notes, embedded variants, older comparisons and incidental matches lack full semantic clearance. The historical 8C deduplication checkpoint covered positions 1–90 without a global union. No renewed branch survey or editorial reconciliation was performed. Missing coverage is not proof of missing originals.
+- Step 2 audience review, cross-references, source precedence, unresolved table values, printable sheets, accessibility, human comprehension, balance, Advanced drill scheduling and independent end-to-end paper play remain open. Earlier GM visibility holds were lifted for authorized fictional material including H05.06B/C. Keep the GM boundaries, provisional GM classifications and player handouts separate. No test results, release, SRD license or authority cutover inferred.
+
+**Disposition.** No additional unblocked standalone transfer was established from the remaining recorded items in this pass. No new gameplay batch is counted. This report does not certify exhaustive recovery or paper-play readiness.
