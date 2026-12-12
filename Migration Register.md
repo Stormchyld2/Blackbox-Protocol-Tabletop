@@ -1458,3 +1458,12 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `Mechanics/Crafting-and-Construction/CRAFTING-PURCHASE-REFERENCES.json` — `5cf9e5d9da5189399d8f37bafbba6930fca394d3`
 
 Destination `Rules and Mechanics/Crafting.md`, commit `376a3499c48b270420542c75e963c8ada20bb8c9`. Complete file readback matched the submitted text at the commit and on main. 85 material packages and 16 tool candidates, including the retired duplicate. Candidate status and overlap qualifications retained. No price or availability ratified. Paper rendering omits schema metadata. Dashes represent absent values. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover core crafting projects and output definitions — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `Mechanics/Crafting-and-Construction/CRAFTING-RECIPES-CORE.json` — `d6a7693e656967cf84c5046329a233cd500af339`
+
+Destination `Rules and Mechanics/Crafting.md`, commit `ff7ddeb60e9f0515d921b3403898cb95415e9ae2`. Complete file readback matched the submitted text at the commit and on main. 50 proposed game records and 33 output definitions. Preserved allocation, gates, abstract consumption, time, failure and cost fields. D8 approval pending. Software test counts excluded. No production or playtest certification. Paper rendering omits schema metadata. Dashes represent absent values. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
