@@ -4,7 +4,7 @@ Status: **Creator-authorized Quick Start structure, 2026-12-06.** The original v
 
 **Page 1 attribute fields (owner revision, 2026-12-12).** Give STR, CON, DEX, INT, PER, WIL and PRE two entries each, **Base** (permanent score including earned advancement) and **Modifier** (net authorized temporary adjustment, signed, default 0). Apply stacking limits first. Keep situational check penalties off this line unless a rule explicitly changes the attribute. Read the effective score by adding them, e.g. 65 + 3 = 68. A separate Effective field is unnecessary. Track adjustment sources and expiry under conditions. Refresh affected derived values when either entry changes. See [Attributes](../Rules%20and%20Mechanics/Attributes.md). On legacy forms with a stored effective total, relabel the second field Modifier before entering a signed adjustment. For an existing total, subtract Base once to convert it (68 − 65 = +3).
 
-**Creation notes for all eras.** Keep the two attribute fields. In background notes record primary O-ID (for a custom primary, the GM’s reference ID and rationale), the [five-point row](../Rules%20and%20Mechanics/Occupational%20Attribute%20Development.md), discretionary spend and reclamation per attribute, subtotal 345, Base total 350 and any age trade. Check 15 + award through 80 per score before and after the trade. Mark the native award used. Secondaries add zero. Retain the ledger separately from current Base and temporary Modifier on advancement or transition.
+**Creation notes for all eras.** Keep the two attribute fields. In background notes record primary O-ID (for a custom primary, the GM’s reference ID and rationale), the [five-point row](../Rules%20and%20Mechanics/Occupational%20Attribute%20Development.md), generation method and assignment (point spend and reclamation, array entries or three rolled pairs plus 45), subtotal 345, Base total 350 and any age trade. Check 15 + award through 80 per score before and after the trade. Mark the native award used. Secondaries add zero. Retain the ledger separately from current Base and temporary Modifier on advancement or transition.
 
 | Page | Title | Contents |
 |---|---|---|
@@ -12,7 +12,20 @@ Status: **Creator-authorized Quick Start structure, 2026-12-06.** The original v
 | 2 | Competencies & advancement | Competencies and levels; specializations; occupation-related competencies and benefits; training; advancement; progression records. Reconcile against the merged F28 matrix and authoritative advancement rules |
 | 3 | Equipment & combat | Carried equipment; weapons; armor; ammunition; medical supplies; fuel and power; valuable materials; equipment condition; carrying capacity; total carried weight; combat statistics and references. Pounds and ounces throughout |
 | 4 | Finances & resources | Cash; bank balance; monthly net income; living expenses; debt balances and payments; remaining monthly income; other obligations; notes. Core economic mechanics for the Quick Start |
-| 5 | Character dossier | Detailed identity; personal background; languages; character history; relevant personal information; narrative notes |
+| 5 | Character dossier | Detailed identity; personal background; languages; character history; personal profile, relationships, home and financial records below |
+
+### Page 5 · [F07A personal dossier](../Rules%20and%20Mechanics/Character%20Creation.md#personal-dossier)
+
+| Space | Suggested entries |
+|---|---|
+| Personality beyond work | Descriptive traits, primary motivation, short-term and long-term goals |
+| What matters | Significant locations, treasured possessions, beliefs, values and moral boundaries |
+| People and reputation | Relationships, affiliations, personal reputation by audience and reason, applicable F16/F23 references |
+| Home and responsibilities | Settlement affiliation, residence, responsibilities, ownership, occupancy and terms |
+| Personal assets | Property and asset references, business interests and role, financial obligations, parties and due dates |
+| Continuing conditions | Persistent psychological conditions where applicable, current status and F14 record reference |
+
+Use short notes or references to existing records. No new score, resource, entitlement or compulsory behavior follows from a dossier entry.
 
 **Tracking-field note (2026-12-09, author-approved).** F17 stays the authority for tracked items. Page 3 includes dedicated labels for **medical supplies, fuel and power, and valuable materials**, in addition to the previously specified tracking fields. This is a field-label specification correction, not a change to inventory or character-creation mechanics. Existing printable forms still require comparison against this specification.
 
@@ -36,7 +49,7 @@ Five trackers cover encounter, development projects, adaptation milestones, surv
 | Sheet area | Source |
 |---|---|
 | Identity, origin and campaign era, occupation ID, career ID | Section 5.4, Section 6.1 |
-| Attributes (210 + 135 + 5 = 350, protected minimum 15 + award, maximum 80, cap 100, monthly advancement) | Approved character foundation, Section 5.6 |
+| Attributes (345 by one F07.2 method + five primary = 350, protected minimum 15 + award, maximum 80, cap 100, monthly advancement) | Approved character foundation, Section 5.6 |
 | Derived statistics and formulas | Section 3.4 |
 | Health track, 0 HP, deterioration boxes, recovery | F13/F28B/F07A; selected mortality and lethality configuration |
 | Stress and bands | Section 4.4 |

@@ -26,7 +26,7 @@ All character creation mechanics must conform to the established foundation rule
 | 01 | 7.1.3 | Campaign configuration | Applicable campaign rules and restrictions |
 | 02 | 7.1.4 | Character concept | Identity, background and intended role |
 | 03 | 7.1.6 | Establish primary and permitted secondary backgrounds | Primary O-ID or GM-approved custom reference |
-| 04 | 7.1.5 | Start at 30 each, spend 135 plus reclamation, add the full primary row | 345 before award, 350 after, verify limits and any age trade |
+| 04 | 7.1.5 | Generate and assign seven scores by one F07.2 method, then add the full primary row | 345 before award, 350 after, verify limits and any age trade |
 | 05 | 7.1.12 | Calculate derived statistics | Recorded inputs and results |
 | 06 | 7.1.7 | Calculate skill bases, then apply occupational skill points | Ratings and pending grants |
 | 07 | 7.1.8 | Allocate personal skill points | Valid underlying ratings |
@@ -69,7 +69,7 @@ Narrative descriptions do not independently grant mechanical benefits. Any mecha
 
 ### 7.1.5 Attribute Allocation
 
-Starting attributes must be allocated according to the established attribute generation rules. For Blackbox Protocol, Signal Lost and Dead Zone alike, the seven attributes (STR, CON, DEX, INT, PER, WIL, PRE) each start at **30**; the player distributes **135** discretionary points and may reclaim up to 15 points from any attribute (down to 15) at 1:1, adding each reclaimed point to the spendable pool. At 345 add the five permanent Base points from the primary selected in stage 03. Use the [primary chart](Occupational%20Attribute%20Development.md) once. Secondaries add zero. Keep all reserved points intact. Move discretionary points to make room first. The final total is exactly **350** and every attribute is **at least 15 plus its primary award and at most 80**. Details and a worked example are in F07.2. After allocation the player records the character's starting age and may make the one age trade for that band (F07A 2.4: up to 5 points, total and range unchanged).
+For every era choose one [F07.2 method](Attributes.md). Record point allocation and any reclamation, the assigned Standard Array, or the three Random Generation pairs plus 45 and their assignment. Check that the seven scores total 345. At 345 add the five permanent Base points from the primary selected in stage 03. Use the [primary chart](Occupational%20Attribute%20Development.md) once. Secondaries add zero. Keep all reserved points intact. For point allocation, move discretionary points to make room first. The final total is exactly **350** and every attribute is **at least 15 plus its primary award and at most 80**. Details and a worked example are in F07.2. After allocation the player records the character's starting age and may make the one age trade for that band (F07A 2.4: up to 5 points, total and range unchanged).
 
 All attribute values must remain within permitted starting limits. Attribute expenditures, adjustments and exceptions must be recorded.
 
@@ -348,7 +348,7 @@ Completion gate: canonical references reconciled, numerical examples verified, a
 
 The following clarifications supersede any ambiguous wording above and in F07.1. Source: Development/DESIGN-NOTES.md, delegated character mechanics, Section 3 derived-stat revision, CCDD-12/19/20/22 and subsequent creation audit resolutions. The source rules remain authoritative.
 
-- Attributes: STR, CON, DEX, INT, PER, WIL, PRE. Start each at 30, spend 135 plus up to 15 reclaimed per attribute at 1:1, then add the primary O-ID’s five permanent Base points. Final total exactly 350, each 15 plus award through 80. Injuries do not grant points. No occupation selection minimum. Protect 15 plus the row value per attribute through the starting age trade. Natural ceiling 100 after creation.
+- Attributes: STR, CON, DEX, INT, PER, WIL, PRE. Generate 345 by point allocation, Standard Array or Random Generation (F07.2), then add the primary O-ID’s five permanent Base points. Final total exactly 350, each 15 plus award through 80. Injuries do not grant points. No occupation selection minimum. Protect 15 plus the row value per attribute through the starting age trade. Natural ceiling 100 after creation.
 - General skills: 30 canonical skills; base floor(underlying governing attribute/2). Occupational total 100: BP primary 100 (30/25/20/15/10); SL primary 80 (25/20/15/10/10) and secondary 20; DZ primary 60 (20/15/10/10/5) and two secondary 20 each. Secondary distribution 10/5/5. Combined occupational cap 30 per skill; redistribute excess in relevant skills in increments of five. Personal general pool 100, maximum 20 per skill except one skill may receive up to 25 for a character aged 50+ under F07A §2.4; underlying creation cap 85. Reallocate excess, do not convert pools. Custom occupations and unemployed characters use documented campaign-approved background allocation, not an automatic full professional package.
 - Occupations are backgrounds, not classes. Support documented prior careers and campaign-approved experience tiers (trainee through executive leadership where applicable). Secondary general-skill backgrounds do not automatically grant full credentials, advantages or equipment. Grant actual documented occupational competencies without an artificial competency count ceiling. Merge duplicate canonical competency IDs by highest justified level, not addition; validate prerequisite closure or documented equivalent prior learning. Record credentials and actual appointment separately.
 - Competencies: complexity c=1–7; acquired level L=0–5; occupational level O<=L. Personal cost c×[M(L)-M(O)], M(0)=0, M(L)=2^(L-1) otherwise. Budget BP10/SL15/DZ20; unspent competency points expire. Validate access, sequential and supporting prerequisites (including approved target-specific equivalency) using validated grants and earlier eligible purchases. No global cumulative CDR entry threshold applies (F09, approved 2026-11-26). Personal IV/V require documented history and GM approval. Occupational history grants are not retroactively CDR-gated. No independent legacy specialization track; contextual bonus B(L)=5×max(0,L−1), highest applicable only. CDR=sum(100×c×(2^L−1)) over unique acquired IDs; non-spendable. Slots use current era base 2/3/4 plus highest threshold bonus from CCDD-12; career retraining subset 1/1/2. No CDR conversion to skill points.
@@ -381,7 +381,7 @@ Source: [Rules/Characters/F07A-Personal-Identity-Age-and-Succession.md](https://
 
 Fictional tabletop reference. Companion to F07.1 (creation sequence), F10 (advancement), F13 (death) and the Session Zero worksheet (`Rules/CANON-AND-SESSION-ZERO.md`). **Status: Proposed, playtest required, except section 2.4 (starting age bands, approved as standard) and the Gentle and No death variants (approved optional rules), all approved by Jason on 2026-12-01.** It covers three things the game had no written answer for: prompts for who a character is, what age does and does not do, and what happens after a character dies or retires.
 
-Canon kept: Blackbox Protocol is human-only, creation is point-based, advancement is competency-based, and stress is fully recoverable. **Marking.** *(P)* marks a new number or judgment call; section 5 lists them.
+Canon kept: Blackbox Protocol is human-only, creation uses a fixed total across three methods, advancement is competency-based, and stress is fully recoverable. **Marking.** *(P)* marks a new number or judgment call; section 5 lists them.
 
 ## 1. Personal identity prompts (optional)
 
@@ -401,14 +401,33 @@ Answer as few or as many as help. Two or three are enough.
 
 **Using them.** The GM may build a scene from a bond or a complication, offered, never forced. A bond to a person or organization can be written as an F16 obligation or an F23 standing entry (starting at 0 unless the history says otherwise). A character's personality always belongs to the player; no prompt forces a decision.
 
+### Personal dossier
+
+Use the existing prompts to describe who this person is away from work. Write a primary motivation, a short-term goal and a long-term goal. For example, someone motivated by belonging might arrange a shared meal this week and hope to reconnect two estranged households eventually. Add significant locations, treasured possessions and why they matter, beliefs, values and a moral boundary. Leave unanswered prompts open and revise them as the character changes.
+
+| Trait | What it might look like |
+|---|---|
+| Curious | Collects questions in the margins of a notebook. |
+| Reserved | Shares personal news with one trusted friend first. |
+| Generous | Notices who has been left out of an invitation. |
+| Cautious | Likes to have a second plan. |
+| Playful | Invents names for familiar landmarks. |
+| Principled | Remembers promises even when others forget. |
+
+Choose any, combine them or use your own words independently of occupation. Traits have no cost, automatic effect or reward and never dictate behavior. The player decides how to act. The optional Resolve module retains its own conditions. Where applicable, reference persistent psychological conditions already established under F14 and their current status. A trait never creates a condition.
+
+**People and places.** Record relationships, affiliations, settlement ties, residence and responsibilities. For personal reputation note who holds the opinion, what they know and why. Link an existing F16 relationship or obligation and relevant F23 standing when applicable. Keep distinct audiences separate. No global reputation score or settlement management is added.
+
+**Personal interests and obligations.** For property, distinguish ownership from occupancy and permission to use it. Note the location, owner, occupant and terms. Link existing F22 assets and business interests, including the character’s role or share. For a financial obligation note the parties, balance or commitment and next due date under its existing terms. Cross-reference the actual inventory or financial record once. Naming a treasured possession or residence grants nothing. Apply §7.1.13 to starting assets.
+
 ## 2. Age
 
 > **Ruled 2026-12-01.** Jason ruled that the starting age bands in section 2.4 are **standard**. Age therefore has a small mechanical effect, a total-neutral attribute trade at creation, and section 2.1 below is superseded for that one point. Everything else in 2.1 (no penalties, no ceilings, no loss) still holds.
 
 ### 2.1 Age is history, apart from the 2.4 trade *(P)*
-Player characters are adults. Age is part of the character's history and presentation, not a statistic. A character's physical and mental capacities are already set by their attribute allocation (F07.1), occupation and competencies (F08, F09). A 62-year-old with CON 35 and PER 70 and a 24-year-old with CON 70 and PER 40 are both produced by the same point-based creation. No attribute ceiling, penalty or bonus is added for age.
+Player characters are adults. Age is part of the character's history and presentation, not a statistic. A character's physical and mental capacities are already set by their attribute allocation (F07.1), occupation and competencies (F08, F09). A 62-year-old with CON 35 and PER 70 and a 24-year-old with CON 70 and PER 40 are both produced by the same fixed-total creation rules. No attribute ceiling, penalty or bonus is added for age.
 
-**Why.** An age modifier would double count what the attribute allocation already says, would add a new number to the creation rules (canon: point-based creation), and would make some characters strictly better than others at the table. Age is already represented by choice.
+**Why.** An age modifier would double count what the attribute allocation already says, would add a new number to the creation rules (fixed-total creation), and would make some characters strictly better than others at the table. Age is already represented by choice.
 
 ### 2.2 Guidance for describing age
 

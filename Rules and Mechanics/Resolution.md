@@ -24,6 +24,25 @@ Extended tasks: GM defines goal, prerequisites, lead skill, interval, progress t
 Add -30 severe between -20 difficult and -40 extreme. Full ladder +30 very easy,+20 easy,+10 favorable,0 standard,-10 challenging,-20 difficult,-30 severe,-40 extreme. Choose one difficulty for inherent task, add distinct situational modifiers (including applicable specialization, assistance, adaptation, attribute adjustment); do not double count. Clamp final target 1–99 only after sum. No universal extra modifier cap beyond specific limits and final clamp. Routine/impossible determined first.
 ### R04 Circumstance D20
 Optional, GM declares before D100 only when an independent uncertainty matters (e.g. time, external interruption, collateral resource cost), not routine checks or every attack. Roll together if convenient or immediately after D100, independent dice. 1–3 major complication 15%; 4–7 minor 20%; 8–17 neutral 50%; 18–20 opportunity 15%. Declare plausible consequence categories before rolling; respect primary result, no arbitrary injury or automatic reversal. On failure opportunity may offer new information or alternative path, not retroactive success. If no plausible independent outcome, omit die. Example successful repair with minor complication consumes extra spare part if available; repair still succeeds. GM may omit throughout campaign. 
+
+### GM chance roll
+
+Use this only for an uncertain circumstance independent of character ability when no existing procedure governs it. Resolve certain or impossible outcomes directly. If skill or raw capacity matters, use the normal character check. Keep named procedures, including the optional R04 consequence die, in their own scope. Never resolve the same uncertainty twice.
+
+The GM states the event and fixes its probability **before** rolling one D20. The event occurs on a result **less than or equal to the target**. Intermediate targets are allowed. Each face is five percentage points.
+
+| Likelihood | Target | Probability |
+|---|---:|---:|
+| Very unlikely | 2 | 10% |
+| Unlikely | 5 | 25% |
+| Even chance | 10 | 50% |
+| Likely | 15 | 75% |
+| Very likely | 18 | 90% |
+
+For example, nobody has established whether a former neighbor is at the market today. With no schedule or other procedure, the GM sets the chance at 35% (7). A 7 means present and an 8 means absent. Whether the neighbor will help is a separate question governed by the usual social rules.
+
+No attribute, skill, competency, Resolve or other modifier applies. There is no Luck attribute or expendable Luck resource.
+
 ### R05 Psychological pressure
 Remove separate D20 pressure die proposal. Use existing D100 attribute/skill resolution and dedicated stress/resilience records; no new universal die. Exact stress accumulation, thresholds, recovery and trauma remain item4.4, not resolved here.
 ### R06 Probability reference
@@ -66,6 +85,8 @@ Source: [N-011 functional coverage decision](https://github.com/Stormchyld2/Blac
 **Status:** Canonical-source-derived printable GM aid; no new mechanics. Use alongside the complete rules.
 
 ## Before the roll
+For an ungoverned circumstance independent of ability, see [GM chance roll](#gm-chance-roll). The steps below cover character checks.
+
 1. Is the attempt feasible? If impossible, explain the barrier; if routine and uncontested, resolve without rolling.
 2. Establish intent, stakes, time and consequences. Choose a **skill** if learned technique matters; otherwise a **full effective attribute** for raw capacity (R01).
 3. Select one inherent difficulty, then distinct situational modifiers and eligible assistance. Apply each source once; clamp final D100 target to **1–99** after summing.

@@ -2,6 +2,8 @@
 
 # GM-17 — Optional circumstances and everyday activities
 
+For an unresolved yes/no circumstance with no ability check or applicable procedure, use the [GM chance roll](../Rules%20and%20Mechanics/Resolution.md#gm-chance-roll). Set the probability first and roll at or under the target. R04 below concerns consequences alongside a D100 check. Never roll both for the same uncertainty.
+
 Status: approved scope, proposed publication guidance. Block 7.1. R04 owns the optional D20: declare independent uncertainty before D100; 1–3 major complication, 4–7 minor complication, 8–17 neutral, 18–20 opportunity. Do not roll for every check or for routine activity. Do not replace D100 outcomes, add automatic injury or award progress twice. A failed check with an opportunity offers a new route, not retroactive success.
 
 | Scene | Independent uncertainty declared | Minor / major complication | Opportunity |

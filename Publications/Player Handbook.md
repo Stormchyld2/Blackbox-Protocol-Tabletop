@@ -88,7 +88,7 @@ One participant assumes the role of the Game Master (GM), while the remaining pa
 Blackbox Protocol uses two types of dice:
 
 - **Percentile Dice (D100):** Typically represented by two ten-sided dice, percentile dice are used to resolve skill checks, opposed actions, and other situations in which the outcome is uncertain.
-- **Twenty-Sided Die (D20):** Used to resolve damage and certain secondary circumstances as specified by the rules.
+- **Twenty-Sided Die (D20):** Used for damage, initiative, optional circumstances, GM chance rolls and other specified procedures, including Random Generation.
 
 Use physical dice.
 
@@ -452,6 +452,10 @@ The GM may declare a **D20** before the D100, only when an independent uncertain
 
 It never reverses the D100 result and never causes arbitrary injury. On a failed check an opportunity can offer new information or an alternative path, not a retroactive success. Example: a repair succeeds and a minor complication uses one extra spare part. The GM may leave the die out of the whole campaign. There is no separate pressure die; stress uses the D100 (Chapter 6).
 
+### Standalone chance
+
+When no ability or existing procedure governs an uncertain event, the GM sets its probability before rolling. An unmodified D20 at or below the target means it happens. Very unlikely 2, unlikely 5, even chance 10, likely 15, very likely 18. Intermediate targets work in 5% steps. Skip certain or impossible events. No Luck or Resolve applies. See [GM chance roll](../Rules%20and%20Mechanics/Resolution.md#gm-chance-roll).
+
 ## 2.8 Probability reference (R06)
 For target T from 1 to 99: critical success 1%, exceptional max(0, floor(T/5) − 1)%, strong max(0, floor(T/2) − max(1, floor(T/5)))%, standard T − max(1, floor(T/2))%, failure 99 − T%, critical failure 1%.
 
@@ -489,7 +493,7 @@ Joint chances multiply: target 60 success with a major complication is 0.60 × 0
 
 *Numerical defaults are provisional pending playtesting (F36). Marked [Proposed] where a source is still Proposed. Status: working draft; written to be read by players.*
 
-Characters in Blackbox are built, not rolled. You spend a fixed budget of points on seven attributes, an occupation, skills and competencies, then record what the character owns. Nothing is random and nothing is a class. An occupation says where a character has been, not what they must become. If you would rather start playing now, the ten pregenerated characters were built with exactly these steps; see 12.13.
+Choose your backgrounds, generate seven attributes and calculate derived statistics. Then apply skills and competencies and record what the character owns. All three generation methods use the same total. An occupation says where a character has been, not what they must become. If you would rather start playing now, the ten pregenerated characters were built with exactly these steps; see 12.13.
 
 ## 12.1 Before you start
 Creation follows the table's **campaign agreement** (Session Zero, optional but recommended; Chapter 1 and the GM Handbook). Ask the GM for four things before you begin:
@@ -514,7 +518,7 @@ Start with a short concept: a name, an age, where they come from, what they did 
 | **Wants** | What they want in a year, in ten years, and what they fear to want |
 | **Relationship to the group** | Why they are here and what would make them leave |
 
-The GM may build a scene from a bond or a complication, offered and never forced. Your character's personality and goals always belong to you.
+The GM may build a scene from a bond or a complication, offered and never forced. Your character's personality and goals always belong to you. Use the [F07A dossier](../Rules%20and%20Mechanics/Character%20Creation.md#personal-dossier) to describe traits outside work, motivation, goals, places, possessions, convictions, relationships and reputation. Note where you live, what you own or occupy, responsibilities, business interests, debts and any established persistent psychological conditions. These notes grant no extra starting assets.
 
 **Age.** Player characters are adults. Age is part of the character's history and how they present, and it has one small effect on the sheet: a trade. After you set your attributes (12.3), you may make **one age trade** for your starting age band. It moves up to 5 points between attributes, never changes the 350 total, and keeps every attribute between 15 plus its primary award and 80. Take less, or none, if you like.
 
@@ -532,10 +536,17 @@ A character's history does not hand out mechanical benefits by itself. A benefit
 ## 12.3 Attributes
 Every character has seven attributes: **STR, CON, DEX, INT, PER, WIL** and **PRE**. They are described in Chapter 3.
 
-1. Establish your primary and any permitted secondary backgrounds first (12.5). Find the primary O-ID in the [primary chart](../Rules%20and%20Mechanics/Occupational%20Attribute%20Development.md). Write 30 next to each attribute. That is 210 points.
-2. You have **135 discretionary points** to spend on any attribute.
-3. You may **reclaim** points from any attribute, down to a minimum of 15, at one for one. Every point you reclaim adds one point to the pool you can spend. You may reclaim up to 15 from each attribute.
-4. At 345, add the primary row’s five points to Base once. Never reclaim or reassign them. Move discretionary points to leave room under 80. Secondary backgrounds add zero. Before and after any starting age trade, require **350** and **15 plus the award through 80** per attribute. For example, a +3 award requires a minimum of 18.
+1. Establish your primary and any permitted secondary backgrounds first (12.5). Find the primary O-ID in the [primary chart](../Rules%20and%20Mechanics/Occupational%20Attribute%20Development.md).
+
+2. Choose one [generation method](../Rules%20and%20Mechanics/Attributes.md#generate-seven-scores) and record the assignment.
+
+| Method | How to reach 345 |
+|---|---|
+| Point allocation | Start at 30 each and spend 135. Reclaim up to 15 per initial score at 1:1 and spend the reclaimed points elsewhere. Leave room for your primary row. |
+| Standard Array | Assign 65, 60, 55, 50, 45, 40, 30 in any order. |
+| Random Generation | Roll 2D20 + 30 and pair the result with 100 minus that result. Make three pairs, add a seventh score of 45 and assign all seven in any order. |
+
+3. At 345, add the primary row’s five points to Base once. Never reclaim or reassign them. Only point allocation uses discretionary spending and reclamation. Secondary backgrounds add zero. Before and after any starting age trade, require **350** and **15 plus the award through 80** per attribute. For example, a +3 award requires a minimum of 18.
 
 There is no minimum attribute prerequisite for choosing an occupation. Injuries and disadvantages never give extra points. After creation an attribute can grow slowly through play, to a natural ceiling of 100 (Chapter 11).
 
@@ -668,7 +679,7 @@ Everyone also carries the era's basics. In the Blackbox Protocol era that is a s
 Before play begins, go through the list in order. The GM reviews it with you.
 
 1. The era and any campaign restrictions are written down.
-2. Confirm the primary O-ID and any secondary histories. Seven attributes, 210 + 135 + 5 = 350, each at least 15 plus its primary award and at most 80, with the age trade (if any) recorded and within its band.
+2. Confirm the primary O-ID and any secondary histories. Seven attributes, 345 by the chosen method + five primary = 350, each at least 15 plus its primary award and at most 80, with the age trade (if any) recorded and within its band.
 3. Derived statistics match the formulas.
 4. Verify skill bases against final Base. Occupational skill slots total 100 (or 80 + 20, or 60 + 20 + 20); combined occupational bonus per skill at most 30; any alternative approved and recorded.
 5. Personal skill points total 100, at most 20 per skill, no skill above 85.
@@ -714,7 +725,7 @@ Dana is the first of the pregenerated characters, a private investigator who use
 |---|---|---|
 | 1 Era and campaign | Era, tier, optional rules | Ask the GM |
 | 2 Concept | Name, age, primary and secondary backgrounds, prompts | Prompts optional; age trade of up to 5 attribute points by band |
-| 3 Attributes | STR CON DEX INT PER WIL PRE | 30 each, spend 135 plus reclamation (up to 15 each), add five from primary, total 350, protect 15 + award, maximum 80 |
+| 3 Attributes | STR CON DEX INT PER WIL PRE | Point allocation, array or random pairs to 345, add five from primary, total 350, protect 15 + award, maximum 80 |
 | 4 Derived | Seven statistics | Formulas in 12.4 |
 | 5 Occupational skills | Calculate skill bases, then apply five ordered slots | BP 100: 30/25/20/15/10; combined cap 30 |
 | 6 Personal skills | Anything else | 100, max 20 per skill, ceiling 85 |

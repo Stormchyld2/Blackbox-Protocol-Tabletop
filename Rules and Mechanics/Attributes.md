@@ -21,10 +21,34 @@ Source: [Mechanics/Characters/F07.2-F07.12-Character-Creation-Requirements.md](h
 
 ## F07.2 — Attribute Allocation
 
-**The numbers.** The seven attributes are STR, CON, DEX, INT, PER, WIL and PRE. Each starts at **30** (base total 210). Select the primary and permitted secondaries first. Spend **135 discretionary points** plus reclamation to reach 345. Apply **five permanent Base points** from the primary alone using the [primary allocation chart](Occupational%20Attribute%20Development.md). Leave room for the full row by adjusting discretionary points. Secondaries add zero. The player may reclaim up to **15** points from any attribute, down to a minimum of 15, at 1:1; each reclaimed point is added to the pool to spend. The final total is exactly **350** and every attribute is within **15 to 80** at creation. Injuries do not grant points. There is no attribute prerequisite for choosing an occupation. At creation each score must retain at least 15 plus its primary award. After creation the natural ceiling is 100. Example: For O-001, reclaim 10 STR and 5 CON. Spend 150 discretionary points (135 + 15) as DEX +20, INT +49, PER +38, WIL +29 and PRE +14. The subtotal is 345. Add INT +1, PER +2, WIL +1 and PRE +1 once. STR 20, CON 25, DEX 50, INT 80, PER 70, WIL 60 and PRE 45 total 350.
+### Generate seven scores
+
+In Core, Signal Lost and Dead Zone, establish backgrounds first. Choose one method for STR, CON, DEX, INT, PER, WIL and PRE. Record the method and the assigned scores. All three give **345 before occupation**.
+
+| Method | Procedure |
+|---|---|
+| Point allocation | Start each at 30 (210). Spend 135 points. You may reclaim up to 15 per initial score at 1:1, never below 15. Spend each reclaimed point elsewhere. Leave room under 80 for the full primary award. |
+| Standard Array | Assign **65, 60, 55, 50, 45, 40, 30** to the seven attributes in any order. Use each entry once. |
+| Random Generation | Roll **2D20 + 30** and write both the result and **100 minus that result**. Repeat twice more with fresh rolls. Add **45** as the seventh score. Assign the seven entries freely, keeping repeated values. |
+
+Only point allocation uses discretionary spending and reclamation. For the other two methods assign whole entries. For example, rolls of 12 and 8 give 50 and 50. Rolls of 20 and 20 give 70 and 30. Rolls of 1 and 1 give 32 and 68. Together with 45 these total 345. Each pair always totals 100.
+
+### Apply the primary once
+
+Add the full [primary allocation](Occupational%20Attribute%20Development.md) of five permanent Base points. Secondaries add zero. Never clip or reassign the award. Require **350** and at least **15 plus the award** through **80** for each attribute, both before and after any starting age trade. Continue with the same derived statistics, skill bases, allocations, competencies and qualifications. No occupation selection minimum applies. Injuries grant no points. The natural ceiling after creation remains 100.
+
+**Point allocation example.** For O-001, reclaim 10 STR and 5 CON. Spend 150 discretionary points (135 + 15) as DEX +20, INT +49, PER +38, WIL +29 and PRE +14. The subtotal is 345. Add INT +1, PER +2, WIL +1 and PRE +1 once. STR 20, CON 25, DEX 50, INT 80, PER 70, WIL 60 and PRE 45 total 350.
+
+**Worked comparison.** Use O-001 in each case. For the array and random example, assign the values above in the order shown to STR, CON, DEX, INT, PER, WIL, PRE. These checks assume no age trade or temporary adjustment. Computing uses INT before skill allocations.
+
+| Method | Final Base scores in order | Health max | Stamina | Resilience | Initiative stat | Movement index | Recovery index | Carry before Athletics | Computing base |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Point example | 20 / 25 / 50 / 80 / 70 / 60 / 45 | 4 | 42 | 42 | 60 | 31 | 36 | 22 lb 0 oz | 40 |
+| Standard Array | 65 / 60 / 55 / 51 / 47 / 41 / 31 | 12 | 50 | 50 | 51 | 60 | 53 | 71 lb 10 oz | 25 |
+| Random example | 50 / 50 / 70 / 31 / 34 / 69 / 46 | 10 | 59 | 59 | 52 | 56 | 56 | 55 lb 1 oz | 15 |
 
 **Age trade (standard, F07A 2.4).** After allocation and before derived statistics, record the starting age and, if desired, one age trade of up to 5 points: ages 18 to 29 move points from INT/PER/WIL/PRE into STR/CON/DEX; ages 50 and over move them the other way and may take one personal skill to 25; ages 30 to 49 have none. The total stays 350 and every attribute stays between 15 plus its primary award and 80. Validation rejects a trade over 5 points, one in the wrong direction for the band, or one that breaks the total or range.
 
-The same numbers apply in every era; only the occupational and competency budgets differ (reconciliation block below). Load the canonical attribute definitions, generation method, starting limits and budget from the applicable ruleset version. Record base values, expenditures and separately authorized adjustments. Reject unknown attributes, invalid values, overspending and unauthorized adjustments. Require any mandatory allocation to be resolved before finalization. An attribute change must revalidate dependent selections and recalculate derived values. Do not infer a refund schedule or substitute a new generation method.
+These generation methods and limits apply in every era. Use the existing era-specific skill and competency budgets. Load the canonical attribute definitions, generation method, starting limits and budget from the applicable ruleset version. Record base values, expenditures and separately authorized adjustments. Reject unknown attributes, invalid values, overspending and unauthorized adjustments. Require any mandatory allocation to be resolved before finalization. An attribute change must revalidate dependent selections and recalculate derived values. Do not infer a refund schedule or substitute a new generation method.
 
 Acceptance: a legal allocation passes; a missing, altered or repeated primary award, a subtotal other than 345, a total other than 350, a violation of the protected minimum, a value below 15 or above 80, or an expenditure above the canonical budget fails; a changed prerequisite is flagged.

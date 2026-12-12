@@ -10,8 +10,8 @@ For a custom primary, the GM selects the one canonical O-ID closest to the docum
 
 ## Fill in the sheet
 
-1. Start STR, CON, DEX, INT, PER, WIL and PRE at 30 each (210). Spend 135 discretionary points plus any reclaimed points. Reclaim up to 15 per attribute at 1:1 from the initial scores only. The subtotal must be 345.
-2. Reserve room for each award. If a score would exceed 80, move discretionary points elsewhere before adding the row. Never clip, reclaim, transfer or reroute reserved points. Add the five to permanent **Base** once. **Modifier** remains the net temporary adjustment.
+1. Use one [F07.2 method](Attributes.md) for a subtotal of 345. Point allocation alone uses 210 + 135 and reclamation. For Standard Array or Random Generation, assign each generated entry once.
+2. Reserve room for each award. For point allocation, move discretionary points elsewhere before adding the row if necessary to stay within 80. The array and random scores already leave room. Never clip, reclaim, transfer or reroute reserved points. Add the five to permanent **Base** once. **Modifier** remains the net temporary adjustment.
 3. Validate 350 and the limits below, apply any permitted [starting age trade](Character%20Creation.md) and validate again. A score of 18 including +3 cannot donate any points. A score of 21 including +3 can donate at most three, subject to age direction, the five-point trade limit and recipient capacity.
 
 | Primary award | Allowed before award | Allowed after award and after starting age trade |
@@ -22,7 +22,7 @@ For a custom primary, the GM selects the one canonical O-ID closest to the docum
 | 3 | 15–77 | 18–80 |
 
 4. Calculate derived statistics using effective attributes (Base + Modifier). Calculate each underlying [skill](Skills.md) base as floor(governing Base / 2). Apply occupational then personal skill points under existing budgets and ceilings. Resolve competencies, specializations and qualifications with normal prerequisites and assessment rules. Legitimate improvements stand without compensating penalties.
-5. Verify the allocation record and mark the award used. If the primary changes during drafting, remove the old row, restore the discretionary ledger and revalidate the new row and all dependencies. Never stack rows. Printed pregens already include the award.
+5. Verify the allocation record and mark the award used. If the primary changes during drafting, remove the old row, restore the recorded 345 subtotal and revalidate the new row and all dependencies. Never stack rows. Printed pregens already include the award.
 
 The award itself provides no competency levels, prerequisite waivers, cost reductions, training credit, assessment passes, CDR or extra slots. Existing grants, bonus progression, evidence requirements and slot thresholds stand. Retired global CDR gates remain retired.
 
