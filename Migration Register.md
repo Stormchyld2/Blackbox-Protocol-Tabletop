@@ -2157,3 +2157,11 @@ Phase 1 remains closed including PP-007 (preceding owner ruling controls), PP-02
 - PP-008 incomplete as above. PP-012 observed pacing pending. PP-028 and Phase 9 deferred, including physical sheet fit, mockups, handbook chapters 3–11 and publication aids. No printable edits or independent human tests.
 - Author review when ready: crew eligibility within existing supervision rules, seasonal timing, proposal disposition (including D8 and detailed community clocks), disputed disclosure and source precedence. Distinguish missing data and play balance from new rule decisions. No change to exclusions.
 - Independent audit queue, not started: first trace certification and retained kit/market authority, then resource conservation from package through household, labor and settlement, then project and era continuity. Finally run available timed sessions and physical sheet checks separately. Log unavailable evidence as untested.
+
+### Signal Lost — Correct B1 payment and travel continuity — 2026-12-12
+
+Preliminary audit baseline 031e9c2a2b48e86d56c878d5eddb762ab0af6b2c preserved. Noncanonical Human Playtest only.
+
+- PA-07 corrected. B1.6 takes two days including shelter. With ordinary consumption the three travelers have one day of water left. Only the B1.7 detour consumes it. Day three is supplied.
+- PA-08 corrected. B1.4 quotes SKU-0155 without posting. B1.5 settles once and transfers one iron on delivery, or leaves the ledger unchanged if no sale occurs.
+- PA-03 remains open. No approved five-pound EXP-0017 conversion located in F20 Block 5, F20A Agriculture §5a or pinned PACKAGED-FOOD-RATIONS.json (e5bd6fe). The $9.74 quote does not establish days of need under F18C §3. An approved package conversion is still needed to verify the default limit. No ration amount inferred.
