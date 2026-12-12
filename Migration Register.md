@@ -1467,3 +1467,12 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `Mechanics/Crafting-and-Construction/CRAFTING-RECIPES-CORE.json` — `d6a7693e656967cf84c5046329a233cd500af339`
 
 Destination `Rules and Mechanics/Crafting.md`, commit `ff7ddeb60e9f0515d921b3403898cb95415e9ae2`. Complete file readback matched the submitted text at the commit and on main. 50 proposed game records and 33 output definitions. Preserved allocation, gates, abstract consumption, time, failure and cost fields. D8 approval pending. Software test counts excluded. No production or playtest certification. Paper rendering omits schema metadata. Dashes represent absent values. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover construction quantity and valuation assumptions — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `Mechanics/Crafting-and-Construction/CONSTRUCTION-MATERIALS-FAMILIES.proposed.json` — `afcd9d7e06e69297a589ab4b6e7ed4311186603f`
+
+Destination `Rules and Mechanics/Construction.md`, commit `d43af7d9ac8a2c5ef6068de678b82a4168d87495`. Complete file readback matched the submitted text at the commit and on main. Additional mass, availability, package and labor bases for MAT-086–102, four existing forms and six equipment references. Preserved calibration figures. Existing construction tables and takeoff not recopied. Remaining field-level parity unverified. Paper rendering omits schema metadata. Dashes represent absent values. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
