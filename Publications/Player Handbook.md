@@ -409,6 +409,7 @@ Compare the roll with the target T. The highest category that applies wins.
 
 ## 2.3 Targets: skills and attributes
 - **Skill.** A skill's target is half its governing attribute (rounded down), plus occupational and personal bonuses and any competency modifier, then situational modifiers (Chapters 3–4).
+- **Reading attributes.** Record Base and a signed Modifier (0 if none). Add them for the effective score. For example, Base 65 with +3 gives 68 for direct checks and derived statistics. The underlying skill base still uses 65, giving 32. Remove expired adjustments and update affected totals.
 - **Direct attribute check (R01).** For uncertain raw capacity, use the full effective attribute: STR for lifting within plausible limits, CON for resisting physical strain, WIL for composure, PER for noticing an immediate stimulus, DEX for reflexes, INT for reasoning, PRE for raw social presence. Use a skill instead when learned technique decides the outcome. Never switch just to get a higher target. Example: STR 65, challenging (−10) gives target 55; a roll of 22 is a strong success.
 - **Alternative attribute.** When learned technique decides but another attribute materially drives execution, the GM may declare it before the roll. Adjustment = floor(effective alternative attribute ÷ 2) − floor(underlying default attribute ÷ 2), applied once. Never choose it only for advantage.
 
