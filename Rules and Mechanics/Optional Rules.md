@@ -101,6 +101,8 @@ A complete six-preset cross-subsystem mapping would be a distinct, reviewed exte
 
 **Draft configuration expansion for owner review; no new mechanical approvals.** This register covers the gameplay families in the current Rules/README.md index, including its later expansion entries. The original six-row detail matrix remains authoritative within its stated scope. This register does not establish additional numerical settings or claim exhaustive individual module closure.
 
+**Read the subject before the preset.** F20A (Disease) covers the twelve retained profiles. Their inclusion does not activate proposed illness parameters or epidemic clocks. F20A (Agriculture) governs production and its separately labeled assumptions. F23 faction rules do not activate proposed F23A helpers. F25 anomalies require agreement on tone and boundaries. Resolve has no Core pool. Its proposed numbers, including Team Resolve, require explicit Custom playtest agreement. Forgiving does not activate it.
+
 Guided core means teach the existing required procedure; Core means retain all applicable approved requirements. Approved detail means only explicitly authorized optional procedures at the relevant level; where no such assignment exists, retain Core and flag the assignment unresolved rather than infer it. If relevant means scenario/era applicability, not permission to waive consequences. Independent means separate Session Zero selection, not a complexity-derived risk change. Custom preserves mandatory core and checks F27/F28 dependencies. Proposed procedures are excluded from every official preset until separately approved. Existing six-row detail selections continue to apply where relevant, subject to owning-rule approval boundaries.
 
 | Subsystem | Owner | Quick Start | Casual | Standard | Advanced | Simulation | Custom |
@@ -119,15 +121,15 @@ Guided core means teach the existing required procedure; Core means retain all a
 | Equipment, ammunition, inventory, encumbrance | F17/F17A | Guided if relevant | Core if relevant | Core if relevant | Core + approved detail if relevant | Core + approved detail if relevant | Compatible options if relevant |
 | Commerce, income, banking, financing | F18–F18B | Guided if relevant | Core if relevant | Core if relevant | Core + approved detail if relevant | Core + approved detail if relevant | Compatible options if relevant |
 | Travel, mounts, environment, exploration | F19–F19D | Guided if relevant | Core if relevant | Core if relevant | Core + approved detail if relevant | Core + approved detail if relevant | Compatible options if relevant |
-| Food, water, deprivation, disease | F20/F20A | Guided if relevant | Core if relevant | Core if relevant | Core + approved detail if relevant | Core + approved detail if relevant | Compatible options if relevant |
+| Food, water, deprivation, disease | F20/F20A (Disease) | Guided if relevant | Core if relevant | Core if relevant | Core + approved detail if relevant | Core + approved detail if relevant | Compatible options if relevant |
 | Crafting, repairs, manufacturing | F21 | Guided if relevant | Core if relevant | Core if relevant | Core + approved detail if relevant | Core + approved detail if relevant | Compatible options if relevant |
-| Construction, agriculture, settlements, property | F22/F22A/F20 | Guided if relevant | Core if relevant | Core if relevant | Core + approved detail if relevant | Core + approved detail if relevant | Compatible options if relevant |
-| Factions, allies, hirelings | F23/F23A | Guided if relevant | Core if relevant | Core if relevant | Core + approved detail if relevant | Core + approved detail if relevant | Compatible options if relevant |
+| Construction, agriculture, settlements, property | F22/F22A/F20 and F20A (Agriculture) | Guided if relevant | Core if relevant | Core if relevant | Core + approved detail if relevant | Core + approved detail if relevant | Compatible options if relevant |
+| Factions, allies, hirelings | F23 (F23A helpers proposed, explicit Custom playtest only) | Guided if relevant | Core if relevant | Core if relevant | Core + approved detail if relevant | Core + approved detail if relevant | Compatible options if relevant |
 | Persistent world, events | F24 | Guided if relevant | Core if relevant | Core if relevant | Core + approved detail if relevant | Core + approved detail if relevant | Compatible options if relevant |
 | Anomalies | F25 | Opt-in | Opt-in | Opt-in | Opt-in | Opt-in | Opt-in |
 | Adventure, campaign, era continuity | F02/F26 | Guided if relevant | Core if relevant | Core if relevant | Core + approved detail if relevant | Core + approved detail if relevant | Compatible options if relevant |
 | Homebrew and configuration | F27/F28 | Guided if relevant | Core if relevant | Core if relevant | Core + approved detail if relevant | Core + approved detail if relevant | Compatible options if relevant |
-| Resolve | F28A | Off | Off | Off | Off | Off | Optional; proposed procedures excluded |
+| Resolve | F28A | Off | Off | Off | Off | Off | Resolve concept only. Proposed numbers require explicit Custom playtest agreement. |
 | Tone and lethality | F28B | Independent | Independent | Independent | Independent | Independent | Independent |
 
 ### Remaining configuration closure
@@ -282,7 +284,7 @@ Source review: F17/F18 in Rules/World-Systems and F17A/F18A/F18B in Mechanics/Eq
 
 ## F28.5 — Travel, survival and environmental systems (2026-12-06)
 
-Source review: F19/F19A/F19C/F19D/F20 in Rules/World-Systems; F19B/F20A in Mechanics/Travel-and-Survival. This mapping supersedes corresponding broad coverage rows. Guided/compact presentation does not waive applicable core effects. Proposed applications and numerical parameters are not official preset defaults.
+Source review: F19/F19A/F19C/F19D/F20 in Rules/World-Systems; F19B/F20A (Disease) in Mechanics/Travel-and-Survival. This mapping supersedes corresponding broad coverage rows. Guided/compact presentation does not waive applicable core effects. Proposed applications and numerical parameters are not official preset defaults.
 
 | Procedure / owner | Quick Start | Casual | Standard | Advanced | Simulation | Custom |
 |---|---|---|---|---|---|---|
@@ -577,7 +579,7 @@ Source review: Rules/World-Systems/F25-Anomalies-and-Optional-Horror.md, F26-Adv
 
 ## F28-A.4 — Canonical travel, survival and environmental inventory (2026-12-06)
 
-**Status: source inventory completed for F19–F20 and their listed addenda.** This is a configuration classification, not approval of proposed numerical procedures. F19, F19A–D, F20 and F20A remain their respective authorities; F11, F13, F14, F17 and F23 retain their existing boundaries.
+**Status: source inventory completed for F19–F20 and their listed addenda.** This is a configuration classification, not approval of proposed numerical procedures. F19, F19A–D, F20 and F20A (Disease) remain their respective authorities; F11, F13, F14, F17 and F23 retain their existing boundaries.
 
 | Canonical owner / item | Source status | F28-A classification | Preset treatment | Dependencies and boundaries |
 |---|---|---|---|---|
@@ -614,7 +616,7 @@ Source review: Rules/World-Systems/F25-Anomalies-and-Optional-Horror.md, F26-Adv
 
 **Migration and continuity floor for F28-A.4:** preserve route/segment IDs, actual distance and elapsed time, route knowledge versus map truth, terrain/mode/pace, completed and remaining travel, load class, stamina and rest history, animal identity/condition/feed/water and care records where used, hazard/exposure event IDs and review times, resource lot IDs/units/quality/expiry/reservations/consumption/loss/production provenance, daily shortage review IDs and protected recovery accounting, disease exposure/infection/interval/treatment history, outbreak and containment clocks, and table safety/omission choices. Disabling an optional procedure stops future use only; it must not erase elapsed time, exposure, spent supplies, injury, disease history or established consequences.
 
-**Acceptance still open:** F36 human playtesting for F19B, F19A, F20 and F20A; confirm all F19D applications and F19C remain correctly labeled proposed in publication sources; verify deprivation arithmetic against DESIGN-NOTES 7.3/GM-09; test partial-day and changing-party demand, shared resource allocation, concurrent ledger writers, lot provenance, mixed-mode transfers, and recovery interactions. This block does not certify tabletop verification or close F28-A.
+**Acceptance still open:** F36 human playtesting for F19B, F19A, F20 and F20A (Disease); confirm all F19D applications and F19C remain correctly labeled proposed in publication sources; verify deprivation arithmetic against DESIGN-NOTES 7.3/GM-09; test partial-day and changing-party demand, shared resource allocation, concurrent ledger writers, lot provenance, mixed-mode transfers, and recovery interactions. This block does not certify tabletop verification or close F28-A.
 
 
 ## F28-A.5 — Canonical crafting, manufacturing, construction and facility inventory (2026-12-06)
