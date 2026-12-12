@@ -1810,3 +1810,339 @@ DZ-LOCAL-006, DZ-LOCAL-021, DZ-LOCAL-029, DZ-LOCAL-031, DZ-LOCAL-044, DZ-LOCAL-0
 DZ-LOCAL-008, DZ-LOCAL-015, DZ-LOCAL-037, DZ-LOCAL-040, DZ-LOCAL-041, DZ-LOCAL-042, DZ-LOCAL-052, DZ-LOCAL-073, DZ-LOCAL-080, DZ-LOCAL-086, DZ-LOCAL-099, DZ-LOCAL-102, DZ-LOCAL-120, DZ-LOCAL-123, DZ-LOCAL-150, DZ-LOCAL-156, DZ-LOCAL-175, DZ-LOCAL-176
 
 **GM ONLY — END**
+
+
+---
+
+**GM ONLY — BEGIN**
+
+## 2051 settlement quotes — Proposed
+
+- **Reference Only** — Yes
+- **Stock Guaranteed** — No
+- **Universal Exchange Rate** — None
+- **Base Points** — Abstract authoring effort/value bands, not currency or a convertible asset. Legacy bands use relative Core price brackets only to approximate complexity; no USD exchange rate.
+- **Local Quote** — ceil(basePoints * settlement category factor / 100 * localScale), in the settlement's integer accounting units; minimum 1. Supplier-specific changes require merchant agreement.
+- **Barter Quote** — ceil(basePoints * settlement category factor / 100 * 16 / barter tender basePoints), minimum 1, in ounces of the named tender, except clean water measured in fluid ounces (32 per US qt). For water use 32 in place of 16. This is one proposed merchant asking quote, not a general commodity exchange rate. Confirm tender condition and merchant consent. If the item is itself the reference tender, suppress the calculated quotation; require a separately negotiated alternative item or labor agreement.
+- **Lot Hold** — Defined reference lots require GM verification of actual contents, compatibility, grade and condition before a binding quote; unspecified variants require a new explicit quote. Exceptional legacy goods require GM authorization.
+- **Conditions** — Confirm condition, actual stock, access and both parties' consent; no automatic transactions. Labor and foreign currency require separately negotiated explicit terms.
+- **Same Tender Hold** — No automatic same-item barter quotation; no implied conversion or arbitrage. Alternative tender requires explicit GM/merchant quote.
+- **Pricing Class** — Settlement pricing classification (author-approved 2026-12-10, RF-106). Pricing class is the only authority for choosing a settlement factor; the functional category field is unchanged and serves its other users. Ordered tests on the item as sold, first match wins, one class and one factor per item: water = drinkable water sold by volume; food = items people eat or drink (including salt, vinegar and edible oil) plus planting stock, animal feed and hay; materials = unworked or bulk wood, metal or fuel stock and bulk mineral filter media; general = everything else. An economic class only: it decides no eligibility for consumption, nutrition, crafting, equipment use or production.
+- **Reference Price** — Reference BVU price of a non-food conditional_reference item = basePoints / 4 (K=4, author-approved 2026-12-10); food reference prices are unchanged (also basePoints / 4); an explicitly established BVU price is never overwritten. GM-quoted items (exceptional_gm_quote, defined_lot_gm_quote) carry the merchant's price and take no settlement factor.
+
+### Local pricing records
+
+| Item | Sale unit | Category | Pricing class | Base points | Quote | Pricing GM review | Channel GM review |
+|---|---|---|---|---|---|---|---|
+| DZ-LOCAL-001 | lb | food | food | 3 | conditional reference | No | Yes |
+| DZ-LOCAL-002 | lot of 1 fl oz | general | general | 8 | defined lot gm quote | Yes | Yes |
+| DZ-LOCAL-003 | lot of 10 each | general | general | 8 | defined lot gm quote | Yes | Yes |
+| DZ-LOCAL-004 | each | general | general | 2 | conditional reference | No | Yes |
+| DZ-LOCAL-005 | each (capacity specified) | general | general | 32 | conditional reference | Yes | Yes |
+| DZ-LOCAL-006 | lot of 4 each | general | general | 20 | defined lot gm quote | Yes | Yes |
+| DZ-LOCAL-007 | oz | food | food | 5 | conditional reference | No | Yes |
+| DZ-LOCAL-008 | each | general | general | 32 | conditional reference | No | Yes |
+| DZ-LOCAL-009 | each | general | general | 12 | conditional reference | No | Yes |
+| DZ-LOCAL-010 | lot of 1 kit | general | general | 18 | defined lot gm quote | Yes | Yes |
+| DZ-LOCAL-011 | each | materials | materials | 12 | conditional reference | No | Yes |
+| DZ-LOCAL-012 | each | general | general | 18 | conditional reference | No | Yes |
+| DZ-LOCAL-013 | oz | food | food | 5 | conditional reference | No | Yes |
+| DZ-LOCAL-014 | ft | general | general | 3 | conditional reference | No | Yes |
+| DZ-LOCAL-015 | each | general | general | 10 | conditional reference | No | Yes |
+| DZ-LOCAL-016 | each | general | general | 2 | conditional reference | No | Yes |
+| DZ-LOCAL-017 | oz | food | food | 5 | conditional reference | No | Yes |
+| DZ-LOCAL-018 | lb | food | food | 3 | conditional reference | No | Yes |
+| DZ-LOCAL-019 | ft | general | general | 2 | conditional reference | No | Yes |
+| DZ-LOCAL-020 | each | water | general | 18 | conditional reference | No | Yes |
+| DZ-LOCAL-021 | each | general | general | 8 | conditional reference | No | Yes |
+| DZ-LOCAL-022 | ft | general | general | 8 | conditional reference | No | Yes |
+| DZ-LOCAL-023 | lb | materials | materials | 4 | conditional reference | No | Yes |
+| DZ-LOCAL-024 | lb | water | materials | 7 | conditional reference | No | Yes |
+| DZ-LOCAL-025 | ft | food | general | 2 | conditional reference | No | Yes |
+| DZ-LOCAL-026 | each | general | general | 2 | conditional reference | No | Yes |
+| DZ-LOCAL-027 | US qt | water | water | 2 | conditional reference | No | Yes |
+| DZ-LOCAL-028 | lb | general | general | 1 | conditional reference | No | Yes |
+| DZ-LOCAL-029 | lot of 5 each | general | general | 10 | defined lot gm quote | Yes | Yes |
+| DZ-LOCAL-031 | ft | materials | materials | 4 | conditional reference | Yes | Yes |
+| DZ-LOCAL-032 | oz | food | food | 4 | conditional reference | No | Yes |
+| DZ-LOCAL-033 | lb | food | food | 4 | conditional reference | No | Yes |
+| DZ-LOCAL-034 | each (capacity specified) | general | general | 12 | conditional reference | Yes | Yes |
+| DZ-LOCAL-035 | each (capacity specified) | general | general | 12 | conditional reference | Yes | Yes |
+| DZ-LOCAL-036 | lb | food | food | 9 | conditional reference | No | Yes |
+| DZ-LOCAL-037 | lb | food | food | 5 | conditional reference | No | Yes |
+| DZ-LOCAL-038 | lb | food | food | 12 | conditional reference | No | Yes |
+| DZ-LOCAL-039 | lb | food | food | 10 | conditional reference | No | Yes |
+| DZ-LOCAL-040 | lot of 1 lb | food | food | 8 | defined lot gm quote | Yes | Yes |
+| DZ-LOCAL-041 | lot of 1 lb | food | food | 10 | defined lot gm quote | Yes | Yes |
+| DZ-LOCAL-042 | lb | food | food | 14 | conditional reference | No | Yes |
+| DZ-LOCAL-043 | lb | food | food | 5 | conditional reference | No | Yes |
+| DZ-LOCAL-044 | lot of 1 each | general | general | 18 | defined lot gm quote | Yes | Yes |
+| DZ-LOCAL-045 | each | general | general | 24 | conditional reference | No | Yes |
+| DZ-LOCAL-046 | dozen | food | food | 8 | conditional reference | No | Yes |
+| DZ-LOCAL-047 | ft | general | general | 5 | conditional reference | Yes | Yes |
+| DZ-LOCAL-048 | each | general | general | 5 | conditional reference | Yes | Yes |
+| DZ-LOCAL-049 | lot of 10 each | materials | general | 8 | defined lot gm quote | Yes | Yes |
+| DZ-LOCAL-050 | lb | food | food | 5 | conditional reference | No | Yes |
+| DZ-LOCAL-051 | lot of 1 each | water | general | 18 | defined lot gm quote | Yes | Yes |
+| DZ-LOCAL-052 | lb | materials | materials | 1 | conditional reference | No | Yes |
+| DZ-LOCAL-053 | US qt | food | food | 10 | conditional reference | No | Yes |
+| DZ-LOCAL-054 | each | food | general | 2 | conditional reference | No | Yes |
+| DZ-LOCAL-055 | ft | food | general | 1 | conditional reference | No | Yes |
+| DZ-LOCAL-056 | each | food | general | 32 | conditional reference | No | Yes |
+| DZ-LOCAL-057 | each | food | general | 3 | conditional reference | No | Yes |
+| DZ-LOCAL-058 | lb | food | food | 5 | conditional reference | No | Yes |
+| DZ-LOCAL-059 | lb | food | food | 6 | conditional reference | No | Yes |
+| DZ-LOCAL-060 | lb | food | food | 3 | conditional reference | No | Yes |
+| DZ-LOCAL-061 | each | general | general | 2 | conditional reference | No | Yes |
+| DZ-LOCAL-062 | lot of 2 each | general | general | 8 | defined lot gm quote | Yes | Yes |
+| DZ-LOCAL-063 | each (capacity specified) | general | general | 6 | conditional reference | Yes | Yes |
+| DZ-LOCAL-064 | each | general | general | 15 | conditional reference | Yes | Yes |
+| DZ-LOCAL-065 | US qt | food | food | 5 | conditional reference | No | Yes |
+| DZ-LOCAL-066 | lb | food | food | 4 | conditional reference | No | Yes |
+| DZ-LOCAL-067 | lb | water | materials | 1 | conditional reference | No | Yes |
+| DZ-LOCAL-068 | lot of 1 kit | general | general | 24 | defined lot gm quote | Yes | Yes |
+| DZ-LOCAL-069 | lot of 3 each | general | general | 36 | defined lot gm quote | Yes | Yes |
+| DZ-LOCAL-070 | lot of 10 each | materials | general | 12 | defined lot gm quote | Yes | Yes |
+| DZ-LOCAL-071 | lot of 20 each | general | general | 10 | defined lot gm quote | Yes | Yes |
+| DZ-LOCAL-072 | each | general | general | 4 | conditional reference | No | Yes |
+| DZ-LOCAL-073 | each | food | food | 4 | conditional reference | No | Yes |
+| DZ-LOCAL-074 | lb | food | food | 10 | conditional reference | No | Yes |
+| DZ-LOCAL-075 | lb | food | food | 1 | conditional reference | No | Yes |
+| DZ-LOCAL-076 | lot of 1 package | general | general | 8 | defined lot gm quote | Yes | Yes |
+| DZ-LOCAL-077 | each | general | general | 6 | conditional reference | No | Yes |
+| DZ-LOCAL-078 | lb | food | food | 10 | conditional reference | No | Yes |
+| DZ-LOCAL-079 | lot of 5 each | general | general | 8 | defined lot gm quote | Yes | Yes |
+| DZ-LOCAL-080 | lot of 1 set | general | general | 65 | defined lot gm quote | Yes | Yes |
+| DZ-LOCAL-081 | lot of 4 each | general | general | 8 | defined lot gm quote | Yes | Yes |
+| DZ-LOCAL-082 | lb | materials | materials | 6 | conditional reference | No | Yes |
+| DZ-LOCAL-083 | each | food | food | 8 | conditional reference | No | Yes |
+| DZ-LOCAL-084 | each | general | general | 2 | conditional reference | Yes | Yes |
+| DZ-LOCAL-085 | each | general | general | 12 | conditional reference | No | Yes |
+| DZ-LOCAL-086 | pair | general | general | 70 | conditional reference | No | Yes |
+| DZ-LOCAL-087 | lb | general | general | 5 | conditional reference | No | Yes |
+| DZ-LOCAL-088 | each | general | general | 3 | conditional reference | No | Yes |
+| DZ-LOCAL-089 | ft | general | general | 4 | conditional reference | No | Yes |
+| DZ-LOCAL-090 | lot of 2 each | general | general | 20 | defined lot gm quote | Yes | Yes |
+| DZ-LOCAL-091 | lot of 1 kit | general | general | 24 | defined lot gm quote | Yes | Yes |
+| DZ-LOCAL-092 | each | general | general | 14 | conditional reference | No | Yes |
+| DZ-LOCAL-093 | lot of 1 kit | general | general | 8 | defined lot gm quote | Yes | Yes |
+| DZ-LOCAL-094 | ft | general | general | 1 | conditional reference | No | Yes |
+| DZ-LOCAL-095 | lot of 1 each | general | general | 24 | defined lot gm quote | Yes | Yes |
+| DZ-LOCAL-096 | ft | general | general | 4 | conditional reference | No | Yes |
+| DZ-LOCAL-097 | each | general | general | 20 | conditional reference | No | Yes |
+| DZ-LOCAL-098 | oz | food | food | 4 | conditional reference | No | Yes |
+| DZ-LOCAL-099 | lb | food | food | 4 | conditional reference | No | Yes |
+| DZ-LOCAL-100 | oz | food | food | 5 | conditional reference | No | Yes |
+| DZ-LOCAL-101 | lb | food | food | 3 | conditional reference | No | Yes |
+| DZ-LOCAL-102 | each | general | general | 6 | conditional reference | No | Yes |
+| DZ-LOCAL-103 | each | general | general | 16 | conditional reference | No | Yes |
+| DZ-LOCAL-104 | oz | food | food | 5 | conditional reference | No | Yes |
+| DZ-LOCAL-105 | lb | food | food | 5 | conditional reference | No | Yes |
+| DZ-LOCAL-106 | lot of 4 each | general | general | 14 | defined lot gm quote | Yes | Yes |
+| DZ-LOCAL-107 | lb | general | general | 8 | conditional reference | No | Yes |
+| DZ-LOCAL-108 | board or timber piece (dimensions specified) | materials | materials | 10 | conditional reference | Yes | Yes |
+| DZ-LOCAL-109 | lb | food | food | 3 | conditional reference | No | Yes |
+| DZ-LOCAL-110 | lb | food | food | 8 | conditional reference | No | Yes |
+| DZ-LOCAL-111 | each | general | general | 12 | conditional reference | No | Yes |
+| DZ-LOCAL-113 | board or timber piece (dimensions specified) | materials | materials | 8 | conditional reference | Yes | Yes |
+| DZ-LOCAL-114 | lb | materials | materials | 4 | conditional reference | Yes | Yes |
+| DZ-LOCAL-115 | board or timber piece (dimensions specified) | materials | materials | 8 | conditional reference | Yes | Yes |
+| DZ-LOCAL-116 | lot of 1 lb | general | general | 8 | defined lot gm quote | Yes | Yes |
+| DZ-LOCAL-117 | lot of 1 each | general | general | 12 | defined lot gm quote | Yes | Yes |
+| DZ-LOCAL-118 | lot of 1 each | general | general | 24 | defined lot gm quote | Yes | Yes |
+| DZ-LOCAL-119 | each | general | general | 8 | conditional reference | No | Yes |
+| DZ-LOCAL-120 | ft | general | general | 2 | conditional reference | No | Yes |
+| DZ-LOCAL-121 | each | general | general | 5 | conditional reference | No | Yes |
+| DZ-LOCAL-122 | ft | general | general | 5 | conditional reference | No | Yes |
+| DZ-LOCAL-123 | lb | food | food | 5 | conditional reference | No | Yes |
+| DZ-LOCAL-124 | lb | food | food | 10 | conditional reference | No | Yes |
+| DZ-LOCAL-125 | lot of 2 each | general | general | 14 | defined lot gm quote | Yes | Yes |
+| DZ-LOCAL-126 | lot of 5 each | general | general | 10 | defined lot gm quote | Yes | Yes |
+| DZ-LOCAL-127 | lot of 2 each | general | general | 8 | defined lot gm quote | Yes | Yes |
+| DZ-LOCAL-128 | lot of 2 each | general | general | 10 | defined lot gm quote | Yes | Yes |
+| DZ-LOCAL-129 | lb | water | materials | 1 | conditional reference | No | Yes |
+| DZ-LOCAL-130 | lb | materials | materials | 8 | conditional reference | Yes | Yes |
+| DZ-LOCAL-131 | lb | materials | materials | 12 | conditional reference | Yes | Yes |
+| DZ-LOCAL-132 | lb | materials | materials | 4 | conditional reference | Yes | Yes |
+| DZ-LOCAL-133 | lb | materials | materials | 4 | conditional reference | Yes | Yes |
+| DZ-LOCAL-134 | lb | materials | materials | 5 | conditional reference | Yes | Yes |
+| DZ-LOCAL-135 | lb | food | food | 5 | conditional reference | No | Yes |
+| DZ-LOCAL-136 | each | food | general | 5 | conditional reference | No | Yes |
+| DZ-LOCAL-137 | each | food | general | 8 | conditional reference | No | Yes |
+| DZ-LOCAL-138 | lot of 1 oz | food | food | 5 | defined lot gm quote | Yes | Yes |
+| DZ-LOCAL-139 | each | general | general | 2 | conditional reference | No | Yes |
+| DZ-LOCAL-140 | lb | food | food | 7 | conditional reference | No | Yes |
+| DZ-LOCAL-141 | each | general | general | 24 | conditional reference | No | Yes |
+| DZ-LOCAL-142 | lb | food | food | 11 | conditional reference | No | Yes |
+| DZ-LOCAL-143 | lb | materials | materials | 2 | conditional reference | No | Yes |
+| DZ-LOCAL-144 | each | general | general | 4 | conditional reference | No | Yes |
+| DZ-LOCAL-145 | lot of 1 each | general | general | 18 | defined lot gm quote | Yes | Yes |
+| DZ-LOCAL-146 | oz | food | food | 5 | conditional reference | No | Yes |
+| DZ-LOCAL-148 | each (capacity specified) | general | general | 6 | conditional reference | Yes | Yes |
+| DZ-LOCAL-149 | lb | general | general | 1 | conditional reference | No | Yes |
+| DZ-LOCAL-150 | each | general | general | 3 | conditional reference | No | Yes |
+| DZ-LOCAL-151 | each | general | general | 28 | conditional reference | No | Yes |
+| DZ-LOCAL-152 | ft | general | general | 1 | conditional reference | No | Yes |
+| DZ-LOCAL-153 | board or timber piece (dimensions specified) | materials | materials | 12 | conditional reference | Yes | Yes |
+| DZ-LOCAL-154 | lot of 20 each | general | general | 5 | defined lot gm quote | Yes | Yes |
+| DZ-LOCAL-155 | US qt | food | food | 5 | conditional reference | No | Yes |
+| DZ-LOCAL-156 | each | general | general | 6 | conditional reference | No | Yes |
+| DZ-LOCAL-157 | each | general | general | 12 | conditional reference | No | Yes |
+| DZ-LOCAL-158 | each (capacity specified) | water | general | 35 | conditional reference | Yes | Yes |
+| DZ-LOCAL-159 | lot of 1 each | water | general | 12 | defined lot gm quote | Yes | Yes |
+| DZ-LOCAL-160 | lot of 1 each | water | general | 28 | defined lot gm quote | Yes | Yes |
+| DZ-LOCAL-161 | each | water | general | 20 | conditional reference | No | Yes |
+| DZ-LOCAL-162 | lb | food | food | 4 | conditional reference | No | Yes |
+| DZ-LOCAL-163 | oz | food | food | 4 | conditional reference | No | Yes |
+| DZ-LOCAL-164 | ft | materials | materials | 2 | conditional reference | Yes | Yes |
+| DZ-LOCAL-165 | each (capacity specified) | materials | general | 30 | conditional reference | Yes | Yes |
+| DZ-LOCAL-166 | each (capacity specified) | materials | general | 8 | conditional reference | Yes | Yes |
+| DZ-LOCAL-167 | each (capacity specified) | materials | general | 12 | conditional reference | Yes | Yes |
+| DZ-LOCAL-168 | each | materials | general | 5 | conditional reference | No | Yes |
+| DZ-LOCAL-169 | each | materials | general | 16 | conditional reference | No | Yes |
+| DZ-LOCAL-170 | each | materials | general | 1 | conditional reference | No | Yes |
+| DZ-LOCAL-171 | board or timber piece (dimensions specified) | materials | materials | 10 | conditional reference | Yes | Yes |
+| DZ-LOCAL-172 | each | materials | general | 3 | conditional reference | No | Yes |
+| DZ-LOCAL-173 | each | materials | general | 18 | conditional reference | No | Yes |
+| DZ-LOCAL-174 | lb | general | general | 8 | conditional reference | No | Yes |
+| DZ-LOCAL-175 | each | general | general | 40 | conditional reference | No | Yes |
+| DZ-LOCAL-176 | pair | general | general | 10 | conditional reference | No | Yes |
+
+### Settlement factors and coverage
+
+| Settlement | Currency | Scale | Food | Water | Materials | General | Tender | Distinct items | Branches |
+|---|---|---|---|---|---|---|---|---|---|
+| DZ-SET-001 | DZ-CUR-001 | 2 | 115 | 115 | 85 | 110 | — | 714 | 5 |
+| DZ-SET-002 | DZ-CUR-002 | 1 | 85 | 115 | 115 | 110 | — | 707 | 4 |
+| DZ-SET-003 | DZ-CUR-003 | 3 | 115 | 115 | 115 | 95 | — | 631 | 5 |
+| DZ-SET-004 | — | — | 85 | 115 | 85 | 110 | DZ-LOCAL-039 | 403 | 4 |
+| DZ-SET-005 | DZ-CUR-005 | 3 | 115 | 115 | 85 | 110 | — | 651 | 4 |
+| DZ-SET-006 | DZ-CUR-006 | 2 | 85 | 115 | 115 | 95 | — | 609 | 6 |
+| DZ-SET-007 | DZ-CUR-007 | 1 | 85 | 115 | 115 | 110 | — | 453 | 4 |
+| DZ-SET-008 | DZ-CUR-008 | 3 | 85 | 115 | 115 | 110 | — | 717 | 5 |
+| DZ-SET-009 | DZ-CUR-009 | 3 | 115 | 75 | 115 | 110 | — | 288 | 3 |
+| DZ-SET-010 | DZ-CUR-010 | 2 | 115 | 115 | 85 | 110 | — | 717 | 5 |
+| DZ-SET-011 | — | — | 115 | 115 | 85 | 110 | DZ-LOCAL-023 | 641 | 3 |
+| DZ-SET-012 | — | — | 115 | 75 | 115 | 110 | DZ-LOCAL-123 | 515 | 3 |
+| DZ-SET-013 | DZ-CUR-013 | 3 | 115 | 115 | 115 | 95 | — | 568 | 4 |
+| DZ-SET-014 | — | — | 115 | 115 | 85 | 110 | DZ-LOCAL-023 | 641 | 3 |
+| DZ-SET-015 | DZ-CUR-015 | 2 | 115 | 115 | 115 | 110 | — | 637 | 4 |
+| DZ-SET-016 | — | — | 85 | 115 | 85 | 110 | DZ-LOCAL-039 | 488 | 4 |
+| DZ-SET-017 | DZ-CUR-017 | 3 | 115 | 75 | 115 | 110 | — | 288 | 3 |
+| DZ-SET-018 | DZ-CUR-018 | 1 | 85 | 115 | 115 | 110 | — | 516 | 4 |
+| DZ-SET-019 | DZ-CUR-019 | 3 | 115 | 115 | 115 | 110 | — | 597 | 4 |
+| DZ-SET-020 | DZ-CUR-020 | 1 | 115 | 115 | 115 | 110 | — | 598 | 3 |
+| DZ-SET-021 | — | — | 85 | 115 | 85 | 110 | DZ-LOCAL-039 | 390 | 4 |
+| DZ-SET-022 | DZ-CUR-022 | 3 | 115 | 75 | 115 | 95 | — | 402 | 3 |
+| DZ-SET-023 | DZ-CUR-023 | 3 | 85 | 115 | 115 | 95 | — | 646 | 4 |
+| DZ-SET-024 | — | — | 115 | 115 | 85 | 95 | DZ-LOCAL-023 | 521 | 3 |
+| DZ-SET-025 | DZ-CUR-025 | 3 | 115 | 115 | 115 | 95 | — | 632 | 4 |
+| DZ-SET-026 | — | — | 85 | 115 | 115 | 95 | DZ-LOCAL-066 | 664 | 3 |
+| DZ-SET-027 | DZ-CUR-027 | 1 | 85 | 75 | 115 | 110 | — | 379 | 3 |
+| DZ-SET-028 | DZ-CUR-028 | 2 | 115 | 75 | 85 | 110 | — | 288 | 3 |
+| DZ-SET-029 | DZ-CUR-029 | 2 | 85 | 115 | 85 | 110 | — | 695 | 3 |
+| DZ-SET-030 | DZ-CUR-030 | 1 | 85 | 115 | 115 | 95 | — | 611 | 4 |
+| DZ-SET-031 | — | — | 85 | 115 | 115 | 110 | DZ-LOCAL-039 | 390 | 4 |
+| DZ-SET-032 | DZ-CUR-032 | 3 | 115 | 115 | 85 | 110 | — | 637 | 3 |
+| DZ-SET-033 | DZ-CUR-033 | 1 | 85 | 115 | 115 | 95 | — | 302 | 4 |
+| DZ-SET-034 | DZ-CUR-034 | 2 | 115 | 75 | 115 | 110 | — | 288 | 3 |
+| DZ-SET-035 | — | — | 85 | 115 | 85 | 110 | DZ-LOCAL-039 | 411 | 4 |
+| DZ-SET-036 | DZ-CUR-036 | 3 | 115 | 115 | 115 | 95 | — | 578 | 4 |
+| DZ-SET-037 | DZ-CUR-037 | 2 | 115 | 115 | 85 | 110 | — | 647 | 4 |
+| DZ-SET-038 | — | — | 115 | 115 | 85 | 110 | DZ-LOCAL-023 | 641 | 3 |
+| DZ-SET-039 | — | — | 85 | 115 | 85 | 110 | DZ-LOCAL-039 | 488 | 4 |
+| DZ-SET-040 | DZ-CUR-040 | 2 | 115 | 75 | 85 | 110 | — | 644 | 4 |
+| DZ-SET-041 | DZ-CUR-041 | 1 | 85 | 115 | 115 | 110 | — | 239 | 3 |
+| DZ-SET-042 | DZ-CUR-042 | 3 | 115 | 115 | 85 | 110 | — | 517 | 3 |
+| DZ-SET-043 | — | — | 85 | 115 | 115 | 110 | DZ-LOCAL-066 | 664 | 3 |
+| DZ-SET-044 | — | — | 85 | 115 | 115 | 110 | DZ-LOCAL-039 | 254 | 3 |
+| DZ-SET-045 | DZ-CUR-045 | 3 | 115 | 115 | 85 | 95 | — | 651 | 4 |
+| DZ-SET-046 | DZ-CUR-046 | 3 | 115 | 75 | 115 | 110 | — | 288 | 3 |
+| DZ-SET-047 | DZ-CUR-047 | 1 | 85 | 75 | 115 | 110 | — | 379 | 3 |
+| DZ-SET-048 | — | — | 115 | 115 | 115 | 95 | DZ-LOCAL-123 | 618 | 3 |
+| DZ-SET-049 | DZ-CUR-049 | 1 | 85 | 75 | 115 | 95 | — | 390 | 4 |
+| DZ-SET-050 | DZ-CUR-050 | 3 | 115 | 75 | 115 | 110 | — | 492 | 3 |
+| DZ-SET-051 | DZ-CUR-051 | 1 | 85 | 115 | 85 | 95 | — | 453 | 4 |
+| DZ-SET-052 | DZ-CUR-052 | 3 | 115 | 115 | 85 | 95 | — | 597 | 4 |
+| DZ-SET-053 | DZ-CUR-053 | 2 | 115 | 75 | 115 | 110 | — | 290 | 3 |
+| DZ-SET-054 | — | — | 85 | 115 | 85 | 110 | DZ-LOCAL-039 | 390 | 4 |
+| DZ-SET-055 | DZ-CUR-055 | 3 | 115 | 115 | 85 | 110 | — | 660 | 5 |
+| DZ-SET-056 | DZ-CUR-056 | 1 | 85 | 75 | 115 | 110 | — | 379 | 3 |
+| DZ-SET-057 | DZ-CUR-057 | 3 | 115 | 75 | 115 | 110 | — | 288 | 3 |
+| DZ-SET-058 | — | — | 115 | 115 | 85 | 95 | DZ-LOCAL-123 | 637 | 3 |
+| DZ-SET-059 | DZ-CUR-059 | 3 | 85 | 115 | 115 | 95 | — | 603 | 4 |
+| DZ-SET-060 | DZ-CUR-060 | 3 | 115 | 115 | 115 | 95 | — | 633 | 4 |
+| DZ-SET-061 | DZ-CUR-061 | 1 | 85 | 115 | 115 | 95 | — | 239 | 3 |
+| DZ-SET-062 | DZ-CUR-062 | 2 | 115 | 75 | 115 | 110 | — | 492 | 3 |
+| DZ-SET-063 | DZ-CUR-063 | 1 | 85 | 75 | 115 | 110 | — | 444 | 4 |
+| DZ-SET-064 | DZ-CUR-064 | 1 | 85 | 115 | 115 | 110 | — | 611 | 4 |
+| DZ-SET-065 | — | — | 85 | 115 | 115 | 95 | DZ-LOCAL-066 | 664 | 3 |
+| DZ-SET-066 | DZ-CUR-066 | 1 | 85 | 115 | 115 | 110 | — | 288 | 4 |
+| DZ-SET-067 | DZ-CUR-067 | 3 | 85 | 115 | 115 | 110 | — | 588 | 3 |
+| DZ-SET-068 | DZ-CUR-068 | 2 | 115 | 75 | 85 | 110 | — | 644 | 4 |
+| DZ-SET-069 | — | — | 85 | 115 | 115 | 110 | DZ-LOCAL-039 | 390 | 4 |
+| DZ-SET-070 | DZ-CUR-070 | 2 | 115 | 115 | 85 | 110 | — | 647 | 4 |
+| DZ-SET-071 | DZ-CUR-071 | 1 | 85 | 115 | 115 | 110 | — | 239 | 3 |
+| DZ-SET-072 | — | — | 115 | 115 | 85 | 110 | DZ-LOCAL-023 | 641 | 3 |
+| DZ-SET-073 | DZ-CUR-073 | 3 | 115 | 115 | 85 | 95 | — | 597 | 4 |
+| DZ-SET-074 | DZ-CUR-074 | 3 | 115 | 75 | 115 | 110 | — | 402 | 3 |
+| DZ-SET-075 | — | — | 115 | 75 | 115 | 95 | DZ-LOCAL-174 | 539 | 3 |
+| DZ-SET-076 | DZ-CUR-076 | 1 | 85 | 115 | 115 | 95 | — | 611 | 4 |
+| DZ-SET-077 | — | — | 115 | 115 | 85 | 110 | DZ-LOCAL-023 | 641 | 3 |
+| DZ-SET-078 | — | — | 85 | 115 | 85 | 110 | DZ-LOCAL-039 | 390 | 4 |
+
+### Negotiated barter holds
+
+| Branch | Item |
+|---|---|
+| DZ-BR-004-10 | DZ-LOCAL-039 |
+| DZ-BR-004-11 | DZ-LOCAL-039 |
+| DZ-BR-011-13 | DZ-LOCAL-023 |
+| DZ-BR-011-01 | DZ-LOCAL-023 |
+| DZ-BR-012-15 | DZ-LOCAL-123 |
+| DZ-BR-014-13 | DZ-LOCAL-023 |
+| DZ-BR-014-01 | DZ-LOCAL-023 |
+| DZ-BR-016-10 | DZ-LOCAL-039 |
+| DZ-BR-016-11 | DZ-LOCAL-039 |
+| DZ-BR-021-10 | DZ-LOCAL-039 |
+| DZ-BR-021-11 | DZ-LOCAL-039 |
+| DZ-BR-024-13 | DZ-LOCAL-023 |
+| DZ-BR-026-04 | DZ-LOCAL-066 |
+| DZ-BR-031-10 | DZ-LOCAL-039 |
+| DZ-BR-031-11 | DZ-LOCAL-039 |
+| DZ-BR-035-10 | DZ-LOCAL-039 |
+| DZ-BR-035-11 | DZ-LOCAL-039 |
+| DZ-BR-035-07 | DZ-LOCAL-039 |
+| DZ-BR-038-13 | DZ-LOCAL-023 |
+| DZ-BR-038-01 | DZ-LOCAL-023 |
+| DZ-BR-039-10 | DZ-LOCAL-039 |
+| DZ-BR-039-11 | DZ-LOCAL-039 |
+| DZ-BR-043-04 | DZ-LOCAL-066 |
+| DZ-BR-044-10 | DZ-LOCAL-039 |
+| DZ-BR-044-11 | DZ-LOCAL-039 |
+| DZ-BR-044-07 | DZ-LOCAL-039 |
+| DZ-BR-048-15 | DZ-LOCAL-123 |
+| DZ-BR-054-10 | DZ-LOCAL-039 |
+| DZ-BR-054-11 | DZ-LOCAL-039 |
+| DZ-BR-058-15 | DZ-LOCAL-123 |
+| DZ-BR-065-04 | DZ-LOCAL-066 |
+| DZ-BR-069-10 | DZ-LOCAL-039 |
+| DZ-BR-069-11 | DZ-LOCAL-039 |
+| DZ-BR-072-13 | DZ-LOCAL-023 |
+| DZ-BR-072-01 | DZ-LOCAL-023 |
+| DZ-BR-075-04 | DZ-LOCAL-174 |
+| DZ-BR-077-13 | DZ-LOCAL-023 |
+| DZ-BR-077-01 | DZ-LOCAL-023 |
+| DZ-BR-078-10 | DZ-LOCAL-039 |
+| DZ-BR-078-11 | DZ-LOCAL-039 |
+
+### Whole-catalogue counts including legacy products
+
+- **Branch Listings** — 67586
+- **Conditional Quotes** — 67546
+- **Lot Holds** — 0
+- **Local Currency Quotes** — 47794
+- **Barter Quotes** — 19752
+- **Negotiated Barter Holds** — 40
+
+**GM ONLY — END**
