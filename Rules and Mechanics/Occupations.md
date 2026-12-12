@@ -8704,3 +8704,2593 @@ The Q and V references identify the checks above. An omitted entry grants no new
 - **Authority** — Retirement ends professional authority; former titles confer nothing in the settlement.
 - **Specialist training** — Specialist skills from the former career may need refreshing and require documented training.
 - **Advantage** — mentor relationship — Respected by former colleagues from a pre-collapse or early settlement career who still seek and value the specialist's advice. Respect and advice only; former colleagues provide no positions, equipment or authority.
+
+
+---
+
+## Occupational adaptation examples
+
+Section 5: the deficit is contextual and applies only to the stated unfamiliar application, never to the underlying skill or acquired competency levels. Each distinct GM-approved milestone (normally at least eight active hours plus a documented demonstration) removes five points, capped at the outstanding deficit; elapsed time alone earns nothing. Missing prerequisites, equipment or authority make the affected task unavailable rather than adding a second penalty, and only the largest relevant deficit applies to a single check.
+
+### O-001 · Private Investigator
+
+A missing person's digital contact history is unavailable; reconcile voluntary witness accounts and paper records instead.
+
+- **Research** — BP · unfamiliar SL application · -15 · 3 milestones
+- **Basis** — BP-trained unfamiliar SL Research reference (Section 5.3 table)
+- **Feasibility** — If no paper records survive and witnesses will not talk, the trace stalls; missing sources limit the result rather than adding to the deficit.
+- **Milestone** — Locate a fictional missing person through paper records and voluntary accounts alone, reviewed by an experienced investigator.
+
+### O-003 · Intelligence Analyst
+
+Conflicting regional reports replace standardized feeds; produce a confidence-rated summary with explicit unknowns.
+
+- **Research** — BP · unfamiliar SL application · -15 · 3 milestones
+- **Basis** — BP-trained unfamiliar SL Research reference (Section 5.3 table)
+- **Feasibility** — If reports cannot be cross-checked, confidence stays low; source quality limits the result rather than adding to the deficit.
+- **Milestone** — Deliver a confidence-rated regional summary that a survivor group uses for planning, reviewed by an experienced analyst.
+
+### O-005 · Investigative Journalist
+
+Public databases disappear; corroborate a public-interest story with independently available paper records.
+
+- **Research** — BP · unfamiliar SL application · -15 · 3 milestones
+- **Basis** — BP-trained unfamiliar SL Research reference (Section 5.3 table)
+- **Feasibility** — If no paper record corroborates a claim, it cannot be published as fact; sources limit the story rather than adding to the deficit.
+- **Milestone** — Publish a corroborated story on a community notice board using paper records alone, reviewed by an experienced editor.
+
+### O-006 · Fraud Investigator
+
+Electronic transaction histories are missing; reconcile surviving receipts and identify unresolved discrepancies.
+
+- **Resource Management** — BP · unfamiliar SL application · -10 · 2 milestones
+- **Basis** — BP-trained unfamiliar SL Resource Management reference (Section 5.3 table)
+- **Feasibility** — If receipts are incomplete, some discrepancies stay unresolved; records limit the result rather than adding to the deficit.
+- **Milestone** — Reconcile a store's receipts and list unresolved discrepancies accurately, reviewed by an experienced auditor.
+
+### O-007 · Corporate Investigator
+
+The employer dissolves; distinguish former policy violations from current community rules without assuming authority.
+
+- **Research** — BP · unfamiliar SL application · -15 · 3 milestones
+- **Basis** — BP-trained unfamiliar SL Research reference (Section 5.3 table)
+- **Feasibility** — If the community has no written rules, comparison is impossible; missing rules limit the result rather than adding to the deficit.
+- **Milestone** — Produce a written comparison of former policy and current community rules accepted by the community, reviewed by its leaders.
+
+### O-008 · Crisis Investigator
+
+Disaster records use incompatible formats; reconcile duplicate entries without treating uncertain identities as confirmed.
+
+- **Research** — SL · unfamiliar DZ application · -5 · 1 milestone
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 20 - SL 15) for Research (Section 5.3)
+- **Feasibility** — If records cannot be matched, identities stay uncertain; record quality limits the result rather than adding to the deficit.
+- **Milestone** — Produce a reconciled register that marks uncertain identities clearly, reviewed by an experienced registrar.
+
+### O-009 · Intelligence Coordinator
+
+Regional updates arrive irregularly; separate verified notices from unconfirmed reports in a dated digest.
+
+- **Research** — SL · unfamiliar DZ application · -5 · 1 milestone
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 20 - SL 15) for Research (Section 5.3)
+- **Feasibility** — If no second source exists, a report stays unconfirmed; source scarcity limits the digest rather than adding to the deficit.
+- **Milestone** — Produce a dated digest a settlement council relies on for a season, reviewed by an experienced analyst.
+
+### O-010 · Independent Correspondent
+
+Publication infrastructure fails; prepare a verified handwritten community bulletin with corrections.
+
+- **Research** — SL · unfamiliar DZ application · -5 · 1 milestone
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 20 - SL 15) for Research (Section 5.3)
+- **Feasibility** — Without paper or a place to post bulletins, nothing can be published; materials limit the work rather than adding to the deficit.
+- **Milestone** — Publish a season of handwritten bulletins with a corrections column, reviewed by an experienced editor.
+
+### O-011 · Supply Investigator
+
+Inventory software is lost; reconcile paper stock counts and distinguish shortages from recording errors.
+
+- **Resource Management** — SL · unfamiliar DZ application · -5 · 1 milestone
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 15 - SL 10) for Resource Management (Section 5.3)
+- **Feasibility** — If counts were never recorded, there is nothing to reconcile; records limit the work rather than adding to the deficit.
+- **Milestone** — Complete a stock reconciliation separating theft from error, reviewed by an experienced quartermaster.
+
+### O-014 · Independent Investigator
+
+A regional mystery has contradictory oral accounts; record independent accounts and separate observation from inference.
+
+- **Research** — DZ · local unfamiliar context · -10 · 2 milestones
+- **Basis** — The GM judges the investigator must learn the region's settlements and their ways of telling events before accounts can be weighed.
+- **Feasibility** — If witnesses refuse to speak, accounts are too few; testimony limits the result rather than adding to the deficit.
+- **Milestone** — Write an account of the mystery that separates observation from inference, reviewed by an experienced investigator.
+
+### O-015 · Intelligence Gatherer
+
+Regional news is inconsistent; prepare a sourced summary of publicly available information without asserting unverified claims.
+
+- **Communications** — DZ · local unfamiliar context · -10 · 2 milestones
+- **Basis** — The GM judges information skills transfer, but the region's message routes and trusted sources must be learned first.
+- **Feasibility** — If no messengers reach the settlement, there is nothing to summarise; source scarcity limits the work rather than adding to the deficit.
+- **Milestone** — Produce a sourced regional summary the council relies on for a season, reviewed by an experienced analyst.
+
+### O-016 · Historical Investigator
+
+An artifact lacks its original catalogue entry; document provenance uncertainty using surviving references.
+
+- **Research** — DZ · local unfamiliar context · -15 · 3 milestones
+- **Basis** — The GM judges method transfers, but the investigator must study unfamiliar collections and pre-collapse references before conclusions hold.
+- **Feasibility** — If no references survive, provenance stays unknown; sources limit the result rather than adding to the deficit.
+- **Milestone** — Produce a provenance record that states uncertainty clearly, reviewed by an experienced archivist.
+
+### O-017 · Community Chronicler
+
+Written records are scarce; preserve contrasting oral histories with attribution and permission.
+
+- **Research** — DZ · local unfamiliar context · -10 · 2 milestones
+- **Basis** — The GM judges chronicling transfers, but the community's storytelling customs and consent practices must be learned first.
+- **Feasibility** — If elders withhold permission, nothing can be recorded; consent limits the work rather than adding to the deficit.
+- **Milestone** — Record a set of contrasting oral histories with permission, reviewed by a respected elder.
+
+### O-018 · Police Officer
+
+Electronic incident reporting is unavailable; prepare a paper incident record with clear witness attribution.
+
+- **Communications** — BP · unfamiliar SL application · -15 · 3 milestones
+- **Basis** — BP-trained unfamiliar SL Communications reference (Section 5.3 table)
+- **Feasibility** — Without paper or a place to file records, reports cannot be kept; materials limit the work rather than adding to the deficit.
+- **Milestone** — Keep a month of paper incident records that a community council accepts, reviewed by an experienced sergeant.
+
+### O-019 · Sheriff's Deputy
+
+County boundaries no longer correspond to functioning services; verify current jurisdiction before accepting a complaint.
+
+- **Navigation** — BP · unfamiliar SL application · -10 · 2 milestones
+- **Basis** — BP-trained unfamiliar SL Navigation reference (Section 5.3 table)
+- **Feasibility** — If no community recognises the deputy's role, complaints cannot be taken officially; recognition limits the work rather than adding to the deficit.
+- **Milestone** — Map the communities that recognise current authority and agree a complaints procedure, reviewed by community leaders.
+
+### O-020 · Federal Agent
+
+Federal institutional support is absent; distinguish documented past authority from current lawful authorization.
+
+- **Research** — BP · unfamiliar SL application · -15 · 3 milestones
+- **Basis** — BP-trained unfamiliar SL Research reference (Section 5.3 table)
+- **Feasibility** — If no surviving body grants authority, the agent can only investigate as a private person; that limits the role rather than adding to the deficit.
+- **Milestone** — Write a clear statement of what authority the agent now holds, accepted by a community council, reviewed by its leaders.
+
+### O-022 · Corrections Officer
+
+Institutional records are incomplete; reconcile welfare records and refer unmet needs to qualified care.
+
+- **Communications** — BP · unfamiliar SL application · -15 · 3 milestones
+- **Basis** — BP-trained unfamiliar SL Communications reference (Section 5.3 table)
+- **Feasibility** — If no qualified carers exist, needs can only be documented; capacity limits the response rather than adding to the deficit.
+- **Milestone** — Produce a reconciled welfare record with referrals that carers act on, reviewed by an experienced welfare officer.
+
+### O-023 · Conservation Officer
+
+Historical conservation regulations no longer match local administration; verify current rules and document environmental observations.
+
+- **Survival** — BP · unfamiliar SL application · -10 · 2 milestones
+- **Basis** — BP-trained unfamiliar SL Survival reference (Section 5.3 table)
+- **Feasibility** — If no local body sets conservation rules, the officer can only observe and advise; that limits the role rather than adding to the deficit.
+- **Milestone** — Agree written hunting and fishing rules with a community and record a season of observations, reviewed by its leaders.
+
+### O-024 · Probation Officer
+
+Referral agencies close; identify voluntary community support and document unmet needs.
+
+- **Research** — BP · unfamiliar SL application · -15 · 3 milestones
+- **Basis** — BP-trained unfamiliar SL Research reference (Section 5.3 table)
+- **Feasibility** — If no community support exists, needs can only be documented; capacity limits the work rather than adding to the deficit.
+- **Milestone** — Produce a directory of voluntary community supports used by clients, reviewed by an experienced social worker.
+
+### O-025 · Crisis Sheriff
+
+County administration is disrupted; establish which communities recognize current public-service authority.
+
+- **Leadership** — SL · unfamiliar DZ application · -5 · 1 milestone
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 10 - SL 5) for Leadership (Section 5.3)
+- **Feasibility** — If no community recognises the sheriff, there is no role to fill; recognition limits the work rather than adding to the deficit.
+- **Milestone** — Secure written recognition from settlements in the district and agree a shared code, reviewed by their councils.
+
+### O-026 · Emergency Peace Officer
+
+Formal complaint channels fail; document a voluntary mediation agreement without assuming judicial power.
+
+- **Communications** — SL · unfamiliar DZ application · -5 · 1 milestone
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 20 - SL 15) for Communications (Section 5.3)
+- **Feasibility** — If parties refuse mediation, no agreement can be made; consent limits the work rather than adding to the deficit.
+- **Milestone** — Record a voluntary agreement that both parties honour for a season, reviewed by a respected community member.
+
+### O-027 · Protective Services Officer
+
+A public shelter loses administrative support; reconcile its visitor and welfare records with current policies.
+
+- **Leadership** — SL · unfamiliar DZ application · -5 · 1 milestone
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 10 - SL 5) for Leadership (Section 5.3)
+- **Feasibility** — If the shelter has no current policies, there is nothing to reconcile against; governance limits the work rather than adding to the deficit.
+- **Milestone** — Produce reconciled shelter records and a written access policy the residents accept, reviewed by the shelter council.
+
+### O-028 · Community Patrol Officer
+
+Digital reporting fails; maintain an accessible paper record of public complaints and referrals.
+
+- **Communications** — SL · unfamiliar DZ application · -5 · 1 milestone
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 20 - SL 15) for Communications (Section 5.3)
+- **Feasibility** — Without paper or a posting place, records cannot be kept; materials limit the work rather than adding to the deficit.
+- **Milestone** — Keep a season of public complaint records that residents consult, reviewed by a respected neighbour.
+
+### O-029 · Detention Officer
+
+Institutional support disappears; document outstanding welfare needs and request qualified assistance.
+
+- **Medicine** — SL · unfamiliar DZ application · -10 · 2 milestones
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 20 - SL 10) for Medicine (Section 5.3)
+- **Feasibility** — If no qualified help exists, needs can only be recorded; capacity limits the response rather than adding to the deficit.
+- **Milestone** — Produce a welfare needs record that secures help from a healer, reviewed by an experienced welfare officer.
+
+### O-030 · Settlement Marshal
+
+A newly formed council changes its charter; clarify the scope of delegated authority before resolving complaints.
+
+- **Research** — DZ · local unfamiliar context · -10 · 2 milestones
+- **Basis** — The GM judges the marshal must study the new charter and how the council now interprets it before acting on complaints.
+- **Feasibility** — If the council will not clarify the charter, the marshal cannot act with confidence; governance limits the work rather than adding to the deficit.
+- **Milestone** — Agree a written statement of the marshal's delegated powers with the council, reviewed by its chair.
+
+### O-031 · Community Constable
+
+An unfamiliar community uses different dispute customs; learn its agreed mediation procedure and document consent.
+
+- **Communications** — DZ · local unfamiliar context · -10 · 2 milestones
+- **Basis** — The GM judges the constable must learn the community's dispute customs and messaging practice before mediation will be accepted.
+- **Feasibility** — If the community will not accept an outsider in disputes, the constable cannot act; consent limits the work rather than adding to the deficit.
+- **Milestone** — Mediate a dispute under the community's own procedure with written consent, reviewed by a respected elder.
+
+### O-032 · Regional Peacekeeper
+
+Two communities recognize different agreements; compare their written commitments and identify unresolved differences.
+
+- **Leadership** — DZ · local unfamiliar context · -10 · 2 milestones
+- **Basis** — The GM judges peacekeeping transfers, but these communities' histories and leaders must be learned before proposals will be heard.
+- **Feasibility** — If either community refuses to share its agreements, comparison is impossible; access limits the work rather than adding to the deficit.
+- **Milestone** — Produce a written comparison both councils accept as accurate, reviewed by both councils.
+
+### O-033 · Settlement Warden
+
+A shared facility changes its purpose; reconcile its occupancy and maintenance records with the new charter.
+
+- **Leadership** — DZ · local unfamiliar context · -5 · 1 milestone
+- **Basis** — The GM judges warden skills transfer well, with only the new charter's purposes and users to learn.
+- **Feasibility** — If the charter is unclear, reconciliation cannot finish; governance limits the work rather than adding to the deficit.
+- **Milestone** — Produce reconciled facility records under the new charter, reviewed by the settlement administrator.
+
+### O-034 · Frontier Law Officer
+
+Regional institutions use incompatible records; distinguish established agreements from disputed claims.
+
+- **Navigation** — DZ · local unfamiliar context · -10 · 2 milestones
+- **Basis** — The GM judges the officer must learn the region's boundaries and landmarks used in agreements before claims can be checked.
+- **Feasibility** — If no records describe a boundary, claims cannot be checked; records limit the work rather than adding to the deficit.
+- **Milestone** — Produce a register separating established agreements from disputed claims, reviewed by the communities' councils.
+
+### O-035 · Infantry Service Member
+
+Without satellite positioning or a battalion operations net, the former infantry member must plot a patrol route across unfamiliar post-collapse country using paper maps and a compass.
+
+- **Navigation** — BP · unfamiliar DZ application · -15 · 3 milestones
+- **Basis** — BP-trained unfamiliar DZ Navigation reference (Section 5.3 table)
+- **Feasibility** — Without any usable map, compass or known landmarks the route-planning task is unavailable; that is a feasibility limit, not an additional penalty on Navigation.
+- **Milestone** — Plot and walk a supervised two-leg route with paper map and compass, recording checkpoints, then independently lead a different route through altered terrain.
+
+### O-044 · National Guard Service Member
+
+State command structures dissolve; a former Guard member trained in organized disaster response must work with a scattered volunteer group lacking common procedures.
+
+- **Leadership** — SL · unfamiliar DZ application · -5 · 1 milestone
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 10 - SL 5) for Leadership (Section 5.3)
+- **Feasibility** — Coordination cannot be attempted where no group accepts direction; that is a narrative condition rather than a modifier.
+- **Milestone** — Organize a volunteer work party with a written task list and safety briefing, reviewed afterwards by a respected community member and experienced leader.
+
+### O-048 · Civil Defense Coordinator
+
+Public alerting systems fail and the coordinator must organize a neighbourhood evacuation using runners and printed notices.
+
+- **Communications** — SL · unfamiliar DZ application · -5 · 1 milestone
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 20 - SL 15) for Communications (Section 5.3)
+- **Feasibility** — If roads are impassable, evacuation by those routes is unavailable; planning must address alternatives rather than apply a penalty.
+- **Milestone** — Run a timed runner-based alert exercise reaching every household on a block, with a written log reviewed by an experienced planner.
+
+### O-049 · Community Defender
+
+A trade caravan brings a restored regional radio network with formal procedures the defender has never used.
+
+- **Communications** — DZ · local unfamiliar context · -10 · 2 milestones
+- **Basis** — GM-assessed moderate contextual deficit: native watch relay experience covers local runners and signals but not formal multi-station radio procedure
+- **Feasibility** — Without access to a working radio, the network task is unavailable; the deficit applies only when equipment is available.
+- **Milestone** — Pass formal traffic correctly over the regional net under an experienced operator's supervision, then independently relay a priority message.
+
+### O-051 · Frontier Scout
+
+A recovered pre-collapse survey map uses grid conventions and symbols unfamiliar to a scout trained only on local hand-drawn charts.
+
+- **Navigation** — DZ · local unfamiliar context · -10 · 2 milestones
+- **Basis** — GM-assessed moderate contextual deficit: native route knowledge does not cover formal grid and contour conventions
+- **Feasibility** — If the map is too damaged to read, the task is unavailable; the deficit applies only to a usable map.
+- **Milestone** — Correctly locate three checkpoints using the survey map's grid under supervision, then independently plan a route using its contours.
+
+### O-052 · Independent Mercenary
+
+A settlement council issues written contracts with legal terms drafted by a recovered pre-collapse law library, unfamiliar to a mercenary used to verbal deals.
+
+- **Resource Management** — DZ · local unfamiliar context · -10 · 2 milestones
+- **Basis** — GM-assessed moderate contextual deficit: native contract experience is verbal and barter-based
+- **Feasibility** — If the contract terms are unreadable to the character, the task requires assistance; literacy limits are separate from deficit.
+- **Milestone** — Review a written contract with an experienced reviewer, then independently identify obligations in a different contract.
+
+### O-053 · Defense Logistics Specialist
+
+The settlement joins a regional trade compact using standardized weights, written manifests and shared ledgers unlike the local tally system.
+
+- **Resource Management** — DZ · local unfamiliar context · -10 · 2 milestones
+- **Basis** — GM-assessed moderate contextual deficit: native tally methods differ from the compact's ledger standards
+- **Feasibility** — If manifests are unavailable, reconciliation is unavailable; the deficit applies only when records exist.
+- **Milestone** — Prepare a compact-standard manifest reviewed by a compact clerk, then reconcile a shipment independently.
+
+### O-054 · Veteran Instructor
+
+A group of recently arrived pre-collapse survivors expects classroom methods and written materials unfamiliar to a hands-on settlement instructor.
+
+- **Leadership** — DZ · local unfamiliar context · -5 · 1 milestone
+- **Basis** — GM-assessed minor contextual deficit: teaching skill is native, but leading formally schooled adult learners is unfamiliar
+- **Feasibility** — If learners refuse to attend, instruction is unavailable; it is not penalized.
+- **Milestone** — Deliver a structured lesson with written handouts and collect learner feedback, reviewed by an experienced teacher.
+
+### O-057 · Nurse
+
+Electronic medication records fail and the nurse must run a shelter clinic using handwritten charts and a shared paper medication log.
+
+- **Medicine** — BP · unfamiliar SL application · -10 · 2 milestones
+- **Basis** — BP-trained unfamiliar SL Medicine reference (Section 5.3 table)
+- **Feasibility** — Medicines not physically present cannot be given; the deficit applies to safe administration and monitoring with what exists.
+- **Milestone** — Run a simulated shift with paper charts and a hand-kept medication log, with zero unreconciled doses on audit by a senior nurse.
+
+### O-058 · Paramedic
+
+Hospitals stop accepting ambulances and the paramedic must manage a patient for hours on scene instead of delivering them within minutes.
+
+- **Medicine** — BP · unfamiliar SL application · -10 · 2 milestones
+- **Basis** — BP-trained unfamiliar SL Medicine reference (Section 5.3 table)
+- **Feasibility** — Without oxygen or drugs, those interventions are unavailable; the deficit affects only feasible prolonged care.
+- **Milestone** — Complete a supervised multi-hour on-scene care simulation with reassessment intervals recorded and reviewed by an experienced paramedic.
+
+### O-059 · Pharmacist
+
+Wholesaler deliveries cease and the pharmacist must ration remaining stock among competing patients without electronic dispensing records.
+
+- **Resource Management** — BP · unfamiliar SL application · -10 · 2 milestones
+- **Basis** — BP-trained unfamiliar SL Resource Management reference (Section 5.3 table)
+- **Feasibility** — Medicines that are exhausted cannot be rationed into existence; once stock is gone the task is unavailable.
+- **Milestone** — Produce a written rationing protocol from a paper stock count, defended to a review panel with a clinician present.
+
+### O-060 · Psychologist
+
+Therapy offices and referral networks disappear; the psychologist must provide group trauma support in a crowded relief centre without privacy.
+
+- **Medicine** — BP · unfamiliar SL application · -10 · 2 milestones
+- **Basis** — BP-trained unfamiliar SL Medicine reference (Section 5.3 table)
+- **Feasibility** — Formal psychometric testing is unavailable without test materials; the deficit applies to feasible support work.
+- **Milestone** — Facilitate a supervised group support session with documented consent and follow-up plan, reviewed by an experienced clinician.
+
+### O-061 · Psychiatrist
+
+Psychiatric medications become scarce and the psychiatrist must manage patients through taper plans and nonpharmacological care.
+
+- **Medicine** — BP · unfamiliar SL application · -10 · 2 milestones
+- **Basis** — BP-trained unfamiliar SL Medicine reference (Section 5.3 table)
+- **Feasibility** — Abrupt unavailability of a required medication is a feasibility fact; the deficit covers only planning and care that can actually be delivered.
+- **Milestone** — Present supervised taper and support plans for three fictional patients, reviewed by a consultant psychiatrist and pharmacist.
+
+### O-064 · Veterinary Physician
+
+Veterinary drug supply ends and the vet must treat livestock disease using husbandry changes, isolation and limited remaining medicines.
+
+- **Animal Husbandry** — BP · unfamiliar SL application · -5 · 1 milestone
+- **Basis** — BP-trained unfamiliar SL Animal Husbandry reference (Section 5.3 table)
+- **Feasibility** — Treatments needing missing drugs are unavailable; the deficit covers feasible management.
+- **Milestone** — Design and implement a herd isolation and husbandry plan in a scenario, reviewed by an experienced livestock vet.
+
+### O-066 · Field Medic
+
+Arriving in a settled region, the medic must hand patients over to a community clinic that uses written protocols, consent forms and treatment records the medic never learned during crisis work.
+
+- **Medicine** — SL · unfamiliar DZ application · -10 · 2 milestones
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 20 - SL 10) for Medicine (Section 5.3)
+- **Feasibility** — If the clinic declines to accept patients, the handover simply cannot happen; that refusal is narrative, not an additional Medicine modifier.
+- **Milestone** — Complete a supervised patient handover using the clinic's own record format and consent procedure, signed off by its lead clinician.
+
+### O-067 · Triage Physician
+
+In an established settlement scarcity is permanent rather than sudden; the triage physician must replace crisis sorting with a fair, ongoing rationing policy for limited clinic time and medicine.
+
+- **Medicine** — SL · unfamiliar DZ application · -10 · 2 milestones
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 20 - SL 10) for Medicine (Section 5.3)
+- **Feasibility** — Treatments that need missing equipment or drugs remain unavailable; the deficit applies only to the clinical judgement and care that can actually be delivered.
+- **Milestone** — Draft a standing allocation protocol and defend it before a settlement health committee, with an experienced clinician reviewing its medical reasoning.
+
+### O-068 · Emergency Nurse
+
+Settlement clinics depend on locally prepared remedies and dressings the emergency nurse has never administered, with dosing based on local practice rather than manufacturer labels.
+
+- **Medicine** — SL · unfamiliar DZ application · -10 · 2 milestones
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 20 - SL 10) for Medicine (Section 5.3)
+- **Feasibility** — Remedies whose safety cannot be verified stay unavailable; the deficit applies only to validated local preparations the clinic actually uses.
+- **Milestone** — Learn and correctly administer two validated local preparations under the clinic lead's supervision, with doses and responses recorded.
+
+### O-069 · Mobile Healthcare Provider
+
+With fuel gone, the provider must reorganize clinic circuits for travel on foot or by cart, covering fewer communities over longer intervals.
+
+- **Resource Management** — SL · unfamiliar DZ application · -5 · 1 milestone
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 15 - SL 10) for Resource Management (Section 5.3)
+- **Feasibility** — Communities beyond safe walking range simply cannot be served on a given circuit; distance is a feasibility limit, not an added penalty.
+- **Milestone** — Plan and complete a supervised foot-based clinic circuit, with supply use and patient contacts logged and reviewed by an experienced planner.
+
+### O-070 · Crisis Counselor
+
+Settlement life replaces acute crisis with long-term grief and resentment, so the counselor must build ongoing peer support groups rather than one-time interventions.
+
+- **Leadership** — SL · unfamiliar DZ application · -5 · 1 milestone
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 10 - SL 5) for Leadership (Section 5.3)
+- **Feasibility** — A group that no one attends cannot run; low attendance is a narrative fact, not a modifier.
+- **Milestone** — Establish a peer support group over several sessions with attendance notes and participant feedback, reviewed by an experienced counselor.
+
+### O-072 · Emergency Pharmacist
+
+Manufactured medicines run out, and the pharmacist must evaluate locally prepared remedies of uncertain strength.
+
+- **Medicine** — SL · unfamiliar DZ application · -10 · 2 milestones
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 20 - SL 10) for Medicine (Section 5.3)
+- **Feasibility** — Preparations that cannot be checked for safety remain unavailable; the deficit applies only to validated remedies.
+- **Milestone** — Establish a quality-check and labelling procedure for one local remedy under supervision, reviewed by a qualified pharmacist.
+
+### O-073 · Settlement Physician
+
+A restored regional hospital asks for referrals on standardized forms with diagnostic codes unfamiliar to a settlement-trained physician.
+
+- **Medicine** — DZ · local unfamiliar context · -10 · 2 milestones
+- **Basis** — GM-assessed moderate contextual deficit: native austere practice does not cover formal hospital referral standards and coding
+- **Feasibility** — If the hospital cannot be reached, referral is unavailable rather than penalized.
+- **Milestone** — Complete supervised referrals using the hospital's forms and codes, reviewed by its admitting physician.
+
+### O-074 · Frontier Medic
+
+Travelling with a trade caravan, the medic meets coastal illnesses and marine injuries unfamiliar from inland practice.
+
+- **Medicine** — DZ · local unfamiliar context · -5 · 1 milestone
+- **Basis** — GM-assessed minor contextual deficit: core frontier medicine applies, but regional conditions are unfamiliar
+- **Feasibility** — Treatments needing supplies the caravan does not carry remain unavailable.
+- **Milestone** — Treat two coastal cases under a local healer's supervision, with notes reviewed by that healer.
+
+### O-075 · Settlement Nurse
+
+A recovering city hospital takes in the nurse for a placement and expects formal shift handovers and scheduled medication rounds that settlement practice never used.
+
+- **Medicine** — DZ · local unfamiliar context · -10 · 2 milestones
+- **Basis** — GM-assessed moderate contextual deficit: native settlement nursing does not include formal hospital handover or medication-round procedure
+- **Feasibility** — Medicines the hospital has not stocked cannot be given at all; their absence limits what can be done rather than adding to the deficit.
+- **Milestone** — Complete two supervised medication rounds and a structured shift handover using the hospital's procedure, signed off by the charge nurse.
+
+### O-076 · Midwife
+
+A family arriving from a distant settlement expects birth customs, positions and attendants unfamiliar to the midwife's own practice.
+
+- **Persuasion** — DZ · local unfamiliar context · -5 · 1 milestone
+- **Basis** — GM-assessed minor contextual deficit: clinical knowledge transfers fully; only the negotiation of unfamiliar family customs is new
+- **Feasibility** — Requests that would be medically unsafe are declined regardless of skill; that is a feasibility boundary, not part of the deficit.
+- **Milestone** — Agree a birth plan that respects the family's customs during a supervised antenatal visit, with the plan and family feedback reviewed by an experienced midwife.
+
+### O-077 · Apothecary
+
+A trader brings manufactured medicines from a recovered region, labelled with strengths and dosing conventions the apothecary has never worked with.
+
+- **Medicine** — DZ · local unfamiliar context · -10 · 2 milestones
+- **Basis** — GM-assessed moderate contextual deficit: native remedy knowledge does not cover manufactured strengths, units and dosing conventions
+- **Feasibility** — Unlabelled or visibly damaged medicines are unavailable for issue whatever the apothecary's skill.
+- **Milestone** — Catalogue a shipment with correct strengths and dosing guidance, checked line by line by a qualified pharmacist.
+
+### O-078 · Community Mental Health Practitioner
+
+Survivors arriving from a long-isolated enclave describe experiences and beliefs about loss that differ sharply from local custom.
+
+- **Persuasion** — DZ · local unfamiliar context · -5 · 1 milestone
+- **Basis** — GM-assessed minor contextual deficit: listening and support skills transfer, but the newcomers' cultural framing of grief is unfamiliar
+- **Feasibility** — Survivors who refuse support cannot be helped; refusal is not a penalty.
+- **Milestone** — Hold supervised support conversations with two newcomers and record their feedback, reviewed by an experienced practitioner.
+
+### O-079 · Community Dentist
+
+A salvaged powered dental drill and suction unit arrive, unfamiliar to a dentist trained only on hand instruments.
+
+- **Medicine** — DZ · local unfamiliar context · -10 · 2 milestones
+- **Basis** — GM-assessed moderate contextual deficit: native hand-instrument practice does not cover powered equipment technique
+- **Feasibility** — Without reliable power the equipment is unavailable, and hand methods continue without any deficit.
+- **Milestone** — Perform supervised restorations on dental models using the powered drill, assessed by a qualified dentist.
+
+### O-080 · Livestock Healthcare Practitioner
+
+Traders bring an unfamiliar breed of goats with diseases not seen in local herds.
+
+- **Animal Husbandry** — DZ · local unfamiliar context · -5 · 1 milestone
+- **Basis** — GM-assessed minor contextual deficit: core practice applies, but the breed and its diseases are unfamiliar
+- **Feasibility** — Treatments that need medicines nobody can supply are unavailable; the deficit applies only to diagnosis and husbandry measures that can actually be carried out.
+- **Milestone** — Diagnose and manage one case in the new breed under supervision of an experienced herder.
+
+### O-081 · Sanitation Specialist
+
+The settlement doubles in size within a season and the specialist must plan sanitation for a crowded camp of newcomers.
+
+- **Construction** — DZ · local unfamiliar context · -5 · 1 milestone
+- **Basis** — GM-assessed minor contextual deficit: sanitation knowledge applies, but camp-scale layout is unfamiliar
+- **Feasibility** — Without digging labour, timber or lime the planned latrines and drains cannot be built; shortages limit the plan rather than adding to the deficit.
+- **Milestone** — Design a camp sanitation layout with siting calculations, reviewed by a qualified engineer.
+
+### O-084 · Physicist
+
+The grid fails and the physicist is asked to size a salvaged solar array and battery bank for a clinic using whatever meters can be found.
+
+- **Electronics** — BP · unfamiliar SL application · -10 · 2 milestones
+- **Basis** — BP-trained unfamiliar SL Electronics reference (Section 5.3 table)
+- **Feasibility** — Without a working multimeter or any known component ratings, sizing calculations cannot be verified and the task is unavailable.
+- **Milestone** — Size and commission a small salvaged solar installation with measured output logged against calculations, inspected by a qualified electrician.
+
+### O-087 · Meteorologist
+
+Numerical model output and satellite imagery disappear, and the meteorologist must forecast storms for farmers from local observations alone.
+
+- **Science** — BP · unfamiliar SL application · -10 · 2 milestones
+- **Basis** — BP-trained unfamiliar SL Science reference (Section 5.3 table)
+- **Feasibility** — If no instruments at all are available, quantitative forecasting is unavailable; sky-reading alone limits what can be claimed.
+- **Milestone** — Issue daily local forecasts from station observations over a series of distinct weather events, with verification statistics reviewed by a competent forecaster.
+
+### O-088 · Epidemiologist
+
+Electronic reporting systems fail and the epidemiologist must detect an outbreak from scattered handwritten clinic tallies delivered days late.
+
+- **Research** — BP · unfamiliar SL application · -15 · 3 milestones
+- **Basis** — BP-trained unfamiliar SL Research reference (Section 5.3 table)
+- **Feasibility** — Without any case reports, analysis is impossible; the deficit applies only once data exist.
+- **Milestone** — Compile paper reports into an epidemic curve and identify a likely source, reviewed by a competent epidemiologist.
+
+### O-089 · Botanist
+
+The botanist must identify safe wild foods in an unfamiliar region after relocating, without field guides.
+
+- **Survival** — BP · unfamiliar SL application · -10 · 2 milestones
+- **Basis** — BP-trained unfamiliar SL Survival reference (Section 5.3 table)
+- **Feasibility** — If no plants can be safely confirmed, foraging is unavailable rather than penalized.
+- **Milestone** — Correctly identify and document ten regional food plants with a local forager confirming the identifications.
+
+### O-090 · Food Scientist
+
+Refrigeration fails across the city and the food scientist must advise on safe preservation of bulk stocks without power.
+
+- **Science** — BP · unfamiliar SL application · -10 · 2 milestones
+- **Basis** — BP-trained unfamiliar SL Science reference (Section 5.3 table)
+- **Feasibility** — Food already spoiled cannot be preserved; the task is unavailable for it.
+- **Milestone** — Develop and test a preservation method for one bulk food, with spoilage checks reviewed by a competent food scientist.
+
+### O-094 · Emergency Epidemiologist
+
+Settlements are scattered and suspicious of outsiders, so the epidemiologist must rely on travelling traders for illness reports instead of shelter staff.
+
+- **Medicine** — SL · unfamiliar DZ application · -10 · 2 milestones
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 20 - SL 10) for Medicine (Section 5.3)
+- **Feasibility** — Settlements that refuse contact cannot be surveyed; coverage gaps are a feasibility limit, not a penalty.
+- **Milestone** — Build a trader-based reporting network and detect a simulated outbreak from its reports, reviewed by a competent epidemiologist.
+
+### O-095 · Applied Agricultural Scientist
+
+Commercial fertilizer disappears and the scientist must maintain yields with compost, manure and crop rotation.
+
+- **Agriculture** — SL · unfamiliar DZ application · -5 · 1 milestone
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 15 - SL 10) for Agriculture (Section 5.3)
+- **Feasibility** — Land too degraded to farm is unavailable; the deficit applies only to workable plots.
+- **Milestone** — Run a supervised rotation trial with yield records, reviewed by an experienced farmer.
+
+### O-097 · Independent Research Scientist
+
+The scientist joins a settlement council that wants usable answers within a season, forcing a shift from open-ended study to rapid, decision-focused applied research.
+
+- **Research** — SL · unfamiliar DZ application · -5 · 1 milestone
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 20 - SL 15) for Research (Section 5.3)
+- **Feasibility** — Questions that cannot be answered with available materials stay unanswered; the scientist reports limits rather than taking a penalty.
+- **Milestone** — Deliver a rapid study answering a council question with stated confidence and limits, reviewed by a competent scientist and accepted by the council.
+
+### O-098 · Applied Scientist
+
+A trading partner brings a recovered pre-collapse reference library, and the scientist must apply formal published methods instead of trial-and-error practice.
+
+- **Research** — DZ · local unfamiliar context · -10 · 2 milestones
+- **Basis** — GM-assessed moderate contextual deficit: native experimental practice is hands-on, while formal literature methods and notation are unfamiliar
+- **Feasibility** — Methods that require unavailable instruments remain unavailable even once understood from the books.
+- **Milestone** — Reproduce one published method from the library under a competent scientist's supervision, then independently apply a second method to a settlement problem.
+
+### O-099 · Naturalist
+
+The naturalist accompanies an expedition into coastal marshes whose plants and animals differ from inland woods.
+
+- **Science** — DZ · local unfamiliar context · -5 · 1 milestone
+- **Basis** — GM-assessed minor contextual deficit: observation methods transfer, but coastal species are unfamiliar
+- **Feasibility** — Species that cannot be identified safely are left alone; that is a feasibility limit.
+- **Milestone** — Catalogue ten coastal species with a local guide confirming identifications.
+
+### O-102 · Weather Observer
+
+Moving to a mountain valley, the observer finds that wind and cloud signs behave differently from the plains where the observer learned.
+
+- **Science** — DZ · local unfamiliar context · -10 · 2 milestones
+- **Basis** — GM-assessed moderate contextual deficit: observation practice transfers, but valley weather patterns invalidate familiar local signs
+- **Feasibility** — Without any instruments the observer can still read signs; instrument-based forecasts are unavailable until instruments are rebuilt.
+- **Milestone** — Keep a verified forecast record through a run of distinct valley weather events, reviewed against outcomes by an experienced local forecaster.
+
+### O-103 · Settlement Researcher
+
+A recovered digital archive becomes readable on a restored computer, but the researcher has only ever worked with paper sources.
+
+- **Computing** — DZ · local unfamiliar context · -15 · 3 milestones
+- **Basis** — GM-assessed significant contextual deficit: native research practice is entirely paper-based, and digital search and file handling are wholly unfamiliar
+- **Feasibility** — When the restored computer has no power, the archive is unavailable regardless of skill.
+- **Milestone** — Retrieve and verify specified documents from the digital archive under a competent operator's supervision, then independently locate sources for a new question.
+
+### O-105 · Software Developer
+
+Cloud services, package repositories and online documentation vanish, and the developer must maintain a settlement's inventory program on a single offline machine.
+
+- **Computing** — BP · unfamiliar SL application · -15 · 3 milestones
+- **Basis** — BP-trained unfamiliar SL Computing reference (Section 5.3 table)
+- **Feasibility** — Without a working computer and power, software maintenance is unavailable; the deficit applies only once the hardware runs.
+- **Milestone** — Patch and redeploy the offline program from local sources and printed notes, with a working test run checked by a competent developer.
+
+### O-106 · IT Administrator
+
+Internet links fail permanently and the administrator must keep a local network serving a hospital annex with no vendor support or replacement parts.
+
+- **Computing** — BP · unfamiliar SL application · -15 · 3 milestones
+- **Basis** — BP-trained unfamiliar SL Computing reference (Section 5.3 table)
+- **Feasibility** — Failed hardware with no replacement leaves those services unavailable; the deficit applies to the systems that can still run.
+- **Milestone** — Restore a failed local service using cannibalized parts and documented configuration, verified by a competent administrator.
+
+### O-108 · Telecommunications Technician
+
+Carrier networks go dark and the technician must repurpose salvaged equipment to link two shelters by point-to-point radio.
+
+- **Electronics** — BP · unfamiliar SL application · -10 · 2 milestones
+- **Basis** — BP-trained unfamiliar SL Electronics reference (Section 5.3 table)
+- **Feasibility** — Without power at both ends or radios that can be made compatible, the link cannot be built; missing hardware is a feasibility limit, not an extra penalty.
+- **Milestone** — Establish a point-to-point link between the shelters, document frequencies, antenna bearings and test results, and have a competent radio technician inspect it.
+
+### O-109 · Electronics Technician
+
+Replacement parts and service manuals become unobtainable, and the technician must repair equipment by identifying unmarked salvaged components.
+
+- **Electronics** — BP · unfamiliar DZ application · -15 · 3 milestones
+- **Basis** — BP-trained unfamiliar DZ Electronics reference (Section 5.3 table)
+- **Feasibility** — Repairs needing a part that cannot be found or substituted are unavailable; the deficit covers only feasible substitution work.
+- **Milestone** — Repair a device using identified salvaged components, with substitutions documented and the repair tested by a competent technician.
+
+### O-111 · Digital Intelligence Specialist
+
+Search engines and social media disappear, and the specialist must verify rumours using radio reports, travellers and paper records.
+
+- **Research** — BP · unfamiliar SL application · -15 · 3 milestones
+- **Basis** — BP-trained unfamiliar SL Research reference (Section 5.3 table)
+- **Feasibility** — Claims for which no witness, record or physical trace exists cannot be verified; the specialist reports them as unconfirmed rather than taking a penalty.
+- **Milestone** — Verify three rumours using independent radio, traveller and paper sources, with a reliability grade for each, reviewed by a competent analyst.
+
+### O-112 · Automation Technician
+
+A settlement wants to restart a small water pumping station whose programmable controller has failed, and no replacement exists.
+
+- **Mechanics** — BP · unfamiliar DZ application · -10 · 2 milestones
+- **Basis** — BP-trained unfamiliar DZ Mechanics reference (Section 5.3 table)
+- **Feasibility** — If the pumps or motors themselves are destroyed, restarting the station is unavailable regardless of control work; the deficit only affects feasible conversion.
+- **Milestone** — Convert the station to safe relay or manual control with interlocks and a written operating procedure, inspected by a competent engineer before use.
+
+### O-114 · Offline Systems Administrator
+
+Hard drives begin failing in the settlement era, so the administrator must migrate key archives to durable optical discs and printed copies while hardware still runs.
+
+- **Computing** — SL · unfamiliar DZ application · -10 · 2 milestones
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 25 - SL 15) for Computing (Section 5.3)
+- **Feasibility** — Files already lost to failed drives cannot be migrated; the deficit applies only to material still recoverable.
+- **Milestone** — Migrate a defined collection with verified checksums and printed index, reviewed by a competent archivist and administrator.
+
+### O-115 · Grid Communications Technician
+
+No utility company remains, and the technician must link three settlements' generators and workshops with salvaged cable and radio rather than restoring an exchange.
+
+- **Electronics** — SL · unfamiliar DZ application · -5 · 1 milestone
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 15 - SL 10) for Electronics (Section 5.3)
+- **Feasibility** — Without salvageable cable, radios or power at each site, the links are unavailable; shortages limit scope rather than adding to the deficit.
+- **Milestone** — Build and document a working link between two settlement sites from salvaged parts, inspected by a competent technician.
+
+### O-116 · Independent Broadcaster
+
+In the settlement era, the broadcaster must distribute news through notice boards, town criers and printed sheets because no transmitter is available.
+
+- **Communications** — SL · unfamiliar DZ application · -5 · 1 milestone
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 20 - SL 15) for Communications (Section 5.3)
+- **Feasibility** — If there is no paper or meeting place, printed and spoken distribution are limited; scarcity restricts reach rather than adding a penalty.
+- **Milestone** — Run a news cycle through notice boards and spoken bulletins, with reach and accuracy reviewed by an experienced editor.
+
+### O-117 · Electronics Recovery Technician
+
+In the settlement era, salvage is picked over, so the technician must rebuild components such as transformers and switches rather than harvesting them.
+
+- **Electronics** — SL · unfamiliar DZ application · -5 · 1 milestone
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 15 - SL 10) for Electronics (Section 5.3)
+- **Feasibility** — Without wire, cores or insulating material, rebuilding is unavailable; scarcity limits the work rather than adding to the deficit.
+- **Milestone** — Rewind a small transformer or rebuild a switch that passes a load test, inspected by a competent technician.
+
+### O-118 · Emergency Information Specialist
+
+Settlement society depends on word of mouth and trader gossip, so the specialist must verify claims without archives, digital tools or shelter registries.
+
+- **Research** — SL · unfamiliar DZ application · -5 · 1 milestone
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 20 - SL 15) for Research (Section 5.3)
+- **Feasibility** — Claims with no checkable source cannot be verified; the specialist reports them as unconfirmed rather than taking a penalty.
+- **Milestone** — Verify three rumours through independent witnesses or physical evidence, with reliability ratings reviewed by a competent analyst.
+
+### O-119 · Signal Keeper
+
+A recovered satellite terminal is brought to the station, with digital procedures and equipment the keeper has never used.
+
+- **Communications** — DZ · local unfamiliar context · -15 · 3 milestones
+- **Basis** — GM-assessed significant contextual deficit: native analogue radio practice does not cover digital satellite procedures
+- **Feasibility** — Without power or a working terminal, satellite operation is unavailable; the deficit applies only when it runs.
+- **Milestone** — Complete supervised satellite contacts with a competent operator, then independently pass a message on schedule.
+
+### O-120 · Electronics Tinkerer
+
+A trader offers recovered digital devices with microcontrollers that the tinkerer, trained on analogue repairs, has never worked with.
+
+- **Electronics** — DZ · local unfamiliar context · -10 · 2 milestones
+- **Basis** — GM-assessed moderate contextual deficit: native analogue repair experience does not cover digital circuitry
+- **Feasibility** — Devices whose failed chip cannot be replaced or bypassed are unrepairable; that is a feasibility limit rather than part of the deficit.
+- **Milestone** — Diagnose and repair a fault in a digital device under a competent technician's supervision, then independently repair a second device of a different type.
+
+### O-121 · Knowledge Systems Technician
+
+Another settlement asks to merge its archive into the store, but it uses a different cataloguing scheme and many items are handwritten in an unfamiliar shorthand.
+
+- **Research** — DZ · local unfamiliar context · -5 · 1 milestone
+- **Basis** — GM-assessed minor contextual deficit: preservation methods transfer, but the other settlement's cataloguing scheme and shorthand are unfamiliar
+- **Feasibility** — Documents too damaged to read cannot be catalogued; that limits the merger rather than adding a penalty.
+- **Milestone** — Integrate a defined set of the other archive's records with a cross-reference index, reviewed by a competent archivist from either settlement.
+
+### O-122 · Instrument Technician
+
+A restored clinic acquires pre-collapse digital diagnostic instruments whose calibration procedures assume factory software and standards the technician has never seen.
+
+- **Electronics** — DZ · local unfamiliar context · -10 · 2 milestones
+- **Basis** — GM-assessed moderate contextual deficit: native calibration practice covers analogue and mechanical devices, not digital instruments with embedded software
+- **Feasibility** — Instruments needing proprietary software or standards nobody has cannot be calibrated; they are unavailable, not penalized.
+- **Milestone** — Calibrate one digital instrument against a reference with documented error under supervision, then calibrate a second independently.
+
+### O-123 · Technology Restoration Specialist
+
+A settlement recovers an intact pre-collapse machine shop whose computer-controlled lathe uses programming conventions the specialist has never encountered.
+
+- **Computing** — DZ · local unfamiliar context · -15 · 3 milestones
+- **Basis** — GM-assessed significant contextual deficit: native restoration practice involves little programming, and machine control software is wholly unfamiliar
+- **Feasibility** — If the controller cannot be powered or the software is unrecoverable, programming is unavailable; manual operation is assessed separately.
+- **Milestone** — Restore the controller and run a supervised test program, then independently write and run a second simple program.
+
+### O-124 · Settlement Broadcaster
+
+A regional network begins broadcasting by radio, and the broadcaster must adapt spoken notice-board bulletins to timed on-air scripts.
+
+- **Communications** — DZ · local unfamiliar context · -10 · 2 milestones
+- **Basis** — GM-assessed moderate contextual deficit: native bulletin practice is written and in-person, while timed radio delivery is unfamiliar
+- **Feasibility** — Without access to a transmitter slot, on-air broadcasting is unavailable; the deficit applies only when airtime is offered.
+- **Milestone** — Deliver a timed bulletin on air under the network's supervision, then independently prepare and read a second bulletin within its time slot.
+
+### O-126 · Mechanical Engineer
+
+Spare parts stop arriving, so the engineer must design replacement components for a shelter's water pump that a local machinist can make from salvaged steel.
+
+- **Mechanics** — BP · unfamiliar SL application · -5 · 1 milestone
+- **Basis** — BP-trained unfamiliar SL Mechanics reference (Section 5.3 table)
+- **Feasibility** — If no machinist or machine tools are available, the replacement cannot be made; the design work remains possible but fabrication is unavailable.
+- **Milestone** — Produce drawings for a replacement part, oversee its manufacture and test it under load, with results inspected by a qualified engineer.
+
+### O-127 · Electrical Engineer
+
+The grid collapses and the engineer must design a safe local microgrid joining salvaged generators of mismatched type.
+
+- **Electronics** — BP · unfamiliar SL application · -10 · 2 milestones
+- **Basis** — BP-trained unfamiliar SL Electronics reference (Section 5.3 table)
+- **Feasibility** — Without protective devices or a safe means to isolate supplies, connecting the generators is unavailable; the deficit applies to safe designs only.
+- **Milestone** — Design and commission a two-generator microgrid with documented protection settings, inspected by a qualified electrical engineer.
+
+### O-131 · Industrial Engineer
+
+Factories close and the engineer must organize a volunteer workshop producing water filters with hand tools instead of machines.
+
+- **Leadership** — BP · unfamiliar SL application · -5 · 1 milestone
+- **Basis** — BP-trained unfamiliar SL Leadership reference (Section 5.3 table)
+- **Feasibility** — If no volunteers or materials are available, production cannot start; the deficit applies to organizing the work that is possible.
+- **Milestone** — Lay out and run a supervised volunteer production session with measured output and defect rates, reviewed by an experienced production manager.
+
+### O-132 · Energy Engineer
+
+Inverters and lithium batteries fail without replacements, so the engineer must design systems using salvaged lead-acid batteries and DC loads.
+
+- **Electronics** — BP · unfamiliar DZ application · -15 · 3 milestones
+- **Basis** — BP-trained unfamiliar DZ Electronics reference (Section 5.3 table)
+- **Feasibility** — Batteries that will not hold a charge are unusable; their failure limits system size rather than adding a penalty.
+- **Milestone** — Design and commission a DC lighting and charging system from salvaged batteries, with performance logged and inspected by a qualified engineer.
+
+### O-133 · Infrastructure Engineer
+
+In the settlement era there is no utility system left to restore, and the engineer must instead plan new small-scale water and power works with community labour.
+
+- **Leadership** — SL · unfamiliar DZ application · -5 · 1 milestone
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 10 - SL 5) for Leadership (Section 5.3)
+- **Feasibility** — Projects without labour or materials cannot proceed; the deficit applies only to organizing feasible works.
+- **Milestone** — Plan and lead a community work project with assignments and safety briefings, reviewed by settlement leaders and an experienced engineer.
+
+### O-134 · Emergency Power Engineer
+
+Fuel runs out in the settlement era, and the engineer must replace generator power with salvaged solar panels and a small water wheel.
+
+- **Electronics** — SL · unfamiliar DZ application · -5 · 1 milestone
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 15 - SL 10) for Electronics (Section 5.3)
+- **Feasibility** — Sites without sun exposure or flowing water cannot use those sources; resource limits restrict design rather than adding to the deficit.
+- **Milestone** — Commission a hybrid solar and water-wheel supply for one building, with output logs and protection inspected by a qualified engineer.
+
+### O-135 · Water Systems Engineer
+
+The engineer must design gravity-fed supply from a spring for a hillside settlement where there is no power for pumps.
+
+- **Construction** — SL · unfamiliar DZ application · -5 · 1 milestone
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 10 - SL 5) for Construction (Section 5.3)
+- **Feasibility** — If the spring is below the settlement, gravity supply is impossible; the task becomes unavailable rather than penalized.
+- **Milestone** — Design and build a gravity line with measured flow and pressure, inspected by a qualified engineer.
+
+### O-136 · Structural Assessment Engineer
+
+In the settlement era, the engineer is asked to approve repaired buildings built from mixed salvage rather than assessing standard modern structures.
+
+- **Construction** — SL · unfamiliar DZ application · -5 · 1 milestone
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 10 - SL 5) for Construction (Section 5.3)
+- **Feasibility** — Buildings whose materials cannot be identified or inspected cannot be approved; they remain closed rather than penalized.
+- **Milestone** — Assess and approve a salvaged-material building with documented reasoning, reviewed by a qualified structural engineer.
+
+### O-137 · Emergency Manufacturing Engineer
+
+Powered tools are rare in the settlement era, so the engineer must set up production using hand tools and treadle-powered machinery.
+
+- **Mechanics** — SL · unfamiliar DZ application · -5 · 1 milestone
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 10 - SL 5) for Mechanics (Section 5.3)
+- **Feasibility** — Products that need tolerances only powered machine tools can hold are unavailable; the deficit applies to work hand-powered methods can actually achieve.
+- **Milestone** — Set up a supervised hand-powered production cell with measured output, reviewed by an experienced production manager.
+
+### O-138 · Transportation Infrastructure Engineer
+
+Motor vehicles become rare in the settlement era, so the engineer must plan routes and crossings for carts, pack animals and foot traffic.
+
+- **Vehicle Operation** — SL · unfamiliar DZ application · -5 · 1 milestone
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 10 - SL 5) for Vehicle Operation (Section 5.3)
+- **Feasibility** — Routes that cross impassable terrain remain unusable whatever the planning; the deficit applies only to feasible route design.
+- **Milestone** — Plan and mark a cart route with crossings and grades, then lead a supervised test journey reviewed by an experienced caravan master.
+
+### O-139 · Reconstruction Engineer
+
+A recovered pre-collapse engineering library introduces standard design codes and load tables quite unlike the rule-of-thumb methods the engineer learned.
+
+- **Construction** — DZ · local unfamiliar context · -10 · 2 milestones
+- **Basis** — GM-assessed moderate contextual deficit: native reconstruction practice relies on proven rules of thumb rather than formal codes and tables
+- **Feasibility** — Code methods requiring unavailable material test data cannot be applied; the engineer falls back on verified practice.
+- **Milestone** — Redesign a familiar structure using the library's code methods under the mentor's supervision, then apply them independently to a new design.
+
+### O-140 · Off-Grid Energy Engineer
+
+A recovered regional grid wants to connect settlement generators, requiring synchronization and protection practices unknown in isolated systems.
+
+- **Electronics** — DZ · local unfamiliar context · -15 · 3 milestones
+- **Basis** — GM-assessed significant contextual deficit: native experience is limited to isolated low-power systems with no grid synchronization
+- **Feasibility** — Without synchronizing and protection equipment, connecting to the regional grid is unavailable; the deficit applies only once safe connection is possible.
+- **Milestone** — Synchronize a settlement generator to a test grid under a qualified engineer's supervision, then independently prepare a protection plan for a second connection.
+
+### O-141 · Hydraulic Engineer
+
+Settling a dry plateau, the engineer must design cisterns and rainwater capture instead of the river-fed systems learned in the valley.
+
+- **Construction** — DZ · local unfamiliar context · -5 · 1 milestone
+- **Basis** — GM-assessed minor contextual deficit: hydraulic principles transfer, but rainwater harvesting design is unfamiliar
+- **Feasibility** — If rainfall is too low to fill cisterns, the system cannot meet demand; the engineer must report that limit rather than taking a penalty.
+- **Milestone** — Design a cistern system with catchment calculations and supervise construction of one unit, inspected by an experienced engineer.
+
+### O-142 · Settlement Engineer
+
+Refugees double the settlement's population, and the engineer must plan housing at a scale and speed never attempted before.
+
+- **Leadership** — DZ · local unfamiliar context · -5 · 1 milestone
+- **Basis** — GM-assessed minor contextual deficit: works leadership transfers, but emergency-scale planning is unfamiliar
+- **Feasibility** — Without materials and labour, housing cannot be built; scarcity limits output rather than adding a penalty.
+- **Milestone** — Plan and lead an emergency housing build with daily progress records, reviewed by settlement leaders and an experienced engineer.
+
+### O-143 · Mechanical Systems Engineer
+
+A recovered diesel engine arrives, and the engineer, trained on water and animal power, must adapt it to drive the settlement's mill.
+
+- **Mechanics** — DZ · local unfamiliar context · -10 · 2 milestones
+- **Basis** — GM-assessed moderate contextual deficit: native mechanical practice does not include internal combustion engines
+- **Feasibility** — Without fuel the engine cannot run; mechanical work continues on other power sources without penalty.
+- **Milestone** — Couple the engine to the mill under supervision and complete a documented test run, inspected by an experienced mechanic.
+
+### O-144 · Industrial Restoration Engineer
+
+Joining a regional trade compact means meeting quality standards and delivery schedules far stricter than local production required.
+
+- **Resource Management** — DZ · local unfamiliar context · -10 · 2 milestones
+- **Basis** — GM-assessed moderate contextual deficit: native restart experience serves local needs without formal quality or schedule commitments
+- **Feasibility** — Standards that need measuring equipment nobody has cannot be verified; those contracts are unavailable.
+- **Milestone** — Deliver a supervised trial order meeting compact standards, with inspection records reviewed by a compact inspector.
+
+### O-145 · Carpenter
+
+Power tools and dimensional lumber become unavailable, and the carpenter must frame a shelter with hand tools from salvaged, irregular timber.
+
+- **Construction** — BP · unfamiliar DZ application · -10 · 2 milestones
+- **Basis** — BP-trained unfamiliar DZ Construction reference (Section 5.3 table)
+- **Feasibility** — Without any usable timber or fasteners, framing is unavailable; scarcity limits what can be built rather than adding to the deficit.
+- **Milestone** — Frame a small salvaged-timber shelter with hand tools under supervision, then independently build a second structure, each inspected by an experienced carpenter.
+
+### O-146 · Electrician
+
+Mains supply disappears, and the electrician must rewire a clinic for a mix of generator and battery power without code inspection or standard parts.
+
+- **Electronics** — BP · unfamiliar SL application · -10 · 2 milestones
+- **Basis** — BP-trained unfamiliar SL Electronics reference (Section 5.3 table)
+- **Feasibility** — Without protective devices or safe cable, the clinic cannot be connected; missing parts are a feasibility limit rather than a penalty.
+- **Milestone** — Rewire one clinic circuit for mixed supply with documented protection and tests, inspected by a competent electrician.
+
+### O-147 · Plumber
+
+Municipal water pressure fails permanently, and the plumber must design gravity-fed household systems with rooftop tanks and salvaged pipe.
+
+- **Mechanics** — BP · unfamiliar DZ application · -10 · 2 milestones
+- **Basis** — BP-trained unfamiliar DZ Mechanics reference (Section 5.3 table)
+- **Feasibility** — Without tank height or a water source, gravity supply cannot be achieved; the deficit applies only to feasible installations.
+- **Milestone** — Install a gravity-fed system for one house with measured flow, inspected by an experienced plumber.
+
+### O-148 · Automotive Mechanic
+
+Diagnostic scanners and dealer parts vanish, and the mechanic must keep a settlement's few vehicles running by fabricating and adapting parts.
+
+- **Mechanics** — BP · unfamiliar DZ application · -10 · 2 milestones
+- **Basis** — BP-trained unfamiliar DZ Mechanics reference (Section 5.3 table)
+- **Feasibility** — Vehicles needing parts that cannot be made or adapted are unrepairable; the deficit applies only to feasible repairs.
+- **Milestone** — Repair a vehicle using an adapted or fabricated part with documented substitution, road-tested and inspected by an experienced mechanic.
+
+### O-149 · Heavy Equipment Mechanic
+
+Diesel fuel becomes scarce, and the mechanic must convert a tractor to run on wood gas or adapt it for animal-drawn implements.
+
+- **Mechanics** — BP · unfamiliar DZ application · -10 · 2 milestones
+- **Basis** — BP-trained unfamiliar DZ Mechanics reference (Section 5.3 table)
+- **Feasibility** — Without a gasifier or the fabrication tools to build one, conversion is unavailable; the deficit applies only to feasible adaptations.
+- **Milestone** — Complete a supervised conversion with documented modifications and a working field test, inspected by an experienced mechanic.
+
+### O-150 · Welder
+
+Electric welding power becomes rare, so the welder must join steel by forge welding and brazing with a coal or charcoal fire.
+
+- **Crafting** — BP · unfamiliar DZ application · -10 · 2 milestones
+- **Basis** — BP-trained unfamiliar DZ Crafting reference (Section 5.3 table)
+- **Feasibility** — Without fuel and a forge, forge welding is unavailable; the deficit applies only once the equipment exists.
+- **Milestone** — Produce forge-welded and brazed joints that pass bend and load tests, inspected by an experienced blacksmith.
+
+### O-151 · Machinist
+
+Electric power becomes intermittent, and the machinist must make parts on a belt-driven lathe powered by a water wheel.
+
+- **Mechanics** — BP · unfamiliar DZ application · -10 · 2 milestones
+- **Basis** — BP-trained unfamiliar DZ Mechanics reference (Section 5.3 table)
+- **Feasibility** — Parts needing tolerances the old lathe cannot hold are unavailable; the deficit applies only to work the machine can actually achieve.
+- **Milestone** — Turn a matched set of shaft and bushing parts to drawing tolerance on the line-shaft lathe, inspected by an experienced machinist.
+
+### O-152 · Mason
+
+Cement production stops, and the mason must build with lime mortar and dry stone instead of modern mixes.
+
+- **Construction** — BP · unfamiliar DZ application · -10 · 2 milestones
+- **Basis** — BP-trained unfamiliar DZ Construction reference (Section 5.3 table)
+- **Feasibility** — Without burnt lime or suitable stone nearby, those methods are unavailable; the deficit applies only once the materials can be obtained.
+- **Milestone** — Slake lime, mix mortar and build a load-bearing wall section under supervision, inspected after curing by an experienced mason.
+
+### O-153 · HVAC Technician
+
+Refrigerant and replacement compressors become unobtainable, and the technician must keep a clinic's medicines cool with evaporative cooling and insulation.
+
+- **Mechanics** — BP · unfamiliar DZ application · -10 · 2 milestones
+- **Basis** — BP-trained unfamiliar DZ Mechanics reference (Section 5.3 table)
+- **Feasibility** — If temperatures cannot be brought into the required range by passive means, cold storage is unavailable; the deficit applies only to achievable cooling.
+- **Milestone** — Build an evaporative cooling store that holds a measured temperature range over a test period, with readings logged and reviewed by a competent technician.
+
+### O-154 · Blacksmith
+
+Commercial coal and steel stock vanish, and the smith must work with charcoal and salvaged steel of unknown composition.
+
+- **Crafting** — BP · unfamiliar SL application · -5 · 1 milestone
+- **Basis** — BP-trained unfamiliar SL Crafting reference (Section 5.3 table)
+- **Feasibility** — Without charcoal or other fuel the forge cannot run at working heat; the deficit applies only once fuel is available.
+- **Milestone** — Spark-test and heat-treat salvaged steel into usable tools, with hardness tested and reviewed by a competent smith.
+
+### O-156 · Tailor
+
+Sewing machines stop working without power, and the tailor must produce durable work clothing entirely by hand from salvaged fabric.
+
+- **Crafting** — BP · unfamiliar DZ application · -10 · 2 milestones
+- **Basis** — BP-trained unfamiliar DZ Crafting reference (Section 5.3 table)
+- **Feasibility** — Without needles, thread or usable fabric, garment work is unavailable; the deficit applies only once materials exist.
+- **Milestone** — Hand-sew a complete work garment from salvaged fabric under supervision, then independently make a second garment, each inspected by an experienced tailor.
+
+### O-157 · Leatherworker
+
+Commercially tanned leather vanishes, and the leatherworker must work with locally tanned hides of variable quality.
+
+- **Crafting** — BP · unfamiliar DZ application · -10 · 2 milestones
+- **Basis** — BP-trained unfamiliar DZ Crafting reference (Section 5.3 table)
+- **Feasibility** — Hides too poorly tanned to hold stitches or bear load cannot be used; their quality limits what can be made rather than adding to the deficit.
+- **Milestone** — Select, cut and stitch a draft harness from local hides that passes a supervised load test, inspected by an experienced saddler.
+
+### O-158 · Woodworker
+
+Kiln-dried timber is gone, and the woodworker must build furniture from green and reclaimed wood that moves as it dries.
+
+- **Crafting** — BP · unfamiliar DZ application · -10 · 2 milestones
+- **Basis** — BP-trained unfamiliar DZ Crafting reference (Section 5.3 table)
+- **Feasibility** — Wood too rotten or split to hold joints is unusable; scarcity of sound wood limits projects rather than adding a penalty.
+- **Milestone** — Build a piece from green and reclaimed timber using joints that tolerate movement, inspected after drying by an experienced woodworker.
+
+### O-159 · Emergency Repair Technician
+
+In the settlement era, the technician must train apprentices in maintenance routines rather than racing between emergencies.
+
+- **Leadership** — SL · unfamiliar DZ application · -5 · 1 milestone
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 10 - SL 5) for Leadership (Section 5.3)
+- **Feasibility** — Without willing apprentices there is no one to train; that is a narrative fact rather than a modifier.
+- **Milestone** — Run a supervised maintenance training course for apprentices with documented skill checks, reviewed by an experienced trade instructor.
+
+### O-160 · Generator Mechanic
+
+Gasoline runs out in the settlement era, and the mechanic must convert generators to run on alcohol or wood gas.
+
+- **Mechanics** — SL · unfamiliar DZ application · -5 · 1 milestone
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 10 - SL 5) for Mechanics (Section 5.3)
+- **Feasibility** — Without fuel alternatives or conversion parts, the generator cannot run; scarcity limits the work rather than adding a penalty.
+- **Milestone** — Convert a generator to an alternative fuel and complete a load test, with modifications documented and inspected by an experienced mechanic.
+
+### O-161 · Emergency Carpenter
+
+In the settlement era, the carpenter must build permanent houses meant to last decades instead of quick temporary shelters.
+
+- **Construction** — SL · unfamiliar DZ application · -5 · 1 milestone
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 10 - SL 5) for Construction (Section 5.3)
+- **Feasibility** — Without durable timber, stone footings or roofing, permanent building is unavailable; temporary work continues without any deficit.
+- **Milestone** — Build a permanent timber-framed structure on proper footings under supervision, inspected by an experienced builder before occupation.
+
+### O-163 · Salvage Mechanic
+
+Easy salvage is exhausted in the settlement era, so the mechanic must recondition worn parts by bushing, sleeving and re-machining instead of swapping them.
+
+- **Mechanics** — SL · unfamiliar DZ application · -5 · 1 milestone
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 10 - SL 5) for Mechanics (Section 5.3)
+- **Feasibility** — Parts worn beyond any reconditioning method available are scrap; their condition limits repairs rather than adding to the deficit.
+- **Milestone** — Recondition a worn shaft and bearing seat and return the machine to service, with the repair inspected by an experienced machinist or mechanic.
+
+### O-164 · Emergency Fabricator
+
+Electric welding becomes rare in the settlement era, so the fabricator must join sheet metal by riveting, folding seams and soldering over a forge.
+
+- **Crafting** — SL · unfamiliar DZ application · -5 · 1 milestone
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 10 - SL 5) for Crafting (Section 5.3)
+- **Feasibility** — Without rivets, solder or a heat source, those joints cannot be made; materials limit the work rather than adding a penalty.
+- **Milestone** — Fabricate a watertight riveted and soldered container under supervision, pressure-tested and inspected by an experienced metalworker.
+
+### O-165 · Textile Repair Specialist
+
+Synthetic fabrics and webbing run out in the settlement era, and the specialist must repair gear with hand-woven wool, linen and leather.
+
+- **Crafting** — SL · unfamiliar DZ application · -5 · 1 milestone
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 10 - SL 5) for Crafting (Section 5.3)
+- **Feasibility** — Without any natural fibre or leather supply, repair materials are unavailable; scarcity limits work rather than adding a penalty.
+- **Milestone** — Repair a pack and a coat using natural materials under supervision, with seam strength checked by an experienced repairer.
+
+### O-166 · Blacksmith
+
+Traders bring bar stock of modern alloy steels, which harden and temper differently from the wrought and salvaged iron the smith knows.
+
+- **Crafting** — DZ · local unfamiliar context · -10 · 2 milestones
+- **Basis** — GM-assessed moderate contextual deficit: native forge practice covers wrought and mild salvaged iron, not modern alloy heat treatment
+- **Feasibility** — Without enough charcoal to reach working heat, forging the new steel is unavailable; fuel shortage limits work rather than adding to the deficit.
+- **Milestone** — Forge and heat-treat tools from the alloy stock under the mentor's supervision, then independently make a second tool that passes a hardness test.
+
+### O-167 · Carpenter
+
+A restored sawmill begins producing dimensioned lumber, and the carpenter must shift from hewn timber framing to stud-frame methods using nails.
+
+- **Construction** — DZ · local unfamiliar context · -5 · 1 milestone
+- **Basis** — GM-assessed minor contextual deficit: carpentry fundamentals transfer, only stud-frame methods are unfamiliar
+- **Feasibility** — Without nails or dimensioned lumber, stud framing is unavailable; traditional methods continue without any deficit.
+- **Milestone** — Frame a wall section with sawn lumber under an experienced builder's supervision, then frame a second independently, each inspected.
+
+### O-168 · Mason
+
+A restored cement works begins supplying the region, and the mason must learn concrete formwork, mixing and curing.
+
+- **Construction** — DZ · local unfamiliar context · -10 · 2 milestones
+- **Basis** — GM-assessed moderate contextual deficit: native masonry is stone, brick and lime based, and concrete practice is unfamiliar
+- **Feasibility** — Without cement or formwork timber, concrete work is unavailable; traditional masonry continues without any deficit.
+- **Milestone** — Pour and cure a concrete footing under supervision, inspected for strength by an experienced builder.
+
+### O-169 · Fabricator
+
+A trading partner orders standardized parts to drawings with stated tolerances, unlike the fitted one-off repairs the fabricator usually makes.
+
+- **Crafting** — DZ · local unfamiliar context · -5 · 1 milestone
+- **Basis** — GM-assessed minor contextual deficit: fabrication skill transfers, but working to drawings and tolerances is unfamiliar
+- **Feasibility** — Tolerances that hand tools cannot hold are unachievable; those parts are unavailable rather than penalized.
+- **Milestone** — Produce a batch of parts to drawing that pass the buyer's gauge check, reviewed by an experienced fabricator.
+
+### O-170 · Millwright
+
+A neighbouring settlement asks for help with a windmill, while the millwright's experience is entirely with waterwheels.
+
+- **Mechanics** — DZ · local unfamiliar context · -5 · 1 milestone
+- **Basis** — GM-assessed minor contextual deficit: power transmission skills transfer, but windmill controls are unfamiliar
+- **Feasibility** — Without wind exposure or usable sails, the windmill cannot be made to run; that is a feasibility limit, not part of the deficit.
+- **Milestone** — Repair and adjust the windmill's brake, sails and gearing under supervision, then complete a documented grinding test run.
+
+### O-171 · Cooper
+
+A trading partner asks for casks to ship oil overseas, requiring tighter construction than local water barrels.
+
+- **Crafting** — DZ · local unfamiliar context · -5 · 1 milestone
+- **Basis** — GM-assessed minor contextual deficit: cooperage skills transfer, but oil-tight standards are unfamiliar
+- **Feasibility** — Timber unsuitable for oil-tight casks cannot be used; materials limit what can be made.
+- **Milestone** — Make an oil-tight cask that passes a leak test, inspected by an experienced cooper.
+
+### O-173 · Leatherworker
+
+Traders bring chrome-tanned leather and synthetic thread that behave differently under the awl from local bark-tanned hides.
+
+- **Crafting** — DZ · local unfamiliar context · -5 · 1 milestone
+- **Basis** — GM-assessed minor contextual deficit: core leatherwork transfers, but unfamiliar materials alter cutting and stitching
+- **Feasibility** — Materials that cannot be cut or stitched with the tools available are unusable; their limits restrict work rather than adding to the deficit.
+- **Milestone** — Make a pair of boots from traded leather that pass a wear test, inspected by an experienced leatherworker.
+
+### O-174 · Weaver
+
+Recovered industrial yarn and a mechanical loom arrive, requiring setup and maintenance unknown in hand weaving.
+
+- **Mechanics** — DZ · local unfamiliar context · -10 · 2 milestones
+- **Basis** — GM-assessed moderate contextual deficit: native weaving is entirely hand-powered, and mechanical loom setup is unfamiliar
+- **Feasibility** — If the loom's missing parts cannot be made or salvaged, mechanical weaving is unavailable; hand weaving continues without any deficit.
+- **Milestone** — Set up, tension and run the mechanical loom under supervision, weaving a test length inspected for defects by an experienced weaver.
+
+### O-175 · Wheelwright
+
+A trader asks for pneumatic-tyred carts using recovered car axles, unlike the wooden wheels the wheelwright builds.
+
+- **Mechanics** — DZ · local unfamiliar context · -10 · 2 milestones
+- **Basis** — GM-assessed moderate contextual deficit: native practice covers wooden wheels and hubs, not pneumatic tyres and modern bearings
+- **Feasibility** — Without inflatable tyres or compatible hubs, pneumatic conversion is unavailable.
+- **Milestone** — Build a cart on recovered axles under supervision and complete a loaded test haul, inspected by an experienced mechanic.
+
+### O-177 · Handyman
+
+Moving to a stone-built hill settlement, the handyman finds houses built and repaired with methods unlike the timber homes of the valley.
+
+- **Construction** — DZ · local unfamiliar context · -5 · 1 milestone
+- **Basis** — GM-assessed minor contextual deficit: repair skills transfer, but stone house methods are unfamiliar
+- **Feasibility** — Repairs that need missing materials cannot be done; that is a feasibility limit rather than part of the deficit.
+- **Milestone** — Complete a supervised repair on a stone house, inspected by an experienced local mason.
+
+### O-178 · Toolmaker
+
+A trading partner needs precision gauges and measuring tools, demanding accuracy far beyond everyday hand tools.
+
+- **Crafting** — DZ · local unfamiliar context · -10 · 2 milestones
+- **Basis** — GM-assessed moderate contextual deficit: native toolmaking aims at durable working tools, not precision instruments
+- **Feasibility** — Accuracy finer than the available reference standards cannot be verified, so those instruments are unavailable rather than penalized.
+- **Milestone** — Make a set of feeler and thread gauges under supervision, checked against a reference standard by an experienced instrument maker.
+
+### O-180 · Wilderness Guide
+
+Search and rescue services and cell coverage disappear, and the guide must lead a family group out of the mountains with no possibility of outside help.
+
+- **Survival** — BP · unfamiliar SL application · -10 · 2 milestones
+- **Basis** — BP-trained unfamiliar SL Survival reference (Section 5.3 table)
+- **Feasibility** — If the group lacks shelter or water to survive the route, the trek must not be attempted; that is a feasibility judgement, not an extra penalty.
+- **Milestone** — Plan and lead a supervised self-reliant evacuation trek with contingency camps and water plan, reviewed by an experienced guide.
+
+### O-182 · Fisherman
+
+Fuel becomes scarce, and the fisherman must fish by rowing, sailing or from shore with hand lines and nets.
+
+- **Vehicle Operation** — BP · unfamiliar SL application · -5 · 1 milestone
+- **Basis** — BP-trained unfamiliar SL Vehicle Operation reference (Section 5.3 table)
+- **Feasibility** — Without a seaworthy craft, boat fishing is unavailable; shore fishing continues without penalty.
+- **Milestone** — Complete supervised rowing and sailing trips with catch records, reviewed by an experienced skipper.
+
+### O-184 · Park Ranger
+
+Park management collapses, and the ranger must protect a watershed from overharvesting by settlers without enforcement authority.
+
+- **Science** — BP · unfamiliar SL application · -10 · 2 milestones
+- **Basis** — BP-trained unfamiliar SL Science reference (Section 5.3 table)
+- **Feasibility** — If settlers refuse to engage, protection depends on persuasion; lack of authority is a feasibility fact rather than a penalty.
+- **Milestone** — Survey watershed resources and present a sustainable harvest plan accepted by settler representatives, reviewed by an experienced ecologist.
+
+### O-185 · Forestry Worker
+
+Fuel for chainsaws runs out, and the forestry worker must fell and process timber with axes and crosscut saws.
+
+- **Crafting** — BP · unfamiliar DZ application · -10 · 2 milestones
+- **Basis** — BP-trained unfamiliar DZ Crafting reference (Section 5.3 table)
+- **Feasibility** — Trees too large, rotten or hung up for safe hand felling are left standing; that is a feasibility limit rather than part of the deficit.
+- **Milestone** — Fell and buck several trees safely with axe and crosscut saw under supervision, with notches and escape routes inspected by an experienced woodsman.
+
+### O-186 · Outdoor Survival Instructor
+
+The instructor must now teach survival to frightened, unfit city evacuees who need results immediately rather than to willing course students.
+
+- **Survival** — BP · unfamiliar SL application · -10 · 2 milestones
+- **Basis** — BP-trained unfamiliar SL Survival reference (Section 5.3 table)
+- **Feasibility** — If evacuees cannot be moved to a safe teaching site, instruction is limited to what can be shown on the spot; that limits scope rather than adding a penalty.
+- **Milestone** — Teach evacuees to build and use shelters that pass an overnight test, with participant feedback reviewed by an experienced instructor.
+
+### O-187 · Expedition Specialist
+
+Resupply flights, satellite phones and paid porters disappear, and the specialist must plan a long overland journey depending on caches and barter.
+
+- **Resource Management** — BP · unfamiliar SL application · -10 · 2 milestones
+- **Basis** — BP-trained unfamiliar SL Resource Management reference (Section 5.3 table)
+- **Feasibility** — If no caches can be laid or supplies traded along the way, the journey cannot be supplied; that is a feasibility limit rather than part of the deficit.
+- **Milestone** — Plan and execute a supervised journey supplied from laid caches and barter points, with consumption records reviewed by an experienced expedition manager.
+
+### O-189 · Search and Rescue Guide
+
+In the settlement era, searches must be run with untrained settlers and runners instead of radio-equipped volunteer teams, so the guide must organize and brief people who have never searched.
+
+- **Leadership** — SL · unfamiliar DZ application · -5 · 1 milestone
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 10 - SL 5) for Leadership (Section 5.3)
+- **Feasibility** — If too few people volunteer, only a limited search is possible; manpower limits coverage rather than adding to the deficit.
+- **Milestone** — Organize and lead a mock search with settler volunteers using runner check-ins and a written plan, reviewed by settlement leaders and an experienced searcher.
+
+### O-190 · Emergency Forager
+
+In the settlement era, overharvesting near settlements forces the forager to manage wild food stands sustainably rather than gathering opportunistically.
+
+- **Survival** — SL · unfamiliar DZ application · -5 · 1 milestone
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 15 - SL 10) for Survival (Section 5.3)
+- **Feasibility** — Stands already exhausted cannot be harvested; recovery time limits yield rather than adding to the deficit.
+- **Milestone** — Establish a rotation and harvest-limit plan for local wild food stands, with yields recorded across seasons and reviewed by an experienced forager.
+
+### O-191 · Evacuation Guide
+
+In the settlement era, the guide must lead seasonal migrations of settlers and livestock rather than one-time evacuations.
+
+- **Resource Management** — SL · unfamiliar DZ application · -5 · 1 milestone
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 15 - SL 10) for Resource Management (Section 5.3)
+- **Feasibility** — Routes without water or grazing cannot support livestock; that limits the plan rather than adding to the deficit.
+- **Milestone** — Plan and lead a seasonal livestock move with supply and grazing records, reviewed by an experienced herder.
+
+### O-192 · Remote Camp Specialist
+
+The camp becomes a permanent settlement, and the specialist must plan durable sanitation and housing rather than temporary camps.
+
+- **Construction** — SL · unfamiliar DZ application · -5 · 1 milestone
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 10 - SL 5) for Construction (Section 5.3)
+- **Feasibility** — Without durable materials, permanent structures are unavailable; temporary camp work continues without penalty.
+- **Milestone** — Plan permanent latrines and housing with siting records, reviewed by an experienced builder.
+
+### O-193 · Hunter
+
+A hunting party travels into unfamiliar forest where the game species and their habits differ from the hunter's home grounds.
+
+- **Survival** — DZ · local unfamiliar context · -5 · 1 milestone
+- **Basis** — GM-assessed minor contextual deficit: hunting craft transfers, but unfamiliar species' habits are new
+- **Feasibility** — If game is absent from the new forest, hunting yields nothing; scarcity is a feasibility fact rather than a penalty.
+- **Milestone** — Track and harvest an unfamiliar species on separate outings with a local hunter confirming method, safety and full use of the carcass.
+
+### O-194 · Trapper
+
+A regional trade compact sets limits and seasons on furs to protect stocks, requiring the trapper to record catches and follow quotas.
+
+- **Resource Management** — DZ · local unfamiliar context · -5 · 1 milestone
+- **Basis** — GM-assessed minor contextual deficit: trapping skills transfer, but quota recording is unfamiliar
+- **Feasibility** — Once a quota is reached trapping of that species stops; that is a rule limit, not a penalty, and other lines continue normally.
+- **Milestone** — Keep a full season's catch records to the compact's standard and reconcile them with fur sales, reviewed by a compact clerk.
+
+### O-195 · Forager
+
+Moving to a coastal settlement, the forager meets seaweeds, shellfish and shore plants unknown in inland forests.
+
+- **Survival** — DZ · local unfamiliar context · -10 · 2 milestones
+- **Basis** — GM-assessed moderate contextual deficit: inland foraging knowledge does not cover coastal species or shellfish toxicity
+- **Feasibility** — Species that cannot be identified with confidence are left alone; that limits harvest rather than adding a penalty.
+- **Milestone** — Identify and safely harvest coastal foods with a local forager confirming each species and method over distinct outings.
+
+### O-196 · Pathfinder
+
+A recovered satellite navigation unit is brought along, offering readings the pathfinder must interpret and cross-check against charts and terrain.
+
+- **Electronics** — DZ · local unfamiliar context · -10 · 2 milestones
+- **Basis** — GM-assessed moderate contextual deficit: native navigation practice uses no electronic devices
+- **Feasibility** — Without power or a satellite fix the unit is useless, and navigation continues by chart and compass without any deficit.
+- **Milestone** — Plot positions from the unit and verify each against chart and terrain on a supervised journey, then independently navigate a leg using it.
+
+### O-197 · Wilderness Guide
+
+Guiding an expedition into mountains unlike the guide's familiar forests brings altitude, snow and cold risks.
+
+- **Survival** — DZ · local unfamiliar context · -10 · 2 milestones
+- **Basis** — GM-assessed moderate contextual deficit: native wilderness practice does not include high mountain conditions
+- **Feasibility** — Passes blocked by deep snow or avalanche risk are impassable regardless of skill; the guide turns back rather than taking a penalty.
+- **Milestone** — Lead a supervised mountain crossing with documented camp, altitude and weather decisions, reviewed by an experienced mountain guide.
+
+### O-198 · Fisherman
+
+A trading partner offers a sailing boat suitable for coastal fishing, unlike the rowboats and weirs the fisherman knows.
+
+- **Vehicle Operation** — DZ · local unfamiliar context · -10 · 2 milestones
+- **Basis** — GM-assessed moderate contextual deficit: native boat handling is rowing on rivers, not sailing in open water
+- **Feasibility** — In weather beyond the boat's limits, sailing is unavailable; the fisherman stays ashore rather than taking a penalty.
+- **Milestone** — Sail the boat under an experienced sailor's supervision on separate trips, then independently complete a coastal fishing run.
+
+### O-199 · Woodsman
+
+A regional compact requests sawn timber to agreed dimensions, requiring the woodsman to set up and run a pit saw instead of supplying firewood and poles.
+
+- **Crafting** — DZ · local unfamiliar context · -5 · 1 milestone
+- **Basis** — GM-assessed minor contextual deficit: timber skills transfer, but pit-sawing to dimension is unfamiliar
+- **Feasibility** — Without a pit saw and a second sawyer, sawing to dimension is unavailable; firewood and pole work continue without any deficit.
+- **Milestone** — Set up a saw pit and saw a batch of beams to dimension under supervision, with sizes checked by an experienced sawyer.
+
+### O-201 · Crop Farmer
+
+Fertilizer, herbicide and diesel deliveries stop, and the farmer must grow staple crops with manure, rotation and hand weeding.
+
+- **Agriculture** — BP · unfamiliar SL application · -10 · 2 milestones
+- **Basis** — BP-trained unfamiliar SL Agriculture reference (Section 5.3 table)
+- **Feasibility** — Fields too depleted to crop this season remain unavailable; soil condition limits planting rather than adding to the deficit.
+- **Milestone** — Grow a staple crop on a supervised plot using rotation, manure and hand weeding, with yield records reviewed by an experienced low-input farmer.
+
+### O-202 · Livestock Farmer
+
+Commercial feed and veterinary medicines vanish, and the farmer must carry the herd through winter on stored hay and pasture.
+
+- **Animal Husbandry** — BP · unfamiliar SL application · -5 · 1 milestone
+- **Basis** — BP-trained unfamiliar SL Animal Husbandry reference (Section 5.3 table)
+- **Feasibility** — If there is not enough hay to feed the whole herd, the farmer must reduce numbers; feed shortage is a feasibility limit rather than part of the deficit.
+- **Milestone** — Plan and run a winter feeding and culling plan with body-condition records, reviewed by an experienced grazier.
+
+### O-203 · Rancher
+
+Trucks run out of fuel, and the rancher must move and manage cattle on horseback alone.
+
+- **Animal Husbandry** — BP · unfamiliar SL application · -5 · 1 milestone
+- **Basis** — BP-trained unfamiliar SL Animal Husbandry reference (Section 5.3 table)
+- **Feasibility** — If no trained horses are available, horseback herding is unavailable; that is a feasibility limit rather than part of the deficit.
+- **Milestone** — Move a herd between distant pastures on horseback with head counts and condition records, reviewed by an experienced drover.
+
+### O-204 · Poultry Farmer
+
+Commercial feed and heated brooders disappear, and the farmer must raise birds on forage, kitchen scraps and broody hens.
+
+- **Animal Husbandry** — BP · unfamiliar SL application · -5 · 1 milestone
+- **Basis** — BP-trained unfamiliar SL Animal Husbandry reference (Section 5.3 table)
+- **Feasibility** — If there is not enough feed for the flock, numbers must be reduced; shortage limits the flock rather than adding to the deficit.
+- **Milestone** — Raise a batch of chicks under broody hens and forage feeding, with growth and survival records reviewed by an experienced keeper.
+
+### O-205 · Horticulturist
+
+Greenhouse heating and lighting fail, and the horticulturist must extend the season with cold frames, hotbeds and row covers.
+
+- **Agriculture** — BP · unfamiliar SL application · -10 · 2 milestones
+- **Basis** — BP-trained unfamiliar SL Agriculture reference (Section 5.3 table)
+- **Feasibility** — Crops needing more warmth than passive methods can supply cannot be grown out of season; climate limits the plan rather than adding a penalty.
+- **Milestone** — Grow a winter crop in manure hotbeds and cold frames with daily temperature records, reviewed by an experienced grower at harvest.
+
+### O-206 · Orchardist
+
+Spray programmes end, and the orchardist must control codling moth and scab with traps, sanitation and resistant varieties.
+
+- **Agriculture** — BP · unfamiliar SL application · -10 · 2 milestones
+- **Basis** — BP-trained unfamiliar SL Agriculture reference (Section 5.3 table)
+- **Feasibility** — Trees already lost to canker or heavy infestation cannot be saved; their condition limits yield rather than adding to the deficit.
+- **Milestone** — Run an unsprayed orchard season using traps, sanitation and pruning, with pest counts and yield reviewed by an experienced orchardist.
+
+### O-207 · Beekeeper
+
+Commercial foundation, sugar for winter feed and mite treatments disappear, and the beekeeper must keep colonies alive with natural comb and honey stores.
+
+- **Animal Husbandry** — BP · unfamiliar SL application · -5 · 1 milestone
+- **Basis** — BP-trained unfamiliar SL Animal Husbandry reference (Section 5.3 table)
+- **Feasibility** — Colonies too weak to survive without feed may be lost whatever the beekeeper does; that is a feasibility limit rather than part of the deficit.
+- **Milestone** — Overwinter colonies on natural comb and honey stores with documented inspections, survival reviewed in spring by an experienced beekeeper.
+
+### O-209 · Homesteader
+
+Neighbours begin relying on the homestead for food, and the homesteader must scale household methods to feed several families through winter.
+
+- **Resource Management** — BP · unfamiliar SL application · -10 · 2 milestones
+- **Basis** — BP-trained unfamiliar SL Resource Management reference (Section 5.3 table)
+- **Feasibility** — If harvests are too small to cover everyone, the homesteader cannot create food; supply limits the plan rather than adding to the deficit.
+- **Milestone** — Plan and run a shared winter food store for several households with stock records, reviewed by an experienced community food organizer.
+
+### O-210 · Aquaculture Farmer
+
+Electric aerators and pellet feed disappear, so the farmer must run ponds at lower stocking densities with natural feed and gravity flow.
+
+- **Animal Husbandry** — BP · unfamiliar SL application · -5 · 1 milestone
+- **Basis** — BP-trained unfamiliar SL Animal Husbandry reference (Section 5.3 table)
+- **Feasibility** — If water supply fails, fish cannot be kept; water is a feasibility limit rather than part of the deficit.
+- **Milestone** — Run a low-input pond season with stocking, feeding and harvest records, reviewed by an experienced fish farmer.
+
+### O-211 · Emergency Food Producer
+
+In the settlement era, the producer must plan permanent rotations and soil fertility instead of rapid emergency yields.
+
+- **Agriculture** — SL · unfamiliar DZ application · -5 · 1 milestone
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 15 - SL 10) for Agriculture (Section 5.3)
+- **Feasibility** — Fields exhausted by emergency cropping need rest before they produce well; soil condition limits yields rather than adding to the deficit.
+- **Milestone** — Design and run a multi-field rotation with soil-building crops, yields recorded and reviewed by an experienced farmer.
+
+### O-212 · Community Gardener
+
+In the settlement era, the shared garden becomes the main food source, requiring field-scale planning beyond neighbourhood plots.
+
+- **Agriculture** — SL · unfamiliar DZ application · -5 · 1 milestone
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 15 - SL 10) for Agriculture (Section 5.3)
+- **Feasibility** — Without enough land, draft power or labour, field-scale production is unavailable; resources limit scale rather than adding a penalty.
+- **Milestone** — Plan and grow a field-scale staple crop with labour rotas, planting and yield records, reviewed by an experienced farmer at harvest.
+
+### O-213 · Independent Livestock Keeper
+
+Joining a settlement, the keeper must manage animals as part of a shared herd under common grazing rules rather than independently.
+
+- **Animal Husbandry** — SL · unfamiliar DZ application · -5 · 1 milestone
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 10 - SL 5) for Animal Husbandry (Section 5.3)
+- **Feasibility** — If the settlement refuses to accept the keeper's animals, joint herding is unavailable; that is narrative rather than a modifier.
+- **Milestone** — Integrate animals into the common herd under the herdmaster's supervision, with grazing and health records reviewed.
+
+### O-214 · Agricultural Recovery Specialist
+
+In the settlement era, restoration must rely on animal power and hand tools instead of salvaged tractors.
+
+- **Agriculture** — SL · unfamiliar DZ application · -5 · 1 milestone
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 15 - SL 10) for Agriculture (Section 5.3)
+- **Feasibility** — Land too degraded to recover within a season remains unavailable for cropping; its condition limits the plan rather than adding a penalty.
+- **Milestone** — Restore a field using animal-drawn tillage and hand tools, with soil and yield records reviewed by an experienced farmer after harvest.
+
+### O-215 · Seed Steward
+
+In the settlement era, the steward must keep seed alive without refrigeration, using dry storage and frequent grow-outs.
+
+- **Agriculture** — SL · unfamiliar DZ application · -5 · 1 milestone
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 15 - SL 10) for Agriculture (Section 5.3)
+- **Feasibility** — Seed lots that have already lost viability cannot be revived; their loss limits the collection rather than adding to the deficit.
+- **Milestone** — Regenerate a set of varieties through grow-out and dry storage, with germination tests before and after reviewed by an experienced seed keeper.
+
+### O-216 · Emergency Irrigation Specialist
+
+Pumps lose their fuel supply in the settlement era, so the specialist must design gravity and hand-lift irrigation.
+
+- **Construction** — SL · unfamiliar DZ application · -5 · 1 milestone
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 10 - SL 5) for Construction (Section 5.3)
+- **Feasibility** — Fields above the water source cannot be gravity-fed; that is a feasibility limit rather than a penalty.
+- **Milestone** — Design and build a gravity irrigation system for a plot with measured flow, inspected by an experienced engineer.
+
+### O-217 · Homesteader
+
+Joining a regional trade compact, the homesteader must produce surplus to agreed quantities and quality rather than for household use.
+
+- **Resource Management** — DZ · local unfamiliar context · -5 · 1 milestone
+- **Basis** — GM-assessed minor contextual deficit: production skills transfer, but contracting surplus to standards is unfamiliar
+- **Feasibility** — If harvests fall short, contracted quantities cannot be met; weather and yield are feasibility limits rather than penalties.
+- **Milestone** — Plan and deliver an agreed surplus of preserved food meeting quality checks, with production and delivery records reviewed by a compact trader.
+
+### O-218 · Subsistence Farmer
+
+Settling in a wetter valley, the farmer finds that dryland crops and methods fail in heavy, waterlogged soils.
+
+- **Agriculture** — DZ · local unfamiliar context · -10 · 2 milestones
+- **Basis** — GM-assessed moderate contextual deficit: native dryland practice does not cover wet-soil drainage and crop choice
+- **Feasibility** — Fields that stay flooded through the planting window cannot be cropped; waterlogging limits what can be planted rather than adding a penalty.
+- **Milestone** — Dig drainage and plant a test field with locally suited crops, with drainage and yields reviewed by an experienced valley farmer.
+
+### O-219 · Market Gardener
+
+A glass greenhouse is recovered and rebuilt, offering year-round growing methods the gardener has never used.
+
+- **Agriculture** — DZ · local unfamiliar context · -5 · 1 milestone
+- **Basis** — GM-assessed minor contextual deficit: growing skills transfer, but greenhouse climate management is unfamiliar
+- **Feasibility** — Without fuel for heating, winter greenhouse crops are limited; climate restricts the plan rather than adding a penalty.
+- **Milestone** — Grow a winter greenhouse crop with temperature and ventilation records, reviewed by an experienced grower.
+
+### O-220 · Livestock Keeper
+
+A trader brings a heavy draft breed that needs different feeding, handling and housing from the settlement's light stock.
+
+- **Animal Husbandry** — DZ · local unfamiliar context · -5 · 1 milestone
+- **Basis** — GM-assessed minor contextual deficit: livestock skills transfer, but draft breed needs are unfamiliar
+- **Feasibility** — Without enough fodder for heavy animals, keeping them is unavailable; feed supply limits the herd rather than adding to the deficit.
+- **Milestone** — Feed, harness and work the draft animals through a ploughing season under an experienced teamster's supervision, with condition records reviewed.
+
+### O-221 · Shepherd
+
+Moving to lowland farms, the shepherd must manage sheep in fenced fields with crops nearby rather than on open hills.
+
+- **Animal Husbandry** — DZ · local unfamiliar context · -5 · 1 milestone
+- **Basis** — GM-assessed minor contextual deficit: flock skills transfer, but enclosed field grazing is unfamiliar
+- **Feasibility** — Without fencing or hedges, enclosed grazing is unavailable; the shepherd herds by hand instead without any deficit.
+- **Milestone** — Manage a flock through a season in enclosed fields with grazing and crop-damage records reviewed by a local farmer.
+
+### O-222 · Dairy Farmer
+
+A trader asks for aged hard cheeses for long trips, unlike the fresh cheeses the dairy normally makes.
+
+- **Crafting** — DZ · local unfamiliar context · -5 · 1 milestone
+- **Basis** — GM-assessed minor contextual deficit: dairy skills transfer, but ageing hard cheese is unfamiliar
+- **Feasibility** — Without a cool, damp cellar, hard cheese cannot be aged safely; storage limits production rather than adding to the deficit.
+- **Milestone** — Make, press and age a batch of hard cheese with turning and cellar records, passed by a trader's inspection after ageing.
+
+### O-223 · Poultry Keeper
+
+A settlement council asks for a flock large enough to supply eggs for the whole community, beyond the household flocks the keeper knows.
+
+- **Animal Husbandry** — DZ · local unfamiliar context · -5 · 1 milestone
+- **Basis** — GM-assessed minor contextual deficit: poultry skills transfer, but managing a large communal flock is unfamiliar
+- **Feasibility** — Without enough feed and housing, a large flock is unavailable; resources limit flock size rather than adding to the deficit.
+- **Milestone** — Scale up and run a communal flock for a season, with production and loss records reviewed by an experienced poultry keeper.
+
+### O-224 · Orchard Keeper
+
+A trader brings scions of unfamiliar fruit varieties that need different rootstocks and care.
+
+- **Agriculture** — DZ · local unfamiliar context · -5 · 1 milestone
+- **Basis** — GM-assessed minor contextual deficit: orchard skills transfer, but the new varieties' needs are unfamiliar
+- **Feasibility** — Scions that die before grafting cannot be used; that limits the work rather than adding a penalty.
+- **Milestone** — Graft and establish the new varieties with survival records, reviewed by an experienced orchard keeper.
+
+### O-225 · Beekeeper
+
+Farmers ask the beekeeper to move hives to their orchards for pollination, requiring transport and placement methods the beekeeper has never used.
+
+- **Animal Husbandry** — DZ · local unfamiliar context · -5 · 1 milestone
+- **Basis** — GM-assessed minor contextual deficit: beekeeping skills transfer, but migratory pollination is unfamiliar
+- **Feasibility** — Without a cart, closed hive entrances and calm weather, hives cannot be moved safely; conditions limit the move rather than adding a penalty.
+- **Milestone** — Close, move and place hives for an orchard bloom under supervision, with colony health records before and after reviewed by an experienced beekeeper.
+
+### O-226 · Seed Keeper
+
+A regional seed exchange begins, requiring standardized labels, germination records and isolation rules the keeper has never followed.
+
+- **Agriculture** — DZ · local unfamiliar context · -5 · 1 milestone
+- **Basis** — GM-assessed minor contextual deficit: seed skills transfer, but exchange standards are unfamiliar
+- **Feasibility** — Seed lots below the exchange's germination standard cannot be traded; their quality limits what is offered rather than adding to the deficit.
+- **Milestone** — Prepare labelled seed lots with germination and isolation records to the exchange's standard, reviewed by an exchange steward.
+
+### O-227 · Agricultural Cooperative Manager
+
+Several cooperatives merge into a regional federation, and the manager must coordinate across settlements with different customs and measures.
+
+- **Leadership** — DZ · local unfamiliar context · -5 · 1 milestone
+- **Basis** — GM-assessed minor contextual deficit: cooperative leadership transfers, but cross-settlement coordination is unfamiliar
+- **Feasibility** — If member settlements refuse to cooperate, coordination is unavailable; that is narrative rather than a modifier.
+- **Milestone** — Lead a federation planning meeting producing an agreed shared schedule, reviewed by member representatives.
+
+### O-228 · Aquaculture Keeper
+
+Traders bring a new fish species that needs different water and feeding from the settlement's carp.
+
+- **Animal Husbandry** — DZ · local unfamiliar context · -5 · 1 milestone
+- **Basis** — GM-assessed minor contextual deficit: pond skills transfer, but the new species' needs are unfamiliar
+- **Feasibility** — If pond water cannot be kept within the new species' needs, it cannot be raised there; water conditions are a feasibility limit rather than part of the deficit.
+- **Milestone** — Raise a batch of the new species through to harvest with water and feeding records, reviewed by an experienced pond keeper.
+
+### O-229 · Firefighter
+
+Hydrant pressure, breathing apparatus refills and mutual aid disappear, and the firefighter must fight fires with bucket lines, firebreaks and volunteers.
+
+- **Leadership** — BP · unfamiliar SL application · -5 · 1 milestone
+- **Basis** — BP-trained unfamiliar SL Leadership reference (Section 5.3 table)
+- **Feasibility** — Fires beyond the reach of available water and volunteers cannot be fought; protecting exposures is then the only feasible action, not a penalty.
+- **Milestone** — Organize and lead a volunteer bucket brigade and firebreak drill with assigned roles and a debrief, reviewed by an experienced fire officer.
+
+### O-230 · Search and Rescue Specialist
+
+GPS units, thermal imaging and search helicopters are no longer available, and the specialist must plan and track search sectors with paper maps, compass bearings and pace counts.
+
+- **Navigation** — BP · unfamiliar SL application · -10 · 2 milestones
+- **Basis** — BP-trained unfamiliar SL Navigation reference (Section 5.3 table)
+- **Feasibility** — A search line of four people cannot sweep a forest in a day; the size of the volunteer turnout bounds the area covered, not the deficit.
+- **Milestone** — Plan and run a sector search by map and compass with each team's track plotted and checked, reviewed by an experienced search navigator.
+
+### O-231 · Emergency Management Specialist
+
+Federal and state support never arrives, and the specialist must coordinate a county response through community volunteers and goodwill alone.
+
+- **Leadership** — BP · unfamiliar SL application · -5 · 1 milestone
+- **Basis** — BP-trained unfamiliar SL Leadership reference (Section 5.3 table)
+- **Feasibility** — Where agencies or communities refuse to coordinate, joint response is unavailable; refusal is narrative rather than a modifier.
+- **Milestone** — Coordinate a multi-group response exercise with a shared plan agreed without formal authority, reviewed by participating leaders.
+
+### O-232 · Emergency Dispatcher
+
+The computer-aided dispatch system and phone network fail, and the dispatcher must coordinate responders by handheld radio and runners with paper status boards.
+
+- **Communications** — BP · unfamiliar SL application · -15 · 3 milestones
+- **Basis** — BP-trained unfamiliar SL Communications reference (Section 5.3 table)
+- **Feasibility** — Without any working radios or runners, coordination is unavailable; the deficit applies only once a means of communication exists.
+- **Milestone** — Coordinate a multi-unit exercise using radio and paper boards with accurate logs, reviewed by an experienced dispatch supervisor.
+
+### O-233 · Humanitarian Aid Worker
+
+International agencies withdraw, and the aid worker must run relief entirely through local volunteers and donated goods.
+
+- **Resource Management** — BP · unfamiliar SL application · -10 · 2 milestones
+- **Basis** — BP-trained unfamiliar SL Resource Management reference (Section 5.3 table)
+- **Feasibility** — Without supplies, there is nothing to distribute; scarcity limits relief rather than adding to the deficit.
+- **Milestone** — Run a volunteer-based distribution with accountable stock records, reviewed by an experienced distribution manager.
+
+### O-235 · Disaster Relief Coordinator
+
+Volunteers and donations dwindle as the crisis drags on, and the coordinator must sustain shelters on scarce local resources.
+
+- **Resource Management** — BP · unfamiliar SL application · -10 · 2 milestones
+- **Basis** — BP-trained unfamiliar SL Resource Management reference (Section 5.3 table)
+- **Feasibility** — Shelters whose supplies are exhausted must consolidate or close; scarcity is a feasibility limit rather than part of the deficit.
+- **Milestone** — Produce and run a shelter consolidation and rationing plan with stock records, reviewed by an experienced relief manager.
+
+### O-236 · Utility Emergency Responder
+
+The utility company ceases to operate, and the responder must make damaged neighbourhood lines and pipes safe without utility support.
+
+- **Construction** — BP · unfamiliar SL application · -5 · 1 milestone
+- **Basis** — BP-trained unfamiliar SL Construction reference (Section 5.3 table)
+- **Feasibility** — Lines that cannot be isolated safely must be cordoned off rather than repaired; that is a feasibility limit.
+- **Milestone** — Make a mock damaged street safe with isolation and barriers, documented and reviewed by an experienced utility responder.
+
+### O-237 · Disaster Response Coordinator
+
+In the settlement era, the coordinator must help independent settlements prepare for disasters rather than respond to a single ongoing crisis.
+
+- **Leadership** — SL · unfamiliar DZ application · -5 · 1 milestone
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 10 - SL 5) for Leadership (Section 5.3)
+- **Feasibility** — Settlements that refuse to plan together cannot be coordinated; their refusal limits the plan's coverage rather than adding a penalty.
+- **Milestone** — Facilitate a joint flood and fire preparedness plan with agreed warning signals and roles, reviewed by participating settlement leaders.
+
+### O-238 · Evacuation Coordinator
+
+In the settlement era, a riverside settlement asks the coordinator to plan its flood evacuation with no vehicles, using warning signals, refuges on high ground and stores set aside in advance.
+
+- **Resource Management** — SL · unfamiliar DZ application · -5 · 1 milestone
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 15 - SL 10) for Resource Management (Section 5.3)
+- **Feasibility** — If there is no high ground or refuge within walking distance, evacuation cannot be planned on foot; terrain limits the plan rather than adding to the deficit.
+- **Milestone** — Run a supervised flood evacuation drill to high-ground refuges with timings and stores checked, reviewed by an experienced settlement emergency lead.
+
+### O-239 · Emergency Shelter Manager
+
+In the settlement era, the shelter becomes permanent housing and the manager must shift from emergency rules to long-term community governance.
+
+- **Leadership** — SL · unfamiliar DZ application · -5 · 1 milestone
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 10 - SL 5) for Leadership (Section 5.3)
+- **Feasibility** — If residents reject the manager's role, governance is unavailable; acceptance is narrative rather than a modifier.
+- **Milestone** — Facilitate a residents' meeting adopting long-term house rules, reviewed by a respected community member.
+
+### O-240 · Relief Distribution Specialist
+
+Moving into the settlement era, the specialist must ration a winter store for a town with no resupply expected, rather than distribute arriving aid.
+
+- **Resource Management** — SL · unfamiliar DZ application · -5 · 1 milestone
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 15 - SL 10) for Resource Management (Section 5.3)
+- **Feasibility** — Without a counted store and household roll there is nothing to plan against; the gap is a feasibility limit, not an extra deficit.
+- **Milestone** — Draw up and defend a winter ration plan from a counted store, reviewed by an experienced settlement quartermaster.
+
+### O-241 · Community Rescue Worker
+
+In the settlement era, the rescue worker must lead collapse rescues in abandoned buildings with hand tools and rope, no powered cutters or callout system.
+
+- **Leadership** — SL · unfamiliar DZ application · -5 · 1 milestone
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 10 - SL 5) for Leadership (Section 5.3)
+- **Feasibility** — Without rope, anchors and trained volunteers a technical rescue cannot be attempted safely; the shortage limits options rather than adding a penalty.
+- **Milestone** — Lead a supervised hand-tool rescue drill in a derelict structure, reviewed by an experienced settlement rescue captain.
+
+### O-242 · Crisis Communications Dispatcher
+
+Entering the settlement era, the dispatcher must run a runner and signal-fire relay between hamlets because only a handful of hand radios still work.
+
+- **Communications** — SL · unfamiliar DZ application · -5 · 1 milestone
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 20 - SL 15) for Communications (Section 5.3)
+- **Feasibility** — Without runners, agreed signals or working sets there is no network to dispatch on; this is a feasibility limit, not a deficit.
+- **Milestone** — Design and run a supervised relay exercise between two settlements with logged times, reviewed by an experienced signals keeper.
+
+### O-243 · Community Fire Warden
+
+The warden moves to a river settlement that cooks over open pits and thatches every roof, unlike the stone hamlet where they trained.
+
+- **Leadership** — DZ · local unfamiliar context · -10 · 2 milestones
+- **Basis** — The GM judges that warden practice transfers, but local building, fuel and household customs must be relearned before the warden is trusted.
+- **Feasibility** — If households refuse to let the warden inspect, the work cannot proceed; access depends on trust, not a modifier.
+- **Milestone** — Lead one full fire walk and drill adopted by the river settlement's council, reviewed by a respected local elder.
+
+### O-246 · Humanitarian Organizer
+
+The organizer must set up aid for refugees from a fallen town who speak a different dialect and distrust settlement officials.
+
+- **Leadership** — DZ · local unfamiliar context · -10 · 2 milestones
+- **Basis** — The GM judges organizing skills transfer, but unfamiliar customs and distrust mean volunteers and families will not follow without learned local practice.
+- **Feasibility** — If camp elders refuse cooperation, nothing can be organized; trust is a narrative condition, not a modifier.
+- **Milestone** — Agree a camp roster and distribution plan with the refugees' own elders, reviewed by a respected intermediary.
+
+### O-248 · Disaster Recovery Coordinator
+
+After a regional flood, the coordinator must plan recovery for upland settlements whose stone terraces and mills differ from the river towns they know.
+
+- **Research** — DZ · local unfamiliar context · -10 · 2 milestones
+- **Basis** — The GM judges planning method transfers, but upland construction, water rights and mill economies need study before plans can be credible.
+- **Feasibility** — If upland settlements will not share records or land surveys, planning cannot proceed; that is feasibility, not deficit.
+- **Milestone** — Produce an upland recovery plan from gathered records accepted by two settlement councils, reviewed by an experienced compact planner.
+
+### O-249 · Burglar
+
+After the collapse, the former burglar must find and judge abandoned stores in a ruined suburb where property records and alarms mean nothing.
+
+- **Streetwise** — BP · unfamiliar SL application · -10 · 2 milestones
+- **Basis** — BP-trained unfamiliar SL Streetwise reference (Section 5.3 table)
+- **Feasibility** — If no one in the area trades salvaged goods, knowing their value has no outlet; the absence of a market limits options rather than adding to the deficit.
+- **Milestone** — Establish a trusted salvage exchange with one survivor group, confirmed by that group's quartermaster in play.
+
+### O-250 · Con Artist
+
+In the collapse, the con artist joins a survivor camp where reputations travel by word of mouth and every newcomer is checked against rumours.
+
+- **Streetwise** — BP · unfamiliar SL application · -10 · 2 milestones
+- **Basis** — BP-trained unfamiliar SL Streetwise reference (Section 5.3 table)
+- **Feasibility** — If the camp has already heard of the character's past, trust cannot be built quickly; that is a narrative obstacle, not an additional penalty.
+- **Milestone** — Gain a vouched place in the camp's trade circle by honest dealing, confirmed by a respected camp member in play.
+
+### O-252 · Criminal Fixer
+
+In the collapse, the fixer tries to broker water and fuel exchanges between survivor groups who share no common currency or law.
+
+- **Resource Management** — BP · unfamiliar SL application · -10 · 2 milestones
+- **Basis** — BP-trained unfamiliar SL Resource Management reference (Section 5.3 table)
+- **Feasibility** — If neither group holds anything the other wants, no deal is possible; that is a limit of circumstance, not an added deficit.
+- **Milestone** — Broker a written exchange agreement between two survivor groups that both keep for a month, confirmed in play.
+
+### O-253 · Organized Crime Associate
+
+After the collapse, the associate must hold together a group of survivors whose loyalty depends on food rather than money or fear.
+
+- **Leadership** — BP · unfamiliar SL application · -5 · 1 milestone
+- **Basis** — BP-trained unfamiliar SL Leadership reference (Section 5.3 table)
+- **Feasibility** — If the group has nothing to share, loyalty cannot be bought or earned through supply; that is circumstance, not extra deficit.
+- **Milestone** — Keep a survivor group together through a hungry month with a fair sharing system, confirmed by its members in play.
+
+### O-256 · Fence
+
+After the collapse, the fence must value goods in a barter economy where jewellery is worthless and boots and antibiotics are prized.
+
+- **Resource Management** — BP · unfamiliar SL application · -10 · 2 milestones
+- **Basis** — BP-trained unfamiliar SL Resource Management reference (Section 5.3 table)
+- **Feasibility** — Without a trading post or buyers, valuation has no market; that limits trade rather than adding to the deficit.
+- **Milestone** — Set fair barter rates for a survivor market that traders accept for a season, confirmed in play.
+
+### O-257 · Black Market Trader
+
+Entering the settlement era, the trader must work a barter fair run by a council that registers every trader and bans certain goods.
+
+- **Resource Management** — SL · unfamiliar DZ application · -5 · 1 milestone
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 15 - SL 10) for Resource Management (Section 5.3)
+- **Feasibility** — If the council refuses the trader a pitch, no trading is possible there; that is a social limit, not a penalty.
+- **Milestone** — Win and keep a registered pitch at the barter fair for a season, confirmed by the fair's council in play.
+
+### O-258 · Underground Fixer
+
+Moving into the settlement era, the fixer must work among settlements with councils, written laws and suspicion of go-betweens.
+
+- **Research** — SL · unfamiliar DZ application · -5 · 1 milestone
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 20 - SL 15) for Research (Section 5.3)
+- **Feasibility** — If councils refuse to deal with go-betweens, brokering is unavailable; that is narrative, not added deficit.
+- **Milestone** — Broker a council-recognised agreement between two settlements, confirmed by both councils in play.
+
+### O-260 · Opportunistic Criminal
+
+Moving into the settlement era, the opportunist joins a settlement where theft means exile and must earn a place through honest craft work.
+
+- **Crafting** — SL · unfamiliar DZ application · -5 · 1 milestone
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 10 - SL 5) for Crafting (Section 5.3)
+- **Feasibility** — If no workshop will take the character on, honest craft work is unavailable; that is social, not an added deficit.
+- **Milestone** — Complete a season of supervised workshop production accepted by the settlement's craft master, confirmed in play.
+
+### O-261 · Criminal Organizer
+
+Entering the settlement era, the organizer's group seeks a place inside a walled settlement that expects members to obey its council.
+
+- **Leadership** — SL · unfamiliar DZ application · -5 · 1 milestone
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 10 - SL 5) for Leadership (Section 5.3)
+- **Feasibility** — If the council refuses the group entry, there is nothing to lead within it; that is feasibility, not deficit.
+- **Milestone** — Negotiate the group's admission and keep it within settlement rules for a season, confirmed by the council in play.
+
+### O-262 · Black Market Merchant
+
+The merchant moves to a lakeside market where trade runs on fish, salt and boat shares rather than the grain and metal tokens they know.
+
+- **Resource Management** — DZ · local unfamiliar context · -10 · 2 milestones
+- **Basis** — The GM judges trading skill transfers, but the lakeside goods, exchange values and customs must be learned before the merchant trades well.
+- **Feasibility** — If the lakeside circle refuses a token, there is no stall; that is a social limit, not added deficit.
+- **Milestone** — Earn a lakeside trader's token and trade for a season without disputes, confirmed by the circle in play.
+
+### O-265 · Outlaw
+
+The outlaw flees into marshland after a lifetime in forest and must learn new shelter, water and food in wet ground.
+
+- **Survival** — DZ · local unfamiliar context · -15 · 3 milestones
+- **Basis** — The GM judges forest skills transfer poorly to marsh, where shelter, safe water and food sources differ and must be learned on the ground.
+- **Feasibility** — Without dry ground for camp, shelter is limited; terrain bounds options rather than adding to deficit.
+- **Milestone** — Live a full month in the marsh with a recorded shelter and food routine, confirmed by a marsh dweller in play.
+
+### O-266 · Criminal Broker
+
+The broker moves to a region where settlements trade information through a guild of runners who resent outside brokers.
+
+- **Leadership** — DZ · local unfamiliar context · -10 · 2 milestones
+- **Basis** — The GM judges brokering transfers, but the runner guild's customs and loyalties must be learned before anyone will deal with the broker.
+- **Feasibility** — If the guild refuses all dealings, information trade is closed; that is a social limit, not added deficit.
+- **Milestone** — Reach a recognised trading arrangement with the runner guild, confirmed by its elders in play.
+
+### O-267 · Underground Organizer
+
+The organizer must build a network in a settlement where the council watches gatherings and newcomers are suspected of spying.
+
+- **Leadership** — DZ · local unfamiliar context · -15 · 3 milestones
+- **Basis** — The GM judges organizing transfers, but the settlement's suspicion and unfamiliar factions mean the organizer must learn local trust from scratch.
+- **Feasibility** — If no one will meet the organizer, no network can form; that is feasibility, not deficit.
+- **Milestone** — Form a small trusted circle that meets openly for a season, confirmed by a respected local in play.
+
+### O-268 · Historian
+
+After the collapse, the historian must reconstruct what happened in the first weeks using diaries, notices and survivor accounts rather than archives.
+
+- **Research** — BP · unfamiliar SL application · -15 · 3 milestones
+- **Basis** — BP-trained unfamiliar SL Research reference (Section 5.3 table)
+- **Feasibility** — If no written accounts survive, only oral testimony is available; scarce sources limit the result rather than adding to the deficit.
+- **Milestone** — Compile a sourced account of the collapse in one district from gathered testimony, reviewed by an experienced historian.
+
+### O-269 · Archaeologist
+
+Once the collapse comes, the archaeologist must survey ruined towns for safe shelter and buried stores, applying excavation method to new ruins.
+
+- **Navigation** — BP · unfamiliar SL application · -10 · 2 milestones
+- **Basis** — BP-trained unfamiliar SL Navigation reference (Section 5.3 table)
+- **Feasibility** — Without measuring tapes or a level a survey is rougher; poor equipment limits precision rather than adding to the deficit.
+- **Milestone** — Produce a measured ruin survey that a survivor group uses to plan salvage, reviewed by an experienced surveyor.
+
+### O-270 · Anthropologist
+
+In the collapse, the anthropologist joins a survivor group whose new customs about food, leadership and outsiders are forming week by week.
+
+- **Research** — BP · unfamiliar SL application · -15 · 3 milestones
+- **Basis** — BP-trained unfamiliar SL Research reference (Section 5.3 table)
+- **Feasibility** — If the group refuses to be studied, observation must stay informal; consent limits the work, not the deficit.
+- **Milestone** — Write a description of the group's new customs that its members agree is fair, reviewed by a respected group member.
+
+### O-271 · Professor
+
+After the collapse, the professor must teach adults in a camp who need practical knowledge quickly, without textbooks, slides or library access.
+
+- **Science** — BP · unfamiliar SL application · -10 · 2 milestones
+- **Basis** — BP-trained unfamiliar SL Science reference (Section 5.3 table)
+- **Feasibility** — Without paper or writing materials, teaching must be oral and practical; that shapes the method rather than adding to the deficit.
+- **Milestone** — Teach a short practical course that learners can demonstrate afterwards, reviewed by an experienced teacher.
+
+### O-272 · Teacher
+
+Once schools close in the collapse, the teacher must run a mixed-age class in a shelter with scraps of paper and no curriculum.
+
+- **Research** — BP · unfamiliar SL application · -15 · 3 milestones
+- **Basis** — BP-trained unfamiliar SL Research reference (Section 5.3 table)
+- **Feasibility** — Without any writing materials, lessons must be oral; that limits the method rather than adding to the deficit.
+- **Milestone** — Run a month of mixed-age lessons with a written learning record, reviewed by an experienced teacher.
+
+### O-273 · Librarian
+
+After the collapse, the librarian must save a branch library from damp and looting and organize lending to survivors without computers.
+
+- **Computing** — BP · unfamiliar SL application · -15 · 3 milestones
+- **Basis** — BP-trained unfamiliar SL Computing reference (Section 5.3 table)
+- **Feasibility** — If the building cannot be secured, the collection cannot be kept; that is feasibility, not added deficit.
+- **Milestone** — Set up a paper-based lending system used by survivors for a month, reviewed by an experienced librarian.
+
+### O-274 · Archivist
+
+When power fails in the collapse, the archivist must move vital records from a flooded basement to safe storage without electric dehumidifiers.
+
+- **Science** — BP · unfamiliar SL application · -10 · 2 milestones
+- **Basis** — BP-trained unfamiliar SL Science reference (Section 5.3 table)
+- **Feasibility** — Without dry space there is nowhere to save records; that is a feasibility limit, not extra deficit.
+- **Milestone** — Relocate and stabilize a records collection with a written condition log, reviewed by an experienced conservator.
+
+### O-275 · Linguist
+
+After the collapse, the linguist must help refugees speaking several languages communicate with a camp that has no interpreters.
+
+- **Communications** — BP · unfamiliar SL application · -15 · 3 milestones
+- **Basis** — BP-trained unfamiliar SL Communications reference (Section 5.3 table)
+- **Feasibility** — If no one shares a language with a group, communication relies on gestures; that limits the result rather than adding to the deficit.
+- **Milestone** — Build a working phrase list and interpreting rota used by the camp for a month, reviewed by an experienced interpreter.
+
+### O-276 · Sociologist
+
+In the collapse, the sociologist must map who holds influence in a camp of strangers so the group can organize fairly.
+
+- **Research** — BP · unfamiliar SL application · -15 · 3 milestones
+- **Basis** — BP-trained unfamiliar SL Research reference (Section 5.3 table)
+- **Feasibility** — If camp members refuse to answer questions, mapping relies on observation; consent limits the work, not the deficit.
+- **Milestone** — Produce a written influence map used by the camp to form a council, reviewed by a respected camp member.
+
+### O-277 · Political Scientist
+
+Once government breaks down in the collapse, the political scientist must help survivor groups agree on how to make decisions together.
+
+- **Leadership** — BP · unfamiliar SL application · -5 · 1 milestone
+- **Basis** — BP-trained unfamiliar SL Leadership reference (Section 5.3 table)
+- **Feasibility** — If groups refuse to talk, no agreement is possible; that is circumstance, not added deficit.
+- **Milestone** — Help a survivor group adopt written decision rules it follows for a month, reviewed by a respected group member.
+
+### O-278 · Theologian
+
+In the collapse, the theologian must help a camp of mixed faiths agree on shared mourning and burial customs without established clergy.
+
+- **Communications** — BP · unfamiliar SL application · -15 · 3 milestones
+- **Basis** — BP-trained unfamiliar SL Communications reference (Section 5.3 table)
+- **Feasibility** — If faith groups refuse common rites, separate customs must be arranged; that limits the result rather than adding to the deficit.
+- **Milestone** — Help the camp agree on mourning customs that all groups accept, reviewed by respected members of each faith.
+
+### O-279 · Knowledge Preservation Specialist
+
+Entering the settlement era, the specialist must keep a collection usable as the last printers fail and copies must be made by hand.
+
+- **Research** — SL · unfamiliar DZ application · -5 · 1 milestone
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 20 - SL 15) for Research (Section 5.3)
+- **Feasibility** — Without paper or ink, hand copying is impossible; materials limit the work rather than adding to the deficit.
+- **Milestone** — Hand copy and catalogue a set of essential references for a settlement, reviewed by an experienced scribe.
+
+### O-280 · Emergency Educator
+
+Moving into the settlement era, the educator must turn a shelter school into a permanent school a settlement will support with food and space.
+
+- **Leadership** — SL · unfamiliar DZ application · -5 · 1 milestone
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 10 - SL 5) for Leadership (Section 5.3)
+- **Feasibility** — If the settlement will not spare space or food for a teacher, the school cannot continue; that is feasibility, not deficit.
+- **Milestone** — Win settlement support for a permanent school with a written plan, reviewed by the settlement council.
+
+### O-281 · Crisis Social Researcher
+
+Entering the settlement era, the researcher must study how settlements absorb newcomers when there are no agencies to report to.
+
+- **Research** — SL · unfamiliar DZ application · -5 · 1 milestone
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 20 - SL 15) for Research (Section 5.3)
+- **Feasibility** — If settlements refuse to share records, study relies on interviews; access limits the work, not the deficit.
+- **Milestone** — Write a study of newcomer integration that a settlement council uses, reviewed by an experienced council member.
+
+### O-282 · Records Coordinator
+
+Moving into the settlement era, the coordinator must turn camp registers into a settlement census used for land and labour allocation.
+
+- **Research** — SL · unfamiliar DZ application · -5 · 1 milestone
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 20 - SL 15) for Research (Section 5.3)
+- **Feasibility** — If residents refuse to register, the census is incomplete; cooperation limits the work, not the deficit.
+- **Milestone** — Complete a settlement census accepted by the council, reviewed by an experienced records keeper.
+
+### O-283 · Interpreter
+
+Entering the settlement era, the interpreter must help settlements speaking different regional dialects negotiate trade and boundaries.
+
+- **Communications** — SL · unfamiliar DZ application · -5 · 1 milestone
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 20 - SL 15) for Communications (Section 5.3)
+- **Feasibility** — If parties refuse to meet, interpretation cannot help; that is circumstance, not added deficit.
+- **Milestone** — Interpret a boundary negotiation that ends in written agreement, reviewed by both councils.
+
+### O-284 · Knowledge Keeper
+
+The keeper moves to a settlement where knowledge is held orally by elders and written books are viewed with suspicion.
+
+- **Research** — DZ · local unfamiliar context · -15 · 3 milestones
+- **Basis** — The GM judges the keeper's methods transfer poorly where knowledge is oral, and that local trust and recording customs must be learned first.
+- **Feasibility** — If elders refuse to share stories, nothing can be recorded; consent limits the work, not the deficit.
+- **Milestone** — Record a body of elder knowledge with their consent, reviewed by a respected elder.
+
+### O-285 · Settlement Teacher
+
+The teacher moves to a herding community whose children travel with flocks for months and cannot attend a fixed school.
+
+- **Research** — DZ · local unfamiliar context · -10 · 2 milestones
+- **Basis** — The GM judges teaching skill transfers, but mobile schooling and herding knowledge must be learned before lessons fit the children's lives.
+- **Feasibility** — If families will not spare children from herding, lessons cannot happen; that is circumstance, not deficit.
+- **Milestone** — Run a season of travelling lessons with a learning record, reviewed by a respected herding family.
+
+### O-286 · Vocational Instructor
+
+The instructor moves to a fishing settlement where the needed trades are net making, boat repair and smoking fish.
+
+- **Leadership** — DZ · local unfamiliar context · -10 · 2 milestones
+- **Basis** — The GM judges instructional skill transfers, but local trades and their masters must be learned before the instructor can organize apprenticeships.
+- **Feasibility** — If masters will not take apprentices, training cannot proceed; that is social, not added deficit.
+- **Milestone** — Place apprentices with three local masters with written agreements, reviewed by the settlement council.
+
+### O-287 · Historian
+
+The historian moves to a region where two settlements tell opposing stories of a past feud and each wants the historian's backing.
+
+- **Research** — DZ · local unfamiliar context · -15 · 3 milestones
+- **Basis** — The GM judges method transfers, but the historian must learn both communities' sources and trust before any account is credible.
+- **Feasibility** — If either settlement refuses to share its accounts, the history is one-sided; access limits the work, not the deficit.
+- **Milestone** — Write a balanced account of the feud accepted by elders on both sides, reviewed by a neutral mediator.
+
+### O-288 · Settlement Archivist
+
+The archivist joins a federation of settlements whose records use different measures, calendars and land descriptions.
+
+- **Research** — DZ · local unfamiliar context · -10 · 2 milestones
+- **Basis** — The GM judges archival method transfers, but local measures, calendars and land terms must be learned before records can be reconciled.
+- **Feasibility** — If settlements refuse to share ledgers, reconciliation cannot be done; access limits the work, not deficit.
+- **Milestone** — Produce a reconciled land register accepted by the federation council, reviewed by an experienced clerk.
+
+### O-289 · Cultural Scholar
+
+The scholar must document traditions of a newly contacted settlement whose customs and language are unfamiliar.
+
+- **Leadership** — DZ · local unfamiliar context · -15 · 3 milestones
+- **Basis** — The GM judges scholarly method transfers, but the scholar must learn the community's language and etiquette before any work is trusted.
+- **Feasibility** — If the settlement will not receive the scholar, nothing can be documented; that is social, not deficit.
+- **Milestone** — Produce a record of the settlement's traditions approved by its elders, reviewed by a respected intermediary.
+
+### O-290 · Independent Scholar
+
+The scholar must recover a lost technique such as glassmaking from fragmentary books and old artisans' memories.
+
+- **Science** — DZ · local unfamiliar context · -20 · 4 milestones
+- **Basis** — The GM judges that the scholar must study both the fragmentary texts and local materials before any recovery is plausible.
+- **Feasibility** — Without suitable sand, fuel and kilns, glassmaking cannot be tried; materials limit the work, not the deficit.
+- **Milestone** — Produce a working small glass item with a written method, reviewed by an experienced artisan.
+
+### O-291 · Chef
+
+After the collapse, the chef must feed a shelter from tinned goods and whatever is foraged, with no refrigeration or reliable gas.
+
+- **Science** — BP · unfamiliar SL application · -10 · 2 milestones
+- **Basis** — BP-trained unfamiliar SL Science reference (Section 5.3 table)
+- **Feasibility** — Without any safe heat source, cooking is limited to cold preparation; equipment shapes the menu rather than adding to the deficit.
+- **Milestone** — Run a week of safe shelter meals from mixed stores with no illness reported, reviewed by an experienced food safety officer.
+
+### O-292 · Baker
+
+Once supply lines fail in the collapse, the baker must make bread for a camp with coarse flour, a wood fire and wild yeast.
+
+- **Crafting** — BP · unfamiliar SL application · -5 · 1 milestone
+- **Basis** — BP-trained unfamiliar SL Crafting reference (Section 5.3 table)
+- **Feasibility** — Without any oven or griddle, baking is impossible; equipment limits the work rather than adding to the deficit.
+- **Milestone** — Produce a week of daily bread for the camp from a wood-fired oven built with others, reviewed by an experienced baker.
+
+### O-293 · Butcher
+
+After the collapse, the butcher must process game and livestock for a camp with no refrigeration and preserve meat by salting and drying.
+
+- **Science** — BP · unfamiliar SL application · -10 · 2 milestones
+- **Basis** — BP-trained unfamiliar SL Science reference (Section 5.3 table)
+- **Feasibility** — Without salt or smoke, preservation is impossible; supplies limit the work rather than adding to the deficit.
+- **Milestone** — Preserve a season's meat with salt and smoke and no spoilage reported, reviewed by an experienced butcher.
+
+### O-294 · Restaurant Manager
+
+After the collapse, the manager must run a community kitchen staffed by volunteers who come and go and food that arrives unpredictably.
+
+- **Leadership** — BP · unfamiliar SL application · -5 · 1 milestone
+- **Basis** — BP-trained unfamiliar SL Leadership reference (Section 5.3 table)
+- **Feasibility** — If volunteers do not turn up, service shrinks; staffing limits output rather than adding to the deficit.
+- **Milestone** — Run a volunteer kitchen for a month with a steady rota and meal records, reviewed by an experienced kitchen manager.
+
+### O-295 · Business Owner
+
+Once money fails in the collapse, the owner must keep a workshop going by bartering services with neighbouring survivors.
+
+- **Resource Management** — BP · unfamiliar SL application · -10 · 2 milestones
+- **Basis** — BP-trained unfamiliar SL Resource Management reference (Section 5.3 table)
+- **Feasibility** — If no one needs the workshop's services, there is nothing to barter; demand limits the work, not the deficit.
+- **Milestone** — Sustain the workshop through barter for a season with written accounts, reviewed by an experienced trader.
+
+### O-296 · Accountant
+
+After the collapse, the accountant must keep a camp's shared stores honest when currency is worthless and goods are counted in kind.
+
+- **Resource Management** — BP · unfamiliar SL application · -10 · 2 milestones
+- **Basis** — BP-trained unfamiliar SL Resource Management reference (Section 5.3 table)
+- **Feasibility** — If stores are not counted when they arrive, accounts cannot be reconciled; missing records limit the work rather than adding to the deficit.
+- **Milestone** — Keep the camp's store accounts for a month with a public tally that leaders accept, reviewed by an experienced quartermaster.
+
+### O-297 · Attorney
+
+After the collapse, the attorney is asked to settle disputes in a camp where courts no longer exist and people want a fair hearing.
+
+- **Research** — BP · unfamiliar SL application · -15 · 3 milestones
+- **Basis** — BP-trained unfamiliar SL Research reference (Section 5.3 table)
+- **Feasibility** — If disputing parties refuse to accept a hearing, no settlement is possible; consent limits the work, not the deficit.
+- **Milestone** — Hear and settle a camp dispute with a written decision both parties accept, reviewed by respected camp members.
+
+### O-298 · Administrator
+
+After the collapse, the administrator must organize registration and work rotas for a camp of several hundred people on paper.
+
+- **Research** — BP · unfamiliar SL application · -15 · 3 milestones
+- **Basis** — BP-trained unfamiliar SL Research reference (Section 5.3 table)
+- **Feasibility** — Without paper, records must be kept on boards or by memory; materials limit the work rather than adding to the deficit.
+- **Milestone** — Run camp registration and work rotas for a month with records leaders rely on, reviewed by an experienced administrator.
+
+### O-299 · Retail Worker
+
+After the collapse, the retail worker must help run a camp's trading post where goods are swapped rather than sold.
+
+- **Resource Management** — BP · unfamiliar SL application · -10 · 2 milestones
+- **Basis** — BP-trained unfamiliar SL Resource Management reference (Section 5.3 table)
+- **Feasibility** — If no one brings goods to trade, the post has nothing to manage; supply limits the work, not the deficit.
+- **Milestone** — Run the camp trading post for a month with fair swap records, reviewed by an experienced trader.
+
+### O-300 · Warehouse Worker
+
+After the collapse, the warehouse worker must organize a camp store from scavenged goods of every kind with no barcode system.
+
+- **Resource Management** — BP · unfamiliar SL application · -10 · 2 milestones
+- **Basis** — BP-trained unfamiliar SL Resource Management reference (Section 5.3 table)
+- **Feasibility** — If the store has no dry space, goods spoil; storage conditions limit the work rather than adding to the deficit.
+- **Milestone** — Organize the camp store with a paper stock list that holds up to a full count, reviewed by an experienced quartermaster.
+
+### O-301 · Logistics Coordinator
+
+After the collapse, the coordinator must move supplies between camps with a handful of vehicles and no phones to confirm deliveries.
+
+- **Resource Management** — BP · unfamiliar SL application · -10 · 2 milestones
+- **Basis** — BP-trained unfamiliar SL Resource Management reference (Section 5.3 table)
+- **Feasibility** — Without vehicles or fuel, deliveries rely on carts and walking; transport limits the work rather than adding to the deficit.
+- **Milestone** — Run a month of camp-to-camp supply runs with signed delivery tallies, reviewed by an experienced transport coordinator.
+
+### O-302 · Truck Driver
+
+After the collapse, the driver must keep a truck running on scarce fuel over roads blocked by wrecks and debris.
+
+- **Vehicle Operation** — BP · unfamiliar SL application · -5 · 1 milestone
+- **Basis** — BP-trained unfamiliar SL Vehicle Operation reference (Section 5.3 table)
+- **Feasibility** — Without fuel, the truck cannot move; fuel limits the work rather than adding to the deficit.
+- **Milestone** — Complete a supervised supply run around blocked roads with a written route log, reviewed by an experienced convoy leader.
+
+### O-303 · Pilot
+
+After the collapse, the pilot must fly a light aircraft without air traffic control, weather services or reliable fuel supply.
+
+- **Vehicle Operation** — BP · unfamiliar SL application · -5 · 1 milestone
+- **Basis** — BP-trained unfamiliar SL Vehicle Operation reference (Section 5.3 table)
+- **Feasibility** — Without fuel and a safe airstrip the aircraft cannot fly; those limit the work rather than adding to the deficit.
+- **Milestone** — Complete a supervised flight to a cleared strip with a written plan and log, reviewed by an experienced pilot.
+
+### O-304 · Maritime Worker
+
+After the collapse, the maritime worker must run a fishing and ferry boat without radio, chart updates or diesel resupply.
+
+- **Vehicle Operation** — BP · unfamiliar SL application · -5 · 1 milestone
+- **Basis** — BP-trained unfamiliar SL Vehicle Operation reference (Section 5.3 table)
+- **Feasibility** — Without fuel or sails the boat cannot run; propulsion limits the work rather than adding to the deficit.
+- **Milestone** — Run a month of supervised ferry trips with logged passages, reviewed by an experienced skipper.
+
+### O-305 · Artist
+
+After the collapse, the artist must make signs, maps and warning notices for a camp from charcoal, paint scraps and board.
+
+- **Crafting** — BP · unfamiliar SL application · -5 · 1 milestone
+- **Basis** — BP-trained unfamiliar SL Crafting reference (Section 5.3 table)
+- **Feasibility** — Without any pigment or surface, nothing can be made; materials limit the work rather than adding to the deficit.
+- **Milestone** — Produce the camp's full set of signs and maps that residents use daily, reviewed by an experienced sign maker.
+
+### O-306 · Author
+
+After the collapse, the author must write practical guides on water, sanitation and first aid for survivors who read at different levels.
+
+- **Research** — BP · unfamiliar SL application · -15 · 3 milestones
+- **Basis** — BP-trained unfamiliar SL Research reference (Section 5.3 table)
+- **Feasibility** — Without reliable sources to check, guides risk errors; sources limit the work rather than adding to the deficit.
+- **Milestone** — Write a guide that survivors use correctly in a supervised trial, reviewed by an experienced medic.
+
+### O-308 · Photographer
+
+After the collapse, the photographer must document damage and missing persons for a camp with only a film camera and limited film.
+
+- **Crafting** — BP · unfamiliar SL application · -5 · 1 milestone
+- **Basis** — BP-trained unfamiliar SL Crafting reference (Section 5.3 table)
+- **Feasibility** — Without film or batteries, photography stops; supplies limit the work rather than adding to the deficit.
+- **Milestone** — Produce a missing-persons photo board used by the camp, reviewed by an experienced records keeper.
+
+### O-309 · Social Worker
+
+After the collapse, the social worker must support families separated in a camp with no records, phones or agencies.
+
+- **Leadership** — BP · unfamiliar SL application · -5 · 1 milestone
+- **Basis** — BP-trained unfamiliar SL Leadership reference (Section 5.3 table)
+- **Feasibility** — If families refuse help, support cannot be given; consent limits the work, not the deficit.
+- **Milestone** — Set up a family support group that meets regularly in the camp, reviewed by a respected camp member.
+
+### O-310 · Clergy Member
+
+After the collapse, the clergy member must hold funerals and comfort mourners daily in a camp facing frequent deaths.
+
+- **Research** — BP · unfamiliar SL application · -15 · 3 milestones
+- **Basis** — BP-trained unfamiliar SL Research reference (Section 5.3 table)
+- **Feasibility** — If mourners do not share the clergy member's faith, rites must be adapted with consent; that limits the form, not the deficit.
+- **Milestone** — Develop a simple shared funeral rite used by the camp for a month, reviewed by respected members of several faiths.
+
+### O-311 · Homemaker
+
+After the collapse, the homemaker must keep a shared house of three families fed, clean and healthy with no running water or power.
+
+- **Medicine** — BP · unfamiliar SL application · -10 · 2 milestones
+- **Basis** — BP-trained unfamiliar SL Medicine reference (Section 5.3 table)
+- **Feasibility** — Without clean water, hygiene is limited; supplies limit the work rather than adding to the deficit.
+- **Milestone** — Run the shared household for a month with no illness outbreak and a written routine, reviewed by an experienced medic.
+
+### O-312 · Student
+
+After the collapse, the student must turn half-finished studies into practical knowledge for a camp without books or internet.
+
+- **Research** — BP · unfamiliar SL application · -15 · 3 milestones
+- **Basis** — BP-trained unfamiliar SL Research reference (Section 5.3 table)
+- **Feasibility** — Without any reference books, knowledge relies on memory; sources limit the work rather than adding to the deficit.
+- **Milestone** — Produce a written practical guide from recalled study that others use, reviewed by an experienced teacher.
+
+### O-313 · General Laborer
+
+After the collapse, the laborer must clear rubble and shore up buildings for a camp with only hand tools and salvaged timber.
+
+- **Construction** — BP · unfamiliar SL application · -5 · 1 milestone
+- **Basis** — BP-trained unfamiliar SL Construction reference (Section 5.3 table)
+- **Feasibility** — Without timber or tools, shoring is impossible; materials limit the work rather than adding to the deficit.
+- **Milestone** — Clear and shore a building for safe camp use with a written plan, reviewed by an experienced builder.
+
+### O-314 · Government Administrator
+
+After the collapse, the administrator must help a survivor group set up basic governance with no laws or offices behind it.
+
+- **Leadership** — BP · unfamiliar SL application · -5 · 1 milestone
+- **Basis** — BP-trained unfamiliar SL Leadership reference (Section 5.3 table)
+- **Feasibility** — If survivors reject formal governance, none can be imposed; consent limits the work, not the deficit.
+- **Milestone** — Help the group adopt a written charter and hold its first council, reviewed by respected group members.
+
+### O-315 · Unemployed
+
+After the collapse, an unemployed character whose history records call-centre work chooses Computing and must work without any networks.
+
+- **Computing** — BP · unfamiliar SL application · -15 · 3 milestones
+- **Basis** — BP-trained unfamiliar SL Computing reference (Section 5.3 table)
+- **Feasibility** — Without power and working machines, computing work is impossible; that limits the work rather than adding to the deficit.
+- **Milestone** — Recover usable records from a salvaged laptop for a survivor group, reviewed by an experienced technician.
+
+### O-316 · Retiree
+
+After the collapse, a retiree whose history records decades as a nurse chooses Medicine and must work without modern drugs or equipment.
+
+- **Medicine** — BP · unfamiliar SL application · -10 · 2 milestones
+- **Basis** — BP-trained unfamiliar SL Medicine reference (Section 5.3 table)
+- **Feasibility** — Without medicines and equipment, care is limited to basic nursing; supplies limit the work rather than adding to the deficit.
+- **Milestone** — Run a basic camp sick bay for a month with care records, reviewed by an experienced medic.
+
+### O-317 · Emergency Kitchen Manager
+
+Moving into the settlement era, the manager must turn an emergency kitchen into a year-round communal kitchen fed by the settlement's own harvest.
+
+- **Resource Management** — SL · unfamiliar DZ application · -5 · 1 milestone
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 15 - SL 10) for Resource Management (Section 5.3)
+- **Feasibility** — If the harvest fails, the kitchen cannot be supplied; supply limits the work rather than adding to the deficit.
+- **Milestone** — Plan and run a year's communal kitchen from harvest records with no shortfall, reviewed by an experienced settlement steward.
+
+### O-318 · Community Cook
+
+Entering the settlement era, the cook must feed a settlement through winter from root cellars, smoked meat and dried beans.
+
+- **Science** — SL · unfamiliar DZ application · -5 · 1 milestone
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 15 - SL 10) for Science (Section 5.3)
+- **Feasibility** — Without a cellar or smokehouse, winter stores cannot be kept; storage limits the work rather than adding to the deficit.
+- **Milestone** — Feed the settlement through a winter from stored food with no spoilage outbreak, reviewed by an experienced cellar keeper.
+
+### O-319 · Food Preservation Specialist
+
+Moving into the settlement era, the specialist must preserve a settlement's harvest when generators and refrigerators are gone.
+
+- **Crafting** — SL · unfamiliar DZ application · -5 · 1 milestone
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 10 - SL 5) for Crafting (Section 5.3)
+- **Feasibility** — Without salt, jars or a smokehouse, preservation is limited; materials limit the work rather than adding to the deficit.
+- **Milestone** — Preserve a season's harvest by drying, salting and fermenting with no spoilage reported, reviewed by an experienced preserver.
+
+### O-320 · Emergency Logistics Coordinator
+
+Entering the settlement era, the coordinator must move supplies between settlements by cart and river barge instead of trucks.
+
+- **Leadership** — SL · unfamiliar DZ application · -5 · 1 milestone
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 10 - SL 5) for Leadership (Section 5.3)
+- **Feasibility** — Without carts, animals or barges, supplies cannot move; transport limits the work rather than adding to the deficit.
+- **Milestone** — Organize a season of cart and barge supply runs with tallies, reviewed by an experienced caravan master.
+
+### O-321 · Independent Transporter
+
+Moving into the settlement era, the transporter must switch to horse-drawn carts as fuel and spare parts run out.
+
+- **Vehicle Operation** — SL · unfamiliar DZ application · -5 · 1 milestone
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 10 - SL 5) for Vehicle Operation (Section 5.3)
+- **Feasibility** — Without horses or a cart, transport is impossible; equipment limits the work rather than adding to the deficit.
+- **Milestone** — Complete a supervised horse and cart haul between settlements with written tallies, reviewed by an experienced carter.
+
+### O-322 · Community Organizer
+
+Moving into the settlement era, the organizer must turn a loose network of neighbours into a settlement with agreed duties and shared stores.
+
+- **Leadership** — SL · unfamiliar DZ application · -5 · 1 milestone
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 10 - SL 5) for Leadership (Section 5.3)
+- **Feasibility** — If neighbours will not commit to shared duties, no settlement structure forms; consent limits the work rather than adding to the deficit.
+- **Milestone** — Help the neighbours adopt a written duty rota and shared store that runs for a season, reviewed by a respected resident.
+
+### O-323 · Relief Administrator
+
+Entering the settlement era, the administrator must keep a settlement's accounts of labour, stores and debts without any external agency.
+
+- **Research** — SL · unfamiliar DZ application · -5 · 1 milestone
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 20 - SL 15) for Research (Section 5.3)
+- **Feasibility** — If residents refuse to record transactions, accounts are incomplete; cooperation limits the work rather than adding to the deficit.
+- **Milestone** — Keep a season of settlement accounts that a council audit accepts, reviewed by an experienced council clerk.
+
+### O-324 · Independent Merchant
+
+Moving into the settlement era, the merchant must trade between settlements that use different barter standards and distrust outsiders.
+
+- **Resource Management** — SL · unfamiliar DZ application · -5 · 1 milestone
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 15 - SL 10) for Resource Management (Section 5.3)
+- **Feasibility** — If settlements refuse outside traders, trade is closed; that limits the work rather than adding to the deficit.
+- **Milestone** — Establish regular trade with two settlements using agreed barter rates, confirmed by both councils in play.
+
+### O-325 · Community Caregiver
+
+Entering the settlement era, the caregiver must care for elders and disabled residents through winter with no medical supplies.
+
+- **Medicine** — SL · unfamiliar DZ application · -10 · 2 milestones
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 20 - SL 10) for Medicine (Section 5.3)
+- **Feasibility** — Without warmth and food, care cannot prevent decline; supplies limit the work rather than adding to the deficit.
+- **Milestone** — Care for settlement elders through a winter with a written care record, reviewed by an experienced healer.
+
+### O-327 · Crisis Administrator
+
+Moving into the settlement era, the administrator must turn emergency decrees into lasting settlement rules residents accept.
+
+- **Leadership** — SL · unfamiliar DZ application · -5 · 1 milestone
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 10 - SL 5) for Leadership (Section 5.3)
+- **Feasibility** — If residents reject the rules, they cannot be enforced; consent limits the work rather than adding to the deficit.
+- **Milestone** — Help the settlement adopt a written set of rules through an assembly vote, reviewed by respected residents.
+
+### O-328 · Community Counselor
+
+Entering the settlement era, the counselor must help a settlement cope with grief after a deadly winter without clinics to refer to.
+
+- **Medicine** — SL · unfamiliar DZ application · -10 · 2 milestones
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 20 - SL 10) for Medicine (Section 5.3)
+- **Feasibility** — If grieving people refuse support, nothing can be done; consent limits the work rather than adding to the deficit.
+- **Milestone** — Run a grief support circle that meets regularly through spring, reviewed by a respected elder.
+
+### O-329 · Settlement Cook
+
+The cook moves to a coastal settlement where meals revolve around fish, seaweed and shellfish rather than grain and pork.
+
+- **Crafting** — DZ · local unfamiliar context · -10 · 2 milestones
+- **Basis** — The GM judges cooking skill transfers, but unfamiliar seafood, its preparation and spoilage risks must be learned before meals can be trusted.
+- **Feasibility** — If the catch fails, there is little to cook; supply limits the work rather than adding to the deficit.
+- **Milestone** — Cook a full season of communal seafood meals without illness, reviewed by an experienced local cook.
+
+### O-330 · Baker
+
+The baker moves to a highland settlement that grows oats and barley, where wheat bread is unknown and flatbreads are the norm.
+
+- **Science** — DZ · local unfamiliar context · -10 · 2 milestones
+- **Basis** — The GM judges baking skill transfers, but different grains, altitudes and local methods must be learned before results are reliable.
+- **Feasibility** — Without an oven, only griddle baking is possible; equipment limits the work rather than adding to the deficit.
+- **Milestone** — Produce a reliable daily oat and barley bread accepted by the settlement, reviewed by an experienced local baker.
+
+### O-331 · Butcher
+
+The butcher joins a settlement that keeps goats and hunts deer, after years processing pigs and cattle.
+
+- **Crafting** — DZ · local unfamiliar context · -5 · 1 milestone
+- **Basis** — The GM judges butchery transfers well, with only unfamiliar animals and cuts to learn from local hunters.
+- **Feasibility** — If no animals are brought in, there is nothing to process; supply limits the work rather than adding to the deficit.
+- **Milestone** — Process a season's goats and deer with no spoilage reported, reviewed by an experienced local hunter.
+
+### O-332 · Food Preserver
+
+The preserver moves to a humid valley where drying is slow and moulds spoil stores that kept well on the dry plateau.
+
+- **Science** — DZ · local unfamiliar context · -10 · 2 milestones
+- **Basis** — The GM judges preservation transfers, but humid conditions and local moulds must be learned before stores can be kept safely.
+- **Feasibility** — Without a smokehouse, drying is unreliable; equipment limits the work rather than adding to the deficit.
+- **Milestone** — Preserve a season's harvest in the valley with no spoilage reported, reviewed by an experienced local preserver.
+
+### O-333 · Merchant
+
+The merchant must trade with a forest people who exchange furs and honey through gift customs rather than open bargaining.
+
+- **Leadership** — DZ · local unfamiliar context · -10 · 2 milestones
+- **Basis** — The GM judges trading skill transfers, but gift customs and the obligations they carry must be learned before trade succeeds.
+- **Feasibility** — If the forest people refuse contact, no trade happens; that limits the work rather than adding to the deficit.
+- **Milestone** — Complete a season of gift exchange accepted by the forest people's elders, confirmed in play.
+
+### O-335 · Teamster
+
+The teamster takes over a team of oxen after working only with horses and mules.
+
+- **Animal Husbandry** — DZ · local unfamiliar context · -10 · 2 milestones
+- **Basis** — The GM judges team driving transfers, but oxen handling, yoking and pace must be learned from experienced drovers.
+- **Feasibility** — If the oxen are untrained, they cannot be driven; that limits the work rather than adding to the deficit.
+- **Milestone** — Drive an ox team on a supervised haul with no injuries, reviewed by an experienced drover.
+
+### O-336 · Boatman
+
+The boatman moves from a slow lowland river to a fast mountain river with rapids and narrow gorges.
+
+- **Vehicle Operation** — DZ · local unfamiliar context · -10 · 2 milestones
+- **Basis** — The GM judges boat handling transfers, but rapids and gorge currents must be learned with local boatmen before carrying cargo.
+- **Feasibility** — Without a suitable boat for rapids, the route cannot be run; equipment limits the work rather than adding to the deficit.
+- **Milestone** — Run the mountain river with cargo under supervision, reviewed by an experienced local boatman.
+
+### O-337 · Quartermaster
+
+The quartermaster joins a nomadic herding community whose stores travel on carts and pack animals rather than in a fixed storehouse.
+
+- **Resource Management** — DZ · local unfamiliar context · -10 · 2 milestones
+- **Basis** — The GM judges stores management transfers, but mobile storage, loading limits and herd-based supply must be learned on the move.
+- **Feasibility** — Without carts or animals to carry stores, the community cannot move its reserve; transport limits the work rather than adding to the deficit.
+- **Milestone** — Manage the community's travelling stores through a full migration with tallies, reviewed by an experienced herd leader.
+
+### O-338 · Settlement Administrator
+
+The administrator moves to a settlement governed by a council of clan heads rather than an elected assembly.
+
+- **Leadership** — DZ · local unfamiliar context · -15 · 3 milestones
+- **Basis** — The GM judges administrative method transfers, but clan customs, precedence and decision rules must be learned before the administrator is trusted.
+- **Feasibility** — If clan heads refuse to work with an outsider, administration cannot proceed; that limits the work rather than adding to the deficit.
+- **Milestone** — Administer a full season of clan council decisions with accepted records, reviewed by a respected clan head.
+
+### O-339 · Community Leader
+
+The leader must unite two settlements merging after a hard winter, each with its own leaders and customs.
+
+- **Leadership** — DZ · local unfamiliar context · -10 · 2 milestones
+- **Basis** — The GM judges leadership skill transfers, but the second settlement's customs and leaders must be learned before the merged community will follow.
+- **Feasibility** — If either settlement refuses the merger, no joint leadership is possible; that limits the work rather than adding to the deficit.
+- **Milestone** — Lead the merged settlement through a season with a joint council, reviewed by respected members of both.
+
+### O-340 · Mediator
+
+The mediator is asked to settle a water-rights dispute between upstream and downstream settlements with a long history of feuds.
+
+- **Leadership** — DZ · local unfamiliar context · -10 · 2 milestones
+- **Basis** — The GM judges mediation transfers, but the feud's history and water customs must be learned before proposals will be heard.
+- **Feasibility** — If either settlement refuses to meet, mediation cannot start; that limits the work rather than adding to the deficit.
+- **Milestone** — Broker a written water-sharing agreement both settlements keep for a season, reviewed by both councils.
+
+### O-341 · Innkeeper
+
+The innkeeper takes over a waystation on a trade road where guests come from many settlements with different customs.
+
+- **Crafting** — DZ · local unfamiliar context · -5 · 1 milestone
+- **Basis** — The GM judges hospitality transfers well, with only travellers' differing food customs to learn.
+- **Feasibility** — If no travellers pass, the waystation has no guests; that limits the work rather than adding to the deficit.
+- **Milestone** — Run the waystation for a season with no guest complaints recorded, reviewed by an experienced caravan master.
+
+### O-342 · General Laborer
+
+The laborer moves to a settlement building with rammed earth and turf rather than salvaged timber and brick.
+
+- **Construction** — DZ · local unfamiliar context · -10 · 2 milestones
+- **Basis** — The GM judges labouring skill transfers, but rammed earth and turf techniques must be learned on local works before the laborer is useful unsupervised.
+- **Feasibility** — Without suitable soil and forms, rammed earth cannot be built; materials limit the work rather than adding to the deficit.
+- **Milestone** — Work a full building season on rammed earth projects with no faults recorded, reviewed by an experienced local builder.
+
+### O-343 · Community Caregiver
+
+The caregiver joins a settlement where care is shared by extended families and outsiders are expected to defer to grandmothers.
+
+- **Medicine** — DZ · local unfamiliar context · -10 · 2 milestones
+- **Basis** — The GM judges caregiving transfers, but local family customs and herbal remedies must be learned before families accept the caregiver's help.
+- **Feasibility** — If families refuse help, care cannot be given; consent limits the work rather than adding to the deficit.
+- **Milestone** — Care for elders in three households for a season with family approval, reviewed by a respected grandmother.
+
+### O-344 · Artisan
+
+The artisan moves to a treeless coastal settlement where craft goods are made from bone, driftwood and reeds.
+
+- **Crafting** — DZ · local unfamiliar context · -10 · 2 milestones
+- **Basis** — The GM judges craft skill transfers, but bone, driftwood and reed working must be learned from local makers.
+- **Feasibility** — Bone and reed must be gathered in season; if the season has passed, work waits, which is feasibility, not deficit.
+- **Milestone** — Produce a set of goods from local materials that sell at market, reviewed by an experienced local maker.
+
+### O-345 · Storyteller
+
+The storyteller travels to settlements that speak a different dialect and know different tales.
+
+- **Leadership** — DZ · local unfamiliar context · -10 · 2 milestones
+- **Basis** — The GM judges storytelling transfers, but the local dialect and tale traditions must be learned before audiences engage.
+- **Feasibility** — If no one will listen, there is no audience; that limits the work rather than adding to the deficit.
+- **Milestone** — Tell local tales at a festival to an audience that asks for more, reviewed by a respected local storyteller.
+
+### O-346 · Musician
+
+The musician must learn the instruments and songs of a settlement whose music is unfamiliar.
+
+- **Research** — DZ · local unfamiliar context · -10 · 2 milestones
+- **Basis** — The GM judges musicianship transfers, but local instruments, scales and songs must be studied before performing.
+- **Feasibility** — Local instruments may be loaned only to someone the players trust; borrowing is a social question, not an added deficit.
+- **Milestone** — Perform local songs at a gathering to the community's approval, reviewed by an experienced local musician.
+
+### O-347 · Spiritual Leader
+
+The spiritual leader joins a settlement of mixed faiths that wants shared rites without favouring any tradition.
+
+- **Medicine** — DZ · local unfamiliar context · -10 · 2 milestones
+- **Basis** — The GM judges the leader's care skills transfer, but local grief customs and healing beliefs must be learned before the community trusts them.
+- **Feasibility** — If faith groups refuse shared rites, separate rites must be held; that limits the form rather than adding to the deficit.
+- **Milestone** — Lead a shared season of rites accepted by all faith groups, reviewed by respected members of each.
+
+### O-349 · Independent Survivor
+
+The survivor decides to join a settlement and must learn to live by shared duties, rotas and stores after years alone.
+
+- **Survival** — DZ · local unfamiliar context · -5 · 1 milestone
+- **Basis** — The GM judges survival skills transfer well, with only settlement routines and shared duties to learn.
+- **Feasibility** — If the settlement refuses entry, there is no community to join; consent limits the work rather than adding to the deficit.
+- **Milestone** — Complete a season of settlement duties accepted by the council, reviewed by a respected resident.
+
+### O-350 · Refugee
+
+A refugee whose history records herding chooses Animal Husbandry and must work with unfamiliar breeds in a new settlement.
+
+- **Animal Husbandry** — DZ · local unfamiliar context · -10 · 2 milestones
+- **Basis** — The GM judges herding skill transfers, but local breeds, grazing and customs must be learned before the refugee is trusted with stock.
+- **Feasibility** — If no one will entrust animals to a newcomer, the work cannot start; trust limits the work rather than adding to the deficit.
+- **Milestone** — Tend a local flock through a season with no losses, reviewed by an experienced local herder.
+
+### O-351 · Apprentice
+
+An apprentice whose history records time with a smith chooses Crafting and must continue training under a new master after their own dies.
+
+- **Crafting** — DZ · local unfamiliar context · -5 · 1 milestone
+- **Basis** — The GM judges the trade transfers well, but the new master's methods and tools must be learned before the apprentice works unsupervised.
+- **Feasibility** — If no new master will take the apprentice, training stops; that limits the work rather than adding to the deficit.
+- **Milestone** — Complete a season under the new master with recorded work, reviewed by the new master.
+
+### O-352 · Retired Specialist
+
+A retired specialist whose history records engineering chooses Construction and must advise on a settlement's mill without modern materials.
+
+- **Construction** — DZ · local unfamiliar context · -10 · 2 milestones
+- **Basis** — The GM judges engineering knowledge transfers, but settlement materials and building customs must be learned before advice is reliable.
+- **Feasibility** — Without timber and stone, the mill cannot be built; materials limit the work rather than adding to the deficit.
+- **Milestone** — Advise on the mill's construction with written plans adopted by the council, reviewed by an experienced millwright.
