@@ -1034,3 +1034,13 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `Publications/Quick-Start-Rules/Manuscript/THE-LATE-RETURN.md` — `c45f5f83f96649e0d61d986ccd8350e6334d9a8c`
 
 Destination `Adventures/Solo Adventures.md`, commit `662b0aecf5bfd33d9e31d629ccc401b4a531241d`. Complete file readback matched the submitted text at the commit and on main. Approved scope, revised 2026-12-06. Tutorial remains solo player-facing. Remove-before-print notes isolated from the player text. Excluded software test reference. Human comprehension, layout and artwork pending. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover organization templates and cross-era classification — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `World/Setting/ORGANIZATIONS.md` — `70d8f3f1d6aec2afb4319dbc055ca2e9d4d5850e`
+- `World/Setting/CRIMINAL-ORGANIZATION-CLASSIFICATION.md` — `2f7b5a8ebc00423279ce36b606ff49f016aac7e5`
+
+Destination `Worldbuilding/Organizations.md`, commit `76fada4342e5b323746c5f4b187728c1467d0019`. Complete file readback matched the submitted text at the commit and on main. ORG-01 through ORG-04, generic templates, taxonomy, roster, survival decisions and exception retained. Mixed disclosure held GM-only with source labels intact. Removed website planning and shopping interface phrasing. In-world technology and January 2026 disclosure cutoff retained. Faction and name conflicts, relative links and historical screening remain outstanding. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
