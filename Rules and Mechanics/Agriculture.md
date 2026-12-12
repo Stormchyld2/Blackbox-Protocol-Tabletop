@@ -233,7 +233,9 @@ Verified unchanged by the tests: the 1 BVU ration anchor, wages of 2, 3, 5, 8 an
 
 ## 10. Approval questions
 1. ~~Confirm the labor-supported-area reading in step 4 (RF-87).~~ **Approved 2026-12-09; see section 13.**
-2. A rounding rule for indivisible units when splitting food or the tenant share (RF-88).
+2. **RF-88 decided by owner, 2026-12-12.** For indivisible food or tenant shares, add the previous fractional balance to the exact share due between the same parties for the same unit. Transfer whole units and carry the remaining fraction forward. Record both parties, unit, opening balance, share due, actual delivery and closing balance. Only delivered units enter the recipient’s available food. Deduct them from the giver once. A balance is never stock. Keep divisible amounts exact.
+
+   For example, at 25% of 11 indivisible units the tenant owes 2.75. Deliver 2 and carry 0.75. At the next harvest of 9 units the same parties add 2.25 to 0.75, deliver 3 and clear the balance. The recipient receives 5 of 20 units in total. No other household inherits the fraction.
 3. ~~Whether a household's 40% household share is per working member (F20A) or per household~~ **Decided 2026-12-09 (RF-93): per working member, as F20A states; see section 11 (household work basis).**
 4. A recorded stock of food for sale in settlements (RF-89).
 5. ~~Whether competencies G-011 to G-018 should affect field labor (RF-90)~~ **Decided 2026-12-09: only in GM-adjudicated agricultural tasks; see section 13.**
