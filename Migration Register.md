@@ -1196,3 +1196,12 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `World/Equipment-and-Commerce/MARKETPLACE-OPERATIONS.md` — `94c0b03e85e5378c2372c8a155a1a42729154137`
 
 Destination `Rules and Mechanics/Economics and Trade.md`, commit `18e3dd4c0e581f1a4b781c41156729d9c2342424`. Complete file readback matched the submitted text at the commit and on main. Proposed shipping, tax, delivery, collection, cancellation and returns, era and finance exceptions retained. Left historic catalogue counts, app architecture, tests and tool restrictions out. F18/F18B and earlier wallet, Means and load language still require comparison. No change to adopted prices. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover the 335 career cross-references — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `Mechanics/Characters/OCCUPATION-INDEX.json` — `2ff65404c28a5cebeb7209cca0aef6c788a572fb`
+
+Destination `Rules and Mechanics/Occupations.md`, commit `46c36a4b92ed22e8259e92d9633adb486a876595`. Complete file readback matched the submitted text at the commit and on main. Verified all career-to-profile links against the structured reverse references. No extra competencies or career grants. Individual sourcebook fields still pending. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
