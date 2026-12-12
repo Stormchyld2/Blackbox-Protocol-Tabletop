@@ -1120,3 +1120,13 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `History/Reference/BLACKBOX-FIELD-OPERATIONS-STANDARD.md` — `dc9d18e5c6ac22af519d6bdc361a1e1154010dc4`
 
 Destination `History/Core History.md`, commit `e5b8b3021bf324e4b5f3733d2c9e47a50bc679ea`. Complete file readback matched the submitted text at the commit and on main. GM-only pending classification. Retained canon decisions through era firewall, approved divergence addendum, moderate divergence guidance, stress doctrine §§01–11 and fictional institutional field direction. Preserved fixed versus proposed material. Excluded documentation and repository maintenance, downstream website instructions, technical validation and work queue. HW-17/18, GE verification and unresolved history remain open. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover the approved Zero Day design brief — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `Development/ZERO-DAY-BRIEF.md` — `1adfff082a1827b6960a9f32eca4012e53af67eb`
+- `Publications/Zero-Day/ZERO-DAY.md` — `dc9e64ed7173cdbb560899706b4efa9f7623644e`
+
+Destination `Adventures/Zero Day.md`, commit `58bc17ddc4f8779ea91c14e9bf1ee6bfb3c19c13`. Complete file readback matched the submitted text at the commit and on main. Approved working basis retained distinctly from proposed manuscript. Zero Day publication outline reserves Dead Air for Dead Zone despite legacy filename. Four suggested pregen roles versus subsequent roster left open. Scope and acceptance preserved. Duplicate publication boilerplate, digital enhancement and production paths excluded. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
