@@ -707,6 +707,26 @@ The following fictional inventory conventions govern the listed generic packages
 
 The legacy unresolved SKU table below retains original provenance. The fixed conventions above supersede only the corresponding generic quantity gaps. Any item-specific uncertainty, unknown contents, missing compatibility evidence, viable seed counts and recipe requirements remain unresolved until independently established. These conventions are not real-world product specifications.
 
+#### Using the approved package decisions with the proposed projects
+
+Match the exact product and actual contents first. Apply the generic convention only to a matching package. These checks isolate one input at a time. They do not authorize a project, grant stock or promise output. Use the full project row for the other inputs and gates. A missing required quantity leaves that reservation pending.
+
+| Listings in the historical crosswalk | Current input check |
+|---|---|
+| SKU-0353, SKU-0354, SKU-0355, SKU-0356, SKU-EQ-089 | Four MAT-067 packets. CR-BP-038 assesses one packet. Three remain unopened after one is taken. No automatic MAT-068 yield. |
+| SKU-0491, SKU-0492, SKU-0493, SKU-0494, SKU-EQ-124 | 800 oz compatible MAT-073 gives 25 portions of 32 oz for CR-BP-040. A portion repackages existing feed. |
+| SKU-0511, SKU-0512, SKU-0513, SKU-0514, SKU-EQ-129 | 640 oz identified mature compost supplies 40 lots of 16 oz MAT-071 for CR-BP-036, each also requiring 64 oz MAT-070. Fertilizer alone supplies none. |
+| SKU-0566, SKU-0567, SKU-0568, SKU-0569, SKU-EQ-143 | Count only identified MAT-045 parts, one each for CR-BP-025 or 026 with 1 fl oz MAT-078 per project. Count eligible MAT-021 separately for 028. |
+| SKU-0181, SKU-0182, SKU-0183, SKU-0184, SKU-EQ-046 | Record the roll separately. CR-BP-028 requires six compatible MAT-021 fasteners. An unspecified number of ties cannot satisfy that check. |
+| SKU-0309, SKU-0310, SKU-0311, SKU-0312, SKU-EQ-078 | 144 oz per compatible case covers four 32 oz MAT-056 inputs for CR-BP-033 with 16 oz left. Record opened portions. |
+| SKU-0305, SKU-0306, SKU-0307, SKU-0308, SKU-EQ-077 | A compatible pack has 27 oz, leaving a 5 oz deficit for one 32 oz MAT-056 input to CR-BP-033. |
+| SKU-0029, SKU-0030, SKU-0031, SKU-0032, SKU-EQ-008 | CR-BP-022 needs one compatible detachable MAT-040. Record what remains of the kit after removal. |
+| SKU-0281, SKU-0282, SKU-0283, SKU-0284, SKU-EQ-071 | One installed element gives zero spares. CR-BP-027 requires a compatible vehicle cabin filter (MAT-042). A water filter listing cannot establish that match. |
+
+For CR-BP-033 also check 32 oz each of MAT-052 and MAT-055 and 64 fl oz MAT-076. Deduct the actual inputs once from F17 and refresh F20 from the remaining contents. Ingredient mass does not confer extra rations. Do not keep a consumed package available as food.
+
+For CR-BP-038 write the crop, lot, packets opened, verified usable seed count and source. CM-068 quotes 25 by count for a separate **proposed** package. Never multiply an EQ-089 set by 25. If an authorized rate for the same crop and area unit is documented, compare the verified count with the count needed for that area. Leave unsupported planting capacity unknown. Agricultural seed retention is already in F20A net yield and supplies no seeds-per-area rate.
+
 ### Unresolved package references
 
 | Sku | Archetype | Candidate materials | Status | Reason |
