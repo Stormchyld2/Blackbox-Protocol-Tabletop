@@ -931,3 +931,12 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `Resources/GM-Support/GM-11-RANDOM-TABLES-AND-GENERATORS.md` — `2060a1ca380b1b7db624b81f633c793ca9181dc7`
 
 Destination `Game Master/Game Master Rules.md`, commit `20639babdee20e68d573d9ce07ed9438bf17345c`. Complete file readback matched the submitted text at the commit and on main. Proposed RT-01 through RT-10 and generators. Excluded lookup software and test instructions. Preserved tabletop content and source status as a desk aid within the owning subject. Source paths kept in governance or replaced by subject references. No rule precedence or calibration conflicts resolved. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover GM-12 reward guidance reference — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `Resources/GM-Support/GM-12-REWARDS-AND-TREASURE-GUIDANCE.md` — `d61d9203d8b5c16c4f70fcd25be73e01fb37e49f`
+
+Destination `Game Master/Campaign Management.md`, commit `769963bee1eaf35cdd4f90effd6d4392faa3dd0d`. Complete file readback matched the submitted text at the commit and on main. Proposed guidance, including the $520 calibration example. Excluded automated test instructions. Preserved tabletop content and source status as a desk aid within the owning subject. Source paths kept in governance or replaced by subject references. No rule precedence or calibration conflicts resolved. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
