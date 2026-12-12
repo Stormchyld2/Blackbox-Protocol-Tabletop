@@ -705,3 +705,12 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `Resources/GM-Support/GM-18-CAMPAIGN-CREATION-AND-CONTINUITY.md` — `c9b1dbcff3b01b097b2eeac9c63c72f016373144`
 
 Destination `Game Master/Campaign Management.md`, commit `1f93c900956eef3eb369344dcbcffefd3b1fa1b6`. Complete file readback matched the submitted text at the commit and on main. Approved 2026-12-01 with later continuity rulings. Preserved both paths, rank distribution, split-party procedures and five printable records. Excluded reconstructed software acceptance and verification history. Source reports the historical eight-of-ten report missing. Human playtesting still required. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover the Shared Workshop campaign example — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `Resources/GM-Support/OPEN-WORLD-CAMPAIGN-WALKTHROUGH.md` — `4f4502c4520e5666f604f6b905cae55d2ea36702`
+
+Destination `Game Master/Campaign Management.md`, commit `f72f514443a68ee0c98dd85b56b6a7c165ffc72f`. Complete file readback matched the submitted text at the commit and on main. Draft only. Four sessions, alternate eras, desk checks, both creation paths and refusal branch retained. Removed software and runtime references. No live or print test. Illustrative prices and outcomes do not establish canon. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
