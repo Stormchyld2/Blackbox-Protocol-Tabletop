@@ -596,3 +596,80 @@ Catalogue specification; playtest outcomes are recorded separately. Governing sk
 | DZ-P-028 | Regional disaster recovery administration | Leadership (PRE) | 6 | SL-P-004 Disaster logistics administration (I/I/II/III/IV by target level) |
 | DZ-P-029 | Reconstruction workforce development | Leadership (PRE) | 6 | P-146 Human resources administration (I/I/II/III/IV by target level) |
 | DZ-P-030 | Intersettlement treaty administration | Leadership (PRE) | 6 | DZ-P-013 Regional intersettlement diplomacy (I/I/II/III/IV by target level) |
+
+
+---
+
+## Approved training progression and active days (2026-11-26)
+
+Use the complexity in each roster entry to select its level table. These seven tables cover all 550 entries. Roster and assessment approval statuses remain separate.
+
+### Complexity 1
+
+| Level | Effective hours | Cumulative active days (2×, 8h/day) | PCP total | CDR gain | Competency CDR total | Bonus |
+|---|---:|---:|---:|---:|---:|---:|
+| I | 4 | 1 | 1 | 100 | 100 | +0 |
+| II | 8 | 1 | 2 | 200 | 300 | +5 |
+| III | 16 | 2 | 4 | 400 | 700 | +10 |
+| IV | 32 | 4 | 8 | 800 | 1500 | +15 |
+| V | 64 | 8 | 16 | 1600 | 3100 | +20 |
+
+### Complexity 2
+
+| Level | Effective hours | Cumulative active days (2×, 8h/day) | PCP total | CDR gain | Competency CDR total | Bonus |
+|---|---:|---:|---:|---:|---:|---:|
+| I | 8 | 1 | 2 | 200 | 200 | +0 |
+| II | 16 | 2 | 4 | 400 | 600 | +5 |
+| III | 32 | 4 | 8 | 800 | 1400 | +10 |
+| IV | 64 | 8 | 16 | 1600 | 3000 | +15 |
+| V | 128 | 16 | 32 | 3200 | 6200 | +20 |
+
+### Complexity 3
+
+| Level | Effective hours | Cumulative active days (2×, 8h/day) | PCP total | CDR gain | Competency CDR total | Bonus |
+|---|---:|---:|---:|---:|---:|---:|
+| I | 16 | 1 | 3 | 300 | 300 | +0 |
+| II | 32 | 3 | 6 | 600 | 900 | +5 |
+| III | 64 | 7 | 12 | 1200 | 2100 | +10 |
+| IV | 128 | 15 | 24 | 2400 | 4500 | +15 |
+| V | 256 | 31 | 48 | 4800 | 9300 | +20 |
+
+### Complexity 4
+
+| Level | Effective hours | Cumulative active days (2×, 8h/day) | PCP total | CDR gain | Competency CDR total | Bonus |
+|---|---:|---:|---:|---:|---:|---:|
+| I | 40 | 3 | 4 | 400 | 400 | +0 |
+| II | 80 | 8 | 8 | 800 | 1200 | +5 |
+| III | 160 | 18 | 16 | 1600 | 2800 | +10 |
+| IV | 320 | 38 | 32 | 3200 | 6000 | +15 |
+| V | 640 | 78 | 64 | 6400 | 12400 | +20 |
+
+### Complexity 5
+
+| Level | Effective hours | Cumulative active days (2×, 8h/day) | PCP total | CDR gain | Competency CDR total | Bonus |
+|---|---:|---:|---:|---:|---:|---:|
+| I | 80 | 5 | 5 | 500 | 500 | +0 |
+| II | 160 | 15 | 10 | 1000 | 1500 | +5 |
+| III | 320 | 35 | 20 | 2000 | 3500 | +10 |
+| IV | 640 | 75 | 40 | 4000 | 7500 | +15 |
+| V | 1280 | 155 | 80 | 8000 | 15500 | +20 |
+
+### Complexity 6
+
+| Level | Effective hours | Cumulative active days (2×, 8h/day) | PCP total | CDR gain | Competency CDR total | Bonus |
+|---|---:|---:|---:|---:|---:|---:|
+| I | 50 | 4 | 6 | 600 | 600 | +0 |
+| II | 100 | 10 | 12 | 1200 | 1800 | +5 |
+| III | 200 | 22 | 24 | 2400 | 4200 | +10 |
+| IV | 400 | 47 | 48 | 4800 | 9000 | +15 |
+| V | 1600 | 147 | 96 | 9600 | 18600 | +20 |
+
+### Complexity 7
+
+| Level | Effective hours | Cumulative active days (2×, 8h/day) | PCP total | CDR gain | Competency CDR total | Bonus |
+|---|---:|---:|---:|---:|---:|---:|
+| I | 90 | 6 | 7 | 700 | 700 | +0 |
+| II | 180 | 17 | 14 | 1400 | 2100 | +5 |
+| III | 360 | 40 | 28 | 2800 | 4900 | +10 |
+| IV | 720 | 85 | 56 | 5600 | 10500 | +15 |
+| V | 2880 | 265 | 112 | 11200 | 21700 | +20 |
