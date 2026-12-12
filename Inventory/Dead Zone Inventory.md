@@ -2146,3 +2146,1034 @@ DZ-LOCAL-008, DZ-LOCAL-015, DZ-LOCAL-037, DZ-LOCAL-040, DZ-LOCAL-041, DZ-LOCAL-0
 - **Negotiated Barter Holds** — 40
 
 **GM ONLY — END**
+
+
+---
+
+**GM ONLY — BEGIN**
+
+## 2051 legacy goods — Proposed reference only
+
+Use the shared Core product ID for specifications, package, mass and description. These records do not establish routine retail or available stock. Keep the original package. Pricing and equipment reviews remain separate. Consult the channel rules and branch directory above. The master inventory lists below are partial.
+
+### SKU-0033 – SKU-0122
+
+| ID | Unit | Archetype | Availability | Source class | Limited salvage | Equipment GM review | Category | Inventory IDs |
+|---|---|---|---|---|---|---|---|---|
+| SKU-0033 | Pocket signalling mirror | EQ-009 | C | finite salvage or exceptional | No | Yes | Communications | DZ-INV-01, DZ-INV-07, DZ-INV-09, DZ-INV-14, DZ-INV-15 |
+| SKU-0034 | Pocket signalling mirror | EQ-009 | C | finite salvage or exceptional | No | Yes | Communications | DZ-INV-01, DZ-INV-07, DZ-INV-09, DZ-INV-14, DZ-INV-15 |
+| SKU-0035 | Pocket signalling mirror | EQ-009 | C | finite salvage or exceptional | No | Yes | Communications | DZ-INV-01, DZ-INV-07, DZ-INV-09, DZ-INV-14, DZ-INV-15 |
+| SKU-0036 | Pocket signalling mirror | EQ-009 | C | finite salvage or exceptional | No | Yes | Communications | DZ-INV-01, DZ-INV-07, DZ-INV-09, DZ-INV-14, DZ-INV-15 |
+| SKU-0037 | Emergency whistle | EQ-010 | C | finite salvage or exceptional | No | Yes | Communications | DZ-INV-01, DZ-INV-07, DZ-INV-09, DZ-INV-14, DZ-INV-15 |
+| SKU-0038 | Emergency whistle | EQ-010 | C | finite salvage or exceptional | No | Yes | Communications | DZ-INV-01, DZ-INV-07, DZ-INV-09, DZ-INV-14, DZ-INV-15 |
+| SKU-0039 | Emergency whistle | EQ-010 | C | finite salvage or exceptional | No | Yes | Communications | DZ-INV-01, DZ-INV-07, DZ-INV-09, DZ-INV-14, DZ-INV-15 |
+| SKU-0040 | Emergency whistle | EQ-010 | C | finite salvage or exceptional | No | Yes | Communications | DZ-INV-01, DZ-INV-07, DZ-INV-09, DZ-INV-14, DZ-INV-15 |
+| SKU-0061 | Empty five-gallon fuel container | EQ-016 | Ra | finite salvage or exceptional | No | Yes | Power | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-09, DZ-INV-14 |
+| SKU-0062 | Empty five-gallon fuel container | EQ-016 | Ra | finite salvage or exceptional | No | Yes | Power | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-09, DZ-INV-14 |
+| SKU-0063 | Empty five-gallon fuel container | EQ-016 | Ra | finite salvage or exceptional | No | Yes | Power | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-09, DZ-INV-14 |
+| SKU-0064 | Empty five-gallon fuel container | EQ-016 | Ra | finite salvage or exceptional | No | Yes | Power | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-09, DZ-INV-14 |
+| SKU-0101 | Empty household oil lamp | EQ-026 | C | finite salvage or exceptional | No | Yes | Lighting | DZ-INV-01, DZ-INV-07, DZ-INV-10, DZ-INV-13, DZ-INV-14, DZ-INV-15 |
+| SKU-0102 | Empty household oil lamp | EQ-026 | C | finite salvage or exceptional | No | Yes | Lighting | DZ-INV-01, DZ-INV-07, DZ-INV-10, DZ-INV-13, DZ-INV-14, DZ-INV-15 |
+| SKU-0103 | Empty household oil lamp | EQ-026 | C | finite salvage or exceptional | No | Yes | Lighting | DZ-INV-01, DZ-INV-07, DZ-INV-10, DZ-INV-13, DZ-INV-14, DZ-INV-15 |
+| SKU-0104 | Empty household oil lamp | EQ-026 | C | finite salvage or exceptional | No | Yes | Lighting | DZ-INV-01, DZ-INV-07, DZ-INV-10, DZ-INV-13, DZ-INV-14, DZ-INV-15 |
+| SKU-0105 | Pack of household candles | EQ-027 | C | finite salvage or exceptional | No | Yes | Lighting | DZ-INV-01, DZ-INV-07, DZ-INV-10, DZ-INV-13, DZ-INV-14, DZ-INV-15 |
+| SKU-0106 | Pack of household candles | EQ-027 | C | finite salvage or exceptional | No | Yes | Lighting | DZ-INV-01, DZ-INV-07, DZ-INV-10, DZ-INV-13, DZ-INV-14, DZ-INV-15 |
+| SKU-0107 | Pack of household candles | EQ-027 | C | finite salvage or exceptional | No | Yes | Lighting | DZ-INV-01, DZ-INV-07, DZ-INV-10, DZ-INV-13, DZ-INV-14, DZ-INV-15 |
+| SKU-0108 | Pack of household candles | EQ-027 | C | finite salvage or exceptional | No | Yes | Lighting | DZ-INV-01, DZ-INV-07, DZ-INV-10, DZ-INV-13, DZ-INV-14, DZ-INV-15 |
+| SKU-0113 | total weight | EQ-029 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0114 | total weight | EQ-029 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0115 | total weight | EQ-029 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0116 | total weight | EQ-029 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0117 | General-purpose hand saw | EQ-030 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0118 | General-purpose hand saw | EQ-030 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0119 | General-purpose hand saw | EQ-030 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0120 | General-purpose hand saw | EQ-030 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0121 | General camp hatchet | EQ-031 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0122 | General camp hatchet | EQ-031 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+
+| ID | Pricing category | Pricing class | Base points | Quote mode | Pricing GM review |
+|---|---|---|---|---|---|
+| SKU-0033 | general | general | 16 | exceptional gm quote | Yes |
+| SKU-0034 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0035 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0036 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0037 | general | general | 16 | exceptional gm quote | Yes |
+| SKU-0038 | general | general | 16 | exceptional gm quote | Yes |
+| SKU-0039 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0040 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0061 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0062 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0063 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0064 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0101 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0102 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0103 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0104 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0105 | general | general | 16 | exceptional gm quote | Yes |
+| SKU-0106 | general | general | 16 | exceptional gm quote | Yes |
+| SKU-0107 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0108 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0113 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0114 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0115 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0116 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0117 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0118 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0119 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0120 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0121 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0122 | general | general | 40 | exceptional gm quote | Yes |
+
+### SKU-0123 – SKU-0172
+
+| ID | Unit | Archetype | Availability | Source class | Limited salvage | Equipment GM review | Category | Inventory IDs |
+|---|---|---|---|---|---|---|---|---|
+| SKU-0123 | General camp hatchet | EQ-031 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0124 | General camp hatchet | EQ-031 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0125 | Full-size axe | EQ-032 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0126 | Full-size axe | EQ-032 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0127 | Full-size axe | EQ-032 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0128 | Full-size axe | EQ-032 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0129 | Full-size shovel | EQ-033 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0130 | Full-size shovel | EQ-033 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0131 | Full-size shovel | EQ-033 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0132 | Full-size shovel | EQ-033 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0137 | Three-piece pliers set | EQ-035 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0138 | Three-piece pliers set | EQ-035 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0139 | Three-piece pliers set | EQ-035 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0140 | Three-piece pliers set | EQ-035 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0141 | General mechanic socket and wrench set | EQ-036 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0142 | General mechanic socket and wrench set | EQ-036 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0143 | General mechanic socket and wrench set | EQ-036 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0144 | General mechanic socket and wrench set | EQ-036 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0145 | Assorted screwdrivers | EQ-037 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0146 | Assorted screwdrivers | EQ-037 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0147 | Assorted screwdrivers | EQ-037 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0148 | Assorted screwdrivers | EQ-037 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0161 | Manual drill and assorted bits | EQ-041 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0162 | Manual drill and assorted bits | EQ-041 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0163 | Manual drill and assorted bits | EQ-041 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0164 | Manual drill and assorted bits | EQ-041 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0169 | General bolt cutters | EQ-043 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0170 | General bolt cutters | EQ-043 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0171 | General bolt cutters | EQ-043 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0172 | General bolt cutters | EQ-043 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+
+| ID | Pricing category | Pricing class | Base points | Quote mode | Pricing GM review |
+|---|---|---|---|---|---|
+| SKU-0123 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0124 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0125 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0126 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0127 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0128 | general | general | 100 | exceptional gm quote | Yes |
+| SKU-0129 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0130 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0131 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0132 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0137 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0138 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0139 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0140 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0141 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0142 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0143 | general | general | 100 | exceptional gm quote | Yes |
+| SKU-0144 | general | general | 100 | exceptional gm quote | Yes |
+| SKU-0145 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0146 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0147 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0148 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0161 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0162 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0163 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0164 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0169 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0170 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0171 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0172 | general | general | 64 | exceptional gm quote | Yes |
+
+### SKU-0173 – SKU-0218
+
+| ID | Unit | Archetype | Availability | Source class | Limited salvage | Equipment GM review | Category | Inventory IDs |
+|---|---|---|---|---|---|---|---|---|
+| SKU-0173 | Tape measure and spirit level | EQ-044 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0174 | Tape measure and spirit level | EQ-044 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0175 | Tape measure and spirit level | EQ-044 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0176 | Tape measure and spirit level | EQ-044 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0177 | Approximately 50 ft utility rope | EQ-045 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0178 | Approximately 50 ft utility rope | EQ-045 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0179 | Approximately 50 ft utility rope | EQ-045 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0180 | Approximately 50 ft utility rope | EQ-045 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0181 | One tape roll and assorted ties | EQ-046 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0182 | One tape roll and assorted ties | EQ-046 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0183 | One tape roll and assorted ties | EQ-046 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0184 | One tape roll and assorted ties | EQ-046 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0185 | General utility tarp | EQ-047 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0186 | General utility tarp | EQ-047 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0187 | General utility tarp | EQ-047 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0188 | General utility tarp | EQ-047 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0189 | Pair of work gloves | EQ-048 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0190 | Pair of work gloves | EQ-048 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0191 | Pair of work gloves | EQ-048 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0192 | Pair of work gloves | EQ-048 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0201 | General multitool | EQ-051 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0202 | General multitool | EQ-051 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0203 | General multitool | EQ-051 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0204 | General multitool | EQ-051 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0209 | Loaded general mechanic toolbox | EQ-053 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0210 | Loaded general mechanic toolbox | EQ-053 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0211 | Loaded general mechanic toolbox | EQ-053 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0212 | Loaded general mechanic toolbox | EQ-053 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0217 | General household or field first aid kit | EQ-055 | Ra | finite salvage or exceptional | No | Yes | Medical | DZ-INV-01, DZ-INV-10, DZ-INV-02, DZ-INV-15 |
+| SKU-0218 | General household or field first aid kit | EQ-055 | Ra | finite salvage or exceptional | No | Yes | Medical | DZ-INV-01, DZ-INV-10, DZ-INV-02, DZ-INV-15 |
+
+| ID | Pricing category | Pricing class | Base points | Quote mode | Pricing GM review |
+|---|---|---|---|---|---|
+| SKU-0173 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0174 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0175 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0176 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0177 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0178 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0179 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0180 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0181 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0182 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0183 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0184 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0185 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0186 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0187 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0188 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0189 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0190 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0191 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0192 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0201 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0202 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0203 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0204 | general | general | 100 | exceptional gm quote | Yes |
+| SKU-0209 | general | general | 160 | exceptional gm quote | Yes |
+| SKU-0210 | general | general | 160 | exceptional gm quote | Yes |
+| SKU-0211 | general | general | 250 | exceptional gm quote | Yes |
+| SKU-0212 | general | general | 250 | exceptional gm quote | Yes |
+| SKU-0217 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0218 | general | general | 64 | exceptional gm quote | Yes |
+
+### SKU-0219 – SKU-0268
+
+| ID | Unit | Archetype | Availability | Source class | Limited salvage | Equipment GM review | Category | Inventory IDs |
+|---|---|---|---|---|---|---|---|---|
+| SKU-0219 | General household or field first aid kit | EQ-055 | Ra | finite salvage or exceptional | No | Yes | Medical | DZ-INV-01, DZ-INV-10, DZ-INV-02, DZ-INV-15 |
+| SKU-0220 | General household or field first aid kit | EQ-055 | Ra | finite salvage or exceptional | No | Yes | Medical | DZ-INV-01, DZ-INV-10, DZ-INV-02, DZ-INV-15 |
+| SKU-0225 | Assorted dressings | EQ-057 | Ra | finite salvage or exceptional | No | Yes | Medical | DZ-INV-01, DZ-INV-10, DZ-INV-02, DZ-INV-15 |
+| SKU-0226 | Assorted dressings | EQ-057 | Ra | finite salvage or exceptional | No | Yes | Medical | DZ-INV-01, DZ-INV-10, DZ-INV-02, DZ-INV-15 |
+| SKU-0227 | Assorted dressings | EQ-057 | Ra | finite salvage or exceptional | No | Yes | Medical | DZ-INV-01, DZ-INV-10, DZ-INV-02, DZ-INV-15 |
+| SKU-0228 | Assorted dressings | EQ-057 | Ra | finite salvage or exceptional | No | Yes | Medical | DZ-INV-01, DZ-INV-10, DZ-INV-02, DZ-INV-15 |
+| SKU-0229 | Packaged wound-care supplies | EQ-058 | Ra | finite salvage or exceptional | No | Yes | Medical | DZ-INV-01, DZ-INV-10, DZ-INV-02, DZ-INV-15 |
+| SKU-0230 | Packaged wound-care supplies | EQ-058 | Ra | finite salvage or exceptional | No | Yes | Medical | DZ-INV-01, DZ-INV-10, DZ-INV-02, DZ-INV-15 |
+| SKU-0231 | Packaged wound-care supplies | EQ-058 | Ra | finite salvage or exceptional | No | Yes | Medical | DZ-INV-01, DZ-INV-10, DZ-INV-02, DZ-INV-15 |
+| SKU-0232 | Packaged wound-care supplies | EQ-058 | Ra | finite salvage or exceptional | No | Yes | Medical | DZ-INV-01, DZ-INV-10, DZ-INV-02, DZ-INV-15 |
+| SKU-0233 | Portable splint set | EQ-059 | Ra | finite salvage or exceptional | No | Yes | Medical | DZ-INV-01, DZ-INV-10, DZ-INV-02, DZ-INV-15 |
+| SKU-0234 | Portable splint set | EQ-059 | Ra | finite salvage or exceptional | No | Yes | Medical | DZ-INV-01, DZ-INV-10, DZ-INV-02, DZ-INV-15 |
+| SKU-0235 | Portable splint set | EQ-059 | Ra | finite salvage or exceptional | No | Yes | Medical | DZ-INV-01, DZ-INV-10, DZ-INV-02, DZ-INV-15 |
+| SKU-0236 | Portable splint set | EQ-059 | Ra | finite salvage or exceptional | No | Yes | Medical | DZ-INV-01, DZ-INV-10, DZ-INV-02, DZ-INV-15 |
+| SKU-0237 | Basic assessment instruments | EQ-060 | Ra | finite salvage or exceptional | No | Yes | Medical | DZ-INV-01, DZ-INV-10, DZ-INV-02, DZ-INV-15 |
+| SKU-0238 | Basic assessment instruments | EQ-060 | Ra | finite salvage or exceptional | No | Yes | Medical | DZ-INV-01, DZ-INV-10, DZ-INV-02, DZ-INV-15 |
+| SKU-0239 | Basic assessment instruments | EQ-060 | Ra | finite salvage or exceptional | No | Yes | Medical | DZ-INV-01, DZ-INV-10, DZ-INV-02, DZ-INV-15 |
+| SKU-0240 | Basic assessment instruments | EQ-060 | Ra | finite salvage or exceptional | No | Yes | Medical | DZ-INV-01, DZ-INV-10, DZ-INV-02, DZ-INV-15 |
+| SKU-0245 | Manual blood pressure instrument | EQ-062 | Ra | finite salvage or exceptional | No | Yes | Medical | DZ-INV-01, DZ-INV-10, DZ-INV-02, DZ-INV-15 |
+| SKU-0246 | Manual blood pressure instrument | EQ-062 | Ra | finite salvage or exceptional | No | Yes | Medical | DZ-INV-01, DZ-INV-10, DZ-INV-02, DZ-INV-15 |
+| SKU-0247 | Manual blood pressure instrument | EQ-062 | Ra | finite salvage or exceptional | No | Yes | Medical | DZ-INV-01, DZ-INV-10, DZ-INV-02, DZ-INV-15 |
+| SKU-0248 | Manual blood pressure instrument | EQ-062 | Ra | finite salvage or exceptional | No | Yes | Medical | DZ-INV-01, DZ-INV-10, DZ-INV-02, DZ-INV-15 |
+| SKU-0257 | Personal hygiene kit | EQ-065 | Ra | finite salvage or exceptional | No | Yes | Medical | DZ-INV-01, DZ-INV-10, DZ-INV-02, DZ-INV-15 |
+| SKU-0258 | Personal hygiene kit | EQ-065 | Ra | finite salvage or exceptional | No | Yes | Medical | DZ-INV-01, DZ-INV-10, DZ-INV-02, DZ-INV-15 |
+| SKU-0259 | Personal hygiene kit | EQ-065 | Ra | finite salvage or exceptional | No | Yes | Medical | DZ-INV-01, DZ-INV-10, DZ-INV-02, DZ-INV-15 |
+| SKU-0260 | Personal hygiene kit | EQ-065 | Ra | finite salvage or exceptional | No | Yes | Medical | DZ-INV-01, DZ-INV-10, DZ-INV-02, DZ-INV-15 |
+| SKU-0265 | Approximately 40 L backpack | EQ-067 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0266 | Approximately 40 L backpack | EQ-067 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0267 | Approximately 40 L backpack | EQ-067 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0268 | Approximately 40 L backpack | EQ-067 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+
+| ID | Pricing category | Pricing class | Base points | Quote mode | Pricing GM review |
+|---|---|---|---|---|---|
+| SKU-0219 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0220 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0225 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0226 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0227 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0228 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0229 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0230 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0231 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0232 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0233 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0234 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0235 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0236 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0237 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0238 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0239 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0240 | general | general | 100 | exceptional gm quote | Yes |
+| SKU-0245 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0246 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0247 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0248 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0257 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0258 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0259 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0260 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0265 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0266 | general | general | 100 | exceptional gm quote | Yes |
+| SKU-0267 | general | general | 100 | exceptional gm quote | Yes |
+| SKU-0268 | general | general | 160 | exceptional gm quote | Yes |
+
+### SKU-0269 – SKU-0314
+
+| ID | Unit | Archetype | Availability | Source class | Limited salvage | Equipment GM review | Category | Inventory IDs |
+|---|---|---|---|---|---|---|---|---|
+| SKU-0269 | Two-person three-season tent, packaged | EQ-068 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0270 | Two-person three-season tent, packaged | EQ-068 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0271 | Two-person three-season tent, packaged | EQ-068 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0272 | Two-person three-season tent, packaged | EQ-068 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0273 | General three-season sleeping bag | EQ-069 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0274 | General three-season sleeping bag | EQ-069 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0275 | General three-season sleeping bag | EQ-069 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0276 | General three-season sleeping bag | EQ-069 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0277 | Single-person sleeping pad | EQ-070 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0278 | Single-person sleeping pad | EQ-070 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0279 | Single-person sleeping pad | EQ-070 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0280 | Single-person sleeping pad | EQ-070 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0281 | squeeze reference variant | EQ-071 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0282 | squeeze reference variant | EQ-071 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0283 | squeeze reference variant | EQ-071 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0284 | squeeze reference variant | EQ-071 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0285 | Empty one-quart container | EQ-072 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0286 | Empty one-quart container | EQ-072 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0287 | Empty one-quart container | EQ-072 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0288 | Empty one-quart container | EQ-072 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0289 | Empty collapsible five-gallon jug | EQ-073 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0290 | Empty collapsible five-gallon jug | EQ-073 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0291 | Empty collapsible five-gallon jug | EQ-073 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0292 | Empty collapsible five-gallon jug | EQ-073 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0301 | Compact camp cookware | EQ-076 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0302 | Compact camp cookware | EQ-076 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0303 | Compact camp cookware | EQ-076 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0304 | Compact camp cookware | EQ-076 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0313 | Baseplate compass | EQ-079 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0314 | Baseplate compass | EQ-079 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+
+| ID | Pricing category | Pricing class | Base points | Quote mode | Pricing GM review |
+|---|---|---|---|---|---|
+| SKU-0269 | general | general | 100 | exceptional gm quote | Yes |
+| SKU-0270 | general | general | 160 | exceptional gm quote | Yes |
+| SKU-0271 | general | general | 250 | exceptional gm quote | Yes |
+| SKU-0272 | general | general | 250 | exceptional gm quote | Yes |
+| SKU-0273 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0274 | general | general | 100 | exceptional gm quote | Yes |
+| SKU-0275 | general | general | 100 | exceptional gm quote | Yes |
+| SKU-0276 | general | general | 100 | exceptional gm quote | Yes |
+| SKU-0277 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0278 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0279 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0280 | general | general | 100 | exceptional gm quote | Yes |
+| SKU-0281 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0282 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0283 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0284 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0285 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0286 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0287 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0288 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0289 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0290 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0291 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0292 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0301 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0302 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0303 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0304 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0313 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0314 | general | general | 40 | exceptional gm quote | Yes |
+
+### SKU-0315 – SKU-0352
+
+| ID | Unit | Archetype | Availability | Source class | Limited salvage | Equipment GM review | Category | Inventory IDs |
+|---|---|---|---|---|---|---|---|---|
+| SKU-0315 | Baseplate compass | EQ-079 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0316 | Baseplate compass | EQ-079 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0317 | Regional printed map set | EQ-080 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0318 | Regional printed map set | EQ-080 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0319 | Regional printed map set | EQ-080 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0320 | Regional printed map set | EQ-080 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0329 | Packaged fire-starting supplies | EQ-083 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0330 | Packaged fire-starting supplies | EQ-083 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0331 | Packaged fire-starting supplies | EQ-083 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0332 | Packaged fire-starting supplies | EQ-083 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0333 | Packable rain shell | EQ-084 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0334 | Packable rain shell | EQ-084 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0335 | Packable rain shell | EQ-084 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0336 | Packable rain shell | EQ-084 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0337 | Pair of hiking boots | EQ-085 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0338 | Pair of hiking boots | EQ-085 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0339 | Pair of hiking boots | EQ-085 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0340 | Pair of hiking boots | EQ-085 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0341 | Insulated winter coat | EQ-086 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0342 | Insulated winter coat | EQ-086 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0343 | Insulated winter coat | EQ-086 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0344 | Insulated winter coat | EQ-086 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0345 | Full-size wool blanket | EQ-087 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0346 | Full-size wool blanket | EQ-087 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0347 | Full-size wool blanket | EQ-087 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0348 | Full-size wool blanket | EQ-087 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0349 | Compact fishing tackle kit | EQ-088 | C | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0350 | Compact fishing tackle kit | EQ-088 | C | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0351 | Compact fishing tackle kit | EQ-088 | C | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0352 | Compact fishing tackle kit | EQ-088 | C | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+
+| ID | Pricing category | Pricing class | Base points | Quote mode | Pricing GM review |
+|---|---|---|---|---|---|
+| SKU-0315 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0316 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0317 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0318 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0319 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0320 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0329 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0330 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0331 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0332 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0333 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0334 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0335 | general | general | 100 | exceptional gm quote | Yes |
+| SKU-0336 | general | general | 100 | exceptional gm quote | Yes |
+| SKU-0337 | general | general | 100 | exceptional gm quote | Yes |
+| SKU-0338 | general | general | 100 | exceptional gm quote | Yes |
+| SKU-0339 | general | general | 100 | exceptional gm quote | Yes |
+| SKU-0340 | general | general | 160 | exceptional gm quote | Yes |
+| SKU-0341 | general | general | 100 | exceptional gm quote | Yes |
+| SKU-0342 | general | general | 100 | exceptional gm quote | Yes |
+| SKU-0343 | general | general | 160 | exceptional gm quote | Yes |
+| SKU-0344 | general | general | 160 | exceptional gm quote | Yes |
+| SKU-0345 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0346 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0347 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0348 | general | general | 100 | exceptional gm quote | Yes |
+| SKU-0349 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0350 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0351 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0352 | general | general | 64 | exceptional gm quote | Yes |
+
+### SKU-0353 – SKU-0473
+
+| ID | Unit | Archetype | Availability | Source class | Limited salvage | Equipment GM review | Category | Inventory IDs |
+|---|---|---|---|---|---|---|---|---|
+| SKU-0353 | Assorted vegetable seed packets | EQ-089 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0354 | Assorted vegetable seed packets | EQ-089 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0355 | Assorted vegetable seed packets | EQ-089 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0356 | Assorted vegetable seed packets | EQ-089 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0357 | Work shirt and trousers | EQ-090 | R | finite salvage or exceptional | No | Yes | Protection | DZ-INV-01, DZ-INV-07, DZ-INV-13, DZ-INV-09, DZ-INV-15 |
+| SKU-0358 | Work shirt and trousers | EQ-090 | R | finite salvage or exceptional | No | Yes | Protection | DZ-INV-01, DZ-INV-07, DZ-INV-13, DZ-INV-09, DZ-INV-15 |
+| SKU-0359 | Work shirt and trousers | EQ-090 | R | finite salvage or exceptional | No | Yes | Protection | DZ-INV-01, DZ-INV-07, DZ-INV-13, DZ-INV-09, DZ-INV-15 |
+| SKU-0360 | Work shirt and trousers | EQ-090 | R | finite salvage or exceptional | No | Yes | Protection | DZ-INV-01, DZ-INV-07, DZ-INV-13, DZ-INV-09, DZ-INV-15 |
+| SKU-0365 | Industrial hard hat | EQ-092 | R | finite salvage or exceptional | No | Yes | Protection | DZ-INV-01, DZ-INV-07, DZ-INV-13, DZ-INV-09, DZ-INV-15 |
+| SKU-0366 | Industrial hard hat | EQ-092 | R | finite salvage or exceptional | No | Yes | Protection | DZ-INV-01, DZ-INV-07, DZ-INV-13, DZ-INV-09, DZ-INV-15 |
+| SKU-0367 | Industrial hard hat | EQ-092 | R | finite salvage or exceptional | No | Yes | Protection | DZ-INV-01, DZ-INV-07, DZ-INV-13, DZ-INV-09, DZ-INV-15 |
+| SKU-0368 | Industrial hard hat | EQ-092 | R | finite salvage or exceptional | No | Yes | Protection | DZ-INV-01, DZ-INV-07, DZ-INV-13, DZ-INV-09, DZ-INV-15 |
+| SKU-0369 | Safety eyewear | EQ-093 | R | finite salvage or exceptional | No | Yes | Protection | DZ-INV-01, DZ-INV-07, DZ-INV-13, DZ-INV-09, DZ-INV-15 |
+| SKU-0370 | Safety eyewear | EQ-093 | R | finite salvage or exceptional | No | Yes | Protection | DZ-INV-01, DZ-INV-07, DZ-INV-13, DZ-INV-09, DZ-INV-15 |
+| SKU-0371 | Safety eyewear | EQ-093 | R | finite salvage or exceptional | No | Yes | Protection | DZ-INV-01, DZ-INV-07, DZ-INV-13, DZ-INV-09, DZ-INV-15 |
+| SKU-0372 | Safety eyewear | EQ-093 | R | finite salvage or exceptional | No | Yes | Protection | DZ-INV-01, DZ-INV-07, DZ-INV-13, DZ-INV-09, DZ-INV-15 |
+| SKU-0428 | General adult bicycle | EQ-108 | C | finite salvage or exceptional | No | Yes | Vehicles and transport | DZ-INV-01, DZ-INV-07, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-15 |
+| SKU-0429 | General adult bicycle | EQ-108 | C | finite salvage or exceptional | No | Yes | Vehicles and transport | DZ-INV-01, DZ-INV-07, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-15 |
+| SKU-0430 | General adult bicycle | EQ-108 | C | finite salvage or exceptional | No | Yes | Vehicles and transport | DZ-INV-01, DZ-INV-07, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-15 |
+| SKU-0431 | General adult bicycle | EQ-108 | C | finite salvage or exceptional | No | Yes | Vehicles and transport | DZ-INV-01, DZ-INV-07, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-15 |
+| SKU-0460 | Two-person canoe | EQ-116 | C | finite salvage or exceptional | No | Yes | Vehicles and transport | DZ-INV-01, DZ-INV-07, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-15 |
+| SKU-0461 | Two-person canoe | EQ-116 | C | finite salvage or exceptional | No | Yes | Vehicles and transport | DZ-INV-01, DZ-INV-07, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-15 |
+| SKU-0462 | Two-person canoe | EQ-116 | C | finite salvage or exceptional | No | Yes | Vehicles and transport | DZ-INV-01, DZ-INV-07, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-15 |
+| SKU-0463 | Two-person canoe | EQ-116 | C | finite salvage or exceptional | No | Yes | Vehicles and transport | DZ-INV-01, DZ-INV-07, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-15 |
+| SKU-0464 | Empty utility trailer | EQ-117 | R | finite salvage or exceptional | No | Yes | Vehicles and transport | DZ-INV-01, DZ-INV-07, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-15 |
+| SKU-0465 | Empty utility trailer | EQ-117 | R | finite salvage or exceptional | No | Yes | Vehicles and transport | DZ-INV-01, DZ-INV-07, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-15 |
+| SKU-0466 | Empty utility trailer | EQ-117 | R | finite salvage or exceptional | No | Yes | Vehicles and transport | DZ-INV-01, DZ-INV-07, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-15 |
+| SKU-0467 | Empty utility trailer | EQ-117 | R | finite salvage or exceptional | No | Yes | Vehicles and transport | DZ-INV-01, DZ-INV-07, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-15 |
+| SKU-0472 | animal mass not carried inventory | EQ-119 | C | finite salvage or exceptional | No | Yes | Vehicles and transport | DZ-INV-01, DZ-INV-07, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-15 |
+| SKU-0473 | animal mass not carried inventory | EQ-119 | C | finite salvage or exceptional | No | Yes | Vehicles and transport | DZ-INV-01, DZ-INV-07, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-15 |
+
+| ID | Pricing category | Pricing class | Base points | Quote mode | Pricing GM review |
+|---|---|---|---|---|---|
+| SKU-0353 | general | food | 24 | exceptional gm quote | Yes |
+| SKU-0354 | general | food | 24 | exceptional gm quote | Yes |
+| SKU-0355 | general | food | 40 | exceptional gm quote | Yes |
+| SKU-0356 | general | food | 40 | exceptional gm quote | Yes |
+| SKU-0357 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0358 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0359 | general | general | 100 | exceptional gm quote | Yes |
+| SKU-0360 | general | general | 100 | exceptional gm quote | Yes |
+| SKU-0365 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0366 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0367 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0368 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0369 | general | general | 16 | exceptional gm quote | Yes |
+| SKU-0370 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0371 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0372 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0428 | general | general | 160 | exceptional gm quote | Yes |
+| SKU-0429 | general | general | 250 | exceptional gm quote | Yes |
+| SKU-0430 | general | general | 250 | exceptional gm quote | Yes |
+| SKU-0431 | general | general | 250 | exceptional gm quote | Yes |
+| SKU-0460 | general | general | 250 | exceptional gm quote | Yes |
+| SKU-0461 | general | general | 400 | exceptional gm quote | Yes |
+| SKU-0462 | general | general | 400 | exceptional gm quote | Yes |
+| SKU-0463 | general | general | 400 | exceptional gm quote | Yes |
+| SKU-0464 | general | general | 400 | exceptional gm quote | Yes |
+| SKU-0465 | general | general | 640 | exceptional gm quote | Yes |
+| SKU-0466 | general | general | 640 | exceptional gm quote | Yes |
+| SKU-0467 | general | general | 1000 | exceptional gm quote | Yes |
+| SKU-0472 | general | general | 640 | exceptional gm quote | Yes |
+| SKU-0473 | general | general | 1000 | exceptional gm quote | Yes |
+
+### SKU-0474 – SKU-0507
+
+| ID | Unit | Archetype | Availability | Source class | Limited salvage | Equipment GM review | Category | Inventory IDs |
+|---|---|---|---|---|---|---|---|---|
+| SKU-0474 | animal mass not carried inventory | EQ-119 | C | finite salvage or exceptional | No | Yes | Vehicles and transport | DZ-INV-01, DZ-INV-07, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-15 |
+| SKU-0475 | Assorted manual garden tools | EQ-120 | C | finite salvage or exceptional | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-0476 | Assorted manual garden tools | EQ-120 | C | finite salvage or exceptional | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-0477 | Assorted manual garden tools | EQ-120 | C | finite salvage or exceptional | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-0478 | Assorted manual garden tools | EQ-120 | C | finite salvage or exceptional | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-0479 | 50 ft hose and fittings | EQ-121 | C | finite salvage or exceptional | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-0480 | 50 ft hose and fittings | EQ-121 | C | finite salvage or exceptional | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-0481 | 50 ft hose and fittings | EQ-121 | C | finite salvage or exceptional | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-0482 | 50 ft hose and fittings | EQ-121 | C | finite salvage or exceptional | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-0483 | Small fencing supply bundle | EQ-122 | C | finite salvage or exceptional | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-0484 | Small fencing supply bundle | EQ-122 | C | finite salvage or exceptional | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-0485 | Small fencing supply bundle | EQ-122 | C | finite salvage or exceptional | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-0486 | Small fencing supply bundle | EQ-122 | C | finite salvage or exceptional | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-0487 | Small poultry shelter kit | EQ-123 | C | finite salvage or exceptional | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-0488 | Small poultry shelter kit | EQ-123 | C | finite salvage or exceptional | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-0489 | Small poultry shelter kit | EQ-123 | C | finite salvage or exceptional | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-0490 | Small poultry shelter kit | EQ-123 | C | finite salvage or exceptional | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-0491 | One bag of livestock feed | EQ-124 | C | finite salvage or exceptional | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-0492 | One bag of livestock feed | EQ-124 | C | finite salvage or exceptional | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-0493 | One bag of livestock feed | EQ-124 | C | finite salvage or exceptional | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-0494 | One bag of livestock feed | EQ-124 | C | finite salvage or exceptional | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-0495 | Empty starter hive equipment | EQ-125 | C | finite salvage or exceptional | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-0496 | Empty starter hive equipment | EQ-125 | C | finite salvage or exceptional | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-0497 | Empty starter hive equipment | EQ-125 | C | finite salvage or exceptional | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-0498 | Empty starter hive equipment | EQ-125 | C | finite salvage or exceptional | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-0503 | Canner and starter jar set | EQ-127 | C | finite salvage or exceptional | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-0504 | Canner and starter jar set | EQ-127 | C | finite salvage or exceptional | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-0505 | Canner and starter jar set | EQ-127 | C | finite salvage or exceptional | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-0506 | Canner and starter jar set | EQ-127 | C | finite salvage or exceptional | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-0507 | Manual grain mill | EQ-128 | C | finite salvage or exceptional | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+
+| ID | Pricing category | Pricing class | Base points | Quote mode | Pricing GM review |
+|---|---|---|---|---|---|
+| SKU-0474 | general | general | 1000 | exceptional gm quote | Yes |
+| SKU-0475 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0476 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0477 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0478 | general | general | 100 | exceptional gm quote | Yes |
+| SKU-0479 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0480 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0481 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0482 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0483 | general | general | 100 | exceptional gm quote | Yes |
+| SKU-0484 | general | general | 100 | exceptional gm quote | Yes |
+| SKU-0485 | general | general | 160 | exceptional gm quote | Yes |
+| SKU-0486 | general | general | 160 | exceptional gm quote | Yes |
+| SKU-0487 | general | general | 160 | exceptional gm quote | Yes |
+| SKU-0488 | general | general | 160 | exceptional gm quote | Yes |
+| SKU-0489 | general | general | 250 | exceptional gm quote | Yes |
+| SKU-0490 | general | general | 250 | exceptional gm quote | Yes |
+| SKU-0491 | general | food | 24 | exceptional gm quote | Yes |
+| SKU-0492 | general | food | 40 | exceptional gm quote | Yes |
+| SKU-0493 | general | food | 40 | exceptional gm quote | Yes |
+| SKU-0494 | general | food | 40 | exceptional gm quote | Yes |
+| SKU-0495 | general | general | 100 | exceptional gm quote | Yes |
+| SKU-0496 | general | general | 100 | exceptional gm quote | Yes |
+| SKU-0497 | general | general | 160 | exceptional gm quote | Yes |
+| SKU-0498 | general | general | 160 | exceptional gm quote | Yes |
+| SKU-0503 | general | general | 100 | exceptional gm quote | Yes |
+| SKU-0504 | general | general | 100 | exceptional gm quote | Yes |
+| SKU-0505 | general | general | 160 | exceptional gm quote | Yes |
+| SKU-0506 | general | general | 160 | exceptional gm quote | Yes |
+| SKU-0507 | general | general | 100 | exceptional gm quote | Yes |
+
+### SKU-0508 – SKU-EQ-010
+
+| ID | Unit | Archetype | Availability | Source class | Limited salvage | Equipment GM review | Category | Inventory IDs |
+|---|---|---|---|---|---|---|---|---|
+| SKU-0508 | Manual grain mill | EQ-128 | C | finite salvage or exceptional | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-0509 | Manual grain mill | EQ-128 | C | finite salvage or exceptional | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-0510 | Manual grain mill | EQ-128 | C | finite salvage or exceptional | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-0511 | Bag of soil amendment | EQ-129 | C | finite salvage or exceptional | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-0512 | Bag of soil amendment | EQ-129 | C | finite salvage or exceptional | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-0513 | Bag of soil amendment | EQ-129 | C | finite salvage or exceptional | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-0514 | Bag of soil amendment | EQ-129 | C | finite salvage or exceptional | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-0547 | Notebook and assorted forms | EQ-138 | C | finite salvage or exceptional | No | Yes | Digital and investigation | DZ-INV-01, DZ-INV-09, DZ-INV-14 |
+| SKU-0548 | Notebook and assorted forms | EQ-138 | C | finite salvage or exceptional | No | Yes | Digital and investigation | DZ-INV-01, DZ-INV-09, DZ-INV-14 |
+| SKU-0549 | Notebook and assorted forms | EQ-138 | C | finite salvage or exceptional | No | Yes | Digital and investigation | DZ-INV-01, DZ-INV-09, DZ-INV-14 |
+| SKU-0550 | Notebook and assorted forms | EQ-138 | C | finite salvage or exceptional | No | Yes | Digital and investigation | DZ-INV-01, DZ-INV-09, DZ-INV-14 |
+| SKU-0559 | Packaged salt and spices | EQ-141 | C | finite salvage or exceptional | No | Yes | Trade goods | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-06, DZ-INV-09, DZ-INV-11, DZ-INV-15 |
+| SKU-0560 | Packaged salt and spices | EQ-141 | C | finite salvage or exceptional | No | Yes | Trade goods | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-06, DZ-INV-09, DZ-INV-11, DZ-INV-15 |
+| SKU-0561 | Packaged salt and spices | EQ-141 | C | finite salvage or exceptional | No | Yes | Trade goods | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-06, DZ-INV-09, DZ-INV-11, DZ-INV-15 |
+| SKU-0562 | Packaged salt and spices | EQ-141 | C | finite salvage or exceptional | No | Yes | Trade goods | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-06, DZ-INV-09, DZ-INV-11, DZ-INV-15 |
+| SKU-0563 | Abstract small trade lot | EQ-142 | C | finite salvage or exceptional | No | Yes | Trade goods | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-06, DZ-INV-09, DZ-INV-11, DZ-INV-15 |
+| SKU-0564 | Abstract small trade lot | EQ-142 | C | finite salvage or exceptional | No | Yes | Trade goods | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-06, DZ-INV-09, DZ-INV-11, DZ-INV-15 |
+| SKU-0565 | Abstract small trade lot | EQ-142 | C | finite salvage or exceptional | No | Yes | Trade goods | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-06, DZ-INV-09, DZ-INV-11, DZ-INV-15 |
+| SKU-0566 | Assorted general repair supplies | EQ-143 | C | finite salvage or exceptional | No | Yes | Trade goods | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-06, DZ-INV-09, DZ-INV-11, DZ-INV-15 |
+| SKU-0567 | Assorted general repair supplies | EQ-143 | C | finite salvage or exceptional | No | Yes | Trade goods | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-06, DZ-INV-09, DZ-INV-11, DZ-INV-15 |
+| SKU-0568 | Assorted general repair supplies | EQ-143 | C | finite salvage or exceptional | No | Yes | Trade goods | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-06, DZ-INV-09, DZ-INV-11, DZ-INV-15 |
+| SKU-0569 | Assorted general repair supplies | EQ-143 | C | finite salvage or exceptional | No | Yes | Trade goods | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-06, DZ-INV-09, DZ-INV-11, DZ-INV-15 |
+| SKU-EQ-001 | Two handheld units with batteries | EQ-001 | Ra | finite salvage or exceptional | Yes | Yes | Communications | DZ-INV-01, DZ-INV-09, DZ-INV-14, DZ-INV-15 |
+| SKU-EQ-002 | Handheld with battery | EQ-002 | Ra | finite salvage or exceptional | Yes | Yes | Communications | DZ-INV-01, DZ-INV-09, DZ-INV-14, DZ-INV-15 |
+| SKU-EQ-003 | Base radio, antenna and power supply | EQ-003 | Ra | finite salvage or exceptional | Yes | Yes | Communications | DZ-INV-01, DZ-INV-09, DZ-INV-14, DZ-INV-15 |
+| SKU-EQ-004 | Vehicle radio unit | EQ-004 | Ra | finite salvage or exceptional | Yes | Yes | Communications | DZ-INV-01, DZ-INV-09, DZ-INV-14, DZ-INV-15 |
+| SKU-EQ-007 | Broadcast receiver with crank and rechargeable battery | EQ-007 | R | finite salvage or exceptional | Yes | Yes | Communications | DZ-INV-01, DZ-INV-09, DZ-INV-14, DZ-INV-15 |
+| SKU-EQ-008 | General radio antenna and cable | EQ-008 | Ra | finite salvage or exceptional | Yes | Yes | Communications | DZ-INV-01, DZ-INV-09, DZ-INV-14, DZ-INV-15 |
+| SKU-EQ-009 | Pocket signalling mirror | EQ-009 | C | generic reference review | No | Yes | Communications | DZ-INV-01, DZ-INV-07, DZ-INV-09, DZ-INV-14, DZ-INV-15 |
+| SKU-EQ-010 | Emergency whistle | EQ-010 | C | generic reference review | No | Yes | Communications | DZ-INV-01, DZ-INV-07, DZ-INV-09, DZ-INV-14, DZ-INV-15 |
+
+| ID | Pricing category | Pricing class | Base points | Quote mode | Pricing GM review |
+|---|---|---|---|---|---|
+| SKU-0508 | general | general | 100 | exceptional gm quote | Yes |
+| SKU-0509 | general | general | 100 | exceptional gm quote | Yes |
+| SKU-0510 | general | general | 160 | exceptional gm quote | Yes |
+| SKU-0511 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0512 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0513 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0514 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0547 | general | general | 16 | exceptional gm quote | Yes |
+| SKU-0548 | general | general | 16 | exceptional gm quote | Yes |
+| SKU-0549 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0550 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0559 | general | food | 16 | exceptional gm quote | Yes |
+| SKU-0560 | general | food | 16 | exceptional gm quote | Yes |
+| SKU-0561 | general | food | 24 | exceptional gm quote | Yes |
+| SKU-0562 | general | food | 24 | exceptional gm quote | Yes |
+| SKU-0563 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0564 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0565 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0566 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0567 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0568 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0569 | general | general | 100 | exceptional gm quote | Yes |
+| SKU-EQ-001 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-EQ-002 | general | general | 100 | exceptional gm quote | Yes |
+| SKU-EQ-003 | general | general | 400 | exceptional gm quote | Yes |
+| SKU-EQ-004 | general | general | 100 | exceptional gm quote | Yes |
+| SKU-EQ-007 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-EQ-008 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-EQ-009 | general | general | 12 | exceptional gm quote | Yes |
+| SKU-EQ-010 | general | general | 8 | exceptional gm quote | Yes |
+
+### SKU-EQ-014 – SKU-EQ-051
+
+| ID | Unit | Archetype | Availability | Source class | Limited salvage | Equipment GM review | Category | Inventory IDs |
+|---|---|---|---|---|---|---|---|---|
+| SKU-EQ-014 | Foldable 100 W panel | EQ-014 | Ra | finite salvage or exceptional | Yes | Yes | Power | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-09, DZ-INV-14 |
+| SKU-EQ-016 | Empty five-gallon fuel container | EQ-016 | Ra | generic reference review | No | Yes | Power | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-09, DZ-INV-14 |
+| SKU-EQ-017 | 12 V deep-cycle battery, approximately 100 Ah | EQ-017 | Ra | finite salvage or exceptional | Yes | Yes | Power | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-09, DZ-INV-14 |
+| SKU-EQ-018 | Four rechargeable AA cells | EQ-018 | Ra | finite salvage or exceptional | Yes | Yes | Power | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-09, DZ-INV-14 |
+| SKU-EQ-019 | Manual emergency charger | EQ-019 | R | finite salvage or exceptional | Yes | Yes | Power | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-09, DZ-INV-14 |
+| SKU-EQ-020 | 50 ft extension cord and power strip | EQ-020 | Ra | finite salvage or exceptional | Yes | Yes | Power | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-09, DZ-INV-14 |
+| SKU-EQ-022 | Small renewable generation kit; installation materials separate | EQ-022 | R | finite salvage or exceptional | Yes | Yes | Power | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-09, DZ-INV-14 |
+| SKU-EQ-023 | Handheld LED light with batteries | EQ-023 | R | finite salvage or exceptional | Yes | Yes | Lighting | DZ-INV-01, DZ-INV-13, DZ-INV-14, DZ-INV-15 |
+| SKU-EQ-024 | Headlamp with batteries | EQ-024 | R | finite salvage or exceptional | Yes | Yes | Lighting | DZ-INV-01, DZ-INV-13, DZ-INV-14, DZ-INV-15 |
+| SKU-EQ-025 | Portable battery lantern | EQ-025 | R | finite salvage or exceptional | Yes | Yes | Lighting | DZ-INV-01, DZ-INV-13, DZ-INV-14, DZ-INV-15 |
+| SKU-EQ-026 | Empty household oil lamp | EQ-026 | C | generic reference review | No | Yes | Lighting | DZ-INV-01, DZ-INV-07, DZ-INV-10, DZ-INV-13, DZ-INV-14, DZ-INV-15 |
+| SKU-EQ-027 | Pack of household candles | EQ-027 | C | generic reference review | No | Yes | Lighting | DZ-INV-01, DZ-INV-07, DZ-INV-10, DZ-INV-13, DZ-INV-14, DZ-INV-15 |
+| SKU-EQ-030 | General-purpose hand saw | EQ-030 | R | generic reference review | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-EQ-031 | General camp hatchet | EQ-031 | R | generic reference review | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-EQ-032 | Full-size axe | EQ-032 | R | generic reference review | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-EQ-033 | Full-size shovel | EQ-033 | R | generic reference review | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-EQ-035 | Three-piece pliers set | EQ-035 | R | generic reference review | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-EQ-036 | General mechanic socket and wrench set | EQ-036 | R | generic reference review | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-EQ-037 | Assorted screwdrivers | EQ-037 | R | generic reference review | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-EQ-038 | Digital multimeter | EQ-038 | R | finite salvage or exceptional | Yes | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-14, DZ-INV-15 |
+| SKU-EQ-039 | Electric soldering iron | EQ-039 | Ra | finite salvage or exceptional | Yes | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-14, DZ-INV-15 |
+| SKU-EQ-041 | Manual drill and assorted bits | EQ-041 | R | generic reference review | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-EQ-042 | General chainsaw, dry | EQ-042 | Ra | finite salvage or exceptional | Yes | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-14, DZ-INV-15 |
+| SKU-EQ-043 | General bolt cutters | EQ-043 | R | generic reference review | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-EQ-044 | Tape measure and spirit level | EQ-044 | R | generic reference review | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-EQ-045 | Approximately 50 ft utility rope | EQ-045 | R | generic reference review | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-EQ-046 | One tape roll and assorted ties | EQ-046 | R | generic reference review | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-EQ-047 | General utility tarp | EQ-047 | R | generic reference review | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-EQ-048 | Pair of work gloves | EQ-048 | R | generic reference review | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-EQ-051 | General multitool | EQ-051 | R | generic reference review | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+
+| ID | Pricing category | Pricing class | Base points | Quote mode | Pricing GM review |
+|---|---|---|---|---|---|
+| SKU-EQ-014 | general | general | 160 | exceptional gm quote | Yes |
+| SKU-EQ-016 | general | general | 32 | exceptional gm quote | Yes |
+| SKU-EQ-017 | general | general | 160 | exceptional gm quote | Yes |
+| SKU-EQ-018 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-EQ-019 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-EQ-020 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-EQ-022 | general | general | 400 | exceptional gm quote | Yes |
+| SKU-EQ-023 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-EQ-024 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-EQ-025 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-EQ-026 | general | general | 20 | exceptional gm quote | Yes |
+| SKU-EQ-027 | general | general | 8 | exceptional gm quote | Yes |
+| SKU-EQ-030 | general | general | 20 | exceptional gm quote | Yes |
+| SKU-EQ-031 | general | general | 20 | exceptional gm quote | Yes |
+| SKU-EQ-032 | general | general | 32 | exceptional gm quote | Yes |
+| SKU-EQ-033 | general | general | 20 | exceptional gm quote | Yes |
+| SKU-EQ-035 | general | general | 20 | exceptional gm quote | Yes |
+| SKU-EQ-036 | general | general | 50 | exceptional gm quote | Yes |
+| SKU-EQ-037 | general | general | 20 | exceptional gm quote | Yes |
+| SKU-EQ-038 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-EQ-039 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-EQ-041 | general | general | 32 | exceptional gm quote | Yes |
+| SKU-EQ-042 | general | general | 160 | exceptional gm quote | Yes |
+| SKU-EQ-043 | general | general | 32 | exceptional gm quote | Yes |
+| SKU-EQ-044 | general | general | 20 | exceptional gm quote | Yes |
+| SKU-EQ-045 | general | general | 20 | exceptional gm quote | Yes |
+| SKU-EQ-046 | general | general | 12 | exceptional gm quote | Yes |
+| SKU-EQ-047 | general | general | 20 | exceptional gm quote | Yes |
+| SKU-EQ-048 | general | general | 12 | exceptional gm quote | Yes |
+| SKU-EQ-051 | general | general | 32 | exceptional gm quote | Yes |
+
+### SKU-EQ-053 – SKU-EQ-090
+
+| ID | Unit | Archetype | Availability | Source class | Limited salvage | Equipment GM review | Category | Inventory IDs |
+|---|---|---|---|---|---|---|---|---|
+| SKU-EQ-053 | Loaded general mechanic toolbox | EQ-053 | R | generic reference review | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-EQ-054 | Portable welding equipment; consumables separate | EQ-054 | Ra | finite salvage or exceptional | Yes | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-14, DZ-INV-15 |
+| SKU-EQ-055 | General household or field first aid kit | EQ-055 | Ra | generic reference review | No | Yes | Medical | DZ-INV-01, DZ-INV-10, DZ-INV-02, DZ-INV-15 |
+| SKU-EQ-056 | Packaged trauma supplies | EQ-056 | Ra | finite salvage or exceptional | Yes | Yes | Medical | DZ-INV-01, DZ-INV-02, DZ-INV-15 |
+| SKU-EQ-057 | Assorted dressings | EQ-057 | Ra | generic reference review | No | Yes | Medical | DZ-INV-01, DZ-INV-10, DZ-INV-02, DZ-INV-15 |
+| SKU-EQ-058 | Packaged wound-care supplies | EQ-058 | Ra | generic reference review | No | Yes | Medical | DZ-INV-01, DZ-INV-10, DZ-INV-02, DZ-INV-15 |
+| SKU-EQ-059 | Portable splint set | EQ-059 | Ra | generic reference review | No | Yes | Medical | DZ-INV-01, DZ-INV-10, DZ-INV-02, DZ-INV-15 |
+| SKU-EQ-060 | Basic assessment instruments | EQ-060 | Ra | generic reference review | No | Yes | Medical | DZ-INV-01, DZ-INV-10, DZ-INV-02, DZ-INV-15 |
+| SKU-EQ-062 | Manual blood pressure instrument | EQ-062 | Ra | generic reference review | No | Yes | Medical | DZ-INV-01, DZ-INV-10, DZ-INV-02, DZ-INV-15 |
+| SKU-EQ-063 | Specialist medical instrument kit | EQ-063 | Ra | finite salvage or exceptional | Yes | Yes | Medical | DZ-INV-01, DZ-INV-02, DZ-INV-15 |
+| SKU-EQ-065 | Personal hygiene kit | EQ-065 | Ra | generic reference review | No | Yes | Medical | DZ-INV-01, DZ-INV-10, DZ-INV-02, DZ-INV-15 |
+| SKU-EQ-067 | Approximately 40 L backpack | EQ-067 | R | generic reference review | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-EQ-068 | Two-person three-season tent, packaged | EQ-068 | R | generic reference review | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-EQ-069 | General three-season sleeping bag | EQ-069 | R | generic reference review | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-EQ-070 | Single-person sleeping pad | EQ-070 | R | generic reference review | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-EQ-071 | https://www.rei.com/product/103050/sawyer-squeeze-water-filter-system ; 0.1 micron hollow fiber, two pouches and cleaning accessories; squeeze reference variant | EQ-071 | R | generic reference review | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-EQ-072 | Empty one-quart container | EQ-072 | R | generic reference review | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-EQ-073 | Empty collapsible five-gallon jug | EQ-073 | R | generic reference review | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-EQ-074 | Portable camp stove without fuel | EQ-074 | Ra | finite salvage or exceptional | Yes | Yes | Survival and shelter | DZ-INV-01, DZ-INV-15 |
+| SKU-EQ-076 | Compact camp cookware | EQ-076 | R | generic reference review | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-EQ-079 | Baseplate compass | EQ-079 | R | generic reference review | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-EQ-080 | Regional printed map set | EQ-080 | R | generic reference review | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-EQ-083 | Packaged fire-starting supplies | EQ-083 | R | generic reference review | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-EQ-084 | Packable rain shell | EQ-084 | R | generic reference review | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-EQ-085 | Pair of hiking boots | EQ-085 | R | generic reference review | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-EQ-086 | Insulated winter coat | EQ-086 | R | generic reference review | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-EQ-087 | Full-size wool blanket | EQ-087 | R | generic reference review | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-EQ-088 | Compact fishing tackle kit | EQ-088 | C | generic reference review | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-EQ-089 | Assorted vegetable seed packets | EQ-089 | R | generic reference review | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-EQ-090 | Work shirt and trousers | EQ-090 | R | generic reference review | No | Yes | Protection | DZ-INV-01, DZ-INV-07, DZ-INV-13, DZ-INV-09, DZ-INV-15 |
+
+| ID | Pricing category | Pricing class | Base points | Quote mode | Pricing GM review |
+|---|---|---|---|---|---|
+| SKU-EQ-053 | general | general | 125 | exceptional gm quote | Yes |
+| SKU-EQ-054 | general | general | 250 | exceptional gm quote | Yes |
+| SKU-EQ-055 | general | general | 32 | exceptional gm quote | Yes |
+| SKU-EQ-056 | general | general | 100 | exceptional gm quote | Yes |
+| SKU-EQ-057 | general | general | 12 | exceptional gm quote | Yes |
+| SKU-EQ-058 | general | general | 12 | exceptional gm quote | Yes |
+| SKU-EQ-059 | general | general | 20 | exceptional gm quote | Yes |
+| SKU-EQ-060 | general | general | 32 | exceptional gm quote | Yes |
+| SKU-EQ-062 | general | general | 32 | exceptional gm quote | Yes |
+| SKU-EQ-063 | general | general | 160 | exceptional gm quote | Yes |
+| SKU-EQ-065 | general | general | 20 | exceptional gm quote | Yes |
+| SKU-EQ-067 | general | general | 50 | exceptional gm quote | Yes |
+| SKU-EQ-068 | general | general | 125 | exceptional gm quote | Yes |
+| SKU-EQ-069 | general | general | 50 | exceptional gm quote | Yes |
+| SKU-EQ-070 | general | general | 32 | exceptional gm quote | Yes |
+| SKU-EQ-071 | general | general | 32 | exceptional gm quote | Yes |
+| SKU-EQ-072 | general | general | 20 | exceptional gm quote | Yes |
+| SKU-EQ-073 | general | general | 20 | exceptional gm quote | Yes |
+| SKU-EQ-074 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-EQ-076 | general | general | 32 | exceptional gm quote | Yes |
+| SKU-EQ-079 | general | general | 20 | exceptional gm quote | Yes |
+| SKU-EQ-080 | general | general | 12 | exceptional gm quote | Yes |
+| SKU-EQ-083 | general | general | 12 | exceptional gm quote | Yes |
+| SKU-EQ-084 | general | general | 50 | exceptional gm quote | Yes |
+| SKU-EQ-085 | general | general | 50 | exceptional gm quote | Yes |
+| SKU-EQ-086 | general | general | 80 | exceptional gm quote | Yes |
+| SKU-EQ-087 | general | general | 32 | exceptional gm quote | Yes |
+| SKU-EQ-088 | general | general | 20 | exceptional gm quote | Yes |
+| SKU-EQ-089 | general | food | 12 | exceptional gm quote | Yes |
+| SKU-EQ-090 | general | general | 50 | exceptional gm quote | Yes |
+
+### SKU-EQ-092 – TL-0006
+
+| ID | Unit | Archetype | Availability | Source class | Limited salvage | Equipment GM review | Category | Inventory IDs |
+|---|---|---|---|---|---|---|---|---|
+| SKU-EQ-092 | Industrial hard hat | EQ-092 | R | generic reference review | No | Yes | Protection | DZ-INV-01, DZ-INV-07, DZ-INV-13, DZ-INV-09, DZ-INV-15 |
+| SKU-EQ-093 | Safety eyewear | EQ-093 | R | generic reference review | No | Yes | Protection | DZ-INV-01, DZ-INV-07, DZ-INV-13, DZ-INV-09, DZ-INV-15 |
+| SKU-EQ-094 | Reusable respirator with filters | EQ-094 | Ra | finite salvage or exceptional | Yes | Yes | Protection | DZ-INV-01, DZ-INV-13, DZ-INV-09, DZ-INV-15 |
+| SKU-EQ-095 | Fictional protective vest | EQ-095 | Ra | finite salvage or exceptional | Yes | Yes | Protection | DZ-INV-01, DZ-INV-13, DZ-INV-09, DZ-INV-15 |
+| SKU-EQ-096 | Fictional rigid protective helmet | EQ-096 | Ra | finite salvage or exceptional | Yes | Yes | Protection | DZ-INV-01, DZ-INV-13, DZ-INV-09, DZ-INV-15 |
+| SKU-EQ-108 | General adult bicycle | EQ-108 | C | generic reference review | No | Yes | Vehicles and transport | DZ-INV-01, DZ-INV-07, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-15 |
+| SKU-EQ-114 | Used compact farm tractor | EQ-114 | Ra | finite salvage or exceptional | Yes | Yes | Vehicles and transport | DZ-INV-01, DZ-INV-08, DZ-INV-09, DZ-INV-15 |
+| SKU-EQ-116 | Two-person canoe | EQ-116 | C | generic reference review | No | Yes | Vehicles and transport | DZ-INV-01, DZ-INV-07, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-15 |
+| SKU-EQ-117 | Empty utility trailer | EQ-117 | R | generic reference review | No | Yes | Vehicles and transport | DZ-INV-01, DZ-INV-07, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-15 |
+| SKU-EQ-119 | Horse and tack combined; animal mass not carried inventory | EQ-119 | C | generic reference review | No | Yes | Vehicles and transport | DZ-INV-01, DZ-INV-07, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-15 |
+| SKU-EQ-120 | Assorted manual garden tools | EQ-120 | C | generic reference review | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-EQ-121 | 50 ft hose and fittings | EQ-121 | C | generic reference review | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-EQ-122 | Small fencing supply bundle | EQ-122 | C | generic reference review | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-EQ-123 | Small poultry shelter kit | EQ-123 | C | generic reference review | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-EQ-124 | One bag of livestock feed | EQ-124 | C | generic reference review | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-EQ-125 | Empty starter hive equipment | EQ-125 | C | generic reference review | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-EQ-127 | Canner and starter jar set | EQ-127 | C | generic reference review | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-EQ-128 | Manual grain mill | EQ-128 | C | generic reference review | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-EQ-129 | Bag of soil amendment | EQ-129 | C | generic reference review | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-EQ-138 | Notebook and assorted forms | EQ-138 | C | generic reference review | No | Yes | Digital and investigation | DZ-INV-01, DZ-INV-09, DZ-INV-14 |
+| SKU-EQ-141 | Packaged salt and spices | EQ-141 | C | generic reference review | No | Yes | Trade goods | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-06, DZ-INV-09, DZ-INV-11, DZ-INV-15 |
+| SKU-EQ-142 | Abstract small trade lot | EQ-142 | C | generic reference review | No | Yes | Trade goods | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-06, DZ-INV-09, DZ-INV-11, DZ-INV-15 |
+| SKU-EQ-143 | Assorted general repair supplies | EQ-143 | C | generic reference review | No | Yes | Trade goods | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-06, DZ-INV-09, DZ-INV-11, DZ-INV-15 |
+| SKU-EQ-145 | One gallon of fuel with lightweight container allowance | EQ-145 | Ra | finite salvage or exceptional | Yes | Yes | Trade goods | DZ-INV-01, DZ-INV-09, DZ-INV-15 |
+| TL-0001 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Hand Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-12, DZ-INV-14 |
+| TL-0002 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Hand Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-12, DZ-INV-14 |
+| TL-0003 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Hand Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-12, DZ-INV-14 |
+| TL-0004 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Hand Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-12, DZ-INV-14 |
+| TL-0005 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Hand Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-12, DZ-INV-14 |
+| TL-0006 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Hand Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-12, DZ-INV-14 |
+
+| ID | Pricing category | Pricing class | Base points | Quote mode | Pricing GM review |
+|---|---|---|---|---|---|
+| SKU-EQ-092 | general | general | 20 | exceptional gm quote | Yes |
+| SKU-EQ-093 | general | general | 12 | exceptional gm quote | Yes |
+| SKU-EQ-094 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-EQ-095 | general | general | 250 | exceptional gm quote | Yes |
+| SKU-EQ-096 | general | general | 160 | exceptional gm quote | Yes |
+| SKU-EQ-108 | general | general | 125 | exceptional gm quote | Yes |
+| SKU-EQ-114 | general | general | 2500 | exceptional gm quote | Yes |
+| SKU-EQ-116 | general | general | 200 | exceptional gm quote | Yes |
+| SKU-EQ-117 | general | general | 320 | exceptional gm quote | Yes |
+| SKU-EQ-119 | general | general | 500 | exceptional gm quote | Yes |
+| SKU-EQ-120 | general | general | 32 | exceptional gm quote | Yes |
+| SKU-EQ-121 | general | general | 32 | exceptional gm quote | Yes |
+| SKU-EQ-122 | general | general | 80 | exceptional gm quote | Yes |
+| SKU-EQ-123 | general | general | 125 | exceptional gm quote | Yes |
+| SKU-EQ-124 | general | food | 20 | exceptional gm quote | Yes |
+| SKU-EQ-125 | general | general | 80 | exceptional gm quote | Yes |
+| SKU-EQ-127 | general | general | 80 | exceptional gm quote | Yes |
+| SKU-EQ-128 | general | general | 50 | exceptional gm quote | Yes |
+| SKU-EQ-129 | general | general | 12 | exceptional gm quote | Yes |
+| SKU-EQ-138 | general | general | 12 | exceptional gm quote | Yes |
+| SKU-EQ-141 | general | food | 12 | exceptional gm quote | Yes |
+| SKU-EQ-142 | general | general | 20 | exceptional gm quote | Yes |
+| SKU-EQ-143 | general | general | 32 | exceptional gm quote | Yes |
+| SKU-EQ-145 | general | materials | 10 | exceptional gm quote | Yes |
+| TL-0001 | general | general | 40 | exceptional gm quote | Yes |
+| TL-0002 | general | general | 40 | exceptional gm quote | Yes |
+| TL-0003 | general | general | 40 | exceptional gm quote | Yes |
+| TL-0004 | general | general | 40 | exceptional gm quote | Yes |
+| TL-0005 | general | general | 40 | exceptional gm quote | Yes |
+| TL-0006 | general | general | 40 | exceptional gm quote | Yes |
+
+### TL-0007 – TL-0039
+
+| ID | Unit | Archetype | Availability | Source class | Limited salvage | Equipment GM review | Category | Inventory IDs |
+|---|---|---|---|---|---|---|---|---|
+| TL-0007 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Hand Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-12, DZ-INV-14 |
+| TL-0008 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Hand Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-12, DZ-INV-14 |
+| TL-0009 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Hand Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-12, DZ-INV-14 |
+| TL-0010 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Hand Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-12, DZ-INV-14 |
+| TL-0011 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Hand Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-12, DZ-INV-14 |
+| TL-0012 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Hand Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-12, DZ-INV-14 |
+| TL-0013 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Hand Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-12, DZ-INV-14 |
+| TL-0014 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Hand Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-12, DZ-INV-14 |
+| TL-0015 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Hand Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-12, DZ-INV-14 |
+| TL-0016 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Hand Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-12, DZ-INV-14 |
+| TL-0017 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Hand Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-12, DZ-INV-14 |
+| TL-0018 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Hand Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-12, DZ-INV-14 |
+| TL-0019 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Hand Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-12, DZ-INV-14 |
+| TL-0020 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Hand Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-12, DZ-INV-14 |
+| TL-0022 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Hand Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-12, DZ-INV-14 |
+| TL-0023 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Hand Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-12, DZ-INV-14 |
+| TL-0026 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Power & Workshop | DZ-INV-01, DZ-INV-13, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14 |
+| TL-0027 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Power & Workshop | DZ-INV-01, DZ-INV-13, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14 |
+| TL-0028 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Power & Workshop | DZ-INV-01, DZ-INV-13, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14 |
+| TL-0029 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Power & Workshop | DZ-INV-01, DZ-INV-13, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14 |
+| TL-0030 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Power & Workshop | DZ-INV-01, DZ-INV-13, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14 |
+| TL-0031 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Power & Workshop | DZ-INV-01, DZ-INV-13, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14 |
+| TL-0032 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Power & Workshop | DZ-INV-01, DZ-INV-13, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14 |
+| TL-0033 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Power & Workshop | DZ-INV-01, DZ-INV-13, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14 |
+| TL-0034 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Power & Workshop | DZ-INV-01, DZ-INV-13, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14 |
+| TL-0035 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Power & Workshop | DZ-INV-01, DZ-INV-13, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14 |
+| TL-0036 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Power & Workshop | DZ-INV-01, DZ-INV-13, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14 |
+| TL-0037 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Power & Workshop | DZ-INV-01, DZ-INV-13, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14 |
+| TL-0038 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Power & Workshop | DZ-INV-01, DZ-INV-13, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14 |
+| TL-0039 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Vehicle & Repair | DZ-INV-01, DZ-INV-13, DZ-INV-08, DZ-INV-09, DZ-INV-12 |
+
+| ID | Pricing category | Pricing class | Base points | Quote mode | Pricing GM review |
+|---|---|---|---|---|---|
+| TL-0007 | general | general | 24 | exceptional gm quote | Yes |
+| TL-0008 | general | general | 40 | exceptional gm quote | Yes |
+| TL-0009 | general | general | 40 | exceptional gm quote | Yes |
+| TL-0010 | general | general | 24 | exceptional gm quote | Yes |
+| TL-0011 | general | general | 64 | exceptional gm quote | Yes |
+| TL-0012 | general | general | 64 | exceptional gm quote | Yes |
+| TL-0013 | general | general | 100 | exceptional gm quote | Yes |
+| TL-0014 | general | general | 24 | exceptional gm quote | Yes |
+| TL-0015 | general | general | 64 | exceptional gm quote | Yes |
+| TL-0016 | general | general | 40 | exceptional gm quote | Yes |
+| TL-0017 | general | general | 40 | exceptional gm quote | Yes |
+| TL-0018 | general | general | 160 | exceptional gm quote | Yes |
+| TL-0019 | general | general | 24 | exceptional gm quote | Yes |
+| TL-0020 | general | general | 40 | exceptional gm quote | Yes |
+| TL-0022 | general | general | 40 | exceptional gm quote | Yes |
+| TL-0023 | general | general | 40 | exceptional gm quote | Yes |
+| TL-0026 | general | general | 100 | exceptional gm quote | Yes |
+| TL-0027 | general | general | 64 | exceptional gm quote | Yes |
+| TL-0028 | general | general | 100 | exceptional gm quote | Yes |
+| TL-0029 | general | general | 100 | exceptional gm quote | Yes |
+| TL-0030 | general | general | 64 | exceptional gm quote | Yes |
+| TL-0031 | general | general | 64 | exceptional gm quote | Yes |
+| TL-0032 | general | general | 100 | exceptional gm quote | Yes |
+| TL-0033 | general | general | 160 | exceptional gm quote | Yes |
+| TL-0034 | general | general | 250 | exceptional gm quote | Yes |
+| TL-0035 | general | general | 64 | exceptional gm quote | Yes |
+| TL-0036 | general | general | 64 | exceptional gm quote | Yes |
+| TL-0037 | general | general | 160 | exceptional gm quote | Yes |
+| TL-0038 | general | general | 40 | exceptional gm quote | Yes |
+| TL-0039 | general | general | 100 | exceptional gm quote | Yes |
+
+### TL-0040 – TL-0072
+
+| ID | Unit | Archetype | Availability | Source class | Limited salvage | Equipment GM review | Category | Inventory IDs |
+|---|---|---|---|---|---|---|---|---|
+| TL-0040 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Vehicle & Repair | DZ-INV-01, DZ-INV-13, DZ-INV-08, DZ-INV-09, DZ-INV-12 |
+| TL-0041 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Vehicle & Repair | DZ-INV-01, DZ-INV-13, DZ-INV-08, DZ-INV-09, DZ-INV-12 |
+| TL-0042 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Vehicle & Repair | DZ-INV-01, DZ-INV-13, DZ-INV-08, DZ-INV-09, DZ-INV-12 |
+| TL-0043 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Vehicle & Repair | DZ-INV-01, DZ-INV-13, DZ-INV-08, DZ-INV-09, DZ-INV-12 |
+| TL-0044 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Vehicle & Repair | DZ-INV-01, DZ-INV-13, DZ-INV-08, DZ-INV-09, DZ-INV-12 |
+| TL-0045 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Vehicle & Repair | DZ-INV-01, DZ-INV-13, DZ-INV-08, DZ-INV-09, DZ-INV-12 |
+| TL-0047 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Vehicle & Repair | DZ-INV-01, DZ-INV-13, DZ-INV-08, DZ-INV-09, DZ-INV-12 |
+| TL-0048 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Vehicle & Repair | DZ-INV-01, DZ-INV-13, DZ-INV-08, DZ-INV-09, DZ-INV-12 |
+| TL-0049 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Vehicle & Repair | DZ-INV-01, DZ-INV-13, DZ-INV-08, DZ-INV-09, DZ-INV-12 |
+| TL-0050 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Vehicle & Repair | DZ-INV-01, DZ-INV-13, DZ-INV-08, DZ-INV-09, DZ-INV-12 |
+| TL-0051 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Farm & Garden | DZ-INV-04, DZ-INV-13, DZ-INV-05 |
+| TL-0052 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Farm & Garden | DZ-INV-04, DZ-INV-13, DZ-INV-05 |
+| TL-0053 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Farm & Garden | DZ-INV-04, DZ-INV-13, DZ-INV-05 |
+| TL-0054 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Farm & Garden | DZ-INV-04, DZ-INV-13, DZ-INV-05 |
+| TL-0055 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Farm & Garden | DZ-INV-04, DZ-INV-13, DZ-INV-05 |
+| TL-0056 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Farm & Garden | DZ-INV-04, DZ-INV-13, DZ-INV-05 |
+| TL-0058 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Farm & Garden | DZ-INV-04, DZ-INV-13, DZ-INV-05 |
+| TL-0059 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Farm & Garden | DZ-INV-04, DZ-INV-13, DZ-INV-05 |
+| TL-0060 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Farm & Garden | DZ-INV-04, DZ-INV-13, DZ-INV-05 |
+| TL-0061 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Farm & Garden | DZ-INV-04, DZ-INV-13, DZ-INV-05 |
+| TL-0062 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Farm & Garden | DZ-INV-04, DZ-INV-13, DZ-INV-05 |
+| TL-0064 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Farm & Garden | DZ-INV-04, DZ-INV-13, DZ-INV-05 |
+| TL-0065 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Farm & Garden | DZ-INV-04, DZ-INV-13, DZ-INV-05 |
+| TL-0066 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Farm & Garden | DZ-INV-04, DZ-INV-13, DZ-INV-05 |
+| TL-0067 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Outdoor & Off-grid | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| TL-0068 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Outdoor & Off-grid | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| TL-0069 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Outdoor & Off-grid | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| TL-0070 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Outdoor & Off-grid | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| TL-0071 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Outdoor & Off-grid | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| TL-0072 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Outdoor & Off-grid | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+
+| ID | Pricing category | Pricing class | Base points | Quote mode | Pricing GM review |
+|---|---|---|---|---|---|
+| TL-0040 | general | general | 64 | exceptional gm quote | Yes |
+| TL-0041 | general | general | 64 | exceptional gm quote | Yes |
+| TL-0042 | general | general | 40 | exceptional gm quote | Yes |
+| TL-0043 | general | general | 64 | exceptional gm quote | Yes |
+| TL-0044 | general | general | 40 | exceptional gm quote | Yes |
+| TL-0045 | general | general | 100 | exceptional gm quote | Yes |
+| TL-0047 | general | general | 24 | exceptional gm quote | Yes |
+| TL-0048 | general | general | 40 | exceptional gm quote | Yes |
+| TL-0049 | general | general | 100 | exceptional gm quote | Yes |
+| TL-0050 | general | general | 40 | exceptional gm quote | Yes |
+| TL-0051 | general | general | 40 | exceptional gm quote | Yes |
+| TL-0052 | general | general | 40 | exceptional gm quote | Yes |
+| TL-0053 | general | general | 40 | exceptional gm quote | Yes |
+| TL-0054 | general | general | 40 | exceptional gm quote | Yes |
+| TL-0055 | general | general | 40 | exceptional gm quote | Yes |
+| TL-0056 | general | general | 24 | exceptional gm quote | Yes |
+| TL-0058 | general | general | 64 | exceptional gm quote | Yes |
+| TL-0059 | general | general | 40 | exceptional gm quote | Yes |
+| TL-0060 | general | general | 64 | exceptional gm quote | Yes |
+| TL-0061 | general | general | 40 | exceptional gm quote | Yes |
+| TL-0062 | general | general | 40 | exceptional gm quote | Yes |
+| TL-0064 | general | general | 24 | exceptional gm quote | Yes |
+| TL-0065 | general | general | 24 | exceptional gm quote | Yes |
+| TL-0066 | general | general | 40 | exceptional gm quote | Yes |
+| TL-0067 | general | general | 40 | exceptional gm quote | Yes |
+| TL-0068 | general | general | 64 | exceptional gm quote | Yes |
+| TL-0069 | general | general | 40 | exceptional gm quote | Yes |
+| TL-0070 | general | general | 40 | exceptional gm quote | Yes |
+| TL-0071 | general | general | 40 | exceptional gm quote | Yes |
+| TL-0072 | general | general | 64 | exceptional gm quote | Yes |
+
+### TL-0074 – TL-0124
+
+| ID | Unit | Archetype | Availability | Source class | Limited salvage | Equipment GM review | Category | Inventory IDs |
+|---|---|---|---|---|---|---|---|---|
+| TL-0074 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Outdoor & Off-grid | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| TL-0075 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Outdoor & Off-grid | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| TL-0076 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Outdoor & Off-grid | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| TL-0077 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Outdoor & Off-grid | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| TL-0078 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Outdoor & Off-grid | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| TL-0081 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Electronics & Computing | DZ-INV-01, DZ-INV-09, DZ-INV-14 |
+| TL-0082 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Electronics & Computing | DZ-INV-01, DZ-INV-09, DZ-INV-14 |
+| TL-0083 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Electronics & Computing | DZ-INV-01, DZ-INV-09, DZ-INV-14 |
+| TL-0085 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Electronics & Computing | DZ-INV-01, DZ-INV-09, DZ-INV-14 |
+| TL-0086 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Electronics & Computing | DZ-INV-01, DZ-INV-09, DZ-INV-14 |
+| TL-0093 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Emergency & Field | DZ-INV-01, DZ-INV-02, DZ-INV-15 |
+| TL-0094 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Emergency & Field | DZ-INV-01, DZ-INV-02, DZ-INV-15 |
+| TL-0096 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Emergency & Field | DZ-INV-01, DZ-INV-02, DZ-INV-15 |
+| TL-0097 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Emergency & Field | DZ-INV-01, DZ-INV-02, DZ-INV-15 |
+| TL-0098 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Emergency & Field | DZ-INV-01, DZ-INV-02, DZ-INV-15 |
+| TL-0099 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Emergency & Field | DZ-INV-01, DZ-INV-02, DZ-INV-15 |
+| TL-0100 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Emergency & Field | DZ-INV-01, DZ-INV-02, DZ-INV-15 |
+| TL-0101 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Emergency & Field | DZ-INV-01, DZ-INV-02, DZ-INV-15 |
+| TL-0102 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Emergency & Field | DZ-INV-01, DZ-INV-02, DZ-INV-15 |
+| TL-0103 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Emergency & Field | DZ-INV-01, DZ-INV-02, DZ-INV-15 |
+| TL-0104 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Emergency & Field | DZ-INV-01, DZ-INV-02, DZ-INV-15 |
+| TL-0115 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Homeowner Basics | DZ-INV-01, DZ-INV-04, DZ-INV-10, DZ-INV-13, DZ-INV-03, DZ-INV-06, DZ-INV-11 |
+| TL-0116 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Homeowner Basics | DZ-INV-01, DZ-INV-04, DZ-INV-10, DZ-INV-13, DZ-INV-03, DZ-INV-06, DZ-INV-11 |
+| TL-0117 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Homeowner Basics | DZ-INV-01, DZ-INV-04, DZ-INV-10, DZ-INV-13, DZ-INV-03, DZ-INV-06, DZ-INV-11 |
+| TL-0118 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Homeowner Basics | DZ-INV-01, DZ-INV-04, DZ-INV-10, DZ-INV-13, DZ-INV-03, DZ-INV-06, DZ-INV-11 |
+| TL-0120 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Homeowner Basics | DZ-INV-01, DZ-INV-04, DZ-INV-10, DZ-INV-13, DZ-INV-03, DZ-INV-06, DZ-INV-11 |
+| TL-0121 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Homeowner Basics | DZ-INV-01, DZ-INV-04, DZ-INV-10, DZ-INV-13, DZ-INV-03, DZ-INV-06, DZ-INV-11 |
+| TL-0122 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Homeowner Basics | DZ-INV-01, DZ-INV-04, DZ-INV-10, DZ-INV-13, DZ-INV-03, DZ-INV-06, DZ-INV-11 |
+| TL-0123 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Homeowner Basics | DZ-INV-01, DZ-INV-04, DZ-INV-10, DZ-INV-13, DZ-INV-03, DZ-INV-06, DZ-INV-11 |
+| TL-0124 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Homeowner Basics | DZ-INV-01, DZ-INV-04, DZ-INV-10, DZ-INV-13, DZ-INV-03, DZ-INV-06, DZ-INV-11 |
+
+| ID | Pricing category | Pricing class | Base points | Quote mode | Pricing GM review |
+|---|---|---|---|---|---|
+| TL-0074 | general | general | 24 | exceptional gm quote | Yes |
+| TL-0075 | general | general | 40 | exceptional gm quote | Yes |
+| TL-0076 | general | general | 64 | exceptional gm quote | Yes |
+| TL-0077 | general | general | 64 | exceptional gm quote | Yes |
+| TL-0078 | general | general | 40 | exceptional gm quote | Yes |
+| TL-0081 | general | general | 100 | exceptional gm quote | Yes |
+| TL-0082 | general | general | 40 | exceptional gm quote | Yes |
+| TL-0083 | general | general | 64 | exceptional gm quote | Yes |
+| TL-0085 | general | general | 24 | exceptional gm quote | Yes |
+| TL-0086 | general | general | 40 | exceptional gm quote | Yes |
+| TL-0093 | general | general | 24 | exceptional gm quote | Yes |
+| TL-0094 | general | general | 24 | exceptional gm quote | Yes |
+| TL-0096 | general | general | 64 | exceptional gm quote | Yes |
+| TL-0097 | general | general | 100 | exceptional gm quote | Yes |
+| TL-0098 | general | general | 100 | exceptional gm quote | Yes |
+| TL-0099 | general | general | 24 | exceptional gm quote | Yes |
+| TL-0100 | general | general | 40 | exceptional gm quote | Yes |
+| TL-0101 | general | general | 100 | exceptional gm quote | Yes |
+| TL-0102 | general | general | 64 | exceptional gm quote | Yes |
+| TL-0103 | general | general | 100 | exceptional gm quote | Yes |
+| TL-0104 | general | general | 64 | exceptional gm quote | Yes |
+| TL-0115 | general | general | 40 | exceptional gm quote | Yes |
+| TL-0116 | general | general | 24 | exceptional gm quote | Yes |
+| TL-0117 | general | general | 24 | exceptional gm quote | Yes |
+| TL-0118 | general | general | 16 | exceptional gm quote | Yes |
+| TL-0120 | general | general | 64 | exceptional gm quote | Yes |
+| TL-0121 | general | general | 64 | exceptional gm quote | Yes |
+| TL-0122 | general | general | 24 | exceptional gm quote | Yes |
+| TL-0123 | general | general | 24 | exceptional gm quote | Yes |
+| TL-0124 | general | general | 40 | exceptional gm quote | Yes |
+
+**GM ONLY — END**
