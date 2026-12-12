@@ -1677,3 +1677,12 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `Rules/Optional-and-Configuration/F28-Complexity-and-Optional-Rules.md` — `661f6d2ea989527dbe1d39fc569e21b862ea76d5`
 
 Destination `Rules and Mechanics/Optional Rules.md`, commit `75bf94326d712221b70fc0af03d189b432b2e6cf`. Complete file readback matched the submitted text at the commit and on main. F27 package contract, F28.12 selection and dependency clauses. Preserved indirect dependencies, cycles, missing approvals, version ranges, campaign copy and orphan checks. Implementation, import and export instructions and tests excluded. Mixed manifest row remains partial. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover F12B condition effects and vehicle records — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `Rules/Combat-and-Health/F12B-Conditions-Area-Effects-and-Vehicles.md` — `b53012a98ff445c5f74c07fd59cbfed689baa605`
+
+Destination `Rules and Mechanics/Combat.md`, commit `eb1b21fc40b19b43eb231f0e06b618ab0765df2b`. Complete file readback matched the submitted text at the commit and on main. Section 1 including 12 conditions, five consciousness rules and the December 10 feasibility and cap sequence. Section 4 includes nine vehicle records, driving, Hull states and separate damage accounting. Partial only. Sections 2–3, attack and collision procedures, full judgment register and tests not included. The older F12B pointer remains historical. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
