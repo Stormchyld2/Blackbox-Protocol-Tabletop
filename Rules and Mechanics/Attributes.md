@@ -1,5 +1,13 @@
 # Attributes
 
+## Reading the sheet — owner ruling, 2026-12-12
+
+Record **Base** and **Modifier** for each attribute. Base is the current underlying score after allocation, any legal age trade and permanent advancement. Modifier is the signed total of applicable authorized adjustments. Write 0 when none apply. Keep the sources and durations with the relevant conditions.
+
+**Effective = Base + Modifier.** A Base of 65 with +3 gives 68. With −3 it gives 62. When the adjustment ends, remove it and refresh dependent values. Never add an adjustment already included in Base.
+
+Use the effective score for raw attribute checks and derived statistics, including carry capacity. Apply a check’s difficulty separately and only once. Use Base for creation limits and the underlying general skill base (65 gives floor(65/2) = 32). The alternative-attribute rule still compares half the effective alternative with half the underlying default, rounding each down. No extra modifier is generated from the score.
+
 Migration in progress. Allocation authority is preserved below.
 
 Source: [Mechanics/Characters/F07.2-F07.12-Character-Creation-Requirements.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Mechanics/Characters/F07.2-F07.12-Character-Creation-Requirements.md) · blob `468897e7ffd2a70290182a239b0a86c11eff5619`.
