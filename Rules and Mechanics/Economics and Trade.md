@@ -2,6 +2,16 @@
 
 Migration draft. Original approval and playtest statuses retained. Core, Signal Lost and Dead Zone retain their distinct economic procedures. The later dated rulings control conflicting earlier working defaults. All values are fictional game references. Historical validation notes are provenance, not a claim of completeness. Final cross-subject reconciliation remains pending.
 
+### Catalogue lookup across eras
+
+| Lookup | How to read the retained inventory |
+|---|---|
+| Core and Signal Lost | Match the product ID before consulting a listing. The shared retained set has 2,059 products and 2,145 listings. A second listing or an era-specific market reference does not create a second product. Apply the current era’s access and supply tests separately. |
+| Dead Zone legacy | Match the inherited ID in [Dead Zone Inventory](../Inventory/Dead%20Zone%20Inventory.md) before consulting the supplier link. Apply the campaign date and local availability. The 450 records and 2,417 links do not establish a seller’s stock or a BVU conversion. |
+| Dead Zone local | Of 176 provisional local identities, 173 have separate price entries. DZ-LOCAL-030, DZ-LOCAL-112 and DZ-LOCAL-147 are aliases. Follow the referenced identity without adding another price or counting stock twice. The 265 local links are separate from legacy links. |
+
+**Source limits.** The consolidated legacy reference cites Core ccd2f04 and its master cites 041afb6. The pinned comparison used blob 63b82a3. The twenty shared product fields agree in the retained comparison (Migration Register, 38cbd49). This does not settle revision authority. Check disclosure separately for each source. A price or a listing cannot release GM-only information. Leave conflicting visibility flags and held barter values unresolved.
+
 Source: [Rules/World-Systems/F18-Economics-and-Trade.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Rules/World-Systems/F18-Economics-and-Trade.md) · blob `604e6a995c40cfc6801ac7ed058aa2a7831abd4f`.
 
 # F18 Economics and Trade
