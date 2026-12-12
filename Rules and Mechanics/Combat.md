@@ -189,3 +189,63 @@ Force clashes are a story tool for the GM to decide *who wins and what it costs*
 Items 4–6 are retained as approved for provisional tabletop use during publication readiness; approval does not constitute balance validation. No numerical changes were made.
 
 **GM ONLY — END**
+
+
+---
+
+## F12B — Conditions and vehicle records
+
+**Approved 2026-11-30. Playtesting required.** The (P) markers identify approved judgment calls. The penalty order below carries the later author decision.
+
+### 1. Conditions
+
+A condition is a short-lived state with a fixed effect, a cause and an end. Conditions apply as ordinary situational modifiers: distinct conditions stack on the D100 target as R03 modifiers, the same condition never stacks with itself, and a target already below 1 is clamped to 1 only after all modifiers are summed. Injury penalties (F13) and stress bands (F14) remain separate and are not duplicated here. If summed penalties exceed −40 the GM should rule the task infeasible.
+
+**Penalty cap and evaluation order (author decision 2026-12-10; Quick Start, Casual and Standard presets).** Advanced and Simulation keep the existing cumulative penalties with no −30 cap (the −40 infeasibility rule above still applies); Custom follows its selected modules. In Quick Start, Casual and Standard, resolve in this order: (1) **Feasibility first.** Judge the situation on the *raw, uncapped* penalties; if the raw sum exceeds −40 (or the fiction makes the task impossible) the task is infeasible and no roll is made. The cap below never converts an infeasible situation into a roll. (2) **Cap.** Add the injury penalty (highest once), stress band penalty (highest once) and condition penalties; their combined modifier cannot be worse than **−30**. (3) **Difficulty.** Apply the R03 task difficulty separately, not counted toward the −30. (4) Add bonuses, clamp the target to 1–99 and roll. Worked case: raw injury −30, stress −20, condition −10 is −60, so the task is infeasible; raw injury −20, stress −10, condition −10 is −40 (not over −40), capped to −30, then difficulty applies.
+
+| Condition | Effect | Ends |
+|---|---|---|
+| **Prone** | The prone character takes −10 on Close Combat attacks and DEX evasion. Attackers at engaged get +10 against them. Ranged attacks from far or beyond take −10 against a prone target (low profile). Cover rules apply normally. | Standing costs the movement allowance. Dropping prone is incidental and free. |
+| **Dim light** | −10 on tasks that rely on sight. | When lighting improves. |
+| **Dark** | −20 on tasks that rely on sight. | Light source, dawn, power restored. Matches hazard H-22. |
+| **Blinded** | Sight-based tasks infeasible. Attacks need a known position by sound or contact and take −30; ranged attacks beyond near are infeasible. | Source sets duration; flash effects last until the end of the character's second turn after exposure. |
+| **Deafened** | Hearing-dependent tasks infeasible; −10 to PER checks that rely on sound; cannot receive spoken orders unless seen. | Source sets duration. |
+| **Dazed** | −10 to all checks and no reaction until the end of the character's next turn. | End of next turn. |
+| **Burning** | At the start of each of the burning character's turns: one D20 environmental harm roll, Moderate profile, no degree bonus; armor counts only if it protects against fire and heat. | A main action to put it out: routine with water, sand or a smothering cloth in reach; otherwise one standard D100 Athletics check. Leaving the fire source alone does not end it. |
+| **Held and Restrained** | As F12 grappling. | As F12. |
+| **Suppressed** | −10 to attacks while pressure lasts. | As F12 (shooter's next turn). |
+| **Exhausted** | Zero stamina blocks strenuous activity. | As F13. |
+| **Helpless** | Cannot act or react; attacks against a helpless character at engaged range are **routine** (no attack roll), resolve as a standard success (degree bonus +0) and then roll harm normally. | Condition that caused helplessness ends. |
+| **Unconscious** | Helpless, unaware, cannot perceive events. See below. | See below. |
+
+**Unconscious and incapacitated.** F13 says to record consciousness separately; this is how:
+
+- A character reduced to zero HP is **unconscious if unstable** (severe or critical injury, or an established life-threatening condition) and **conscious but incapacitated if stable**. Incapacitated characters cannot take ordinary actions but can speak a few words and perceive their surroundings. (P)
+- A character knocked out by a non-injury cause (gas, sedative, strangulation, a concussive effect the source declares) is unconscious for the duration the source sets. (P)
+- An unconscious character regains consciousness when stabilized and at least one hour has passed, or when HP is restored above zero, whichever comes first, and remains incapacitated at zero HP until recovery restores HP. (P)
+- An adjacent character can use a main action to wake a character put to sleep or stunned by a non-injury cause; this is routine unless a drug or poison is involved, in which case the exposure rules (F13) apply. Waking an unstable unconscious character needs stabilization first.
+- Nonlethal intent still follows F12: noninjurious effects spend stamina, not HP, and "knocked out" by declaration alone is not a harm substitute.
+
+### 4. Vehicle records, driving and Hull states
+
+**Vehicle record.** A vehicle has a **Hull** pool (integer, like HP), a **Hull armor** 0–3 (against Projectile and Impact only), a **speed class** (Slow = Low, Urban = Moderate, Road = High, Highway = Extreme, used for collision harm), and whether it is **enclosed** or **open**.
+
+| Vehicle | Catalogue | Hull | Hull armor | Top speed class | Cover |
+|---|---|---:|---:|---|---|
+| Bicycle | EQ-108 | 2 | 0 | Slow | Open |
+| Electric bicycle | EQ-109 | 3 | 0 | Slow | Open |
+| Motorcycle | EQ-110 | 6 | 0 | Road | Open |
+| All-terrain vehicle | EQ-115 | 8 | 0 | Urban | Open |
+| Passenger car | EQ-111 | 12 | 1 | Highway | Enclosed |
+| Pickup truck | EQ-112 | 14 | 2 | Highway | Enclosed |
+| Cargo van | EQ-113 | 14 | 2 | Road | Enclosed |
+| Farm tractor | EQ-114 | 16 | 2 | Slow | Open |
+| Rowboat or canoe | EQ-116 | 4 | 0 | Slow | Open |
+
+All values are approved judgment calls (P), on the same 2–20 range as character HP.
+
+**Driving.** Holding a course on a clear road is routine and uses the movement allowance. Maneuvering in a consequential situation (pursuit, evasion, ramming) uses the driver's main action. In a chase, the opposed check is the one F12 already defines. A vehicle two or more speed classes faster than the other keeps or breaks contact without rolling (routine); the slower vehicle cannot close at all.
+
+**Hull states.** At half Hull or less the vehicle is **damaged**: −10 to Vehicle Operation. At zero Hull it is **disabled**: it coasts to a stop within the round and the chase ends; repair uses F21 and Mechanics. Wrecked (not repairable by ordinary means) is a GM judgment for demolition and fire. Hull recovers only through repair.
+
+Vehicle damage never double-counts: harm to Hull and harm to occupants are separate events from one roll.
