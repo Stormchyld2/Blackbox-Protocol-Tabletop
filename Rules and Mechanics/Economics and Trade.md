@@ -267,7 +267,7 @@ A limit is a ceiling on what one buying group may buy from one market in a rolli
 | Vehicles and major assets | by sale | one per group per sale, documented use | the same | the same, and only through an identified seller |
 | Institutional and faction allocations (any R or Ra item sold under an allocation) | the allocating body's own quota | the allocating body's own quota | the allocating body's own quota | the allocating body's own quota |
 
-A day of the group's need for food and water is what F20 sets for the group's members. A "documented use" is a recorded purpose in play (a vehicle to be driven, a tool to be used), not a promise. These are the standard defaults; the GM may override a limit for a specific market as a legitimate override of a standardized default and tells players when the change is visible to them.
+A day of the group's need for food and water is what F20 sets for the group's members. For food sold by package or gross weight, use the applicable approved ration-equivalent lookup, including [F20A §5c-ii](Agriculture.md#5c-ii-r-02--additional-food-conversions-author-approved-2026-12-12). Compare the exact converted quantity with the group's remaining allowance; retain the seller's sale-unit and stock restrictions. A "documented use" is a recorded purpose in play (a vehicle to be driven, a tool to be used), not a promise. These are the standard defaults; the GM may override a limit for a specific market as a legitimate override of a standardized default and tells players when the change is visible to them.
 
 ## 4. Selling to a market
 
