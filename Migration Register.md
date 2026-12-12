@@ -1952,3 +1952,52 @@ Plan commit `f601c44b431d74730c681b018daa20805a688516` verified at its revision 
 - `Rules/World-Systems/F25-Anomalies-and-Optional-Horror.md` · `7dbdbf24561cd8d25e7eec322ec1f073917cea46`
 
 Gate A remains open on PP-007. The next phase and its potential owner decisions have not been started.
+
+
+### Phase 2 character creation and competency coverage checkpoint — 2026-12-12
+
+Owner authorized Phase 2 with PP-007 retained as a documented blocker. Starting checkpoint `7e4e70e`. Only the noncanonical playtest sheets, their two setup scenes and this register changed. Approved Core profiles and pre-existing exclusions remain intact. No new mechanics, authority transfer or publication changes.
+
+#### PP-001 and PP-002 — verified for playtest setup
+
+- [Pregenerated Characters](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/commit/8cea8d3760850a910263fc165e1c239118cb3859) · `8cea8d3760850a910263fc165e1c239118cb3859`
+- [Human Playtest](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/commit/c8bb5bc7a0f477f2521bbfd5f5f59ac41fc13b18) · `c8bb5bc7a0f477f2521bbfd5f5f59ac41fc13b18`
+
+Both files matched the submitted text at their commits and on main. Rechecked both together at the second commit. Material before file 08 is unchanged. Only B1.2 and C1.1 changed in the facilitator package.
+
+| Sheet | Attributes | Primary | Secondary points to assign | Occupational budget | Personal general allocated | Personal competency budget | Printed skills recomputed |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| B-1 | 350 | 80 | 1 × 20 | 100 | 100 | 15 | 11 |
+| B-2 | 350 | 80 | 1 × 20 | 100 | 100 | 15 | 8 |
+| B-3 | 350 | 80 | 1 × 20 | 100 | 100 | 15 | 10 |
+| C-1 | 350 | 60 | 2 × 20 | 100 | 100 | 20 | 12 |
+| C-2 | 350 | 60 | 2 × 20 | 100 | 100 | 20 | 8 |
+| C-3 | 350 | 60 | 2 × 20 | 100 | 100 | 20 | 11 |
+| C-4 | 350 | 60 | 2 × 20 | 100 | 100 | 20 | 12 |
+
+All 72 printed pre-secondary skill values matched the governing attribute base plus the primary and personal general allocations. All eleven secondary slots are explicit (220 points). The corrected personal competency budgets restore 55 available points across seven characters. They are not automatic awards. At the table, document actual backgrounds, distribute each 10/5/5 across three distinct relevant skills, enforce the occupational +30 and underlying 85 caps and update affected values. No unrecorded career histories or fixed skill choices were invented. CD-01 requires no new mechanical decision for these player-completed sheets. Final player choices, access and prerequisites still require table validation. No transition grants or kit changes. PP-005 remains separate.
+
+#### PP-006 — coverage verified, assessment transfer blocked
+
+All 550 unique roster IDs match the pinned original. All 2,750 numeric progression rows match their shared complexity tables. The source has 550 resource and revised evidence records. The prior full-file assessment transfer remains blocked. No retry, substitution or credit for those 550 detailed assessments. The separate training appendix has 310 title-matched scope and resource summaries, not full individual assessment rubrics. Every one of the 1,023 retained practice links points to a summary. The 347 distinct withheld occupation/competency pairs have zero overlap with the retained pairs. The earlier 65 held adaptation scenarios remain excluded.
+
+**Lookup by competency ID.** Combine the prefix with a hyphen and the three-digit suffix. Listed IDs lack a resource summary in the training appendix. All other roster IDs in that prefix have a summary only. The last column is a coverage classification, not an eligibility rule.
+
+| Prefix | Roster | Summary present | Summary absent | Absent suffixes |
+|---|---:|---:|---:|---|
+| G | 200 | 154 | 46 | 003, 007, 017, 018, 022, 027, 029, 033, 037, 038, 044, 045, 046, 052, 060, 064, 066, 068, 069, 075, 083, 096, 100, 106, 112, 114, 118, 125, 126, 136, 162, 163, 167, 168, 171, 172, 173, 175, 176, 177, 179, 180, 192, 193, 195, 197 |
+| P | 150 | 61 | 89 | 001, 004, 006, 007, 009, 011, 013, 014, 015, 016, 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029, 030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 042, 044, 045, 046, 048, 049, 050, 053, 056, 058, 065, 066, 067, 069, 070, 072, 074, 077, 078, 085, 097, 100, 102, 104, 105, 106, 107, 108, 109, 110, 112, 115, 116, 117, 118, 119, 122, 123, 124, 125, 127, 128, 129, 130, 131, 132, 137, 140, 142, 143, 144, 146, 147, 148, 150 |
+| SL-G | 35 | 21 | 14 | 001, 003, 005, 010, 013, 014, 019, 022, 024, 025, 029, 032, 033, 035 |
+| SL-P | 15 | 4 | 11 | 001, 002, 003, 005, 006, 007, 009, 011, 012, 013, 015 |
+| DZ-G | 120 | 62 | 58 | 003, 006, 007, 010, 011, 013, 016, 018, 019, 022, 024, 026, 027, 028, 029, 030, 031, 033, 038, 039, 042, 043, 045, 046, 048, 050, 053, 054, 058, 060, 061, 063, 073, 077, 078, 082, 083, 084, 091, 092, 093, 094, 095, 096, 097, 098, 099, 100, 101, 103, 104, 110, 111, 113, 115, 116, 117, 118 |
+| DZ-P | 30 | 8 | 22 | 002, 003, 004, 005, 007, 008, 009, 010, 012, 015, 017, 018, 019, 020, 021, 022, 023, 025, 026, 027, 029, 030 |
+| Total | 550 | 310 | 240 | |
+
+Advancement and Training, Competencies and Occupations matched the starting checkpoint exactly. The source evidence exists, so no new mechanical ruling is requested for the blocked records. PP-006 remains open for full assessment coverage and PP-007 remains blocked. No claim of human playtest or complete competency certification.
+
+**Authority checked** · `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `Mechanics/Characters/F07.2-F07.12-Character-Creation-Requirements.md` · `468897e7ffd2a70290182a239b0a86c11eff5619`
+- `Mechanics/Characters/F08-Occupational-Framework.md` · `807037ce31959ee77e3e4ca3ac51ba42e0d2e5c7`
+- `Development/DESIGN-NOTES.md` · `e6530996cc1ce96d8a65fa3802650baa477e73e5`
+- `Mechanics/Characters/SKILL-NOTES.md` · `ae0330117c089369f6b0dc60b603da24bf483277`
