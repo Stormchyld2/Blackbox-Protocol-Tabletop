@@ -1440,3 +1440,12 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `Mechanics/Crafting-and-Construction/CRAFTING-MATERIALS-AND-DISCIPLINES.json` — `e599d4293cb106e8c0472c12fe50b52e57ad026e`
 
 Destination `Rules and Mechanics/Crafting.md`, commit `bf99f3f87e56efb1128bc9203dbeba3e16542aad`. Complete file readback matched the submitted text at the commit and on main. 17 discipline reference sets and 85 material records. Existing discipline overview retained. No stock, conversion or pricing approval. Paper rendering omits schema metadata. Dashes represent absent values. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover container and package crosswalk — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `Mechanics/Crafting-and-Construction/CRAFTING-MARKETPLACE-CROSSWALK.json` — `dfd04fe8b595d3b8573370384ca33dc8d0a6018c`
+
+Destination `Rules and Mechanics/Crafting.md`, commit `583538d0a667db7af8f30e244b8adcdbc87e5792`. Complete file readback matched the submitted text at the commit and on main. Ten conditional container records and 45 unresolved references. No unconditional consumable conversion. The 945-item source count remains historical. Paper rendering omits schema metadata. Dashes represent absent values. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
