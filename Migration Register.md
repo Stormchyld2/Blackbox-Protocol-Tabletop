@@ -1431,3 +1431,12 @@ Destination `Rules and Mechanics/Advancement and Training.md`, commit `f2e9758ba
 - O-349 — G-027
 
  Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover crafting disciplines and material lots — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `Mechanics/Crafting-and-Construction/CRAFTING-MATERIALS-AND-DISCIPLINES.json` — `e599d4293cb106e8c0472c12fe50b52e57ad026e`
+
+Destination `Rules and Mechanics/Crafting.md`, commit `bf99f3f87e56efb1128bc9203dbeba3e16542aad`. Complete file readback matched the submitted text at the commit and on main. 17 discipline reference sets and 85 material records. Existing discipline overview retained. No stock, conversion or pricing approval. Paper rendering omits schema metadata. Dashes represent absent values. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
