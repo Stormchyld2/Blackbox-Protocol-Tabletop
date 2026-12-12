@@ -249,3 +249,22 @@ All values are approved judgment calls (P), on the same 2–20 range as characte
 **Hull states.** At half Hull or less the vehicle is **damaged**: −10 to Vehicle Operation. At zero Hull it is **disabled**: it coasts to a stop within the round and the chase ends; repair uses F21 and Mechanics. Wrecked (not repairable by ordinary means) is a GM judgment for demolition and fire. Hull recovers only through repair.
 
 Vehicle damage never double-counts: harm to Hull and harm to occupants are separate events from one roll.
+
+
+---
+
+## Grappling and restraint (streamlined)
+
+At engaged range, a character may use their **main action** to grab an opponent instead of inflicting harm. Resolve a Close Combat D100 check against the defender's eligible declared reaction (Close Combat or DEX evasion), using the ordinary opposed-check rules. If the defender cannot react, use the ordinary Close Combat check. An attacker who succeeds and strictly wins establishes a **hold**; otherwise no hold is established. Contextual attribute adjustments and assistance use the existing resolution rules, not special grapple bonuses.
+
+A **held** character cannot move away from the holder, but may still act and defend when fictionally feasible. The holder must keep contact and has a hand or equivalent occupied; either participant becoming unable to maintain the hold ends it. A holder can release the hold at any time. Do not add an automatic penalty to all of the held character's checks or a new condition track.
+
+To **escape**, the held character spends a main action on Close Combat or an applicable Athletics check opposed by the holder's Close Combat. Use normal success-category and margin comparison; ties leave the hold in place. A holder may spend a later main action attempting to **restrain** the target, resolved as another ordinary opposed Close Combat check. On a win, the target is restrained: they cannot move freely or take actions requiring free limbs, but can attempt escape using the same opposed procedure when feasible. No automatic −20 escape penalty or blanket loss of reactions; the GM determines what actions remain physically feasible.
+
+Applying rope or other restraints to a cooperative or incapacitated target is routine when circumstances permit. Escaping a secured physical restraint uses the existing skill and extended-task rules when uncertain; the GM sets difficulty and time from the fictional situation, without a grapple-specific progress pool. Striking a held character uses normal attack, defense, and D20 harm rules; a hold does not automatically cause damage. No new dice, free attacks, or mandatory repeated maintenance rolls.
+
+## Chases (existing subsystem, D100)
+
+Use engaged, near, far and out-of-reach bands. Set the initial band from the fiction. In each consequential chase round, quarry and pursuer each make **one D100 opposed check**: Athletics on foot, Vehicle Operation in vehicles, or the appropriate riding skill for mounts. Compare using the normal opposed-check procedure. Quarry wins: move one band farther apart; pursuer wins: move one band closer; tie or both fail: no change. At out of reach, the quarry escapes for now. At engaged, the pursuer can attempt a grab or attack on a subsequent turn under the usual action economy.
+
+Apply ordinary terrain, assistance, movement and feasibility rules. An overwhelmingly faster participant may make pursuit routine or impossible without rolling. If the quarry breaks line of sight at far, they may attempt an ordinary opposed Stealth versus Search or applicable perception check to escape. Do not add a chase-specific speed bonus, stamina cost per round, obstacle die or progress track. Longer pursuit uses the existing time, fatigue and travel rules. A chase causes **no automatic damage**; collisions or falls, if they occur, use the D20 environmental harm procedure.
