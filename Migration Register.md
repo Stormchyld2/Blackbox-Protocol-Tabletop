@@ -1704,3 +1704,13 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `Publications/Divergent-Futures/DIVERGENT-FUTURES.md` — `42a9d233846d1012cb4814e09e834b90574c7e23`
 
 Destination `Game Master/Campaign Management.md`, commit `0c714b7a996267f574f1e5a0ca8509b4a0683e0c`. Complete file readback matched the submitted text at the commit and on main. GM publication brief only. Preserves shared-start preference, printable materials, character options and recovery paths. No new campaign, release or change of authority. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover Equipment Compendium draft conventions — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `Publications/Equipment-Compendium/EQUIPMENT-COMPENDIUM.md` — `dda3bdc75f07611ef8a458e49fa7450a01a4b3d1`
+- `Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md` — `cd24eecb687b66de3a842a8840bc46620968db14`
+
+Destination `Rules and Mechanics/Inventory Rules.md`, commit `533dc5851929a3258a07ccc83d8dabb2a534a70d`. Complete file readback matched the submitted text at the commit and on main. Preserves historical 145-item draft versus 146-archetype reference and differing load-unit wording without resolution. Catalogue not imported as new products. Weapon-specific material excluded. No certification. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
