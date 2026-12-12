@@ -2165,3 +2165,26 @@ Preliminary audit baseline 031e9c2a2b48e86d56c878d5eddb762ab0af6b2c preserved. N
 - PA-07 corrected. B1.6 takes two days including shelter. With ordinary consumption the three travelers have one day of water left. Only the B1.7 detour consumes it. Day three is supplied.
 - PA-08 corrected. B1.4 quotes SKU-0155 without posting. B1.5 settles once and transfers one iron on delivery, or leaves the ledger unchanged if no sale occurs.
 - PA-03 remains open. No approved five-pound EXP-0017 conversion located in F20 Block 5, F20A Agriculture §5a or pinned PACKAGED-FOOD-RATIONS.json (e5bd6fe). The $9.74 quote does not establish days of need under F18C §3. An approved package conversion is still needed to verify the default limit. No ration amount inferred.
+
+### PA-03 and PA-04 — Reconcile approved food references and package dependencies — 2026-12-12
+
+After 6167cf1. PA-03 remains open. PA-04 reference corrections apply C5 (2026-12-10) in Agriculture §5c-i and Human Playtest C1.2/RF-12. Checked 26 records against pinned blob ec7cb4a, including 31 variant quantities across 23 energy records, two fodder exclusions and one contents-only lot. F20 Block 5 item 8 governs EQ-077 (1.8 rations) and EQ-078 (2.0655 per case, 0.172125 per can). Corrected all ten affected F21 references. Energy does not establish usable ingredient weight.
+
+#### PA-03 and PA-04 conversion decisions
+
+| Catalogue ID and item | Listed quantity | Required conversion | Rule | Approved for this use? | Evidence or decision needed |
+|---|---|---|---|---|---|
+| EXP-0017 · rice | 5 lb bag | Rations per bag for group purchase limit | F18C §3, F20 Block 5 §8, F20A Agriculture §5a | None located | Approve documented edible energy for this package. Price and generic grain values do not establish it. |
+| DZ-LOCAL-059 · fresh fish | lb, whole form only | Gross to edible weight before species lookup | Agriculture §5c-i | Edible references only | Approve a documented yield if whole weight is used |
+| DZ-LOCAL-140 · seasonal shellfish | lb shucked, in-shell equivalent unspecified | In-shell to edible weight | Agriculture §5c-i | Shucked only | Approve a documented yield only if gross in-shell lots are needed |
+| EQ-089 · Seed packet set | 4 oz set | Packet and viable seed counts separately (MAT-067 · MAT-068) | F21 | No for crafting | Verify packet contents and viable counts |
+| EQ-124 · Livestock feed | 50 lb bag | Usable feed oz by species (MAT-073) | F21 | No for crafting | Verify net suitable feed and species |
+| EQ-129 · Fertilizer or compost supply | 40 lb bag | Mature compost oz (MAT-071) | F21 | No for crafting | Verify composition and mature compost quantity. No fertilizer substitution |
+| EQ-143 · Spare parts bundle (generic) | 5 lb bundle | Compatible parts and fasteners by count (MAT-045 · MAT-021) | F21 | No for crafting | Identify and count each usable component |
+| EQ-046 · Duct tape and zip ties | 1 lb assortment, one roll plus ties | Compatible fasteners by count (MAT-021) | F21 | No for crafting | Verify tie type and count. No blanket equivalence |
+| EQ-078 · Canned food | 12 lb case, 12 cans | Compatible prepared ingredient oz (MAT-056) | F21 | No for crafting | Verify net ingredient and recipe fit |
+| EQ-077 · Emergency food rations | 2 lb pack, nine bars | Compatible prepared ingredient oz (MAT-056) | F21 | No for crafting | Verify net ingredient and recipe fit |
+| EQ-008 · Antenna and cable kit | 1 lb kit | Compatible detachable cables by count (MAT-040) | F21 | No for crafting | Verify detachable contents and avoid double credit |
+| EQ-071 · Water filter (pump or squeeze) | 8.2 oz kit or 3 oz filter only | Compatible replacement elements by count (MAT-042) | F21 | No for crafting | Verify removable element and compatibility. No device equivalence |
+
+F21 means Crafting, Block 4 and proposed container and package crosswalk. Each EQ row groups the five corresponding SKU entries under Unresolved package references (45 distinct SKUs). Quantities are F17 Inventory Rules references, not usable yields. Verify each lot first. Author approval is needed for a standard conversion if desired, not to leave a package unconverted. Keep the ten conditional reusable container references separate. DZ-LOCAL-040 requires identified contents and DZ-LOCAL-041/060 require matching variants. No generic averages, new grants or pricing changes.

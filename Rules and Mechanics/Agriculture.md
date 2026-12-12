@@ -6,7 +6,7 @@ Source: [Rules/World-Systems/F20A-Agricultural-Production-Procedure.md](https://
 
 # F20A — Agricultural production procedure (reference parameters approved 2026-12-07; conversion method, shortage handling and livestock structure approved 2026-12-08; biological and food-energy values PROPOSED, revision 5)
 
-Status: **Proposed (P) for the food values in 5a and 5c and for the biological figures in section 6. Approved 2026-12-08: the conversion method (kcal per sale unit divided by 2,000, section 5a), the shortage handling mode clarification (section 5b) and the livestock structure with its documented limits (section 6). The reference parameters (2,000 kcal production ration, 266 usable worker-days, 40% household share, 1.25/1.00/0.60/0.20 condition multipliers, 10% annual carry loss, yields, seed, processing and storage losses, method multipliers, crop mix, 1.5 holding factor, household maintenance and draft-animal assumptions) were approved by the author on 2026-12-07 as adjustable reference defaults. The 20% planning margin is a planning assumption, not a rule. Sections 5a, 5b and 6 (conversions, shortage handling, livestock) are Proposed (P) and await approval.** Revision 2 (2026-12-07) replaces the first abstract draft, which the creator rejected as a baseline (a two-worker household of four consumed 364 of 365 labor days). Parameters now come from cited historical labor and yield data for human-powered farming where available, and from stated assumptions otherwise; each is tagged in [F20A-REVISION-FOR-APPROVAL-2026-12-07.md](../../Development/Audits/F20A-REVISION-FOR-APPROVAL-2026-12-07.md). F20 owns food units and stock accounting, F17 physical stock, F21 and F22 production projects and facilities, F18 sales. No real-world farming instructions are given.
+Status: **See §5a for the nine staple references and §5c-i for the later C5 approvals. Section 6 biological figures remain proposed. Approved 2026-12-08: the conversion method (kcal per sale unit divided by 2,000, section 5a), the shortage handling mode clarification (section 5b) and the livestock structure with its documented limits (section 6). The reference parameters (2,000 kcal production ration, 266 usable worker-days, 40% household share, 1.25/1.00/0.60/0.20 condition multipliers, 10% annual carry loss, yields, seed, processing and storage losses, method multipliers, crop mix, 1.5 holding factor, household maintenance and draft-animal assumptions) were approved by the author on 2026-12-07 as adjustable reference defaults. The 20% planning margin is a planning assumption, not a rule. The dated decisions above supersede the earlier proposal labels within their stated scope.** Revision 2 (2026-12-07) replaces the first abstract draft, which the creator rejected as a baseline (a two-worker household of four consumed 364 of 365 labor days). Parameters now come from cited historical labor and yield data for human-powered farming where available, and from stated assumptions otherwise; each is tagged in [F20A-REVISION-FOR-APPROVAL-2026-12-07.md](../../Development/Audits/F20A-REVISION-FOR-APPROVAL-2026-12-07.md). F20 owns food units and stock accounting, F17 physical stock, F21 and F22 production projects and facilities, F18 sales. No real-world farming instructions are given.
 
 ## 1. Units
 - **Ration unit** (F20): one person-day of food, defined for this procedure as **2,000 kcal** from a balanced diet (assumption).
@@ -49,7 +49,7 @@ Three units are kept apart. **Production rations** are what the field model yiel
 | Dried peas | DZ-LOCAL-043 | lb | 1.25 | 0.775 | 1.61 |
 | Eggs | DZ-LOCAL-046 | dozen | 2.00 | 0.420 | 4.76 |
 
-The catalogue values are reported, not changed: potatoes (about 4.3 BVU per ration-equivalent) and eggs cost much more per unit of energy than grain (about 1.3), because the catalogue prices them as foods, not as energy. Foods in the catalogue with no approved energy basis (26 items, for example dried meat, honey, hay) are **not converted** by this table. Proposed energy bases for all 26, with sources, are in section 5c; they stay Proposed until the author accepts them.
+The catalogue values are reported, not changed: potatoes (about 4.3 BVU per ration-equivalent) and eggs cost much more per unit of energy than grain (about 1.3), because the catalogue prices them as foods, not as energy. For the other 26 records use §5c-i. Preserve the separate status of the §5a values.
 
 ## 5b. When production falls short (approved 2026-12-08 as a mode clarification; no new hunger system)
 **In every complexity mode** unmet production rations are **recorded shortages**. A shortage is never negative inventory, never debt and never a repayment obligation: the household's store never goes below zero, and the shortage does not carry into the next year's need. No new hunger or deprivation subsystem is authorized. The agricultural production shortfall (rations the holding did not produce or acquire) and a character's accumulated deprivation (the F20 food counter) are **separate measurements**: the first belongs to the household, the second to each person, and neither is derived from the other by a new rule.
@@ -60,15 +60,15 @@ Which character-level effects follow is decided by F20 as it stands (DESIGN-NOTE
 
 Worked example: a poor year leaves 409 of 1,460 rations unmet, an average missing fraction of 0.28 a day. Two poor years in a row leave 409 unmet in each year (no carried debt). A store of 800 rations bridges a poor year and leaves 351.9 after the 10% carry loss; legitimate acquisition of the 409 missing rations leaves no shortage and a closing store of 0. A household with no stock and no production records 1,460 unmet rations and a store of 0, never a negative store. Food is only consumed from what exists: consumed is never more than available or more than need.
 
-## 5c. Proposed energy bases for the other 26 catalogue foods (PROPOSED; author review pending)
-The author approved the conversion method on 2026-12-08 (kcal per sale unit divided by 2,000) and asked for the 26 remaining foods to be researched. The proposed values are in `World/Equipment-and-Commerce/DZ-FOOD-ENERGY-BASIS.proposed.json`. Each record gives the source record (USDA FoodData Central SR Legacy id where retrieved, otherwise the named mirror), kcal per 100 g, the sale unit and its mass, the edible yield, and the preparation state. Values are exact decimals and are not rounded in the data file.
+## 5c. Energy bases for the other 26 catalogue foods (see C5 below)
+The author approved the conversion method on 2026-12-08 (kcal per sale unit divided by 2,000) and asked for the 26 remaining foods to be researched. The individually verified records are in `World/Equipment-and-Commerce/DZ-FOOD-ENERGY-BASIS.proposed.json`. Each record gives the source record (USDA FoodData Central SR Legacy id where retrieved, otherwise the named mirror), kcal per 100 g, the sale unit and its mass, the edible yield, and the preparation state. Values are exact decimals and are not rounded in the data file.
 
 Rules that apply to every row:
 - A ration-equivalent is an **energy equivalent only**. It does not say that the food, alone or in any mix, is nutritionally adequate.
 - Nothing here changes a food price, a BVU valuation or an era price.
 - Where the catalogue item is a **lot of identified contents** (dried food, dried fruit) or covers many kinds (fresh fish, fresh vegetables), the lot converts by the identified ingredient's record. The table gives reference records that bracket the range and invents no average.
 - Animal feed and hay are livestock fodder, not human rations: no human value applies.
-- Four catalogue interpretations were approved on 2026-12-08 and do not approve the 26 records: dried meat defaults to beef jerky (cured dried beef is a documented alternative variant, not interchangeable); a jar of jam is 16 oz (1 lb, 453.59237 g) of net edible contents, container weight excluded from nutrition and counted in inventory weight where applicable, a catalogue definition and not a USDA packaging specification; a hard bread cracker is 1.7 oz (48.1941893125 g), a standardized reference and not a universal historical weight; the shellfish sale unit is one pound of shucked edible meat, and shellfish sold in the shell needs a separately established edible-yield conversion that is never replaced by the shucked value.
+- Four catalogue interpretations were approved on 2026-12-08 preceded the separate C5 record approvals: dried meat defaults to beef jerky (cured dried beef is a documented alternative variant, not interchangeable); a jar of jam is 16 oz (1 lb, 453.59237 g) of net edible contents, container weight excluded from nutrition and counted in inventory weight where applicable, a catalogue definition and not a USDA packaging specification; a hard bread cracker is 1.7 oz (48.1941893125 g), a standardized reference and not a universal historical weight; the shellfish sale unit is one pound of shucked edible meat, and shellfish sold in the shell needs a separately established edible-yield conversion that is never replaced by the shucked value.
 
 | Group | Foods | Rations per sale unit (approx.) |
 |---|---|---|
@@ -80,10 +80,41 @@ Rules that apply to every row:
 | Sweet, oil, bread | honey 0.69 per lb; jam 0.63 per 16 oz jar; hard bread 0.095 each (1.7 oz cracker; about 1,800 kcal for the historical 9 to 10 a day); cod liver oil 3.93 per US quart | |
 | Seasoning | salt 0; vinegar 0.10 per US quart | |
 
-Open points: shellfish sold in the shell has no conversion yet, whole-fish yield has not been retrieved, and the 26 records themselves need the author's substantive review. The safeguards: all records stay Proposed, RF-12 stays open, no price or BVU changes, and energy equivalence is never nutritional adequacy.
+Whole-fish and in-shell yields remain unavailable. Neither gross weight may be substituted for edible weight.
 
 ## 5c-i. Approval of the verified energy conversions (author-approved 2026-12-10, C5)
 The author approved the energy bases in 5c on condition that each record was verified individually. Each of the 23 conversions was checked for item identity, edible quantity, energy source (USDA FoodData Central SR Legacy, or a second independent mirror where the value was mirror-only), units, package quantity, arithmetic (kilocalories per sale unit = grams x kilocalories per 100 g / 100; ration units = kilocalories / 2,000) and edible versus non-edible treatment, and against the approved interpretations (nine staples, 2,000 kilocalorie basis, jerky default, 16 oz jam jar, 1.7 oz hard bread, shellfish by shucked meat). All passed and are approved in `DZ-FOOD-ENERGY-BASIS.proposed.json` (file name kept; each record carries `status` and `verification`). Salt carries no caloric value. Animal feed and hay give no ration units. A lot of identified contents converts by the identified ingredient's record. Energy equivalence only; prices and BVU valuations are unchanged.
+
+**Paper lookup for C5.** Use the matching preparation and edible sale unit only. Preserve fractions. For mixed lots use identified amounts and applicable records without averaging. These are energy equivalents only. See F20 Block 5 item 8 for EQ-077 and EQ-078. Source blob `ec7cb4aceca631e18f6dbdf98043a6603b63d9d8`.
+
+| Catalogue ID | Item | Sale unit | Ration units per sale unit by reference |
+|---|---|---|---|
+| DZ-LOCAL-001 | Animal feed | lb | No human ration credit |
+| DZ-LOCAL-018 | Carrots | lb | carrots, raw 0.09298643585 |
+| DZ-LOCAL-036 | Dried apples | lb | apples, dried, sulfured 0.55111472955 |
+| DZ-LOCAL-038 | Dried berries | lb | blueberries, dried, sweetened 0.71894390645 |
+| DZ-LOCAL-039 | Dried fish | lb | cod, dried and salted 0.6577089365 |
+| DZ-LOCAL-040 | Dried food | lot of 1 lb | Use identified ingredients only |
+| DZ-LOCAL-041 | Dried fruit | lot of 1 lb | apples, dried 0.55111472955 • apricots, dried 0.54657880585 • prunes, dried 0.544310844 • blueberries, dried, sweetened 0.71894390645 |
+| DZ-LOCAL-042 | Dried meat | lb | beef jerky, chopped and formed (default reference) 0.9298643585 • beef, cured, dried (documented alternative variant) 0.34699816305 |
+| DZ-LOCAL-050 | Fermented cabbage | lb | sauerkraut, canned, solids and liquids 0.04309127515 |
+| DZ-LOCAL-053 | Fish oil | US qt | cod liver oil 3.9266078676 |
+| DZ-LOCAL-059 | Fresh fish | lb | lean fish: Atlantic cod, raw 0.1859728717 • fatty fish: chinook salmon, raw 0.40596517115 |
+| DZ-LOCAL-060 | Fresh vegetables | lb | carrots 0.09298643585 • onions 0.090718474 • cabbage 0.05669904625 • tomatoes 0.0408233133 |
+| DZ-LOCAL-065 | Goat milk | US qt | goat milk, fluid 0.33672 |
+| DZ-LOCAL-073 | Hard bread | 1.7 oz cracker | matzo, plain (analog) 0.0951835238921875 |
+| DZ-LOCAL-074 | Hard cheese | lb | cheddar cheese (analog) 0.91398862555 |
+| DZ-LOCAL-075 | Hay | lb | No human ration credit |
+| DZ-LOCAL-078 | Honey | lb | honey 0.6894604024 |
+| DZ-LOCAL-083 | Jam | 16 oz jar | jams and preserves 0.6304933943 |
+| DZ-LOCAL-101 | Onions | lb | onions, raw 0.090718474 |
+| DZ-LOCAL-105 | Pickled vegetables | lb | sour cucumber pickles 0.02494758035 |
+| DZ-LOCAL-110 | Preserved fruit | lb | fruit cocktail, canned, extra heavy syrup 0.1995806428 |
+| DZ-LOCAL-123 | Salt | lb | table salt 0.00000 |
+| DZ-LOCAL-124 | Salted fish | lb | cod, dried and salted 0.6577089365 |
+| DZ-LOCAL-140 | Shellfish (seasonal) | lb shucked meat | clams, raw, edible meat 0.1950447191 |
+| DZ-LOCAL-142 | Smoked fish | lb | chinook salmon, smoked (lox) 0.26535153645 |
+| DZ-LOCAL-155 | Vinegar | US qt | cider vinegar 0.10038 |
 
 ## 5d. Food price policy and comparison (approved 2026-12-08; the comparison table is PROPOSED)
 **Policy.** All catalogue food prices and BVU valuations are retained. The approved anchor is unchanged: **1 BVU is the reference value of a standard adult daily food ration.** The anchor is not redefined around the market price of grain. Energy-ration equivalence, nutritional adequacy and market exchange value are three separate concepts. Grain (1.33 BVU per energy-ration equivalent) serves as the **reference subsistence cost comparison**; it is not a nutritionally complete diet and not a mandatory pricing standard for other foods.

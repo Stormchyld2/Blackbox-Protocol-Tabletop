@@ -718,16 +718,16 @@ Use Block 4 for ordinary work. The proposed crosswalk below and the proposed Cor
 | SKU-0183 | EQ-046 | MAT-021 | unresolved | Tape roll and assorted ties; ties are not interchangeable with arbitrary fasteners; count and type unspecified. |
 | SKU-0184 | EQ-046 | MAT-021 | unresolved | Tape roll and assorted ties; ties are not interchangeable with arbitrary fasteners; count and type unspecified. |
 | SKU-EQ-046 | EQ-046 | MAT-021 | unresolved | Tape roll and assorted ties; ties are not interchangeable with arbitrary fasteners; count and type unspecified. |
-| SKU-0309 | EQ-078 | MAT-056 | unresolved | Twelve cans explicitly listed; contents, net mass and ingredient compatibility unspecified; sealed cans not empty containers. |
-| SKU-0310 | EQ-078 | MAT-056 | unresolved | Twelve cans explicitly listed; contents, net mass and ingredient compatibility unspecified; sealed cans not empty containers. |
-| SKU-0311 | EQ-078 | MAT-056 | unresolved | Twelve cans explicitly listed; contents, net mass and ingredient compatibility unspecified; sealed cans not empty containers. |
-| SKU-0312 | EQ-078 | MAT-056 | unresolved | Twelve cans explicitly listed; contents, net mass and ingredient compatibility unspecified; sealed cans not empty containers. |
-| SKU-EQ-078 | EQ-078 | MAT-056 | unresolved | Twelve cans explicitly listed; contents, net mass and ingredient compatibility unspecified; sealed cans not empty containers. |
-| SKU-0305 | EQ-077 | MAT-056 | unresolved | Ration assortment not a generic recipe ingredient or automatically convertible into ration units. |
-| SKU-0306 | EQ-077 | MAT-056 | unresolved | Ration assortment not a generic recipe ingredient or automatically convertible into ration units. |
-| SKU-0307 | EQ-077 | MAT-056 | unresolved | Ration assortment not a generic recipe ingredient or automatically convertible into ration units. |
-| SKU-0308 | EQ-077 | MAT-056 | unresolved | Ration assortment not a generic recipe ingredient or automatically convertible into ration units. |
-| SKU-EQ-077 | EQ-077 | MAT-056 | unresolved | Ration assortment not a generic recipe ingredient or automatically convertible into ration units. |
+| SKU-0309 | EQ-078 | MAT-056 | unresolved | F20 Block 5 item 8 approves 2.0655 ration units per twelve-can reference case (0.172125 per can). Verify actual contents, net oz and recipe suitability for MAT-056. Sealed cans are not empty containers. |
+| SKU-0310 | EQ-078 | MAT-056 | unresolved | F20 Block 5 item 8 approves 2.0655 ration units per twelve-can reference case (0.172125 per can). Verify actual contents, net oz and recipe suitability for MAT-056. Sealed cans are not empty containers. |
+| SKU-0311 | EQ-078 | MAT-056 | unresolved | F20 Block 5 item 8 approves 2.0655 ration units per twelve-can reference case (0.172125 per can). Verify actual contents, net oz and recipe suitability for MAT-056. Sealed cans are not empty containers. |
+| SKU-0312 | EQ-078 | MAT-056 | unresolved | F20 Block 5 item 8 approves 2.0655 ration units per twelve-can reference case (0.172125 per can). Verify actual contents, net oz and recipe suitability for MAT-056. Sealed cans are not empty containers. |
+| SKU-EQ-078 | EQ-078 | MAT-056 | unresolved | F20 Block 5 item 8 approves 2.0655 ration units per twelve-can reference case (0.172125 per can). Verify actual contents, net oz and recipe suitability for MAT-056. Sealed cans are not empty containers. |
+| SKU-0305 | EQ-077 | MAT-056 | unresolved | F20 Block 5 item 8 approves 1.8 ration units per nine-bar pack. MAT-056 ingredient suitability and net oz remain unresolved. |
+| SKU-0306 | EQ-077 | MAT-056 | unresolved | F20 Block 5 item 8 approves 1.8 ration units per nine-bar pack. MAT-056 ingredient suitability and net oz remain unresolved. |
+| SKU-0307 | EQ-077 | MAT-056 | unresolved | F20 Block 5 item 8 approves 1.8 ration units per nine-bar pack. MAT-056 ingredient suitability and net oz remain unresolved. |
+| SKU-0308 | EQ-077 | MAT-056 | unresolved | F20 Block 5 item 8 approves 1.8 ration units per nine-bar pack. MAT-056 ingredient suitability and net oz remain unresolved. |
+| SKU-EQ-077 | EQ-077 | MAT-056 | unresolved | F20 Block 5 item 8 approves 1.8 ration units per nine-bar pack. MAT-056 ingredient suitability and net oz remain unresolved. |
 | SKU-0029 | EQ-008 | MAT-040 | unresolved | Antenna and cable kit; detachable cable type/count and suitability require verification; do not duplicate kit. |
 | SKU-0030 | EQ-008 | MAT-040 | unresolved | Antenna and cable kit; detachable cable type/count and suitability require verification; do not duplicate kit. |
 | SKU-0031 | EQ-008 | MAT-040 | unresolved | Antenna and cable kit; detachable cable type/count and suitability require verification; do not duplicate kit. |
