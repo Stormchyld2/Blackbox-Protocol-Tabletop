@@ -822,3 +822,214 @@ Keep these records separate. The older proposal and the DR-17 bundle use the sam
 |---|---|---|---|---|---|---|---|
 | A | add EQ-146 (1 kit) and keep all eight existing items | 294 | 22500 | 67000 | 60.12 | Yes | closes the catalogue gap; the existing medical items and rope remain useful |
 | B | no change to the kit; keep EQ-146 as a catalogue item and shared-access candidate only | 198 | 16500 | 49000 | 52 | No | leaves the occupation without its own animal tools, as the author noted |
+
+
+---
+
+## Equipment archetype reference — partial
+
+Status: **Initial catalogue approved 2026-11-25; all 145 game-reference entries populated using approved representative estimates and retained verified data.** Publication and cross-system validation remain pending.
+
+This section covers a subset of the initial list. Archetype ranges are reference estimates. Product pricing and stock use the era inventories. See F17D for access and availability, and the separate EQ-146 records for the bundled kit.
+
+## Estimation policy (approved 2026-11-25)
+Representative fictional equipment weights, contemporary USD price bands and descriptive specifications may be estimated rather than individually sourced. Estimates are explicitly labelled and are not verified retail observations. This supersedes the earlier mandatory sourcing rule for game-reference values; verified research may be retained separately. Gameplay statistics and availability remain unchanged.
+
+### Communications
+Required skill (typical): Communications. Default availability C/R/Ra.
+
+| ID | Item | Gameplay notes | Avail. BP/SL/DZ | Weight (lb/oz) | Price range (USD) | Source / date |
+|---|---|---|---|---|---|---|
+| EQ-001 | GMRS handheld radio pair | short range voice; licence in BP | C/R/Ra | 12 oz | $40–$120 | Game-reference estimate, 2026-11-25; Two handheld units with batteries |
+| EQ-002 | Amateur handheld radio | licence in BP; programmable | C/R/Ra | 10 oz | $40–$150 | Game-reference estimate, 2026-11-25; Handheld with battery |
+| EQ-003 | HF base radio and antenna | long range; needs power and antenna work | R/R/Ra | 15 lb | $700–$1,800 | Game-reference estimate, 2026-11-25; Base radio, antenna and power supply |
+| EQ-004 | CB radio (vehicle) | short range; no licence | C/R/Ra | 2 lb | $60–$150 | Game-reference estimate, 2026-11-25; Vehicle radio unit |
+| EQ-005 | Smartphone | needs network; useless without service | C/Ra/U | 7 oz | $150–$900 | Game-reference estimate, 2026-11-25; General-purpose smartphone |
+| EQ-006 | Satellite messenger | text only; subscription | R/Ra/U | 3.5 oz | $250–$400 | Game-reference estimate, 2026-11-25; Rechargeable satellite text messenger; service separate |
+| EQ-007 | Hand-crank emergency radio | receive only; self-powered | C/C/R | 1 lb 8 oz | $40–$90 | Game-reference estimate, 2026-11-25; Broadcast receiver with crank and rechargeable battery |
+| EQ-008 | Antenna and cable kit | improves range of a radio | C/R/Ra | 1 lb | $30–$100 | Game-reference estimate, 2026-11-25; General radio antenna and cable |
+| EQ-009 | Signal mirror | line-of-sight signalling | C/C/C | 2 oz | $8–$20 | Game-reference estimate, 2026-11-25; Pocket signalling mirror |
+| EQ-010 | Whistle | simple alert | C/C/C | 1 oz | $5–$15 | Game-reference estimate, 2026-11-25; Emergency whistle |
+| EQ-011 | Signal flare kit | one-use visible signal | R/R/Ra | 1 lb | $20–$50 | Game-reference estimate, 2026-11-25; Packaged emergency signalling kit |
+| EQ-012 | Field intercom set | wired site communications | R/R/Ra | 5 lb | $80–$250 | Game-reference estimate, 2026-11-25; Two-station wired intercom set |
+
+
+### Power
+Required skill (typical): Electronics. Default availability C/R/Ra.
+
+| ID | Item | Gameplay notes | Avail. BP/SL/DZ | Weight (lb/oz) | Price range (USD) | Source / date |
+|---|---|---|---|---|---|---|
+| EQ-013 | Portable power station | battery pack with inverter | C/R/Ra | 13 lb | $250–$600 | Game-reference estimate, 2026-11-25; Portable battery station, approximately 500 Wh |
+| EQ-014 | Solar panel 100 W | recharges power station in daylight | C/R/Ra | 9 lb | $100–$250 | Game-reference estimate, 2026-11-25; Foldable 100 W panel |
+| EQ-015 | Inverter generator | fuel-powered electricity; noisy | C/R/Ra | 47 lb 6 oz | $500–$1,200 | Game-reference estimate, 2026-11-25; Portable inverter generator, dry weight; price band spans budget/new and used units through higher-tier models, not a verified premium-model price range |
+| EQ-016 | Fuel can 20 L | fuel storage; stock tracked in F20 uses | C/R/Ra | 8 lb | $35–$80 | Game-reference estimate, 2026-11-25; Empty five-gallon fuel container |
+| EQ-017 | Deep-cycle battery | heavy; needs charger | C/R/Ra | 55 lb | $120–$250 | Game-reference estimate, 2026-11-25; 12 V deep-cycle battery, approximately 100 Ah |
+| EQ-018 | Rechargeable battery set (AA) | small devices | C/R/Ra | 4 oz | $10–$25 | Game-reference estimate, 2026-11-25; Four rechargeable AA cells |
+| EQ-019 | Hand-crank charger | slow, self-powered | C/C/R | 8 oz | $15–$40 | Game-reference estimate, 2026-11-25; Manual emergency charger |
+| EQ-020 | Extension cord and power strip | distribution | C/R/Ra | 5 lb | $30–$70 | Game-reference estimate, 2026-11-25; 50 ft extension cord and power strip |
+| EQ-021 | Battery charger (mains) | needs mains or generator | C/R/Ra | 1 lb | $15–$40 | Game-reference estimate, 2026-11-25; Four-slot household battery charger |
+| EQ-022 | Wind or micro-hydro kit | small renewable source; needs setup (Construction) | R/R/R | 35 lb | $300–$1,000 | Game-reference estimate, 2026-11-25; Small renewable generation kit; installation materials separate |
+
+
+### Lighting
+Required skill (typical): none. Default availability C/C/R.
+
+| ID | Item | Gameplay notes | Avail. BP/SL/DZ | Weight (lb/oz) | Price range (USD) | Source / date |
+|---|---|---|---|---|---|---|
+| EQ-023 | LED flashlight | needs batteries | C/C/R | 6 oz | $15–$50 | Game-reference estimate, 2026-11-25; Handheld LED light with batteries |
+| EQ-024 | Headlamp | hands-free light | C/C/R | 3.2 oz | $15–$35 | Game-reference estimate, 2026-11-25; Headlamp with batteries |
+| EQ-025 | Battery lantern | area light | C/C/R | 1 lb | $20–$50 | Game-reference estimate, 2026-11-25; Portable battery lantern |
+| EQ-026 | Oil lamp | fuel-burning light | C/C/C | 1 lb 8 oz | $15–$40 | Game-reference estimate, 2026-11-25; Empty household oil lamp |
+| EQ-027 | Candles (pack) | simple light, fire risk | C/C/C | 1 lb | $5–$15 | Game-reference estimate, 2026-11-25; Pack of household candles |
+
+
+### Tools
+Required skill (typical): Mechanics. Default availability C/C/R.
+
+| ID | Item | Gameplay notes | Avail. BP/SL/DZ | Weight (lb/oz) | Price range (USD) | Source / date |
+|---|---|---|---|---|---|---|
+| EQ-030 | Hand saw | — | C/C/R | 1 lb 4 oz | $15–$35 | Game-reference estimate, 2026-11-25; General-purpose hand saw |
+| EQ-033 | Shovel | — | C/C/R | 4 lb | $20–$50 | Game-reference estimate, 2026-11-25; Full-size shovel |
+| EQ-035 | Pliers set | — | C/C/R | 2 lb | $20–$60 | Game-reference estimate, 2026-11-25; Three-piece pliers set |
+| EQ-036 | Wrench and socket set | — | C/C/R | 8 lb | $40–$150 | Game-reference estimate, 2026-11-25; General mechanic socket and wrench set |
+| EQ-037 | Screwdriver set | — | C/C/R | 2 lb | $15–$50 | Game-reference estimate, 2026-11-25; Assorted screwdrivers |
+| EQ-038 | Multimeter | Electronics checks | C/C/R | 12 oz | $20–$100 | Game-reference estimate, 2026-11-25; Digital multimeter |
+| EQ-039 | Soldering iron | needs power | C/R/Ra | 8 oz | $15–$50 | Game-reference estimate, 2026-11-25; Electric soldering iron |
+| EQ-040 | Cordless drill | needs battery power | C/R/Ra | 4 lb | $80–$200 | Game-reference estimate, 2026-11-25; Drill with battery and charger |
+| EQ-041 | Hand drill and bits | no power needed | C/C/R | 3 lb | $30–$80 | Game-reference estimate, 2026-11-25; Manual drill and assorted bits |
+| EQ-042 | Chainsaw | harm High profile if misused; needs fuel | C/R/Ra | 12 lb | $150–$350 | Game-reference estimate, 2026-11-25; General chainsaw, dry |
+| EQ-043 | Bolt cutters | — | C/C/R | 5 lb | $25–$70 | Game-reference estimate, 2026-11-25; General bolt cutters |
+| EQ-044 | Tape measure and level | — | C/C/R | 2 lb | $20–$50 | Game-reference estimate, 2026-11-25; Tape measure and spirit level |
+| EQ-045 | Rope 15 m | — | C/C/R | 2 lb | $15–$40 | Game-reference estimate, 2026-11-25; Approximately 50 ft utility rope |
+| EQ-046 | Duct tape and zip ties | repair supplies | C/C/R | 1 lb | $10–$25 | Game-reference estimate, 2026-11-25; One tape roll and assorted ties |
+| EQ-047 | Tarpaulin | shelter or cover | C/C/R | 3 lb | $15–$40 | Game-reference estimate, 2026-11-25; General utility tarp |
+| EQ-048 | Work gloves | — | C/C/R | 5 oz | $10–$30 | Game-reference estimate, 2026-11-25; Pair of work gloves |
+| EQ-051 | Multitool | — | C/C/R | 8 oz | $25–$100 | Game-reference estimate, 2026-11-25; General multitool |
+| EQ-054 | Welding kit | needs power and fuel; scale 4+ projects | R/R/Ra | 55 lb | $250–$800 | Game-reference estimate, 2026-11-25; Portable welding equipment; consumables separate |
+
+
+### Medical
+Required skill (typical): Medicine. Default availability C/R/Ra.
+
+| ID | Item | Gameplay notes | Avail. BP/SL/DZ | Weight (lb/oz) | Price range (USD) | Source / date |
+|---|---|---|---|---|---|---|
+| EQ-055 | First aid kit | supports routine care; 1 care-use per daily assessment | C/R/Ra | 1 lb 8 oz | $25–$75 | Game-reference estimate, 2026-11-25; General household or field first aid kit |
+| EQ-056 | Trauma kit | supports stabilization attempts (one use each) | R/R/Ra | 2 lb | $60–$180 | Game-reference estimate, 2026-11-25; Packaged trauma supplies |
+| EQ-057 | Bandage and dressing set | — | C/R/Ra | 8 oz | $10–$30 | Game-reference estimate, 2026-11-25; Assorted dressings |
+| EQ-058 | Antiseptic and wound-care set | — | C/R/Ra | 12 oz | $10–$30 | Game-reference estimate, 2026-11-25; Packaged wound-care supplies |
+| EQ-059 | Splint set | — | C/R/Ra | 8 oz | $15–$40 | Game-reference estimate, 2026-11-25; Portable splint set |
+| EQ-060 | Stethoscope and thermometer | assessment aids | R/R/Ra | 8 oz | $25–$100 | Game-reference estimate, 2026-11-25; Basic assessment instruments |
+| EQ-061 | Pulse oximeter | assessment aid; needs battery | C/R/Ra | 2 oz | $20–$50 | Game-reference estimate, 2026-11-25; Battery-powered fingertip instrument |
+| EQ-062 | Blood pressure cuff | assessment aid | C/R/Ra | 1 lb | $25–$60 | Game-reference estimate, 2026-11-25; Manual blood pressure instrument |
+| EQ-063 | Field surgical kit | qualified use; restricted | R/R/Ra | 2 lb | $100–$300 | Game-reference estimate, 2026-11-25; Specialist medical instrument kit |
+| EQ-064 | Common medications (assorted) | supports care; expiry tracked | C/R/Ra | 8 oz | $15–$50 | Game-reference estimate, 2026-11-25; Assorted nonprescription supplies |
+| EQ-065 | Hygiene and sanitation kit | sanitation supplies | C/R/Ra | 2 lb | $20–$50 | Game-reference estimate, 2026-11-25; Personal hygiene kit |
+| EQ-066 | Water purification tablets | safer water supplies | C/C/R | 1 oz | $10–$20 | Game-reference estimate, 2026-11-25; Packaged water treatment tablets |
+
+
+### Survival and shelter
+Required skill (typical): Survival. Default availability C/C/R.
+
+| ID | Item | Gameplay notes | Avail. BP/SL/DZ | Weight (lb/oz) | Price range (USD) | Source / date |
+|---|---|---|---|---|---|---|
+| EQ-067 | Backpack 40 L | carries load | C/C/R | 3 lb | $60–$180 | Game-reference estimate, 2026-11-25; Approximately 40 L backpack |
+| EQ-068 | Tent, two person | shelter | C/C/R | 3 lb 4 oz | $100–$550 | Game-reference estimate, 2026-11-25; Two-person three-season tent, packaged |
+| EQ-069 | Sleeping bag | cold weather protection | C/C/R | 3 lb | $50–$180 | Game-reference estimate, 2026-11-25; General three-season sleeping bag |
+| EQ-070 | Sleeping pad | — | C/C/R | 1 lb 4 oz | $25–$100 | Game-reference estimate, 2026-11-25; Single-person sleeping pad |
+| EQ-071 | Water filter (pump or squeeze) | safe water source; replacement elements are a supply | C/C/R | 8.2 oz complete reference kit; 3 oz filter only | $45.95–$45.99 | 2026-11-25: https://www.sawyer.com/product/squeeze-water-filter-system ; https://www.rei.com/product/103050/sawyer-squeeze-water-filter-system ; 0.1 micron hollow fiber, two pouches and cleaning accessories; squeeze reference variant |
+| EQ-072 | Water bottle or bladder | — | C/C/R | 6 oz | $10–$35 | Game-reference estimate, 2026-11-25; Empty one-quart container |
+| EQ-073 | Collapsible water jug | storage | C/C/R | 1 lb | $15–$35 | Game-reference estimate, 2026-11-25; Empty collapsible five-gallon jug |
+| EQ-074 | Camp stove | needs fuel canisters | C/R/Ra | 12 oz | $25–$80 | Game-reference estimate, 2026-11-25; Portable camp stove without fuel |
+| EQ-075 | Fuel canisters | consumable | C/R/Ra | 13 oz | $6–$12 | Game-reference estimate, 2026-11-25; Single full camp fuel canister |
+| EQ-076 | Cookset | — | C/C/R | 2 lb | $25–$80 | Game-reference estimate, 2026-11-25; Compact camp cookware |
+| EQ-077 | Emergency food rations (pack) | food units per F20 | C/R/Ra | 2 lb | $15–$35 | Game-reference estimate, 2026-11-25; Packaged emergency ration assortment |
+| EQ-078 | Canned food (case) | food units; long shelf life | C/R/Ra | 12 lb | $15–$35 | Game-reference estimate, 2026-11-25; Case of twelve standard cans |
+| EQ-079 | Compass | Navigation | C/C/R | 2 oz | $15–$50 | Game-reference estimate, 2026-11-25; Baseplate compass |
+| EQ-080 | Paper map set (regional) | Navigation | C/C/R | 8 oz | $10–$30 | Game-reference estimate, 2026-11-25; Regional printed map set |
+| EQ-081 | Handheld GPS | needs batteries and signal | C/Ra/U | 8 oz | $100–$350 | Game-reference estimate, 2026-11-25; Battery-powered handheld navigation device |
+| EQ-083 | Fire starter kit and lighter | — | C/C/R | 4 oz | $10–$25 | Game-reference estimate, 2026-11-25; Packaged fire-starting supplies |
+| EQ-084 | Rain jacket | weather protection | C/C/R | 12 oz | $40–$150 | Game-reference estimate, 2026-11-25; Packable rain shell |
+| EQ-085 | Hiking boots | — | C/C/R | 3 lb | $80–$200 | Game-reference estimate, 2026-11-25; Pair of hiking boots |
+| EQ-086 | Winter coat | cold protection | C/C/R | 3 lb | $80–$250 | Game-reference estimate, 2026-11-25; Insulated winter coat |
+| EQ-087 | Wool blanket | — | C/C/R | 4 lb | $40–$100 | Game-reference estimate, 2026-11-25; Full-size wool blanket |
+| EQ-088 | Fishing kit | food source; needs time and skill | C/C/C | 1 lb | $20–$60 | Game-reference estimate, 2026-11-25; Compact fishing tackle kit |
+| EQ-089 | Seed packet set | Agriculture; seasonal | C/R/R | 4 oz | $10–$30 | Game-reference estimate, 2026-11-25; Assorted vegetable seed packets |
+
+
+### Protection
+Required skill (typical): none. Default availability C/C/R.
+
+| ID | Item | Gameplay notes | Avail. BP/SL/DZ | Weight (lb/oz) | Price range (USD) | Source / date |
+|---|---|---|---|---|---|---|
+| EQ-090 | Heavy work clothing | armor 1 against abrasion and minor impacts | C/C/R | 4 lb | $50–$120 | Game-reference estimate, 2026-11-25; Work shirt and trousers |
+| EQ-091 | Hi-visibility vest | — | C/C/R | 4 oz | $8–$25 | Game-reference estimate, 2026-11-25; High visibility work vest |
+| EQ-092 | Hard hat | armor 1 against falling debris | C/C/R | 14 oz | $15–$50 | Game-reference estimate, 2026-11-25; Industrial hard hat |
+| EQ-093 | Safety glasses | — | C/C/R | 2 oz | $8–$25 | Game-reference estimate, 2026-11-25; Safety eyewear |
+| EQ-095 | Protective vest | armor 2 against the harm types it covers | R/R/Ra | 8 lb | $200–$600 | Game-reference estimate, 2026-11-25; Fictional protective vest |
+| EQ-096 | Rigid helmet | armor 1–2 head protection | R/R/Ra | 3 lb | $80–$250 | Game-reference estimate, 2026-11-25; Fictional rigid protective helmet |
+
+
+
+### Vehicles and transport
+Required skill (typical): Vehicle Operation. Default availability C/R/Ra.
+
+| ID | Item | Gameplay notes | Avail. BP/SL/DZ | Weight (lb/oz) | Price range (USD) | Source / date |
+|---|---|---|---|---|---|---|
+| EQ-108 | Bicycle | — | C/C/C | 30 lb | $200–$600 | Game-reference estimate, 2026-11-25; General adult bicycle |
+| EQ-109 | Electric bicycle | needs charging | C/R/Ra | 55 lb | $700–$2,000 | Game-reference estimate, 2026-11-25; Adult electric bicycle |
+| EQ-110 | Motorcycle | — | C/R/Ra | 450 lb | $3,000–$8,000 | Game-reference estimate, 2026-11-25; General used road motorcycle |
+| EQ-111 | Passenger car | — | C/R/Ra | 3,200 lb | $6,000–$20,000 | Game-reference estimate, 2026-11-25; Used passenger car, curb weight |
+| EQ-112 | Pickup truck | cargo and towing | C/R/Ra | 5,000 lb | $10,000–$30,000 | Game-reference estimate, 2026-11-25; Used pickup, curb weight |
+| EQ-113 | Cargo van | — | C/R/Ra | 5,500 lb | $10,000–$30,000 | Game-reference estimate, 2026-11-25; Used cargo van, curb weight |
+| EQ-114 | Farm tractor | needs fuel; Agriculture work | C/R/Ra | 3,500 lb | $8,000–$25,000 | Game-reference estimate, 2026-11-25; Used compact farm tractor |
+| EQ-115 | All-terrain vehicle | — | C/R/Ra | 650 lb | $3,000–$8,000 | Game-reference estimate, 2026-11-25; General utility ATV |
+| EQ-116 | Rowboat or canoe | — | C/C/C | 75 lb | $400–$1,200 | Game-reference estimate, 2026-11-25; Two-person canoe |
+| EQ-117 | Utility trailer | — | C/R/R | 750 lb | $1,000–$3,000 | Game-reference estimate, 2026-11-25; Empty utility trailer |
+| EQ-119 | Riding horse and tack | animal care required (Animal Husbandry) | R/C/C | 1,100 lb | $1,500–$6,000 | Game-reference estimate, 2026-11-25; Horse and tack combined; animal mass not carried inventory |
+
+
+### Agriculture and livestock
+Required skill (typical): Agriculture. Default availability C/C/C.
+
+| ID | Item | Gameplay notes | Avail. BP/SL/DZ | Weight (lb/oz) | Price range (USD) | Source / date |
+|---|---|---|---|---|---|---|
+| EQ-120 | Hand tool set (garden) | — | C/C/C | 8 lb | $40–$100 | Game-reference estimate, 2026-11-25; Assorted manual garden tools |
+| EQ-121 | Irrigation hose and fittings | — | C/C/C | 12 lb | $30–$80 | Game-reference estimate, 2026-11-25; 50 ft hose and fittings |
+| EQ-122 | Fencing kit | — | C/C/C | 60 lb | $100–$250 | Game-reference estimate, 2026-11-25; Small fencing supply bundle |
+| EQ-123 | Poultry coop kit | — | C/C/C | 100 lb | $200–$500 | Game-reference estimate, 2026-11-25; Small poultry shelter kit |
+| EQ-124 | Livestock feed (bag) | food unit for animals | C/C/C | 50 lb | $15–$35 | Game-reference estimate, 2026-11-25; One bag of livestock feed |
+| EQ-125 | Beehive kit | Animal Husbandry; seasonal | C/C/C | 35 lb | $100–$250 | Game-reference estimate, 2026-11-25; Empty starter hive equipment |
+| EQ-126 | Food dehydrator | needs power or sun | C/R/Ra | 8 lb | $50–$150 | Game-reference estimate, 2026-11-25; Household electric dehydrator |
+| EQ-127 | Canning and preserving kit | Food preservation; supplies consumed | C/C/C | 20 lb | $100–$250 | Game-reference estimate, 2026-11-25; Canner and starter jar set |
+| EQ-128 | Hand grain mill | — | C/C/C | 12 lb | $70–$200 | Game-reference estimate, 2026-11-25; Manual grain mill |
+| EQ-129 | Fertilizer or compost supply | — | C/C/C | 40 lb | $8–$30 | Game-reference estimate, 2026-11-25; Bag of soil amendment |
+
+
+### Digital and investigation
+Required skill (typical): Computing / Search. Default availability C/R/Ra.
+
+| ID | Item | Gameplay notes | Avail. BP/SL/DZ | Weight (lb/oz) | Price range (USD) | Source / date |
+|---|---|---|---|---|---|---|
+| EQ-130 | Laptop | needs power | C/R/Ra | 4 lb | $300–$1,000 | Game-reference estimate, 2026-11-25; General laptop with charger |
+| EQ-131 | Tablet | needs power | C/R/Ra | 1 lb 4 oz | $150–$600 | Game-reference estimate, 2026-11-25; General tablet with charger |
+| EQ-132 | External storage drive | — | C/R/Ra | 8 oz | $50–$120 | Game-reference estimate, 2026-11-25; Portable external storage drive |
+| EQ-133 | Digital camera | evidence capture | C/R/Ra | 1 lb 8 oz | $200–$700 | Game-reference estimate, 2026-11-25; General digital camera with battery |
+| EQ-134 | Voice recorder | — | C/R/Ra | 4 oz | $30–$100 | Game-reference estimate, 2026-11-25; Portable digital voice recorder |
+| EQ-137 | Magnifier and UV light | Search | C/R/Ra | 8 oz | $20–$60 | Game-reference estimate, 2026-11-25; Hand magnifier and UV inspection light |
+| EQ-138 | Notebook and printed forms | — | C/C/C | 1 lb | $5–$20 | Game-reference estimate, 2026-11-25; Notebook and assorted forms |
+| EQ-139 | Drone (small) | Surveillance; battery limited | R/Ra/U | 2 lb | $200–$700 | Game-reference estimate, 2026-11-25; Generic small camera drone kit |
+| EQ-140 | Printed map and evidence board kit | case management | C/C/C | 5 lb | $25–$80 | Game-reference estimate, 2026-11-25; Portable case organization supplies |
+
+
+### Trade goods
+Required skill (typical): Resource Management. Default availability C/C/C.
+
+| ID | Item | Gameplay notes | Avail. BP/SL/DZ | Weight (lb/oz) | Price range (USD) | Source / date |
+|---|---|---|---|---|---|---|
+| EQ-141 | Salt or spice supply | trade good | C/C/C | 2 lb | $5–$20 | Game-reference estimate, 2026-11-25; Packaged salt and spices |
+| EQ-142 | Tobacco or alcohol (small lot) | trade good | C/C/C | 2 lb | $15–$50 | Game-reference estimate, 2026-11-25; Abstract small trade lot |
+| EQ-143 | Spare parts bundle (generic) | repair supplies | C/C/C | 5 lb | $20–$100 | Game-reference estimate, 2026-11-25; Assorted general repair supplies |
+| EQ-144 | Medicine bundle (assorted) | trade good | C/R/Ra | 1 lb | $30–$100 | Game-reference estimate, 2026-11-25; Abstract assorted medical trade supplies |
+| EQ-145 | Fuel (small lot) | trade good | C/R/Ra | 6 lb 8 oz | $3–$6 | Game-reference estimate, 2026-11-25; One gallon of fuel with lightweight container allowance |
+
+
