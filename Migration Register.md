@@ -1738,3 +1738,23 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `Resources/Reference/MANUAL-CHARTS.md` — `7cb647a723a0faf95ae22ec0530a87487a1443d7`
 
 Destination `Rules and Mechanics/Advancement and Training.md`, commit `4bde38b51dcf6342ad4783b15ad758e0c7494a0f`. Complete file readback matched the submitted text at the commit and on main. MC-08 source table 1 partial, 26 numeric rows. Close Combat, Firearms, Archery and Computing rows omitted. Original SL to DZ heading versus BP-trained total wording left unresolved. Table 2 retains 14 occupational families and 42 example roles. Both R06 tables 3 and 4 already matched Resolution verbatim, including all 17 numeric rows. No change to active profiles. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Record outstanding infrastructure questions and reference checks — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`. `History/Reference/DZ-INF-MECHANICAL-REQUIREMENTS.md` (blob `6d07472b53b15d1f2a8e50f44c62f39aac21bb0b`) is a historical handoff only. All eight questions remain unresolved. No settlement capacity, new procedure or authority is assigned.
+
+| ID | Deferred review |
+|---|---|
+| IM01 | Determine whether existing settlement and property rules represent localized electricity, distribution, capacity and reliability independently. |
+| IM02 | Review existing production, crafting and business dependencies on utilities; avoid duplicate modifiers or arbitrary thresholds. |
+| IM03 | Review maintenance, construction and repair requirements against existing worker-day and material rules. |
+| IM04 | Review healthcare, water, sanitation, food preservation and public service continuity against existing rules. |
+| IM05 | Review occupational viability separately from character competency and training. |
+| IM06 | Review Common Post correspondence and commerce against existing communication and economic procedures. |
+| IM07 | Review settlement prosperity, governance, resilience and faction relationships as separate narrative variables; no automatic hostile encounter trigger. |
+| IM08 | Review era applicability, campaign alternatives, data authority and disclosure. |
+
+At `8be425c`, all 113 included data and header lines from the selected Manual Charts and B.1 tables matched `Rules and Mechanics/Advancement and Training.md`. The four omitted transition rows and the older hour bases remain outside that transfer. MC-08 table 9 is retired. MC-09 and MC-10 are pointers and illustration briefs. No revival of retired eligibility rules.
+
+`Publications/Players-Handbook/00-OUTLINE.md` and `Publications/Players-Handbook/Layout/` are derivative planning and layout references. Historical open questions remain in source without adjudication. F29 production structure, F30 rights administration and application design outside the B.1 printed table are excluded from gameplay transfers. No independent paper-play certification or Step 2 sign-off. Blocked material remains unmigrated. Originals retained.
