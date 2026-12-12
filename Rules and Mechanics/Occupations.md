@@ -4425,3 +4425,1232 @@ No label grants competency or bonus. Non-exact labels remain descriptive-only by
 | CAREER-350 | Refugee | Civilian | O-350 |
 | CAREER-351 | Apprentice | Civilian | O-351 |
 | CAREER-352 | Retired Specialist | Civilian | O-352 |
+
+
+---
+
+## Specialization references
+
+No label grants competency or bonus. Non-exact labels remain descriptive-only by default; candidate links require individual semantic review before promotion. The actual task and validated competency govern. Review candidates confer no mechanical effect. A dash indicates no entry.
+
+| Tag | Label | Classification | Exact references | Review candidates and governing skills |
+|---|---|---|---|---|
+| TAG-0001 | Missing persons | descriptive-only | — | P-017 Missing-person investigation (Forensics); G-164 Missing-person search coordination fundamentals (Search) |
+| TAG-0002 | surveillance | descriptive-only | — | — |
+| TAG-0003 | background investigations | descriptive-only | — | — |
+| TAG-0004 | Homicide | descriptive-only | — | P-014 Homicide case management (Forensics) |
+| TAG-0005 | organized crime | descriptive-only | — | — |
+| TAG-0006 | cold cases | descriptive-only | — | P-015 Cold case review (Forensics) |
+| TAG-0007 | Threat assessment | descriptive-only | — | — |
+| TAG-0008 | intelligence research | descriptive-only | — | — |
+| TAG-0009 | information analysis | descriptive-only | — | — |
+| TAG-0010 | Crime scene examination | exact-title-reference | P-013 | — |
+| TAG-0011 | evidence recovery | descriptive-only | — | — |
+| TAG-0012 | reconstruction | descriptive-only | — | — |
+| TAG-0013 | Corporate investigations | descriptive-only | — | — |
+| TAG-0014 | public records | descriptive-only | — | G-145 Records management (Research) |
+| TAG-0015 | source development | descriptive-only | — | — |
+| TAG-0016 | Financial crimes | descriptive-only | — | P-016 Financial crime investigation (Forensics) |
+| TAG-0017 | insurance fraud | descriptive-only | — | — |
+| TAG-0018 | document analysis | descriptive-only | — | — |
+| TAG-0019 | Internal investigations | descriptive-only | — | — |
+| TAG-0020 | misconduct | descriptive-only | — | — |
+| TAG-0021 | corporate intelligence | descriptive-only | — | — |
+| TAG-0022 | disaster investigations | descriptive-only | — | — |
+| TAG-0023 | incident reconstruction | descriptive-only | — | — |
+| TAG-0024 | Information verification | descriptive-only | — | G-090 Open-source information research (Research) |
+| TAG-0025 | regional intelligence | descriptive-only | — | — |
+| TAG-0026 | Crisis reporting | descriptive-only | — | — |
+| TAG-0027 | eyewitness interviews | descriptive-only | — | — |
+| TAG-0028 | documentation | descriptive-only | — | G-169 Incident documentation (Research); P-060 Clinical documentation (Medicine) |
+| TAG-0029 | Theft investigations | descriptive-only | — | — |
+| TAG-0030 | inventory discrepancies | descriptive-only | — | G-137 Inventory management (Resource Management) |
+| TAG-0031 | resource accountability | descriptive-only | — | — |
+| TAG-0032 | Displacement records | descriptive-only | — | G-145 Records management (Research) |
+| TAG-0033 | witness interviews | descriptive-only | — | — |
+| TAG-0034 | search coordination | descriptive-only | — | G-164 Missing-person search coordination fundamentals (Search) |
+| TAG-0035 | Criminal investigations | descriptive-only | — | P-011 Criminal investigation (Forensics) |
+| TAG-0036 | dispute investigation | descriptive-only | — | — |
+| TAG-0037 | evidence analysis | descriptive-only | — | — |
+| TAG-0038 | regional mysteries | descriptive-only | — | — |
+| TAG-0039 | Regional information | descriptive-only | — | — |
+| TAG-0040 | faction assessment | descriptive-only | — | — |
+| TAG-0041 | Abandoned records | descriptive-only | — | G-145 Records management (Research) |
+| TAG-0042 | historical mysteries | descriptive-only | — | — |
+| TAG-0043 | artifact identification | descriptive-only | — | — |
+| TAG-0044 | Oral histories | descriptive-only | — | — |
+| TAG-0045 | event documentation | descriptive-only | — | — |
+| TAG-0046 | regional reporting | descriptive-only | — | — |
+| TAG-0047 | Patrol | descriptive-only | — | P-001 Patrol procedures (Leadership) |
+| TAG-0048 | traffic enforcement | exact-title-reference | P-006 | — |
+| TAG-0049 | community policing | descriptive-only | — | — |
+| TAG-0050 | Rural policing | descriptive-only | — | — |
+| TAG-0051 | county operations | descriptive-only | — | — |
+| TAG-0052 | court security | descriptive-only | — | — |
+| TAG-0053 | federal enforcement | descriptive-only | — | — |
+| TAG-0054 | intelligence liaison | descriptive-only | — | — |
+| TAG-0055 | Crisis response | descriptive-only | — | — |
+| TAG-0056 | high-risk incident management | descriptive-only | — | — |
+| TAG-0057 | protective operations | descriptive-only | — | P-047 Protective service management (Leadership) |
+| TAG-0058 | Facility security | descriptive-only | — | — |
+| TAG-0059 | inmate management | descriptive-only | — | — |
+| TAG-0060 | conflict resolution | exact-title-reference | G-124 | — |
+| TAG-0061 | Wildlife enforcement | descriptive-only | — | — |
+| TAG-0062 | wilderness patrol | descriptive-only | — | — |
+| TAG-0063 | environmental law | descriptive-only | — | — |
+| TAG-0064 | Case management | descriptive-only | — | P-014 Homicide case management (Forensics) |
+| TAG-0065 | rehabilitation | descriptive-only | — | — |
+| TAG-0066 | community supervision | descriptive-only | — | — |
+| TAG-0067 | Emergency law enforcement | descriptive-only | — | — |
+| TAG-0068 | rural security | descriptive-only | — | — |
+| TAG-0069 | community coordination | descriptive-only | — | — |
+| TAG-0070 | Public order | descriptive-only | — | — |
+| TAG-0071 | emergency response | descriptive-only | — | — |
+| TAG-0072 | Facility protection | descriptive-only | — | — |
+| TAG-0073 | civilian protection | descriptive-only | — | — |
+| TAG-0074 | evacuation security | descriptive-only | — | — |
+| TAG-0075 | Neighborhood safety | descriptive-only | — | — |
+| TAG-0076 | incident reporting | descriptive-only | — | — |
+| TAG-0077 | dispute intervention | descriptive-only | — | — |
+| TAG-0078 | Temporary detention | descriptive-only | — | — |
+| TAG-0079 | facility management | descriptive-only | — | P-147 Commercial facility management (Resource Management) |
+| TAG-0080 | detainee welfare | descriptive-only | — | — |
+| TAG-0081 | Local law enforcement | descriptive-only | — | — |
+| TAG-0082 | investigations | descriptive-only | — | P-011 Criminal investigation (Forensics) |
+| TAG-0083 | Community patrol | descriptive-only | — | — |
+| TAG-0084 | dispute resolution | descriptive-only | — | G-124 Conflict resolution (Persuasion) |
+| TAG-0085 | public safety | descriptive-only | — | — |
+| TAG-0086 | Intersettlement disputes | descriptive-only | — | — |
+| TAG-0087 | regional law | descriptive-only | — | — |
+| TAG-0088 | mediation | descriptive-only | — | DZ-G-069 Community mediation (Persuasion) |
+| TAG-0089 | access control | descriptive-only | — | — |
+| TAG-0090 | community safety | descriptive-only | — | — |
+| TAG-0091 | Rural justice | descriptive-only | — | — |
+| TAG-0092 | wilderness law | descriptive-only | — | — |
+| TAG-0093 | regional investigations | descriptive-only | — | — |
+| TAG-0094 | Fieldcraft | descriptive-only | — | — |
+| TAG-0095 | military operations | descriptive-only | — | P-025 Military training management (Leadership) |
+| TAG-0096 | unit coordination | descriptive-only | — | — |
+| TAG-0097 | Leadership | descriptive-only | — | G-141 Team leadership (Leadership) |
+| TAG-0098 | operational planning | descriptive-only | — | P-026 Military operational planning (Leadership) |
+| TAG-0099 | administration | descriptive-only | — | DZ-P-011 Settlement administration (Leadership); P-121 Public administration (Leadership); G-144 Meeting administration (Resource Management); P-009 Police administration (Leadership) |
+| TAG-0100 | Specialized field operations | descriptive-only | — | — |
+| TAG-0101 | reconnaissance | descriptive-only | — | — |
+| TAG-0102 | adaptability | descriptive-only | — | — |
+| TAG-0103 | Intelligence analysis | exact-title-reference | P-041 | — |
+| TAG-0104 | reconnaissance reporting | descriptive-only | — | — |
+| TAG-0105 | information assessment | descriptive-only | — | — |
+| TAG-0106 | Infrastructure | descriptive-only | — | P-120 Transport infrastructure operations (Vehicle Operation) |
+| TAG-0107 | field engineering | descriptive-only | — | — |
+| TAG-0108 | construction | descriptive-only | — | DZ-G-050 Earthen construction (Construction) |
+| TAG-0109 | Radio systems | descriptive-only | — | G-091 Radio fundamentals (Communications) |
+| TAG-0110 | communications maintenance | descriptive-only | — | — |
+| TAG-0111 | network coordination | descriptive-only | — | G-086 Network fundamentals (Computing) |
+| TAG-0112 | Supply management | descriptive-only | — | G-181 Supply planning (Resource Management) |
+| TAG-0113 | transportation | descriptive-only | — | — |
+| TAG-0114 | equipment accountability | descriptive-only | — | — |
+| TAG-0115 | Emergency medicine | exact-title-reference | P-057 | — |
+| TAG-0116 | casualty care | descriptive-only | — | — |
+| TAG-0117 | medical coordination | descriptive-only | — | P-029 Military medical support coordination (Resource Management) |
+| TAG-0118 | Aviation operations | descriptive-only | — | P-119 Aviation safety management (Vehicle Operation) |
+| TAG-0119 | aircraft systems | descriptive-only | — | P-114 Aircraft piloting (Vehicle Operation); P-115 Aircraft maintenance (Mechanics) |
+| TAG-0120 | aircrew coordination | descriptive-only | — | — |
+| TAG-0121 | Disaster response | descriptive-only | — | — |
+| TAG-0122 | logistics | descriptive-only | — | G-040 Travel logistics (Resource Management) |
+| TAG-0123 | civilian assistance | descriptive-only | — | — |
+| TAG-0124 | Emergency planning | descriptive-only | — | G-030 Emergency evacuation planning (Survival); G-198 Household emergency planning (Resource Management); SL-G-034 Emergency accessibility planning (Leadership) |
+| TAG-0125 | personnel management | descriptive-only | — | G-143 Personnel scheduling (Resource Management) |
+| TAG-0126 | interagency coordination | descriptive-only | — | SL-P-014 Interagency crisis coordination (Leadership) |
+| TAG-0127 | Protective services | descriptive-only | — | P-047 Protective service management (Leadership) |
+| TAG-0128 | risk assessment | descriptive-only | — | P-048 Security risk assessment (Research); G-027 Outdoor risk assessment (Survival) |
+| TAG-0129 | security coordination | descriptive-only | — | — |
+| TAG-0130 | Equipment maintenance | descriptive-only | — | G-092 Radio equipment maintenance (Electronics); SL-G-007 Emergency equipment maintenance (Mechanics) |
+| TAG-0131 | emergency logistics | descriptive-only | — | — |
+| TAG-0132 | infrastructure support | descriptive-only | — | — |
+| TAG-0133 | Community protection | descriptive-only | — | — |
+| TAG-0134 | evacuation planning | descriptive-only | — | G-030 Emergency evacuation planning (Survival) |
+| TAG-0135 | emergency organization | descriptive-only | — | — |
+| TAG-0136 | Settlement protection | descriptive-only | — | — |
+| TAG-0137 | readiness | descriptive-only | — | — |
+| TAG-0138 | community organization | descriptive-only | — | — |
+| TAG-0139 | Personnel leadership | descriptive-only | — | — |
+| TAG-0140 | training | descriptive-only | — | G-174 Strength training (Athletics); P-025 Military training management (Leadership) |
+| TAG-0141 | organizational management | descriptive-only | — | — |
+| TAG-0142 | Observation | descriptive-only | — | G-028 Weather observation (Science); G-161 Observation and note taking (Search); G-108 Health observation (Medicine); G-115 Environmental observation (Science) |
+| TAG-0143 | wilderness travel | descriptive-only | — | — |
+| TAG-0144 | regional reconnaissance | descriptive-only | — | — |
+| TAG-0145 | Contract security | descriptive-only | — | P-050 Contract security administration (Resource Management) |
+| TAG-0146 | field operations | descriptive-only | — | SL-G-006 Field sanitation (Medicine) |
+| TAG-0147 | supply coordination | descriptive-only | — | — |
+| TAG-0148 | maintenance | descriptive-only | — | G-047 Building maintenance (Construction); DZ-G-100 Microhydropower maintenance (Mechanics); G-061 Automotive maintenance (Mechanics); G-068 Bicycle maintenance (Mechanics) |
+| TAG-0149 | discipline | descriptive-only | — | — |
+| TAG-0150 | leadership development | descriptive-only | — | — |
+| TAG-0151 | General practice | descriptive-only | — | DZ-P-021 Forestry management practice (Agriculture); P-056 Anesthesia practice (Medicine); P-061 Nursing practice (Medicine); P-062 Paramedic practice (Medicine) |
+| TAG-0152 | internal medicine | exact-title-reference | P-054 | — |
+| TAG-0153 | infectious disease | descriptive-only | — | — |
+| TAG-0154 | General surgery | exact-title-reference | P-055 | — |
+| TAG-0155 | trauma surgery | descriptive-only | — | P-055 General surgery (Medicine) |
+| TAG-0156 | orthopedic surgery | descriptive-only | — | P-055 General surgery (Medicine) |
+| TAG-0157 | Emergency care | descriptive-only | — | — |
+| TAG-0158 | intensive care | descriptive-only | — | — |
+| TAG-0159 | community nursing | descriptive-only | — | — |
+| TAG-0160 | Emergency treatment | descriptive-only | — | — |
+| TAG-0161 | patient assessment | descriptive-only | — | P-051 Clinical patient assessment (Medicine) |
+| TAG-0162 | medical transport | descriptive-only | — | — |
+| TAG-0163 | Pharmacology | descriptive-only | — | P-053 Clinical pharmacology (Medicine) |
+| TAG-0164 | medication management | descriptive-only | — | — |
+| TAG-0165 | pharmaceutical preparation | descriptive-only | — | — |
+| TAG-0166 | Trauma | descriptive-only | — | — |
+| TAG-0167 | behavioral assessment | descriptive-only | — | — |
+| TAG-0168 | counseling | descriptive-only | — | — |
+| TAG-0169 | Mental health treatment | descriptive-only | — | G-109 Mental health literacy (Medicine); P-068 Clinical mental health practice (Medicine) |
+| TAG-0170 | psychiatric assessment | descriptive-only | — | — |
+| TAG-0171 | Pathology | descriptive-only | — | — |
+| TAG-0172 | postmortem examination | descriptive-only | — | — |
+| TAG-0173 | forensic medicine | descriptive-only | — | — |
+| TAG-0174 | Dental treatment | descriptive-only | — | — |
+| TAG-0175 | oral health | descriptive-only | — | — |
+| TAG-0176 | dental surgery | descriptive-only | — | P-055 General surgery (Medicine) |
+| TAG-0177 | Companion animals | descriptive-only | — | — |
+| TAG-0178 | livestock | descriptive-only | — | G-019 Livestock care (Animal Husbandry); DZ-G-009 Livestock breeding management (Animal Husbandry) |
+| TAG-0179 | animal surgery | descriptive-only | — | P-055 General surgery (Medicine) |
+| TAG-0180 | Diagnostics | descriptive-only | — | P-052 Clinical diagnostics (Medicine); P-066 Diagnostic imaging (Medicine) |
+| TAG-0181 | specimen analysis | descriptive-only | — | — |
+| TAG-0182 | laboratory procedures | descriptive-only | — | — |
+| TAG-0183 | patient stabilization | descriptive-only | — | — |
+| TAG-0184 | Casualty assessment | descriptive-only | — | — |
+| TAG-0185 | resource allocation | descriptive-only | — | DZ-G-068 Community resource allocation (Resource Management); P-033 Strategic resource allocation (Resource Management) |
+| TAG-0186 | Crisis healthcare | descriptive-only | — | — |
+| TAG-0187 | infection control | descriptive-only | — | — |
+| TAG-0188 | patient management | descriptive-only | — | — |
+| TAG-0189 | Community medicine | descriptive-only | — | — |
+| TAG-0190 | remote treatment | descriptive-only | — | — |
+| TAG-0191 | basic diagnostics | descriptive-only | — | P-052 Clinical diagnostics (Medicine); P-066 Diagnostic imaging (Medicine) |
+| TAG-0192 | Psychological trauma | descriptive-only | — | — |
+| TAG-0193 | grief support | descriptive-only | — | — |
+| TAG-0194 | crisis intervention | descriptive-only | — | P-007 Police crisis intervention (Persuasion) |
+| TAG-0195 | Disease prevention | descriptive-only | — | G-106 Infection prevention (Medicine) |
+| TAG-0196 | sanitation | descriptive-only | — | DZ-G-022 Composting sanitation (Construction); G-079 Household sanitation (Medicine); SL-G-006 Field sanitation (Medicine) |
+| TAG-0197 | outbreak monitoring | descriptive-only | — | — |
+| TAG-0198 | Medication inventory | descriptive-only | — | G-137 Inventory management (Resource Management) |
+| TAG-0199 | pharmaceutical knowledge | descriptive-only | — | — |
+| TAG-0200 | Community healthcare | descriptive-only | — | — |
+| TAG-0201 | diagnosis | descriptive-only | — | — |
+| TAG-0202 | preventive medicine | descriptive-only | — | — |
+| TAG-0203 | Remote medicine | descriptive-only | — | — |
+| TAG-0204 | Patient care | descriptive-only | — | — |
+| TAG-0205 | hygiene | descriptive-only | — | G-105 Personal hygiene (Medicine) |
+| TAG-0206 | recovery support | descriptive-only | — | — |
+| TAG-0207 | Maternal care | descriptive-only | — | — |
+| TAG-0208 | childbirth support | descriptive-only | — | — |
+| TAG-0209 | newborn care | descriptive-only | — | — |
+| TAG-0210 | Medicinal plant identification | descriptive-only | — | — |
+| TAG-0211 | preparation safety | descriptive-only | — | — |
+| TAG-0212 | Trauma recovery | descriptive-only | — | — |
+| TAG-0213 | psychological support | descriptive-only | — | — |
+| TAG-0214 | Oral healthcare | descriptive-only | — | — |
+| TAG-0215 | dental assessment | descriptive-only | — | — |
+| TAG-0216 | preventive care | descriptive-only | — | — |
+| TAG-0217 | Animal health | descriptive-only | — | — |
+| TAG-0218 | livestock disease | descriptive-only | — | — |
+| TAG-0219 | veterinary care | descriptive-only | — | — |
+| TAG-0220 | Public hygiene | descriptive-only | — | — |
+| TAG-0221 | sanitation systems | descriptive-only | — | G-079 Household sanitation (Medicine); DZ-G-022 Composting sanitation (Construction); SL-G-006 Field sanitation (Medicine) |
+| TAG-0222 | Ecology | descriptive-only | — | — |
+| TAG-0223 | microbiology | descriptive-only | — | — |
+| TAG-0224 | zoology | descriptive-only | — | — |
+| TAG-0225 | Analytical chemistry | descriptive-only | — | G-112 Chemistry fundamentals (Science) |
+| TAG-0226 | materials chemistry | descriptive-only | — | G-112 Chemistry fundamentals (Science) |
+| TAG-0227 | environmental chemistry | descriptive-only | — | G-112 Chemistry fundamentals (Science) |
+| TAG-0228 | Applied physics | descriptive-only | — | G-113 Physics fundamentals (Science) |
+| TAG-0229 | energy systems | descriptive-only | — | G-080 Energy conservation (Resource Management) |
+| TAG-0230 | instrumentation | descriptive-only | — | P-136 Scientific instrumentation (Science) |
+| TAG-0231 | Geology | descriptive-only | — | — |
+| TAG-0232 | mineralogy | descriptive-only | — | — |
+| TAG-0233 | geological hazards | descriptive-only | — | — |
+| TAG-0234 | Pollution | descriptive-only | — | — |
+| TAG-0235 | ecosystems | descriptive-only | — | — |
+| TAG-0236 | environmental monitoring | descriptive-only | — | G-115 Environmental observation (Science) |
+| TAG-0237 | Weather forecasting | descriptive-only | — | DZ-G-112 Traditional weather forecasting (Science) |
+| TAG-0238 | atmospheric science | descriptive-only | — | — |
+| TAG-0239 | climate analysis | descriptive-only | — | — |
+| TAG-0240 | Disease patterns | descriptive-only | — | — |
+| TAG-0241 | population health | descriptive-only | — | — |
+| TAG-0242 | outbreak research | descriptive-only | — | — |
+| TAG-0243 | Plant identification | descriptive-only | — | G-024 Foraging identification (Survival) |
+| TAG-0244 | plant ecology | descriptive-only | — | — |
+| TAG-0245 | plant biology | descriptive-only | — | G-114 Biology fundamentals (Science) |
+| TAG-0246 | Food safety | exact-title-reference | G-003 | — |
+| TAG-0247 | preservation science | descriptive-only | — | — |
+| TAG-0248 | food production | descriptive-only | — | DZ-G-088 Seasonal food production planning (Resource Management) |
+| TAG-0249 | Laboratory analysis | descriptive-only | — | — |
+| TAG-0250 | experimentation | descriptive-only | — | — |
+| TAG-0251 | Hazard assessment | descriptive-only | — | — |
+| TAG-0252 | crisis analysis | descriptive-only | — | — |
+| TAG-0253 | Water testing | descriptive-only | — | — |
+| TAG-0254 | contamination assessment | descriptive-only | — | — |
+| TAG-0255 | environmental health | descriptive-only | — | — |
+| TAG-0256 | Disease surveillance | descriptive-only | — | — |
+| TAG-0257 | outbreak analysis | descriptive-only | — | — |
+| TAG-0258 | public health research | descriptive-only | — | P-069 Public health practice (Medicine) |
+| TAG-0259 | Crop adaptation | descriptive-only | — | — |
+| TAG-0260 | soil analysis | descriptive-only | — | G-013 Soil management (Agriculture) |
+| TAG-0261 | food security | descriptive-only | — | DZ-P-023 Regional food security administration (Resource Management) |
+| TAG-0262 | Pollution assessment | descriptive-only | — | — |
+| TAG-0263 | environmental changes | descriptive-only | — | — |
+| TAG-0264 | contamination monitoring | descriptive-only | — | — |
+| TAG-0265 | Field research | descriptive-only | — | P-133 Environmental field research (Science) |
+| TAG-0266 | improvised laboratory work | descriptive-only | — | — |
+| TAG-0267 | Practical experimentation | descriptive-only | — | — |
+| TAG-0268 | materials analysis | descriptive-only | — | — |
+| TAG-0269 | problem-solving | descriptive-only | — | — |
+| TAG-0270 | wildlife | descriptive-only | — | G-026 Wildlife tracking (Survival) |
+| TAG-0271 | Soil fertility | descriptive-only | — | G-013 Soil management (Agriculture) |
+| TAG-0272 | crop improvement | descriptive-only | — | — |
+| TAG-0273 | plant disease | descriptive-only | — | — |
+| TAG-0274 | Water quality | descriptive-only | — | — |
+| TAG-0275 | watershed assessment | descriptive-only | — | — |
+| TAG-0276 | Local forecasting | descriptive-only | — | — |
+| TAG-0277 | weather records | descriptive-only | — | G-145 Records management (Research) |
+| TAG-0278 | seasonal patterns | descriptive-only | — | — |
+| TAG-0279 | Applied research | descriptive-only | — | — |
+| TAG-0280 | knowledge preservation | descriptive-only | — | DZ-G-074 Offline knowledge preservation (Research) |
+| TAG-0281 | technological development | descriptive-only | — | — |
+| TAG-0282 | Unexplained phenomena | descriptive-only | — | — |
+| TAG-0283 | evidence documentation | descriptive-only | — | — |
+| TAG-0284 | scientific assessment | descriptive-only | — | — |
+| TAG-0285 | Application development | descriptive-only | — | — |
+| TAG-0286 | systems programming | descriptive-only | — | G-084 Programming fundamentals (Computing) |
+| TAG-0287 | databases | descriptive-only | — | G-085 Database fundamentals (Computing); P-104 Database administration (Computing) |
+| TAG-0288 | Systems administration | descriptive-only | — | P-101 Enterprise systems administration (Computing); DZ-P-011 Settlement administration (Leadership); G-144 Meeting administration (Resource Management); P-009 Police administration (Leadership) |
+| TAG-0289 | network management | descriptive-only | — | G-086 Network fundamentals (Computing) |
+| TAG-0290 | technical support | descriptive-only | — | — |
+| TAG-0291 | Security assessment | descriptive-only | — | P-048 Security risk assessment (Research) |
+| TAG-0292 | digital forensics | descriptive-only | — | — |
+| TAG-0293 | incident response | descriptive-only | — | P-106 Digital incident response (Computing) |
+| TAG-0294 | Cellular networks | descriptive-only | — | G-086 Network fundamentals (Computing) |
+| TAG-0295 | fiber systems | descriptive-only | — | — |
+| TAG-0296 | communications infrastructure | descriptive-only | — | — |
+| TAG-0297 | Circuit diagnosis | descriptive-only | — | — |
+| TAG-0298 | equipment repair | descriptive-only | — | — |
+| TAG-0299 | electronic systems | descriptive-only | — | — |
+| TAG-0300 | Radio operation | descriptive-only | — | G-091 Radio fundamentals (Communications) |
+| TAG-0301 | antennas | descriptive-only | — | G-095 Antenna fundamentals (Electronics) |
+| TAG-0302 | communications equipment | descriptive-only | — | — |
+| TAG-0303 | Open-source intelligence | descriptive-only | — | G-090 Open-source information research (Research) |
+| TAG-0304 | digital research | descriptive-only | — | — |
+| TAG-0305 | Industrial controls | descriptive-only | — | P-098 Industrial process control (Mechanics) |
+| TAG-0306 | sensors | descriptive-only | — | — |
+| TAG-0307 | automated systems | descriptive-only | — | — |
+| TAG-0308 | Independent radio | descriptive-only | — | G-091 Radio fundamentals (Communications); DZ-G-102 Independent radio network maintenance (Communications) |
+| TAG-0309 | emergency networks | descriptive-only | — | G-086 Network fundamentals (Computing) |
+| TAG-0310 | Local servers | descriptive-only | — | — |
+| TAG-0311 | offline information systems | descriptive-only | — | SL-G-026 Offline information access (Research) |
+| TAG-0312 | data preservation | descriptive-only | — | — |
+| TAG-0313 | Infrastructure communications | descriptive-only | — | — |
+| TAG-0314 | fault diagnosis | descriptive-only | — | — |
+| TAG-0315 | restoration support | descriptive-only | — | — |
+| TAG-0316 | Emergency bulletins | descriptive-only | — | — |
+| TAG-0317 | radio broadcasting | descriptive-only | — | G-091 Radio fundamentals (Communications) |
+| TAG-0318 | information distribution | descriptive-only | — | — |
+| TAG-0319 | Equipment diagnosis | descriptive-only | — | — |
+| TAG-0320 | component recovery | descriptive-only | — | — |
+| TAG-0321 | repairs | descriptive-only | — | — |
+| TAG-0322 | local networks | descriptive-only | — | G-086 Network fundamentals (Computing) |
+| TAG-0323 | digital archives | descriptive-only | — | — |
+| TAG-0324 | Radio networks | descriptive-only | — | DZ-G-102 Independent radio network maintenance (Communications); G-091 Radio fundamentals (Communications); G-086 Network fundamentals (Computing) |
+| TAG-0325 | regional communications | descriptive-only | — | — |
+| TAG-0326 | circuit repair | descriptive-only | — | — |
+| TAG-0327 | equipment restoration | descriptive-only | — | — |
+| TAG-0328 | Offline libraries | descriptive-only | — | — |
+| TAG-0329 | Measurement devices | descriptive-only | — | — |
+| TAG-0330 | calibration | descriptive-only | — | — |
+| TAG-0331 | Legacy equipment | descriptive-only | — | — |
+| TAG-0332 | technological recovery | descriptive-only | — | — |
+| TAG-0333 | system restoration | descriptive-only | — | — |
+| TAG-0334 | Community bulletins | descriptive-only | — | — |
+| TAG-0335 | public information | descriptive-only | — | SL-P-015 Emergency public information administration (Communications) |
+| TAG-0336 | Roads | descriptive-only | — | G-036 Road driving (Vehicle Operation) |
+| TAG-0337 | bridges | descriptive-only | — | — |
+| TAG-0338 | public infrastructure | descriptive-only | — | — |
+| TAG-0339 | Machinery | descriptive-only | — | — |
+| TAG-0340 | mechanical systems | descriptive-only | — | G-064 Mechanical troubleshooting (Mechanics); DZ-G-099 Mechanical refrigeration fundamentals (Mechanics) |
+| TAG-0341 | equipment design | descriptive-only | — | — |
+| TAG-0342 | Power distribution | descriptive-only | — | SL-G-011 Temporary power distribution (Electronics); DZ-G-047 Low-power electrical distribution (Electronics) |
+| TAG-0343 | electrical systems | descriptive-only | — | G-071 Electrical fundamentals (Electronics); G-075 Electrical troubleshooting fundamentals (Electronics) |
+| TAG-0344 | energy generation | descriptive-only | — | — |
+| TAG-0345 | Buildings | descriptive-only | — | G-047 Building maintenance (Construction) |
+| TAG-0346 | structural analysis | descriptive-only | — | — |
+| TAG-0347 | load-bearing systems | descriptive-only | — | — |
+| TAG-0348 | Industrial processes | descriptive-only | — | — |
+| TAG-0349 | materials processing | descriptive-only | — | — |
+| TAG-0350 | chemical systems | descriptive-only | — | — |
+| TAG-0351 | Water systems | descriptive-only | — | G-076 Water collection (Survival); G-077 Water treatment fundamentals (Science); P-087 Water utility operations (Construction) |
+| TAG-0352 | wastewater | descriptive-only | — | DZ-G-021 Community wastewater management (Construction) |
+| TAG-0353 | environmental infrastructure | descriptive-only | — | — |
+| TAG-0354 | Manufacturing | descriptive-only | — | — |
+| TAG-0355 | production systems | descriptive-only | — | DZ-G-025 Charcoal production (Crafting); G-152 Video production (Crafting); G-160 Event production (Resource Management) |
+| TAG-0356 | process efficiency | descriptive-only | — | — |
+| TAG-0357 | Renewable energy | descriptive-only | — | — |
+| TAG-0358 | energy storage | descriptive-only | — | — |
+| TAG-0359 | power systems | descriptive-only | — | G-073 Solar power fundamentals (Electronics); P-088 Power utility operations (Construction) |
+| TAG-0360 | Utility restoration | descriptive-only | — | SL-P-002 Emergency utility restoration coordination (Leadership) |
+| TAG-0361 | infrastructure assessment | descriptive-only | — | — |
+| TAG-0362 | emergency repairs | descriptive-only | — | — |
+| TAG-0363 | Backup power | descriptive-only | — | — |
+| TAG-0364 | independent energy systems | descriptive-only | — | — |
+| TAG-0365 | electrical distribution | descriptive-only | — | G-071 Electrical fundamentals (Electronics); DZ-G-047 Low-power electrical distribution (Electronics) |
+| TAG-0366 | Emergency water supply | descriptive-only | — | SL-G-001 Emergency water storage (Resource Management) |
+| TAG-0367 | pumping systems | descriptive-only | — | — |
+| TAG-0368 | Damaged buildings | descriptive-only | — | — |
+| TAG-0369 | structural safety | descriptive-only | — | — |
+| TAG-0370 | emergency construction | descriptive-only | — | — |
+| TAG-0371 | Production adaptation | descriptive-only | — | — |
+| TAG-0372 | material efficiency | descriptive-only | — | — |
+| TAG-0373 | Road restoration | descriptive-only | — | — |
+| TAG-0374 | bridge assessment | descriptive-only | — | — |
+| TAG-0375 | transportation networks | descriptive-only | — | G-086 Network fundamentals (Computing) |
+| TAG-0376 | Infrastructure rebuilding | descriptive-only | — | — |
+| TAG-0377 | construction planning | descriptive-only | — | — |
+| TAG-0378 | community development | descriptive-only | — | — |
+| TAG-0379 | Solar | descriptive-only | — | G-073 Solar power fundamentals (Electronics) |
+| TAG-0380 | wind | descriptive-only | — | — |
+| TAG-0381 | hydroelectric and mechanical power | descriptive-only | — | DZ-G-044 Mechanical power transmission (Mechanics) |
+| TAG-0382 | Water distribution | descriptive-only | — | — |
+| TAG-0383 | irrigation | descriptive-only | — | — |
+| TAG-0384 | Housing | descriptive-only | — | — |
+| TAG-0385 | workshops | descriptive-only | — | G-060 Workshop safety (Crafting) |
+| TAG-0386 | community infrastructure | descriptive-only | — | — |
+| TAG-0387 | Machinery restoration | descriptive-only | — | — |
+| TAG-0388 | mechanical power | descriptive-only | — | DZ-G-044 Mechanical power transmission (Mechanics); G-064 Mechanical troubleshooting (Mechanics) |
+| TAG-0389 | equipment development | descriptive-only | — | — |
+| TAG-0390 | Manufacturing recovery | descriptive-only | — | — |
+| TAG-0391 | production facilities | descriptive-only | — | — |
+| TAG-0392 | technological reconstruction | descriptive-only | — | — |
+| TAG-0393 | Framing | descriptive-only | — | DZ-G-049 Timber framing (Construction) |
+| TAG-0394 | cabinetry | descriptive-only | — | — |
+| TAG-0395 | finish carpentry | descriptive-only | — | G-041 Carpentry (Construction) |
+| TAG-0396 | Residential | descriptive-only | — | — |
+| TAG-0397 | commercial | descriptive-only | — | P-113 Commercial maritime operations (Vehicle Operation); P-147 Commercial facility management (Resource Management); P-150 Commercial agricultural management (Resource Management) |
+| TAG-0398 | industrial electrical work | descriptive-only | — | P-091 Industrial electrical installation (Electronics) |
+| TAG-0399 | Water supply | descriptive-only | — | — |
+| TAG-0400 | drainage | descriptive-only | — | — |
+| TAG-0401 | pipe systems | descriptive-only | — | — |
+| TAG-0402 | Gasoline engines | descriptive-only | — | — |
+| TAG-0403 | diesel engines | descriptive-only | — | G-063 Diesel engine fundamentals (Mechanics) |
+| TAG-0404 | vehicle diagnostics | descriptive-only | — | — |
+| TAG-0405 | Agricultural machinery | descriptive-only | — | — |
+| TAG-0406 | construction equipment | descriptive-only | — | — |
+| TAG-0407 | industrial machinery | descriptive-only | — | — |
+| TAG-0408 | Metal joining | descriptive-only | — | — |
+| TAG-0409 | fabrication | descriptive-only | — | — |
+| TAG-0410 | structural repair | descriptive-only | — | — |
+| TAG-0411 | Precision machining | descriptive-only | — | — |
+| TAG-0412 | tooling | descriptive-only | — | — |
+| TAG-0413 | mechanical components | descriptive-only | — | — |
+| TAG-0414 | Brickwork | descriptive-only | — | — |
+| TAG-0415 | stonework | descriptive-only | — | — |
+| TAG-0416 | concrete | descriptive-only | — | — |
+| TAG-0417 | Heating | descriptive-only | — | — |
+| TAG-0418 | ventilation | descriptive-only | — | — |
+| TAG-0419 | refrigeration | descriptive-only | — | DZ-G-099 Mechanical refrigeration fundamentals (Mechanics); SL-G-012 Portable refrigeration management (Mechanics) |
+| TAG-0420 | Forging | descriptive-only | — | — |
+| TAG-0421 | toolmaking | descriptive-only | — | — |
+| TAG-0422 | decorative metalwork | descriptive-only | — | — |
+| TAG-0423 | Mechanical locks | descriptive-only | — | — |
+| TAG-0424 | installation | descriptive-only | — | P-035 Installation management (Resource Management) |
+| TAG-0425 | Garment construction | descriptive-only | — | — |
+| TAG-0426 | textile repair | descriptive-only | — | G-056 Sewing and textile repair (Crafting) |
+| TAG-0427 | alterations | descriptive-only | — | — |
+| TAG-0428 | Leather goods | descriptive-only | — | — |
+| TAG-0429 | harnesses | descriptive-only | — | — |
+| TAG-0430 | leather repair | descriptive-only | — | — |
+| TAG-0431 | Furniture | descriptive-only | — | — |
+| TAG-0432 | hand tools | descriptive-only | — | DZ-G-029 Hand tool manufacturing (Crafting); G-048 Hand tool use (Crafting) |
+| TAG-0433 | wood products | descriptive-only | — | — |
+| TAG-0434 | Equipment repairs | descriptive-only | — | — |
+| TAG-0435 | improvised maintenance | descriptive-only | — | — |
+| TAG-0436 | Generator servicing | descriptive-only | — | — |
+| TAG-0437 | engine repair | descriptive-only | — | — |
+| TAG-0438 | power equipment | descriptive-only | — | — |
+| TAG-0439 | Shelter construction | descriptive-only | — | — |
+| TAG-0440 | structural repairs | descriptive-only | — | — |
+| TAG-0441 | temporary facilities | descriptive-only | — | SL-G-024 Temporary sanitation facilities (Medicine); SL-P-007 Temporary clinical facility administration (Leadership) |
+| TAG-0442 | Electrical repairs | descriptive-only | — | G-071 Electrical fundamentals (Electronics) |
+| TAG-0443 | infrastructure maintenance | descriptive-only | — | — |
+| TAG-0444 | mechanical repairs | descriptive-only | — | — |
+| TAG-0445 | Replacement components | descriptive-only | — | — |
+| TAG-0446 | metal repairs | descriptive-only | — | — |
+| TAG-0447 | equipment adaptation | descriptive-only | — | — |
+| TAG-0448 | Clothing repair | descriptive-only | — | — |
+| TAG-0449 | protective garments | descriptive-only | — | — |
+| TAG-0450 | agricultural implements | descriptive-only | — | — |
+| TAG-0451 | forge operation | descriptive-only | — | — |
+| TAG-0452 | timber construction | descriptive-only | — | — |
+| TAG-0453 | Stone construction | descriptive-only | — | DZ-G-051 Dry stone construction (Construction) |
+| TAG-0454 | brickmaking | descriptive-only | — | — |
+| TAG-0455 | masonry repair | descriptive-only | — | G-042 Masonry (Construction) |
+| TAG-0456 | Metalworking | descriptive-only | — | G-051 Metalworking fundamentals (Crafting) |
+| TAG-0457 | Mills | descriptive-only | — | — |
+| TAG-0458 | machinery installation | descriptive-only | — | P-035 Installation management (Resource Management) |
+| TAG-0459 | Wooden containers | descriptive-only | — | — |
+| TAG-0460 | barrels | descriptive-only | — | — |
+| TAG-0461 | storage vessels | descriptive-only | — | — |
+| TAG-0462 | Ceramics | descriptive-only | — | DZ-G-027 Ceramics and pottery (Crafting) |
+| TAG-0463 | kilns | descriptive-only | — | — |
+| TAG-0464 | household vessels | descriptive-only | — | — |
+| TAG-0465 | Footwear | descriptive-only | — | — |
+| TAG-0466 | equipment | descriptive-only | — | G-069 Equipment recovery (Mechanics) |
+| TAG-0467 | Textile production | descriptive-only | — | — |
+| TAG-0468 | spinning | descriptive-only | — | DZ-G-034 Hand spinning (Crafting) |
+| TAG-0469 | fabric repair | descriptive-only | — | — |
+| TAG-0470 | Wheels | descriptive-only | — | — |
+| TAG-0471 | carts | descriptive-only | — | — |
+| TAG-0472 | wooden transportation equipment | descriptive-only | — | — |
+| TAG-0473 | Engines | descriptive-only | — | G-063 Diesel engine fundamentals (Mechanics) |
+| TAG-0474 | mechanical repair | descriptive-only | — | — |
+| TAG-0475 | General construction | descriptive-only | — | DZ-G-050 Earthen construction (Construction) |
+| TAG-0476 | household repair | descriptive-only | — | — |
+| TAG-0477 | precision tools | descriptive-only | — | — |
+| TAG-0478 | tool restoration | descriptive-only | — | — |
+| TAG-0479 | Glass production | descriptive-only | — | — |
+| TAG-0480 | repair | descriptive-only | — | — |
+| TAG-0481 | household glassware | descriptive-only | — | — |
+| TAG-0482 | Navigation | descriptive-only | — | G-032 Compass navigation (Navigation); G-033 GPS navigation (Navigation) |
+| TAG-0483 | expedition planning | descriptive-only | — | — |
+| TAG-0484 | wilderness safety | descriptive-only | — | — |
+| TAG-0485 | Wildlife knowledge | descriptive-only | — | G-026 Wildlife tracking (Survival) |
+| TAG-0486 | tracking | descriptive-only | — | G-026 Wildlife tracking (Survival) |
+| TAG-0487 | game processing | descriptive-only | — | — |
+| TAG-0488 | Freshwater fishing | descriptive-only | — | G-025 Fishing (Survival) |
+| TAG-0489 | commercial fishing | descriptive-only | — | G-025 Fishing (Survival) |
+| TAG-0490 | Wildlife management | descriptive-only | — | G-026 Wildlife tracking (Survival) |
+| TAG-0491 | fur processing | descriptive-only | — | — |
+| TAG-0492 | Wilderness management | descriptive-only | — | G-023 Wilderness camping (Survival) |
+| TAG-0493 | conservation | descriptive-only | — | G-080 Energy conservation (Resource Management) |
+| TAG-0494 | public assistance | descriptive-only | — | — |
+| TAG-0495 | Timber management | descriptive-only | — | DZ-G-049 Timber framing (Construction); DZ-G-090 Timber harvesting (Crafting) |
+| TAG-0496 | woodland ecology | descriptive-only | — | — |
+| TAG-0497 | forestry equipment | descriptive-only | — | — |
+| TAG-0498 | Shelter | descriptive-only | — | G-185 Emergency shelter management (Resource Management) |
+| TAG-0499 | wilderness preparedness | descriptive-only | — | — |
+| TAG-0500 | Remote travel | descriptive-only | — | — |
+| TAG-0501 | environmental assessment | descriptive-only | — | — |
+| TAG-0502 | expedition logistics | descriptive-only | — | DZ-G-109 Overland expedition logistics (Resource Management) |
+| TAG-0503 | Route assessment | descriptive-only | — | — |
+| TAG-0504 | Wilderness searches | descriptive-only | — | — |
+| TAG-0505 | rescue coordination | descriptive-only | — | P-073 Technical rescue coordination (Leadership) |
+| TAG-0506 | seasonal resources | descriptive-only | — | — |
+| TAG-0507 | safe collection | descriptive-only | — | — |
+| TAG-0508 | Remote routes | descriptive-only | — | — |
+| TAG-0509 | group travel | descriptive-only | — | — |
+| TAG-0510 | camp management | descriptive-only | — | — |
+| TAG-0511 | resource planning | descriptive-only | — | — |
+| TAG-0512 | Wildlife resources | descriptive-only | — | — |
+| TAG-0513 | fur preparation | descriptive-only | — | — |
+| TAG-0514 | wilderness living | descriptive-only | — | — |
+| TAG-0515 | Edible plants | descriptive-only | — | — |
+| TAG-0516 | terrain assessment | descriptive-only | — | — |
+| TAG-0517 | regional travel | descriptive-only | — | — |
+| TAG-0518 | Expedition leadership | descriptive-only | — | — |
+| TAG-0519 | remote survival | descriptive-only | — | — |
+| TAG-0520 | Fishing | exact-title-reference | G-025 | — |
+| TAG-0521 | aquatic resources | descriptive-only | — | — |
+| TAG-0522 | Timber harvesting | exact-title-reference | DZ-G-090 | — |
+| TAG-0523 | woodland resources | descriptive-only | — | — |
+| TAG-0524 | forest management | descriptive-only | — | — |
+| TAG-0525 | Regional exploration | descriptive-only | — | — |
+| TAG-0526 | environmental documentation | descriptive-only | — | — |
+| TAG-0527 | route discovery | descriptive-only | — | — |
+| TAG-0528 | Grain | descriptive-only | — | — |
+| TAG-0529 | vegetables | descriptive-only | — | G-011 Vegetable gardening (Agriculture) |
+| TAG-0530 | commercial crops | descriptive-only | — | — |
+| TAG-0531 | Cattle | descriptive-only | — | — |
+| TAG-0532 | sheep | descriptive-only | — | — |
+| TAG-0533 | goats | descriptive-only | — | — |
+| TAG-0534 | Grazing management | descriptive-only | — | — |
+| TAG-0535 | herd management | descriptive-only | — | — |
+| TAG-0536 | pasture systems | descriptive-only | — | DZ-G-010 Pasture and forage management (Animal Husbandry) |
+| TAG-0537 | Egg production | descriptive-only | — | — |
+| TAG-0538 | poultry breeding | descriptive-only | — | — |
+| TAG-0539 | flock health | descriptive-only | — | — |
+| TAG-0540 | Greenhouses | descriptive-only | — | G-017 Greenhouse cultivation (Agriculture) |
+| TAG-0541 | nurseries | descriptive-only | — | — |
+| TAG-0542 | intensive cultivation | descriptive-only | — | — |
+| TAG-0543 | Fruit trees | descriptive-only | — | — |
+| TAG-0544 | pruning | descriptive-only | — | — |
+| TAG-0545 | orchard management | exact-title-reference | G-016 | — |
+| TAG-0546 | Colony management | descriptive-only | — | — |
+| TAG-0547 | pollination | descriptive-only | — | — |
+| TAG-0548 | honey production | descriptive-only | — | — |
+| TAG-0549 | agricultural equipment | descriptive-only | — | — |
+| TAG-0550 | crop monitoring | descriptive-only | — | — |
+| TAG-0551 | Mixed farming | descriptive-only | — | — |
+| TAG-0552 | preservation | descriptive-only | — | G-005 Food preservation (Crafting); G-162 Evidence preservation fundamentals (Forensics) |
+| TAG-0553 | household self-reliance | descriptive-only | — | — |
+| TAG-0554 | Fish production | descriptive-only | — | — |
+| TAG-0555 | aquatic systems | descriptive-only | — | — |
+| TAG-0556 | water management | descriptive-only | — | G-077 Water treatment fundamentals (Science); G-076 Water collection (Survival); P-087 Water utility operations (Construction) |
+| TAG-0557 | Rapid crop production | descriptive-only | — | — |
+| TAG-0558 | community food supply | descriptive-only | — | DZ-G-008 Community food reserve management (Resource Management) |
+| TAG-0559 | seasonal planning | descriptive-only | — | DZ-G-111 Seasonal migration planning (Resource Management); DZ-G-088 Seasonal food production planning (Resource Management) |
+| TAG-0560 | Shared gardens | descriptive-only | — | — |
+| TAG-0561 | seed management | descriptive-only | — | — |
+| TAG-0562 | Animal care | descriptive-only | — | — |
+| TAG-0563 | breeding | descriptive-only | — | DZ-G-009 Livestock breeding management (Animal Husbandry) |
+| TAG-0564 | feed management | descriptive-only | — | — |
+| TAG-0565 | Farm restoration | descriptive-only | — | — |
+| TAG-0566 | soil management | exact-title-reference | G-013 | — |
+| TAG-0567 | Seed preservation | descriptive-only | — | — |
+| TAG-0568 | germination | descriptive-only | — | — |
+| TAG-0569 | crop diversity | descriptive-only | — | — |
+| TAG-0570 | irrigation maintenance | descriptive-only | — | — |
+| TAG-0571 | water conservation | descriptive-only | — | — |
+| TAG-0572 | self-reliance | descriptive-only | — | — |
+| TAG-0573 | sustainable production | descriptive-only | — | — |
+| TAG-0574 | Staple crops | descriptive-only | — | — |
+| TAG-0575 | Vegetable production | descriptive-only | — | — |
+| TAG-0576 | community trade | descriptive-only | — | — |
+| TAG-0577 | Animal husbandry | descriptive-only | — | — |
+| TAG-0578 | feed production | descriptive-only | — | DZ-G-014 Animal feed production (Animal Husbandry) |
+| TAG-0579 | Grazing | descriptive-only | — | — |
+| TAG-0580 | flock management | descriptive-only | — | — |
+| TAG-0581 | wool production | descriptive-only | — | — |
+| TAG-0582 | Milk production | descriptive-only | — | — |
+| TAG-0583 | dairy processing | descriptive-only | — | — |
+| TAG-0584 | Eggs | descriptive-only | — | — |
+| TAG-0585 | poultry care | descriptive-only | — | — |
+| TAG-0586 | Fruit production | descriptive-only | — | — |
+| TAG-0587 | propagation | descriptive-only | — | G-014 Plant propagation (Agriculture) |
+| TAG-0588 | orchard maintenance | descriptive-only | — | G-016 Orchard management (Agriculture) |
+| TAG-0589 | Honey | descriptive-only | — | — |
+| TAG-0590 | beeswax | descriptive-only | — | — |
+| TAG-0591 | Seed selection | descriptive-only | — | — |
+| TAG-0592 | Production planning | descriptive-only | — | DZ-G-088 Seasonal food production planning (Resource Management) |
+| TAG-0593 | labor coordination | descriptive-only | — | — |
+| TAG-0594 | resource distribution | descriptive-only | — | — |
+| TAG-0595 | pond management | descriptive-only | — | — |
+| TAG-0596 | aquatic food resources | descriptive-only | — | DZ-G-107 Wild food resource management (Survival) |
+| TAG-0597 | Structural fires | descriptive-only | — | — |
+| TAG-0598 | rescue | descriptive-only | — | P-080 Search and rescue management (Leadership) |
+| TAG-0599 | hazardous incident response | descriptive-only | — | P-074 Hazardous materials response management (Science); P-106 Digital incident response (Computing) |
+| TAG-0600 | Wilderness rescue | descriptive-only | — | — |
+| TAG-0601 | urban rescue | descriptive-only | — | — |
+| TAG-0602 | Disaster planning | descriptive-only | — | P-076 Disaster incident management (Leadership) |
+| TAG-0603 | emergency coordination | descriptive-only | — | SL-G-016 Emergency transport coordination (Resource Management); SL-P-002 Emergency utility restoration coordination (Leadership); SL-P-006 Public health emergency coordination (Medicine); SL-P-012 Emergency veterinary service coordination (Leadership) |
+| TAG-0604 | continuity planning | descriptive-only | — | G-189 Continuity planning fundamentals (Resource Management); SL-G-035 Household continuity planning (Resource Management) |
+| TAG-0605 | Communications | descriptive-only | — | G-094 Emergency communications (Communications); P-003 Departmental communications (Communications) |
+| TAG-0606 | incident coordination | descriptive-only | — | — |
+| TAG-0607 | resource dispatch | descriptive-only | — | — |
+| TAG-0608 | Relief distribution | descriptive-only | — | — |
+| TAG-0609 | displaced populations | descriptive-only | — | SL-P-011 Displaced population services administration (Leadership) |
+| TAG-0610 | humanitarian assistance | descriptive-only | — | — |
+| TAG-0611 | Hazard identification | descriptive-only | — | — |
+| TAG-0612 | emergency safety | descriptive-only | — | SL-G-014 Emergency heating safety (Electronics) |
+| TAG-0613 | Volunteer management | descriptive-only | — | G-150 Volunteer coordination (Leadership) |
+| TAG-0614 | emergency supplies | descriptive-only | — | — |
+| TAG-0615 | shelter coordination | descriptive-only | — | — |
+| TAG-0616 | Infrastructure incidents | descriptive-only | — | — |
+| TAG-0617 | utility emergencies | descriptive-only | — | SL-P-002 Emergency utility restoration coordination (Leadership) |
+| TAG-0618 | service restoration | descriptive-only | — | SL-P-013 Emergency transport service restoration (Resource Management) |
+| TAG-0619 | Emergency operations | descriptive-only | — | G-094 Emergency communications (Communications); G-170 Emergency preparedness (Resource Management); G-185 Emergency shelter management (Resource Management); P-057 Emergency medicine (Medicine) |
+| TAG-0620 | crisis management | descriptive-only | — | P-040 Strategic crisis management (Leadership) |
+| TAG-0621 | Displacement management | descriptive-only | — | — |
+| TAG-0622 | Temporary housing | descriptive-only | — | — |
+| TAG-0623 | resident welfare | descriptive-only | — | — |
+| TAG-0624 | food distribution | descriptive-only | — | G-188 Emergency food distribution (Resource Management) |
+| TAG-0625 | accountability | descriptive-only | — | — |
+| TAG-0626 | Rescue operations | descriptive-only | — | P-080 Search and rescue management (Leadership) |
+| TAG-0627 | Emergency radio | descriptive-only | — | G-091 Radio fundamentals (Communications) |
+| TAG-0628 | incident tracking | descriptive-only | — | — |
+| TAG-0629 | responder coordination | descriptive-only | — | — |
+| TAG-0630 | Fire prevention | descriptive-only | — | DZ-G-114 Community fire prevention (Leadership) |
+| TAG-0631 | community readiness | descriptive-only | — | — |
+| TAG-0632 | community response | descriptive-only | — | — |
+| TAG-0633 | resource coordination | descriptive-only | — | — |
+| TAG-0634 | Remote rescue | descriptive-only | — | — |
+| TAG-0635 | structural incidents | descriptive-only | — | — |
+| TAG-0636 | emergency assistance | descriptive-only | — | — |
+| TAG-0637 | Refugee assistance | descriptive-only | — | — |
+| TAG-0638 | community support | descriptive-only | — | DZ-G-063 Community disability support (Medicine); DZ-G-064 Bereavement and community support (Persuasion) |
+| TAG-0639 | Structural hazards | descriptive-only | — | — |
+| TAG-0640 | accident prevention | descriptive-only | — | — |
+| TAG-0641 | emergency recovery | descriptive-only | — | — |
+| TAG-0642 | community restoration | descriptive-only | — | — |
+| TAG-0643 | Property crime | descriptive-only | — | — |
+| TAG-0644 | underground contacts | descriptive-only | — | — |
+| TAG-0645 | Deception | descriptive-only | — | — |
+| TAG-0646 | impersonation | descriptive-only | — | — |
+| TAG-0647 | social manipulation | descriptive-only | — | — |
+| TAG-0648 | Illicit trade | descriptive-only | — | — |
+| TAG-0649 | Negotiation | exact-title-reference | G-123 | — |
+| TAG-0650 | illicit networks | descriptive-only | — | G-086 Network fundamentals (Computing) |
+| TAG-0651 | intermediary services | descriptive-only | — | — |
+| TAG-0652 | Criminal organizations | descriptive-only | — | — |
+| TAG-0653 | underground economics | descriptive-only | — | — |
+| TAG-0654 | contacts | descriptive-only | — | — |
+| TAG-0655 | Digital systems | descriptive-only | — | G-087 Digital privacy (Computing); G-089 Digital document management (Computing) |
+| TAG-0656 | illicit online networks | descriptive-only | — | — |
+| TAG-0657 | electronic fraud | descriptive-only | — | — |
+| TAG-0658 | Underground finance | descriptive-only | — | — |
+| TAG-0659 | Illicit markets | descriptive-only | — | — |
+| TAG-0660 | goods valuation | descriptive-only | — | — |
+| TAG-0661 | underground trade | descriptive-only | — | — |
+| TAG-0662 | Scarce goods | descriptive-only | — | — |
+| TAG-0663 | informal markets | descriptive-only | — | — |
+| TAG-0664 | Informal networks | descriptive-only | — | G-086 Network fundamentals (Computing) |
+| TAG-0665 | information | descriptive-only | — | — |
+| TAG-0666 | Regional trade | descriptive-only | — | DZ-G-076 Regional trade logistics (Resource Management) |
+| TAG-0667 | illicit contacts | descriptive-only | — | — |
+| TAG-0668 | scavenging | descriptive-only | — | — |
+| TAG-0669 | underground networks | descriptive-only | — | G-086 Network fundamentals (Computing) |
+| TAG-0670 | Illicit organizations | descriptive-only | — | — |
+| TAG-0671 | resource control | descriptive-only | — | — |
+| TAG-0672 | valuation | descriptive-only | — | — |
+| TAG-0673 | Informal commerce | descriptive-only | — | — |
+| TAG-0674 | Resource acquisition | descriptive-only | — | — |
+| TAG-0675 | group organization | descriptive-only | — | — |
+| TAG-0676 | wilderness mobility | descriptive-only | — | — |
+| TAG-0677 | Independent survival | descriptive-only | — | — |
+| TAG-0678 | Information trading | descriptive-only | — | — |
+| TAG-0679 | illicit commerce | descriptive-only | — | — |
+| TAG-0680 | Informal organizations | descriptive-only | — | — |
+| TAG-0681 | resource management | descriptive-only | — | DZ-G-078 Resource prospecting fundamentals (Science); G-184 Resource rationing (Resource Management) |
+| TAG-0682 | Military history | descriptive-only | — | — |
+| TAG-0683 | regional history | descriptive-only | — | — |
+| TAG-0684 | historical research | descriptive-only | — | — |
+| TAG-0685 | Excavation | descriptive-only | — | — |
+| TAG-0686 | artifact analysis | descriptive-only | — | — |
+| TAG-0687 | ancient cultures | descriptive-only | — | — |
+| TAG-0688 | Cultural studies | descriptive-only | — | — |
+| TAG-0689 | human societies | descriptive-only | — | — |
+| TAG-0690 | ethnographic research | descriptive-only | — | — |
+| TAG-0691 | Higher education | descriptive-only | — | — |
+| TAG-0692 | academic research | descriptive-only | — | — |
+| TAG-0693 | specialized instruction | descriptive-only | — | — |
+| TAG-0694 | General education | descriptive-only | — | — |
+| TAG-0695 | vocational education | descriptive-only | — | — |
+| TAG-0696 | curriculum development | descriptive-only | — | — |
+| TAG-0697 | Information retrieval | descriptive-only | — | — |
+| TAG-0698 | cataloging | descriptive-only | — | — |
+| TAG-0699 | reference research | descriptive-only | — | — |
+| TAG-0700 | Document preservation | descriptive-only | — | — |
+| TAG-0701 | historical records | descriptive-only | — | G-145 Records management (Research) |
+| TAG-0702 | information organization | descriptive-only | — | — |
+| TAG-0703 | Languages | descriptive-only | — | G-100 Sign language (Communications) |
+| TAG-0704 | translation | descriptive-only | — | G-099 Translation fundamentals (Communications) |
+| TAG-0705 | linguistic analysis | descriptive-only | — | — |
+| TAG-0706 | Social structures | descriptive-only | — | — |
+| TAG-0707 | group behavior | descriptive-only | — | — |
+| TAG-0708 | institutions | descriptive-only | — | — |
+| TAG-0709 | Government | descriptive-only | — | P-130 Government continuity management (Leadership) |
+| TAG-0710 | political institutions | descriptive-only | — | — |
+| TAG-0711 | international relations | descriptive-only | — | — |
+| TAG-0712 | Religious history | descriptive-only | — | — |
+| TAG-0713 | comparative religion | descriptive-only | — | — |
+| TAG-0714 | textual interpretation | descriptive-only | — | — |
+| TAG-0715 | Document recovery | descriptive-only | — | — |
+| TAG-0716 | reference collections | descriptive-only | — | — |
+| TAG-0717 | Community education | descriptive-only | — | DZ-G-080 Community education programs (Leadership) |
+| TAG-0718 | practical instruction | descriptive-only | — | — |
+| TAG-0719 | vocational learning | descriptive-only | — | — |
+| TAG-0720 | Displacement | descriptive-only | — | — |
+| TAG-0721 | social behavior | descriptive-only | — | — |
+| TAG-0722 | Population records | descriptive-only | — | G-145 Records management (Research) |
+| TAG-0723 | institutional records | descriptive-only | — | G-145 Records management (Research) |
+| TAG-0724 | historical documentation | descriptive-only | — | — |
+| TAG-0725 | cross-cultural communication | exact-title-reference | G-126 | — |
+| TAG-0726 | Reference preservation | descriptive-only | — | — |
+| TAG-0727 | knowledge distribution | descriptive-only | — | — |
+| TAG-0728 | Literacy | descriptive-only | — | G-081 Computer literacy (Computing); G-140 Contract literacy (Resource Management); G-146 Civic literacy (Research); G-159 Media literacy (Research) |
+| TAG-0729 | mathematics | exact-title-reference | G-116 | — |
+| TAG-0730 | Trade instruction | descriptive-only | — | — |
+| TAG-0731 | apprenticeships | descriptive-only | — | DZ-G-071 Apprenticeship organization (Leadership) |
+| TAG-0732 | practical education | descriptive-only | — | — |
+| TAG-0733 | pre-collapse records | descriptive-only | — | — |
+| TAG-0734 | Community records | descriptive-only | — | DZ-G-072 Community census and records (Research); G-145 Records management (Research) |
+| TAG-0735 | Community traditions | descriptive-only | — | — |
+| TAG-0736 | cultural preservation | descriptive-only | — | — |
+| TAG-0737 | Research | descriptive-only | — | G-119 Research methodology (Research); G-139 Market research (Research); G-148 Legal research fundamentals (Research); P-131 Professional laboratory research (Science) |
+| TAG-0738 | self-directed education | descriptive-only | — | — |
+| TAG-0739 | knowledge recovery | descriptive-only | — | — |
+| TAG-0740 | Culinary arts | descriptive-only | — | G-001 Culinary fundamentals (Crafting) |
+| TAG-0741 | kitchen management | descriptive-only | — | — |
+| TAG-0742 | Bread production | descriptive-only | — | — |
+| TAG-0743 | pastry | descriptive-only | — | — |
+| TAG-0744 | commercial baking | descriptive-only | — | G-002 Baking (Crafting) |
+| TAG-0745 | Meat processing | descriptive-only | — | — |
+| TAG-0746 | meat preservation | descriptive-only | — | — |
+| TAG-0747 | purchasing | exact-title-reference | G-136 | — |
+| TAG-0748 | hospitality | descriptive-only | — | G-010 Hospitality service (Persuasion) |
+| TAG-0749 | Entrepreneurship | exact-title-reference | G-138 | — |
+| TAG-0750 | operations | descriptive-only | — | — |
+| TAG-0751 | finance | descriptive-only | — | G-132 Personal finance (Resource Management) |
+| TAG-0752 | Bookkeeping | exact-title-reference | G-131 | — |
+| TAG-0753 | financial analysis | descriptive-only | — | — |
+| TAG-0754 | auditing | descriptive-only | — | P-142 Financial auditing (Resource Management) |
+| TAG-0755 | Criminal law | descriptive-only | — | — |
+| TAG-0756 | civil law | descriptive-only | — | — |
+| TAG-0757 | legal research | descriptive-only | — | G-148 Legal research fundamentals (Research) |
+| TAG-0758 | Records | descriptive-only | — | G-145 Records management (Research) |
+| TAG-0759 | scheduling | descriptive-only | — | G-143 Personnel scheduling (Resource Management) |
+| TAG-0760 | Customer service | descriptive-only | — | — |
+| TAG-0761 | inventory | descriptive-only | — | G-137 Inventory management (Resource Management); G-009 Food inventory (Resource Management) |
+| TAG-0762 | sales | exact-title-reference | G-135 | — |
+| TAG-0763 | storage | descriptive-only | — | — |
+| TAG-0764 | materials handling | descriptive-only | — | — |
+| TAG-0765 | Distribution | descriptive-only | — | — |
+| TAG-0766 | supply chains | descriptive-only | — | P-145 Commercial supply chain management (Resource Management) |
+| TAG-0767 | transportation planning | descriptive-only | — | — |
+| TAG-0768 | Commercial transport | descriptive-only | — | P-111 Commercial road transport (Vehicle Operation) |
+| TAG-0769 | route planning | exact-title-reference | G-034 | — |
+| TAG-0770 | vehicle operation | descriptive-only | — | — |
+| TAG-0771 | Fixed-wing aviation | descriptive-only | — | — |
+| TAG-0772 | rotary-wing aviation | descriptive-only | — | — |
+| TAG-0773 | flight planning | descriptive-only | — | — |
+| TAG-0774 | Vessel operation | descriptive-only | — | — |
+| TAG-0775 | marine logistics | descriptive-only | — | — |
+| TAG-0776 | Illustration | descriptive-only | — | — |
+| TAG-0777 | design | descriptive-only | — | G-154 Graphic design (Crafting) |
+| TAG-0778 | visual communication | descriptive-only | — | — |
+| TAG-0779 | Writing | descriptive-only | — | G-098 Technical writing (Research); G-155 Creative writing (Research) |
+| TAG-0780 | storytelling | descriptive-only | — | — |
+| TAG-0781 | Performance | descriptive-only | — | G-157 Music performance (Crafting) |
+| TAG-0782 | composition | descriptive-only | — | — |
+| TAG-0783 | music instruction | descriptive-only | — | — |
+| TAG-0784 | visual observation | descriptive-only | — | — |
+| TAG-0785 | photography | exact-title-reference | G-151 | — |
+| TAG-0786 | Community assistance | descriptive-only | — | — |
+| TAG-0787 | advocacy | descriptive-only | — | — |
+| TAG-0788 | community leadership | descriptive-only | — | — |
+| TAG-0789 | religious education | descriptive-only | — | — |
+| TAG-0790 | Household management | descriptive-only | — | G-191 Household maintenance (Crafting); G-079 Household sanitation (Medicine) |
+| TAG-0791 | caregiving | exact-title-reference | G-107 | DZ-G-057 Austere caregiving (Medicine) |
+| TAG-0792 | budgeting | descriptive-only | — | — |
+| TAG-0793 | Academic study | descriptive-only | — | — |
+| TAG-0794 | Manual labor | descriptive-only | — | — |
+| TAG-0795 | general maintenance | descriptive-only | — | DZ-G-100 Microhydropower maintenance (Mechanics); G-047 Building maintenance (Construction); G-061 Automotive maintenance (Mechanics); G-068 Bicycle maintenance (Mechanics) |
+| TAG-0796 | Public administration | exact-title-reference | P-121 | P-125 Public finance administration (Resource Management); DZ-P-014 Settlement public works administration (Leadership); SL-P-015 Emergency public information administration (Communications) |
+| TAG-0797 | policy | descriptive-only | — | — |
+| TAG-0798 | institutional coordination | descriptive-only | — | — |
+| TAG-0799 | Previous experience | descriptive-only | — | — |
+| TAG-0800 | informal work | descriptive-only | — | — |
+| TAG-0801 | self-directed learning | descriptive-only | — | — |
+| TAG-0802 | Previous profession | descriptive-only | — | — |
+| TAG-0803 | mentorship | descriptive-only | — | — |
+| TAG-0804 | accumulated knowledge | descriptive-only | — | — |
+| TAG-0805 | Mass feeding | descriptive-only | — | — |
+| TAG-0806 | ration planning | descriptive-only | — | SL-G-019 Household ration planning (Resource Management) |
+| TAG-0807 | Limited-resource cooking | descriptive-only | — | — |
+| TAG-0808 | kitchen organization | descriptive-only | — | — |
+| TAG-0809 | Canning | descriptive-only | — | — |
+| TAG-0810 | drying | descriptive-only | — | — |
+| TAG-0811 | storage management | descriptive-only | — | — |
+| TAG-0812 | Supply distribution | descriptive-only | — | — |
+| TAG-0813 | Regional transport | descriptive-only | — | DZ-P-026 Regional transport reconstruction (Construction) |
+| TAG-0814 | vehicle maintenance | descriptive-only | — | — |
+| TAG-0815 | Volunteer coordination | exact-title-reference | G-150 | — |
+| TAG-0816 | community services | descriptive-only | — | DZ-P-027 Community veterinary service management (Medicine) |
+| TAG-0817 | organizational support | descriptive-only | — | — |
+| TAG-0818 | Dependent care | descriptive-only | — | DZ-G-115 Orphan and dependent care coordination (Leadership) |
+| TAG-0819 | household support | descriptive-only | — | SL-G-021 Displaced household support (Resource Management) |
+| TAG-0820 | welfare | descriptive-only | — | — |
+| TAG-0821 | Previous occupational experience | descriptive-only | — | — |
+| TAG-0822 | adaptation | descriptive-only | — | — |
+| TAG-0823 | Emergency governance | descriptive-only | — | — |
+| TAG-0824 | public services | descriptive-only | — | P-121 Public administration (Leadership) |
+| TAG-0825 | administrative continuity | descriptive-only | — | — |
+| TAG-0826 | Emotional support | descriptive-only | — | — |
+| TAG-0827 | community cohesion | descriptive-only | — | — |
+| TAG-0828 | Community feeding | descriptive-only | — | — |
+| TAG-0829 | ration management | descriptive-only | — | — |
+| TAG-0830 | sustainable cooking | descriptive-only | — | — |
+| TAG-0831 | grain processing | descriptive-only | — | — |
+| TAG-0832 | baking | exact-title-reference | G-002 | — |
+| TAG-0833 | Animal processing | descriptive-only | — | — |
+| TAG-0834 | fermentation | descriptive-only | — | DZ-G-007 Traditional fermentation (Crafting) |
+| TAG-0835 | Animal-drawn transport | descriptive-only | — | DZ-G-108 Pack animal transport (Animal Husbandry) |
+| TAG-0836 | cargo management | descriptive-only | — | G-183 Cargo handling (Resource Management) |
+| TAG-0837 | Water transportation | descriptive-only | — | — |
+| TAG-0838 | vessel maintenance | descriptive-only | — | — |
+| TAG-0839 | Governance | descriptive-only | — | P-148 Corporate governance (Resource Management) |
+| TAG-0840 | diplomacy | descriptive-only | — | — |
+| TAG-0841 | organizational leadership | descriptive-only | — | — |
+| TAG-0842 | community relations | descriptive-only | — | — |
+| TAG-0843 | accommodation | descriptive-only | — | — |
+| TAG-0844 | Construction support | descriptive-only | — | — |
+| TAG-0845 | agricultural labor | descriptive-only | — | — |
+| TAG-0846 | Childcare | exact-title-reference | G-194 | — |
+| TAG-0847 | elder care | descriptive-only | — | — |
+| TAG-0848 | Handcrafted goods | descriptive-only | — | — |
+| TAG-0849 | decorative arts | descriptive-only | — | — |
+| TAG-0850 | community commerce | descriptive-only | — | — |
+| TAG-0851 | entertainment | descriptive-only | — | — |
+| TAG-0852 | instruction | descriptive-only | — | P-138 Professional classroom instruction (Persuasion) |
+| TAG-0853 | community entertainment | descriptive-only | — | — |
+| TAG-0854 | religious services | descriptive-only | — | — |
+| TAG-0855 | Intersettlement relations | descriptive-only | — | — |
+| TAG-0856 | agreements | descriptive-only | — | — |
+| TAG-0857 | General survival | descriptive-only | — | — |
+| TAG-0858 | community integration | descriptive-only | — | — |
+| TAG-0859 | Trade education | descriptive-only | — | — |
+| TAG-0860 | practical learning | descriptive-only | — | — |
+| TAG-0861 | Previous professional knowledge | descriptive-only | — | — |
+| TAG-0862 | advisory services | descriptive-only | — | — |
+
+### Occupation to tag index
+
+| Occupation | Ordered tag IDs |
+|---|---|
+| O-001 | TAG-0001, TAG-0002, TAG-0003 |
+| O-002 | TAG-0004, TAG-0005, TAG-0006 |
+| O-003 | TAG-0007, TAG-0008, TAG-0009 |
+| O-004 | TAG-0010, TAG-0011, TAG-0012 |
+| O-005 | TAG-0013, TAG-0014, TAG-0015 |
+| O-006 | TAG-0016, TAG-0017, TAG-0018 |
+| O-007 | TAG-0019, TAG-0020, TAG-0021 |
+| O-008 | TAG-0001, TAG-0022, TAG-0023 |
+| O-009 | TAG-0024, TAG-0025, TAG-0007 |
+| O-010 | TAG-0026, TAG-0027, TAG-0028 |
+| O-011 | TAG-0029, TAG-0030, TAG-0031 |
+| O-012 | TAG-0032, TAG-0033, TAG-0034 |
+| O-013 | TAG-0035, TAG-0036, TAG-0037 |
+| O-014 | TAG-0001, TAG-0038, TAG-0033 |
+| O-015 | TAG-0039, TAG-0040, TAG-0024 |
+| O-016 | TAG-0041, TAG-0042, TAG-0043 |
+| O-017 | TAG-0044, TAG-0045, TAG-0046 |
+| O-018 | TAG-0047, TAG-0048, TAG-0049 |
+| O-019 | TAG-0050, TAG-0051, TAG-0052 |
+| O-020 | TAG-0035, TAG-0053, TAG-0054 |
+| O-021 | TAG-0055, TAG-0056, TAG-0057 |
+| O-022 | TAG-0058, TAG-0059, TAG-0060 |
+| O-023 | TAG-0061, TAG-0062, TAG-0063 |
+| O-024 | TAG-0064, TAG-0065, TAG-0066 |
+| O-025 | TAG-0067, TAG-0068, TAG-0069 |
+| O-026 | TAG-0070, TAG-0060, TAG-0071 |
+| O-027 | TAG-0072, TAG-0073, TAG-0074 |
+| O-028 | TAG-0075, TAG-0076, TAG-0077 |
+| O-029 | TAG-0078, TAG-0079, TAG-0080 |
+| O-030 | TAG-0081, TAG-0082, TAG-0070 |
+| O-031 | TAG-0083, TAG-0084, TAG-0085 |
+| O-032 | TAG-0086, TAG-0087, TAG-0088 |
+| O-033 | TAG-0079, TAG-0089, TAG-0090 |
+| O-034 | TAG-0091, TAG-0092, TAG-0093 |
+| O-035 | TAG-0094, TAG-0095, TAG-0096 |
+| O-036 | TAG-0097, TAG-0098, TAG-0099 |
+| O-037 | TAG-0100, TAG-0101, TAG-0102 |
+| O-038 | TAG-0103, TAG-0104, TAG-0105 |
+| O-039 | TAG-0106, TAG-0107, TAG-0108 |
+| O-040 | TAG-0109, TAG-0110, TAG-0111 |
+| O-041 | TAG-0112, TAG-0113, TAG-0114 |
+| O-042 | TAG-0115, TAG-0116, TAG-0117 |
+| O-043 | TAG-0118, TAG-0119, TAG-0120 |
+| O-044 | TAG-0121, TAG-0122, TAG-0123 |
+| O-045 | TAG-0124, TAG-0125, TAG-0126 |
+| O-046 | TAG-0127, TAG-0128, TAG-0129 |
+| O-047 | TAG-0130, TAG-0131, TAG-0132 |
+| O-048 | TAG-0133, TAG-0134, TAG-0135 |
+| O-049 | TAG-0136, TAG-0137, TAG-0138 |
+| O-050 | TAG-0139, TAG-0140, TAG-0141 |
+| O-051 | TAG-0142, TAG-0143, TAG-0144 |
+| O-052 | TAG-0145, TAG-0127, TAG-0146 |
+| O-053 | TAG-0114, TAG-0147, TAG-0148 |
+| O-054 | TAG-0140, TAG-0149, TAG-0150 |
+| O-055 | TAG-0151, TAG-0152, TAG-0153 |
+| O-056 | TAG-0154, TAG-0155, TAG-0156 |
+| O-057 | TAG-0157, TAG-0158, TAG-0159 |
+| O-058 | TAG-0160, TAG-0161, TAG-0162 |
+| O-059 | TAG-0163, TAG-0164, TAG-0165 |
+| O-060 | TAG-0166, TAG-0167, TAG-0168 |
+| O-061 | TAG-0169, TAG-0170, TAG-0164 |
+| O-062 | TAG-0171, TAG-0172, TAG-0173 |
+| O-063 | TAG-0174, TAG-0175, TAG-0176 |
+| O-064 | TAG-0177, TAG-0178, TAG-0179 |
+| O-065 | TAG-0180, TAG-0181, TAG-0182 |
+| O-066 | TAG-0157, TAG-0183, TAG-0162 |
+| O-067 | TAG-0184, TAG-0115, TAG-0185 |
+| O-068 | TAG-0186, TAG-0187, TAG-0188 |
+| O-069 | TAG-0189, TAG-0190, TAG-0191 |
+| O-070 | TAG-0192, TAG-0193, TAG-0194 |
+| O-071 | TAG-0195, TAG-0196, TAG-0197 |
+| O-072 | TAG-0198, TAG-0199, TAG-0112 |
+| O-073 | TAG-0200, TAG-0201, TAG-0202 |
+| O-074 | TAG-0203, TAG-0157, TAG-0183 |
+| O-075 | TAG-0204, TAG-0205, TAG-0206 |
+| O-076 | TAG-0207, TAG-0208, TAG-0209 |
+| O-077 | TAG-0210, TAG-0199, TAG-0211 |
+| O-078 | TAG-0212, TAG-0168, TAG-0213 |
+| O-079 | TAG-0214, TAG-0215, TAG-0216 |
+| O-080 | TAG-0217, TAG-0218, TAG-0219 |
+| O-081 | TAG-0220, TAG-0195, TAG-0221 |
+| O-082 | TAG-0222, TAG-0223, TAG-0224 |
+| O-083 | TAG-0225, TAG-0226, TAG-0227 |
+| O-084 | TAG-0228, TAG-0229, TAG-0230 |
+| O-085 | TAG-0231, TAG-0232, TAG-0233 |
+| O-086 | TAG-0234, TAG-0235, TAG-0236 |
+| O-087 | TAG-0237, TAG-0238, TAG-0239 |
+| O-088 | TAG-0240, TAG-0241, TAG-0242 |
+| O-089 | TAG-0243, TAG-0244, TAG-0245 |
+| O-090 | TAG-0246, TAG-0247, TAG-0248 |
+| O-091 | TAG-0249, TAG-0250, TAG-0230 |
+| O-092 | TAG-0251, TAG-0236, TAG-0252 |
+| O-093 | TAG-0253, TAG-0254, TAG-0255 |
+| O-094 | TAG-0256, TAG-0257, TAG-0258 |
+| O-095 | TAG-0259, TAG-0260, TAG-0261 |
+| O-096 | TAG-0262, TAG-0263, TAG-0264 |
+| O-097 | TAG-0265, TAG-0266, TAG-0028 |
+| O-098 | TAG-0267, TAG-0268, TAG-0269 |
+| O-099 | TAG-0243, TAG-0270, TAG-0222 |
+| O-100 | TAG-0271, TAG-0272, TAG-0273 |
+| O-101 | TAG-0274, TAG-0275, TAG-0236 |
+| O-102 | TAG-0276, TAG-0277, TAG-0278 |
+| O-103 | TAG-0279, TAG-0280, TAG-0281 |
+| O-104 | TAG-0282, TAG-0283, TAG-0284 |
+| O-105 | TAG-0285, TAG-0286, TAG-0287 |
+| O-106 | TAG-0288, TAG-0289, TAG-0290 |
+| O-107 | TAG-0291, TAG-0292, TAG-0293 |
+| O-108 | TAG-0294, TAG-0295, TAG-0296 |
+| O-109 | TAG-0297, TAG-0298, TAG-0299 |
+| O-110 | TAG-0300, TAG-0301, TAG-0302 |
+| O-111 | TAG-0303, TAG-0304, TAG-0024 |
+| O-112 | TAG-0305, TAG-0306, TAG-0307 |
+| O-113 | TAG-0308, TAG-0309, TAG-0130 |
+| O-114 | TAG-0310, TAG-0311, TAG-0312 |
+| O-115 | TAG-0313, TAG-0314, TAG-0315 |
+| O-116 | TAG-0316, TAG-0317, TAG-0318 |
+| O-117 | TAG-0319, TAG-0320, TAG-0321 |
+| O-118 | TAG-0024, TAG-0322, TAG-0323 |
+| O-119 | TAG-0324, TAG-0130, TAG-0325 |
+| O-120 | TAG-0320, TAG-0326, TAG-0327 |
+| O-121 | TAG-0328, TAG-0310, TAG-0312 |
+| O-122 | TAG-0329, TAG-0306, TAG-0330 |
+| O-123 | TAG-0331, TAG-0332, TAG-0333 |
+| O-124 | TAG-0334, TAG-0325, TAG-0335 |
+| O-125 | TAG-0336, TAG-0337, TAG-0338 |
+| O-126 | TAG-0339, TAG-0340, TAG-0341 |
+| O-127 | TAG-0342, TAG-0343, TAG-0344 |
+| O-128 | TAG-0345, TAG-0346, TAG-0347 |
+| O-129 | TAG-0348, TAG-0349, TAG-0350 |
+| O-130 | TAG-0351, TAG-0352, TAG-0353 |
+| O-131 | TAG-0354, TAG-0355, TAG-0356 |
+| O-132 | TAG-0357, TAG-0358, TAG-0359 |
+| O-133 | TAG-0360, TAG-0361, TAG-0362 |
+| O-134 | TAG-0363, TAG-0364, TAG-0365 |
+| O-135 | TAG-0366, TAG-0367, TAG-0352 |
+| O-136 | TAG-0368, TAG-0369, TAG-0370 |
+| O-137 | TAG-0371, TAG-0327, TAG-0372 |
+| O-138 | TAG-0373, TAG-0374, TAG-0375 |
+| O-139 | TAG-0376, TAG-0377, TAG-0378 |
+| O-140 | TAG-0379, TAG-0380, TAG-0381 |
+| O-141 | TAG-0382, TAG-0383, TAG-0367 |
+| O-142 | TAG-0384, TAG-0385, TAG-0386 |
+| O-143 | TAG-0387, TAG-0388, TAG-0389 |
+| O-144 | TAG-0390, TAG-0391, TAG-0392 |
+| O-145 | TAG-0393, TAG-0394, TAG-0395 |
+| O-146 | TAG-0396, TAG-0397, TAG-0398 |
+| O-147 | TAG-0399, TAG-0400, TAG-0401 |
+| O-148 | TAG-0402, TAG-0403, TAG-0404 |
+| O-149 | TAG-0405, TAG-0406, TAG-0407 |
+| O-150 | TAG-0408, TAG-0409, TAG-0410 |
+| O-151 | TAG-0411, TAG-0412, TAG-0413 |
+| O-152 | TAG-0414, TAG-0415, TAG-0416 |
+| O-153 | TAG-0417, TAG-0418, TAG-0419 |
+| O-154 | TAG-0420, TAG-0421, TAG-0422 |
+| O-155 | TAG-0423, TAG-0424, TAG-0148 |
+| O-156 | TAG-0425, TAG-0426, TAG-0427 |
+| O-157 | TAG-0428, TAG-0429, TAG-0430 |
+| O-158 | TAG-0431, TAG-0432, TAG-0433 |
+| O-159 | TAG-0434, TAG-0435, TAG-0180 |
+| O-160 | TAG-0436, TAG-0437, TAG-0438 |
+| O-161 | TAG-0439, TAG-0440, TAG-0441 |
+| O-162 | TAG-0442, TAG-0351, TAG-0443 |
+| O-163 | TAG-0320, TAG-0327, TAG-0444 |
+| O-164 | TAG-0445, TAG-0446, TAG-0447 |
+| O-165 | TAG-0448, TAG-0449, TAG-0298 |
+| O-166 | TAG-0421, TAG-0450, TAG-0451 |
+| O-167 | TAG-0384, TAG-0431, TAG-0452 |
+| O-168 | TAG-0453, TAG-0454, TAG-0455 |
+| O-169 | TAG-0456, TAG-0445, TAG-0327 |
+| O-170 | TAG-0457, TAG-0388, TAG-0458 |
+| O-171 | TAG-0459, TAG-0460, TAG-0461 |
+| O-172 | TAG-0462, TAG-0463, TAG-0464 |
+| O-173 | TAG-0465, TAG-0429, TAG-0466 |
+| O-174 | TAG-0467, TAG-0468, TAG-0469 |
+| O-175 | TAG-0470, TAG-0471, TAG-0472 |
+| O-176 | TAG-0473, TAG-0339, TAG-0474 |
+| O-177 | TAG-0475, TAG-0476, TAG-0130 |
+| O-178 | TAG-0432, TAG-0477, TAG-0478 |
+| O-179 | TAG-0479, TAG-0480, TAG-0481 |
+| O-180 | TAG-0482, TAG-0483, TAG-0484 |
+| O-181 | TAG-0485, TAG-0486, TAG-0487 |
+| O-182 | TAG-0488, TAG-0489, TAG-0130 |
+| O-183 | TAG-0490, TAG-0486, TAG-0491 |
+| O-184 | TAG-0492, TAG-0493, TAG-0494 |
+| O-185 | TAG-0495, TAG-0496, TAG-0497 |
+| O-186 | TAG-0498, TAG-0482, TAG-0499 |
+| O-187 | TAG-0500, TAG-0501, TAG-0502 |
+| O-188 | TAG-0503, TAG-0482, TAG-0500 |
+| O-189 | TAG-0504, TAG-0486, TAG-0505 |
+| O-190 | TAG-0243, TAG-0506, TAG-0507 |
+| O-191 | TAG-0508, TAG-0509, TAG-0484 |
+| O-192 | TAG-0498, TAG-0510, TAG-0511 |
+| O-193 | TAG-0486, TAG-0485, TAG-0487 |
+| O-194 | TAG-0512, TAG-0513, TAG-0514 |
+| O-195 | TAG-0515, TAG-0210, TAG-0506 |
+| O-196 | TAG-0482, TAG-0516, TAG-0517 |
+| O-197 | TAG-0518, TAG-0498, TAG-0519 |
+| O-198 | TAG-0520, TAG-0521, TAG-0298 |
+| O-199 | TAG-0522, TAG-0523, TAG-0524 |
+| O-200 | TAG-0525, TAG-0526, TAG-0527 |
+| O-201 | TAG-0528, TAG-0529, TAG-0530 |
+| O-202 | TAG-0531, TAG-0532, TAG-0533 |
+| O-203 | TAG-0534, TAG-0535, TAG-0536 |
+| O-204 | TAG-0537, TAG-0538, TAG-0539 |
+| O-205 | TAG-0540, TAG-0541, TAG-0542 |
+| O-206 | TAG-0543, TAG-0544, TAG-0545 |
+| O-207 | TAG-0546, TAG-0547, TAG-0548 |
+| O-208 | TAG-0383, TAG-0549, TAG-0550 |
+| O-209 | TAG-0551, TAG-0552, TAG-0553 |
+| O-210 | TAG-0554, TAG-0555, TAG-0556 |
+| O-211 | TAG-0557, TAG-0558, TAG-0559 |
+| O-212 | TAG-0560, TAG-0561, TAG-0542 |
+| O-213 | TAG-0562, TAG-0563, TAG-0564 |
+| O-214 | TAG-0565, TAG-0447, TAG-0566 |
+| O-215 | TAG-0567, TAG-0568, TAG-0569 |
+| O-216 | TAG-0382, TAG-0570, TAG-0571 |
+| O-217 | TAG-0551, TAG-0572, TAG-0573 |
+| O-218 | TAG-0574, TAG-0271, TAG-0559 |
+| O-219 | TAG-0575, TAG-0576, TAG-0542 |
+| O-220 | TAG-0577, TAG-0563, TAG-0578 |
+| O-221 | TAG-0579, TAG-0580, TAG-0581 |
+| O-222 | TAG-0582, TAG-0583, TAG-0535 |
+| O-223 | TAG-0584, TAG-0563, TAG-0585 |
+| O-224 | TAG-0586, TAG-0587, TAG-0588 |
+| O-225 | TAG-0589, TAG-0590, TAG-0547 |
+| O-226 | TAG-0591, TAG-0552, TAG-0569 |
+| O-227 | TAG-0592, TAG-0593, TAG-0594 |
+| O-228 | TAG-0554, TAG-0595, TAG-0596 |
+| O-229 | TAG-0597, TAG-0598, TAG-0599 |
+| O-230 | TAG-0600, TAG-0601, TAG-0001 |
+| O-231 | TAG-0602, TAG-0603, TAG-0604 |
+| O-232 | TAG-0605, TAG-0606, TAG-0607 |
+| O-233 | TAG-0608, TAG-0609, TAG-0610 |
+| O-234 | TAG-0611, TAG-0254, TAG-0612 |
+| O-235 | TAG-0613, TAG-0614, TAG-0615 |
+| O-236 | TAG-0616, TAG-0617, TAG-0618 |
+| O-237 | TAG-0619, TAG-0185, TAG-0620 |
+| O-238 | TAG-0621, TAG-0113, TAG-0615 |
+| O-239 | TAG-0622, TAG-0196, TAG-0623 |
+| O-240 | TAG-0614, TAG-0624, TAG-0625 |
+| O-241 | TAG-0626, TAG-0293, TAG-0123 |
+| O-242 | TAG-0627, TAG-0628, TAG-0629 |
+| O-243 | TAG-0630, TAG-0631, TAG-0071 |
+| O-244 | TAG-0602, TAG-0632, TAG-0633 |
+| O-245 | TAG-0634, TAG-0635, TAG-0636 |
+| O-246 | TAG-0637, TAG-0608, TAG-0638 |
+| O-247 | TAG-0639, TAG-0196, TAG-0640 |
+| O-248 | TAG-0012, TAG-0641, TAG-0642 |
+| O-249 | TAG-0643, TAG-0142, TAG-0644 |
+| O-250 | TAG-0645, TAG-0646, TAG-0647 |
+| O-251 | TAG-0648, TAG-0375, TAG-0644 |
+| O-252 | TAG-0649, TAG-0650, TAG-0651 |
+| O-253 | TAG-0652, TAG-0653, TAG-0654 |
+| O-254 | TAG-0655, TAG-0656, TAG-0657 |
+| O-255 | TAG-0658, TAG-0649, TAG-0650 |
+| O-256 | TAG-0659, TAG-0660, TAG-0661 |
+| O-257 | TAG-0662, TAG-0663, TAG-0649 |
+| O-258 | TAG-0664, TAG-0651, TAG-0665 |
+| O-259 | TAG-0666, TAG-0113, TAG-0667 |
+| O-260 | TAG-0645, TAG-0668, TAG-0669 |
+| O-261 | TAG-0670, TAG-0671, TAG-0649 |
+| O-262 | TAG-0661, TAG-0672, TAG-0649 |
+| O-263 | TAG-0673, TAG-0517, TAG-0650 |
+| O-264 | TAG-0674, TAG-0675, TAG-0676 |
+| O-265 | TAG-0677, TAG-0644, TAG-0645 |
+| O-266 | TAG-0678, TAG-0649, TAG-0679 |
+| O-267 | TAG-0680, TAG-0097, TAG-0681 |
+| O-268 | TAG-0682, TAG-0683, TAG-0684 |
+| O-269 | TAG-0685, TAG-0686, TAG-0687 |
+| O-270 | TAG-0688, TAG-0689, TAG-0690 |
+| O-271 | TAG-0691, TAG-0692, TAG-0693 |
+| O-272 | TAG-0694, TAG-0695, TAG-0696 |
+| O-273 | TAG-0697, TAG-0698, TAG-0699 |
+| O-274 | TAG-0700, TAG-0701, TAG-0702 |
+| O-275 | TAG-0703, TAG-0704, TAG-0705 |
+| O-276 | TAG-0706, TAG-0707, TAG-0708 |
+| O-277 | TAG-0709, TAG-0710, TAG-0711 |
+| O-278 | TAG-0712, TAG-0713, TAG-0714 |
+| O-279 | TAG-0715, TAG-0323, TAG-0716 |
+| O-280 | TAG-0717, TAG-0718, TAG-0719 |
+| O-281 | TAG-0720, TAG-0721, TAG-0138 |
+| O-282 | TAG-0722, TAG-0723, TAG-0724 |
+| O-283 | TAG-0704, TAG-0725, TAG-0610 |
+| O-284 | TAG-0726, TAG-0701, TAG-0727 |
+| O-285 | TAG-0728, TAG-0729, TAG-0694 |
+| O-286 | TAG-0730, TAG-0731, TAG-0732 |
+| O-287 | TAG-0044, TAG-0733, TAG-0683 |
+| O-288 | TAG-0734, TAG-0698, TAG-0700 |
+| O-289 | TAG-0735, TAG-0712, TAG-0736 |
+| O-290 | TAG-0737, TAG-0738, TAG-0739 |
+| O-291 | TAG-0740, TAG-0246, TAG-0741 |
+| O-292 | TAG-0742, TAG-0743, TAG-0744 |
+| O-293 | TAG-0745, TAG-0196, TAG-0746 |
+| O-294 | TAG-0125, TAG-0747, TAG-0748 |
+| O-295 | TAG-0749, TAG-0750, TAG-0751 |
+| O-296 | TAG-0752, TAG-0753, TAG-0754 |
+| O-297 | TAG-0755, TAG-0756, TAG-0757 |
+| O-298 | TAG-0758, TAG-0759, TAG-0141 |
+| O-299 | TAG-0760, TAG-0761, TAG-0762 |
+| O-300 | TAG-0761, TAG-0763, TAG-0764 |
+| O-301 | TAG-0765, TAG-0766, TAG-0767 |
+| O-302 | TAG-0768, TAG-0769, TAG-0770 |
+| O-303 | TAG-0771, TAG-0772, TAG-0773 |
+| O-304 | TAG-0774, TAG-0482, TAG-0775 |
+| O-305 | TAG-0776, TAG-0777, TAG-0778 |
+| O-306 | TAG-0779, TAG-0737, TAG-0780 |
+| O-307 | TAG-0781, TAG-0782, TAG-0783 |
+| O-308 | TAG-0028, TAG-0784, TAG-0785 |
+| O-309 | TAG-0786, TAG-0064, TAG-0787 |
+| O-310 | TAG-0168, TAG-0788, TAG-0789 |
+| O-311 | TAG-0790, TAG-0791, TAG-0792 |
+| O-312 | TAG-0793, TAG-0719, TAG-0737 |
+| O-313 | TAG-0794, TAG-0764, TAG-0795 |
+| O-314 | TAG-0796, TAG-0797, TAG-0798 |
+| O-315 | TAG-0799, TAG-0800, TAG-0801 |
+| O-316 | TAG-0802, TAG-0803, TAG-0804 |
+| O-317 | TAG-0805, TAG-0806, TAG-0246 |
+| O-318 | TAG-0807, TAG-0624, TAG-0808 |
+| O-319 | TAG-0809, TAG-0810, TAG-0811 |
+| O-320 | TAG-0812, TAG-0113, TAG-0761 |
+| O-321 | TAG-0813, TAG-0769, TAG-0814 |
+| O-322 | TAG-0815, TAG-0816, TAG-0088 |
+| O-323 | TAG-0758, TAG-0185, TAG-0817 |
+| O-324 | TAG-0673, TAG-0747, TAG-0649 |
+| O-325 | TAG-0818, TAG-0819, TAG-0820 |
+| O-326 | TAG-0821, TAG-0822, TAG-0800 |
+| O-327 | TAG-0823, TAG-0824, TAG-0825 |
+| O-328 | TAG-0826, TAG-0827, TAG-0060 |
+| O-329 | TAG-0828, TAG-0829, TAG-0830 |
+| O-330 | TAG-0742, TAG-0831, TAG-0832 |
+| O-331 | TAG-0833, TAG-0746, TAG-0196 |
+| O-332 | TAG-0809, TAG-0834, TAG-0810, TAG-0763 |
+| O-333 | TAG-0666, TAG-0672, TAG-0649 |
+| O-334 | TAG-0113, TAG-0122, TAG-0125 |
+| O-335 | TAG-0835, TAG-0836, TAG-0769 |
+| O-336 | TAG-0837, TAG-0482, TAG-0838 |
+| O-337 | TAG-0761, TAG-0185, TAG-0112 |
+| O-338 | TAG-0758, TAG-0824, TAG-0099 |
+| O-339 | TAG-0839, TAG-0840, TAG-0841 |
+| O-340 | TAG-0084, TAG-0649, TAG-0842 |
+| O-341 | TAG-0748, TAG-0843, TAG-0816 |
+| O-342 | TAG-0844, TAG-0845, TAG-0148 |
+| O-343 | TAG-0846, TAG-0847, TAG-0819 |
+| O-344 | TAG-0848, TAG-0849, TAG-0850 |
+| O-345 | TAG-0044, TAG-0851, TAG-0736 |
+| O-346 | TAG-0781, TAG-0852, TAG-0853 |
+| O-347 | TAG-0168, TAG-0827, TAG-0854 |
+| O-348 | TAG-0855, TAG-0649, TAG-0856 |
+| O-349 | TAG-0857, TAG-0572, TAG-0800 |
+| O-350 | TAG-0821, TAG-0822, TAG-0858 |
+| O-351 | TAG-0859, TAG-0860, TAG-0803 |
+| O-352 | TAG-0861, TAG-0852, TAG-0862 |
