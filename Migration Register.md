@@ -1044,3 +1044,13 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `World/Setting/CRIMINAL-ORGANIZATION-CLASSIFICATION.md` — `2f7b5a8ebc00423279ce36b606ff49f016aac7e5`
 
 Destination `Worldbuilding/Organizations.md`, commit `76fada4342e5b323746c5f4b187728c1467d0019`. Complete file readback matched the submitted text at the commit and on main. ORG-01 through ORG-04, generic templates, taxonomy, roster, survival decisions and exception retained. Mixed disclosure held GM-only with source labels intact. Removed website planning and shopping interface phrasing. In-world technology and January 2026 disclosure cutoff retained. Faction and name conflicts, relative links and historical screening remain outstanding. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover 2051 supplier operations and fictional contacts — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `data/dead-zone/supplier-operations.proposed.json` — `0a7281a597e6af8b3f8ac4bb4b3ae463031a7c0d`
+- `data/dead-zone/proprietor-identities.proposed.json` — `d6ae719e59010627356a3745e1eb966082a0e866`
+
+Destination `Inventory/Dead Zone Inventory.md`, commit `60275445f156c5bb0d7c1ce5be041e98fb8f884a`. Complete file readback matched the submitted text at the commit and on main. 283 branch records and 283 proposed contacts matched by branch, region, settlement, chain, role, operating form and contact ID. Repeated access and stock constraints stated once. Unestablished identity and proposed names kept separate. Name collisions remain unchecked. No stock or legal ownership inferred. GM-only. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
