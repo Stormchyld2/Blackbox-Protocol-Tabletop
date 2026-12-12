@@ -1090,3 +1090,12 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `World/Setting/DEAD-ZONE-WORLD-EXPANSION.md` — `0a7019768394154b11bf287d8a9ed22fbacfcc8d`
 
 Destination `Worldbuilding/Settlements.md`, commit `c8e9ec03720294d09e81ffdb38bc611f8fe4d2be`. Complete file readback matched the submitted text at the commit and on main. All 21 region allocations and 78-settlement total preserved. Existing R1–R3 examples remain distinct from this worldwide framework. Excluded website filters, application planning and production sequence. Source references 08A, 08B, Heritage history and F18/F22/F23. Further established settlements and boundaries remain open. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover the Core GM Secret History and campaign foundation — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md` — `c04c4936e07d01588ff5f42f35c41cfce8ebdf2d`
+
+Destination `History/Core History.md`, commit `9e3c0b5a47a1070326bd904b032752d4132ef336`. Complete file readback matched the submitted text at the commit and on main. Entire classified manuscript including CV03, campaign frameworks, worksheet, historical variants and editorial register. Paired GM boundaries. Global status remains proposed with individual approvals intact. No inference that the 2026 mysteries or later outcomes are settled. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
