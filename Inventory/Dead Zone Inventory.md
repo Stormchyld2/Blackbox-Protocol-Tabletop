@@ -1511,3 +1511,302 @@ A dash indicates no entry in the source. Counts describe coverage only.
 | Total | | 58506 | 3850 | 793 | 3420 | 1017 |
 
 **GM ONLY — END**
+
+
+---
+
+**GM ONLY — BEGIN**
+
+## 2051 local goods and master inventory links
+
+Consolidated reference; source approval states preserved. No automatic stock, prices or checkout. Each local identity is provisional. The original identity records do not set units. Equipment sale units below apply only to their indicated records. Dashes mean no entry. Keep equipment, pricing and channel review flags separate.
+
+No Core listing is guaranteed routine retail; preserve exact SKU and package. Generic references need production review; branded or specialized goods are finite salvage or exceptional unless separately justified.
+
+Candidate classifications and proposed sale units are not proof of actual output, purity, quantity or supply. Specified lot requires a complete quote. No equivalence inferred from broad or ambiguous labels.
+
+US customary mass and volume; exact lot dimensions, grade and condition where required. No global exchange rate.
+
+| ID | Name | Canonical ID | Sale unit | Class | Equipment status | GM review | Notes |
+|---|---|---|---|---|---|---|---|
+| DZ-LOCAL-001 | Animal feed | DZ-LOCAL-001 | lb | local production candidate | proposed | No | — |
+| DZ-LOCAL-002 | Antiseptic | DZ-LOCAL-002 | lot of 1 fl oz | specialist gm review | proposed | Yes | — |
+| DZ-LOCAL-003 | Assorted bolts | DZ-LOCAL-003 | lot of 10 each | specified lot gm review | proposed | Yes | — |
+| DZ-LOCAL-004 | Bandages | DZ-LOCAL-004 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-005 | Barrels | DZ-LOCAL-005 | each (capacity specified) | local production candidate | proposed | No | — |
+| DZ-LOCAL-006 | Batteries | DZ-LOCAL-006 | lot of 4 each | salvage or repair | proposed | Yes | — |
+| DZ-LOCAL-007 | Bean seed | DZ-LOCAL-007 | oz | local production candidate | proposed | No | — |
+| DZ-LOCAL-008 | Blankets | DZ-LOCAL-008 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-009 | Boat hooks | DZ-LOCAL-009 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-010 | Boat patch materials | DZ-LOCAL-010 | lot of 1 kit | specified lot gm review | proposed | Yes | — |
+| DZ-LOCAL-011 | Boat planks | DZ-LOCAL-011 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-012 | Boat ribs | DZ-LOCAL-012 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-013 | Cabbage seed | DZ-LOCAL-013 | oz | local production candidate | proposed | No | — |
+| DZ-LOCAL-014 | Canvas | DZ-LOCAL-014 | ft | local production candidate | proposed | No | — |
+| DZ-LOCAL-015 | Canvas bags | DZ-LOCAL-015 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-016 | Canvas patches | DZ-LOCAL-016 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-017 | Carrot seed | DZ-LOCAL-017 | oz | local production candidate | proposed | No | — |
+| DZ-LOCAL-018 | Carrots | DZ-LOCAL-018 | lb | seasonal local candidate | proposed | No | — |
+| DZ-LOCAL-019 | Caulking fiber | DZ-LOCAL-019 | ft | local production candidate | proposed | No | — |
+| DZ-LOCAL-020 | Ceramic filter elements | DZ-LOCAL-020 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-021 | Ceramic insulators | DZ-LOCAL-021 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-022 | Chain | DZ-LOCAL-022 | ft | local production candidate | proposed | No | — |
+| DZ-LOCAL-023 | Charcoal | DZ-LOCAL-023 | lb | local production candidate | proposed | No | — |
+| DZ-LOCAL-024 | Charcoal filter media | DZ-LOCAL-024 | lb | local production candidate | proposed | No | — |
+| DZ-LOCAL-025 | Cheesecloth | DZ-LOCAL-025 | ft | local production candidate | proposed | No | — |
+| DZ-LOCAL-026 | Clean cloth dressings | DZ-LOCAL-026 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-027 | Clean water | DZ-LOCAL-027 | US qt | local production candidate | proposed | No | — |
+| DZ-LOCAL-028 | Compost | DZ-LOCAL-028 | lb | local production candidate | proposed | No | — |
+| DZ-LOCAL-029 | Connectors | DZ-LOCAL-029 | lot of 5 each | salvage or repair | proposed | Yes | — |
+| DZ-LOCAL-030 | Copper scrap | DZ-LOCAL-131 | lb | salvage or repair | alias | Yes | Equivalent source label; retain for import traceability. |
+| DZ-LOCAL-031 | Copper wire | DZ-LOCAL-031 | ft | salvage or repair | proposed | Yes | — |
+| DZ-LOCAL-032 | Corn seed | DZ-LOCAL-032 | oz | local production candidate | proposed | No | — |
+| DZ-LOCAL-033 | Cornmeal | DZ-LOCAL-033 | lb | local production candidate | proposed | No | — |
+| DZ-LOCAL-034 | Crates | DZ-LOCAL-034 | each (capacity specified) | local production candidate | proposed | No | — |
+| DZ-LOCAL-035 | Crocks | DZ-LOCAL-035 | each (capacity specified) | local production candidate | proposed | No | — |
+| DZ-LOCAL-036 | Dried apples | DZ-LOCAL-036 | lb | local production candidate | proposed | No | — |
+| DZ-LOCAL-037 | Dried beans | DZ-LOCAL-037 | lb | local production candidate | proposed | No | — |
+| DZ-LOCAL-038 | Dried berries | DZ-LOCAL-038 | lb | local production candidate | proposed | No | — |
+| DZ-LOCAL-039 | Dried fish | DZ-LOCAL-039 | lb | local production candidate | proposed | No | — |
+| DZ-LOCAL-040 | Dried food | DZ-LOCAL-040 | lot of 1 lb | specified lot gm review | proposed | Yes | — |
+| DZ-LOCAL-041 | Dried fruit | DZ-LOCAL-041 | lot of 1 lb | specified lot gm review | proposed | Yes | — |
+| DZ-LOCAL-042 | Dried meat | DZ-LOCAL-042 | lb | local production candidate | proposed | No | — |
+| DZ-LOCAL-043 | Dried peas | DZ-LOCAL-043 | lb | local production candidate | proposed | No | — |
+| DZ-LOCAL-044 | Drive belts | DZ-LOCAL-044 | lot of 1 each | salvage or repair | proposed | Yes | — |
+| DZ-LOCAL-045 | Drying racks | DZ-LOCAL-045 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-046 | Eggs | DZ-LOCAL-046 | dozen | seasonal local candidate | proposed | No | — |
+| DZ-LOCAL-047 | Electrical cable | DZ-LOCAL-047 | ft | salvage or repair | proposed | Yes | — |
+| DZ-LOCAL-048 | Electrical connectors | DZ-LOCAL-048 | each | salvage or repair | proposed | Yes | — |
+| DZ-LOCAL-049 | Fasteners | DZ-LOCAL-049 | lot of 10 each | specified lot gm review | proposed | Yes | — |
+| DZ-LOCAL-050 | Fermented cabbage | DZ-LOCAL-050 | lb | local production candidate | proposed | No | — |
+| DZ-LOCAL-051 | Filters | DZ-LOCAL-051 | lot of 1 each | specified lot gm review | proposed | Yes | — |
+| DZ-LOCAL-052 | Firewood | DZ-LOCAL-052 | lb | local production candidate | proposed | No | — |
+| DZ-LOCAL-053 | Fish oil | DZ-LOCAL-053 | US qt | local production candidate | proposed | No | — |
+| DZ-LOCAL-054 | Fishing hooks | DZ-LOCAL-054 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-055 | Fishing line | DZ-LOCAL-055 | ft | local production candidate | proposed | No | — |
+| DZ-LOCAL-056 | Fishing nets | DZ-LOCAL-056 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-057 | Floats | DZ-LOCAL-057 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-058 | Flour | DZ-LOCAL-058 | lb | local production candidate | proposed | No | — |
+| DZ-LOCAL-059 | Fresh fish | DZ-LOCAL-059 | lb | seasonal local candidate | proposed | No | — |
+| DZ-LOCAL-060 | Fresh vegetables | DZ-LOCAL-060 | lb | seasonal local candidate | proposed | No | — |
+| DZ-LOCAL-061 | Garden stakes | DZ-LOCAL-061 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-062 | Gaskets | DZ-LOCAL-062 | lot of 2 each | salvage or repair | proposed | Yes | — |
+| DZ-LOCAL-063 | Glass jars | DZ-LOCAL-063 | each (capacity specified) | local production candidate | proposed | No | — |
+| DZ-LOCAL-064 | Glass panes | DZ-LOCAL-064 | each | salvage or repair | proposed | Yes | — |
+| DZ-LOCAL-065 | Goat milk | DZ-LOCAL-065 | US qt | seasonal local candidate | proposed | No | — |
+| DZ-LOCAL-066 | Grain | DZ-LOCAL-066 | lb | local production candidate | proposed | No | — |
+| DZ-LOCAL-067 | Gravel filter media | DZ-LOCAL-067 | lb | local production candidate | proposed | No | — |
+| DZ-LOCAL-068 | Hand pump parts | DZ-LOCAL-068 | lot of 1 kit | salvage or repair | proposed | Yes | — |
+| DZ-LOCAL-069 | Hand tools | DZ-LOCAL-069 | lot of 3 each | specified lot gm review | proposed | Yes | — |
+| DZ-LOCAL-070 | Hand-forged fasteners | DZ-LOCAL-070 | lot of 10 each | specified lot gm review | proposed | Yes | — |
+| DZ-LOCAL-071 | Hand-forged nails | DZ-LOCAL-071 | lot of 20 each | specified lot gm review | proposed | Yes | — |
+| DZ-LOCAL-072 | Handmade soap | DZ-LOCAL-072 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-073 | Hard bread | DZ-LOCAL-073 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-074 | Hard cheese | DZ-LOCAL-074 | lb | local production candidate | proposed | No | — |
+| DZ-LOCAL-075 | Hay | DZ-LOCAL-075 | lb | local production candidate | proposed | No | — |
+| DZ-LOCAL-076 | Herbal preparations (GM adjudicated) | DZ-LOCAL-076 | lot of 1 package | specialist gm review | proposed | Yes | — |
+| DZ-LOCAL-077 | Hinges | DZ-LOCAL-077 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-078 | Honey | DZ-LOCAL-078 | lb | seasonal local candidate | proposed | No | — |
+| DZ-LOCAL-079 | Hooks | DZ-LOCAL-079 | lot of 5 each | specified lot gm review | proposed | Yes | — |
+| DZ-LOCAL-080 | Horse tack | DZ-LOCAL-080 | lot of 1 set | specified lot gm review | proposed | Yes | — |
+| DZ-LOCAL-081 | Hose clamps | DZ-LOCAL-081 | lot of 4 each | salvage or repair | proposed | Yes | — |
+| DZ-LOCAL-082 | Iron stock | DZ-LOCAL-082 | lb | local production candidate | proposed | No | — |
+| DZ-LOCAL-083 | Jam | DZ-LOCAL-083 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-084 | Jar lids | DZ-LOCAL-084 | each | salvage or repair | proposed | Yes | — |
+| DZ-LOCAL-085 | Leather belts | DZ-LOCAL-085 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-086 | Leather boots | DZ-LOCAL-086 | pair | local production candidate | proposed | No | — |
+| DZ-LOCAL-087 | Leather scraps | DZ-LOCAL-087 | lb | local production candidate | proposed | No | — |
+| DZ-LOCAL-088 | Linen bandages | DZ-LOCAL-088 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-089 | Marine rope | DZ-LOCAL-089 | ft | local production candidate | proposed | No | — |
+| DZ-LOCAL-090 | Mechanical bearings | DZ-LOCAL-090 | lot of 2 each | salvage or repair | proposed | Yes | — |
+| DZ-LOCAL-091 | Medical kits | DZ-LOCAL-091 | lot of 1 kit | specialist gm review | proposed | Yes | — |
+| DZ-LOCAL-092 | Mortar and pestle | DZ-LOCAL-092 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-093 | Needles and thread | DZ-LOCAL-093 | lot of 1 kit | specified lot gm review | proposed | Yes | — |
+| DZ-LOCAL-094 | Net twine | DZ-LOCAL-094 | ft | local production candidate | proposed | No | — |
+| DZ-LOCAL-095 | Nets | DZ-LOCAL-095 | lot of 1 each | specified lot gm review | proposed | Yes | — |
+| DZ-LOCAL-096 | Netting | DZ-LOCAL-096 | ft | local production candidate | proposed | No | — |
+| DZ-LOCAL-097 | Oars | DZ-LOCAL-097 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-098 | Oat seed | DZ-LOCAL-098 | oz | local production candidate | proposed | No | — |
+| DZ-LOCAL-099 | Oats | DZ-LOCAL-099 | lb | local production candidate | proposed | No | — |
+| DZ-LOCAL-100 | Onion seed | DZ-LOCAL-100 | oz | local production candidate | proposed | No | — |
+| DZ-LOCAL-101 | Onions | DZ-LOCAL-101 | lb | seasonal local candidate | proposed | No | — |
+| DZ-LOCAL-102 | Pack straps | DZ-LOCAL-102 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-103 | Paddles | DZ-LOCAL-103 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-104 | Pea seed | DZ-LOCAL-104 | oz | local production candidate | proposed | No | — |
+| DZ-LOCAL-105 | Pickled vegetables | DZ-LOCAL-105 | lb | local production candidate | proposed | No | — |
+| DZ-LOCAL-106 | Pipe fittings | DZ-LOCAL-106 | lot of 4 each | salvage or repair | proposed | Yes | — |
+| DZ-LOCAL-107 | Pitch | DZ-LOCAL-107 | lb | local production candidate | proposed | No | — |
+| DZ-LOCAL-108 | Planks | DZ-LOCAL-108 | board or timber piece (dimensions specified) | local production candidate | proposed | No | — |
+| DZ-LOCAL-109 | Potatoes | DZ-LOCAL-109 | lb | seasonal local candidate | proposed | No | — |
+| DZ-LOCAL-110 | Preserved fruit | DZ-LOCAL-110 | lb | local production candidate | proposed | No | — |
+| DZ-LOCAL-111 | Pulley wheels | DZ-LOCAL-111 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-112 | Pulleys | DZ-LOCAL-111 | each | local production candidate | alias | No | Equivalent source label; retain for import traceability. |
+| DZ-LOCAL-113 | Reclaimed lumber | DZ-LOCAL-113 | board or timber piece (dimensions specified) | salvage or repair | proposed | Yes | — |
+| DZ-LOCAL-114 | Reclaimed metal | DZ-LOCAL-114 | lb | salvage or repair | proposed | Yes | — |
+| DZ-LOCAL-115 | Reclaimed timber | DZ-LOCAL-115 | board or timber piece (dimensions specified) | salvage or repair | proposed | Yes | — |
+| DZ-LOCAL-116 | Repair materials | DZ-LOCAL-116 | lot of 1 lb | specified lot gm review | proposed | Yes | — |
+| DZ-LOCAL-117 | Repaired hand tools | DZ-LOCAL-117 | lot of 1 each | specified lot gm review | proposed | Yes | — |
+| DZ-LOCAL-118 | Reusable medical instruments | DZ-LOCAL-118 | lot of 1 each | specialist gm review | proposed | Yes | — |
+| DZ-LOCAL-119 | Reusable splints | DZ-LOCAL-119 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-120 | Rope | DZ-LOCAL-120 | ft | local production candidate | proposed | No | — |
+| DZ-LOCAL-121 | Sacks | DZ-LOCAL-121 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-122 | Sailcloth | DZ-LOCAL-122 | ft | local production candidate | proposed | No | — |
+| DZ-LOCAL-123 | Salt | DZ-LOCAL-123 | lb | local production candidate | proposed | No | — |
+| DZ-LOCAL-124 | Salted fish | DZ-LOCAL-124 | lb | local production candidate | proposed | No | — |
+| DZ-LOCAL-125 | Salvaged bearings | DZ-LOCAL-125 | lot of 2 each | salvage or repair | proposed | Yes | — |
+| DZ-LOCAL-126 | Salvaged fuses | DZ-LOCAL-126 | lot of 5 each | salvage or repair | proposed | Yes | — |
+| DZ-LOCAL-127 | Salvaged hinges | DZ-LOCAL-127 | lot of 2 each | salvage or repair | proposed | Yes | — |
+| DZ-LOCAL-128 | Salvaged switches | DZ-LOCAL-128 | lot of 2 each | salvage or repair | proposed | Yes | — |
+| DZ-LOCAL-129 | Sand filter media | DZ-LOCAL-129 | lb | local production candidate | proposed | No | — |
+| DZ-LOCAL-130 | Scrap brass | DZ-LOCAL-130 | lb | salvage or repair | proposed | Yes | — |
+| DZ-LOCAL-131 | Scrap copper | DZ-LOCAL-131 | lb | salvage or repair | proposed | Yes | — |
+| DZ-LOCAL-132 | Scrap iron | DZ-LOCAL-132 | lb | salvage or repair | proposed | Yes | — |
+| DZ-LOCAL-133 | Scrap metal | DZ-LOCAL-133 | lb | salvage or repair | proposed | Yes | — |
+| DZ-LOCAL-134 | Scrap steel | DZ-LOCAL-134 | lb | salvage or repair | proposed | Yes | — |
+| DZ-LOCAL-135 | Seed potatoes | DZ-LOCAL-135 | lb | local production candidate | proposed | No | — |
+| DZ-LOCAL-136 | Seed sacks | DZ-LOCAL-136 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-137 | Seed trays | DZ-LOCAL-137 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-138 | Seeds | DZ-LOCAL-138 | lot of 1 oz | specified lot gm review | proposed | Yes | — |
+| DZ-LOCAL-139 | Sewing needles | DZ-LOCAL-139 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-140 | Shellfish (seasonal) | DZ-LOCAL-140 | lb | seasonal local candidate | proposed | No | — |
+| DZ-LOCAL-141 | Shovels | DZ-LOCAL-141 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-142 | Smoked fish | DZ-LOCAL-142 | lb | local production candidate | proposed | No | — |
+| DZ-LOCAL-143 | Smoking wood | DZ-LOCAL-143 | lb | local production candidate | proposed | No | — |
+| DZ-LOCAL-144 | Soap | DZ-LOCAL-144 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-145 | Spare mechanical parts | DZ-LOCAL-145 | lot of 1 each | salvage or repair | proposed | Yes | — |
+| DZ-LOCAL-146 | Squash seed | DZ-LOCAL-146 | oz | local production candidate | proposed | No | — |
+| DZ-LOCAL-147 | Storage crocks | DZ-LOCAL-035 | each (capacity specified) | local production candidate | alias | No | Equivalent source label; retain for import traceability. |
+| DZ-LOCAL-148 | Storage jars | DZ-LOCAL-148 | each (capacity specified) | local production candidate | proposed | No | — |
+| DZ-LOCAL-149 | Straw | DZ-LOCAL-149 | lb | local production candidate | proposed | No | — |
+| DZ-LOCAL-150 | Tallow candles | DZ-LOCAL-150 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-151 | Tarpaulins | DZ-LOCAL-151 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-152 | Thread | DZ-LOCAL-152 | ft | local production candidate | proposed | No | — |
+| DZ-LOCAL-153 | Timber | DZ-LOCAL-153 | board or timber piece (dimensions specified) | local production candidate | proposed | No | — |
+| DZ-LOCAL-154 | Used nails | DZ-LOCAL-154 | lot of 20 each | salvage or repair | proposed | Yes | — |
+| DZ-LOCAL-155 | Vinegar | DZ-LOCAL-155 | US qt | local production candidate | proposed | No | — |
+| DZ-LOCAL-156 | Walking sticks | DZ-LOCAL-156 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-157 | Wash basins | DZ-LOCAL-157 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-158 | Water barrels | DZ-LOCAL-158 | each (capacity specified) | local production candidate | proposed | No | — |
+| DZ-LOCAL-159 | Water containers | DZ-LOCAL-159 | lot of 1 each | specified lot gm review | proposed | Yes | — |
+| DZ-LOCAL-160 | Water storage vessels | DZ-LOCAL-160 | lot of 1 each | specified lot gm review | proposed | Yes | — |
+| DZ-LOCAL-161 | Waterwheel paddles | DZ-LOCAL-161 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-162 | Wheat grain | DZ-LOCAL-162 | lb | local production candidate | proposed | No | — |
+| DZ-LOCAL-163 | Wheat seed | DZ-LOCAL-163 | oz | local production candidate | proposed | No | — |
+| DZ-LOCAL-164 | Wire | DZ-LOCAL-164 | ft | salvage or repair | proposed | Yes | — |
+| DZ-LOCAL-165 | Wooden barrels | DZ-LOCAL-165 | each (capacity specified) | local production candidate | proposed | No | — |
+| DZ-LOCAL-166 | Wooden buckets | DZ-LOCAL-166 | each (capacity specified) | local production candidate | proposed | No | — |
+| DZ-LOCAL-167 | Wooden crates | DZ-LOCAL-167 | each (capacity specified) | local production candidate | proposed | No | — |
+| DZ-LOCAL-168 | Wooden handles | DZ-LOCAL-168 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-169 | Wooden paddles | DZ-LOCAL-169 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-170 | Wooden pegs | DZ-LOCAL-170 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-171 | Wooden planks | DZ-LOCAL-171 | board or timber piece (dimensions specified) | local production candidate | proposed | No | — |
+| DZ-LOCAL-172 | Wooden plugs | DZ-LOCAL-172 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-173 | Wooden ribs | DZ-LOCAL-173 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-174 | Wool | DZ-LOCAL-174 | lb | local production candidate | proposed | No | — |
+| DZ-LOCAL-175 | Wool blankets | DZ-LOCAL-175 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-176 | Wool socks | DZ-LOCAL-176 | pair | local production candidate | proposed | No | — |
+
+### Defined lots
+
+| ID | Quantity | Unit | Contents | Condition required | Reference only |
+|---|---|---|---|---|---|
+| DZ-LOCAL-002 | 1 | fl oz | identified antiseptic, sealed or verified preparation; concentration and expiry recorded | Yes | Yes |
+| DZ-LOCAL-003 | 10 | each | matched or assorted bolts; diameter, length, thread and material listed | Yes | Yes |
+| DZ-LOCAL-006 | 4 | each | same battery chemistry, size and voltage; measured usable condition | Yes | Yes |
+| DZ-LOCAL-010 | 1 | kit | canvas patch 1 sq ft, caulking fiber 3 ft, compatible sealant 2 oz; substrate specified | Yes | Yes |
+| DZ-LOCAL-029 | 5 | each | compatible connectors; type and ratings recorded | Yes | Yes |
+| DZ-LOCAL-040 | 1 | lb | identified dried edible food; ingredients and storage condition recorded | Yes | Yes |
+| DZ-LOCAL-041 | 1 | lb | identified dried fruit; moisture and spoilage inspected | Yes | Yes |
+| DZ-LOCAL-044 | 1 | each | drive belt; profile, length and condition specified | Yes | Yes |
+| DZ-LOCAL-049 | 10 | each | fasteners of recorded types, sizes and materials | Yes | Yes |
+| DZ-LOCAL-051 | 1 | each | filter element; application, dimensions and verified condition specified | Yes | Yes |
+| DZ-LOCAL-062 | 2 | each | compatible gaskets; material and dimensions specified | Yes | Yes |
+| DZ-LOCAL-068 | 1 | kit | one identified hand pump repair set; component list and compatibility required | Yes | Yes |
+| DZ-LOCAL-069 | 3 | each | three identified serviceable hand tools; sizes and function recorded | Yes | Yes |
+| DZ-LOCAL-070 | 10 | each | hand-forged fasteners; dimensions and material recorded | Yes | Yes |
+| DZ-LOCAL-071 | 20 | each | hand-forged nails; length and condition recorded | Yes | Yes |
+| DZ-LOCAL-076 | 1 | package | identified herbal preparation; contents, mass or volume and GM adjudication required; no assumed efficacy | Yes | Yes |
+| DZ-LOCAL-079 | 5 | each | hooks of identified type, size and intended use | Yes | Yes |
+| DZ-LOCAL-080 | 1 | set | one identified horse tack set; component list, fit and condition recorded | Yes | Yes |
+| DZ-LOCAL-081 | 4 | each | hose clamps; sizes and corrosion inspected | Yes | Yes |
+| DZ-LOCAL-090 | 2 | each | mechanical bearings; dimensions, type and tested condition | Yes | Yes |
+| DZ-LOCAL-091 | 1 | kit | basic dressing kit: 4 clean dressings, 2 bandages, 1 roll of tape; contents and cleanliness verified; no automatic healing benefit | Yes | Yes |
+| DZ-LOCAL-093 | 1 | kit | three sewing needles and 30 ft thread; condition checked | Yes | Yes |
+| DZ-LOCAL-095 | 1 | each | one net; length, width, mesh and intended use recorded | Yes | Yes |
+| DZ-LOCAL-106 | 4 | each | pipe fittings; material, dimensions and compatibility recorded | Yes | Yes |
+| DZ-LOCAL-116 | 1 | lb | identified repair materials; composition and condition specified | Yes | Yes |
+| DZ-LOCAL-117 | 1 | each | one identified repaired hand tool; function tested | Yes | Yes |
+| DZ-LOCAL-118 | 1 | each | one identified reusable medical instrument; cleanliness and function verified by specialist | Yes | Yes |
+| DZ-LOCAL-125 | 2 | each | salvaged bearings; type, dimensions and tested condition | Yes | Yes |
+| DZ-LOCAL-126 | 5 | each | salvaged fuses; ratings and tested continuity recorded | Yes | Yes |
+| DZ-LOCAL-127 | 2 | each | salvaged hinges; dimensions and condition recorded | Yes | Yes |
+| DZ-LOCAL-128 | 2 | each | salvaged switches; ratings and tested function recorded | Yes | Yes |
+| DZ-LOCAL-138 | 1 | oz | identified crop seed; variety and viability recorded | Yes | Yes |
+| DZ-LOCAL-145 | 1 | each | one identified mechanical part; compatibility and condition recorded | Yes | Yes |
+| DZ-LOCAL-154 | 20 | each | used nails; dimensions and condition recorded | Yes | Yes |
+| DZ-LOCAL-159 | 1 | each | one water container, 1 US gal reference capacity; material and cleanliness verified | Yes | Yes |
+| DZ-LOCAL-160 | 1 | each | one water storage vessel, 5 US gal reference capacity; material and cleanliness verified | Yes | Yes |
+
+### Local listings by supplier
+
+**DZ-INV-01 · DZ-CHAIN-01**
+
+DZ-LOCAL-002, DZ-LOCAL-003, DZ-LOCAL-004, DZ-LOCAL-006, DZ-LOCAL-016, DZ-LOCAL-023, DZ-LOCAL-030, DZ-LOCAL-049, DZ-LOCAL-069, DZ-LOCAL-072, DZ-LOCAL-087, DZ-LOCAL-091, DZ-LOCAL-113, DZ-LOCAL-117, DZ-LOCAL-120, DZ-LOCAL-127, DZ-LOCAL-132, DZ-LOCAL-133, DZ-LOCAL-134, DZ-LOCAL-139, DZ-LOCAL-145, DZ-LOCAL-150, DZ-LOCAL-152, DZ-LOCAL-154, DZ-LOCAL-159, DZ-LOCAL-164, DZ-LOCAL-167
+
+**DZ-INV-04 · DZ-CHAIN-04**
+
+DZ-LOCAL-001, DZ-LOCAL-018, DZ-LOCAL-028, DZ-LOCAL-033, DZ-LOCAL-037, DZ-LOCAL-043, DZ-LOCAL-046, DZ-LOCAL-058, DZ-LOCAL-060, DZ-LOCAL-065, DZ-LOCAL-066, DZ-LOCAL-069, DZ-LOCAL-074, DZ-LOCAL-075, DZ-LOCAL-078, DZ-LOCAL-099, DZ-LOCAL-101, DZ-LOCAL-109, DZ-LOCAL-120, DZ-LOCAL-123, DZ-LOCAL-138, DZ-LOCAL-141, DZ-LOCAL-148, DZ-LOCAL-149, DZ-LOCAL-159, DZ-LOCAL-162, DZ-LOCAL-174
+
+**DZ-INV-07 · DZ-CHAIN-07**
+
+DZ-LOCAL-006, DZ-LOCAL-010, DZ-LOCAL-014, DZ-LOCAL-034, DZ-LOCAL-039, DZ-LOCAL-054, DZ-LOCAL-055, DZ-LOCAL-056, DZ-LOCAL-059, DZ-LOCAL-069, DZ-LOCAL-079, DZ-LOCAL-095, DZ-LOCAL-097, DZ-LOCAL-115, DZ-LOCAL-120, DZ-LOCAL-122, DZ-LOCAL-123, DZ-LOCAL-124, DZ-LOCAL-142, DZ-LOCAL-151, DZ-LOCAL-159, DZ-LOCAL-165
+
+**DZ-INV-10 · DZ-CHAIN-10**
+
+DZ-LOCAL-039, DZ-LOCAL-053, DZ-LOCAL-054, DZ-LOCAL-055, DZ-LOCAL-057, DZ-LOCAL-059, DZ-LOCAL-079, DZ-LOCAL-094, DZ-LOCAL-095, DZ-LOCAL-120, DZ-LOCAL-123, DZ-LOCAL-124, DZ-LOCAL-140, DZ-LOCAL-142, DZ-LOCAL-148, DZ-LOCAL-159, DZ-LOCAL-166
+
+**DZ-INV-13 · DZ-CHAIN-13**
+
+DZ-LOCAL-006, DZ-LOCAL-021, DZ-LOCAL-023, DZ-LOCAL-029, DZ-LOCAL-047, DZ-LOCAL-049, DZ-LOCAL-052, DZ-LOCAL-062, DZ-LOCAL-069, DZ-LOCAL-071, DZ-LOCAL-077, DZ-LOCAL-082, DZ-LOCAL-085, DZ-LOCAL-113, DZ-LOCAL-116, DZ-LOCAL-133, DZ-LOCAL-145, DZ-LOCAL-153, DZ-LOCAL-164, DZ-LOCAL-168, DZ-LOCAL-171
+
+**DZ-INV-02 · DZ-CHAIN-02**
+
+DZ-LOCAL-002, DZ-LOCAL-004, DZ-LOCAL-026, DZ-LOCAL-027, DZ-LOCAL-063, DZ-LOCAL-072, DZ-LOCAL-076, DZ-LOCAL-088, DZ-LOCAL-092, DZ-LOCAL-093, DZ-LOCAL-118, DZ-LOCAL-119, DZ-LOCAL-144, DZ-LOCAL-157
+
+**DZ-INV-03 · DZ-CHAIN-03**
+
+DZ-LOCAL-020, DZ-LOCAL-024, DZ-LOCAL-051, DZ-LOCAL-062, DZ-LOCAL-067, DZ-LOCAL-068, DZ-LOCAL-081, DZ-LOCAL-106, DZ-LOCAL-129, DZ-LOCAL-158, DZ-LOCAL-159, DZ-LOCAL-160, DZ-LOCAL-166
+
+**DZ-INV-05 · DZ-CHAIN-05**
+
+DZ-LOCAL-007, DZ-LOCAL-013, DZ-LOCAL-017, DZ-LOCAL-028, DZ-LOCAL-032, DZ-LOCAL-061, DZ-LOCAL-066, DZ-LOCAL-098, DZ-LOCAL-100, DZ-LOCAL-104, DZ-LOCAL-121, DZ-LOCAL-135, DZ-LOCAL-136, DZ-LOCAL-137, DZ-LOCAL-138, DZ-LOCAL-146, DZ-LOCAL-163
+
+**DZ-INV-06 · DZ-CHAIN-06**
+
+DZ-LOCAL-025, DZ-LOCAL-035, DZ-LOCAL-036, DZ-LOCAL-037, DZ-LOCAL-038, DZ-LOCAL-041, DZ-LOCAL-043, DZ-LOCAL-050, DZ-LOCAL-078, DZ-LOCAL-083, DZ-LOCAL-084, DZ-LOCAL-105, DZ-LOCAL-110, DZ-LOCAL-123, DZ-LOCAL-148, DZ-LOCAL-155
+
+**DZ-INV-08 · DZ-CHAIN-08**
+
+DZ-LOCAL-009, DZ-LOCAL-012, DZ-LOCAL-014, DZ-LOCAL-019, DZ-LOCAL-049, DZ-LOCAL-070, DZ-LOCAL-089, DZ-LOCAL-097, DZ-LOCAL-107, DZ-LOCAL-108, DZ-LOCAL-120, DZ-LOCAL-122, DZ-LOCAL-153, DZ-LOCAL-169, DZ-LOCAL-172
+
+**DZ-INV-09 · DZ-CHAIN-09**
+
+DZ-LOCAL-005, DZ-LOCAL-006, DZ-LOCAL-014, DZ-LOCAL-022, DZ-LOCAL-049, DZ-LOCAL-064, DZ-LOCAL-069, DZ-LOCAL-087, DZ-LOCAL-112, DZ-LOCAL-113, DZ-LOCAL-121, DZ-LOCAL-125, DZ-LOCAL-130, DZ-LOCAL-131, DZ-LOCAL-132, DZ-LOCAL-151, DZ-LOCAL-167
+
+**DZ-INV-11 · DZ-CHAIN-11**
+
+DZ-LOCAL-039, DZ-LOCAL-045, DZ-LOCAL-053, DZ-LOCAL-096, DZ-LOCAL-121, DZ-LOCAL-123, DZ-LOCAL-124, DZ-LOCAL-142, DZ-LOCAL-143, DZ-LOCAL-147, DZ-LOCAL-148, DZ-LOCAL-167
+
+**DZ-INV-12 · DZ-CHAIN-12**
+
+DZ-LOCAL-009, DZ-LOCAL-011, DZ-LOCAL-014, DZ-LOCAL-019, DZ-LOCAL-071, DZ-LOCAL-094, DZ-LOCAL-095, DZ-LOCAL-097, DZ-LOCAL-103, DZ-LOCAL-107, DZ-LOCAL-120, DZ-LOCAL-153, DZ-LOCAL-170, DZ-LOCAL-173
+
+**DZ-INV-14 · DZ-CHAIN-14**
+
+DZ-LOCAL-006, DZ-LOCAL-021, DZ-LOCAL-029, DZ-LOCAL-031, DZ-LOCAL-044, DZ-LOCAL-048, DZ-LOCAL-062, DZ-LOCAL-090, DZ-LOCAL-106, DZ-LOCAL-111, DZ-LOCAL-114, DZ-LOCAL-126, DZ-LOCAL-128, DZ-LOCAL-161, DZ-LOCAL-164
+
+**DZ-INV-15 · DZ-CHAIN-15**
+
+DZ-LOCAL-008, DZ-LOCAL-015, DZ-LOCAL-037, DZ-LOCAL-040, DZ-LOCAL-041, DZ-LOCAL-042, DZ-LOCAL-052, DZ-LOCAL-073, DZ-LOCAL-080, DZ-LOCAL-086, DZ-LOCAL-099, DZ-LOCAL-102, DZ-LOCAL-120, DZ-LOCAL-123, DZ-LOCAL-150, DZ-LOCAL-156, DZ-LOCAL-175, DZ-LOCAL-176
+
+**GM ONLY — END**
