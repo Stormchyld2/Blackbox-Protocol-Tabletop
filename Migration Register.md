@@ -1099,3 +1099,12 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md` — `c04c4936e07d01588ff5f42f35c41cfce8ebdf2d`
 
 Destination `History/Core History.md`, commit `9e3c0b5a47a1070326bd904b032752d4132ef336`. Complete file readback matched the submitted text at the commit and on main. Entire classified manuscript including CV03, campaign frameworks, worksheet, historical variants and editorial register. Paired GM boundaries. Global status remains proposed with individual approvals intact. No inference that the 2026 mysteries or later outcomes are settled. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover the fictional Halden memorandum HI-BP-2005-017 — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `Publications/Players-Handbook/Front-Matter/F01-recovered-classified-document.md` — `36c636e2a806da28057b192702072fc92f2b5d42`
+
+Destination `History/Core History.md`, commit `92f58c139c7d9b1a00e5783b33545c030b830f4e`. Complete file readback matched the submitted text at the commit and on main. Full fictional recovered record with redactions, unverified archival integrity and missing annexes retained. Core History previously referred to the ID. Source placement in handbook front matter and in-world restriction both recorded. Held GM-only pending final publication classification. No annexes invented. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
