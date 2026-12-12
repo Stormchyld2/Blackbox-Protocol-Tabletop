@@ -841,3 +841,12 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `World/Equipment-and-Commerce/DZ-FOOD-AFFORDABILITY.proposed.json` — `6cfe5450634a3b78c9d1e5dd4334adee806e8860`
 
 Destination `Rules and Mechanics/Economics and Trade.md`, commit `2408ad051cc5b01bf88b7f0076e56023a1091017`. Complete file readback matched the submitted text at the commit and on main. All parameter sets, earner and household scenarios, seasonal and recovery cases. Undefined non-food costs, price factor assumption and employment limits retained. No proposed value adopted. Formatted for paper. File metadata excluded. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover GM-01 difficulty and checks reference — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `Resources/GM-Support/GM-01-DIFFICULTY-AND-CHECKS-REFERENCE.md` — `8afdf8f8c7849261f6b4a5efcdfa9cd464601a79`
+
+Destination `Rules and Mechanics/Resolution.md`, commit `b9f3d37e9c423c668fa64503056956347f10f5d2`. Complete file readback matched the submitted text at the commit and on main. R01–R06, F11 and F15–16. Preserved tabletop content and source status as a desk aid within the owning subject. Source paths kept in governance or replaced by subject references. No rule precedence or calibration conflicts resolved. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
