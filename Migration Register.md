@@ -904,3 +904,12 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `Resources/GM-Support/GM-08-TRAVEL-AND-EXERTION-REFERENCE.md` — `07958ac587323b03e11127bd82c06f9c5f86e85c`
 
 Destination `Rules and Mechanics/Travel and Environment.md`, commit `9133ef93fac49914d636d8678b4f2dbbd3550ac0`. Complete file readback matched the submitted text at the commit and on main. F11, F19, §§3.4, 4.1 and 7.3. F19B calibration requires playtesting. Preserved tabletop content and source status as a desk aid within the owning subject. Source paths kept in governance or replaced by subject references. No rule precedence or calibration conflicts resolved. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover GM-09 survival and resources reference — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `Resources/GM-Support/GM-09-SURVIVAL-AND-RESOURCES-REFERENCE.md` — `1004f37eff72f4249a8b38ae875723541b224d39`
+
+Destination `Rules and Mechanics/Survival.md`, commit `2bbe7eb3901a46be541ecb229dd7e8dca2919e40`. Complete file readback matched the submitted text at the commit and on main. F17, F19–20, §§7.3, 4.3–4.4. Human playtest pending. Preserved tabletop content and source status as a desk aid within the owning subject. Source paths kept in governance or replaced by subject references. No rule precedence or calibration conflicts resolved. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
