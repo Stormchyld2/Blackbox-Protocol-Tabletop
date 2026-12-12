@@ -608,3 +608,13 @@ Source: `Stormchyld2/Blackbox-Protocol` at `c7802a998b21f92d883dadb69f96e56fb7d1
 - `Development/Audits/H05-GEOGRAPHIC-ASSIGNMENT-REGISTER.md` — `6422c26ea7e88e4e7d4ddd74034b60ab22b4511d`
 
 Recovered GEO-01–10, G04 closing qualifications and G05 authority limitations. G05 is titled proposal but explicitly approved for 2051. Kept the source findings as recorded. Existing 08A regional profiles and assignment tables were not copied again. History/Reference mirrors contain the original texts. Excluded audit workflow, scan metadata and forward planning. The G05 identity check excluded 51 files. No claim of row-level reconciliation. Temporary GM boundaries pending Step 2. Exact Prairie Junction coordinates, smaller islands, dependency coverage, Urals course and marine and land boundaries remain open. No jurisdiction inferred, no source changes or authority transfer.
+
+
+### Recover the 2051 jurisdiction legend and unlisted administrative seats — 2026-12-12
+
+Source: `Stormchyld2/Blackbox-Protocol` at `c7802a998b21f92d883dadb69f96e56fb7d1db89`. Destination: `History/Dead Zone History.md`, commit `56cf9580e7c302761cecf3ef92267c6aa423e74b`. Full commit readback verified the previous content and exact addition.
+
+- `Development/Audits/H05-G03-ADMINISTRATIVE-CENTERS.md` — `c9268773fdde7eacd2da8369a23fa1f65a4a1a02`
+- `Development/Audits/H05-G06-TERRITORIAL-JURISDICTION.md` — `0235ba8982d3c8a080f6a3e1cae76e7b7bbf073c`
+
+Preserved the G03 exception for independent successor administrations, G06 approval, six relationship definitions, unknown status, overlapping relationships and atlas layer limits. Existing regional profiles, office and jurisdiction records, Heritage and Cape Breakwater qualifications and Antarctic caveat left in place without a second copy. No new seats assigned. Unlisted seats, office dates, consent histories, unknown affiliations and precise political boundaries remain unspecified. Temporary GM boundaries pending Step 2. Source tables have not undergone editorial reconciliation. No faction-standing changes or source edits.
