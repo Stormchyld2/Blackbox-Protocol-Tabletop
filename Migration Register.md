@@ -1150,3 +1150,12 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `Resources/Reference/SUPPORTING-CONTENT.md` — `ce8385860fc55aab97361f5cdebe580b42ee3071`
 
 Destination `Game Master/Campaign Management.md`, commit `4bc2e83895f8cd15dbcaec6294600c2e023b6ab3`. Complete file readback matched the submitted text at the commit and on main. Retained optional collapse framework, four planned showcase concepts, replay limits and S-01–S-06. Excluded software integration and distribution instructions. Free PDF distribution requirement remains a publication matter. No completed showcase manuscripts implied. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover three optional F24 event tables — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `Resources/Reference/SUPPORTING-CONTENT.md` — `ce8385860fc55aab97361f5cdebe580b42ee3071`
+
+Destination `Rules and Mechanics/World Simulation.md`, commit `ada9eb48b3f482a66f8c8b913f9f0a0a094d972d`. Complete file readback matched the submitted text at the commit and on main. Section 3 retained with era distinctions, indicator rule and one-step default. No automatic events. F27 technical formats and art briefs excluded from gameplay. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
