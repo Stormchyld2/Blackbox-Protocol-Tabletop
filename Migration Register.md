@@ -2109,3 +2109,15 @@ Author-approved native creation procedure for Core, Signal Lost and Dead Zone. [
 Checked all 400 ordered D20 outcomes. First values span 32–70 and complements 30–68. Three sums of 100 plus 45 guarantee 345 in any assignment. All 352 primary rows add five once for 350. Tested 42,240 boundary trades across opposite attribute groups, both directions and amounts 1–5. At the extremes the donor retains 25 plus its award and the recipient reaches at most 78. The O-001 worked example with no trade or temporary adjustment gives health 10, stamina and resilience 42 each, initiative 53, movement 49, recovery 42, base carry 1,022 oz and Computing base 27.
 
 Point Allocation, Standard Array, occupational values, existing progression and Resolve remain unchanged. All outstanding remediation findings including PP-006 are preserved. No pregens or printable forms changed. CC-06 remains separate.
+
+### CC-06 through CC-10 — focused character creation completion — 2026-12-12
+
+Owner-approved follow-up to CC-05 at `ed6c64c`. Applies to Core, Signal Lost and Dead Zone.
+
+- **CC-06** — F07A and the Player Handbook use F16/F23 relationships and audience-specific standing. Keep known scope and reasons separate from GM information. Retain normal zero starts, specific exceptions, event tiers ±1/2/3 once per affected standing and limits −10 to +10. No global score.
+- **CC-07** — Resolution and player guidance distinguish an unmodified GM probability roll from personal Luck and rewards. Checked targets 1–19 against all 20 faces, including the five reference probabilities. No automatic critical effect. D100, optional R04 and other established procedures take precedence. F28A remains proposed and optional, unchanged.
+- **CC-08** — Reused CC-04 (`4e05a8f`) and CC-05 verification. Rechecked all three O-001 examples for 345 + 5, protected limits, a permitted five-point INT to STR starting trade, and the printed no-trade derived statistics, carry and Computing bases. An 80 cannot receive more. The original assignment is checked before the award and age trade. Verified the 60 descriptive traits and existing player agency provisions. No new mechanical conflict identified in the affected references.
+- **CC-09** — Character Sheets retains method and provenance, Base and Modifier, backgrounds and era rules. Page 5 includes the approved identity prompts, fears, weaknesses, significant relationships and established F14 conditions. No chance field.
+- **CC-10** — Personal settlement, residence, responsibility, property, occupancy, lease and business interests link to existing records and F18 obligations. No settlement operations, acquisition bypass or new allowance.
+
+This completes the focused CC-01–CC-10 rules and specification work only. Preserve all outstanding findings including PP-006 and PP-029, physical sheet reconciliation and independent human validation. No changes to pregens, printable documents, occupation rows, competencies, CDR, advancement or approval classifications. Migration remediation remains paused.

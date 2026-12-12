@@ -454,7 +454,7 @@ It never reverses the D100 result and never causes arbitrary injury. On a failed
 
 ### Standalone chance
 
-When no ability or existing procedure governs an uncertain event, the GM sets its probability before rolling. An unmodified D20 at or below the target means it happens. Very unlikely 2, unlikely 5, even chance 10, likely 15, very likely 18. Intermediate targets work in 5% steps. Skip certain or impossible events. No Luck or Resolve applies. See [GM chance roll](../Rules%20and%20Mechanics/Resolution.md#gm-chance-roll).
+When no ability or existing procedure governs an uncertain event, the GM sets its probability before rolling. An unmodified D20 at or below the target means it happens. Very unlikely 2, unlikely 5, even chance 10, likely 15, very likely 18. Intermediate integer targets work in 5% steps. Skip certain or impossible events. There are no automatic critical results, modifiers or rewards. Chance uses neither personal Luck nor Resolve. See [GM chance roll](../Rules%20and%20Mechanics/Resolution.md#gm-chance-roll).
 
 ## 2.8 Probability reference (R06)
 For target T from 1 to 99: critical success 1%, exceptional max(0, floor(T/5) − 1)%, strong max(0, floor(T/2) − max(1, floor(T/5)))%, standard T − max(1, floor(T/2))%, failure 99 − T%, critical failure 1%.
@@ -518,7 +518,7 @@ Start with a short concept: a name, an age, where they come from, what they did 
 | **Wants** | What they want in a year, in ten years, and what they fear to want |
 | **Relationship to the group** | Why they are here and what would make them leave |
 
-The GM may build a scene from a bond or a complication, offered and never forced. Your character's personality and goals always belong to you. Use the [F07A dossier](../Rules%20and%20Mechanics/Character%20Creation.md#personal-dossier) to describe traits outside work, motivation, goals, places, possessions, convictions, relationships and reputation. Note where you live, what you own or occupy, responsibilities, business interests, debts and any established persistent psychological conditions. These notes grant no extra starting assets.
+The GM may build a scene from a bond or a complication, offered and never forced. Your character's personality and goals always belong to you. Use the [F07A dossier](../Rules%20and%20Mechanics/Character%20Creation.md#personal-dossier) to describe traits outside work, motivation, goals, places, possessions, convictions, fears, personal weaknesses, relationships and reputation. Note where you live, what you own or occupy, responsibilities, business interests, debts and any established persistent psychological conditions. These notes grant no extra starting assets.
 
 **Age.** Player characters are adults. Age is part of the character's history and how they present, and it has one small effect on the sheet: a trade. After you set your attributes (12.3), you may make **one age trade** for your starting age band. It moves up to 5 points between attributes, never changes the 350 total, and keeps every attribute between 15 plus its primary award and 80. Take less, or none, if you like.
 
@@ -671,9 +671,11 @@ Everyone also carries the era's basics. In the Blackbox Protocol era that is a s
 **Load.** Add up the mass of what you carry, including containers, and compare it with your carrying reference (12.4). Up to the reference is normal.
 
 ## 12.10 Relationships, standing and Resolve
-**People and groups.** Write down who matters to the character. A bond to a person or an organization can be recorded as an obligation or as faction standing. Standing is a number from −10 to +10 held by a group toward you, and it starts at **0** unless your history says otherwise.
+**People and groups.** On page 5 note the person, organization, faction or settlement, your connection, position, membership and responsibilities. Describe your reputation with that audience and why. Record only what you know. Use existing F16/F23 standing when applicable, normally starting at 0 unless established history or a specific rule applies. The GM adjusts it once for an evidenced event (minor ±1, significant ±2, major ±3), within −10 to +10. Keep each audience separate.
 
-**Resolve [Proposed, optional].** Blackbox Protocol has no luck or hero-point mechanic by default; when the stakes justify the risk, you Push (Chapter 2). A table can add the Resolve module (F28A). Each character holds 0 to 3 Resolve, refreshing to 2 at the start of each session, and spends it for a bounded bonus or to soften stress. Resolve is not bought at creation. If the table uses it, write your Resolve on the sheet.
+**Home and assets.** Link your community entry to your residence. Distinguish what you own from what you occupy, lease or otherwise hold. Note business interests and ownership shares, then reference the property or business record, personal inventory and related financial obligations. An entry grants no rights or funds. Use the usual acquisition rules.
+
+**Resolve [Proposed, optional].** The GM’s chance roll creates no personal Luck resource. There is no default hero-point currency. When the stakes justify the risk, use Push (Chapter 2). A table can add the Resolve module (F28A). Each character holds 0 to 3 Resolve, refreshing to 2 at the start of each session, and spends it for a bounded bonus or to soften stress. Resolve is not bought at creation. If the table uses it, write your Resolve on the sheet.
 
 ## 12.11 Check and finish
 Before play begins, go through the list in order. The GM reviews it with you.
@@ -688,7 +690,7 @@ Before play begins, go through the list in order. The GM reviews it with you.
 8. Languages and identity notes recorded (optional).
 9. Funds equal the campaign's starting amount, split between cash and bank.
 10. Kit matches the resource tier; restricted gear has the GM's approval.
-11. Faction standing is 0, stress is 0, and no injuries unless the table agreed a history.
+11. Check standing for each relevant audience under 12.10. Start stress at 0 and injuries at none unless the table agreed a history.
 
 An **error** (for example a total of 351) must be fixed before you play. A **warning** (for example a prerequisite that needs a documented history) needs a fix or the GM's written exception. A **note** only informs. Rework is allowed until play starts: if you change an attribute, recheck the skills and competencies that depend on it, and fix the ones that no longer qualify rather than leaving them. Once the first session begins, only the GM corrects a mistake, with a note on the record.
 

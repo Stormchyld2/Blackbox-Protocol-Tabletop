@@ -27,9 +27,9 @@ Optional, GM declares before D100 only when an independent uncertainty matters (
 
 ### GM chance roll
 
-Use this only for an uncertain circumstance independent of character ability when no existing procedure governs it. Resolve certain or impossible outcomes directly. If skill or raw capacity matters, use the normal character check. Keep named procedures, including the optional R04 consequence die, in their own scope. Never resolve the same uncertainty twice.
+In Core, Signal Lost and Dead Zone, use this only for an uncertain circumstance governed entirely by probability when no ability check or existing procedure applies. Resolve certain or impossible outcomes directly. If skill or raw capacity matters, use the normal character check. Keep named procedures, including the optional R04 consequence die, in their own scope. Never resolve the same uncertainty twice.
 
-The GM states the event and fixes its probability **before** rolling one D20. The event occurs on a result **less than or equal to the target**. Intermediate targets are allowed. Each face is five percentage points.
+The GM states the event and fixes its probability **before** rolling one D20. The event occurs on a result **less than or equal to the target**. Intermediate integer targets are allowed. Each face is five percentage points. A natural 1 or 20 has no automatic critical effect.
 
 | Likelihood | Target | Probability |
 |---|---:|---:|
@@ -41,7 +41,7 @@ The GM states the event and fixes its probability **before** rolling one D20. Th
 
 For example, nobody has established whether a former neighbor is at the market today. With no schedule or other procedure, the GM sets the chance at 35% (7). A 7 means present and an 8 means absent. Whether the neighbor will help is a separate question governed by the usual social rules.
 
-No attribute, skill, competency, Resolve or other modifier applies. There is no Luck attribute or expendable Luck resource.
+No attribute, skill, competency, Resolve or other modifier applies. The roll describes a circumstance. It gives no character a Luck attribute, spendable Luck or reward currency. The optional Resolve rules remain separate.
 
 ### R05 Psychological pressure
 Remove separate D20 pressure die proposal. Use existing D100 attribute/skill resolution and dedicated stress/resilience records; no new universal die. Exact stress accumulation, thresholds, recovery and trauma remain item4.4, not resolved here.

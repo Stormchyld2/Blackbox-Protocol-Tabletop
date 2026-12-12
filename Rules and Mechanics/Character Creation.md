@@ -399,11 +399,11 @@ Answer as few or as many as help. Two or three are enough.
 | **Wants** | What does the character want in the next year? In ten years? What are they afraid to want? |
 | **Relationship to the group** | Why does this character work with these people? What do they get from it? What would make them leave? |
 
-**Using them.** The GM may build a scene from a bond or a complication, offered, never forced. A bond to a person or organization can be written as an F16 obligation or an F23 standing entry (starting at 0 unless the history says otherwise). A character's personality always belongs to the player; no prompt forces a decision.
+**Using them.** The GM may build a scene from a bond or a complication, offered, never forced. A bond may point to an existing F16 obligation or F23 standing record. Use the scope and starting rules below. A character's personality always belongs to the player; no prompt forces a decision.
 
 ### Personal dossier
 
-Use the existing prompts to describe who this person is away from work. Write a primary motivation, a short-term goal and a long-term goal. For example, someone motivated by belonging might arrange a shared meal this week and hope to reconnect two estranged households eventually. Add significant locations, treasured possessions and why they matter, beliefs, values and a moral boundary. Leave unanswered prompts open and revise them as the character changes.
+Use the existing prompts to describe who this person is away from work. Write a primary motivation, a short-term goal and a long-term goal. For example, someone motivated by belonging might arrange a shared meal this week and hope to reconnect two estranged households eventually. Add significant locations, treasured possessions and why they matter, beliefs, values and a moral boundary. Include fears and personal weaknesses if helpful. Leave unanswered prompts open and revise them as the character changes.
 
 #### Personality Traits
 
@@ -435,9 +435,13 @@ Traits are independent of occupation, attributes, skills and competencies. They 
 
 The optional Resolve module retains its own conditions. Where applicable, reference persistent psychological conditions already established under F14 and their current status. A trait never creates a condition.
 
-**People and places.** Record relationships, affiliations, settlement ties, residence and responsibilities. For personal reputation note who holds the opinion, what they know and why. Link an existing F16 relationship or obligation and relevant F23 standing when applicable. Keep distinct audiences separate. No global reputation score or settlement management is added.
+**Reputation and affiliations.** For each significant person, organization, faction or settlement, record the relationship or affiliation, membership or position, responsibilities, and any known reputation or standing. State whose view it is, whom it concerns, where it applies and the reason. Keep trust, authority and obligations distinct. Record only what the character may know. Keep hidden facts and unobservable faction-to-faction standings with the GM.
 
-**Personal interests and obligations.** For property, distinguish ownership from occupancy and permission to use it. Note the location, owner, occupant and terms. Link existing F22 assets and business interests, including the character’s role or share. For a financial obligation note the parties, balance or commitment and next due date under its existing terms. Cross-reference the actual inventory or financial record once. Naming a treasured possession or residence grants nothing. Apply §7.1.13 to starting assets.
+Use [F16](Social%20Interaction.md) for personal relationships and [F23](Factions%20and%20Followers.md) for faction records. Keep qualitative impressions where appropriate. Numeric standing runs from −10 to +10 and normally starts at 0. Retain any specific starting rule or established history under those procedures. The GM applies an evidenced event once per affected standing (±1 minor, ±2 significant, ±3 major), staying within the scale. A successful check alone earns no change. Never combine audiences into a global score or add a modifier for writing an entry.
+
+**Home and community.** Use the same affiliation entry for the settlement or community name, role and personal responsibilities. Add residence and occupancy terms. For example, a tenant may live above the bakery and keep its accounts without owning either the building or the business. Record only this character’s interests.
+
+**Personal interests and obligations.** Identify property owned separately from property occupied, leased or otherwise held. Note the location, owner, character’s rights and terms. Reference the existing [F22 property or business record](Property%20and%20Facilities.md) for each interest, including role and ownership share where applicable. Point personal assets to the inventory and associated financial obligations to [F18](Economics%20and%20Trade.md) with the parties, balance or commitment and next due date. Keep one authoritative entry for each item or balance. Recording a possession, address or business establishes no ownership, permission or resources. Apply §7.1.13 to starting assets and the existing acquisition rules thereafter.
 
 ## 2. Age
 

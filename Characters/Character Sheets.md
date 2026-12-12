@@ -19,7 +19,7 @@ For [Random Generation](../Rules%20and%20Mechanics/Attributes.md#random-attribut
 
 Check each attribute appears once. Keep the original 345 assignment, the primary O-ID and additions, and the starting age trade (points moved from and to each attribute, or none) separate from current scores.
 
-**Creation notes for all eras.** Keep the two attribute fields. In background notes record primary O-ID (for a custom primary, the GM’s reference ID and rationale), the [five-point row](../Rules%20and%20Mechanics/Occupational%20Attribute%20Development.md), generation method and assignment (point spend and reclamation, array entries or three rolled pairs plus 45), subtotal 345, Base total 350 and any age trade. Check 15 + award through 80 per score before and after the trade. Mark the native award used. Secondaries add zero. Retain the ledger separately from current Base and temporary Modifier on advancement or transition.
+**Creation notes for all eras.** Keep the two attribute fields. In background notes record the primary occupation and O-ID (for a custom primary, the GM’s reference ID and rationale), any permitted secondary occupational backgrounds (history and references to the existing occupational skill entries), the [five-point row](../Rules%20and%20Mechanics/Occupational%20Attribute%20Development.md), generation method and assignment (point spend and reclamation, array entries or three rolled pairs plus 45), subtotal 345, Base total 350 and any age trade. Check 15 + award through 80 per score before and after the trade. Mark the native award used. Secondaries add zero. Retain the ledger separately from current Base and temporary Modifier on advancement or transition.
 
 | Page | Title | Contents |
 |---|---|---|
@@ -35,13 +35,13 @@ Check each attribute appears once. Keep the original 345 assignment, the primary
 |---|---|
 | **Personality Traits** | Optional. Leave blank or record two to four [F07A traits](../Rules%20and%20Mechanics/Character%20Creation.md#personality-traits), including your own descriptions. Leave room to revise them during play. |
 | Motivation and goals | Primary motivation, short-term and long-term goals |
-| What matters | Significant locations, treasured possessions, beliefs, values and moral boundaries |
-| People and reputation | Relationships, affiliations, personal reputation by audience and reason, applicable F16/F23 references |
-| Home and responsibilities | Settlement affiliation, residence, responsibilities, ownership, occupancy and terms |
-| Personal assets | Property and asset references, business interests and role, financial obligations, parties and due dates |
+| What matters | Significant locations, treasured possessions, beliefs, values, moral boundaries, fears and personal weaknesses |
+| Significant relationships and affiliations | Person, organization, faction or settlement/community name, relationship, membership or position, personal responsibilities, known reputation or standing, audience, scope, reason and F16/F23 reference |
+| Residence and property | Link to the community entry above. Record residence, property owned and property occupied, leased or otherwise held, terms and F22 record references. |
+| Personal assets and business interests | Link to inventory on page 3, property or business record, ownership or other interest, share where applicable and associated financial obligations on page 4. |
 | Continuing conditions | Persistent psychological conditions where applicable, current status and F14 record reference |
 
-Use short notes or references to existing records. No new score, resource, entitlement or compulsory behavior follows from a dossier entry.
+Use short notes or references to existing records. Keep only the character’s own information and observable standing here. Leave restricted information with the GM. Use the era’s existing financial terms on page 4. Do not duplicate balances or track settlement operations. Chance rolls need no field. No new score, resource, entitlement or compulsory behavior follows from a dossier entry.
 
 **Tracking-field note (2026-12-09, author-approved).** F17 stays the authority for tracked items. Page 3 includes dedicated labels for **medical supplies, fuel and power, and valuable materials**, in addition to the previously specified tracking fields. This is a field-label specification correction, not a change to inventory or character-creation mechanics. Existing printable forms still require comparison against this specification.
 
