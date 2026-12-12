@@ -8,6 +8,17 @@ Status: **Creator-authorized Quick Start structure, 2026-12-06.** The original v
 
 For [Standard Array](../Rules%20and%20Mechanics/Attributes.md#standard-array-at-native-creation), record the original assignment beside the creation notes in STR, CON, DEX, INT, PER, WIL, PRE order. Check off each value once (☐ 65 ☐ 60 ☐ 55 ☐ 50 ☐ 45 ☐ 40 ☐ 30). Leave discretionary spending and reclamation blank.
 
+For [Random Generation](../Rules%20and%20Mechanics/Attributes.md#random-attribute-generation), retain this record with the creation notes. Enter the original dice separately. Record the destination attribute for each value, including duplicates.
+
+| Entry | D20 A | D20 B | First value (A + B + 30) | Attribute | Partner (100 − first) | Attribute |
+|---|---|---|---|---|---|---|
+| Pair 1 | | | | | | |
+| Pair 2 | | | | | | |
+| Pair 3 | | | | | | |
+| Fixed | — | — | 45 | | — | — |
+
+Check each attribute appears once. Keep the original 345 assignment, the primary O-ID and additions, and the starting age trade (points moved from and to each attribute, or none) separate from current scores.
+
 **Creation notes for all eras.** Keep the two attribute fields. In background notes record primary O-ID (for a custom primary, the GM’s reference ID and rationale), the [five-point row](../Rules%20and%20Mechanics/Occupational%20Attribute%20Development.md), generation method and assignment (point spend and reclamation, array entries or three rolled pairs plus 45), subtotal 345, Base total 350 and any age trade. Check 15 + award through 80 per score before and after the trade. Mark the native award used. Secondaries add zero. Retain the ledger separately from current Base and temporary Modifier on advancement or transition.
 
 | Page | Title | Contents |

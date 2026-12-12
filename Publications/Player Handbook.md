@@ -544,7 +544,7 @@ Every character has seven attributes: **STR, CON, DEX, INT, PER, WIL** and **PRE
 |---|---|
 | Point allocation | Start at 30 each and spend 135. Reclaim up to 15 per initial score at 1:1 and spend the reclaimed points elsewhere. Leave room for your primary row. |
 | [Standard Array](../Rules%20and%20Mechanics/Attributes.md#standard-array-at-native-creation) | Assign 65, 60, 55, 50, 45, 40, 30 in any order. Use each exactly once, one per attribute. No discretionary spending or reclamation. |
-| Random Generation | Roll 2D20 + 30 and pair the result with 100 minus that result. Make three pairs, add a seventh score of 45 and assign all seven in any order. |
+| [Random Generation](../Rules%20and%20Mechanics/Attributes.md#random-attribute-generation) | Record both D20s. Add 30 to their sum and pair that value with 100 minus it. Do this three times, then add a fixed 45. Assign all seven entries once in any order, keeping duplicates. No selective rerolls, redistribution or reclamation. |
 
 3. At 345, add the primary row’s five points to Base once. Never reclaim or reassign them. Only point allocation uses discretionary spending and reclamation. Secondary backgrounds add zero. Before and after any starting age trade, require **350** and **15 plus the award through 80** per attribute. For example, a +3 award requires a minimum of 18.
 
