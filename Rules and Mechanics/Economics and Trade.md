@@ -12,6 +12,26 @@ Migration draft. Original approval and playtest statuses retained. Core, Signal 
 
 **Source limits.** The consolidated legacy reference cites Core ccd2f04 and its master cites 041afb6. The pinned comparison used blob 63b82a3. The twenty shared product fields agree in the retained comparison (Migration Register, 38cbd49). This does not settle revision authority. Check disclosure separately for each source. A price or a listing cannot release GM-only information. Leave conflicting visibility flags and held barter values unresolved.
 
+### Paper market and household reconciliation
+
+Use the exact catalogue ID, package, era and date first. Retain the last approved rule for each field. A newer proposal, alias, supplier link or historical example cannot establish authority, available stock or permission to disclose. Where approved sources still disagree, record the disputed field separately and use only independently supported terms.
+
+1. Record the seller, their right to transfer, the available lot and its unit, accepted payment and access decision. A closed route, missing permission or insufficient stock cannot be cured by paying the reference price. Decline or leave the unsupported part pending. Reserve stock once and carry deliveries in transit until received.
+2. Apply one era procedure below. Write the agreed consideration on each side, including any service obligation. Record actual money, stock, labor due and delivery separately. Close each obligation once. For a failed negotiation with no exchange, leave balances unchanged.
+3. At review carry actual funds, stock and commitments forward. Deduct expenses already covered by lifestyle or a settlement agreement only through that coverage. Keep optional property valuation separate from available cash. Recheck access and local acceptance after transition, retaining existing ownership and balances without new starting funds.
+
+**Core.** The ordinary posted price and seller terms apply. With $2,500 accessible and a $36.99 purchase from sufficient available cash, combined funds become $2,463.01. The monthly example of $3,800 less $2,600 lifestyle and $300 debt leaves $900 before discretionary purchases. Neither the included home nor a posted purchase is charged twice.
+
+**Signal Lost.** Quote in dollars. Settle in locally accepted tender under Block 4. Use F18C §§1–4 for one market and category, checking access separately. At Shortage, three members each needing one food ration daily have a seven-day ceiling of 21 rations before previous purchases. If one EQ-077 pack counts against that ceiling, 19.2 remain. With no other purchases and adequate stock, four whole EXP-0017 bags fit (16.556121505 rations). Five exceed the remainder (20.69515188125). Check any separate allocation quota. For four bags at 649 cents × 1.50 the single transaction costs 3,894 cents, not four separately rounded prices. A single bag costs 974 cents. Keep a seven-day line for the group and market. Earlier purchases also constrain resale under §4.
+
+**Dead Zone.** Start native characters with the existing 100 BVU representation. Do not add the same goods again as spendable value. Check F17B date, actual local supply, exact lot and condition. Use RF-106 only for eligible pricing records. An explicit negotiated quote receives no extra factor. Preserve the status of profile assumptions and negotiated barter holds. A pricing class does not change a food or material conversion.
+
+**GM ONLY — BEGIN**
+
+For the [Dead Zone local references](../Inventory/Dead%20Zone%20Inventory.md), follow DZ-LOCAL-030 to 131, 112 to 111 and 147 to 035 using the same prefix. Keep the original listing for provenance. Do not create stock or a new price at the alias. Check equipment, pricing and channel review separately. A No in one field never clears a Yes in another. A review flag alone does not determine publication audience. Verify the actual lot and honor all existing audience restrictions before revealing terms.
+
+**GM ONLY — END**
+
 Source: [Rules/World-Systems/F18-Economics-and-Trade.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Rules/World-Systems/F18-Economics-and-Trade.md) · blob `604e6a995c40cfc6801ac7ed058aa2a7831abd4f`.
 
 # F18 Economics and Trade
