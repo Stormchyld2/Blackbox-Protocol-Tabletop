@@ -408,8 +408,8 @@ Compare the roll with the target T. The highest category that applies wins.
 | Critical failure | natural 100 |
 
 ## 2.3 Targets: skills and attributes
-- **Skill.** A skill's target is half its governing attribute (rounded down), plus occupational and personal bonuses and any competency modifier, then situational modifiers (Chapters 3–4).
-- **Reading attributes.** Record Base and a signed Modifier (0 if none). Add them for the effective score. For example, Base 65 with +3 gives 68 for direct checks and derived statistics. The underlying skill base still uses 65, giving 32. Remove expired adjustments and update affected totals.
+- **Skill.** A skill's target is half its governing attribute’s Base (rounded down), plus occupational and personal bonuses and any competency modifier, then situational modifiers (Chapters 3–4).
+- **Reading attributes.** Across all eras record Base (permanent, including advancement) and a signed Modifier (net temporary attribute adjustment after stacking limits, 0 if none). Apply situational penalties to their check only unless a rule explicitly changes the attribute. Add them for the effective score. For example, Base 65 with +3 gives 68 for direct checks and derived statistics. The underlying skill base still uses 65, giving 32. Remove expired adjustments and update affected totals.
 - **Direct attribute check (R01).** For uncertain raw capacity, use the full effective attribute: STR for lifting within plausible limits, CON for resisting physical strain, WIL for composure, PER for noticing an immediate stimulus, DEX for reflexes, INT for reasoning, PRE for raw social presence. Use a skill instead when learned technique decides the outcome. Never switch just to get a higher target. Example: STR 65, challenging (−10) gives target 55; a roll of 22 is a strong success.
 - **Alternative attribute.** When learned technique decides but another attribute materially drives execution, the GM may declare it before the roll. Adjustment = floor(effective alternative attribute ÷ 2) − floor(underlying default attribute ÷ 2), applied once. Never choose it only for advantage.
 
@@ -599,7 +599,7 @@ A secondary background represents real history and grants skill points only. It 
 Pick **one** grounded advantage, with the GM's agreement: a **professional contact** (one named, willing person with defined access and limits), **institutional access** (a specific authorized facility or service while the institution exists), a **practiced workflow** (once per in-world day, halve the setup time for a routine task you know), **resource familiarity** (recognizing the ordinary supplies of your profession on sight), or a **mentor** (one named instructor). Advantages never guarantee success, never allow rerolls and never grant free gear. Write down the source, scope, conditions and expiry. Access can lapse; knowledge does not.
 
 ## 12.6 Skills
-There are 30 general skills (Chapter 4). Each starts at **half of its governing attribute, rounded down**. Add your occupational points, then spend your **personal pool of 100 points**:
+There are 30 general skills (Chapter 4). Each starts at **half of its governing attribute’s Base, rounded down**. Add your occupational points, then spend your **personal pool of 100 points**:
 
 - **Maximum 20** personal points in any one skill (25 in one skill if you are 50 or over, 12.2).
 - Whole points only.
