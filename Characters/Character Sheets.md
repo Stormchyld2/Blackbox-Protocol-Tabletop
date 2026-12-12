@@ -59,3 +59,15 @@ Five trackers cover encounter, development projects, adaptation milestones, surv
 - Grappling, chases, reloading, rapid fire, falls and poison: use F12–F13 and GM-02/03 rather than reproducing full procedures on the sheet.
 - Travel and route tracking: F19/F19B and GM-08 own these procedures.
 - Final art, logos, physical print review and publication acceptance remain separate. Approved visual standards apply to all final layouts.
+
+
+## Printable assets
+
+The original December 6 Quick Start five-page forms and December 3 table trackers are preserved as provisional paper-play assets. The original three-page form is retained separately as a legacy reference. The corrected field specification above governs subsequent revisions; the recovered PDFs are unchanged source copies and are not yet certified against it.
+
+- [Blank five-page character sheet](Printable/blank-character-sheet.pdf)
+- [Table trackers](Printable/trackers.pdf)
+- Pregenerated sheets: [Dana Reyes](Printable/pregen-dana-reyes.pdf), [Elena Vasquez](Printable/pregen-elena-vasquez.pdf), [Marcus Oyelaran](Printable/pregen-marcus-oyelaran.pdf), [Priya Nair](Printable/pregen-priya-nair.pdf), [Samuel Okafor](Printable/pregen-samuel-okafor.pdf), [Tomas Whitfield](Printable/pregen-tomas-whitfield.pdf).
+- [Legacy three-page sheet](Printable/legacy/character-sheet.pdf)
+
+Pending: revise and verify the printable fields against the current approved specification, reconcile pregenerated statistics with approved rules, and perform physical print and human paper-play validation. No generator, application code or software infrastructure is part of these printable assets.
