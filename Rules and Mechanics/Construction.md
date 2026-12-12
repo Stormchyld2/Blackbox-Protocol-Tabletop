@@ -88,7 +88,7 @@ Eleven of the fourteen exceed the approved 1,200-hour ceiling. Infrastructure wi
 ## 3. Competencies, materials and equipment (existing records only)
 - **Competencies:** Carpentry G-041, Masonry G-042, Plumbing fundamentals G-043, Roofing G-044, Insulation and weatherproofing G-046, Building maintenance G-047 (the natural lead for F22C routine maintenance), Site measurement G-050, Earthen construction DZ-G-050, Dry stone construction DZ-G-051, Reconstruction engineering practice DZ-P-001. The governing skill is Construction (INT). Ownership of tools confers no competency.
 - **Materials already catalogued:** softwood MAT-001, hardwood MAT-002, plywood MAT-003, wood screw MAT-012, nail MAT-016, hinge MAT-018, mild steel stock MAT-006, prepared paint MAT-035, prepared clay MAT-046, sand MAT-047, gravel MAT-048, prepared mortar material MAT-049, stone stock MAT-050, process water MAT-077. No quantities are proposed here; they belong to the construction materials reconciliation block.
-- **Gaps (not invented here):** roofing material, insulation, glazing, pipe and wire, sanitary fittings, a cement or lime binder (sand and gravel exist, a binder for concrete does not), structural steel sections (only mild steel stock and sheet exist) and ventilation have no material record. See the facility rows in the tool output.
+- **Later F22H reconciliation.** The earlier gaps in roofing, insulation, glazing, plumbing, power, binders, fixtures, structural sections and ventilation now have forms MAT-086–102. See F22H §§8–9 for the limits of approval. Forms alone supply neither quantities nor stock.
 - **Equipment already catalogued:** 25 ft tape measure TL-0014, 48-inch box level TL-0015, 12-inch combination square TL-0016, 18-inch hand saw TL-0022, nonstructural masonry hand tool set CT-014 (Proposed), plus hammer, shovel, wheelbarrow, ladder, axe and chisel entries in the market tools file. **Absent:** scaffolding, hoist, formwork, crowbar, mattock, trowel, plane. The 13 specialist crafting tools remain Proposed and are not used here.
 
 ## 4. Consequences for the author
@@ -110,7 +110,7 @@ Valuing every hour at the specialist wage overstates cost. Standard crew mix by 
 
 Pricing does not establish crew eligibility. Check the competency gate and supervision separately, including the supervising lead at scales 9 and 10. A zero lead share in a valuation supplies no permission to bypass those requirements.
 
-Worked example, family house (2,000 hours, 250 worker-days, required level 5; wages 12, 8 and 3 BVU for lead, skilled and general labor): the default 15/35/50 gives 1.8 + 2.8 + 1.5 = 6.10 BVU a day and **1,525 BVU**. A non-default 30/30/40 gives 3.6 + 2.4 + 1.2 = 7.20 BVU a day and **1,800 BVU**. Boundaries: 100% lead gives 12.00 a day and 3,000 BVU (the all-specialist upper bound); 50% skilled and 50% general labor with no lead gives 5.50 a day and 1,375 BVU. A composition with no lead at the required level is computed but its legality is **undefined**: whether the requirement for a lead at the required level (and the supervising lead at scales 9 and 10) permits it is not stated, and no rule is invented here.
+Worked example, family house (2,000 hours, 250 worker-days, required level 5; wages 12, 8 and 3 BVU for lead, skilled and general labor): the default 15/35/50 gives 1.8 + 2.8 + 1.5 = 6.10 BVU a day and **1,525 BVU**. A non-default 30/30/40 gives 3.6 + 2.4 + 1.2 = 7.20 BVU a day and **1,800 BVU**. Boundaries: 100% lead gives 12.00 a day and 3,000 BVU (the all-specialist upper bound); 50% skilled and 50% general labor with no lead gives 5.50 a day and 1,375 BVU. That last figure is a cost comparison only. Under R-03.1 a gated stage cannot proceed without its required qualified lead and supervision.
 
 **Recorded finding RF-32 (unresolved; not a decision that the table is wrong).** In the approved wage table general labor (level 2, 3 BVU a day) is paid more than the lead and skilled roles at required level 1 (lead 2, skilled 2), and more than the skilled role at required level 2 (lead 3, skilled 2). Blended wages for levels 1 and 2 (2.50 and 2.65) include this effect. No economic explanation is assumed and it is not assumed to be intentional. No wage floor, new wage or balancing change is made. The final comprehensive audit must determine whether the inversion is intentional, economically justified, or caused by inconsistent source tables.
 
@@ -326,8 +326,8 @@ Findings RF-47 is closed by this decision (the printed crews are superseded and 
 This section is the standard procedure. It changes no value; sections 1 to 6 are the lookups and the optional detail behind it.
 
 1. **What.** Name the structure: one of the 14 facilities of section 2, an infrastructure item of 6.4, or an unmapped structure (a generic class, 6.5b).
-2. **Materials.** Gather the structure's recorded materials (F22H and the catalogue records of section 3). Where no quantity is recorded, the GM records the list once before work starts; it is never recomputed.
-3. **Competency.** The lead competency at the listed level (section 2, 6.4, 6.4b). One level short is allowed under supervision at -10; ownership of tools confers no competency.
+2. **Materials.** Gather the structure's recorded materials (F22H and the catalogue records of section 3). Where no quantity is recorded, the GM records the list once before work starts; it is never recomputed. Use the stage record below. A recorded requirement does not mean it has been supplied.
+3. **Competency.** The lead competency at the listed level (section 2, 6.4, 6.4b). One level short is allowed under supervision at -10; ownership of tools confers no competency. Check R-03.1 before crediting hours.
 4. **Time.** Use the era hours and crew ceiling in 6.3–6.3b, applying any site adjustment to baseline hours under DR-07. Record the final labor hours. Day estimates throughout these tables are for planning. Divide hours by eight times the actual crew within the ceiling. Halving the crew doubles only this work time. Add waiting and curing once (timber 0, masonry 7, earthen 14, concrete 28 days). At ordinary Dead Zone rates the hut needs 225 ÷ 32 = 7.03125 workdays. The house and workshop each need 2,000 ÷ 64 = 31.25 workdays. With seven days of curing the masonry workshop takes 38.25 days.
 5. **Checks and result.** One D100 per stage; stages are required only for major projects (scale 8 and above: site and foundation, structure, enclosure, services, finish), because each stage is a real decision about what to build first and what to leave unfinished. Success gives a usable structure with its function (F22F); a failed stage costs time or materials as the GM rules; quality or condition is recorded as usable, degraded, unusable or destroyed (F22C).
    **Default for a failed stage** (used only when no more specific established rule or previously announced consequence applies; an announced consequence always wins): (1) time and materials already spent remain spent; (2) the stage is recorded **Failed / Pending Rework**; (3) work may continue to later stages without automatically repeating the failed check, subject to existing completion requirements and prerequisites (competency, structural dependence of later stages); (4) the group may **redo that stage** as a new attempt, paying its applicable time and material costs again; (5) the stage is **unusable** or **destroyed** only when an existing authoritative rule requires it, when that result was announced beforehand, or on a natural 100 under the critical-failure rule. **A Failed / Pending Rework stage does not count as a successfully completed stage.** The structure receives the function of F22F only when every required stage has succeeded, so a project with a Failed / Pending Rework stage is not complete until that stage is redone and succeeds; meanwhile the GM may rule that a later stage cannot proceed where it structurally depends on the failed one. The default adds no number and bypasses no competency gate.
@@ -336,6 +336,62 @@ This section is the standard procedure. It changes no value; sections 1 to 6 are
 **Three sizes.** A *small repair* (scale 1 to 3) is one check with no stages. *Ordinary construction* (scale 4 to 7) is one check. A *major project* (scale 8 and above, including a fortified compound, a workshop complex or infrastructure) is staged and keeps the full lookup depth above.
 
 **Optional detail, not required for play.** The mixed-crew BVU valuation (6.2), era and site factor arithmetic (6.3a), crew-maximum productivity (6.3b), the generic class table (6.5b) and the infrastructure labor rates (6.4a) remain for a GM who wants to price or plan a project; the standard procedure never needs them.
+
+### 7a. Crew and stage record (R-03.1, 2, 5 and 6)
+
+**Before work.** Record property and permission, task, applicable scale, stage or single check, prerequisite stages, approved time, workers, qualified lead and required supervisor. For gated work the lead must be appropriately qualified. Preserve the one-level-short option under qualified supervision at −10. At scales 9–10 a supervising lead remains mandatory. Do not impose a new competency on general labor. If required supervision lapses, pause the affected work, retain completed progress and record when valid supervision resumes. Independent work still needs its own prerequisites. A wage share or an extra worker cannot confer eligibility.
+
+**Materials.** Use one list across modes. Standard records what each stage needs in broad terms, where it comes from and whether it is covered, short or unknown. For example, a household supplies the frame stock but still lacks the agreed roofing lot. Record the frame against structure and the shortage against enclosure. Advanced itemizes the same list by catalogue ID, unit and quantity. Simulation also tracks orders, transit, delivery and lot consumption. On changing detail, match earlier receipts and spent material to the same stage before any new purchase.
+
+1. Write the mandatory needs once using §7. Assign each need to one stage. Split shared lots by actual allocations. For a major project use site and foundation, structure, enclosure, services and finish. The material categories below never add rolls.
+2. Check usable stock and D13 recoveries by condition, suitability and custody. Count a recovered lot once. If restoration is needed, use the existing time, parts and checks before crediting the restored result. A condition discount gives no physical yield.
+3. Obtain the shortfall through F18. Separate ordered from delivered. Buy permitted whole packages, keep the remainder in F17, and reserve only eligible stock. A mandatory shortage or unverified requirement blocks the affected stage. Never treat a quote, plan or provisional CMU as delivered stock.
+4. Record actual time and consumed material once. Subtract spent amounts from reservations, retain unused stock and apply §7 on failure. On rework carry forward usable work and obtain the required new time and inputs. Release unspent reservations when work ends. Check function, utilities and condition under F22F/C before offering service.
+5. Keep labor, consumed materials, reusable equipment and property acquisition separate. A purchase debits funds once. A later issue from stock records use without a second payment. An inclusive contract cannot also generate an itemized charge for the same supply.
+
+**Paper line** — Stage ___ • lead / supervisor ___ • dependency ___ • required ___ • held ___ • ordered ___ • received ___ • reserved ___ • spent ___ • remainder ___ • labor credited ___ • check / condition ___ • pause or next step ___.
+
+### 7b. Optional material planning exercise (provisional R-03.3–4 and 7–10)
+
+Use this worksheet only for provisional planning. The approved ordinary procedure above works without it. Select the **base** scale before labor adjustments. Scales 1 through 10 use 1, 2, 4, 8, 16, 32, 64, 128, 256 and 512 construction material units (CMUs) for comparison. The labor scale still controls crew and checks. Faster labor alone cannot reduce the materials. For instance, the same house still has 128 planning units at 820, 1,400 or 2,000 ordinary-site hours.
+
+Read all seven entries in order. Keep fractions on the plan, never as authorization to split a seller's package.
+
+| Profile | Structural | Foundation | Enclosure | Fixtures and fittings | Utilities | Finishing | General consumables |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| R residential | 30% | 15% | 25% | 10% | 10% | 5% | 5% |
+| W workshop | 35% | 20% | 20% | 5% | 10% | 5% | 5% |
+| A agricultural | 35% | 20% | 25% | 5% | 5% | 5% | 5% |
+| I institutional | 25% | 15% | 20% | 10% | 20% | 5% | 5% |
+
+Profile assignments are illustrative. Shed and cabin areas are proposed. Their hours follow the generic classes. Named facilities retain §2 priority, including the 800 sq ft workshop.
+
+| Structure | Sq ft | Base hours | Base scale | Profile | CMUs | Seven shares in column order above |
+|---|---:|---:|---:|---|---:|---|
+| Shed | 80 | 40 | 4 | A | 8 | 2.8 / 1.6 / 2 / 0.4 / 0.4 / 0.4 / 0.4 |
+| Cabin | 300 | 400 | 6 | R | 32 | 9.6 / 4.8 / 8 / 3.2 / 3.2 / 1.6 / 1.6 |
+| Shelter hut | 150 | 225 | 6 | R | 32 | 9.6 / 4.8 / 8 / 3.2 / 3.2 / 1.6 / 1.6 |
+| Small dwelling | 400 | 800 | 7 | R | 64 | 19.2 / 9.6 / 16 / 6.4 / 6.4 / 3.2 / 3.2 |
+| Family house | 1,000 | 2,000 | 8 | R | 128 | 38.4 / 19.2 / 32 / 12.8 / 12.8 / 6.4 / 6.4 |
+| Granary or storage | 600 | 900 | 7 | A | 64 | 22.4 / 12.8 / 16 / 3.2 / 3.2 / 3.2 / 3.2 |
+| Barn | 2,000 | 3,000 | 8 | A | 128 | 44.8 / 25.6 / 32 / 6.4 / 6.4 / 6.4 / 6.4 |
+| Workshop | 800 | 2,000 | 8 | W | 128 | 44.8 / 25.6 / 25.6 / 6.4 / 12.8 / 6.4 / 6.4 |
+| Office | 800 | 1,600 | 8 | W | 128 | 44.8 / 25.6 / 25.6 / 6.4 / 12.8 / 6.4 / 6.4 |
+| Kitchen or restaurant | 1,200 | 3,600 | 9 | I | 256 | 64 / 38.4 / 51.2 / 25.6 / 51.2 / 12.8 / 12.8 |
+| Clinic | 1,500 | 4,500 | 9 | I | 256 | 64 / 38.4 / 51.2 / 25.6 / 51.2 / 12.8 / 12.8 |
+| School | 1,500 | 3,750 | 9 | I | 256 | 64 / 38.4 / 51.2 / 25.6 / 51.2 / 12.8 / 12.8 |
+| Warehouse | 3,000 | 4,500 | 9 | I | 256 | 64 / 38.4 / 51.2 / 25.6 / 51.2 / 12.8 / 12.8 |
+| Community hall or headquarters | 2,500 | 5,000 | 9 | I | 256 | 64 / 38.4 / 51.2 / 25.6 / 51.2 / 12.8 / 12.8 |
+| Multi-unit residence (8 units) | 4,800 | 9,600 | 10 | R | 512 | 153.6 / 76.8 / 128 / 51.2 / 51.2 / 25.6 / 25.6 |
+| Industrial hall | 6,000 | 18,000 | 10 | W | 512 | 179.2 / 102.4 / 102.4 / 25.6 / 51.2 / 25.6 / 25.6 |
+
+**Reading the budget.** For each category write the share beside its actual requirements, marking the covered scope and outstanding needs. Use project evidence for quantities. A 32-unit house enclosure is a planning share, never 32 panels or 32 BVU. Use the same categories to compare like projects only. No conversion from a category total to stock, labor or money is approved.
+
+- Structural and foundation candidates include MAT-001–003, 006, 046–050, 100–102. Enclosure can use 086–092. Check the precise form and dimensions first.
+- For doors, stalls, partitions, shelving and counters check actual assemblies or their recorded components (such as MAT-001, 003, 012, 016, 018 and 019). A hinge is not a door. No standard complete assembly quantity follows. Use MAT-093–099 for matching services and fittings, 034–035 for finishes and 077 for process water. Assign a fastener or consumable to one line only.
+- The infrastructure list in §6.4 still needs project quantities for lining, pipe, tanks, wire and fencing. No matching tank or standard complete assembly is established by these forms. Record a project-specific need under §7 or leave detailed procurement pending. Do not issue a new MAT identifier by analogy.
+
+**Proposed bulk lots (R-03.9).** MAT-001, 002, 003 and 050 each 100 lb (1,600 oz). MAT-046–049 each 50 lb (800 oz). MAT-012 and 016 each 100 count. MAT-018 ten count. MAT-035 80 oz by weight. MAT-077 five US gallons (640 fl oz). Preserve existing sale units. In particular the proposed 100 lb plywood lot is not a whole number of 1,120 oz reference sheets. Do not substitute weight lots for boards, sheets or volume lots without an established equivalent and seller terms.
 
 
 ---
@@ -410,6 +466,36 @@ The author approved the 17 material forms (MAT-086 to MAT-102), their trade-unit
 
 ## 9. Pricing completion (author directive 2026-12-10, RF-05 and RF-07)
 Construction materials are pricing class **materials** (RF-106): a Dead Zone purchase is the exact reference BVU of the trade unit times the settlement's materials factor, applied once, rounded once to a quarter BVU. Whole packages (bulk or small) are paid in full and the remainder is stock; a merchant- or GM-quoted item carries the quote with no factor. **Applied by existing authority:** building wire (MAT-095) is the catalogue copper wire, 4 base points a foot divided by K=4, 1 BVU a foot, and structural steel angle (MAT-102) is scrap steel 5 points a pound divided by 4 times 3.19 lb a foot, 3.9875 BVU a foot; RF-05 is closed because the wire value is that authority and its weight in the take-off comes from the assumed 1,500 ft quantity. **Applied by creator decision (RF-07 pricing slice):** the fourteen labor-content valuations use exact assumed hours divided by eight times the approved wage; these hours are economic assumptions, not crafting or installation durations. Displayed values in section 2 remain rounded reference displays. **Applied by creator decision (RF-07 second pricing slice):** glass has a six-square-foot reference pane, 3.75 BVU per pane and 0.625 BVU per square foot; whole-pane purchases round up before settlement adjustment. Small package: one pane (6 sq ft); bulk package: 17 panes (102 sq ft). These are purchase quantities, not changes to the proposed house's consumed area. Five Core/Signal Lost dollar references are approved derived material valuations, not retail prices; twelve remaining forms require explicit GM quotes. Missing quotes are not zero. The proposed family-house take-off is not approved by this pricing decision. Pricing details are in [RF05-RF07-CONSTRUCTION-PRICING-2026-12-10.md](../../Development/Audits/RF05-RF07-CONSTRUCTION-PRICING-2026-12-10.md) as one decision table, and the forms stay Proposed (RF-07 stays open).
+
+### Exact price lookup for §9
+
+Pinned RF05-RF07-CONSTRUCTION-PRICING-2026-12-10, blob 62d3f8e. Read the price decision after the earlier holds. Use §2 for forms, §5 for era restrictions and F18 for the transaction. The dollar column is a valuation reference only. Quote requires an explicit amount. Package counts are in the row's trade unit.
+
+| ID | Form | Trade unit | Bulk / small | Exact DZ BVU per unit | Core / Signal Lost per unit |
+|---|---|---|---:|---:|---:|
+| MAT-086 | Asphalt shingle | bundle | 40 / 1 | 2.25 | Quote |
+| MAT-087 | Clay roof tile | square foot of coverage | 100 / 10 | 0.75 | Quote |
+| MAT-088 | Fibre batt insulation | roll | 10 / 1 | 1.875 | Quote |
+| MAT-089 | Loose-fill insulation | bag | 20 / 1 | 1 | Quote |
+| MAT-090 | Weather membrane | roll | 4 / 1 | 2.25 | Quote |
+| MAT-091 | Sealant cartridge | cartridge | 12 / 1 | 0.75 | Quote |
+| MAT-092 | Window glass sheet | square foot | 102 / 6 | 0.625 | Quote |
+| MAT-093 | Copper pipe, 1/2 inch | foot | 100 / 10 | 0.25 | $4.31 |
+| MAT-094 | Plastic pipe, 1/2 inch | foot | 100 / 10 | 0.1875 | Quote |
+| MAT-095 | Building wire, 12 AWG cable | foot | 250 / 25 | 1 | $0.47 |
+| MAT-096 | Toilet fixture | each | 4 / 1 | 7.5 | Quote |
+| MAT-097 | Lavatory basin | each | 4 / 1 | 5 | Quote |
+| MAT-098 | Duct section | each | 20 / 1 | 1.875 | $21.32 |
+| MAT-099 | Louvred vent | each | 20 / 1 | 0.75 | $15.99 |
+| MAT-100 | Portland cement | bag | 40 / 1 | 16 | Quote |
+| MAT-101 | Hydrated lime | bag | 40 / 1 | 6.25 | Quote |
+| MAT-102 | Structural steel angle, 2 x 2 x 1/4 inch | foot | 100 / 6 | 3.9875 | $12.11 |
+
+For example, a recorded seven square feet of glazing needs two small panes if purchased from zero stock. Twelve square feet purchased at the reference gives 7.50 BVU before any applicable settlement adjustment. Five square feet remain if usable. The seven consumed square feet have a reference value of 4.375 BVU before adjustment. Do not charge both figures.
+
+### Calibration limits
+
+The proposed family-house comparison in §6 is a sensitivity check only. Pinned construction families blob afcd9d7 reports 1,550 BVU without wire and 3,050 with it against 1,525 labor. Its displayed material lines actually sum to 1,551 and 3,051 respectively. Keep the one-BVU discrepancy visible pending unrounded quantities and costs. Do not interpret those line values as physical counts. The assumed 1,500-foot wire line accounts for 1,500 BVU at reference despite an unchanged 128-CMU plan. A workshop has the same planning total but a different mix. Similarly the shed and cabin have an eightfold difference in CMUs against a tenfold labor difference. Neither labor nor area establishes material yield. Compare actual recorded lists at like market conditions before adopting a curve. No universal rate or approved takeoff follows.
 
 
 ---

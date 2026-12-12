@@ -2212,3 +2212,11 @@ PP-006/PA-01 partial. No independent complete substitute located among retained 
 ### R-02 — Match 45 package references to project requirements — 2026-12-12
 
 After 5761b13. R-02 decisions and Crafting F21 input rows checked for nine unique projects and all 45 distinct legacy SKUs. Four eligible 32 oz inputs and 16 oz left from 144 oz versus a 5 oz deficit from 27 oz. Feed and compost allow 25 and 40 input lots respectively under their conditions. An installed water filter supplies no spare cabin filter. CR-BP-038 assesses one packet, with no viable yield implied by CM-068. PA-04 partial for crop-specific counts and rates, actual contents, compatibility and D8. PA-03 remains resolved under Agriculture §5c-ii, F18C and F20. No additional grants.
+
+### R-03 — Apply crew gates, stage accounting and property precedence — 2026-12-12
+
+After 2d590f1. F22D §7a implements owner R-03.1/2/5/6. PP-015 resolved. Losing required supervision pauses affected work. Standard scope, itemized lots and detailed procurement share one ledger. D13 condition does not create yield. PP-016/PA-05 partial. Checked MAT-001–085 against F22H 086–102, no duplicate forms added. Pinned pricing decision 62d3f8e supplies all 17 exact DZ references, five dollar references and twelve quotes. DR-14 form approval and later pricing do not approve quantities, stock, dates or shipping assumptions.
+
+§7b is provisional. Checked all 14 facility mappings and two generic cases. Seven shares sum to each base total across four profiles. The same 128-unit house survives labor changes across eras. Bulk lots remain proposed. Pinned afcd9d7 displayed lines sum to 3,051 vs reported 3,050. No universal calibration follows. Missing physical lists, infrastructure quantities and unsupported assemblies remain open.
+
+F22A/C/F/G review clarifies PP-018/019/020 and PA-09. Tested 99/100/200 and backlog against R 200, staffing bottleneck and service outage. RF-58 settled, RF-59/60 closed by scope. Preserve RF-29/32/51/52/55/56/61/63/65–68 review. RF-57 floor procedure applies. No activation of hypothetical rents, proposals or transfer of authority.
