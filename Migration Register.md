@@ -814,3 +814,12 @@ https://world.openfoodfacts.org/product/0051000148803/campbell-s-chunky-chicken-
 https://fdc.nal.usda.gov/portal-data/external/175195
 
 https://world.openfoodfacts.org/product/0071846922436 Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover C5 Dead Zone food conversion records — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `World/Equipment-and-Commerce/DZ-FOOD-ENERGY-BASIS.proposed.json` — `ec7cb4aceca631e18f6dbdf98043a6603b63d9d8`
+
+Destination `Rules and Mechanics/Survival.md`, commit `0e24159ca4e02e6fb9bd79412350059bf77190df`. Complete file readback matched the submitted text at the commit and on main. Preserved 26 records, 31 variant rows, four earlier interpretations, conditional cases and counts. Filename retains proposed suffix but embedded C5 status reports approval. The count of four by identified contents overlaps or exceeds a simple partition of 26 with 23 energy and two non-food records. Not reconciled. Formatted for paper. File metadata excluded. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
