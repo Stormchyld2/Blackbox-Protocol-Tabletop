@@ -1627,3 +1627,15 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `Publications/Players-Handbook/CORE-RULEBOOK.md` — `cf589566f93903becc75793b160cba946f03048e`
 
 Destination `Publications/Player Handbook.md`, commit `3c7b48ee494737466e85f94b240055053a601d31`. Complete file readback matched the submitted text at the commit and on main. Draft publication guidance only. Standard age trade and proposed 50+ review remain distinct. No reconciliation of age exceptions or tutorial placement. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Inventory checkpoint after `bde22da` — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `Rules/Optional-and-Configuration/F28-module-manifest.v1.json` — `6a03f2c19430ed7a1518eba52734ceab99601457`
+- `World/Equipment-and-Commerce/ANIMAL-WATER-REFERENCE.json` — `b5446f929b58f8b57995b09676372f210c115634`
+
+No duplicate transfer. F28 manifest comparison matched 163 owner and six-preset rows after formatting normalization. Five software/export rows excluded. Of 25 selection phrases, 22 matched, two concern software and one mixed F27 package rule remains flagged. All seven animal water values already appear in Travel and Environment. This match does not close RF-104.
+
+Human playtest files 00–09 are accounted for with the omissions above. No human test was performed. Mixed development decisions and historical variants remain subject to the existing unique-content and authority limits. Earlier withheld IDs and conflicts remain open. No source change, authority transfer or Step 2 sign-off.
