@@ -1648,3 +1648,8 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `Mechanics/Characters/SKILL-NOTES.md` — `ae0330117c089369f6b0dc60b603da24bf483277`
 
 Destination `Rules and Mechanics/Competencies.md`, commit `392178b1ae3cc96bdb1894ad6cf6fe0c7ee3669c`. Complete file readback matched the submitted text at the commit and on main. Matched all 550 roster IDs and complexities. Each of 2,750 source rows matches its shared complexity table verbatim, including hours, days, PCP, both CDR columns and bonus. No new calculations or changes to access rules. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Record skipped competency assessment transfer — 2026-12-12
+
+**Blocked and skipped — not migrated.** `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89` → `Mechanics/Characters/SKILL-NOTES.md` (blob `ae0330117c089369f6b0dc60b603da24bf483277`) → `Rules and Mechanics/Competencies.md` on main. Automatic approval review rejected the public update over mixed software and cybersecurity content and the full roster in the destination. The filtered attempt also failed. No assessment batch committed. All 550 detailed resource and evidence entries, the 2,750 assessment clauses and associated overlap notes remain outstanding. The verified numerical progression at `392178b` is distinct. Original preserved. Do not count exclusions as recovered.
