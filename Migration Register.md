@@ -1719,3 +1719,13 @@ Destination `Rules and Mechanics/Inventory Rules.md`, commit `533dc5851929a3258a
 ### Record blocked retailer planning and historical catalogue exclusions — 2026-12-12
 
 **Not migrated.** Automatic review rejected the full public write to `Rules and Mechanics/Inventory Rules.md` because it included weapon-related content. At `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`, `World/Equipment-and-Commerce/RETAILER-REGISTRY.json` (blob `d73d73a1c68eba91f91054b2bfae5a378683422b`) and `World/Equipment-and-Commerce/MARKETPLACE-TOOLS-EXPANSION.md` (blob `d32539abab5b0598f3397d9a0c67dd549227bb21`) remain pending. No planning targets count as stock. The earlier Compendium transfer is separate. Per `World/Equipment-and-Commerce/CATALOGUE-AUTHORITY-INDEX.md`, the following are historical provenance only and excluded from new transfers: `World/Equipment-and-Commerce/MARKET-PRODUCTS.json`, `World/Equipment-and-Commerce/MARKET-RECONCILIATION-R7.json`, `World/Equipment-and-Commerce/MARKET-RETAIL-ACCESS-R10.json`, `World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json`, `World/Equipment-and-Commerce/RETAIL-EXPANSION-R6.md`, `World/Equipment-and-Commerce/RETAIL-EXPANSION-R7.md`. Originals preserved.
+
+
+### Recover learning, capacity and transition reference charts — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `Resources/Reference/MANUAL-CHARTS.md` — `7cb647a723a0faf95ae22ec0530a87487a1443d7`
+- `World/Characters/CHARACTER-COMPANION.md` — `ce09fc9ef8962217c74b741fb1d69d16b3ce7a8a`
+
+Destination `Rules and Mechanics/Advancement and Training.md`, commit `56b46d63e9c0ca6c56b3134f201096a1331a57f3`. Complete file readback matched the submitted text at the commit and on main. MC-01–07, MC-08 tables 6–8, MC-11 and only the B.1 paper training-day table. No app design, code or retired eligibility matrix. MC-08 table 5 older complexity 6–7 hour bases conflict with MC-03 and are deferred. Adaptation remains under review. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
