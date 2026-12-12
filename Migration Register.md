@@ -868,3 +868,12 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `Resources/GM-Support/GM-04-STRESS-AND-PSYCHOLOGICAL-PRESSURE-REFERENCE.md` — `93c691569113b51aceb3752a44c95bcaf9219fc0`
 
 Destination `Rules and Mechanics/Psychology.md`, commit `110848f4c4d40a39feb7c867f3c004c533209400`. Complete file readback matched the submitted text at the commit and on main. §§3.4, 4.4, 4.4a and R01–05. Preserved tabletop content and source status as a desk aid within the owning subject. Source paths kept in governance or replaced by subject references. No rule precedence or calibration conflicts resolved. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover GM-05 NPC quick-build reference — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `Resources/GM-Support/GM-05-NPC-QUICK-BUILD-AND-ARCHETYPE-REFERENCE.md` — `a6c1d058ee17883845d94b991785df72f69d4429`
+
+Destination `Game Master/NPCs.md`, commit `5ea6d23f4af1f2254b00791707b079a7d1bd3a1e`. Complete file readback matched the submitted text at the commit and on main. NPC archetypes and §§3.4, 4.1–4.4, F07–09. Independent balance testing pending. Preserved tabletop content and source status as a desk aid within the owning subject. Source paths kept in governance or replaced by subject references. No rule precedence or calibration conflicts resolved. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
