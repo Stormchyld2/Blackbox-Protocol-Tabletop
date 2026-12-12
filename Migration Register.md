@@ -761,3 +761,12 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `World/Equipment-and-Commerce/STARTING-INVENTORIES.json` — `8083ccc44fad45992ad78e63da3575d0244330f9`
 
 Destination `Rules and Mechanics/Character Creation.md`, commit `c337eb62bf15759ff0c376991e058766bd932514`. Complete file readback matched the submitted text at the commit and on main. Matched 352 distinct occupation IDs, names, settings, families and lead skills. Preserved the Markdown kit table, detailed extras, review flags, access candidates, role guidance and both sets of source mass and price totals (cents rendered in dollars). Ordinary EQ lists differ for O-201–O-228 and O-335 (29). Both retained, no resolution. No era exclusions populated. EQ-146 price unset for O-080. Detailed source reports 10 duplicates removed, 0 unavailable removed, 175 access moves, 966 restricted and 222 rare flags on 2026-11-25. No recalculation or balancing. File format descriptions excluded. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover the glossary and rules index — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `Rules/GLOSSARY-AND-RULES-INDEX.md` — `b985f9dc7a714561f1aa57527bf817e81630a287`
+
+Destination `Rules and Mechanics/Game Foundations.md`, commit `e72cc5010a4ba98e934e520f6d216a6723dfcc8d`. Complete file readback matched the submitted text at the commit and on main. Retained definitions, rule ownership, historical updates and proposed references including N-011. Software terminology, automatic job generation, tests and widget references omitted. Source-relative pointers and different historical rulings remain unreconciled. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
