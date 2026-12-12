@@ -1063,3 +1063,12 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `data/dead-zone/commerce-channels.proposed.json` — `3c74a7e929cb070d3ee69f5ffb458d6a0d80cebe`
 
 Destination `Inventory/Dead Zone Inventory.md`, commit `74d8d5b5bde05844b5bde6f238bf5425733f8c8b`. Complete file readback matched the submitted text at the commit and on main. 804 unique item IDs grouped by channel, GM review, stock status and reason. 283 branch records matched the branch and settlement pairs. All five coverage sums match source totals. Missing cells remain dashes. No legacy catalogues, price changes or inventory guarantees. GM-only. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover three era mission boards — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `Resources/Reference/MISSION-BOARDS.md` — `7bc089ef106021d97285971d293fa5f86d7b96ff`
+
+Destination `Game Master/Campaign Management.md`, commit `016e2117a8051e095d483809f732f44077278827`. Complete file readback matched the submitted text at the commit and on main. Ten sample missions per era. Core and Signal Lost boards approved, resolution notes retain draft labels. Dead Zone missions remain proposed. Mixed GM content bounded. Existing sample settlements and organizations referenced. No board generation or employment guarantee. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
