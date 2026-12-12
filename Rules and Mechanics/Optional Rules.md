@@ -1230,3 +1230,13 @@ Open with campaign opt-in, agreed boundaries and grounded/ambiguous/optional sup
 A-02 and A-05 now follow Jason's approved recovery reconciliation: eligible F14 rest recovers stress normally; no automatic or permanent psychological loss. A-05's physical recovery restriction is separate. A-02 repeated exposure requires a distinct event to trigger pressure. Record the interpretation chosen for each campaign without making it universal canon.
 
 **GM ONLY — END**
+
+
+---
+
+## F27 and F28 — Homebrew dependencies at the table
+
+- Six named preset records, with Standard as the sole default; Custom requires explicit compatible selections.
+- F27 dependency checks pin canonical owner/prerequisite revisions, validate transitive package dependencies and conflicts, reject missing/unapproved dependencies and cycles, and preserve the Core → settings → supplements → homebrew → campaign precedence.
+
+Record the compatible version range for each dependency, configuration and changes to existing records. Preview the effects on characters and preserve a copy of the campaign before applying the approved changes together. Before disabling homebrew, check which records would lose a required reference. Keep historical records and their pinned versions.
