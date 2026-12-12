@@ -729,3 +729,2027 @@ Open decisions: exact competency mappings, durability calibration, material cata
 | SKU-0283 | EQ-071 | MAT-042 | unresolved | Filter device is not a replacement filter element; compatibility and removable contents require verification. |
 | SKU-0284 | EQ-071 | MAT-042 | unresolved | Filter device is not a replacement filter element; compatibility and removable contents require verification. |
 | SKU-EQ-071 | EQ-071 | MAT-042 | unresolved | Filter device is not a replacement filter element; compatibility and removable contents require verification. |
+
+
+---
+
+## Material packages and specialty tool quotes — Proposed
+
+- **Status** — proposed quote reference; 85 material profiles, 15 retained specialty tool candidates, one retired duplicate; not active SKU additions
+- **Currency** — integer USD cents, estimated fictional 2026 reference
+- **Policy** — CM IDs identify proposed generic purchase profiles, not SKU or owned inventory. CT IDs are candidates pending semantic comparison and approval. Existing SKU quotes take precedence where equivalent; do not double count. Net contents separate from package/shipping mass. Some profiles overlap current equipment and food/feed retail categories and require listing-level review. No sale, stock or new recipe output guaranteed.
+- **Cost policy** — F18 actual agreed quote controls. For planning, proportional consumed-material cost is package price times consumed quantity divided by net package quantity; report cents rounded only on aggregate estimate. Whole packages purchased are paid in full, unused contents remain stock; no fractional package purchase unless seller agrees. No salvage resale guarantee.
+
+### Material packages
+
+#### CM-001 · Untreated softwood stock — reference package
+
+- **ID** — CM-001
+- **Material id** — MAT-001
+- **Name** — Untreated softwood stock — reference package
+- **Retailer** — Ironfield Supply
+- **Net quantity** — 160
+- **Unit** — oz
+- **Price cents** — 1499
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/C
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — durable_general
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-002 · Untreated hardwood stock — reference package
+
+- **ID** — CM-002
+- **Material id** — MAT-002
+- **Name** — Untreated hardwood stock — reference package
+- **Retailer** — Ironfield Supply
+- **Net quantity** — 80
+- **Unit** — oz
+- **Price cents** — 1799
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/C
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — durable_general
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-003 · Plywood stock — reference package
+
+- **ID** — CM-003
+- **Material id** — MAT-003
+- **Name** — Plywood stock — reference package
+- **Retailer** — Ironfield Supply
+- **Net quantity** — 160
+- **Unit** — oz
+- **Price cents** — 1999
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/C
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — durable_general
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-004 · Wood offcuts — reference package
+
+- **ID** — CM-004
+- **Material id** — MAT-004
+- **Name** — Wood offcuts — reference package
+- **Retailer** — Ironfield Supply
+- **Net quantity** — 80
+- **Unit** — oz
+- **Price cents** — 499
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/C
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — durable_general
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-005 · Wood dowel stock — reference package
+
+- **ID** — CM-005
+- **Material id** — MAT-005
+- **Name** — Wood dowel stock — reference package
+- **Retailer** — Ironfield Supply
+- **Net quantity** — 16
+- **Unit** — oz
+- **Price cents** — 699
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/C
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — durable_general
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-006 · Mild steel stock — reference package
+
+- **ID** — CM-006
+- **Material id** — MAT-006
+- **Name** — Mild steel stock — reference package
+- **Retailer** — Ironfield Supply
+- **Net quantity** — 80
+- **Unit** — oz
+- **Price cents** — 1899
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/C
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — durable_general
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-007 · Steel sheet stock — reference package
+
+- **ID** — CM-007
+- **Material id** — MAT-007
+- **Name** — Steel sheet stock — reference package
+- **Retailer** — Ironfield Supply
+- **Net quantity** — 48
+- **Unit** — oz
+- **Price cents** — 1599
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/C
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — durable_general
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-008 · Aluminum stock — reference package
+
+- **ID** — CM-008
+- **Material id** — MAT-008
+- **Name** — Aluminum stock — reference package
+- **Retailer** — Ironfield Supply
+- **Net quantity** — 32
+- **Unit** — oz
+- **Price cents** — 1899
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/C
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — durable_general
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-009 · Aluminum sheet stock — reference package
+
+- **ID** — CM-009
+- **Material id** — MAT-009
+- **Name** — Aluminum sheet stock — reference package
+- **Retailer** — Ironfield Supply
+- **Net quantity** — 32
+- **Unit** — oz
+- **Price cents** — 1699
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/C
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — durable_general
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-010 · Copper stock — reference package
+
+- **ID** — CM-010
+- **Material id** — MAT-010
+- **Name** — Copper stock — reference package
+- **Retailer** — Ironfield Supply
+- **Net quantity** — 16
+- **Unit** — oz
+- **Price cents** — 1499
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/C
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — durable_general
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-011 · Compatible sorted metal scrap — reference package
+
+- **ID** — CM-011
+- **Material id** — MAT-011
+- **Name** — Compatible sorted metal scrap — reference package
+- **Retailer** — Ironfield Supply
+- **Net quantity** — 80
+- **Unit** — oz
+- **Price cents** — 699
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/C
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — durable_general
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-012 · Wood screw — reference package
+
+- **ID** — CM-012
+- **Material id** — MAT-012
+- **Name** — Wood screw — reference package
+- **Retailer** — Ironfield Supply
+- **Net quantity** — 50
+- **Unit** — count
+- **Price cents** — 599
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/C
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — durable_general
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-013 · Machine screw — reference package
+
+- **ID** — CM-013
+- **Material id** — MAT-013
+- **Name** — Machine screw — reference package
+- **Retailer** — Ironfield Supply
+- **Net quantity** — 25
+- **Unit** — count
+- **Price cents** — 499
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/C
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — durable_general
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-014 · Nut — reference package
+
+- **ID** — CM-014
+- **Material id** — MAT-014
+- **Name** — Nut — reference package
+- **Retailer** — Ironfield Supply
+- **Net quantity** — 25
+- **Unit** — count
+- **Price cents** — 399
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/C
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — durable_general
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-015 · Washer — reference package
+
+- **ID** — CM-015
+- **Material id** — MAT-015
+- **Name** — Washer — reference package
+- **Retailer** — Ironfield Supply
+- **Net quantity** — 50
+- **Unit** — count
+- **Price cents** — 399
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/C
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — durable_general
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-016 · Nail — reference package
+
+- **ID** — CM-016
+- **Material id** — MAT-016
+- **Name** — Nail — reference package
+- **Retailer** — Ironfield Supply
+- **Net quantity** — 100
+- **Unit** — count
+- **Price cents** — 599
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/C
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — durable_general
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-017 · Rivet — reference package
+
+- **ID** — CM-017
+- **Material id** — MAT-017
+- **Name** — Rivet — reference package
+- **Retailer** — Ironfield Supply
+- **Net quantity** — 25
+- **Unit** — count
+- **Price cents** — 599
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/C
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — durable_general
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-018 · Hinge — reference package
+
+- **ID** — CM-018
+- **Material id** — MAT-018
+- **Name** — Hinge — reference package
+- **Retailer** — Ironfield Supply
+- **Net quantity** — 2
+- **Unit** — count
+- **Price cents** — 799
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/C
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — durable_general
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-019 · Bracket — reference package
+
+- **ID** — CM-019
+- **Material id** — MAT-019
+- **Name** — Bracket — reference package
+- **Retailer** — Ironfield Supply
+- **Net quantity** — 4
+- **Unit** — count
+- **Price cents** — 899
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/C
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — durable_general
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-020 · Compatible bearing — reference package
+
+- **ID** — CM-020
+- **Material id** — MAT-020
+- **Name** — Compatible bearing — reference package
+- **Retailer** — Ironfield Supply
+- **Net quantity** — 1
+- **Unit** — count
+- **Price cents** — 1299
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/C
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — durable_general
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-021 · Compatible replacement fastener — reference package
+
+- **ID** — CM-021
+- **Material id** — MAT-021
+- **Name** — Compatible replacement fastener — reference package
+- **Retailer** — Ironfield Supply
+- **Net quantity** — 10
+- **Unit** — count
+- **Price cents** — 499
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/C
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — EQ-046 · EQ-143
+- **Market disposition** — conditional overlap; use existing verified compatible lot or distinct net-content quote, never both
+- **Availability category** — durable_general
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-022 · Woven cotton cloth — reference package
+
+- **ID** — CM-022
+- **Material id** — MAT-022
+- **Name** — Woven cotton cloth — reference package
+- **Retailer** — Cindrix Market
+- **Net quantity** — 16
+- **Unit** — oz
+- **Price cents** — 999
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/C
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — durable_general
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-023 · Heavy canvas cloth — reference package
+
+- **ID** — CM-023
+- **Material id** — MAT-023
+- **Name** — Heavy canvas cloth — reference package
+- **Retailer** — Cindrix Market
+- **Net quantity** — 32
+- **Unit** — oz
+- **Price cents** — 1799
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/C
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — durable_general
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-024 · Wool fabric — reference package
+
+- **ID** — CM-024
+- **Material id** — MAT-024
+- **Name** — Wool fabric — reference package
+- **Retailer** — Cindrix Market
+- **Net quantity** — 16
+- **Unit** — oz
+- **Price cents** — 1699
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/C
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — durable_general
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-025 · Synthetic fabric — reference package
+
+- **ID** — CM-025
+- **Material id** — MAT-025
+- **Name** — Synthetic fabric — reference package
+- **Retailer** — Cindrix Market
+- **Net quantity** — 16
+- **Unit** — oz
+- **Price cents** — 899
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/C
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — durable_general
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-026 · Prepared leather stock — reference package
+
+- **ID** — CM-026
+- **Material id** — MAT-026
+- **Name** — Prepared leather stock — reference package
+- **Retailer** — Cindrix Market
+- **Net quantity** — 16
+- **Unit** — oz
+- **Price cents** — 2499
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/C
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — durable_general
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-027 · Textile offcuts — reference package
+
+- **ID** — CM-027
+- **Material id** — MAT-027
+- **Name** — Textile offcuts — reference package
+- **Retailer** — Cindrix Market
+- **Net quantity** — 16
+- **Unit** — oz
+- **Price cents** — 499
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/C
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — durable_general
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-028 · Sewing thread — reference package
+
+- **ID** — CM-028
+- **Material id** — MAT-028
+- **Name** — Sewing thread — reference package
+- **Retailer** — Cindrix Market
+- **Net quantity** — 2
+- **Unit** — oz
+- **Price cents** — 399
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/C
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — durable_general
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-029 · Prepared natural fiber — reference package
+
+- **ID** — CM-029
+- **Material id** — MAT-029
+- **Name** — Prepared natural fiber — reference package
+- **Retailer** — Cindrix Market
+- **Net quantity** — 16
+- **Unit** — oz
+- **Price cents** — 799
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/C
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — durable_general
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-030 · Yarn — reference package
+
+- **ID** — CM-030
+- **Material id** — MAT-030
+- **Name** — Yarn — reference package
+- **Retailer** — Cindrix Market
+- **Net quantity** — 8
+- **Unit** — oz
+- **Price cents** — 699
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/C
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — durable_general
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-031 · Prepared basketry reed — reference package
+
+- **ID** — CM-031
+- **Material id** — MAT-031
+- **Name** — Prepared basketry reed — reference package
+- **Retailer** — Cindrix Market
+- **Net quantity** — 16
+- **Unit** — oz
+- **Price cents** — 899
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/C
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — durable_general
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-032 · Compatible prepared wood adhesive — reference package
+
+- **ID** — CM-032
+- **Material id** — MAT-032
+- **Name** — Compatible prepared wood adhesive — reference package
+- **Retailer** — Ironfield Supply
+- **Net quantity** — 8
+- **Unit** — oz
+- **Price cents** — 599
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/C
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — durable_general
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-033 · Compatible prepared general adhesive — reference package
+
+- **ID** — CM-033
+- **Material id** — MAT-033
+- **Name** — Compatible prepared general adhesive — reference package
+- **Retailer** — Ironfield Supply
+- **Net quantity** — 4
+- **Unit** — oz
+- **Price cents** — 699
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/C
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — durable_general
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-034 · Prepared surface finish — reference package
+
+- **ID** — CM-034
+- **Material id** — MAT-034
+- **Name** — Prepared surface finish — reference package
+- **Retailer** — Ironfield Supply
+- **Net quantity** — 8
+- **Unit** — oz
+- **Price cents** — 899
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/C
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — durable_general
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-035 · Prepared paint — reference package
+
+- **ID** — CM-035
+- **Material id** — MAT-035
+- **Name** — Prepared paint — reference package
+- **Retailer** — Ironfield Supply
+- **Net quantity** — 16
+- **Unit** — oz
+- **Price cents** — 999
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/C
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — durable_general
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-036 · Prepared soap base — reference package
+
+- **ID** — CM-036
+- **Material id** — MAT-036
+- **Name** — Prepared soap base — reference package
+- **Retailer** — Ironfield Supply
+- **Net quantity** — 32
+- **Unit** — oz
+- **Price cents** — 1299
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/C
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — durable_general
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-037 · Prepared candle wax — reference package
+
+- **ID** — CM-037
+- **Material id** — MAT-037
+- **Name** — Prepared candle wax — reference package
+- **Retailer** — Ironfield Supply
+- **Net quantity** — 32
+- **Unit** — oz
+- **Price cents** — 1199
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/C
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — durable_general
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-038 · Compatible external enclosure — reference package
+
+- **ID** — CM-038
+- **Material id** — MAT-038
+- **Name** — Compatible external enclosure — reference package
+- **Retailer** — CircuitPoint
+- **Net quantity** — 1
+- **Unit** — count
+- **Price cents** — 899
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/Ra
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — specialist_power
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-039 · Compatible replacement connector — reference package
+
+- **ID** — CM-039
+- **Material id** — MAT-039
+- **Name** — Compatible replacement connector — reference package
+- **Retailer** — CircuitPoint
+- **Net quantity** — 1
+- **Unit** — count
+- **Price cents** — 399
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/Ra
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — specialist_power
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-040 · Compatible detachable cable — reference package
+
+- **ID** — CM-040
+- **Material id** — MAT-040
+- **Name** — Compatible detachable cable — reference package
+- **Retailer** — CircuitPoint
+- **Net quantity** — 1
+- **Unit** — count
+- **Price cents** — 699
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/Ra
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — EQ-008
+- **Market disposition** — conditional overlap; use existing verified compatible lot or distinct net-content quote, never both
+- **Availability category** — specialist_power
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-041 · Compatible service replacement module — reference package
+
+- **ID** — CM-041
+- **Material id** — MAT-041
+- **Name** — Compatible service replacement module — reference package
+- **Retailer** — CircuitPoint
+- **Net quantity** — 1
+- **Unit** — count
+- **Price cents** — 2499
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/Ra
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — specialist_power
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-042 · Compatible filter element — reference package
+
+- **ID** — CM-042
+- **Material id** — MAT-042
+- **Name** — Compatible filter element — reference package
+- **Retailer** — Ironfield Supply
+- **Net quantity** — 1
+- **Unit** — count
+- **Price cents** — 1299
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/Ra
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — EQ-071
+- **Market disposition** — conditional overlap; use existing verified compatible lot or distinct net-content quote, never both
+- **Availability category** — specialist_power
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-043 · Compatible gasket — reference package
+
+- **ID** — CM-043
+- **Material id** — MAT-043
+- **Name** — Compatible gasket — reference package
+- **Retailer** — Ironfield Supply
+- **Net quantity** — 1
+- **Unit** — count
+- **Price cents** — 499
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/Ra
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — specialist_power
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-044 · Compatible drive belt — reference package
+
+- **ID** — CM-044
+- **Material id** — MAT-044
+- **Name** — Compatible drive belt — reference package
+- **Retailer** — Ironfield Supply
+- **Net quantity** — 1
+- **Unit** — count
+- **Price cents** — 1599
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/Ra
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — specialist_power
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-045 · Compatible noncritical replacement part — reference package
+
+- **ID** — CM-045
+- **Material id** — MAT-045
+- **Name** — Compatible noncritical replacement part — reference package
+- **Retailer** — Ironfield Supply
+- **Net quantity** — 1
+- **Unit** — count
+- **Price cents** — 799
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/Ra
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — EQ-143
+- **Market disposition** — conditional overlap; use existing verified compatible lot or distinct net-content quote, never both
+- **Availability category** — specialist_power
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-046 · Prepared clay stock — reference package
+
+- **ID** — CM-046
+- **Material id** — MAT-046
+- **Name** — Prepared clay stock — reference package
+- **Retailer** — Ironfield Supply
+- **Net quantity** — 80
+- **Unit** — oz
+- **Price cents** — 1299
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/C
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — durable_general
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-047 · Sand stock — reference package
+
+- **ID** — CM-047
+- **Material id** — MAT-047
+- **Name** — Sand stock — reference package
+- **Retailer** — Ironfield Supply
+- **Net quantity** — 320
+- **Unit** — oz
+- **Price cents** — 599
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/C
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — durable_general
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-048 · Gravel stock — reference package
+
+- **ID** — CM-048
+- **Material id** — MAT-048
+- **Name** — Gravel stock — reference package
+- **Retailer** — Ironfield Supply
+- **Net quantity** — 320
+- **Unit** — oz
+- **Price cents** — 699
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/C
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — durable_general
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-049 · Prepared mortar material — reference package
+
+- **ID** — CM-049
+- **Material id** — MAT-049
+- **Name** — Prepared mortar material — reference package
+- **Retailer** — Ironfield Supply
+- **Net quantity** — 320
+- **Unit** — oz
+- **Price cents** — 999
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/C
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — durable_general
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-050 · Stone stock — reference package
+
+- **ID** — CM-050
+- **Material id** — MAT-050
+- **Name** — Stone stock — reference package
+- **Retailer** — Ironfield Supply
+- **Net quantity** — 160
+- **Unit** — oz
+- **Price cents** — 799
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/C
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — durable_general
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-051 · Prepared ceramic glaze — reference package
+
+- **ID** — CM-051
+- **Material id** — MAT-051
+- **Name** — Prepared ceramic glaze — reference package
+- **Retailer** — Ironfield Supply
+- **Net quantity** — 16
+- **Unit** — oz
+- **Price cents** — 1299
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/C
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — durable_general
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-052 · Grain — reference package
+
+- **ID** — CM-052
+- **Material id** — MAT-052
+- **Name** — Grain — reference package
+- **Retailer** — Harvest & Homestead
+- **Net quantity** — 80
+- **Unit** — oz
+- **Price cents** — 899
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/C
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — durable_general
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-053 · Flour — reference package
+
+- **ID** — CM-053
+- **Material id** — MAT-053
+- **Name** — Flour — reference package
+- **Retailer** — Harvest & Homestead
+- **Net quantity** — 80
+- **Unit** — oz
+- **Price cents** — 499
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/C
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — durable_general
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-054 · Dried beans — reference package
+
+- **ID** — CM-054
+- **Material id** — MAT-054
+- **Name** — Dried beans — reference package
+- **Retailer** — Harvest & Homestead
+- **Net quantity** — 32
+- **Unit** — oz
+- **Price cents** — 399
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/C
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — durable_general
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-055 · Fresh produce — reference package
+
+- **ID** — CM-055
+- **Material id** — MAT-055
+- **Name** — Fresh produce — reference package
+- **Retailer** — Harvest & Homestead
+- **Net quantity** — 16
+- **Unit** — oz
+- **Price cents** — 399
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/Ra
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — cold_chain
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-056 · Prepared food ingredient — reference package
+
+- **ID** — CM-056
+- **Material id** — MAT-056
+- **Name** — Prepared food ingredient — reference package
+- **Retailer** — Harvest & Homestead
+- **Net quantity** — 16
+- **Unit** — oz
+- **Price cents** — 599
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/C
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions Specify actual ingredient; price applies only to declared illustrative grade, not every ingredient.
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — EQ-077 · EQ-078
+- **Market disposition** — conditional overlap; use existing verified compatible lot or distinct net-content quote, never both
+- **Availability category** — durable_general
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-057 · Food-grade salt — reference package
+
+- **ID** — CM-057
+- **Material id** — MAT-057
+- **Name** — Food-grade salt — reference package
+- **Retailer** — Harvest & Homestead
+- **Net quantity** — 26
+- **Unit** — oz
+- **Price cents** — 199
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/C
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — EQ-141
+- **Market disposition** — conditional overlap; use existing verified compatible lot or distinct net-content quote, never both
+- **Availability category** — durable_general
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-058 · Food-grade sugar — reference package
+
+- **ID** — CM-058
+- **Material id** — MAT-058
+- **Name** — Food-grade sugar — reference package
+- **Retailer** — Harvest & Homestead
+- **Net quantity** — 64
+- **Unit** — oz
+- **Price cents** — 499
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/C
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — durable_general
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-059 · Cooking oil — reference package
+
+- **ID** — CM-059
+- **Material id** — MAT-059
+- **Name** — Cooking oil — reference package
+- **Retailer** — Harvest & Homestead
+- **Net quantity** — 16
+- **Unit** — oz
+- **Price cents** — 499
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/C
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — durable_general
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-060 · Milk — reference package
+
+- **ID** — CM-060
+- **Material id** — MAT-060
+- **Name** — Milk — reference package
+- **Retailer** — Harvest & Homestead
+- **Net quantity** — 32
+- **Unit** — oz
+- **Price cents** — 399
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/Ra
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — cold_chain
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-061 · Egg contents — reference package
+
+- **ID** — CM-061
+- **Material id** — MAT-061
+- **Name** — Egg contents — reference package
+- **Retailer** — Harvest & Homestead
+- **Net quantity** — 16
+- **Unit** — oz
+- **Price cents** — 499
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/Ra
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — cold_chain
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-062 · Prepared food fermentation starter — reference package
+
+- **ID** — CM-062
+- **Material id** — MAT-062
+- **Name** — Prepared food fermentation starter — reference package
+- **Retailer** — Harvest & Homestead
+- **Net quantity** — 2
+- **Unit** — oz
+- **Price cents** — 499
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/Ra
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — cold_chain
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-063 · Food-grade empty container — reference package
+
+- **ID** — CM-063
+- **Material id** — MAT-063
+- **Name** — Food-grade empty container — reference package
+- **Retailer** — Harvest & Homestead
+- **Net quantity** — 6
+- **Unit** — count
+- **Price cents** — 899
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/C
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions Define container capacity and closure; reusable vessel is equipment, not consumed unless actual disposition changes.
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — EQ-072 · EQ-073
+- **Market disposition** — conditional overlap; use existing verified compatible lot or distinct net-content quote, never both
+- **Availability category** — durable_general
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-064 · Compatible container lid — reference package
+
+- **ID** — CM-064
+- **Material id** — MAT-064
+- **Name** — Compatible container lid — reference package
+- **Retailer** — Harvest & Homestead
+- **Net quantity** — 6
+- **Unit** — count
+- **Price cents** — 399
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/C
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — durable_general
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-065 · Planting pot — reference package
+
+- **ID** — CM-065
+- **Material id** — MAT-065
+- **Name** — Planting pot — reference package
+- **Retailer** — Harvest & Homestead
+- **Net quantity** — 6
+- **Unit** — count
+- **Price cents** — 599
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/C
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — durable_general
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-066 · Seedling tray cell — reference package
+
+- **ID** — CM-066
+- **Material id** — MAT-066
+- **Name** — Seedling tray cell — reference package
+- **Retailer** — Harvest & Homestead
+- **Net quantity** — 12
+- **Unit** — count
+- **Price cents** — 499
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/C
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — durable_general
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-067 · Seed packet — reference package
+
+- **ID** — CM-067
+- **Material id** — MAT-067
+- **Name** — Seed packet — reference package
+- **Retailer** — Harvest & Homestead
+- **Net quantity** — 1
+- **Unit** — count
+- **Price cents** — 299
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/C
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — EQ-089
+- **Market disposition** — conditional overlap; use existing verified compatible lot or distinct net-content quote, never both
+- **Availability category** — durable_general
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-068 · Viable seed — reference package
+
+- **ID** — CM-068
+- **Material id** — MAT-068
+- **Name** — Viable seed — reference package
+- **Retailer** — Harvest & Homestead
+- **Net quantity** — 25
+- **Unit** — count
+- **Price cents** — 299
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/C
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions Specify species and verified seed count; cannot assume viability from sealed packet.
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — EQ-089
+- **Market disposition** — conditional overlap; use existing verified compatible lot or distinct net-content quote, never both
+- **Availability category** — durable_general
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-069 · Seedling — reference package
+
+- **ID** — CM-069
+- **Material id** — MAT-069
+- **Name** — Seedling — reference package
+- **Retailer** — Harvest & Homestead
+- **Net quantity** — 1
+- **Unit** — count
+- **Price cents** — 349
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/Ra
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — cold_chain
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-070 · Growing medium — reference package
+
+- **ID** — CM-070
+- **Material id** — MAT-070
+- **Name** — Growing medium — reference package
+- **Retailer** — Harvest & Homestead
+- **Net quantity** — 160
+- **Unit** — oz
+- **Price cents** — 799
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/C
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — durable_general
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-071 · Mature compost — reference package
+
+- **ID** — CM-071
+- **Material id** — MAT-071
+- **Name** — Mature compost — reference package
+- **Retailer** — Harvest & Homestead
+- **Net quantity** — 320
+- **Unit** — oz
+- **Price cents** — 699
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/C
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — EQ-129
+- **Market disposition** — conditional overlap; use existing verified compatible lot or distinct net-content quote, never both
+- **Availability category** — durable_general
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-072 · Mulch — reference package
+
+- **ID** — CM-072
+- **Material id** — MAT-072
+- **Name** — Mulch — reference package
+- **Retailer** — Harvest & Homestead
+- **Net quantity** — 160
+- **Unit** — oz
+- **Price cents** — 599
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/C
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — durable_general
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-073 · Suitable animal feed — reference package
+
+- **ID** — CM-073
+- **Material id** — MAT-073
+- **Name** — Suitable animal feed — reference package
+- **Retailer** — Harvest & Homestead
+- **Net quantity** — 320
+- **Unit** — oz
+- **Price cents** — 1199
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/C
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — EQ-124
+- **Market disposition** — conditional overlap; use existing verified compatible lot or distinct net-content quote, never both
+- **Availability category** — durable_general
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-074 · Suitable animal bedding — reference package
+
+- **ID** — CM-074
+- **Material id** — MAT-074
+- **Name** — Suitable animal bedding — reference package
+- **Retailer** — Harvest & Homestead
+- **Net quantity** — 160
+- **Unit** — oz
+- **Price cents** — 999
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/C
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — durable_general
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-075 · Harvested forage — reference package
+
+- **ID** — CM-075
+- **Material id** — MAT-075
+- **Name** — Harvested forage — reference package
+- **Retailer** — Harvest & Homestead
+- **Net quantity** — 160
+- **Unit** — oz
+- **Price cents** — 799
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/Ra
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — cold_chain
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-076 · Potable water — reference package
+
+- **ID** — CM-076
+- **Material id** — MAT-076
+- **Name** — Potable water — reference package
+- **Retailer** — Harvest & Homestead
+- **Net quantity** — 128
+- **Unit** — fl_oz
+- **Price cents** — 199
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/C
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — durable_general
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-077 · Nonpotable process water — reference package
+
+- **ID** — CM-077
+- **Material id** — MAT-077
+- **Name** — Nonpotable process water — reference package
+- **Retailer** — Ironfield Supply
+- **Net quantity** — 128
+- **Unit** — fl_oz
+- **Price cents** — 149
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/C
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — durable_general
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-078 · Compatible service lubricant — reference package
+
+- **ID** — CM-078
+- **Material id** — MAT-078
+- **Name** — Compatible service lubricant — reference package
+- **Retailer** — Ironfield Supply
+- **Net quantity** — 8
+- **Unit** — fl_oz
+- **Price cents** — 799
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/C
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — durable_general
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-079 · Compatible cleaning solution — reference package
+
+- **ID** — CM-079
+- **Material id** — MAT-079
+- **Name** — Compatible cleaning solution — reference package
+- **Retailer** — Ironfield Supply
+- **Net quantity** — 16
+- **Unit** — fl_oz
+- **Price cents** — 499
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/C
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — durable_general
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-080 · Compatible abrasive sheet — reference package
+
+- **ID** — CM-080
+- **Material id** — MAT-080
+- **Name** — Compatible abrasive sheet — reference package
+- **Retailer** — Ironfield Supply
+- **Net quantity** — 5
+- **Unit** — count
+- **Price cents** — 499
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/C
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — durable_general
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-081 · Compatible sanding pad — reference package
+
+- **ID** — CM-081
+- **Material id** — MAT-081
+- **Name** — Compatible sanding pad — reference package
+- **Retailer** — Ironfield Supply
+- **Net quantity** — 5
+- **Unit** — count
+- **Price cents** — 699
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/C
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — durable_general
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-082 · Compatible cleaning cloth — reference package
+
+- **ID** — CM-082
+- **Material id** — MAT-082
+- **Name** — Compatible cleaning cloth — reference package
+- **Retailer** — Ironfield Supply
+- **Net quantity** — 5
+- **Unit** — count
+- **Price cents** — 499
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/C
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — durable_general
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-083 · Compatible replacement tool handle — reference package
+
+- **ID** — CM-083
+- **Material id** — MAT-083
+- **Name** — Compatible replacement tool handle — reference package
+- **Retailer** — Ironfield Supply
+- **Net quantity** — 1
+- **Unit** — count
+- **Price cents** — 899
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/C
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — durable_general
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-084 · Prepared wick — reference package
+
+- **ID** — CM-084
+- **Material id** — MAT-084
+- **Name** — Prepared wick — reference package
+- **Retailer** — Ironfield Supply
+- **Net quantity** — 10
+- **Unit** — count
+- **Price cents** — 499
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/C
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — durable_general
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+#### CM-085 · Paper sheet — reference package
+
+- **ID** — CM-085
+- **Material id** — MAT-085
+- **Name** — Paper sheet — reference package
+- **Retailer** — Cindrix Market
+- **Net quantity** — 100
+- **Unit** — count
+- **Price cents** — 399
+- **Price basis** — fictional 2026 USD game estimate per package; not live or researched retail price
+- **Shipping mass oz** — —
+- **Availability** — C/C
+- **Status** — proposed
+- **Qualification** — actual material grade, species, dimensions, food suitability, compatibility and condition must be established where relevant; no automatic substitutions
+- **Fulfillment** — no stock grant; F18 quote and F17/F20 actual lot
+- **Existing archetype overlap** — None
+- **Market disposition** — generic quote reference only; not active SKU
+- **Availability category** — durable_general
+- **Availability basis** — R11 category rule (proposed); replaces 'GM-established; modern catalogue reference only'
+
+### Specialist tool candidates
+
+#### CT-001 · Leatherworking hand tool set
+
+- **ID** — CT-001
+- **Name** — Leatherworking hand tool set
+- **Retailer** — Cindrix Market
+- **Weight oz** — 24
+- **Price cents** — 3999
+- **Discipline id** — CRD-04
+- **Scope** — Hand tools suited to nonhazardous leather goods; patterns and stock separate
+- **Status** — proposed
+- **Package** — one named tool or set; no separate component stock
+- **Availability** — see the Core inventory specialty tool records
+- **Price basis** — fictional estimate
+- **Inventory kind** — equipment
+- **Mechanics** — existing F21 tool adequacy only
+- **Market disposition** — added to the Core catalogue section specialistCraftingTools as Proposed (D11, 2026-12-07)
+- **Overlap review** — TL-0074 field sewing kit is a separate limited repair kit, not equivalent to these specialty tools; verify contents
+- **Disposition** — added
+- **Canonical ids** — CT-001
+
+#### CT-002 · Textile shears and measuring set
+
+- **ID** — CT-002
+- **Name** — Textile shears and measuring set
+- **Retailer** — Cindrix Market
+- **Weight oz** — 16
+- **Price cents** — 2499
+- **Discipline id** — CRD-05
+- **Scope** — Dedicated fabric cutting and measuring tools
+- **Status** — proposed
+- **Package** — one named tool or set; no separate component stock
+- **Availability** — see the Core inventory specialty tool records
+- **Price basis** — fictional estimate
+- **Inventory kind** — equipment
+- **Mechanics** — existing F21 tool adequacy only
+- **Market disposition** — added to the Core catalogue section specialistCraftingTools as Proposed (D11, 2026-12-07)
+- **Overlap review** — TL-0074 field sewing kit is a separate limited repair kit, not equivalent to these specialty tools; verify contents
+- **Disposition** — added
+- **Canonical ids** — CT-002
+
+#### CT-003 · Household sewing machine
+
+- **ID** — CT-003
+- **Name** — Household sewing machine
+- **Retailer** — Cindrix Market
+- **Weight oz** — 192
+- **Price cents** — 15999
+- **Discipline id** — CRD-05
+- **Scope** — Requires compatible power and needles; no automatic bonus
+- **Status** — proposed
+- **Package** — one named tool or set; no separate component stock
+- **Availability** — see the Core inventory specialty tool records
+- **Price basis** — fictional estimate
+- **Inventory kind** — equipment
+- **Mechanics** — existing F21 tool adequacy only
+- **Market disposition** — added to the Core catalogue section specialistCraftingTools as Proposed (D11, 2026-12-07)
+- **Overlap review** — TL-0074 field sewing kit is a separate limited repair kit, not equivalent to these specialty tools; verify contents
+- **Disposition** — added
+- **Canonical ids** — CT-003
+
+#### CT-004 · Manual weaving frame
+
+- **ID** — CT-004
+- **Name** — Manual weaving frame
+- **Retailer** — Cindrix Market
+- **Weight oz** — 48
+- **Price cents** — 3999
+- **Discipline id** — CRD-05
+- **Scope** — Appropriate yarn and pattern separate
+- **Status** — proposed
+- **Package** — one named tool or set; no separate component stock
+- **Availability** — see the Core inventory specialty tool records
+- **Price basis** — fictional estimate
+- **Inventory kind** — equipment
+- **Mechanics** — existing F21 tool adequacy only
+- **Market disposition** — added to the Core catalogue section specialistCraftingTools as Proposed (D11, 2026-12-07)
+- **Disposition** — added
+- **Canonical ids** — CT-004
+
+#### CT-005 · Pottery hand tool set
+
+- **ID** — CT-005
+- **Name** — Pottery hand tool set
+- **Retailer** — Cindrix Market
+- **Weight oz** — 12
+- **Price cents** — 2499
+- **Discipline id** — CRD-13
+- **Scope** — Clay working tools only; kiln and suitable facility separate
+- **Status** — proposed
+- **Package** — one named tool or set; no separate component stock
+- **Availability** — see the Core inventory specialty tool records
+- **Price basis** — fictional estimate
+- **Inventory kind** — equipment
+- **Mechanics** — existing F21 tool adequacy only
+- **Market disposition** — added to the Core catalogue section specialistCraftingTools as Proposed (D11, 2026-12-07)
+- **Disposition** — added
+- **Canonical ids** — CT-005
+
+#### CT-006 · Pottery wheel
+
+- **ID** — CT-006
+- **Name** — Pottery wheel
+- **Retailer** — Cindrix Market
+- **Weight oz** — 640
+- **Price cents** — 34999
+- **Discipline id** — CRD-13
+- **Scope** — Facility, power where required and supervision separate
+- **Status** — proposed
+- **Package** — one named tool or set; no separate component stock
+- **Availability** — see the Core inventory specialty tool records
+- **Price basis** — fictional estimate
+- **Inventory kind** — equipment
+- **Mechanics** — existing F21 tool adequacy only
+- **Market disposition** — added to the Core catalogue section specialistCraftingTools as Proposed (D11, 2026-12-07)
+- **Disposition** — added
+- **Canonical ids** — CT-006
+
+#### CT-007 · Basket weaving tool set
+
+- **ID** — CT-007
+- **Name** — Basket weaving tool set
+- **Retailer** — Harvest & Homestead
+- **Weight oz** — 16
+- **Price cents** — 2999
+- **Discipline id** — CRD-16
+- **Scope** — Prepared reed and suitable workspace separate
+- **Status** — proposed
+- **Package** — one named tool or set; no separate component stock
+- **Availability** — see the Core inventory specialty tool records
+- **Price basis** — fictional estimate
+- **Inventory kind** — equipment
+- **Mechanics** — existing F21 tool adequacy only
+- **Market disposition** — added to the Core catalogue section specialistCraftingTools as Proposed (D11, 2026-12-07)
+- **Disposition** — added
+- **Canonical ids** — CT-007
+
+#### CT-008 · Manual grain mill
+
+- **ID** — CT-008
+- **Name** — Manual grain mill
+- **Retailer** — Harvest & Homestead
+- **Weight oz** — 96
+- **Price cents** — 8999
+- **Discipline id** — CRD-09
+- **Scope** — Compatible grain and appropriate food-contact condition required
+- **Status** — proposed
+- **Package** — one named tool or set; no separate component stock
+- **Availability** — see canonical ids
+- **Price basis** — fictional estimate
+- **Inventory kind** — equipment
+- **Mechanics** — existing F21 tool adequacy only
+- **Market disposition** — consolidated into catalogued equipment (D11, 2026-12-07): duplicate of the catalogued hand grain mill (EQ-128); same purpose, one canonical id
+- **Existing refs** — EQ-128 · SKU-0507 · SKU-0508 · SKU-0509 · SKU-0510 · SKU-EQ-128
+- **Disposition** — consolidated
+- **Canonical ids** — EQ-128
+
+#### CT-009 · Food preparation scale
+
+- **ID** — CT-009
+- **Name** — Food preparation scale
+- **Retailer** — Harvest & Homestead
+- **Weight oz** — 24
+- **Price cents** — 2499
+- **Discipline id** — CRD-09
+- **Scope** — Mass measurement; no automatic food safety
+- **Status** — proposed
+- **Package** — one named tool or set; no separate component stock
+- **Availability** — see canonical ids
+- **Price basis** — fictional estimate
+- **Inventory kind** — equipment
+- **Mechanics** — existing F21 tool adequacy only
+- **Market disposition** — consolidated into catalogued equipment (D11, 2026-12-07): functional equivalent: the catalogued commercial digital portion scale measures food mass for preparation; EXP-1052 (shipping scale) is an acceptable alternate
+- **Disposition** — consolidated
+- **Canonical ids** — EXP-1376
+
+#### CT-010 · Food fermentation vessel set
+
+- **ID** — CT-010
+- **Name** — Food fermentation vessel set
+- **Retailer** — Harvest & Homestead
+- **Weight oz** — 48
+- **Price cents** — 3999
+- **Discipline id** — CRD-10
+- **Scope** — Suitable food-grade equipment; no real-world preservation procedure
+- **Status** — proposed
+- **Package** — one named tool or set; no separate component stock
+- **Availability** — see the Core inventory specialty tool records
+- **Price basis** — fictional estimate
+- **Inventory kind** — equipment
+- **Mechanics** — existing F21 tool adequacy only
+- **Market disposition** — added to the Core catalogue section specialistCraftingTools as Proposed (D11, 2026-12-07)
+- **Overlap review** — EQ-127 preserving kit may overlap; confirm actual vessel before purchase
+- **Disposition** — added
+- **Canonical ids** — CT-010
+
+#### CT-011 · Seedling propagation tray set
+
+- **ID** — CT-011
+- **Name** — Seedling propagation tray set
+- **Retailer** — Harvest & Homestead
+- **Weight oz** — 24
+- **Price cents** — 1999
+- **Discipline id** — CRD-11
+- **Scope** — Reusable trays; seeds and medium separate
+- **Status** — proposed
+- **Package** — one named tool or set; no separate component stock
+- **Availability** — see the Core inventory specialty tool records
+- **Price basis** — fictional estimate
+- **Inventory kind** — equipment
+- **Mechanics** — existing F21 tool adequacy only
+- **Market disposition** — added to the Core catalogue section specialistCraftingTools as Proposed (D11, 2026-12-07)
+- **Disposition** — added
+- **Canonical ids** — CT-011
+
+#### CT-012 · Manual soil sieve
+
+- **ID** — CT-012
+- **Name** — Manual soil sieve
+- **Retailer** — Harvest & Homestead
+- **Weight oz** — 32
+- **Price cents** — 2499
+- **Discipline id** — CRD-11
+- **Scope** — Material suitability remains a prerequisite
+- **Status** — proposed
+- **Package** — one named tool or set; no separate component stock
+- **Availability** — see the Core inventory specialty tool records
+- **Price basis** — fictional estimate
+- **Inventory kind** — equipment
+- **Mechanics** — existing F21 tool adequacy only
+- **Market disposition** — added to the Core catalogue section specialistCraftingTools as Proposed (D11, 2026-12-07)
+- **Disposition** — added
+- **Canonical ids** — CT-012
+
+#### CT-013 · Animal feed scoop and measuring pail
+
+- **ID** — CT-013
+- **Name** — Animal feed scoop and measuring pail
+- **Retailer** — Harvest & Homestead
+- **Weight oz** — 32
+- **Price cents** — 2499
+- **Discipline id** — CRD-12
+- **Scope** — Species-appropriate feed and animal access required
+- **Status** — proposed
+- **Package** — one named tool or set; no separate component stock
+- **Availability** — see canonical ids
+- **Price basis** — fictional estimate
+- **Inventory kind** — equipment
+- **Mechanics** — existing F21 tool adequacy only
+- **Market disposition** — consolidated into catalogued equipment (D11, 2026-12-07): set decomposed into catalogued items: manual grain scoop (TL-0064) and food-grade 5 gal bucket (EXP-1430)
+- **Overlap review** — TL-0064 grain scoop may be suitable for some tasks; do not require a second scoop if compatible
+- **Disposition** — consolidated
+- **Canonical ids** — TL-0064 · EXP-1430
+
+#### CT-014 · Nonstructural masonry hand tool set
+
+- **ID** — CT-014
+- **Name** — Nonstructural masonry hand tool set
+- **Retailer** — Ironfield Supply
+- **Weight oz** — 64
+- **Price cents** — 4999
+- **Discipline id** — CRD-15
+- **Scope** — Suitable site and material separate
+- **Status** — proposed
+- **Package** — one named tool or set; no separate component stock
+- **Availability** — see the Core inventory specialty tool records
+- **Price basis** — fictional estimate
+- **Inventory kind** — equipment
+- **Mechanics** — existing F21 tool adequacy only
+- **Market disposition** — added to the Core catalogue section specialistCraftingTools as Proposed (D11, 2026-12-07)
+- **Disposition** — added
+- **Canonical ids** — CT-014
+
+#### CT-015 · Prepared-base craft mold set
+
+- **ID** — CT-015
+- **Name** — Prepared-base craft mold set
+- **Retailer** — Cindrix Market
+- **Weight oz** — 16
+- **Price cents** — 1999
+- **Discipline id** — CRD-14
+- **Scope** — Nonhazardous craft use; soap or candle competency remains task-specific
+- **Status** — proposed
+- **Package** — one named tool or set; no separate component stock
+- **Availability** — see the Core inventory specialty tool records
+- **Price basis** — fictional estimate
+- **Inventory kind** — equipment
+- **Mechanics** — existing F21 tool adequacy only
+- **Market disposition** — added to the Core catalogue section specialistCraftingTools as Proposed (D11, 2026-12-07)
+- **Disposition** — added
+- **Canonical ids** — CT-015
+
+#### CT-016 · Workshop bench anvil
+
+- **ID** — CT-016
+- **Name** — Workshop bench anvil
+- **Retailer** — Ironfield Supply
+- **Weight oz** — 800
+- **Price cents** — 19999
+- **Discipline id** — CRD-02
+- **Scope** — Suitable supervised workshop and other prerequisites separate
+- **Status** — proposed
+- **Package** — one named tool or set; no separate component stock
+- **Availability** — see the Core inventory specialty tool records
+- **Price basis** — fictional estimate
+- **Inventory kind** — equipment
+- **Mechanics** — existing F21 tool adequacy only
+- **Market disposition** — added to the Core catalogue section specialistCraftingTools as Proposed (D11, 2026-12-07)
+- **Disposition** — added
+- **Canonical ids** — CT-016
