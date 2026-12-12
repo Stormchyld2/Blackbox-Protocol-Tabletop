@@ -1081,3 +1081,12 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `World/Setting/CORE-WORLD-AND-CAMPAIGN-FOUNDATION.md` — `9d22e298b11c07276dea1a6c5666f51b2589b965`
 
 Destination `Game Master/Campaign Management.md`, commit `d35e40aaddc2d84719fd84863c3bf75a99ecd028`. Complete file readback matched the submitted text at the commit and on main. Kept the twelve sections and editorial qualifications, including public versus GM publication rules. Mixed proposals held inside GM boundaries. Named incidents, people, locations and campaign premises have not received new approval. No continuity decisions made. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover worldwide settlement allocation and scope — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `World/Setting/DEAD-ZONE-WORLD-EXPANSION.md` — `0a7019768394154b11bf287d8a9ed22fbacfcc8d`
+
+Destination `Worldbuilding/Settlements.md`, commit `c8e9ec03720294d09e81ffdb38bc611f8fe4d2be`. Complete file readback matched the submitted text at the commit and on main. All 21 region allocations and 78-settlement total preserved. Existing R1–R3 examples remain distinct from this worldwide framework. Excluded website filters, application planning and production sequence. Source references 08A, 08B, Heritage history and F18/F22/F23. Further established settlements and boundaries remain open. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
