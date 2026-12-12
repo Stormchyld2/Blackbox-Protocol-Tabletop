@@ -2001,3 +2001,11 @@ Advancement and Training, Competencies and Occupations matched the starting chec
 - `Mechanics/Characters/F08-Occupational-Framework.md` · `807037ce31959ee77e3e4ca3ac51ba42e0d2e5c7`
 - `Development/DESIGN-NOTES.md` · `e6530996cc1ce96d8a65fa3802650baa477e73e5`
 - `Mechanics/Characters/SKILL-NOTES.md` · `ae0330117c089369f6b0dc60b603da24bf483277`
+
+
+### Phase 2 supplemental verification — 2026-12-11
+
+- Character Sheets specification corrected at `4ea0309b9ee6c99004714005184ded254df0f23e`; exact main readback verified. N-011 retirement and three approved tracking labels reconciled. Printable PDF and physical usability remain unverified.
+- PP-006 exclusion ledger checked: 347 unique occupation/competency pairs across 178 occupations; 65 unique adaptation scenario IDs. Existing exclusions remain in force. Recorded rationale is mixed-content safety or scope screening; individual decisions are not established. No excluded content transferred or credited. Detailed assessment coverage remains open.
+- Pinned original F10 (`0bfa678c9699749e324423d05df35201b1f4e2d5`) and F10C (`22af084aed7c3392a5956afa38ef235763a7806c`) checked against the reviewed character creation and sheet provisions: no second creation budget on transition; earned progress retained; current-era capacity applies; no global CDR eligibility gate; CDR awards and extra slots retained. No new ruling or numerical change. Physical form verification and exhaustive dependency review remain outstanding.
+- Phase 2 remains partially open. No authority transfer or human-playtest certification.
