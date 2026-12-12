@@ -859,3 +859,12 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `Resources/GM-Support/GM-03-INJURY-AND-RECOVERY-REFERENCE.md` — `77504393f77a57bc93921dbd999a30a0e8f6227a`
 
 Destination `Rules and Mechanics/Injuries and Recovery.md`, commit `784caaef5653600e485d1def49e9843e200c2b32`. Complete file readback matched the submitted text at the commit and on main. §§3.4 and 4.3, F12–13. Calibration provisional. Preserved tabletop content and source status as a desk aid within the owning subject. Source paths kept in governance or replaced by subject references. No rule precedence or calibration conflicts resolved. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover GM-04 stress and resilience reference — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `Resources/GM-Support/GM-04-STRESS-AND-PSYCHOLOGICAL-PRESSURE-REFERENCE.md` — `93c691569113b51aceb3752a44c95bcaf9219fc0`
+
+Destination `Rules and Mechanics/Psychology.md`, commit `110848f4c4d40a39feb7c867f3c004c533209400`. Complete file readback matched the submitted text at the commit and on main. §§3.4, 4.4, 4.4a and R01–05. Preserved tabletop content and source status as a desk aid within the owning subject. Source paths kept in governance or replaced by subject references. No rule precedence or calibration conflicts resolved. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
