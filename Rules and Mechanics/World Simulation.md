@@ -33,3 +33,25 @@ Event adjudication must respect due-event ordering, prerequisite checks, same-ti
 **Reference disposition:** conditionally passed for 20 modeled invariants; **not** production- or human-playtest-complete. Era thresholds establish eligibility only; the GM adjudicates transitions, regional differences remain possible, and recovery never automatically reverses an established era. The batch reference rejects conflicting writes before mutation, but does not certify durable transactions, true concurrent processing or rollback after external side effects. Snapshot fixtures preserve a copy but do not establish a full audit-correction mechanism. F25 optional anomaly events must use F24's existing scheduler and provenance, not introduce a competing world clock or automatic public disclosure of GM-only truth.
 
 **Remaining gates:** F11 clock consistency, F02.07 indicator mapping, F17/F20/F22/F23 record updates, same-time event adjudication, trigger-chain cycle termination, recorded corrections, regional workload and F36 human tabletop testing.
+
+
+---
+
+**GM ONLY — BEGIN**
+
+## Event tables (F24, optional)
+Roll a D20 or choose. Each entry lists an indicator effect (F02.07, 0–6). The GM applies it only if it fits the region's state (DESIGN-NOTES 8.1) and records the event (F24). Effects are one step unless stated.
+
+**Blackbox Protocol era**
+1 Local power outage (grid −1 for a day) · 2 Heavy storm warning · 3 Road closure for repairs · 4 Hospital capacity alert (healthcare −1) · 5 Phone or network outage (communications −1) · 6 Water main break (water −1) · 7 Contract dispute at a utility · 8 Election or council fight · 9 Factory layoff (economy −1) · 10 Rumor of a data breach · 11 Fire at a warehouse · 12 Volunteer drive · 13 Fuel price spike · 14 Freight delay (food distribution −1) · 15 Missing person report · 16 Public safety campaign · 17 Heat wave or cold snap · 18 Opportunity: a new training grant · 19 Local festival boosts trade · 20 Quiet week.
+
+**Signal Lost**
+1 Rolling blackout (grid −1) · 2 Fuel convoy delayed (transport −1) · 3 Water pressure drops (water −1) · 4 Clinic runs out of a key supply (healthcare −1) · 5 Radio net restored (communications +1) · 6 Evacuee arrival (population stability −1 locally) · 7 Looting rumor (public order −1) · 8 Shared shelter formed (population stability +1) · 9 Market opens on barter · 10 Rumor of outside aid · 11 Official orders conflict · 12 Generator breaks down · 13 Food hoarding dispute · 14 Volunteer team formed (emergency services +1) · 15 Bridge or road washed out · 16 Insurance or bank limit announced (economy −1) · 17 Neighbor town asks for help · 18 Opportunity: a depot with spare parts · 19 Quiet, tense night · 20 Short-lived return of power.
+
+**Dead Zone**
+1 Harvest comes in light (food −1) · 2 Harvest comes in strong (food +1) · 3 Water source fouled (water −1) · 4 Source repaired (water +1) · 5 Salvage find: a warehouse · 6 Trader caravan arrives (economy +1) · 7 Disease cluster (healthcare strain) · 8 Raider sighting on the road (public order −1) · 9 Settlement dispute over labor hours · 10 Tool or part failure in a key workshop · 11 New arrivals ask to join (population stability ±) · 12 Council election or leadership change · 13 Winter stores run short · 14 School or clinic opens (relevant service +1) · 15 Radio contact with another settlement (communications +1) · 16 Fire in the settlement · 17 Animal sickness · 18 Opportunity: a skilled stranger offers training · 19 Quiet season · 20 Old-world cache discovered (GM decides content).
+
+
+Approved direction, 2026-11-25. Optional tables remain provisional.
+
+**GM ONLY — END**
