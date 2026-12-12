@@ -1108,3 +1108,15 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `Publications/Players-Handbook/Front-Matter/F01-recovered-classified-document.md` — `36c636e2a806da28057b192702072fc92f2b5d42`
 
 Destination `History/Core History.md`, commit `92f58c139c7d9b1a00e5783b33545c030b830f4e`. Complete file readback matched the submitted text at the commit and on main. Full fictional recovered record with redactions, unverified archival integrity and missing annexes retained. Core History previously referred to the ID. Source placement in handbook front matter and in-world restriction both recorded. Held GM-only pending final publication classification. No annexes invented. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover Core setting decisions and cross-era continuity guidance — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `History/Reference/CORE-SETTING-CANON-DECISIONS.md` — `eb6a8e7c778594aec7d4a91b8986486c635b3df1`
+- `History/Reference/MODERATE-DIVERGENCE-STANDARD.md` — `49a5022f236a264339a3d2f7e678ba8e7d3b731f`
+- `History/Reference/GLOBAL-STRESS-DOCTRINE.md` — `400aade6bcf259d2fc4fe4649797f841133b1f71`
+- `History/Reference/BLACKBOX-FIELD-OPERATIONS-STANDARD.md` — `dc9d18e5c6ac22af519d6bdc361a1e1154010dc4`
+
+Destination `History/Core History.md`, commit `e5b8b3021bf324e4b5f3733d2c9e47a50bc679ea`. Complete file readback matched the submitted text at the commit and on main. GM-only pending classification. Retained canon decisions through era firewall, approved divergence addendum, moderate divergence guidance, stress doctrine §§01–11 and fictional institutional field direction. Preserved fixed versus proposed material. Excluded documentation and repository maintenance, downstream website instructions, technical validation and work queue. HW-17/18, GE verification and unresolved history remain open. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
