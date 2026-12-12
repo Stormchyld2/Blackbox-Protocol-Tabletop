@@ -1777,3 +1777,60 @@ User-approved competency modifier: B(L)=5×max(0,L−1), for integer L=0–5. Le
 | V | 640 | 640 | 320 | 160 | 80 |
 
 Total 1240 hours; excludes prerequisite training, assessment and interruptions. Calendar finish requires actual approved schedule.
+
+
+---
+
+## MC-08 — Cross-era manuscript reference
+
+These are reference examples. The first table is partial. Preserve its original transition headings pending review against the later origin-era and adaptation rules. Do not add the two columns together.
+
+### Source table 1: Transitional Skill Deficit System — delegated extension to 1.7
+
+| Skill | Default governing attribute | BP to SL | SL to DZ |
+|---|---|---:|---:|
+| Athletics | STR | 0 | 0 |
+| Endurance | CON | -5 | -10 |
+| Stealth | DEX | 0 | 0 |
+| Vehicle Operation | DEX | -5 | -10 |
+| Search | PER | 0 | 0 |
+| Surveillance | PER | -10 | -15 |
+| Forensics | INT | -15 | -20 |
+| Research | INT | -15 | -20 |
+| Streetwise | PER | -10 | -15 |
+| Electronics | INT | -10 | -15 |
+| Mechanics | INT | -5 | -10 |
+| Science | INT | -10 | -15 |
+| Communications | INT | -15 | -20 |
+| Medicine | INT | -10 | -20 |
+| Crafting | DEX | -5 | -10 |
+| Construction | INT | -5 | -10 |
+| Agriculture | INT | -10 | -15 |
+| Animal Husbandry | INT | -5 | -10 |
+| Survival | CON | -10 | -15 |
+| Navigation | PER | -10 | -15 |
+| Scavenging | PER | -5 | -10 |
+| Resource Management | INT | -10 | -15 |
+| Persuasion | PRE | 0 | 0 |
+| Intimidation | PRE | 0 | 0 |
+| Leadership | PRE | -5 | -10 |
+| Deception | PRE | 0 | 0 |
+
+### Source table 2: Occupational career examples — manuscript reference
+
+| Family | Blackbox Protocol | Signal Lost | Dead Zone |
+|---|---|---|---|
+| Investigator | Criminal Detective | Crisis Investigator | Settlement Investigator |
+| Law Enforcement | Sheriff's Deputy | Crisis Sheriff | Settlement Marshal |
+| Military | Military Officer | Military Crisis Coordinator | Militia Officer |
+| Medical | Physician | Triage Physician | Settlement Physician |
+| Scientist | Environmental Scientist | Water Quality Scientist | Water Scientist |
+| Technology Specialist | Radio Communications Specialist | Emergency Communications Technician | Signal Keeper |
+| Engineer | Civil Engineer | Infrastructure Engineer | Reconstruction Engineer |
+| Tradesperson | Welder | Emergency Fabricator | Fabricator |
+| Outdoorsman | Wilderness Guide | Evacuation Guide | Pathfinder |
+| Agriculturalist | Crop Farmer | Emergency Food Producer | Agricultural Cooperative Manager |
+| Emergency Responder | Firefighter | Disaster Response Coordinator | Community Fire Warden |
+| Criminal | Smuggler | Black Market Trader | Merchant |
+| Academic & Researcher | Librarian | Knowledge Preservation Specialist | Knowledge Keeper |
+| Civilian | Chef | Emergency Kitchen Manager | Settlement Cook |
