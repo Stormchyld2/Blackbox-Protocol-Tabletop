@@ -1187,3 +1187,12 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `Publications/Quick-Start-Rules/QUICK-START-RULES.md` — `0fe33eb793c7eb2b3dbb84056c3feddf4eeb917d`
 
 Destination `Characters/Pregenerated Characters.md`, commit `2ba70152316f5b695bd7c29ee4a24b2c473bb196`. Complete file readback matched the submitted text at the commit and on main. Selection audit approves the six named characters on 2026-12-06, program still says pending. Both labels retained without adjudication. Preserved alternate suggestion, missing GM fill-ins, QS-Q1, F28 and creation guidance. Review history, implementation fixtures, release and layout planning excluded. No mechanical validation claimed. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover fictional checkout and delivery procedures — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `World/Equipment-and-Commerce/MARKETPLACE-OPERATIONS.md` — `94c0b03e85e5378c2372c8a155a1a42729154137`
+
+Destination `Rules and Mechanics/Economics and Trade.md`, commit `18e3dd4c0e581f1a4b781c41156729d9c2342424`. Complete file readback matched the submitted text at the commit and on main. Proposed shipping, tax, delivery, collection, cancellation and returns, era and finance exceptions retained. Left historic catalogue counts, app architecture, tests and tool restrictions out. F18/F18B and earlier wallet, Means and load language still require comparison. No change to adopted prices. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
