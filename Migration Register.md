@@ -1168,3 +1168,12 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `Resources/Reference/SUPPORTING-CONTENT.md` — `ce8385860fc55aab97361f5cdebe580b42ee3071`
 
 Destination `Rules and Mechanics/Travel and Environment.md`, commit `9ada14bc563fa1934150ae19a3ce9cb3964ea5f7`. Complete file readback matched the submitted text at the commit and on main. Section 2 preserved as provisional. Its statement about unapproved travel speeds predates later calibration. No new speed or mass values inferred. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover corporate powers and retailer setting guide — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `World/Setting/CORPORATE-AND-RETAIL-GUIDE.md` — `f23e1cf6b8031c70f83895a13d9e069927a42f26`
+
+Destination `Worldbuilding/Corporations.md`, commit `f4c5d0e838ef55178e1be44f348a5f5e2618220a`. Complete file readback matched the submitted text at the commit and on main. Historical creative direction, retailer profiles, illustrative listings, service distinctions, unresolved Dead Zone succession and ownership preserved. Removed interactive marketplace implementation and integration queue. Name screening, legal availability, later finance decisions and historical contradictions remain open. Corporate continuity matrix already matched verbatim in Corporate History. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
