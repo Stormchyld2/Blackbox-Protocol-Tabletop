@@ -2087,3 +2087,7 @@ Checked all 400 ordered two-die results and 59,319 distinct ordered triples of f
 F07A and page 5 now cover optional personality and identity prompts, persistent condition references, specific audiences for reputation, relationships, settlement ties, residence, property and obligations. Existing F14/F16/F23/F22 and starting asset rules govern. No new allowances or scores. The GM chance procedure in Resolution applies only outside ability and existing procedures. All five reference probabilities checked. Preserve optional R04 and F28A.
 
 No changes to the supplied allocation chart, competency or advancement mechanics, printable PDF or Word forms, or canonical authority. Prior remediation findings including PP-006 and PP-029 remain open where previously outstanding. Keep other completeness-review areas for separate targeted verification. Phase 5 remains paused.
+
+### CC-02 — Personal Traits — 2026-12-12
+
+F07A and the page 5 specification now allow a blank Personality Traits field or two to four player-chosen traits, including original descriptions. Players may revise them during play. No occupational restriction, creation cost, mechanical bonus, penalty or required behavior. Existing findings and printable forms remain unchanged.

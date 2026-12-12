@@ -18,7 +18,8 @@ Status: **Creator-authorized Quick Start structure, 2026-12-06.** The original v
 
 | Space | Suggested entries |
 |---|---|
-| Personality beyond work | Descriptive traits, primary motivation, short-term and long-term goals |
+| **Personality Traits** | Optional. Leave blank or record two to four [F07A traits](../Rules%20and%20Mechanics/Character%20Creation.md#personality-traits), including your own descriptions. Leave room to revise them during play. |
+| Motivation and goals | Primary motivation, short-term and long-term goals |
 | What matters | Significant locations, treasured possessions, beliefs, values and moral boundaries |
 | People and reputation | Relationships, affiliations, personal reputation by audience and reason, applicable F16/F23 references |
 | Home and responsibilities | Settlement affiliation, residence, responsibilities, ownership, occupancy and terms |

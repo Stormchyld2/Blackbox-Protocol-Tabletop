@@ -405,6 +405,12 @@ Answer as few or as many as help. Two or three are enough.
 
 Use the existing prompts to describe who this person is away from work. Write a primary motivation, a short-term goal and a long-term goal. For example, someone motivated by belonging might arrange a shared meal this week and hope to reconnect two estranged households eventually. Add significant locations, treasured possessions and why they matter, beliefs, values and a moral boundary. Leave unanswered prompts open and revise them as the character changes.
 
+#### Personality Traits
+
+You may leave **Personality Traits** on page 5 blank or record **two to four** traits. Choose from the examples below, write your own or mix both. Your occupation never determines your traits. You can revise them as your character changes during play.
+
+Traits cost no creation points and give no mechanical bonuses, penalties or automatic rewards. You decide how your character acts in every scene. A cautious character can still take a risk for a friend.
+
 | Trait | What it might look like |
 |---|---|
 | Curious | Collects questions in the margins of a notebook. |
@@ -414,7 +420,7 @@ Use the existing prompts to describe who this person is away from work. Write a 
 | Playful | Invents names for familiar landmarks. |
 | Principled | Remembers promises even when others forget. |
 
-Choose any, combine them or use your own words independently of occupation. Traits have no cost, automatic effect or reward and never dictate behavior. The player decides how to act. The optional Resolve module retains its own conditions. Where applicable, reference persistent psychological conditions already established under F14 and their current status. A trait never creates a condition.
+The optional Resolve module retains its own conditions. Where applicable, reference persistent psychological conditions already established under F14 and their current status. A trait never creates a condition.
 
 **People and places.** Record relationships, affiliations, settlement ties, residence and responsibilities. For personal reputation note who holds the opinion, what they know and why. Link an existing F16 relationship or obligation and relevant F23 standing when applicable. Keep distinct audiences separate. No global reputation score or settlement management is added.
 
