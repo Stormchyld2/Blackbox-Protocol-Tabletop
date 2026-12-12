@@ -573,3 +573,8 @@ Recovered 6 GM-exclusive institutional history manuscripts into `History/Core Hi
 ### Recovery-first organization branch manuscript — 2026-12-11
 
 Recovered `Development/Approved-Organization-Histories.md` from `Stormchyld2/Blackbox-Protocol`, branch `organizations-factions-development`, source blob `d148552b29e1c65592b71643c3a169d286ab9c2a`, into `History/Core History.md`. All 16 historical profiles retained as the source manuscript, including original approval record and draft/proposed labels. Destination blob readback verified at commit `c2c77a87fd6d05a43dd51515f738b9d62654151d`. Cross-era material temporarily bounded GM-only; older names, canon conflicts and publication classification deferred. No original source changes, new mechanics or software migration. This manuscript is recovered; other branch content disposition is not certified by this transfer.
+
+
+### Recovery-first G01 GM companion — 2026-12-11
+
+Recovered `History/GM-Classified/G01-GM-COMPANION.md` (source blob `7d194502c2fff5463c4051e559cb6141b26cb86d`) into `History/Core History.md` with GM-only boundaries. Full source text verified by destination readback at commit `56bfb06d3324288d7d46992fd04360e7ff2370cd`. Owner explicitly directs later correction and historical canon review: reconcile legal instruments and signatories, unresolved geography and organizational/actor details, jurisdiction, source verification, Indigenous consultation references, and cross-region continuity. Preserve existing canon and working-fiction status pending review. Other regional GM companions remain unconfirmed, not assumed missing. No original source changes or new mechanics.
