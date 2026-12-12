@@ -1214,3 +1214,21 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `Mechanics/Characters/OCCUPATION-INDEX.json` — `2ff65404c28a5cebeb7209cca0aef6c788a572fb`
 
 Destination `Rules and Mechanics/Occupations.md`, commit `8035a1f6593f1bbdfedbe87f1c5d7953602d6691`. Complete file readback matched the submitted text at the commit and on main. All 352 profiles, 1057 ordered links and 309 review candidates preserved. Every tag ID resolves. Exact competency and mapping ID arrays agree. No candidate promoted. Qualification, resource, variation and adaptation details still pending. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover occupation variation, qualification and advantage fields — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `Mechanics/Characters/OCCUPATION-INDEX.json` — `2ff65404c28a5cebeb7209cca0aef6c788a572fb`
+
+Destination `Rules and Mechanics/Occupations.md`, commit `f5fd9ad022563d9c6c9fba05882cd43d8e55ec7b`. Complete file readback matched the submitted text at the commit and on main. Recovered 1,940 field groups across 351 profiles. Q1–12 and V1–5 are local lookup references for repeated qualification and verification text, not new identifiers for mechanics. No occupation grants changed. No additional section for O-234. Source review labels retained in original. Resource, competency and adaptation records separate. Mixed fields withheld from this batch for safety and scope review, including benign material in those fields.
+
+- Alternative skills — O-004, O-008, O-021, O-035, O-037, O-050, O-065, O-083, O-091, O-129, O-164, O-181, O-188, O-193, O-202, O-234, O-247, O-249, O-251, O-254, O-257, O-259, O-260, O-263, O-264, O-265
+- Advantage — O-004, O-023, O-041, O-050, O-053, O-055, O-057, O-062, O-063, O-067, O-074, O-082, O-083, O-084, O-086, O-088, O-089, O-096, O-097, O-098, O-101, O-107, O-129, O-158, O-168, O-172, O-181, O-194, O-195, O-201, O-216, O-234, O-255, O-265, O-293, O-299, O-324
+- Specialist training — O-006, O-010, O-014, O-018, O-020, O-021, O-025, O-027, O-028, O-032, O-034, O-041, O-044, O-046, O-048, O-049, O-050, O-052, O-053, O-054, O-055, O-058, O-065, O-067, O-075, O-077, O-082, O-083, O-084, O-089, O-090, O-094, O-097, O-098, O-100, O-101, O-103, O-107, O-129, O-137, O-144, O-166, O-172, O-173, O-179, O-205, O-208, O-214, O-229, O-232, O-234, O-247, O-257, O-259, O-262, O-263, O-271, O-286, O-290, O-308, O-312, O-337, O-340, O-344
+- Experience — O-021, O-038, O-050, O-065, O-082, O-083, O-091, O-093, O-096, O-129, O-172, O-234
+- Credentials — O-021, O-035, O-046, O-065, O-086, O-091, O-093, O-096, O-181, O-229, O-234, O-251
+- Authority — O-021, O-065, O-082, O-129, O-234, O-251, O-254, O-263
+
+ Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
