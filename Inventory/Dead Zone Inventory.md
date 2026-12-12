@@ -1085,3 +1085,429 @@ Named local operating contacts for branches, not necessarily legal owners or cha
 | DZ-PROP-078-08 | DZ-BR-078-08 | Tavita Latu |
 
 **GM ONLY — END**
+
+
+---
+
+**GM ONLY — BEGIN**
+
+## Commerce channels — Proposed
+
+- **Default Channels** — local trade · practical equipment · repair salvage · specialist trade
+- **Exceptional Channel** — exceptional acquisition
+- **Exceptional Visible By Default** — No
+- **Actual Stock** — GM established only; no catalogue entry guarantees stock.
+- **Practical Equipment** — Candidate only; confirm local manufacture or repair and exact package, do not imply modern industrial production.
+- **Public Projection** — Subject to approved information policy; exceptional acquisition is not ordinary storefront stock.
+- **Pricing** — Existing conditional quote or negotiated hold remains unchanged; exceptional acquisition requires separate authorization.
+
+### exceptional acquisition (597)
+
+Pre-collapse, specialized or insufficiently established local production.
+
+GM review required. Stock not guaranteed.
+
+- SKU-0033, SKU-0034, SKU-0035, SKU-0036, SKU-0037, SKU-0038, SKU-0039, SKU-0040, SKU-0061, SKU-0062
+- SKU-0063, SKU-0064, SKU-0101, SKU-0102, SKU-0103, SKU-0104, SKU-0105, SKU-0106, SKU-0107, SKU-0108
+- SKU-0113, SKU-0114, SKU-0115, SKU-0116, SKU-0117, SKU-0118, SKU-0119, SKU-0120, SKU-0121, SKU-0122
+- SKU-0123, SKU-0124, SKU-0125, SKU-0126, SKU-0127, SKU-0128, SKU-0129, SKU-0130, SKU-0131, SKU-0132
+- SKU-0133, SKU-0134, SKU-0135, SKU-0136, SKU-0137, SKU-0138, SKU-0139, SKU-0140, SKU-0141, SKU-0142
+- SKU-0143, SKU-0144, SKU-0145, SKU-0146, SKU-0147, SKU-0148, SKU-0161, SKU-0162, SKU-0163, SKU-0164
+- SKU-0169, SKU-0170, SKU-0171, SKU-0172, SKU-0173, SKU-0174, SKU-0175, SKU-0176, SKU-0177, SKU-0178
+- SKU-0179, SKU-0180, SKU-0181, SKU-0182, SKU-0183, SKU-0184, SKU-0185, SKU-0186, SKU-0187, SKU-0188
+- SKU-0189, SKU-0190, SKU-0191, SKU-0192, SKU-0193, SKU-0194, SKU-0195, SKU-0196, SKU-0197, SKU-0198
+- SKU-0199, SKU-0200, SKU-0201, SKU-0202, SKU-0203, SKU-0204, SKU-0209, SKU-0210, SKU-0211, SKU-0212
+- SKU-0217, SKU-0218, SKU-0219, SKU-0220, SKU-0225, SKU-0226, SKU-0227, SKU-0228, SKU-0229, SKU-0230
+- SKU-0231, SKU-0232, SKU-0233, SKU-0234, SKU-0235, SKU-0236, SKU-0237, SKU-0238, SKU-0239, SKU-0240
+- SKU-0245, SKU-0246, SKU-0247, SKU-0248, SKU-0257, SKU-0258, SKU-0259, SKU-0260, SKU-0265, SKU-0266
+- SKU-0267, SKU-0268, SKU-0269, SKU-0270, SKU-0271, SKU-0272, SKU-0273, SKU-0274, SKU-0275, SKU-0276
+- SKU-0277, SKU-0278, SKU-0279, SKU-0280, SKU-0281, SKU-0282, SKU-0283, SKU-0284, SKU-0285, SKU-0286
+- SKU-0287, SKU-0288, SKU-0289, SKU-0290, SKU-0291, SKU-0292, SKU-0301, SKU-0302, SKU-0303, SKU-0304
+- SKU-0313, SKU-0314, SKU-0315, SKU-0316, SKU-0317, SKU-0318, SKU-0319, SKU-0320, SKU-0325, SKU-0326
+- SKU-0327, SKU-0328, SKU-0329, SKU-0330, SKU-0331, SKU-0332, SKU-0333, SKU-0334, SKU-0335, SKU-0336
+- SKU-0337, SKU-0338, SKU-0339, SKU-0340, SKU-0341, SKU-0342, SKU-0343, SKU-0344, SKU-0345, SKU-0346
+- SKU-0347, SKU-0348, SKU-0349, SKU-0350, SKU-0351, SKU-0352, SKU-0353, SKU-0354, SKU-0355, SKU-0356
+- SKU-0357, SKU-0358, SKU-0359, SKU-0360, SKU-0365, SKU-0366, SKU-0367, SKU-0368, SKU-0369, SKU-0370
+- SKU-0371, SKU-0372, SKU-0389, SKU-0390, SKU-0391, SKU-0392, SKU-0393, SKU-0394, SKU-0395, SKU-0396
+- SKU-0397, SKU-0398, SKU-0399, SKU-0400, SKU-0401, SKU-0402, SKU-0403, SKU-0404, SKU-0405, SKU-0406
+- SKU-0407, SKU-0420, SKU-0421, SKU-0422, SKU-0423, SKU-0424, SKU-0425, SKU-0426, SKU-0427, SKU-0428
+- SKU-0429, SKU-0430, SKU-0431, SKU-0460, SKU-0461, SKU-0462, SKU-0463, SKU-0464, SKU-0465, SKU-0466
+- SKU-0467, SKU-0468, SKU-0469, SKU-0470, SKU-0471, SKU-0472, SKU-0473, SKU-0474, SKU-0475, SKU-0476
+- SKU-0477, SKU-0478, SKU-0479, SKU-0480, SKU-0481, SKU-0482, SKU-0483, SKU-0484, SKU-0485, SKU-0486
+- SKU-0487, SKU-0488, SKU-0489, SKU-0490, SKU-0491, SKU-0492, SKU-0493, SKU-0494, SKU-0495, SKU-0496
+- SKU-0497, SKU-0498, SKU-0503, SKU-0504, SKU-0505, SKU-0506, SKU-0507, SKU-0508, SKU-0509, SKU-0510
+- SKU-0511, SKU-0512, SKU-0513, SKU-0514, SKU-0547, SKU-0548, SKU-0549, SKU-0550, SKU-0559, SKU-0560
+- SKU-0561, SKU-0562, SKU-0563, SKU-0564, SKU-0565, SKU-0566, SKU-0567, SKU-0568, SKU-0569, TL-0001
+- TL-0002, TL-0003, TL-0004, TL-0005, TL-0006, TL-0007, TL-0008, TL-0009, TL-0010, TL-0011
+- TL-0012, TL-0013, TL-0014, TL-0015, TL-0016, TL-0017, TL-0018, TL-0019, TL-0020, TL-0021
+- TL-0022, TL-0023, TL-0024, TL-0026, TL-0027, TL-0028, TL-0029, TL-0030, TL-0031, TL-0032
+- TL-0033, TL-0034, TL-0035, TL-0036, TL-0037, TL-0038, TL-0039, TL-0040, TL-0041, TL-0042
+- TL-0043, TL-0044, TL-0045, TL-0047, TL-0048, TL-0049, TL-0050, TL-0051, TL-0052, TL-0053
+- TL-0054, TL-0055, TL-0056, TL-0057, TL-0058, TL-0059, TL-0060, TL-0061, TL-0062, TL-0063
+- TL-0064, TL-0065, TL-0066, TL-0067, TL-0068, TL-0069, TL-0070, TL-0071, TL-0072, TL-0073
+- TL-0074, TL-0075, TL-0076, TL-0077, TL-0078, TL-0081, TL-0082, TL-0083, TL-0085, TL-0086
+- TL-0093, TL-0094, TL-0095, TL-0096, TL-0097, TL-0098, TL-0099, TL-0100, TL-0101, TL-0102
+- TL-0103, TL-0104, TL-0105, TL-0106, TL-0107, TL-0108, TL-0109, TL-0110, TL-0111, TL-0112
+- TL-0113, TL-0114, TL-0115, TL-0116, TL-0117, TL-0118, TL-0119, TL-0120, TL-0121, TL-0122
+- TL-0123, TL-0124, SKU-EQ-001, SKU-EQ-002, SKU-EQ-003, SKU-EQ-004, SKU-EQ-007, SKU-EQ-008, SKU-EQ-009, SKU-EQ-014
+- SKU-EQ-016, SKU-EQ-017, SKU-EQ-018, SKU-EQ-019, SKU-EQ-020, SKU-EQ-022, SKU-EQ-023, SKU-EQ-024, SKU-EQ-025, SKU-EQ-035
+- SKU-EQ-036, SKU-EQ-037, SKU-EQ-038, SKU-EQ-039, SKU-EQ-042, SKU-EQ-043, SKU-EQ-044, SKU-EQ-046, SKU-EQ-047, SKU-EQ-050
+- SKU-EQ-051, SKU-EQ-053, SKU-EQ-054, SKU-EQ-055, SKU-EQ-056, SKU-EQ-057, SKU-EQ-058, SKU-EQ-059, SKU-EQ-060, SKU-EQ-062
+- SKU-EQ-063, SKU-EQ-065, SKU-EQ-068, SKU-EQ-069, SKU-EQ-070, SKU-EQ-071, SKU-EQ-072, SKU-EQ-073, SKU-EQ-074, SKU-EQ-079
+- SKU-EQ-082, SKU-EQ-083, SKU-EQ-084, SKU-EQ-092, SKU-EQ-093, SKU-EQ-094, SKU-EQ-095, SKU-EQ-096, SKU-EQ-098, SKU-EQ-099
+- SKU-EQ-100, SKU-EQ-101, SKU-EQ-102, SKU-EQ-103, SKU-EQ-104, SKU-EQ-105, SKU-EQ-106, SKU-EQ-108, SKU-EQ-114, SKU-EQ-117
+- SKU-EQ-119, SKU-EQ-121, SKU-EQ-141, SKU-EQ-142, SKU-EQ-143, SKU-EQ-145, SKU-FW-001, SKU-FW-002, SKU-FW-003, SKU-FW-004
+- SKU-FW-005, SKU-FW-006, SKU-FW-007, SKU-FW-008, SKU-FW-009, SKU-FW-010, SKU-FW-011, SKU-FW-012, SKU-FW-013, SKU-FW-014
+- SKU-FW-015, SKU-FW-016, SKU-FW-017, SKU-FW-018, SKU-FW-019, SKU-FW-020, SKU-FW-021, SKU-FW-022, SKU-FW-023, SKU-FW-024
+- SKU-AX-001, SKU-AX-002, SKU-AX-003, SKU-AX-004, SKU-AX-005, SKU-AX-006, SKU-AX-007, SKU-AX-008, SKU-AX-009, SKU-AX-010
+- SKU-AX-011, SKU-AX-012, SKU-AX-013, SKU-AX-014, SKU-AX-015, SKU-AX-016, SKU-AX-017, SKU-AX-018, SKU-AX-019, SKU-AX-020
+- SKU-AX-021, SKU-AX-022, SKU-AX-023, SKU-AX-024, SKU-AX-025, SKU-AX-026, SKU-AX-027, SKU-AX-028, SKU-AX-029, SKU-AX-030
+- SKU-AX-031, SKU-AX-032, SKU-AX-033, SKU-AX-034, SKU-AX-035, SKU-AX-036, SKU-AX-037, SKU-AX-038, SKU-AX-039, SKU-AX-040
+- SKU-AX-041, SKU-AX-042, SKU-AX-043, SKU-AX-044, SKU-AM-C01, SKU-AM-C02, SKU-AM-C03, SKU-AM-C04, SKU-AM-C05, SKU-AM-C06
+- SKU-AM-C07, SKU-AM-C08, SKU-AM-C09, SKU-AM-C10, SKU-AM-C11, SKU-AM-C12, SKU-AM-C13, SKU-AM-C14, SKU-AM-C15, SKU-AM-C16
+- SKU-AM-C17, SKU-KN-001, SKU-KN-002, SKU-KN-003, SKU-KN-004, SKU-KN-005, SKU-KN-006, SKU-KN-007, SKU-KN-008, SKU-KN-009
+- SKU-KN-010, SKU-KN-011, SKU-KN-012, SKU-KN-013, SKU-KN-014, SKU-KN-015, SKU-KN-016
+
+### practical equipment (34)
+
+Potential local craft or repair equivalent; original SKU package and condition must be verified.
+
+GM review required. Stock not guaranteed.
+
+- SKU-EQ-010, SKU-EQ-026, SKU-EQ-027, SKU-EQ-029, SKU-EQ-030, SKU-EQ-031, SKU-EQ-032, SKU-EQ-033, SKU-EQ-034, SKU-EQ-041
+- SKU-EQ-045, SKU-EQ-048, SKU-EQ-049, SKU-EQ-067, SKU-EQ-076, SKU-EQ-080, SKU-EQ-085, SKU-EQ-086, SKU-EQ-087, SKU-EQ-088
+- SKU-EQ-089, SKU-EQ-090, SKU-EQ-107, SKU-EQ-116, SKU-EQ-118, SKU-EQ-120, SKU-EQ-122, SKU-EQ-123, SKU-EQ-124, SKU-EQ-125
+- SKU-EQ-127, SKU-EQ-128, SKU-EQ-129, SKU-EQ-138
+
+### local trade (123)
+
+Local candidate: availability is decided per settlement and campaign year by the documented assessment and activation procedure (F17C); it is not stock.
+
+GM review required. Stock not guaranteed.
+
+- DZ-LOCAL-001, DZ-LOCAL-004, DZ-LOCAL-005, DZ-LOCAL-007, DZ-LOCAL-008, DZ-LOCAL-009, DZ-LOCAL-011, DZ-LOCAL-012, DZ-LOCAL-013, DZ-LOCAL-014
+- DZ-LOCAL-015, DZ-LOCAL-016, DZ-LOCAL-017, DZ-LOCAL-018, DZ-LOCAL-019, DZ-LOCAL-020, DZ-LOCAL-021, DZ-LOCAL-022, DZ-LOCAL-023, DZ-LOCAL-024
+- DZ-LOCAL-025, DZ-LOCAL-026, DZ-LOCAL-027, DZ-LOCAL-028, DZ-LOCAL-032, DZ-LOCAL-033, DZ-LOCAL-034, DZ-LOCAL-035, DZ-LOCAL-036, DZ-LOCAL-037
+- DZ-LOCAL-038, DZ-LOCAL-039, DZ-LOCAL-042, DZ-LOCAL-043, DZ-LOCAL-045, DZ-LOCAL-046, DZ-LOCAL-050, DZ-LOCAL-052, DZ-LOCAL-053, DZ-LOCAL-054
+- DZ-LOCAL-055, DZ-LOCAL-056, DZ-LOCAL-057, DZ-LOCAL-058, DZ-LOCAL-059, DZ-LOCAL-060, DZ-LOCAL-061, DZ-LOCAL-063, DZ-LOCAL-065, DZ-LOCAL-066
+- DZ-LOCAL-067, DZ-LOCAL-072, DZ-LOCAL-073, DZ-LOCAL-074, DZ-LOCAL-075, DZ-LOCAL-077, DZ-LOCAL-078, DZ-LOCAL-082, DZ-LOCAL-083, DZ-LOCAL-085
+- DZ-LOCAL-086, DZ-LOCAL-087, DZ-LOCAL-088, DZ-LOCAL-089, DZ-LOCAL-092, DZ-LOCAL-094, DZ-LOCAL-096, DZ-LOCAL-097, DZ-LOCAL-098, DZ-LOCAL-099
+- DZ-LOCAL-100, DZ-LOCAL-101, DZ-LOCAL-102, DZ-LOCAL-103, DZ-LOCAL-104, DZ-LOCAL-105, DZ-LOCAL-107, DZ-LOCAL-108, DZ-LOCAL-109, DZ-LOCAL-110
+- DZ-LOCAL-111, DZ-LOCAL-119, DZ-LOCAL-120, DZ-LOCAL-121, DZ-LOCAL-122, DZ-LOCAL-123, DZ-LOCAL-124, DZ-LOCAL-129, DZ-LOCAL-135, DZ-LOCAL-136
+- DZ-LOCAL-137, DZ-LOCAL-139, DZ-LOCAL-140, DZ-LOCAL-141, DZ-LOCAL-142, DZ-LOCAL-143, DZ-LOCAL-144, DZ-LOCAL-146, DZ-LOCAL-148, DZ-LOCAL-149
+- DZ-LOCAL-150, DZ-LOCAL-151, DZ-LOCAL-152, DZ-LOCAL-153, DZ-LOCAL-155, DZ-LOCAL-156, DZ-LOCAL-157, DZ-LOCAL-158, DZ-LOCAL-161, DZ-LOCAL-162
+- DZ-LOCAL-163, DZ-LOCAL-165, DZ-LOCAL-166, DZ-LOCAL-167, DZ-LOCAL-168, DZ-LOCAL-169, DZ-LOCAL-170, DZ-LOCAL-171, DZ-LOCAL-172, DZ-LOCAL-173
+- DZ-LOCAL-174, DZ-LOCAL-175, DZ-LOCAL-176
+
+### specialist trade (22)
+
+Local candidate: availability is decided per settlement and campaign year by the documented assessment and activation procedure (F17C); it is not stock.
+
+GM review required. Stock not guaranteed.
+
+- DZ-LOCAL-002, DZ-LOCAL-003, DZ-LOCAL-010, DZ-LOCAL-040, DZ-LOCAL-041, DZ-LOCAL-049, DZ-LOCAL-051, DZ-LOCAL-069, DZ-LOCAL-070, DZ-LOCAL-071
+- DZ-LOCAL-076, DZ-LOCAL-079, DZ-LOCAL-080, DZ-LOCAL-091, DZ-LOCAL-093, DZ-LOCAL-095, DZ-LOCAL-116, DZ-LOCAL-117, DZ-LOCAL-118, DZ-LOCAL-138
+- DZ-LOCAL-159, DZ-LOCAL-160
+
+### repair salvage (28)
+
+Local candidate: availability is decided per settlement and campaign year by the documented assessment and activation procedure (F17C); it is not stock.
+
+GM review required. Stock not guaranteed.
+
+- DZ-LOCAL-006, DZ-LOCAL-029, DZ-LOCAL-031, DZ-LOCAL-044, DZ-LOCAL-047, DZ-LOCAL-048, DZ-LOCAL-062, DZ-LOCAL-064, DZ-LOCAL-068, DZ-LOCAL-081
+- DZ-LOCAL-084, DZ-LOCAL-090, DZ-LOCAL-106, DZ-LOCAL-113, DZ-LOCAL-114, DZ-LOCAL-115, DZ-LOCAL-125, DZ-LOCAL-126, DZ-LOCAL-127, DZ-LOCAL-128
+- DZ-LOCAL-130, DZ-LOCAL-131, DZ-LOCAL-132, DZ-LOCAL-133, DZ-LOCAL-134, DZ-LOCAL-145, DZ-LOCAL-154, DZ-LOCAL-164
+
+### Branch coverage
+
+A dash indicates no entry in the source. Counts describe coverage only.
+
+| Branch | Settlement | exceptional acquisition | practical equipment | specialist trade | local trade | repair salvage |
+|---|---|---|---|---|---|---|
+| DZ-BR-001-01 | DZ-SET-001 | 544 | 26 | 7 | 10 | 10 |
+| DZ-BR-001-02 | DZ-SET-001 | 49 | — | 4 | 10 | — |
+| DZ-BR-001-03 | DZ-SET-001 | 139 | 10 | 3 | 6 | 4 |
+| DZ-BR-001-04 | DZ-SET-001 | 171 | 16 | 3 | 24 | — |
+| DZ-BR-001-09 | DZ-SET-001 | 355 | 16 | 2 | 8 | 7 |
+| DZ-BR-002-04 | DZ-SET-002 | 171 | 16 | 3 | 24 | — |
+| DZ-BR-002-05 | DZ-SET-002 | 53 | 8 | 1 | 16 | — |
+| DZ-BR-002-06 | DZ-SET-002 | 61 | 8 | 1 | 14 | 1 |
+| DZ-BR-002-01 | DZ-SET-002 | 544 | 26 | 7 | 10 | 10 |
+| DZ-BR-003-07 | DZ-SET-003 | 161 | 14 | 5 | 15 | 2 |
+| DZ-BR-003-08 | DZ-SET-003 | 165 | 12 | 2 | 13 | — |
+| DZ-BR-003-09 | DZ-SET-003 | 355 | 16 | 2 | 8 | 7 |
+| DZ-BR-003-10 | DZ-SET-003 | 161 | 10 | 3 | 14 | — |
+| DZ-BR-003-02 | DZ-SET-003 | 49 | — | 4 | 10 | — |
+| DZ-BR-004-10 | DZ-SET-004 | 161 | 10 | 3 | 14 | — |
+| DZ-BR-004-11 | DZ-SET-004 | 24 | — | — | 12 | — |
+| DZ-BR-004-12 | DZ-SET-004 | 160 | 12 | 2 | 12 | — |
+| DZ-BR-004-03 | DZ-SET-004 | 139 | 10 | 3 | 6 | 4 |
+| DZ-BR-005-07 | DZ-SET-005 | 161 | 14 | 5 | 15 | 2 |
+| DZ-BR-005-09 | DZ-SET-005 | 355 | 16 | 2 | 8 | 7 |
+| DZ-BR-005-13 | DZ-SET-005 | 207 | 13 | 4 | 9 | 8 |
+| DZ-BR-005-02 | DZ-SET-005 | 49 | — | 4 | 10 | — |
+| DZ-BR-006-04 | DZ-SET-006 | 171 | 16 | 3 | 24 | — |
+| DZ-BR-006-05 | DZ-SET-006 | 53 | 8 | 1 | 16 | — |
+| DZ-BR-006-13 | DZ-SET-006 | 207 | 13 | 4 | 9 | 8 |
+| DZ-BR-006-02 | DZ-SET-006 | 49 | — | 4 | 10 | — |
+| DZ-BR-006-03 | DZ-SET-006 | 139 | 10 | 3 | 6 | 4 |
+| DZ-BR-006-15 | DZ-SET-006 | 355 | 25 | 3 | 15 | — |
+| DZ-BR-007-04 | DZ-SET-007 | 171 | 16 | 3 | 24 | — |
+| DZ-BR-007-05 | DZ-SET-007 | 53 | 8 | 1 | 16 | — |
+| DZ-BR-007-06 | DZ-SET-007 | 61 | 8 | 1 | 14 | 1 |
+| DZ-BR-007-13 | DZ-SET-007 | 207 | 13 | 4 | 9 | 8 |
+| DZ-BR-008-04 | DZ-SET-008 | 171 | 16 | 3 | 24 | — |
+| DZ-BR-008-05 | DZ-SET-008 | 53 | 8 | 1 | 16 | — |
+| DZ-BR-008-09 | DZ-SET-008 | 355 | 16 | 2 | 8 | 7 |
+| DZ-BR-008-01 | DZ-SET-008 | 544 | 26 | 7 | 10 | 10 |
+| DZ-BR-008-15 | DZ-SET-008 | 355 | 25 | 3 | 15 | — |
+| DZ-BR-009-03 | DZ-SET-009 | 139 | 10 | 3 | 6 | 4 |
+| DZ-BR-009-14 | DZ-SET-009 | 177 | 14 | — | 3 | 12 |
+| DZ-BR-009-13 | DZ-SET-009 | 207 | 13 | 4 | 9 | 8 |
+| DZ-BR-010-13 | DZ-SET-010 | 207 | 13 | 4 | 9 | 8 |
+| DZ-BR-010-14 | DZ-SET-010 | 177 | 14 | — | 3 | 12 |
+| DZ-BR-010-15 | DZ-SET-010 | 355 | 25 | 3 | 15 | — |
+| DZ-BR-010-01 | DZ-SET-010 | 544 | 26 | 7 | 10 | 10 |
+| DZ-BR-010-04 | DZ-SET-010 | 171 | 16 | 3 | 24 | — |
+| DZ-BR-011-13 | DZ-SET-011 | 207 | 13 | 4 | 9 | 8 |
+| DZ-BR-011-15 | DZ-SET-011 | 355 | 25 | 3 | 15 | — |
+| DZ-BR-011-01 | DZ-SET-011 | 544 | 26 | 7 | 10 | 10 |
+| DZ-BR-012-15 | DZ-SET-012 | 355 | 25 | 3 | 15 | — |
+| DZ-BR-012-03 | DZ-SET-012 | 139 | 10 | 3 | 6 | 4 |
+| DZ-BR-012-13 | DZ-SET-012 | 207 | 13 | 4 | 9 | 8 |
+| DZ-BR-013-07 | DZ-SET-013 | 161 | 14 | 5 | 15 | 2 |
+| DZ-BR-013-08 | DZ-SET-013 | 165 | 12 | 2 | 13 | — |
+| DZ-BR-013-09 | DZ-SET-013 | 355 | 16 | 2 | 8 | 7 |
+| DZ-BR-013-14 | DZ-SET-013 | 177 | 14 | — | 3 | 12 |
+| DZ-BR-014-13 | DZ-SET-014 | 207 | 13 | 4 | 9 | 8 |
+| DZ-BR-014-15 | DZ-SET-014 | 355 | 25 | 3 | 15 | — |
+| DZ-BR-014-01 | DZ-SET-014 | 544 | 26 | 7 | 10 | 10 |
+| DZ-BR-015-01 | DZ-SET-015 | 544 | 26 | 7 | 10 | 10 |
+| DZ-BR-015-02 | DZ-SET-015 | 49 | — | 4 | 10 | — |
+| DZ-BR-015-15 | DZ-SET-015 | 355 | 25 | 3 | 15 | — |
+| DZ-BR-015-14 | DZ-SET-015 | 177 | 14 | — | 3 | 12 |
+| DZ-BR-016-10 | DZ-SET-016 | 161 | 10 | 3 | 14 | — |
+| DZ-BR-016-11 | DZ-SET-016 | 24 | — | — | 12 | — |
+| DZ-BR-016-12 | DZ-SET-016 | 160 | 12 | 2 | 12 | — |
+| DZ-BR-016-15 | DZ-SET-016 | 355 | 25 | 3 | 15 | — |
+| DZ-BR-017-03 | DZ-SET-017 | 139 | 10 | 3 | 6 | 4 |
+| DZ-BR-017-13 | DZ-SET-017 | 207 | 13 | 4 | 9 | 8 |
+| DZ-BR-017-14 | DZ-SET-017 | 177 | 14 | — | 3 | 12 |
+| DZ-BR-018-04 | DZ-SET-018 | 171 | 16 | 3 | 24 | — |
+| DZ-BR-018-05 | DZ-SET-018 | 53 | 8 | 1 | 16 | — |
+| DZ-BR-018-06 | DZ-SET-018 | 61 | 8 | 1 | 14 | 1 |
+| DZ-BR-018-15 | DZ-SET-018 | 355 | 25 | 3 | 15 | — |
+| DZ-BR-019-07 | DZ-SET-019 | 161 | 14 | 5 | 15 | 2 |
+| DZ-BR-019-08 | DZ-SET-019 | 165 | 12 | 2 | 13 | — |
+| DZ-BR-019-09 | DZ-SET-019 | 355 | 16 | 2 | 8 | 7 |
+| DZ-BR-019-13 | DZ-SET-019 | 207 | 13 | 4 | 9 | 8 |
+| DZ-BR-020-04 | DZ-SET-020 | 171 | 16 | 3 | 24 | — |
+| DZ-BR-020-06 | DZ-SET-020 | 61 | 8 | 1 | 14 | 1 |
+| DZ-BR-020-09 | DZ-SET-020 | 355 | 16 | 2 | 8 | 7 |
+| DZ-BR-021-10 | DZ-SET-021 | 161 | 10 | 3 | 14 | — |
+| DZ-BR-021-11 | DZ-SET-021 | 24 | — | — | 12 | — |
+| DZ-BR-021-12 | DZ-SET-021 | 160 | 12 | 2 | 12 | — |
+| DZ-BR-021-08 | DZ-SET-021 | 165 | 12 | 2 | 13 | — |
+| DZ-BR-022-03 | DZ-SET-022 | 139 | 10 | 3 | 6 | 4 |
+| DZ-BR-022-07 | DZ-SET-022 | 161 | 14 | 5 | 15 | 2 |
+| DZ-BR-022-14 | DZ-SET-022 | 177 | 14 | — | 3 | 12 |
+| DZ-BR-023-07 | DZ-SET-023 | 161 | 14 | 5 | 15 | 2 |
+| DZ-BR-023-09 | DZ-SET-023 | 355 | 16 | 2 | 8 | 7 |
+| DZ-BR-023-04 | DZ-SET-023 | 171 | 16 | 3 | 24 | — |
+| DZ-BR-023-08 | DZ-SET-023 | 165 | 12 | 2 | 13 | — |
+| DZ-BR-024-13 | DZ-SET-024 | 207 | 13 | 4 | 9 | 8 |
+| DZ-BR-024-07 | DZ-SET-024 | 161 | 14 | 5 | 15 | 2 |
+| DZ-BR-024-15 | DZ-SET-024 | 355 | 25 | 3 | 15 | — |
+| DZ-BR-025-09 | DZ-SET-025 | 355 | 16 | 2 | 8 | 7 |
+| DZ-BR-025-07 | DZ-SET-025 | 161 | 14 | 5 | 15 | 2 |
+| DZ-BR-025-01 | DZ-SET-025 | 544 | 26 | 7 | 10 | 10 |
+| DZ-BR-025-08 | DZ-SET-025 | 165 | 12 | 2 | 13 | — |
+| DZ-BR-026-04 | DZ-SET-026 | 171 | 16 | 3 | 24 | — |
+| DZ-BR-026-09 | DZ-SET-026 | 355 | 16 | 2 | 8 | 7 |
+| DZ-BR-026-15 | DZ-SET-026 | 355 | 25 | 3 | 15 | — |
+| DZ-BR-027-04 | DZ-SET-027 | 171 | 16 | 3 | 24 | — |
+| DZ-BR-027-05 | DZ-SET-027 | 53 | 8 | 1 | 16 | — |
+| DZ-BR-027-03 | DZ-SET-027 | 139 | 10 | 3 | 6 | 4 |
+| DZ-BR-028-03 | DZ-SET-028 | 139 | 10 | 3 | 6 | 4 |
+| DZ-BR-028-14 | DZ-SET-028 | 177 | 14 | — | 3 | 12 |
+| DZ-BR-028-13 | DZ-SET-028 | 207 | 13 | 4 | 9 | 8 |
+| DZ-BR-029-13 | DZ-SET-029 | 207 | 13 | 4 | 9 | 8 |
+| DZ-BR-029-01 | DZ-SET-029 | 544 | 26 | 7 | 10 | 10 |
+| DZ-BR-029-04 | DZ-SET-029 | 171 | 16 | 3 | 24 | — |
+| DZ-BR-030-04 | DZ-SET-030 | 171 | 16 | 3 | 24 | — |
+| DZ-BR-030-05 | DZ-SET-030 | 53 | 8 | 1 | 16 | — |
+| DZ-BR-030-06 | DZ-SET-030 | 61 | 8 | 1 | 14 | 1 |
+| DZ-BR-030-09 | DZ-SET-030 | 355 | 16 | 2 | 8 | 7 |
+| DZ-BR-031-10 | DZ-SET-031 | 161 | 10 | 3 | 14 | — |
+| DZ-BR-031-11 | DZ-SET-031 | 24 | — | — | 12 | — |
+| DZ-BR-031-12 | DZ-SET-031 | 160 | 12 | 2 | 12 | — |
+| DZ-BR-031-08 | DZ-SET-031 | 165 | 12 | 2 | 13 | — |
+| DZ-BR-032-09 | DZ-SET-032 | 355 | 16 | 2 | 8 | 7 |
+| DZ-BR-032-13 | DZ-SET-032 | 207 | 13 | 4 | 9 | 8 |
+| DZ-BR-032-15 | DZ-SET-032 | 355 | 25 | 3 | 15 | — |
+| DZ-BR-033-04 | DZ-SET-033 | 171 | 16 | 3 | 24 | — |
+| DZ-BR-033-05 | DZ-SET-033 | 53 | 8 | 1 | 16 | — |
+| DZ-BR-033-06 | DZ-SET-033 | 61 | 8 | 1 | 14 | 1 |
+| DZ-BR-033-02 | DZ-SET-033 | 49 | — | 4 | 10 | — |
+| DZ-BR-034-03 | DZ-SET-034 | 139 | 10 | 3 | 6 | 4 |
+| DZ-BR-034-14 | DZ-SET-034 | 177 | 14 | — | 3 | 12 |
+| DZ-BR-034-13 | DZ-SET-034 | 207 | 13 | 4 | 9 | 8 |
+| DZ-BR-035-10 | DZ-SET-035 | 161 | 10 | 3 | 14 | — |
+| DZ-BR-035-11 | DZ-SET-035 | 24 | — | — | 12 | — |
+| DZ-BR-035-12 | DZ-SET-035 | 160 | 12 | 2 | 12 | — |
+| DZ-BR-035-07 | DZ-SET-035 | 161 | 14 | 5 | 15 | 2 |
+| DZ-BR-036-09 | DZ-SET-036 | 355 | 16 | 2 | 8 | 7 |
+| DZ-BR-036-07 | DZ-SET-036 | 161 | 14 | 5 | 15 | 2 |
+| DZ-BR-036-03 | DZ-SET-036 | 139 | 10 | 3 | 6 | 4 |
+| DZ-BR-036-14 | DZ-SET-036 | 177 | 14 | — | 3 | 12 |
+| DZ-BR-037-14 | DZ-SET-037 | 177 | 14 | — | 3 | 12 |
+| DZ-BR-037-01 | DZ-SET-037 | 544 | 26 | 7 | 10 | 10 |
+| DZ-BR-037-13 | DZ-SET-037 | 207 | 13 | 4 | 9 | 8 |
+| DZ-BR-037-02 | DZ-SET-037 | 49 | — | 4 | 10 | — |
+| DZ-BR-038-13 | DZ-SET-038 | 207 | 13 | 4 | 9 | 8 |
+| DZ-BR-038-15 | DZ-SET-038 | 355 | 25 | 3 | 15 | — |
+| DZ-BR-038-01 | DZ-SET-038 | 544 | 26 | 7 | 10 | 10 |
+| DZ-BR-039-10 | DZ-SET-039 | 161 | 10 | 3 | 14 | — |
+| DZ-BR-039-11 | DZ-SET-039 | 24 | — | — | 12 | — |
+| DZ-BR-039-12 | DZ-SET-039 | 160 | 12 | 2 | 12 | — |
+| DZ-BR-039-15 | DZ-SET-039 | 355 | 25 | 3 | 15 | — |
+| DZ-BR-040-13 | DZ-SET-040 | 207 | 13 | 4 | 9 | 8 |
+| DZ-BR-040-14 | DZ-SET-040 | 177 | 14 | — | 3 | 12 |
+| DZ-BR-040-01 | DZ-SET-040 | 544 | 26 | 7 | 10 | 10 |
+| DZ-BR-040-09 | DZ-SET-040 | 355 | 16 | 2 | 8 | 7 |
+| DZ-BR-041-04 | DZ-SET-041 | 171 | 16 | 3 | 24 | — |
+| DZ-BR-041-05 | DZ-SET-041 | 53 | 8 | 1 | 16 | — |
+| DZ-BR-041-06 | DZ-SET-041 | 61 | 8 | 1 | 14 | 1 |
+| DZ-BR-042-15 | DZ-SET-042 | 355 | 25 | 3 | 15 | — |
+| DZ-BR-042-13 | DZ-SET-042 | 207 | 13 | 4 | 9 | 8 |
+| DZ-BR-042-02 | DZ-SET-042 | 49 | — | 4 | 10 | — |
+| DZ-BR-043-04 | DZ-SET-043 | 171 | 16 | 3 | 24 | — |
+| DZ-BR-043-09 | DZ-SET-043 | 355 | 16 | 2 | 8 | 7 |
+| DZ-BR-043-15 | DZ-SET-043 | 355 | 25 | 3 | 15 | — |
+| DZ-BR-044-10 | DZ-SET-044 | 161 | 10 | 3 | 14 | — |
+| DZ-BR-044-11 | DZ-SET-044 | 24 | — | — | 12 | — |
+| DZ-BR-044-07 | DZ-SET-044 | 161 | 14 | 5 | 15 | 2 |
+| DZ-BR-045-13 | DZ-SET-045 | 207 | 13 | 4 | 9 | 8 |
+| DZ-BR-045-01 | DZ-SET-045 | 544 | 26 | 7 | 10 | 10 |
+| DZ-BR-045-09 | DZ-SET-045 | 355 | 16 | 2 | 8 | 7 |
+| DZ-BR-045-07 | DZ-SET-045 | 161 | 14 | 5 | 15 | 2 |
+| DZ-BR-046-03 | DZ-SET-046 | 139 | 10 | 3 | 6 | 4 |
+| DZ-BR-046-14 | DZ-SET-046 | 177 | 14 | — | 3 | 12 |
+| DZ-BR-046-13 | DZ-SET-046 | 207 | 13 | 4 | 9 | 8 |
+| DZ-BR-047-03 | DZ-SET-047 | 139 | 10 | 3 | 6 | 4 |
+| DZ-BR-047-04 | DZ-SET-047 | 171 | 16 | 3 | 24 | — |
+| DZ-BR-047-05 | DZ-SET-047 | 53 | 8 | 1 | 16 | — |
+| DZ-BR-048-15 | DZ-SET-048 | 355 | 25 | 3 | 15 | — |
+| DZ-BR-048-09 | DZ-SET-048 | 355 | 16 | 2 | 8 | 7 |
+| DZ-BR-048-03 | DZ-SET-048 | 139 | 10 | 3 | 6 | 4 |
+| DZ-BR-049-04 | DZ-SET-049 | 171 | 16 | 3 | 24 | — |
+| DZ-BR-049-05 | DZ-SET-049 | 53 | 8 | 1 | 16 | — |
+| DZ-BR-049-06 | DZ-SET-049 | 61 | 8 | 1 | 14 | 1 |
+| DZ-BR-049-03 | DZ-SET-049 | 139 | 10 | 3 | 6 | 4 |
+| DZ-BR-050-03 | DZ-SET-050 | 139 | 10 | 3 | 6 | 4 |
+| DZ-BR-050-14 | DZ-SET-050 | 177 | 14 | — | 3 | 12 |
+| DZ-BR-050-15 | DZ-SET-050 | 355 | 25 | 3 | 15 | — |
+| DZ-BR-051-04 | DZ-SET-051 | 171 | 16 | 3 | 24 | — |
+| DZ-BR-051-05 | DZ-SET-051 | 53 | 8 | 1 | 16 | — |
+| DZ-BR-051-06 | DZ-SET-051 | 61 | 8 | 1 | 14 | 1 |
+| DZ-BR-051-13 | DZ-SET-051 | 207 | 13 | 4 | 9 | 8 |
+| DZ-BR-052-07 | DZ-SET-052 | 161 | 14 | 5 | 15 | 2 |
+| DZ-BR-052-09 | DZ-SET-052 | 355 | 16 | 2 | 8 | 7 |
+| DZ-BR-052-13 | DZ-SET-052 | 207 | 13 | 4 | 9 | 8 |
+| DZ-BR-052-08 | DZ-SET-052 | 165 | 12 | 2 | 13 | — |
+| DZ-BR-053-03 | DZ-SET-053 | 139 | 10 | 3 | 6 | 4 |
+| DZ-BR-053-14 | DZ-SET-053 | 177 | 14 | — | 3 | 12 |
+| DZ-BR-053-02 | DZ-SET-053 | 49 | — | 4 | 10 | — |
+| DZ-BR-054-10 | DZ-SET-054 | 161 | 10 | 3 | 14 | — |
+| DZ-BR-054-11 | DZ-SET-054 | 24 | — | — | 12 | — |
+| DZ-BR-054-12 | DZ-SET-054 | 160 | 12 | 2 | 12 | — |
+| DZ-BR-054-08 | DZ-SET-054 | 165 | 12 | 2 | 13 | — |
+| DZ-BR-055-07 | DZ-SET-055 | 161 | 14 | 5 | 15 | 2 |
+| DZ-BR-055-08 | DZ-SET-055 | 165 | 12 | 2 | 13 | — |
+| DZ-BR-055-09 | DZ-SET-055 | 355 | 16 | 2 | 8 | 7 |
+| DZ-BR-055-13 | DZ-SET-055 | 207 | 13 | 4 | 9 | 8 |
+| DZ-BR-055-01 | DZ-SET-055 | 544 | 26 | 7 | 10 | 10 |
+| DZ-BR-056-04 | DZ-SET-056 | 171 | 16 | 3 | 24 | — |
+| DZ-BR-056-05 | DZ-SET-056 | 53 | 8 | 1 | 16 | — |
+| DZ-BR-056-03 | DZ-SET-056 | 139 | 10 | 3 | 6 | 4 |
+| DZ-BR-057-03 | DZ-SET-057 | 139 | 10 | 3 | 6 | 4 |
+| DZ-BR-057-14 | DZ-SET-057 | 177 | 14 | — | 3 | 12 |
+| DZ-BR-057-13 | DZ-SET-057 | 207 | 13 | 4 | 9 | 8 |
+| DZ-BR-058-15 | DZ-SET-058 | 355 | 25 | 3 | 15 | — |
+| DZ-BR-058-09 | DZ-SET-058 | 355 | 16 | 2 | 8 | 7 |
+| DZ-BR-058-13 | DZ-SET-058 | 207 | 13 | 4 | 9 | 8 |
+| DZ-BR-059-07 | DZ-SET-059 | 161 | 14 | 5 | 15 | 2 |
+| DZ-BR-059-08 | DZ-SET-059 | 165 | 12 | 2 | 13 | — |
+| DZ-BR-059-09 | DZ-SET-059 | 355 | 16 | 2 | 8 | 7 |
+| DZ-BR-059-10 | DZ-SET-059 | 161 | 10 | 3 | 14 | — |
+| DZ-BR-060-15 | DZ-SET-060 | 355 | 25 | 3 | 15 | — |
+| DZ-BR-060-01 | DZ-SET-060 | 544 | 26 | 7 | 10 | 10 |
+| DZ-BR-060-09 | DZ-SET-060 | 355 | 16 | 2 | 8 | 7 |
+| DZ-BR-060-02 | DZ-SET-060 | 49 | — | 4 | 10 | — |
+| DZ-BR-061-04 | DZ-SET-061 | 171 | 16 | 3 | 24 | — |
+| DZ-BR-061-05 | DZ-SET-061 | 53 | 8 | 1 | 16 | — |
+| DZ-BR-061-06 | DZ-SET-061 | 61 | 8 | 1 | 14 | 1 |
+| DZ-BR-062-03 | DZ-SET-062 | 139 | 10 | 3 | 6 | 4 |
+| DZ-BR-062-14 | DZ-SET-062 | 177 | 14 | — | 3 | 12 |
+| DZ-BR-062-15 | DZ-SET-062 | 355 | 25 | 3 | 15 | — |
+| DZ-BR-063-03 | DZ-SET-063 | 139 | 10 | 3 | 6 | 4 |
+| DZ-BR-063-04 | DZ-SET-063 | 171 | 16 | 3 | 24 | — |
+| DZ-BR-063-05 | DZ-SET-063 | 53 | 8 | 1 | 16 | — |
+| DZ-BR-063-14 | DZ-SET-063 | 177 | 14 | — | 3 | 12 |
+| DZ-BR-064-04 | DZ-SET-064 | 171 | 16 | 3 | 24 | — |
+| DZ-BR-064-05 | DZ-SET-064 | 53 | 8 | 1 | 16 | — |
+| DZ-BR-064-06 | DZ-SET-064 | 61 | 8 | 1 | 14 | 1 |
+| DZ-BR-064-09 | DZ-SET-064 | 355 | 16 | 2 | 8 | 7 |
+| DZ-BR-065-04 | DZ-SET-065 | 171 | 16 | 3 | 24 | — |
+| DZ-BR-065-09 | DZ-SET-065 | 355 | 16 | 2 | 8 | 7 |
+| DZ-BR-065-15 | DZ-SET-065 | 355 | 25 | 3 | 15 | — |
+| DZ-BR-066-10 | DZ-SET-066 | 161 | 10 | 3 | 14 | — |
+| DZ-BR-066-11 | DZ-SET-066 | 24 | — | — | 12 | — |
+| DZ-BR-066-04 | DZ-SET-066 | 171 | 16 | 3 | 24 | — |
+| DZ-BR-066-06 | DZ-SET-066 | 61 | 8 | 1 | 14 | 1 |
+| DZ-BR-067-07 | DZ-SET-067 | 161 | 14 | 5 | 15 | 2 |
+| DZ-BR-067-09 | DZ-SET-067 | 355 | 16 | 2 | 8 | 7 |
+| DZ-BR-067-06 | DZ-SET-067 | 61 | 8 | 1 | 14 | 1 |
+| DZ-BR-068-13 | DZ-SET-068 | 207 | 13 | 4 | 9 | 8 |
+| DZ-BR-068-01 | DZ-SET-068 | 544 | 26 | 7 | 10 | 10 |
+| DZ-BR-068-14 | DZ-SET-068 | 177 | 14 | — | 3 | 12 |
+| DZ-BR-068-09 | DZ-SET-068 | 355 | 16 | 2 | 8 | 7 |
+| DZ-BR-069-10 | DZ-SET-069 | 161 | 10 | 3 | 14 | — |
+| DZ-BR-069-11 | DZ-SET-069 | 24 | — | — | 12 | — |
+| DZ-BR-069-12 | DZ-SET-069 | 160 | 12 | 2 | 12 | — |
+| DZ-BR-069-08 | DZ-SET-069 | 165 | 12 | 2 | 13 | — |
+| DZ-BR-070-01 | DZ-SET-070 | 544 | 26 | 7 | 10 | 10 |
+| DZ-BR-070-14 | DZ-SET-070 | 177 | 14 | — | 3 | 12 |
+| DZ-BR-070-13 | DZ-SET-070 | 207 | 13 | 4 | 9 | 8 |
+| DZ-BR-070-02 | DZ-SET-070 | 49 | — | 4 | 10 | — |
+| DZ-BR-071-04 | DZ-SET-071 | 171 | 16 | 3 | 24 | — |
+| DZ-BR-071-05 | DZ-SET-071 | 53 | 8 | 1 | 16 | — |
+| DZ-BR-071-06 | DZ-SET-071 | 61 | 8 | 1 | 14 | 1 |
+| DZ-BR-072-13 | DZ-SET-072 | 207 | 13 | 4 | 9 | 8 |
+| DZ-BR-072-15 | DZ-SET-072 | 355 | 25 | 3 | 15 | — |
+| DZ-BR-072-01 | DZ-SET-072 | 544 | 26 | 7 | 10 | 10 |
+| DZ-BR-073-07 | DZ-SET-073 | 161 | 14 | 5 | 15 | 2 |
+| DZ-BR-073-08 | DZ-SET-073 | 165 | 12 | 2 | 13 | — |
+| DZ-BR-073-09 | DZ-SET-073 | 355 | 16 | 2 | 8 | 7 |
+| DZ-BR-073-13 | DZ-SET-073 | 207 | 13 | 4 | 9 | 8 |
+| DZ-BR-074-03 | DZ-SET-074 | 139 | 10 | 3 | 6 | 4 |
+| DZ-BR-074-07 | DZ-SET-074 | 161 | 14 | 5 | 15 | 2 |
+| DZ-BR-074-14 | DZ-SET-074 | 177 | 14 | — | 3 | 12 |
+| DZ-BR-075-03 | DZ-SET-075 | 139 | 10 | 3 | 6 | 4 |
+| DZ-BR-075-15 | DZ-SET-075 | 355 | 25 | 3 | 15 | — |
+| DZ-BR-075-04 | DZ-SET-075 | 171 | 16 | 3 | 24 | — |
+| DZ-BR-076-04 | DZ-SET-076 | 171 | 16 | 3 | 24 | — |
+| DZ-BR-076-05 | DZ-SET-076 | 53 | 8 | 1 | 16 | — |
+| DZ-BR-076-06 | DZ-SET-076 | 61 | 8 | 1 | 14 | 1 |
+| DZ-BR-076-09 | DZ-SET-076 | 355 | 16 | 2 | 8 | 7 |
+| DZ-BR-077-13 | DZ-SET-077 | 207 | 13 | 4 | 9 | 8 |
+| DZ-BR-077-15 | DZ-SET-077 | 355 | 25 | 3 | 15 | — |
+| DZ-BR-077-01 | DZ-SET-077 | 544 | 26 | 7 | 10 | 10 |
+| DZ-BR-078-10 | DZ-SET-078 | 161 | 10 | 3 | 14 | — |
+| DZ-BR-078-11 | DZ-SET-078 | 24 | — | — | 12 | — |
+| DZ-BR-078-12 | DZ-SET-078 | 160 | 12 | 2 | 12 | — |
+| DZ-BR-078-08 | DZ-SET-078 | 165 | 12 | 2 | 13 | — |
+| Total | | 58506 | 3850 | 793 | 3420 | 1017 |
+
+**GM ONLY — END**
