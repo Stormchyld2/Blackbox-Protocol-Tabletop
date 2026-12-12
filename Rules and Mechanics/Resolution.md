@@ -13,6 +13,8 @@ Source: [Rules/Foundation/R01-R06-CORE-RESOLUTION.md](https://github.com/Stormch
 ## Core resolution specification — audit items 2.1–2.6
 Status: delegated working rules, subject to playtest. Owns universal resolution; combat, psychology and project-specific systems reference these rules rather than duplicate them.
 ### R01 Direct attribute checks
+Read Base + signed Modifier once ([Attributes](Attributes.md)). Base 65 with +3 gives 68. A challenging −10 check then targets 58. The signed adjustment is already included in 68.
+
 Use full effective attribute for uncertain raw capacity (STR lifting within plausible limits, CON resisting physical strain, WIL maintaining composure, PER noticing an immediate stimulus, DEX reflex, INT reasoning, PRE raw social presence). Use skill when learned technique materially determines outcome. No substitution merely to obtain higher target. GM determines applicability and stakes before roll. Apply difficulty and distinct contextual modifiers once, clamp 1–99; impossible and routine actions resolved without roll. Same degrees and opposed rules as skills. Example STR65 challenging -10 gives55; roll22 strong. Deception normally opposed by appropriate learned skill (pending 3.2), or PER for immediate observation; never automatically reveals truth. 
 ### R02 Assistance, retries and extended checks
 One lead rolls; up to two relevant helpers each grant +5 if able to materially contribute, total +10. No helper roll for routine contribution; if independent risky task needed resolve separately, do not also award bonus for same contribution. Helpers share applicable consequences. No assistance where space, knowledge or circumstances prevent it. Example skill55 plus two helpers and difficult -20 gives45.
