@@ -796,3 +796,26 @@ Use the existing character inventory or shared stores record; track one authorit
 | Heavily burdened | Above 1.5 |
 
 Carrying reference uses F17A effective capacity C′, including its Athletics adjustment and ounce rounding. Base capacity is effective STR × 1.10231 lb. Example STR 50 without Athletics adjustment gives 55 lb 1 oz; 60 lb carried is burdened. F17A also owns the four sheet encumbrance bands and movement restrictions. Include carried containers and contents once; exclude remote stock. Reference is not a hard maximum; adjudicate feasibility and zero reference separately. Apply load consequences once, not as a second travel modifier.
+
+
+---
+
+**GM ONLY — BEGIN**
+
+## Hazard and animal catalogue outline (Proposed)
+- Exposure and environmental dangers: introduce the F19C Core procedure by reference. Catalogue H-01–H-06 and H-13–H-18 for weather, terrain, fire, water and movement; H-07–H-12 and H-19–H-22 for contamination, infrastructure, machinery, disease and visibility. Each entry records signs, feasible avoidance, existing harm profile, interval declaration and mitigation. Include suffocation and radiation as F19C references, not new numbered catalogue entries or real-world exposure tables.
+- Animals and livestock: reproduce AN-01–AN-12 as provisional fictional profiles, indexed by behavior and use. Horses alone support riding; F19A owns mounted, draft and pack travel. Other animals retain existing roles. No new wildlife.
+- Cross-reference F13 exposure, F12B conditions, F20 consumption, F19B exertion and F14 pressure; do not repeat their arithmetic as competing rules. Keep research data separate from fictional game statistics.
+- F36: test whether players can identify hazards and make meaningful choices, and whether catalogue lookup remains quick.
+
+## Block 4 catalogue completion (Proposed)
+### Horse travel, draft and pack transport
+F19A owns gait, animal stamina, load, handling, feed and rest; F19B owns foot speed and exertion. Horses are the only supported mounts (owner-approved); cattle remain draft animals and dogs/goats/sheep retain non-mounted roles. Organize entries by riding, pack, draft and herd travel, with a route record and cross-reference to F17 load and F20 supplies. Preserve F19A's existing proposed values; no new species or travel calibration.
+
+### Disease and illness
+Use F20A's existing D-01–D-12 entries. Catalogue fields: fictional exposure route, potency, contagion difficulty, incubation, interval/count, effect, treatment, prevention and ends/reassessment. Refer to F13 for resistance/harm and recovery, F20 for resources, F24 for settlement events and F14 for stress. No medical guidance or new real-world statistics. The twelve disease profiles are owner-approved; unreviewed granular parameters remain proposed. Under the approved recovery reconciliation, normal F14 stress recovery applies whenever rest qualifies. Sleepless may prevent eligible rest; its proposed halved eight-hour stamina recovery is physical only, not a stress-recovery exception. F36 tests interval pacing, recovery and supply choices. No new diseases, thresholds or effects.
+
+## Blocks 5–6 applications
+Use F19D exploration and regional map guidance for unfamiliar terrain, F10A for work and learning during downtime, and F22A for homes, farms and workshops. F19/F20/F21/F22 retain travel, supplies, production and service ownership. Do not duplicate movement rates or introduce a new regional currency.
+
+**GM ONLY — END**
