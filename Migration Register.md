@@ -770,3 +770,20 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `Rules/GLOSSARY-AND-RULES-INDEX.md` — `b985f9dc7a714561f1aa57527bf817e81630a287`
 
 Destination `Rules and Mechanics/Game Foundations.md`, commit `e72cc5010a4ba98e934e520f6d216a6723dfcc8d`. Complete file readback matched the submitted text at the commit and on main. Retained definitions, rule ownership, historical updates and proposed references including N-011. Software terminology, automatic job generation, tests and widget references omitted. Source-relative pointers and different historical rulings remain unreconciled. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover C4 Dead Zone vessel specifications — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `World/Equipment-and-Commerce/DZ-WATER-VESSELS.json` — `e5b2ad4ced41053d366bef537395d2e8b7443581`
+
+Destination `Rules and Mechanics/Inventory Rules.md`, commit `b2d89cafb214960de175f8881c0d7e5b55ceb3e7`. Complete file readback matched the submitted text at the commit and on main. Three vessel records including construction, capacity, empty and full mass, mass basis and five transfer rules. C3 mass constant retained. Formatted for paper. File metadata excluded.
+
+Source evidence in record order, as cited in the pinned file. No external verification performed.
+
+- **Sources** — https://howdybrewer.com/products/30-gallon-american-oak-wood-barrel (60 lb) · https://www.piwine.com/american-oak-barrel-30-gallon.html (78 lb) · https://morewinemaking.com/products/ak-american-oak-barrel-30-gal.html (85 lb)
+
+- **Sources** — Core catalogue EXP-0063: Food storage container, 12 qt (24 oz) · Core catalogue EXP-1430: Food-grade storage bucket, 5 gal (40 oz) · https://www.webstaurantstore.com/1-gallon-128-oz-translucent-hdpe-jug-with-handle/500JBM050G.html · https://www.walmart.com/ip/101307158
+
+- **Sources** — Core catalogue EXP-1430: Food-grade storage bucket, 5 gal (40 oz) Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
