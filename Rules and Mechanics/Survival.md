@@ -166,3 +166,60 @@ Availability of paid work (RF-76), land access (RF-77), tenant sizing (RF-75), c
 ## 6. Decision DR-26B (2026-12-09)
 **B2 household production is approved as the preferred supplemental subsistence direction; B1 in-kind compensation is deferred** and kept as a possible future employment-contract mechanic. Do not add daily rations to wages, change crew costs or change rental calculations. The B2 procedure is written as provisional documentation in F20D. Neither proposal's numbers are authorized.
 
+
+
+---
+
+## Packaged rations — product references
+
+- **Decision** — C1 Option A and C2 (author, 2026-12-10): ration units = total edible energy in kcal / 2,000; EQ-077 = 1.8; EQ-078 standardized to the canned kidney-bean median, 0.172125 per can and 2.0655 per twelve-can case.
+- **Method** — Ration units = total edible energy of the package in kcal divided by 2,000 (F20A 5a). A package weight, a serving count or an advertised survival duration never sets the ration quantity. Fractions are kept; Standard half-ration supply and Advanced fractional accounting apply unchanged; a partly consumed package keeps its gross catalogue mass until it is empty.
+
+### Records
+
+#### EQ-077 · Emergency food rations (pack)
+
+- **Archetype** — EQ-077
+- **Applies To** — SKU-EQ-077 · SKU-0305 · SKU-0306 · SKU-0307 · SKU-0308
+- **Name** — Emergency food rations (pack)
+- **Status** — approved
+- **Approval** — Author authorization 2026-12-10 for correctly derived, sourced values (C1 Option A)
+- **Catalogue Gross Mass Oz** — 32
+- **Reference Product** — Emergency ration pack of nine 400 kcal bars (the 3,600 kcal size of the common 2,400/3,600 kcal emergency ration lines)
+- **Bars Per Pack** — 9
+- **kcal Per Bar** — 400
+- **Total kcal** — 3600
+- **Net Product Mass G** — 756
+- **Net Product Mass Oz** — 26.67
+- **Ration Units Per Package** — 1.8
+- **Calculation** — 9 bars x 400 kcal = 3,600 kcal; 3,600 / 2,000 = 1.8 ration units
+- **Not Ration Quantities** — The nine bars are servings, not ration units; the 72-hour or three-day label (3 bars, 1,200 kcal a day) is an advertised duration, not three ration units.
+- **Variation** — Sizes of the same line: 1,200 kcal (0.6), 2,400 kcal (1.2), 3,600 kcal (1.8). The 3,600 kcal pack is the reference because its net mass (1.6 lb) fits the archetype's 2 lb gross catalogue mass; a 2,400 kcal pack nets about 1.07 lb.
+
+#### EQ-078 · Canned food (case)
+
+- **Archetype** — EQ-078
+- **Applies To** — SKU-EQ-078 · SKU-0309 · SKU-0310 · SKU-0311 · SKU-0312
+- **Name** — Canned food (case)
+- **Status** — approved
+- **Approval** — Author decision 2026-12-10 (C2): kidney-bean median is the standardized EQ-078 reference
+- **Catalogue Gross Mass Oz** — 192
+- **Cans** — 12
+- **Gross Mass Per Can Oz** — 16
+- **Reference Product** — Canned red kidney beans, solids and liquids, 15 oz (425 g) can (USDA FDC 175195, 81 kcal per 100 g)
+- **kcal Per Can** — 344.25
+- **Ration Units Per Can** — 0.172125
+- **Total kcal** — 4131
+- **Ration Units Per Package** — 2.0655
+- **Calculation** — 425 g x 81 kcal/100 g = 344.25 kcal a can; 344.25 / 2,000 = 0.172125 ration units; x 12 cans = 4,131 kcal = 2.0655 ration units a case
+- **Not Ration Quantities** — A can is not one ration unit and a case is not twelve; servings per can and label serving counts are not ration quantities.
+- **Specific Products** — A product with established nutritional values may use its own canonical conversion (contents kcal / 2,000); the standardized reference applies when the catalogue item is a generic canned food case.
+- **Selection Rationale** — Observed variation among representative cans is 0.09936 (chicken noodle soup) to 0.25075 (chili with beans) ration units a can, 2.5 times. The kidney-bean can is the median and rests on an authoritative nutrient database, so it is the standardized reference; the spread is documented, not averaged.
+
+##### Variation Candidates
+
+| Product | Contents G | kcal Per 100g | kcal Per Can | Ration Units Per Can | Per Case | Evidence |
+|---|---|---|---|---|---|---|
+| Campbell's Chunky Chicken Noodle Soup, 15.25 oz | 432 | 46 | 198.72 | 0.0993600 | 1.19232 | See register |
+| Canned red kidney beans, solids and liquids, 15 oz (425 g) can | 425 | 81 | 344.25 | 0.172125 | 2.0655 | See register |
+| Southgate Chili with Beans, 15 oz (425 g) | 425 | 118 | 501.5 | 0.25075 | 3.009 | See register |
