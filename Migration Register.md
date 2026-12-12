@@ -787,3 +787,30 @@ Source evidence in record order, as cited in the pinned file. No external verifi
 - **Sources** — Core catalogue EXP-0063: Food storage container, 12 qt (24 oz) · Core catalogue EXP-1430: Food-grade storage bucket, 5 gal (40 oz) · https://www.webstaurantstore.com/1-gallon-128-oz-translucent-hdpe-jug-with-handle/500JBM050G.html · https://www.walmart.com/ip/101307158
 
 - **Sources** — Core catalogue EXP-1430: Food-grade storage bucket, 5 gal (40 oz) Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover C1 and C2 packaged ration evidence — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `World/Equipment-and-Commerce/PACKAGED-FOOD-RATIONS.json` — `e5bd6fe4461b3d061d1f65d8a8d9021582932952`
+
+Destination `Rules and Mechanics/Survival.md`, commit `291c22155be7c2c887ec7eda614708dd16af7c5f`. Complete file readback matched the submitted text at the commit and on main. Extends the existing F20 rule with SKU applicability, product and weight distinctions, reference calculations and three can alternatives. Existing F20 procedure remains in place. Source lists 1.6 lb alongside 756 g. No conversion corrected. Formatted for paper. File metadata excluded.
+
+Source evidence in record order, as cited in the pinned file. No external verification performed.
+
+##### Sources
+
+| Title | Url | Facts |
+|---|---|---|
+| Emergency Food Rations, 5-Year Shelf Life Survival Bars (Canadian Red Cross store) | https://products.redcross.ca/products/3600-calorie-food-ration | 2,400 kcal (6 bars) and 3,600 kcal (9 bars) packs |
+| 3600 Calorie 72HOURS Emergency Food Ration | https://72hours.ca/collections/all/products/3600-calorie-72hours-emergency-food-ration | 9 bars of 400 kcal, 3,600 kcal, product weight 1.6 lb (756 g) |
+| Mainstay Emergency Food Rations (Aircraft Spruce) | https://www.aircraftspruce.com/catalog/pspages/emergencyfood.php | 3,600 kcal pack of nine 400 kcal portions |
+
+
+
+https://world.openfoodfacts.org/product/0051000148803/campbell-s-chunky-chicken-noodle-soup
+
+https://fdc.nal.usda.gov/portal-data/external/175195
+
+https://world.openfoodfacts.org/product/0071846922436 Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
