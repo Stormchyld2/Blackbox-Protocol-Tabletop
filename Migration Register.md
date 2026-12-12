@@ -968,3 +968,12 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `World/Equipment-and-Commerce/VETERINARY-ARCHETYPE.proposed.json` — `f8b85c62154b8296ce9a40bc5ebe8d0bd03a77c6`
 
 Destination `Rules and Mechanics/Inventory Rules.md`, commit `042a3d0324cb26d02bff5d47f1943beedcaa41a5`. Complete file readback matched the submitted text at the commit and on main. The proposed 96 oz, 13 h, 8.12 BVU version with price range differs from DR-17 at 60 oz, 9 h, 5.62 BVU and no dollar price. Component, availability and O-080 differences preserved. No selection, sum correction or price supplied. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover the approved 2051 supplier directory — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `data/dead-zone/supplier-branches.json` — `ac00c186144cf35e1258ee41bfe8bbb4a62abe2e`
+
+Destination `Inventory/Dead Zone Inventory.md`, commit `226979ebea6896086ee7f74caacd7d682e4ce14c`. Complete file readback matched the submitted text at the commit and on main. Verified 15 chains, 78 settlements, 283 distinct branch IDs and every chain-to-inventory reference. Preserved existing listing and approval statuses separately. H05.06B is the historical source. No stock, pricing, private identity or political control inferred. Master inventory contents remain outstanding. Separate blocker: public-repository review prevented the H05.06B history addition. H05.06C also deferred on that file. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
