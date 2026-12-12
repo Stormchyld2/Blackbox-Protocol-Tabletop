@@ -618,3 +618,12 @@ Source: `Stormchyld2/Blackbox-Protocol` at `c7802a998b21f92d883dadb69f96e56fb7d1
 - `Development/Audits/H05-G06-TERRITORIAL-JURISDICTION.md` — `0235ba8982d3c8a080f6a3e1cae76e7b7bbf073c`
 
 Preserved the G03 exception for independent successor administrations, G06 approval, six relationship definitions, unknown status, overlapping relationships and atlas layer limits. Existing regional profiles, office and jurisdiction records, Heritage and Cape Breakwater qualifications and Antarctic caveat left in place without a second copy. No new seats assigned. Unlisted seats, office dates, consent histories, unknown affiliations and precise political boundaries remain unspecified. Temporary GM boundaries pending Step 2. Source tables have not undergone editorial reconciliation. No faction-standing changes or source edits.
+
+
+### Recover hazard and animal catalogues — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `World/Setting/HAZARDS-AND-ANIMALS.md` — `7a4fa051a88b552bd3d90cebfc93c3df962cac57`
+
+Destination `Worldbuilding/Hazards and Animals.md`, commit `50258d233b195c483fbae85add7f493d1832522f`. Complete file readback matched the submitted text at the commit and on main. All H-01–H-22 and AN-01–AN-12 rows and the F19C travel cross-reference retained verbatim. Approved direction, statistics provisional pending playtest. No changes to travel or harm rules. Temporary GM-only boundaries pending review. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
