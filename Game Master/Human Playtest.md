@@ -11,7 +11,7 @@
 2. Use printed rules, sheets, dice and notes.
 3. **Standard first.** Every track starts at the Standard preset. Advanced encumbrance appears only in Session C2 and the preset stage.
 4. **Scenario inputs are fixtures, not rules.** Targets, stock sizes and NPC decisions marked ASSUMED are inputs the GM may change; record any change.
-5. **Preserve open items.** RF-103 (ration and water mass) and RF-104 (animal water realism) stay open. Do not assign values. Where RF-103 prevents a calculation, record "RF-103 limit" and stop that calculation.
+5. **Use the approved water references.** See Inventory Rules §7 item 3 and Travel and Environment §6a. Where an item lacks mass data, record the gap and stop only that calculation. Never convert generic food rations to mass.
 6. **Known text conflict (RF-105):** GM-09 and F28 still describe the Standard shortage count as "integer ticks". The governing Standard rule is the whole-day lookup in DESIGN-NOTES 7.3 as restated in F20: half a ration or more counts as supplied, four consecutive fully supplied days remove one counted day, thresholds water 2/3/5 days and food 4/7/21 days, flat 5 stamina per unmet category per day. Use that lookup and log any confusion as a usability finding.
 7. **Disclosure.** Players receive only player-facing material. GM-only history and classified background are never shown or mentioned.
 
@@ -142,11 +142,11 @@ Stop at the time limit even mid-scene. Write down the state so the next session 
 
 **Materials:** pregens C-1 Wilderness Guide, C-2 Settlement Nurse, C-3 General Mechanic, C-4 Subsistence Farmer (file 08); Dead Zone era start card and days-of-supply card (file 06); trackers (survival and supply); GM-08, GM-09, GM-10; the Dead Zone catalogue (DEAD ZONE CATALOGUE) and the Core catalogue records it shares; forms in file 01.
 
-**Known limits that the GM must not fill by improvisation.** (RF-103) No approved mass exists for one ration unit, for a quart of water, for the contents of a vessel, or for a local item without a catalogue mass; Dead Zone food has no approved packaged-food mass. (RF-104) The F19A animal water figures (horse 4 units) are unreconciled with the one-quart planning unit. When a procedure needs one of these, the GM states "RF-103 limit" or "RF-104 observation", records it on the findings log, and either uses an item that has a catalogue mass or skips that step. Nothing in this package supplies such a value.
+**Water and food (RF-103/104).** In Standard count vessels as items. In Advanced and Simulation use 33.6 oz per US quart actually carried, plus the empty vessel once. Do not add contents to a gross mass that already includes them. Use the animal table in Travel and Environment §6a. Food requires a specific approved mass. Log missing item masses without estimating.
 
 ### Session C1: Standard
 
-Standard counts **items, not pounds** (F17A). Days of supply are one number per resource derived from the stock the party holds (F20 Block 5 item 6: never a second ledger). The unit planning convention is one US quart of water = one water ration unit, with no mass (F20 Block 5 item 7).
+Standard counts **items, not pounds** (F17A). Days of supply are one number per resource derived from the stock the party holds (F20 Block 5 item 6: never a second ledger). The unit planning convention is one US quart of water = one water ration unit, with no weighing in Standard (F20 Block 5 item 7).
 
 | # | Scene (minutes) | Setup and decision points | Canonical rules | Expected mechanical procedure | Observation checkpoints |
 |---|---|---|---|---|---|
@@ -169,9 +169,9 @@ Preset change follows F28: the GM previews the affected records, the table agree
 | C2.1 | Standard resupply and return (45) | Same party and ledger as the end of C1. Resolve the return trip and one restock at Standard; record the final inventory with items, not pounds | as C1.3 and C1.2 | As C1 | Carry-over of the ledger; is the saved state enough to start the next session |
 | C2.2 | Preset switch (20) | GM proposes Advanced for encumbrance only; table agrees; GM runs the preview and records the snapshot | F28 Complexity and Optional Rules §"Changes"; F28 module manifest.v1 (option `blackbox:f28:option:f17a-encumbrance`, `moduleLifecycle`) | Detail changes, character systems and arithmetic do not; encumbrance is Advanced/Simulation detail | Was the preview understandable; anything lost in the switch |
 | C2.3 | ADVANCED DRILL: capacity and bands (30) | **Advanced exercise.** For each character, use final underlying Athletics after background choices. C′ = STR × 1.10231 lb × (1 + F17A §4 Athletics bonus), rounded down to the ounce at the end. C-1 before secondary choices has STR 55 and Athletics 32, so C′ is 970 oz (60 lb 10 oz). Count each item once against its actual carrier. Shared inventory examples: water bottle SKU-EQ-072 6 oz empty, collapsible jug SKU-EQ-073 16 oz empty, filter SKU-0281 8 oz, felling axe SKU-0125 80 oz, rope SKU-0177 32 oz, tarpaulin SKU-0185 45 oz, backpack SKU-0265 45 oz, sleeping bag SKU-0273 45 oz. Name the band | F17A Carry Capacity and Encumbrance §"2. Encumbrance bands (P)"; same file §"5. Worked example"; same file §"6. Sheet fields (all fill in)"; GM 09 SURVIVAL AND RESOURCES REFERENCE §"Equipment and load desk reference (F17)" | Unencumbered at 50% of C′ or less; Encumbered over 50% through 75% (Stealth −10); Heavily Encumbered over 75% through 100%; Overloaded over 100%. Use the exact ratio. At 1,000 oz capacity, 505 oz is Encumbered and 755 oz is Heavily Encumbered. | Arithmetic time; sheet fields enough; was the band easy to read |
-| C2.4 | ADVANCED DRILL: packages and containers (30) | **Advanced exercise.** (a) A package counts once at its gross catalogue mass; (b) a partly consumed package keeps its mass until empty; (c) an empty reusable container counts at its listed empty mass. Use only masses with a catalogue or sale-unit source: dried meat 1 lb sale unit = 16 oz; hard bread 1.7 oz each (proposed basis, observation only). **Water contents and ration units have no approved mass: the GM writes "RF-103 limit" in the water and ration lines and does not estimate** | F17A Carry Capacity and Encumbrance §"7. Rulings (2026-12-01)" item 3; REMAINING FINDINGS REGISTER 2026 12 08 row RF-103 | Packages and containers counted from their records; days of supply never turned into a mass; no estimate of contents | How many calculations the table could not finish; is the limit visible and workable |
-| C2.5 | ADVANCED DRILL: consumption and transfers (25) | **Advanced exercise.** Two days pass: the party drinks and eats from the stock, one member transfers a partly used package to another, a jug is emptied. Update the days-of-supply line and the carried mass of what has a mass; the band is re-read | as C2.3 and C2.4; F20 Survival and Resources §"Block 5: survival at the table (author direction 2026-12-09)" | Days of supply remain derived from stock; mass moves with the physical item; contents without approved mass are not tracked | Bookkeeping minutes per day versus Standard; where Advanced added no value |
-| C2.6 | Animals, water and observation (15) | If a mount or draft animal appears, record its water need as stated in F19A and compare with the planning unit **without resolving the difference** | F19A Mounts and Animal Travel; register row RF-104 | Observation only; the GM does not change the table | Does the figure look physical to the table (RF-104) |
+| C2.4 | ADVANCED DRILL: packages and containers (30) | Count a package once at gross mass until empty. Retain the empty mass of reusable containers. For a refillable water vessel use the actual fill. Test DZ-LOCAL-158 with 120 US quarts. | Inventory Rules §7 item 3 and Dead Zone water vessels | 120 × 33.6 = 4,032 oz of water. Add 1,248 oz for the barrel once, yielding 5,280 oz or 330 lb. Dried meat sold by the pound gives 16 oz per pound. Hard bread at 1.7 oz remains proposed, observation only. | Can players distinguish a gross package from a refillable vessel and flag missing item masses? |
+| C2.5 | ADVANCED DRILL: consumption and transfers (25) | **Advanced exercise.** Two days pass: the party drinks and eats from the stock, one member transfers a partly used package to another, a jug is emptied. Update the days-of-supply line and the carried mass of what has a mass; the band is re-read | as C2.3 and C2.4; F20 Survival and Resources §"Block 5: survival at the table (author direction 2026-12-09)" | Days of supply remain derived from stock; mass moves with the physical item; subtract 33.6 oz per quart removed and retain the empty jug. Flag unsupported item masses | Bookkeeping minutes per day versus Standard; where Advanced added no value |
+| C2.6 | Animal water (15) | Plan four days for one horse. Record daily consumption separately from water loaded. | Travel and Environment §6a (RF-104) | 36 US quarts per day × 4 = 144 quarts. The four food units per day are separate. Count only water actually carried toward load. | Did players distinguish resupply from carried stock? |
 | C2.7 | Close (20) | Forms; Standard versus Advanced bookkeeping comparison (matrix in file 05) | file 01; file 05 | | |
 
 **Crafting and construction.** Only the ordinary one-check hut in C1.6 is included. Staged construction, mixed-crew valuation and materials takeoffs are excluded because their quantities depend on proposed values that this package does not rely on.
@@ -266,11 +266,11 @@ The recovery rule is in the manifest (`moduleLifecycle.recoveryPolicy`): explici
 | Campaign year | ____ (2046–2051; the catalogue date filter applies, F17B) |
 | Kit | Occupation kit (free); contents in file 08 |
 | Water price held | 0.5 BVU per US quart |
-| Water planning unit | One US quart = one water ration unit; no mass; not a physiological standard |
+| Water planning unit | One US quart = one water ration unit; 2.1 lb when carried in mass modes; not a physiological standard |
 | Days of supply | Food ___ days, Water ___ days (derived from stock) |
 | Standard load | Count items, not pounds |
 | Advanced load | Capacity C′ = STR × 1.10231 lb × (1 + F17A §4 Athletics bonus), rounded down to the ounce at the end; compare the unrounded ratio to 50%, 75% and 100%, moving up only when a threshold is exceeded; package at gross catalogue mass; empty reusable container at listed empty mass |
-| RF-103 limits | No approved mass for a ration unit, a quart of contents or a local item without a catalogue mass: write "RF-103 limit", do not estimate |
+| RF-103 limits | Water contents weigh 2.1 lb per US quart in mass modes. No universal food mass. Flag items without a specific mass. |
 | Local candidates | Assess and activate per F17C; no R11 default |
 
 ### 4. Deprivation quick card (Standard, all eras)
@@ -312,11 +312,11 @@ A day with at least half a ration counts as supplied. Four consecutive fully sup
 | Encumbrance (Advanced) | not run | not run | C2.3 to C2.5 |
 | Preset activation and recovery | file 05 | file 05 | file 05 |
 
-### 2. Unresolved scenario blockers (none stops a session)
+### 2. Scenario rulings and remaining limits
 | Id | Limit | How the package handles it |
 |---|---|---|
-| RF-103 | No approved mass per ration unit, per quart of contents, or for local items without a catalogue mass | Drill uses only catalogue and sale-unit masses; contents written as "RF-103 limit"; never estimated |
-| RF-104 | F19A animal water (horse 4 units) not reconciled with the one-quart planning unit | Observation point C2.6 only |
+| RF-103 | Water mass resolved. Food depends on specific item data. | C2.4 uses actual fill plus tare. Log unsupported food calculations. |
+| RF-104 | Animal water resolved by F19A §6a | Use the seven daily values and retain fractions. |
 | RF-105 | Corrected 2026-12-09 (wording only): GM-09 and F28 now describe the Standard whole-day lookup. The Quick Start and Casual labels and some historical notes may still say ticks | The package uses the whole-day lookup; the GM notes any older tick wording a participant reads |
 | RF-12 | Dead Zone food conversions are Proposed | Not used as rules; observation only |
 | Proposed | Proposed options from F19A, F19C and F19D, F20A (Disease) granular procedures, F23A helpers and F28A Resolve numbers are off | Not exercised |
@@ -412,7 +412,7 @@ No blocker stops the session once this kit is used. The table records what an un
 | F-A1-5 | GM-14 §1 | Read the preset line | Six presets | Lists four | Low | Note only; proposal for author |
 | F-A1-6 | OCCUPATION-PACKAGES "Suggested primary general allocation" versus F07.1 7.1.7 | Create an investigator | One reading | "Suggested" may read as optional | Low | Kit tells creators to use the listed allocation exactly; clarification is a proposal for author |
 
-RF-103 and RF-104 do not touch A1 and stay open and nonblocking; RF-105 stays closed. **Human validation required for:** creation time and error rate, whether novices find the data, parallel pregen check, route finding, difficulty selection time, attitude versus check, monthly-line comprehension.
+The water rulings for RF-103 and RF-104 do not affect A1; RF-105 stays closed. **Human validation required for:** creation time and error rate, whether novices find the data, parallel pregen check, route finding, difficulty selection time, attitude versus check, monthly-line comprehension.
 
 ### 6. Scenario script: "The missing delivery driver" (all content is an assumption)
 **Premise.** Ruben Alvarado, a courier for Harlan Courier & Freight, did not report after his last stop two days ago. His employer wants him found before reporting him to the police at the end of the week (pressure and clock).
