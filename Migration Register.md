@@ -823,3 +823,12 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `World/Equipment-and-Commerce/DZ-FOOD-ENERGY-BASIS.proposed.json` — `ec7cb4aceca631e18f6dbdf98043a6603b63d9d8`
 
 Destination `Rules and Mechanics/Survival.md`, commit `0e24159ca4e02e6fb9bd79412350059bf77190df`. Complete file readback matched the submitted text at the commit and on main. Preserved 26 records, 31 variant rows, four earlier interpretations, conditional cases and counts. Filename retains proposed suffix but embedded C5 status reports approval. The count of four by identified contents overlaps or exceeds a simple partition of 26 with 23 energy and two non-food records. Not reconciled. Formatted for paper. File metadata excluded. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover proposed DR-04 food price comparisons — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `World/Equipment-and-Commerce/DZ-FOOD-PRICE-COMPARISON.proposed.json` — `95c195c573603581299e9798149d7dddfe7ae8cb`
+
+Destination `Rules and Mechanics/Economics and Trade.md`, commit `36bfe5304880a428a774f0de4de1185c38cb5b83`. Complete file readback matched the submitted text at the commit and on main. 42 observations including 39 conversions. Dried food without identified contents and in-shell shellfish remain unresolved. Salt is not applicable. Kept historical assumptions separate from C5 approvals. No prices changed. Formatted for paper. File metadata excluded. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
