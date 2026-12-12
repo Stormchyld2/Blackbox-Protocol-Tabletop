@@ -1,5 +1,7 @@
 # Skills
 
+Across all eras, use the permanent score for underlying skill bases. A temporary attribute Modifier never rewrites learned points. For a declared alternative attribute apply floor(effective alternative/2) − floor(default Base/2) once. Keep check penalties separate. See [Attributes](Attributes.md) and [Resolution](Resolution.md).
+
 Migration in progress. Existing general skill names and governing attributes are preserved. Example task descriptions remain in the source for editorial review; no difficulty changes are introduced.
 
 Source: [Mechanics/Characters/F09-Skills-and-Specializations.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Mechanics/Characters/F09-Skills-and-Specializations.md) · blob `14579612b6abd69984b903d4643eae455fcf7825`.
@@ -10,7 +12,7 @@ Canonical authorities: DESIGN-NOTES.md (MC-08, CCDD-12/19/20/22), SKILL-NOTES.md
 
 ## Framework
 
-Thirty shared general skills, underlying base floor(governing attribute/2), creation cap85 and advancement cap99. General skills are accessible without class locks; competencies are named, bounded disciplines, with levels I–V and complexity1–7. Professional access requires credible qualification or equivalent route, not exclusive occupation labels. Competency level I has no task bonus; II–V give +5/+10/+15/+20. Apply highest relevant competency once, never stack or permanently raise underlying skill. Possible D100 target clamp1–99; routine/impossible tasks resolved without roll. CDR is training record, not task modifier or spendable currency.
+Thirty shared general skills, underlying skill base floor(governing attribute’s Base/2), creation cap85 and advancement cap99. General skills are accessible without class locks; competencies are named, bounded disciplines, with levels I–V and complexity1–7. Professional access requires credible qualification or equivalent route, not exclusive occupation labels. Competency level I has no task bonus; II–V give +5/+10/+15/+20. Apply highest relevant competency once, never stack or permanently raise underlying skill. Possible D100 target clamp1–99; routine/impossible tasks resolved without roll. CDR is training record, not task modifier or spendable currency.
 
 Creation personal competency budgets BP10/SL15/DZ20; cost c[M(L)-M(O)] where M(0)=0 and M(L)=2^(L-1). CDR total100c(2^L-1); incremental100c2^(L-1). Sequential prerequisites, access, resources, evidence, GM approval apply; global CDR thresholds do not; documented historical grants remain subject to evidence, not retroactive gate checks. Duplicate grants merge max. Transitions preserve history and do not grant fresh creation budgets. Advancement and career development governed by F10.
 
