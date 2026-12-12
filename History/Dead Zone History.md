@@ -1244,3 +1244,24 @@ Heritage: preserve the 2008 Ranch origin, 2029 Settlement renaming and 2043–20
 Except for the established Heritage territorial regime, each office acts only within the member authority's existing remit. Commercial, technical, treaty and cooperative leadership does not establish sovereignty over an entire geographic region or nonmember settlement. Local governments retain their existing authority. Heritage's established territorial limits and Mercer family history are unchanged; any subsequent succession remains subject to the authoritative faction dossier. No new age, birth date, founder identity, term length, precise election date, family relation, secret motive or numerical faction statistic is established.
 
 **GM ONLY — END**
+
+
+---
+
+## 2051 atlas — Reading the jurisdiction layers
+
+**GM ONLY — BEGIN**
+
+### G03 — Administrative centers (approved 2026-12-02)
+
+Independent successor administrations retain separate seats not yet enumerated.
+
+### G06 — Territorial jurisdiction and faction influence
+
+Status: Approved by owner 2026-12-02. 2051 atlas baseline. Descriptive classifications only; no changes to faction-standing mechanics.
+
+Direct control: authority administers territory and enforces laws. Member jurisdiction: local government participates in a governing federation. Allied territory: independent government maintains a formal alliance. Commercial influence: trade, infrastructure or economic agreements. Contested territory: competing claims or control. Independent territory: established absence of political subordination. Unknown status remains unestablished, not independent. Multiple relationships may coexist; geography, office location and trade do not establish political control.
+
+Atlas layers: geographic membership; direct political control; federation membership and alliances; commercial/infrastructure influence; contested territory; independent settlements. Unknown status must be explicitly marked. No precise political polygons, new territorial holdings, or settlement affiliations are established by these primary jurisdiction types.
+
+**GM ONLY — END**
