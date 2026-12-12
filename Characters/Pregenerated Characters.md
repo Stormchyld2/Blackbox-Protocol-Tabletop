@@ -1,6 +1,8 @@
 # Pregenerated characters — ten, with a validation report
 
-Status: **Re-checked against current canon on 2026-12-01 (seven attributes, current derived formulas, occupation profiles, baseline grants, kits and the CDR revision); no statistic changed, then on 2026-12-01 six pregens spent their remaining personal competency points so all ten are complete from the start. Approved by Jason 2026-12-01.** The 2026-11-25 validation text below remains as historical record. All ten use the Blackbox Protocol era creation procedure: attributes 350 (15–80), BP primary occupation 100 points (the profile's ordered +30/+25/+20/+15/+10), personal general 100 (max 20 each), underlying skill cap 85, base skill = half the governing attribute, occupational baseline grants as free competencies, personal competency budget 10 (cost = complexity × [M(L) − M(O)]), supporting prerequisites and assessment eligibility (revised CCDD-19; no global character-CDR gate). Names and short concepts are original and fictional; players can change names, pronouns and details. No party roles are implied. Numeric balance is provisional; **no human playtest has occurred**. Characters use the equipment kit for their occupation from STARTING-INVENTORIES.md (ordinary resource tier).
+**Sheet key for all three eras.** Copy permanent attribute scores into Base. Enter 0 for Modifier unless an authorized temporary effect applies. Calculate effective scores as Base + Modifier for direct checks and derived statistics. Skill bases use the permanent score. Keep situational penalties on the check.
+
+Status: **Re-checked against current canon on 2026-12-01 (seven attributes, current derived formulas, occupation profiles, baseline grants, kits and the CDR revision); no statistic changed, then on 2026-12-01 six pregens spent their remaining personal competency points so all ten are complete from the start. Approved by Jason 2026-12-01.** The 2026-11-25 validation text below remains as historical record. All ten use the Blackbox Protocol era creation procedure: attributes 350 (15–80), BP primary occupation 100 points (the profile's ordered +30/+25/+20/+15/+10), personal general 100 (max 20 each), underlying skill cap 85, base skill = half the governing attribute’s Base, occupational baseline grants as free competencies, personal competency budget 10 (cost = complexity × [M(L) − M(O)]), supporting prerequisites and assessment eligibility (revised CCDD-19; no global character-CDR gate). Names and short concepts are original and fictional; players can change names, pronouns and details. No party roles are implied. Numeric balance is provisional; **no human playtest has occurred**. Characters use the equipment kit for their occupation from STARTING-INVENTORIES.md (ordinary resource tier).
 
 Not included: the GM-validated starting funds, contact name and access record (2.5 and 2.6 say these come from history and campaign approval); each sheet lists what the player and GM must fill in.
 
@@ -11,7 +13,7 @@ A former insurance claims examiner turned independent investigator. Patient, cur
 **Derived:** Health 9, Stamina 50, Resilience 50, Initiative 52, Movement 46, Recovery 50, Walk m/round 9, Carry 49 lb 9 oz.
 
 **Skills (underlying, before competency and situational modifiers):** Search 55; Surveillance 50; Streetwise 50; Computing 50; Persuasion 50; Research 45; Forensics 40; Communications 40; Vehicle Operation 37; Endurance 35; Deception 35; Stealth 32.  
-*Others at base (half the governing attribute):* Athletics 22; Close Combat 22; Firearms 22; Archery 22; Electronics 30; Mechanics 30; Science 30; Medicine 30; Crafting 22; Construction 30; Agriculture 30; Animal Husbandry 30; Survival 25; Navigation 30; Scavenging 30; Resource Management 30; Intimidation 20; Leadership 20.
+*Others at base (half the governing attribute’s Base):* Athletics 22; Close Combat 22; Firearms 22; Archery 22; Electronics 30; Mechanics 30; Science 30; Medicine 30; Crafting 22; Construction 30; Agriculture 30; Animal Husbandry 30; Survival 25; Navigation 30; Scavenging 30; Resource Management 30; Intimidation 20; Leadership 20.
 
 **Occupational allocation:** Persuasion +30, Search +25, Computing +20, Research +15, Forensics +10.  **Personal general:** Streetwise +20, Surveillance +20, Deception +15, Vehicle Operation +15, Communications +10, Endurance +10, Stealth +10.
 
@@ -44,7 +46,7 @@ A county radio and communications specialist who maintains emergency repeaters. 
 **Derived:** Health 8, Stamina 47, Resilience 47, Initiative 52, Movement 45, Recovery 46, Walk m/round 9, Carry 44 lb 1 oz.
 
 **Skills (underlying, before competency and situational modifiers):** Electronics 72; Mechanics 67; Communications 62; Research 57; Computing 57; Search 42; Resource Management 42; Persuasion 32; Athletics 30.  
-*Others at base (half the governing attribute):* Endurance 22; Close Combat 25; Firearms 25; Archery 25; Stealth 25; Vehicle Operation 25; Surveillance 27; Forensics 32; Streetwise 27; Science 32; Medicine 32; Crafting 25; Construction 32; Agriculture 32; Animal Husbandry 32; Survival 22; Navigation 27; Scavenging 27; Intimidation 22; Leadership 22; Deception 22.
+*Others at base (half the governing attribute’s Base):* Endurance 22; Close Combat 25; Firearms 25; Archery 25; Stealth 25; Vehicle Operation 25; Surveillance 27; Forensics 32; Streetwise 27; Science 32; Medicine 32; Crafting 25; Construction 32; Agriculture 32; Animal Husbandry 32; Survival 22; Navigation 27; Scavenging 27; Intimidation 22; Leadership 22; Deception 22.
 
 **Occupational allocation:** Communications +30, Computing +25, Electronics +20, Mechanics +15, Research +10.  **Personal general:** Electronics +20, Mechanics +20, Research +15, Search +15, Resource Management +10, Persuasion +10, Athletics +10.
 
@@ -79,7 +81,7 @@ A volunteer-turned-career firefighter and EMT. Calm under pressure, blunt, prote
 **Derived:** Health 12, Stamina 57, Resilience 57, Initiative 50, Movement 56, Recovery 58, Walk m/round 11, Carry 66 lb 2 oz.
 
 **Skills (underlying, before competency and situational modifiers):** Search 65; Medicine 57; Communications 52; Athletics 50; Leadership 45; Endurance 40; Mechanics 37; Resource Management 32; Persuasion 25.  
-*Others at base (half the governing attribute):* Close Combat 25; Firearms 25; Archery 25; Stealth 25; Vehicle Operation 25; Surveillance 25; Forensics 22; Research 22; Streetwise 25; Electronics 22; Computing 22; Science 22; Crafting 25; Construction 22; Agriculture 22; Animal Husbandry 22; Survival 30; Navigation 25; Scavenging 25; Intimidation 15; Deception 15.
+*Others at base (half the governing attribute’s Base):* Close Combat 25; Firearms 25; Archery 25; Stealth 25; Vehicle Operation 25; Surveillance 25; Forensics 22; Research 22; Streetwise 25; Electronics 22; Computing 22; Science 22; Crafting 25; Construction 22; Agriculture 22; Animal Husbandry 22; Survival 30; Navigation 25; Scavenging 25; Intimidation 15; Deception 15.
 
 **Occupational allocation:** Leadership +30, Search +25, Medicine +20, Communications +15, Endurance +10.  **Personal general:** Athletics +20, Mechanics +15, Search +15, Communications +15, Medicine +15, Persuasion +10, Resource Management +10.
 
@@ -113,7 +115,7 @@ A restaurant chef who knows every supplier and half the town. Generous, observan
 **Derived:** Health 10, Stamina 50, Resilience 50, Initiative 55, Movement 53, Recovery 50, Walk m/round 10, Carry 55 lb 1 oz.
 
 **Skills (underlying, before competency and situational modifiers):** Crafting 60; Persuasion 60; Science 45; Endurance 40; Vehicle Operation 40; Search 40; Streetwise 40; Resource Management 40; Leadership 40; Athletics 35; Research 30.  
-*Others at base (half the governing attribute):* Close Combat 30; Firearms 30; Archery 30; Stealth 30; Surveillance 25; Forensics 20; Electronics 20; Mechanics 20; Computing 20; Communications 20; Medicine 20; Construction 20; Agriculture 20; Animal Husbandry 20; Survival 25; Navigation 25; Scavenging 25; Intimidation 25; Deception 25.
+*Others at base (half the governing attribute’s Base):* Close Combat 30; Firearms 30; Archery 30; Stealth 30; Surveillance 25; Forensics 20; Electronics 20; Mechanics 20; Computing 20; Communications 20; Medicine 20; Construction 20; Agriculture 20; Animal Husbandry 20; Survival 25; Navigation 25; Scavenging 25; Intimidation 25; Deception 25.
 
 **Occupational allocation:** Crafting +30, Science +25, Resource Management +20, Persuasion +15, Research +10.  **Personal general:** Persuasion +20, Streetwise +15, Leadership +15, Search +15, Endurance +15, Vehicle Operation +10, Athletics +10.
 
@@ -146,7 +148,7 @@ An automotive mechanic running her late father's garage. Methodical, funny, and 
 **Derived:** Health 11, Stamina 50, Resilience 50, Initiative 52, Movement 56, Recovery 51, Walk m/round 11, Carry 66 lb 2 oz.
 
 **Skills (underlying, before competency and situational modifiers):** Search 55; Mechanics 55; Crafting 52; Resource Management 50; Electronics 45; Construction 45; Athletics 40; Endurance 37; Streetwise 35; Navigation 35; Persuasion 27.  
-*Others at base (half the governing attribute):* Close Combat 27; Firearms 27; Archery 27; Stealth 27; Vehicle Operation 27; Surveillance 25; Forensics 25; Research 25; Computing 25; Science 25; Communications 25; Medicine 25; Agriculture 25; Animal Husbandry 25; Survival 27; Scavenging 25; Intimidation 17; Leadership 17; Deception 17.
+*Others at base (half the governing attribute’s Base):* Close Combat 27; Firearms 27; Archery 27; Stealth 27; Vehicle Operation 27; Surveillance 25; Forensics 25; Research 25; Computing 25; Science 25; Communications 25; Medicine 25; Agriculture 25; Animal Husbandry 25; Survival 27; Scavenging 25; Intimidation 17; Leadership 17; Deception 17.
 
 **Occupational allocation:** Mechanics +30, Crafting +25, Construction +20, Search +15, Resource Management +10.  **Personal general:** Electronics +20, Search +15, Resource Management +15, Streetwise +10, Persuasion +10, Endurance +10, Athletics +10, Navigation +10.
 
@@ -180,7 +182,7 @@ A hospital nurse who works night shifts and sees problems first. Steady, kind an
 **Derived:** Health 9, Stamina 55, Resilience 55, Initiative 50, Movement 45, Recovery 53, Walk m/round 9, Carry 44 lb 1 oz.
 
 **Skills (underlying, before competency and situational modifiers):** Search 62; Medicine 62; Persuasion 62; Science 57; Resource Management 57; Research 47; Communications 42; Endurance 40.  
-*Others at base (half the governing attribute):* Athletics 20; Close Combat 22; Firearms 22; Archery 22; Stealth 22; Vehicle Operation 22; Surveillance 27; Forensics 32; Streetwise 27; Electronics 32; Mechanics 32; Computing 32; Crafting 22; Construction 32; Agriculture 32; Animal Husbandry 32; Survival 25; Navigation 27; Scavenging 27; Intimidation 17; Leadership 17; Deception 17.
+*Others at base (half the governing attribute’s Base):* Athletics 20; Close Combat 22; Firearms 22; Archery 22; Stealth 22; Vehicle Operation 22; Surveillance 27; Forensics 32; Streetwise 27; Electronics 32; Mechanics 32; Computing 32; Crafting 22; Construction 32; Agriculture 32; Animal Husbandry 32; Survival 25; Navigation 27; Scavenging 27; Intimidation 17; Leadership 17; Deception 17.
 
 **Occupational allocation:** Medicine +30, Persuasion +25, Search +20, Resource Management +15, Science +10.  **Personal general:** Persuasion +20, Search +15, Science +15, Research +15, Endurance +15, Resource Management +10, Communications +10.
 
@@ -216,7 +218,7 @@ A patrol officer eleven years on the same beat. Calm, observant and well known o
 **Derived:** Health 11, Stamina 52, Resilience 52, Initiative 52, Movement 53, Recovery 53, Walk m/round 10, Carry 60 lb 10 oz.
 
 **Skills (underlying, before competency and situational modifiers):** Search 57; Persuasion 47; Vehicle Operation 45; Firearms 45; Athletics 42; Endurance 42; Close Combat 40; Intimidation 37; Streetwise 37; Communications 35; Leadership 32; Forensics 30.  
-*Others at base (half the governing attribute):* Archery 25; Stealth 25; Surveillance 27; Research 20; Electronics 20; Mechanics 20; Computing 20; Science 20; Medicine 20; Crafting 25; Construction 20; Agriculture 20; Animal Husbandry 20; Survival 27; Navigation 27; Scavenging 27; Resource Management 20; Deception 22.
+*Others at base (half the governing attribute’s Base):* Archery 25; Stealth 25; Surveillance 27; Research 20; Electronics 20; Mechanics 20; Computing 20; Science 20; Medicine 20; Crafting 25; Construction 20; Agriculture 20; Animal Husbandry 20; Survival 27; Navigation 27; Scavenging 27; Resource Management 20; Deception 22.
 
 **Occupational allocation:** Search +30, Persuasion +25, Vehicle Operation +20, Communications +15, Leadership +10.  **Personal general:** Firearms +20, Close Combat +15, Athletics +15, Intimidation +15, Endurance +15, Streetwise +10, Forensics +10.
 
@@ -251,7 +253,7 @@ A seasonal wilderness guide who knows the back country better than the roads. Qu
 **Derived:** Health 12, Stamina 60, Resilience 60, Initiative 52, Movement 56, Recovery 61, Walk m/round 11, Carry 60 lb 10 oz.
 
 **Skills (underlying, before competency and situational modifiers):** Survival 62; Navigation 52; Endurance 52; Search 42; Scavenging 42; Medicine 40; Archery 40; Stealth 40; Crafting 40; Athletics 37; Firearms 35; Leadership 25.  
-*Others at base (half the governing attribute):* Close Combat 25; Vehicle Operation 25; Surveillance 27; Forensics 20; Research 20; Streetwise 27; Electronics 20; Mechanics 20; Computing 20; Science 20; Communications 20; Construction 20; Agriculture 20; Animal Husbandry 20; Resource Management 20; Persuasion 15; Intimidation 15; Deception 15.
+*Others at base (half the governing attribute’s Base):* Close Combat 25; Vehicle Operation 25; Surveillance 27; Forensics 20; Research 20; Streetwise 27; Electronics 20; Mechanics 20; Computing 20; Science 20; Communications 20; Construction 20; Agriculture 20; Animal Husbandry 20; Resource Management 20; Persuasion 15; Intimidation 15; Deception 15.
 
 **Occupational allocation:** Survival +30, Navigation +25, Endurance +20, Search +15, Athletics +10.  **Personal general:** Medicine +20, Archery +15, Stealth +15, Crafting +15, Scavenging +15, Firearms +10, Leadership +10.
 
@@ -285,7 +287,7 @@ A third-generation crop farmer who reads soil and weather like other people read
 **Derived:** Health 12, Stamina 57, Resilience 57, Initiative 42, Movement 55, Recovery 58, Walk m/round 11, Carry 66 lb 2 oz.
 
 **Skills (underlying, before competency and situational modifiers):** Agriculture 60; Animal Husbandry 55; Resource Management 50; Endurance 50; Mechanics 45; Athletics 45; Construction 45; Survival 40; Vehicle Operation 37; Crafting 32; Persuasion 30; Streetwise 30.  
-*Others at base (half the governing attribute):* Close Combat 22; Firearms 22; Archery 22; Stealth 22; Search 20; Surveillance 20; Forensics 30; Research 30; Electronics 30; Computing 30; Science 30; Communications 30; Medicine 30; Navigation 20; Scavenging 20; Intimidation 15; Leadership 15; Deception 15.
+*Others at base (half the governing attribute’s Base):* Close Combat 22; Firearms 22; Archery 22; Stealth 22; Search 20; Surveillance 20; Forensics 30; Research 30; Electronics 30; Computing 30; Science 30; Communications 30; Medicine 30; Navigation 20; Scavenging 20; Intimidation 15; Leadership 15; Deception 15.
 
 **Occupational allocation:** Agriculture +30, Animal Husbandry +25, Resource Management +20, Mechanics +15, Survival +10.  **Personal general:** Endurance +20, Athletics +15, Construction +15, Persuasion +15, Vehicle Operation +15, Crafting +10, Streetwise +10.
 
@@ -320,7 +322,7 @@ A small-time freight broker who moves awkward cargo past inconvenient paperwork.
 **Derived:** Health 8, Stamina 47, Resilience 47, Initiative 55, Movement 46, Recovery 46, Walk m/round 9, Carry 44 lb 1 oz.
 
 **Skills (underlying, before competency and situational modifiers):** Resource Management 57; Streetwise 52; Vehicle Operation 47; Stealth 47; Persuasion 45; Navigation 42; Deception 40; Search 37; Communications 37; Electronics 37; Athletics 35; Intimidation 35.  
-*Others at base (half the governing attribute):* Endurance 22; Close Combat 27; Firearms 27; Archery 27; Surveillance 27; Forensics 27; Research 27; Mechanics 27; Computing 27; Science 27; Medicine 27; Crafting 27; Construction 27; Agriculture 27; Animal Husbandry 27; Survival 22; Scavenging 27; Leadership 25.
+*Others at base (half the governing attribute’s Base):* Endurance 22; Close Combat 27; Firearms 27; Archery 27; Surveillance 27; Forensics 27; Research 27; Mechanics 27; Computing 27; Science 27; Medicine 27; Crafting 27; Construction 27; Agriculture 27; Animal Husbandry 27; Survival 22; Scavenging 27; Leadership 25.
 
 **Occupational allocation:** Resource Management +30, Streetwise +25, Persuasion +20, Deception +15, Search +10.  **Personal general:** Vehicle Operation +20, Stealth +20, Athletics +15, Navigation +15, Intimidation +10, Communications +10, Electronics +10.
 
@@ -403,7 +405,7 @@ Coverage: investigation (Dana), technical and forensic (Marcus, Priya), medical 
 
 ## Weakness and optional swap
 
-The original six have **no trained combat specialist**: none lists Close Combat or Firearms among its trained skills (they sit at the base value, half the governing attribute), and the highest physical skill is Athletics 50 (Elena). Imani Brooks (Police Officer, Law Enforcement; Search 57, Persuasion 47, Firearms 45) is the only one of the ten with a trained weapon skill in her top five. If you want a combat-capable character in the Quick Start, the proposed swap is Imani for Tomas (his Persuasion 60 overlaps Samuel's 62 and Dana's 50). This is your call; I recommend keeping the original six unless playtest shows a combat gap, because it is the recorded selection and Zero Day is not combat-centered.
+The original six have **no trained combat specialist**: none lists Close Combat or Firearms among its trained skills (they sit at the base value, half the governing attribute’s Base), and the highest physical skill is Athletics 50 (Elena). Imani Brooks (Police Officer, Law Enforcement; Search 57, Persuasion 47, Firearms 45) is the only one of the ten with a trained weapon skill in her top five. If you want a combat-capable character in the Quick Start, the proposed swap is Imani for Tomas (his Persuasion 60 overlaps Samuel's 62 and Dana's 50). This is your call; I recommend keeping the original six unless playtest shows a combat gap, because it is the recorded selection and Zero Day is not combat-centered.
 
 ## Other checks done
 
@@ -443,12 +445,12 @@ All six named presets exist. Standard/Advanced/Simulation illustrative rows addr
 **Carry and kit mass.** The printed carry value is base capacity C. Kit examples use the heaviest model for each item. Count only the actual items carried. Standard counts items. For Advanced or Simulation, after allocating backgrounds, use the final underlying Athletics rating and F17A §4. Calculate C′ from STR × 1.10231 lb × (1 + Athletics bonus) and round down to ounces only at the end.
 
 1. Combine the printed primary allocation with the secondary allocations. The total must be 100 occupational points. Cap the occupational contribution at +30 per skill and redistribute excess among relevant skills in five-point steps.
-2. Recalculate affected skills from half the governing attribute rounded down, plus the combined occupational allocation, plus the printed personal general allocation. The 100 personal general points are already included in the displayed values. Do not add them twice. Include newly raised skills, reallocate any excess above 85 before finalizing and update dependent values.
+2. Recalculate affected skills from half the governing attribute’s Base rounded down, plus the combined occupational allocation, plus the printed personal general allocation. The 100 personal general points are already included in the displayed values. Do not add them twice. Include newly raised skills, reallocate any excess above 85 before finalizing and update dependent values.
 3. Spend personal competency points separately using the F07 cost and prerequisite rules. Record final levels and CDR. Unspent competency points expire.
 
 #### B-1 Salvage Mechanic (Signal Lost, O-163; statistics source: Priya Nair)
 - **Attributes:** STR 60, CON 55, DEX 55, INT 50, PER 50, WIL 45, PRE 35 (total 350). **Derived (copied, same attributes):** Health 11, Stamina 50, Resilience 50, Initiative 52, Movement 56, Recovery 51, Walk m/round 11, Base carry 66 lb 2 oz.
-- **Skills above base before secondary backgrounds:** Resource Management 65; Search 50; Electronics 45; Mechanics 45; Crafting 42; Athletics 40; Endurance 37; Streetwise 35; Construction 35; Navigation 35; Persuasion 27. Before those choices, all other skills are at base (half the governing attribute, rounded down).
+- **Skills above base before secondary backgrounds:** Resource Management 65; Search 50; Electronics 45; Mechanics 45; Crafting 42; Athletics 40; Endurance 37; Streetwise 35; Construction 35; Navigation 35; Persuasion 27. Before those choices, all other skills are at base (half the governing attribute’s Base, rounded down).
 - **Primary occupational points (80):** Resource Management +25, Mechanics +20, Crafting +15, Construction +10, Search +10. **Personal general (copied from the source pregen):** Electronics +20, Search +15, Resource Management +15, Streetwise +10, Persuasion +10, Endurance +10, Athletics +10, Navigation +10.
 - **Secondary background 1 (20):** History __________ · +10 __________ · +5 __________ · +5 __________
 - **Baseline competencies (era profile, free):** G-190 Salvage assessment level 3; G-064 Mechanical troubleshooting level 2; G-070 Spare parts management level 2. **Personal competency budget:** 15 points, unspent; the player spends them at the table (F07.2).
@@ -456,7 +458,7 @@ All six named presets exist. Standard/Advanced/Simulation illustrative rows addr
 
 #### B-2 Emergency Nurse (Signal Lost, O-068; statistics source: Samuel Okafor)
 - **Attributes:** STR 40, CON 50, DEX 45, INT 65, PER 55, WIL 60, PRE 35 (total 350). **Derived (copied, same attributes):** Health 9, Stamina 55, Resilience 55, Initiative 50, Movement 45, Recovery 53, Walk m/round 9, Base carry 44 lb 1 oz.
-- **Skills above base before secondary backgrounds:** Search 62; Medicine 57; Resource Management 57; Endurance 50; Research 47; Science 47; Persuasion 47; Communications 42. Before those choices, all other skills are at base (half the governing attribute, rounded down).
+- **Skills above base before secondary backgrounds:** Search 62; Medicine 57; Resource Management 57; Endurance 50; Research 47; Science 47; Persuasion 47; Communications 42. Before those choices, all other skills are at base (half the governing attribute’s Base, rounded down).
 - **Primary occupational points (80):** Medicine +25, Search +20, Resource Management +15, Persuasion +10, Endurance +10. **Personal general (copied from the source pregen):** Persuasion +20, Search +15, Science +15, Research +15, Endurance +15, Resource Management +10, Communications +10.
 - **Secondary background 1 (20):** History __________ · +10 __________ · +5 __________ · +5 __________
 - **Baseline competencies (era profile, free):** P-061 Nursing practice level 3; G-106 Infection prevention level 2; G-108 Health observation level 2; P-060 Clinical documentation level 2; G-103 Human anatomy fundamentals level 2. **Personal competency budget:** 15 points, unspent; the player spends them at the table (F07.2).
@@ -464,7 +466,7 @@ All six named presets exist. Standard/Advanced/Simulation illustrative rows addr
 
 #### B-3 Emergency Communications Technician (Signal Lost, O-113; statistics source: Marcus Oyelaran)
 - **Attributes:** STR 40, CON 45, DEX 50, INT 65, PER 55, WIL 50, PRE 45 (total 350). **Derived (copied, same attributes):** Health 8, Stamina 47, Resilience 47, Initiative 52, Movement 45, Recovery 46, Walk m/round 9, Base carry 44 lb 1 oz.
-- **Skills above base before secondary backgrounds:** Electronics 62; Mechanics 62; Communications 57; Research 47; Computing 47; Search 42; Survival 42; Resource Management 42; Persuasion 32; Athletics 30. Before those choices, all other skills are at base (half the governing attribute, rounded down).
+- **Skills above base before secondary backgrounds:** Electronics 62; Mechanics 62; Communications 57; Research 47; Computing 47; Search 42; Survival 42; Resource Management 42; Persuasion 32; Athletics 30. Before those choices, all other skills are at base (half the governing attribute’s Base, rounded down).
 - **Primary occupational points (80):** Communications +25, Survival +20, Computing +15, Electronics +10, Mechanics +10. **Personal general (copied from the source pregen):** Electronics +20, Mechanics +20, Research +15, Search +15, Resource Management +10, Persuasion +10, Athletics +10.
 - **Secondary background 1 (20):** History __________ · +10 __________ · +5 __________ · +5 __________
 - **Baseline competencies (era profile, free):** G-094 Emergency communications level 3; G-092 Radio equipment maintenance level 2; G-093 Message handling level 2; SL-G-002 Emergency signaling level 2; G-091 Radio fundamentals level 2. **Personal competency budget:** 15 points, unspent; the player spends them at the table (F07.2).
@@ -472,7 +474,7 @@ All six named presets exist. Standard/Advanced/Simulation illustrative rows addr
 
 #### C-1 Wilderness Guide (Dead Zone, O-197; statistics source: Callum Reid)
 - **Attributes:** STR 55, CON 65, DEX 50, INT 40, PER 55, WIL 55, PRE 30 (total 350). **Derived (copied, same attributes):** Health 12, Stamina 60, Resilience 60, Initiative 52, Movement 56, Recovery 61, Walk m/round 11, Base carry 60 lb 10 oz.
-- **Skills above base before secondary backgrounds:** Survival 52; Endurance 42; Navigation 42; Scavenging 42; Archery 40; Stealth 40; Medicine 40; Crafting 40; Search 37; Firearms 35; Athletics 32; Leadership 25. Before those choices, all other skills are at base (half the governing attribute, rounded down).
+- **Skills above base before secondary backgrounds:** Survival 52; Endurance 42; Navigation 42; Scavenging 42; Archery 40; Stealth 40; Medicine 40; Crafting 40; Search 37; Firearms 35; Athletics 32; Leadership 25. Before those choices, all other skills are at base (half the governing attribute’s Base, rounded down).
 - **Primary occupational points (60):** Survival +20, Navigation +15, Endurance +10, Search +10, Athletics +5. **Personal general (copied from the source pregen):** Medicine +20, Archery +15, Stealth +15, Crafting +15, Scavenging +15, Firearms +10, Leadership +10.
 - **Secondary background 1 (20):** History __________ · +10 __________ · +5 __________ · +5 __________
 - **Secondary background 2 (20):** History __________ · +10 __________ · +5 __________ · +5 __________
@@ -481,7 +483,7 @@ All six named presets exist. Standard/Advanced/Simulation illustrative rows addr
 
 #### C-2 Settlement Nurse (Dead Zone, O-075; statistics source: Samuel Okafor)
 - **Attributes:** STR 40, CON 50, DEX 45, INT 65, PER 55, WIL 60, PRE 35 (total 350). **Derived (copied, same attributes):** Health 9, Stamina 55, Resilience 55, Initiative 50, Movement 45, Recovery 53, Walk m/round 9, Base carry 44 lb 1 oz.
-- **Skills above base before secondary backgrounds:** Search 52; Science 52; Medicine 52; Resource Management 52; Persuasion 52; Research 47; Communications 42; Endurance 40. Before those choices, all other skills are at base (half the governing attribute, rounded down).
+- **Skills above base before secondary backgrounds:** Search 52; Science 52; Medicine 52; Resource Management 52; Persuasion 52; Research 47; Communications 42; Endurance 40. Before those choices, all other skills are at base (half the governing attribute’s Base, rounded down).
 - **Primary occupational points (60):** Medicine +20, Persuasion +15, Resource Management +10, Search +10, Science +5. **Personal general (copied from the source pregen):** Persuasion +20, Search +15, Science +15, Research +15, Endurance +15, Resource Management +10, Communications +10.
 - **Secondary background 1 (20):** History __________ · +10 __________ · +5 __________ · +5 __________
 - **Secondary background 2 (20):** History __________ · +10 __________ · +5 __________ · +5 __________
@@ -490,7 +492,7 @@ All six named presets exist. Standard/Advanced/Simulation illustrative rows addr
 
 #### C-3 General Mechanic (Dead Zone, O-176; statistics source: Priya Nair)
 - **Attributes:** STR 60, CON 55, DEX 55, INT 50, PER 50, WIL 45, PRE 35 (total 350). **Derived (copied, same attributes):** Health 11, Stamina 50, Resilience 50, Initiative 52, Movement 56, Recovery 51, Walk m/round 11, Base carry 66 lb 2 oz.
-- **Skills above base before secondary backgrounds:** Search 50; Electronics 45; Mechanics 45; Resource Management 45; Crafting 42; Athletics 40; Endurance 37; Streetwise 35; Construction 35; Navigation 35; Persuasion 27. Before those choices, all other skills are at base (half the governing attribute, rounded down).
+- **Skills above base before secondary backgrounds:** Search 50; Electronics 45; Mechanics 45; Resource Management 45; Crafting 42; Athletics 40; Endurance 37; Streetwise 35; Construction 35; Navigation 35; Persuasion 27. Before those choices, all other skills are at base (half the governing attribute’s Base, rounded down).
 - **Primary occupational points (60):** Mechanics +20, Crafting +15, Construction +10, Search +10, Resource Management +5. **Personal general (copied from the source pregen):** Electronics +20, Search +15, Resource Management +15, Streetwise +10, Persuasion +10, Endurance +10, Athletics +10, Navigation +10.
 - **Secondary background 1 (20):** History __________ · +10 __________ · +5 __________ · +5 __________
 - **Secondary background 2 (20):** History __________ · +10 __________ · +5 __________ · +5 __________
@@ -499,7 +501,7 @@ All six named presets exist. Standard/Advanced/Simulation illustrative rows addr
 
 #### C-4 Subsistence Farmer (Dead Zone, O-218; statistics source: Hannah Lindqvist)
 - **Attributes:** STR 60, CON 60, DEX 45, INT 60, PER 40, WIL 55, PRE 30 (total 350). **Derived (copied, same attributes):** Health 12, Stamina 57, Resilience 57, Initiative 42, Movement 55, Recovery 58, Walk m/round 11, Base carry 66 lb 2 oz.
-- **Skills above base before secondary backgrounds:** Endurance 50; Agriculture 50; Athletics 45; Construction 45; Animal Husbandry 45; Mechanics 40; Resource Management 40; Vehicle Operation 37; Survival 35; Crafting 32; Streetwise 30; Persuasion 30. Before those choices, all other skills are at base (half the governing attribute, rounded down).
+- **Skills above base before secondary backgrounds:** Endurance 50; Agriculture 50; Athletics 45; Construction 45; Animal Husbandry 45; Mechanics 40; Resource Management 40; Vehicle Operation 37; Survival 35; Crafting 32; Streetwise 30; Persuasion 30. Before those choices, all other skills are at base (half the governing attribute’s Base, rounded down).
 - **Primary occupational points (60):** Agriculture +20, Animal Husbandry +15, Resource Management +10, Mechanics +10, Survival +5. **Personal general (copied from the source pregen):** Endurance +20, Athletics +15, Construction +15, Persuasion +15, Vehicle Operation +15, Crafting +10, Streetwise +10.
 - **Secondary background 1 (20):** History __________ · +10 __________ · +5 __________ · +5 __________
 - **Secondary background 2 (20):** History __________ · +10 __________ · +5 __________ · +5 __________
