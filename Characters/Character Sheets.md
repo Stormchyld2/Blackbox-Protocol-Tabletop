@@ -2,7 +2,7 @@
 
 Status: **Creator-authorized Quick Start structure, 2026-12-06.** The original visual mockup was not recovered. Field organization follows the existing rules. Final styling remains open.
 
-**Page 1 attribute fields (owner revision, 2026-12-12).** Give STR, CON, DEX, INT, PER, WIL and PRE two entries each, **Base** and **Modifier** (signed, default 0). Read the effective score by adding them, e.g. 65 + 3 = 68. A separate Effective field is unnecessary. Track adjustment sources and expiry under conditions. Refresh affected derived values when either entry changes. See [Attributes](../Rules%20and%20Mechanics/Attributes.md). On recovered sheets with a Base/Effective pair, relabel the second field Modifier before entering a signed adjustment. For an existing total, subtract Base once to convert it (68 − 65 = +3).
+**Page 1 attribute fields (owner revision, 2026-12-12).** Give STR, CON, DEX, INT, PER, WIL and PRE two entries each, **Base** (permanent score including earned advancement) and **Modifier** (net authorized temporary adjustment, signed, default 0). Apply stacking limits first. Keep situational check penalties off this line unless a rule explicitly changes the attribute. Read the effective score by adding them, e.g. 65 + 3 = 68. A separate Effective field is unnecessary. Track adjustment sources and expiry under conditions. Refresh affected derived values when either entry changes. See [Attributes](../Rules%20and%20Mechanics/Attributes.md). On legacy forms with a stored effective total, relabel the second field Modifier before entering a signed adjustment. For an existing total, subtract Base once to convert it (68 − 65 = +3).
 
 | Page | Title | Contents |
 |---|---|---|
