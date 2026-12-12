@@ -1212,3 +1212,35 @@ The evidence column reproduces formation narratives, including historical rather
 
 ## Follow-up
 Reconcile additional canonical sources before assigning local capabilities. Distinguish established, legacy, proposed and unspecified evidence; never equate missing evidence with absence. See [foundation](DZ-INF-INFRASTRUCTURE-AND-RECONSTRUCTION.md). No changes to rules, facilities, prices, faction assignments or software.
+
+
+---
+
+## 2051 atlas — Geographic findings and limits of authority
+
+**GM ONLY — BEGIN**
+
+### Geographic assignments and outstanding questions
+
+| ID | Scope | Finding / disposition |
+|---|---|---|
+| GEO-01 | R01–R04, R21 | Resolved by approved G01 state/province assignments, including Hawaii in R21. |
+| GEO-02 | R02/R04 | Resolved by approved 55° N division of Alberta, Saskatchewan and Manitoba. Prairie Junction remains R02; exact coordinates pending. |
+| GEO-03 | Overseas dependencies | G02 approved named assignments; physical geography overrides administering-state labels. Smaller islands and polygons remain open. |
+| GEO-04 | R07/R08/R09 | G02 resolves listed offshore and disputed assignments; smaller offshore features remain open. |
+| GEO-05 | R13/R17/R18 | European and Asian Russia are divided at the Urals in source; detailed boundary course remains undefined. Do not infer sovereign successor states or resolution of territorial disputes. |
+| GEO-06 | R14/R15/R16 | G02 approves listed offshore assignments; remaining small islands and polygons open. |
+| GEO-07 | R20/R21 | G02 approves named Pacific assignments; no political jurisdiction implied. |
+| GEO-08 | R21 | Antarctica is geographically included only; no Southern Maritime Accord sovereignty or confirmed research-station survival. |
+| GEO-09 | All | The framework does not define marine boundaries, exclusive economic zones, precise land polygons or exhaustive dependency coverage. A complete world map cannot be certified until these are resolved. |
+| GEO-10 | All | Recognition dates identify emergence of the regional designation, not establishment of universal government. Earlier-era maps must not project 2051 political control backward. |
+
+### G04 — Founding chronology (approved 2026-12-02)
+
+Heritage: preserve the 2008 Ranch origin, 2029 Settlement renaming and 2043–2045 Settlement Compact territorial formation. The 2044 geographic recognition does not truncate the Compact. No exact day/month, predecessor founding date, affiliation date or territorial extent is established here. Local settlements may predate authorities and offices. G03 administrative arrangements apply to the 2051 baseline, not automatically to founding years. Independent unnamed authorities are outside this register.
+
+### G05 — Leadership limits (approved 2026-12-02 for the 2051 baseline)
+
+Except for the established Heritage territorial regime, each office acts only within the member authority's existing remit. Commercial, technical, treaty and cooperative leadership does not establish sovereignty over an entire geographic region or nonmember settlement. Local governments retain their existing authority. Heritage's established territorial limits and Mercer family history are unchanged; any subsequent succession remains subject to the authoritative faction dossier. No new age, birth date, founder identity, term length, precise election date, family relation, secret motive or numerical faction statistic is established.
+
+**GM ONLY — END**
