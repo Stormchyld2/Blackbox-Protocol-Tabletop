@@ -31,3 +31,26 @@ The next editorial reconciliation should cross-reference this ruling from Compet
 ## R-01.3 — Assessment ledger
 
 **Author-approved procedural clarification, 2026-12-12.** Use the existing F10 shared development ledger, not a second ledger. Record competency ID, prior and target level, required and credited effective hours, prerequisite and resource verification, applicable approved assessment reference, fictional evidence IDs, assessment result (passed/not passed/pending), GM approval, project state, completion date, CDR increment and unique outcome transaction ID. Existing time, capacity, pause/resume and evidence rules apply. Missing mandatory requirements are unresolved dependencies, not successful assessments. No individual assessment records are supplied by this clarification.
+
+## Paper lookup for R-01.1–3
+
+Use [Competencies](Competencies.md) for the ID, governing skill, complexity and supporting requirements. Find the target row in that complexity table. Use the effective hours for that step. Copy the result to the same development ledger referenced on character sheet page 2. Search [Advancement and Training](Advancement%20and%20Training.md) first by competency ID for resources, then by occupation, ID **and level** for practice. Check [Occupations](Occupations.md) for the actual grant and its conditions. An example at a baseline level cannot certify the next level. A missing example alone does not forbid another approved training route.
+
+For example, O-001 lists G-122 III. If its grant was validated, a project to reach IV uses the complexity 2 **IV** row. The III witness interview is background evidence only. For IV, the player describes the character's decisions in a complex fictional interview. The GM checks the existing consent, feedback, assessor and evidence requirements before recording a result. If mandatory criteria cannot be established, record the missing reference and leave the outcome pending. When pausing, carry hours forward and apply the existing slot rule. Neither a story nor a roll replaces evidence.
+
+Computing (INT) governs G-081–089, P-018, P-045 and P-101–110, including P-105 and P-106. Apply the same fictional evidence test. A player can describe choices and refer to an in-world report. No live system, software or real professional performance is required. An era change can change access to evidence without changing the governing skill.
+
+### Resource exceptions at d277dc5
+
+These suffixes lack an individual resource summary. Combine each with the prefix in its row. Check actual prerequisites and existing documented equivalents before stopping any particular project. This index records gaps, without adding requirements or granting exemptions.
+
+| ID prefix | Missing resource summaries |
+|---|---|
+| G- | 003, 007, 017–018, 022, 027, 029, 033, 037–038, 044–046, 052, 060, 064, 066, 068–069, 075, 083, 096, 100, 106, 112, 114, 118, 125–126, 136, 162–163, 167–168, 171–173, 175–177, 179–180, 192–193, 195, 197 |
+| P- | 001, 004, 006–007, 009, 011, 013–040, 042, 044–046, 048–050, 053, 056, 058, 065–067, 069–070, 072, 074, 077–078, 085, 097, 100, 102, 104–110, 112, 115–119, 122–125, 127–132, 137, 140, 142–144, 146–148, 150 |
+| SL-G- | 001, 003, 005, 010, 013–014, 019, 022, 024–025, 029, 032–033, 035 |
+| SL-P- | 001–003, 005–007, 009, 011–013, 015 |
+| DZ-G- | 003, 006–007, 010–011, 013, 016, 018–019, 022, 024, 026–031, 033, 038–039, 042–043, 045–046, 048, 050, 053–054, 058, 060–061, 063, 073, 077–078, 082–084, 091–101, 103–104, 110–111, 113, 115–118 |
+| DZ-P- | 002–005, 007–010, 012, 015, 017–023, 025–027, 029–030 |
+
+Also check supporting records for G-005, G-006, G-008, G-053, P-054, P-055, P-061, P-063, P-064, P-093, P-095, P-096, SL-G-012, DZ-G-005, DZ-G-041, DZ-P-006, DZ-P-013. Each has its own summary but a listed prerequisite chain reaches at least one missing summary. Check the relevant prior grant or evidence before treating the gap as a blocker. For all 550 IDs the common rubric is available. The detailed individual assessment set remains unavailable.
