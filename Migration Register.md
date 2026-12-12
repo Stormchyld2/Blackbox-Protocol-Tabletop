@@ -2234,3 +2234,7 @@ PA-10/PP-029 partial. Matched 173 local pricing units to equipment. Equipment/pr
 ### PA-02 — Connect the encounter clock and investigation records — 2026-12-12
 
 After 1dc3153. Game Master Rules now joins independently retained F11 §§4–5, F12 encounter entry/exit, R02, F15 and GM-06. Two full rounds and a recorded three-second remainder add 15 seconds once. Two progress remain two through interruption and reach three only on the next completed standard success. Tested a shared clue bottleneck against separate sources. GM-only guidance stays in paired boundaries. PA-02 partial. No excluded procedure reconstructed, no approval change or GM-02 dependency. Existing F12/F15 omissions still prevent full specialist resolution and the A2.2 exercise remains excluded.
+
+### R-03 — Align infrastructure lookups with approved forms and prices — 2026-12-12
+
+Cross-check after a661751. F22D §§1–4 and 6.4 now direct play to the extended scales, optional F22C maintenance, F22F functions, D1 leads, DR-14 forms and RF-05/07 prices. In particular MAT-095 has an established reference per foot but no approved quantity per foot of infrastructure. RF-38/42/43 calibration, quantities and method applicability remain distinct. No new infrastructure costs or approval of unavailable equipment.

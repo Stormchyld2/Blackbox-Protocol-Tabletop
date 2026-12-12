@@ -53,7 +53,7 @@ Source: [Mechanics/Crafting-and-Construction/F22D-Construction-Scale-Extension-a
 Status: **Proposed (P) for section 6. Scales 8 to 10, supervising leads, mandatory stages from scale 8, the 14 facility mappings, 2.0 hours per square foot and the complexity factors were approved by the author on 2026-12-07 as adjustable defaults; section 6 (crew valuation, era mechanization, infrastructure) is not canonical.** Developed under the author's decision of 2026-12-07 ("approved to develop, not automatically approved as final mechanics"). DESIGN-NOTES 7.4 is not edited. Every typical area and complexity factor is an ASSUMPTION for approval; facilities are illustrative sizes, not canon.
 
 ## 1. Extension of the approved ladder
-The approved ladder ends at scale 7 (1,200 labor hours, 6 workers, competency V). Large facilities are not forced into it. Proposed additions, each about 2.5 times the previous:
+The original scale 7 ceiling was 1,200 labor hours, six workers and competency V. The approved adjustable extension (§6) follows.
 | Scale | Labor hours | Max workers | Competency | Example |
 |---:|---:|---:|---|---|
 | 8 | 3,000 | 8 | V | family house, barn, workshop, office |
@@ -83,7 +83,7 @@ Labor hours = typical floor area x hours per square foot x complexity factor.
 | Multi-unit residence (8 units) | 4,800 | 1.00 | 9,600 | 3,936 | 10 | 20 | 9600 / 160 ≈ 60.0 | 960 |
 | Industrial hall | 6,000 | 1.50 | 18,000 | 7,380 | 10 | 20 | 18000 / 160 ≈ 112.5 | 1,800 |
 
-Eleven of the fourteen exceed the approved 1,200-hour ceiling. Infrastructure without floor area has its own labor basis in section 6.4.
+Eleven of the fourteen exceed the original scale 7 ceiling of 1,200 hours. Infrastructure without floor area has its own labor basis in section 6.4.
 
 ## 3. Competencies, materials and equipment (existing records only)
 - **Competencies:** Carpentry G-041, Masonry G-042, Plumbing fundamentals G-043, Roofing G-044, Insulation and weatherproofing G-046, Building maintenance G-047 (the natural lead for F22C routine maintenance), Site measurement G-050, Earthen construction DZ-G-050, Dry stone construction DZ-G-051, Reconstruction engineering practice DZ-P-001. The governing skill is Construction (INT). Ownership of tools confers no competency.
@@ -93,8 +93,8 @@ Eleven of the fourteen exceed the approved 1,200-hour ceiling. Infrastructure wi
 
 ## 4. Consequences for the author
 1. In Dead Zone the labor-only cost of a family house at the required level wage is up to 3,000 BVU (2,000 hours at the competency V wage of 12 BVU per 8-hour day; an upper bound because crews can be mixed), against starting funds of 100 BVU. Ownership by purchase or building from funds is out of reach for starting characters; custody, shared construction and agreements are the realistic routes. This is a consequence, not a price anchor.
-2. Under the proposed annual upkeep (F22C) a family house needs 200 hours a year, about five work-weeks for one person.
-3. Service capacity is function-specific, not one unit per facility: see [F22F](../../Rules/World-Systems/F22F-Facility-Service-Capacity.md) (Proposed).
+2. A 2,000-hour house has a 200-hour annual reference only in optional F22C detail, before the household exemption. Standard uses §6d without an annual ledger.
+3. Use [Property and Facilities](Property%20and%20Facilities.md) F22F §§8–10 for utility needs, operation and function-specific capacities.
 
 ## 5. Open decisions
 Approved: scales, the 2.0 hours per square foot, complexity factors, typical areas, supervising leads. See DR-06 for crew mix, DR-07 for era, site and curing defaults and DR-08 for provisional infrastructure rates. The service-unit rule is replaced by the function-specific capacities of block D.
@@ -198,7 +198,7 @@ Infrastructure is measured in its own unit with low-mechanization hours per unit
 | gravel track or road | foot of length at 10 ft width | 0.60 | 500 | 300 | 123 | G-050 | 2 | 99 |
 | post-and-rail fence | foot of length | 0.30 | 1000 | 300 | 123 | G-041 | 1 | 94 |
 
-Pipe, building wire and sanitary fittings are still material gaps (see the construction materials reconciliation); until the materials block adds them, those items are labor-only. Power installations above a few kW and large water systems are not mapped.
+F22H §§8–9 now identify pipe, building wire and sanitary forms and the applicable pricing rules. The labor rates do not specify required quantities. Report a labor-only floor until all required quantities and valuations are known. That floor cannot clear a material shortage. Power installations above a few kW and large water systems are not mapped.
 
 ### 6.4a Infrastructure rates: author decision DR-08, worked examples and findings
 **Decision (DR-08, 2026-12-08, Option B; provisional).** All eight rates in 6.4 are retained without modification as **unsourced, adjustable gameplay defaults**. They are not verified engineering or construction standards. No rate, modifier, multiplier or mechanic is added. The infrastructure subsystem is **not** declared reconciled, gameplay-complete or publication-ready.
@@ -218,7 +218,7 @@ Pipe, building wire and sanitary fittings are still material gaps (see the const
 
 Values in BVU at the DR-06 default crew mix are in the 6.4 table and are unchanged.
 
-**Competency mapping review (mapping not changed).** Reviewed against the substantive review register of 2026-11-26. The candidate ids are listed for the author's reference only; none is substituted and none is a decision.
+**Competency mapping review.** Read the original coverage notes below with §6.4b. The D1 assignments govern. Related IDs are not substitutes.
 
 | Item | Mapped lead competency | Assessment | Registry note | Related ids in the registry |
 |---|---|---|---|---|
@@ -233,7 +233,7 @@ Values in BVU at the DR-06 default crew mix are in the 6.4 table and are unchang
 
 **Material dependencies (reference only; no quantity, price or record is created or duplicated).**
 
-For detailed procurement, leave undefined quantities open. The provisional labor rates do not establish material quantities or approve proposed stock.
+For detailed procurement, leave undefined quantities open. The provisional labor rates do not establish material quantities or approve proposed stock. DR-14 approves forms and unit definitions only within its scope. Use §9 for later pricing decisions.
 
 | Item | Materials already named in existing or Proposed records, and what is undefined |
 |---|---|
@@ -246,7 +246,7 @@ For detailed procurement, leave undefined quantities open. The provisional labor
 | gravel track or road | gravel MAT-048 exists (trade unit cubic yard in F22H); depth of surfacing undefined, so volume cannot be computed |
 | post-and-rail fence | timber MAT-001 (board foot is a Proposed trade unit) and nail MAT-016 exist; posts and rails per foot undefined; no fence wire record |
 
-**Findings (RF-38 to RF-43).** RF-38 the eight labor rates are unsourced. RF-39 the electrical items (small power installation, power wiring run) are mapped to G-043 Plumbing fundamentals and no electrical competency is mapped although electrical competencies exist in the registry; this is blocking for gameplay completeness and publication readiness but does not block the provisional approval of the rate table. RF-40 the well, latrine and gravel track mappings cover only part of the work. RF-41 pipe, building wire and sanitary materials exist only as Proposed F22H records and are not approved. RF-42 no per-unit material quantities are defined for any of the eight items. RF-43 the era and site factors are applied to infrastructure as if it were a facility, though some rates are method-specific (a hand-dug well has no machine-dug alternative in Core).
+**Historical findings (RF-38 to RF-43), before D1, DR-14 and RF-05/07.** D1 settles RF-39/40. For RF-41 the forms and applicable pricing decisions above supersede the original status. RF-42 quantities and RF-43 method applicability remain separate. Original review follows. RF-38 the eight labor rates are unsourced. RF-39 the electrical items (small power installation, power wiring run) are mapped to G-043 Plumbing fundamentals and no electrical competency is mapped although electrical competencies exist in the registry; this is blocking for gameplay completeness and publication readiness but does not block the provisional approval of the rate table. RF-40 the well, latrine and gravel track mappings cover only part of the work. RF-41 pipe, building wire and sanitary materials exist only as Proposed F22H records and are not approved. RF-42 no per-unit material quantities are defined for any of the eight items. RF-43 the era and site factors are applied to infrastructure as if it were a facility, though some rates are method-specific (a hand-dug well has no machine-dug alternative in Core).
 
 ### 6.4b Competency mapping: author decision D1 (2026-12-09)
 **Decision (D1, approved).** Electrical work (small power installation, power wiring run) is led by an existing electrical competency by era: G-071 Electrical fundamentals (any era, the Core and Signal Lost default), SL-G-011 Temporary power distribution (Signal Lost temporary installations) and DZ-G-047 Low-power electrical distribution (Dead Zone). No competency is created. Required levels, hours, rates and mixed-crew values are unchanged.
@@ -400,7 +400,7 @@ Source: [Mechanics/Crafting-and-Construction/F22H-Construction-Materials-and-Equ
 
 # F22H — Construction materials, trade units and equipment (PROPOSED)
 
-Status: **Proposed (P), not canonical.** Developed under the author's authorization of 2026-12-07 to add the missing construction material families (roofing, insulation, weatherproofing, glazing, pipe, building wire, sanitary fittings, ventilation, binder, structural steel) and construction equipment. The data are in [CONSTRUCTION-MATERIALS-FAMILIES.proposed.json](../../Mechanics/Crafting-and-Construction/CONSTRUCTION-MATERIALS-FAMILIES.proposed.json) and not merged into the author-approved materials file. Masses, package sizes and labor hours are ASSUMPTIONs unless tagged SOURCE.
+**Mixed status.** The overall set remains proposed. Apply §8 to the 17 forms and their package definitions, then §9 to exact unit pricing. Net and shipping mass estimates are separate from authorized unit definitions. The table below rounds some prices for display. Use §9 for calculations.
 
 ## 1. Reuse before adding
 Existing records stay: softwood MAT-001, plywood MAT-003, sand MAT-047, gravel MAT-048, mild steel MAT-006, steel sheet MAT-007, nails MAT-016, mortar MAT-049, paint MAT-035. In Dead Zone the existing catalogue valuations are reused where an item exists: glass panes DZ-LOCAL-064, copper wire DZ-LOCAL-031, pipe fittings DZ-LOCAL-106, scrap steel DZ-LOCAL-134, tarpaulins DZ-LOCAL-151, planks and timber, straw, hand-forged and used nails, pulley wheels DZ-LOCAL-111. A crowbar already exists (SKU-EQ-034). Steel sections are a **form** of the steel family, not a new family. Seventeen forms are added (ids MAT-086 to MAT-102); no duplicate of an existing record is created.
@@ -458,8 +458,8 @@ Availability follows the approved R11 category defaults, applied as Proposed: du
 ## 6. Check against the property model
 A one-thousand-square-foot Dead Zone house takes off at about 3050 BVU of materials, or 1550 BVU if the 1,500 feet of building wire (valued at the catalogue's 1 BVU per foot) is left out, against 1525 BVU of mixed-crew labor. Materials are therefore 1.02 times labor without wiring and 2.00 times with it. This is larger than the 50% sensitivity used in F22G, so F22G's labor-only rents are a floor and Dead Zone replacement values are materially higher; the wire valuation is the largest single line and is flagged for review.
 
-## 7. Open decisions
-Approve or change the forms, masses, package sizes and labor hours; the wire valuation (1 BVU per foot); the pane and wire size declarations; Core dollar package prices; Dead Zone date eligibility; and whether these records merge into the approved materials file or stay a separate proposed file.
+## 7. Decision history
+The original questions covered forms, masses, packages, hours, valuation, date eligibility and merger. Apply §§8–9 in date order. Unapproved takeoffs, shipping assumptions, availability and eligibility remain separate from price decisions.
 
 ## 8. Decision of 2026-12-09 (DR-14)
 The author approved the 17 material forms (MAT-086 to MAT-102), their trade-unit and measurement definitions, and their bulk and small-package definitions (section 2). **Held, not approved:** every price and valuation, including the Dead Zone BVU per unit, the wire valuation and Core dollar package prices; net and shipping masses and labor hours remain ASSUMPTION; availability remains Proposed under the R11 defaults; the equipment records and Dead Zone date eligibility stay Proposed. The records stay in the separate proposed file (DR-22). No price was invented, and no existing material, price or construction cost changed. Verification: the 17 identifiers are contiguous and unused in the approved materials file; every form states a trade unit, a unit definition and both package sizes; no universal mass conversion is used.
