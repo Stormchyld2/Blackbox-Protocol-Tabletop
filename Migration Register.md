@@ -590,3 +590,10 @@ Source: `Stormchyld2/Blackbox-Protocol` at `c7802a998b21f92d883dadb69f96e56fb7d1
 Verified by reading back the entire destination at that commit. Both manuscripts occur once in separate paired GM-only boundaries, with the preceding file unchanged. G02-IC01 remains proposed. The Belize decision retains its own approval. G03-GM01 through GM04 retain concept approval only, including the limits on further development. Both OF02 corrections remain in place. No omissions from these two files. The pinned History tree lists G01–G03 as the only files named Gxx-GM-COMPANION.md. This does not establish coverage under other names or on other revisions.
 
 Carry forward Step 2 audience and editorial review, G01 corrections, regional continuity and later authority checks, and independent paper-play verification. No source changes or authority cutover.
+
+
+### Recovery-first GE03 CV03 restricted historical variants — 2026-12-12
+
+Recovered `History/GM-Classified/GE03-HISTORICAL-SOURCE-PRESERVATION.md` from `Stormchyld2/Blackbox-Protocol` at `c7802a998b21f92d883dadb69f96e56fb7d1db89`, blob `e65dbcb8857fc22ad56a6b8d1c7b2cb2d5340c35`, into `History/Core History.md` at `56b7935f2e7daf1d9402010bb6ef429a90ed9782`. Full destination readback matched the previous file plus one paired GM-only section containing the exact companion. All 136 original line entries retained with source blob references (alternate history 100, expanded global events 32, global events 4). No companion omissions.
+
+GM/editorial only. Overlapping accounts are historical variants, not additional events. H05 and later creator rulings supersede old disclosure claims. GM Secret History and dedicated HW histories retain narrative priority. Separate GE03 development branch comparison, Step 2 editorial and audience review, conflict reconciliation and independent paper-play verification remain open. No new approval, source edits or authority transfer.
