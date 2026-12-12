@@ -709,3 +709,116 @@ C Common, R Restricted (needs a licence, credential, contact or seller), Ra Rare
 | EXP-1262 | 176000 | 11000 lb 0 oz | estimated vehicle weight | — | no approved profile | — | Yes | asset not carried |
 | EXP-1263 | 124800 | 7800 lb 0 oz | estimated vehicle weight | — | no approved profile | — | Yes | asset not carried |
 | EXP-1264 | 168000 | 10500 lb 0 oz | estimated vehicle weight | — | no approved profile | — | Yes | asset not carried |
+
+
+---
+
+## EQ-146 — distinct kit versions
+
+Keep these records separate. The older proposal and the DR-17 bundle use the same ID.
+
+### DR-17 — Approved bundle, provisional values as marked
+
+- **ID** — EQ-146
+- **Name** — Veterinary field kit
+- **Kind** — bundled kit
+- **Status** — approved by the project owner 2026-12-09 (DR-17); values provisional where marked
+- **Purchasable Unit** — one kit
+- **Components Purchasable Separately** — No
+- **Weight Oz** — 60
+- **Weight Status** — provisional assumption (sum of the documented component assumptions); not a measurement
+- **Labor Hours** — 9
+- **Labor Hours Status** — provisional assumption (sum of the documented component assumptions); not a measurement
+- **Dollar Price** — —
+- **Dollar Price Status** — unset; no price range invented and no existing catalogue value changed
+- **Availability** — C/C/C
+- **Availability Basis** — approved R11 category rule for ordinary durable goods (C/C for Core and Signal Lost) and the same third code C that the durable animal-husbandry goods EQ-120 to EQ-125 carry; Dead Zone date eligibility is not established (F17B)
+- **DZ BVU** — 5.62
+- **DZ BVU Method** — labor content: 9 hours at level 3 (5 BVU per 8-hour day) = 5.625, shown to the cent; no dollar conversion
+- **Competencies** — G-019 Livestock care · DZ-G-015 Herd health observation
+- **Access** — no licence for the equipment; contains no prescription medication; prescribing and independent veterinary practice follow the occupation's qualification and local law, never the kit
+
+#### Components
+
+| Item | Weight Oz | Labor Hours | Status | Catalogue Product |
+|---|---|---|---|---|
+| halter and lead | 24 | 2 | provisional assumption | No |
+| hoof pick and trimming nippers | 16 | 3 | provisional assumption | No |
+| large-animal dosing syringe and drench tube | 10 | 3 | provisional assumption | No |
+| examination gloves (consumable, 10 pairs) | 10 | 1 | provisional assumption | No |
+
+#### Distinct From
+
+- **EQ-055/057/058** — human first aid, dressings and antiseptic are not duplicated
+- **EQ-045** — rope is not duplicated
+- **EQ-124** — a feed bag is not a substitute
+
+#### O-080 kit
+
+- **Occupation** — O-080
+- **Base BVU** — 52
+- **Kit BVU** — 57.62
+- **Ordinary Weight Oz** — 258
+- **Well Supported Weight Oz** — 292
+
+### Earlier proposal — Veterinary and animal-handling kit
+
+- **No Catalogue Changed** — Yes
+- **Feed Bag Rejected** — Yes
+
+#### Archetype
+
+- **ID** — EQ-146
+- **Name** — Veterinary and animal-handling kit
+- **Status** — proposed
+- **Sale Unit** — one kit
+- **Purpose** — restrains, examines, doses and dresses livestock and working animals; supports Animal Husbandry and Medicine checks for animals only
+- **Weight Oz** — 96
+- **Price Cents Range** — 6000 · 18000
+- **Availability** — C/C/Ra
+- **Availability Basis** — Core common (farm supply); Signal Lost common; Dead Zone rare, special-order or salvage, never routine retail; proposed
+- **Competencies** — G-019 Livestock care · DZ-G-015 Herd health observation
+- **Lead Skills** — Animal Husbandry · Medicine
+- **Access** — no licence for the equipment; contains no prescription medication; prescribing and independent veterinary practice follow the occupation's qualification and local law, never the kit
+- **Maintenance** — clean and disinfect after each animal; the two consumable items are used up in 10 uses and restocked from EQ-064 style supplies; the tools do not wear in normal use
+- **DZ BVU** — 8.12
+- **DZ BVU Method** — labor content: 13 hours at level 3 (5 BVU per 8-hour day); no dollar conversion
+- **Eras Note** — Dead Zone date eligibility: hand tools and handling gear exist in every campaign year; the consumables are the rare part (F17B)
+
+##### Contents
+
+| Item | Weight Oz | Labor Hours |
+|---|---|---|
+| halter and lead | 24 | 2 |
+| hoof pick and trimming nippers | 16 | 3 |
+| large-animal dosing syringe and drench tube | 10 | 3 |
+| animal-safe antiseptic and wound dressings (consumable, 10 uses) | 24 | 3 |
+| restraint cord and twitch | 12 | 1 |
+| examination gloves (consumable, 10 pairs) | 10 | 1 |
+
+##### Distinct From
+
+- **General Medical Supplies** — EQ-055, EQ-060, EQ-064 and EQ-065 are human care and assessment items
+- **Ordinary Handling Gear** — EQ-045 rope and EQ-124 feed are handling and feeding items; the kit adds restraint, hoof and dosing tools they lack
+
+##### Reused Components
+
+- **EQ-055** — First aid kit (human): keeps its place in the kit; not for animals' wound care beyond supplies shared by use
+- **EQ-060** — Stethoscope and thermometer: assessment aid used for animals; no animal-specific copy is added
+- **EQ-064** — Common medications (assorted): nonprescription supplies; the archetype contains no medication
+- **EQ-065** — Hygiene and sanitation kit
+- **EQ-045** — Rope 15 m: ordinary handling gear
+
+#### Kit Adjustment
+
+- **Approved Kit Unchanged** — Yes
+- **Not An Option** — adding EQ-124 Livestock feed (bag): a feed bag does not resolve the deficiency (author decision 2026-12-07)
+- **Kits Are Free** — Yes
+- **Kit BVU Funds Rule** — kits are free; BVU is evaluated as total starting advantage, not against the 100 BVU funds
+
+##### Options For Approval
+
+| Option | Change | Weight Oz | Min Cents | Max Cents | BVU | Recommended | Why |
+|---|---|---|---|---|---|---|---|
+| A | add EQ-146 (1 kit) and keep all eight existing items | 294 | 22500 | 67000 | 60.12 | Yes | closes the catalogue gap; the existing medical items and rope remain useful |
+| B | no change to the kit; keep EQ-146 as a catalogue item and shared-access candidate only | 198 | 16500 | 49000 | 52 | No | leaves the occupation without its own animal tools, as the author noted |
