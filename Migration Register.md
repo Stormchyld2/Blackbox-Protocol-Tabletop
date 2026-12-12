@@ -1618,3 +1618,12 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `Development/Playtesting/HUMAN-PLAYTEST-PACKAGE/09-SESSION-A1-EXECUTION-KIT.md` — `45ffcb8e9390d6b0ffbc5cc3de1ee980e35e7585`
 
 Destination `Game Master/Human Playtest.md`, commit `75a9fee3eeb303cb436586eb711bcb88cab1630a`. Complete file readback matched the submitted text at the commit and on main. File 09. Paper fixtures and original findings only. Package check omitted. No human results or issue resolutions inferred. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover Core roleplay box and chapter scope notes — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `Publications/Players-Handbook/CORE-RULEBOOK.md` — `cf589566f93903becc75793b160cba946f03048e`
+
+Destination `Publications/Player Handbook.md`, commit `3c7b48ee494737466e85f94b240055053a601d31`. Complete file readback matched the submitted text at the commit and on main. Draft publication guidance only. Standard age trade and proposed 50+ review remain distinct. No reconciliation of age exceptions or tutorial placement. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
