@@ -601,7 +601,7 @@ Skills not listed (combat, social, vehicle and similar) add no items.
 
 ## Per-occupation kits (352)
 
-**Unresolved differences.** For O-201 through O-228 and O-335, compare the alternate lists below before assigning a kit. Do not combine lists or assume shared items are personal grants.
+**Personal kit or shared access?** For O-201 through O-228 and O-335, use the personal lists in the detailed records below. The summary also shows shared access candidates. EQ-118 for O-201 through O-228, EQ-124 for O-222 and O-335, and EQ-125 for O-225 require GM access. They are not automatic personal grants and are excluded from the kit totals. Record actual custody and carried load separately.
 
 Columns: occupation, family, lead skills, kit as item IDs (see the catalogue for names). ‡ = rare in that setting. The detailed records list no era exclusions.
 
@@ -967,9 +967,9 @@ Approved by Jason 2026-11-29: occupational kits, reconciled against current equi
 
 Reference totals are not starting cash or actual carried load. Restricted and rare items require GM approval. Shared access candidates are excluded from personal totals. Constrained kit removes two GM-selected items; recalculate after selection.
 
-2026-12-07 creator-approved corrections: O-225 EQ-125, O-222 and O-335 EQ-124 as shared access; O-247 adds EQ-082; O-342 unchanged; 2026-12-09 DR-17: O-080 adds the bundled EQ-146 veterinary field kit (dollar price unset, so price totals exclude it).
+2026-12-07 creator-approved corrections: O-225 EQ-125, O-222 and O-335 EQ-124 as shared access; O-247 adds EQ-082; O-342 unchanged; 2026-12-09 DR-17: O-080 adds one bundled EQ-146 veterinary field kit (60 oz, provisional components, dollar price unset). Its mass is included in both totals. Dollar totals exclude it. The older 96 oz proposal is not an additional grant or a source for the missing dollar price.
 
-### Alternate ordinary lists — unresolved
+### Ordinary personal kits after separating shared access
 
 | Occupation | Detailed record item list |
 |---|---|
@@ -1005,7 +1005,7 @@ Reference totals are not starting cash or actual carried load. Restricted and ra
 
 ### Extras and reference totals
 
-Both totals use the detailed records. For all other occupations the ordinary item IDs match the preceding table. Flexible entries have no fixed lead skills. R and Ra both require GM approval. A dash means none listed.
+Both totals use the detailed records. Reference masses use the listed EQ items. A playtest sheet using the heaviest model per item can show a different planning mass. For O-218 the seven reference items total 263 oz. The C-4 heaviest-model example totals 270 oz. Use the items actually carried for a load check. For all other occupations the ordinary item IDs match the preceding table. Flexible entries have no fixed lead skills. R and Ra both require GM approval. A dash means none listed.
 
 | Occupation | Well-supported extras | GM review | Ordinary mass and price | Well-supported mass and price |
 |---|---|---|---|---|
