@@ -1487,3 +1487,14 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `data/dead-zone/supplier-master-inventories.json` — `98cc1d9bff52c6cc0621048828521dc96491b463`
 
 Destination `Inventory/Dead Zone Inventory.md`, commit `8405e8d4fe7e771be44fde7b90c7f01e5c69bb92`. Complete file readback matched the submitted text at the commit and on main. 176 provisional identities, matching equipment records and all 265 local links across 15 inventories. Verified all linked IDs. DZ-LOCAL-030, 112 and 147 are aliases without separate price records. No stock inferred. Legacy product section remains outstanding. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover settlement factors and local pricing proposals — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `data/dead-zone/DEAD-ZONE-CATALOGUE.json` — `e537e31fc76d25da4875b79f53d7a0569694592c`
+- `data/dead-zone/settlement-pricing.proposed.json` — `fc221714e70b4b10bc9052d2b971304860352700`
+- `data/dead-zone/commerce-channels.proposed.json` — `3c74a7e929cb070d3ee69f5ffb458d6a0d80cebe`
+
+Destination `Inventory/Dead Zone Inventory.md`, commit `c8accf89f015ea7e91c1a8ef1e39bec43408c637`. Complete file readback matched the submitted text at the commit and on main. 173 local prices matched the standalone pricing source. All 78 profiles and coverage rows, 40 barter holds and whole-catalogue counts retained. RF-106 individual class decisions distinguished from overall proposed status. Pricing GM flags differ from equipment on 12 entries and from channel flags on 111. Both sets retained. Legacy pricing not included in this batch. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
