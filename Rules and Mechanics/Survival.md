@@ -242,7 +242,7 @@ Availability of paid work (RF-76), land access (RF-77), tenant sizing (RF-75), c
 - **DZ-LOCAL-042** — beef jerky is the default reference (410 kcal per 100 g, 1 lb); cured dried beef is a documented alternative variant; the two are not interchangeable
 - **DZ-LOCAL-083** — the standard catalogue jar is 16 oz (1 lb, 453.59237 g) of net edible contents, 278 kcal per 100 g; container weight is excluded from nutrition and counted in inventory weight where applicable; a catalogue sale-unit definition, not a USDA packaging specification
 - **DZ-LOCAL-073** — 1.7 oz (48.1941893125 g) per cracker with the USDA matzo analog; a standardized catalogue reference, not a universal historical weight
-- **DZ-LOCAL-140** — the standard sale unit is one pound of shucked edible shellfish meat; shellfish sold in the shell needs a separately established edible-yield conversion and the shucked value is never applied to gross in-shell weight
+- **DZ-LOCAL-140** — the standard sale unit is one pound of shucked edible shellfish meat; shellfish sold in the shell uses the applicable approved gross-weight conversion in [F20A §5c-ii](Agriculture.md#5c-ii-r-02--additional-food-conversions-author-approved-2026-12-12); the shucked value is never applied to gross in-shell weight
 
 ### Foods
 
@@ -687,7 +687,7 @@ Availability of paid work (RF-76), land access (RF-77), tenant sizing (RF-75), c
 - **Notes** — Clams stand in for shellfish. Shellfish sold in the shell needs a separately established edible-yield conversion; the shucked-meat value must not be applied to gross in-shell weight.
 - **Status** — Approved (author 2026-12-10, C5)
 - **Verification** — Verified 2026-12-10: identity, edible quantity, energy source (USDA FDC SR Legacy or second mirror), units, package quantity, arithmetic (kcal per sale unit = g x kcal/100 g /100; rations = kcal / 2000) and edible/non-edible treatment
-- **Approved Interpretation** — the standard sale unit is one pound of shucked edible shellfish meat; shellfish sold in the shell needs a separately established edible-yield conversion and the shucked value is never applied to gross in-shell weight
+- **Approved Interpretation** — the standard sale unit is one pound of shucked edible shellfish meat; shellfish sold in the shell uses the applicable approved gross-weight conversion in [F20A §5c-ii](Agriculture.md#5c-ii-r-02--additional-food-conversions-author-approved-2026-12-12); the shucked value is never applied to gross in-shell weight
 
 ##### Variants
 
