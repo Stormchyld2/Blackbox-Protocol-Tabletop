@@ -1584,3 +1584,12 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `Publications/Survival-Handbook/SURVIVAL-HANDBOOK.md` — `2ed722693e8ae23448e1248a95f2c44328b5bbda`
 
 Destination `Rules and Mechanics/Survival.md`, commit `517111bffd4b6a673243458b2c3eedea2928042b`. Complete file readback matched the submitted text at the commit and on main. Proposed catalogue and activity guidance, including horse-only mount limit and reference ownership. GM-facing editorial use. No duplicated hazard profiles or new disease procedures. Layout and playtesting open. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover seven noncanonical era playtest characters — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `Development/Playtesting/HUMAN-PLAYTEST-PACKAGE/08-ERA-PREGENS.generated.md` — `702a4ddb7bb1d0480b54bac2762e63d19059ac38`
+
+Destination `Characters/Pregenerated Characters.md`, commit `d6de25be2c2b87d666886edceaf1a2d32695d564`. Complete file readback matched the submitted text at the commit and on main. File 08, Signal Lost B-1–3 and Dead Zone C-1–4. Printed snapshots only. No generator, no changes to approved roster. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
