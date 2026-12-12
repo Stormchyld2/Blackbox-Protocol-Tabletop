@@ -1130,3 +1130,13 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `Publications/Zero-Day/ZERO-DAY.md` — `dc9e64ed7173cdbb560899706b4efa9f7623644e`
 
 Destination `Adventures/Zero Day.md`, commit `58bc17ddc4f8779ea91c14e9bf1ee6bfb3c19c13`. Complete file readback matched the submitted text at the commit and on main. Approved working basis retained distinctly from proposed manuscript. Zero Day publication outline reserves Dead Air for Dead Zone despite legacy filename. Four suggested pregen roles versus subsequent roster left open. Scope and acceptance preserved. Duplicate publication boilerplate, digital enhancement and production paths excluded. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover divergent world manuscript and HW-10 planning outline — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `History/Core/BLACKBOX-PROTOCOL-ALTERNATE-HISTORY.md` — `9bf8340ce61109f3ff233f2b6f4dcb21ffb7a7c2`
+- `History/GM-Classified/HW-10-CLASSIFIED-OPERATIONS-INITIAL-OUTLINE-GM.md` — `a40829e4a0ff024504d33b4a43e14bd0f2dbe48a`
+
+Destination `History/Core History.md`, commit `1bd8f25d2a3f2b00ba1ae9276fdbbd92c4a1a1b1`. Complete file readback matched the submitted text at the commit and on main. Draft 1 historical foundation and initial classified planning outline kept separately bounded. Full source text, public and restricted labels and approvals preserved. No new event adopted. Later source precedence and overlapping GE03 passages remain unreconciled. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
