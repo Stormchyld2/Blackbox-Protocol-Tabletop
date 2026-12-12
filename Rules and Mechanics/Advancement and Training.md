@@ -310,6 +310,20 @@ The same hour targets and credit multipliers apply to independently acquired com
 
 **Historical wording pending comparison.** The occupation index refers to CDR thresholds. The separate training revision retires global eligibility gates. This appendix preserves both references without changing eligibility.
 
+> **PP-007 — Approved Rules Clarification**
+>
+> The approved training progression revision dated
+> November 26, 2026, supersedes all conflicting
+> historical CDR eligibility language in this document.
+>
+> Global CDR eligibility gates are retired.
+> Existing CDR awards, slot thresholds, competency
+> prerequisites, training hours, resource requirements
+> and assessments remain unchanged.
+>
+> Where historical wording conflicts with this
+> clarification, the approved revision governs.
+
 Catalogue requirements, prerequisite levels, CCDD-19 CDR thresholds, hours and assessment remain mandatory. When a listed resource or competent assessor is unavailable, training is queued or paused (CCDD-22) rather than waived; an equivalent resource qualifies only when it supports the same assessment evidence, and a manual alone never unlocks professional training.
 
 ### Competency reference
