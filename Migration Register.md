@@ -636,3 +636,12 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `World/Setting/REGIONS-AND-SETTLEMENTS.md` — `0abe6135e1336cc2037ea6d70cff4ffb36b50236`
 
 Destination `Worldbuilding/Settlements.md`, commit `922ab8d804a08e26ac913dde0f8b52a03a2246b9`. Complete file readback matched the submitted text at the commit and on main. Full F22 sample manuscript, R1–R3 and five settlements. Kept the region key with the records. Provisional examples only, including later-era states. No automatic changes inferred. Relationship to the 2051 atlas and the Zero Day location remains unreconciled. Temporary GM-only boundaries pending review. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover Core transportation planning tables — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `World/Travel/CORE-TRAVEL-AND-TRANSPORTATION.md` — `648485e5004131657e11d108feed6be9631ce2ea`
+
+Destination `Rules and Mechanics/Travel and Environment.md`, commit `9507399318db7a407b5ab8c2fb0a4310447fec68`. Complete file readback matched the submitted text at the commit and on main. Complete three-era travel source including calculation, planning averages, examples and journey times. Expanded averages remain provisional. Vehicle calibration and consistency with F19A/B remain open. Separate pending item: F25 catalogue transfer blocked by public-repository review. No anomaly content transferred. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
