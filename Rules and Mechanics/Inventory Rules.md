@@ -50,11 +50,13 @@ Fictional tabletop reference. Companion to F17 (load reference), F19B (approved 
 ## 2. Encumbrance bands (P)
 The mockup's four percentage bands are adopted as the sheet's bands. Its 100 percent line is F17's "burdened" line, so the mockup's Overloaded band is F17's burdened and heavily burdened bands together. No F19B number moves.
 
-| Band | R (share of C) | Skill checks (D100) | Encounter movement | Foot travel (F19B, unchanged) |
+**Owner ruling (2026-12-12, PP-009).** In Advanced and Simulation, use the recorded Athletics-adjusted capacity C′ from §4. Compare L / C′ without rounding the ratio. Exactly 50%, 75% and 100% stay in the lower band. Any excess enters the next band.
+
+| Band | R (share of C′) | Skill checks (D100) | Encounter movement | Foot travel (F19B, unchanged) |
 |---|---|---|---|---|
 | Unencumbered | up to 50% | none | normal | normal |
-| Encumbered | 51% to 75% | Stealth -10 | normal | normal |
-| Heavily Encumbered | 76% to 100% | Stealth and Athletics -10 | walk allowance -1 metre (minimum 1) | normal |
+| Encumbered | over 50% through 75% inclusive | Stealth -10 | normal | normal |
+| Heavily Encumbered | over 75% through 100% inclusive | Stealth and Athletics -10 | walk allowance -1 metre (minimum 1) | normal |
 | Overloaded | over 100% | Stealth and Athletics -20, Close Combat and Firearms -10 | walk allowance halved (round down, minimum 1), no sprint or run | burdened x0.75 up to 150%; heavily burdened x0.5 over 150% |
 
 Notes:
