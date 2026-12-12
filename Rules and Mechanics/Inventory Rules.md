@@ -560,3 +560,152 @@ C Common, R Restricted (needs a licence, credential, contact or seller), Ra Rare
 | DZ-LOCAL-174 | Wool | local production candidate | livestock | animal husbandry | No | No | local trade | general | unresolved: production start date not established (F17B gap) | unassessed |
 | DZ-LOCAL-175 | Wool blankets | local production candidate | livestock | animal husbandry | No | No | local trade | general | unresolved: production start date not established (F17B gap) | unassessed |
 | DZ-LOCAL-176 | Wool socks | local production candidate | livestock | animal husbandry | No | No | local trade | general | unresolved: production start date not established (F17B gap) | unassessed |
+
+
+---
+
+## Proposed R9 vehicle assignments
+
+- **Status** — Proposed R9 overlay; existing F12B profiles only, no new mechanics or automatic approval
+
+### Counts
+
+- **Existing profile candidate** — 82
+- **Towed asset no independent profile** — 15
+- **Specialist fit requires gm** — 17
+- **No approved profile** — 16
+
+### Records
+
+| ID | Weight oz | Weight display | Weight basis | Profile candidate | Profile status | Propulsion | Requires GM approval | Carried load policy |
+|---|---|---|---|---|---|---|---|---|
+| SKU-0428 | 451 | 28 lb 3 oz | estimated vehicle weight | EQ-108 | existing profile candidate | — | Yes | asset not carried |
+| SKU-0429 | 480 | 30 lb 0 oz | estimated vehicle weight | EQ-108 | existing profile candidate | — | Yes | asset not carried |
+| SKU-0430 | 499 | 31 lb 3 oz | estimated vehicle weight | EQ-108 | existing profile candidate | — | Yes | asset not carried |
+| SKU-0431 | 523 | 32 lb 11 oz | estimated vehicle weight | EQ-108 | existing profile candidate | — | Yes | asset not carried |
+| SKU-0432 | 880 | 55 lb 0 oz | estimated vehicle weight | EQ-109 | existing profile candidate | electric | Yes | asset not carried |
+| SKU-0433 | 880 | 55 lb 0 oz | estimated vehicle weight | EQ-109 | existing profile candidate | electric | Yes | asset not carried |
+| SKU-0434 | 880 | 55 lb 0 oz | estimated vehicle weight | EQ-109 | existing profile candidate | electric | Yes | asset not carried |
+| SKU-0435 | 880 | 55 lb 0 oz | estimated vehicle weight | EQ-109 | existing profile candidate | electric | Yes | asset not carried |
+| SKU-0436 | 7200 | 450 lb 0 oz | estimated vehicle weight | EQ-110 | existing profile candidate | — | Yes | asset not carried |
+| SKU-0437 | 7200 | 450 lb 0 oz | estimated vehicle weight | EQ-110 | existing profile candidate | — | Yes | asset not carried |
+| SKU-0438 | 7200 | 450 lb 0 oz | estimated vehicle weight | EQ-110 | existing profile candidate | — | Yes | asset not carried |
+| SKU-0439 | 7200 | 450 lb 0 oz | estimated vehicle weight | EQ-110 | existing profile candidate | — | Yes | asset not carried |
+| SKU-0440 | 51200 | 3200 lb 0 oz | estimated vehicle weight | EQ-111 | existing profile candidate | — | Yes | asset not carried |
+| SKU-0441 | 51200 | 3200 lb 0 oz | estimated vehicle weight | EQ-111 | existing profile candidate | — | Yes | asset not carried |
+| SKU-0442 | 51200 | 3200 lb 0 oz | estimated vehicle weight | EQ-111 | existing profile candidate | — | Yes | asset not carried |
+| SKU-0443 | 51200 | 3200 lb 0 oz | estimated vehicle weight | EQ-111 | existing profile candidate | — | Yes | asset not carried |
+| SKU-0444 | 80000 | 5000 lb 0 oz | estimated vehicle weight | EQ-112 | existing profile candidate | — | Yes | asset not carried |
+| SKU-0445 | 80000 | 5000 lb 0 oz | estimated vehicle weight | EQ-112 | existing profile candidate | — | Yes | asset not carried |
+| SKU-0446 | 80000 | 5000 lb 0 oz | estimated vehicle weight | EQ-112 | existing profile candidate | — | Yes | asset not carried |
+| SKU-0447 | 80000 | 5000 lb 0 oz | estimated vehicle weight | EQ-112 | existing profile candidate | — | Yes | asset not carried |
+| SKU-0448 | 88000 | 5500 lb 0 oz | estimated vehicle weight | EQ-113 | existing profile candidate | — | Yes | asset not carried |
+| SKU-0449 | 88000 | 5500 lb 0 oz | estimated vehicle weight | EQ-113 | existing profile candidate | — | Yes | asset not carried |
+| SKU-0450 | 88000 | 5500 lb 0 oz | estimated vehicle weight | EQ-113 | existing profile candidate | — | Yes | asset not carried |
+| SKU-0451 | 88000 | 5500 lb 0 oz | estimated vehicle weight | EQ-113 | existing profile candidate | — | Yes | asset not carried |
+| SKU-0452 | 56000 | 3500 lb 0 oz | estimated vehicle weight | EQ-114 | existing profile candidate | — | Yes | asset not carried |
+| SKU-0453 | 56000 | 3500 lb 0 oz | estimated vehicle weight | EQ-114 | existing profile candidate | — | Yes | asset not carried |
+| SKU-0454 | 56000 | 3500 lb 0 oz | estimated vehicle weight | EQ-114 | existing profile candidate | — | Yes | asset not carried |
+| SKU-0455 | 56000 | 3500 lb 0 oz | estimated vehicle weight | EQ-114 | existing profile candidate | — | Yes | asset not carried |
+| SKU-0456 | 10400 | 650 lb 0 oz | estimated vehicle weight | EQ-115 | existing profile candidate | — | Yes | asset not carried |
+| SKU-0457 | 10400 | 650 lb 0 oz | estimated vehicle weight | EQ-115 | existing profile candidate | — | Yes | asset not carried |
+| SKU-0458 | 10400 | 650 lb 0 oz | estimated vehicle weight | EQ-115 | existing profile candidate | — | Yes | asset not carried |
+| SKU-0459 | 10400 | 650 lb 0 oz | estimated vehicle weight | EQ-115 | existing profile candidate | — | Yes | asset not carried |
+| SKU-0460 | 1200 | 75 lb 0 oz | estimated vehicle weight | EQ-116 | existing profile candidate | — | Yes | asset not carried |
+| SKU-0461 | 1200 | 75 lb 0 oz | estimated vehicle weight | EQ-116 | existing profile candidate | — | Yes | asset not carried |
+| SKU-0462 | 1200 | 75 lb 0 oz | estimated vehicle weight | EQ-116 | existing profile candidate | — | Yes | asset not carried |
+| SKU-0463 | 1200 | 75 lb 0 oz | estimated vehicle weight | EQ-116 | existing profile candidate | — | Yes | asset not carried |
+| SKU-0464 | 12000 | 750 lb 0 oz | estimated empty weight | — | towed asset no independent profile | — | Yes | asset not carried |
+| SKU-0465 | 12000 | 750 lb 0 oz | estimated empty weight | — | towed asset no independent profile | — | Yes | asset not carried |
+| SKU-0466 | 12000 | 750 lb 0 oz | estimated empty weight | — | towed asset no independent profile | — | Yes | asset not carried |
+| SKU-0467 | 12000 | 750 lb 0 oz | estimated empty weight | — | towed asset no independent profile | — | Yes | asset not carried |
+| SKU-EQ-108 | 480 | 30 lb 0 oz | estimated vehicle weight | EQ-108 | existing profile candidate | — | Yes | asset not carried |
+| SKU-EQ-109 | 880 | 55 lb 0 oz | estimated vehicle weight | EQ-109 | existing profile candidate | electric | Yes | asset not carried |
+| SKU-EQ-110 | 7200 | 450 lb 0 oz | estimated vehicle weight | EQ-110 | existing profile candidate | — | Yes | asset not carried |
+| SKU-EQ-111 | 51200 | 3200 lb 0 oz | estimated vehicle weight | EQ-111 | existing profile candidate | — | Yes | asset not carried |
+| SKU-EQ-112 | 80000 | 5000 lb 0 oz | estimated vehicle weight | EQ-112 | existing profile candidate | — | Yes | asset not carried |
+| SKU-EQ-113 | 88000 | 5500 lb 0 oz | estimated vehicle weight | EQ-113 | existing profile candidate | — | Yes | asset not carried |
+| SKU-EQ-114 | 56000 | 3500 lb 0 oz | estimated vehicle weight | EQ-114 | existing profile candidate | — | Yes | asset not carried |
+| SKU-EQ-115 | 10400 | 650 lb 0 oz | estimated vehicle weight | EQ-115 | existing profile candidate | — | Yes | asset not carried |
+| SKU-EQ-116 | 1200 | 75 lb 0 oz | estimated vehicle weight | EQ-116 | existing profile candidate | — | Yes | asset not carried |
+| SKU-EQ-117 | 12000 | 750 lb 0 oz | estimated empty weight | — | towed asset no independent profile | — | Yes | asset not carried |
+| EXP-1185 | 41600 | 2600 lb 0 oz | estimated vehicle weight | EQ-111 | existing profile candidate | — | Yes | asset not carried |
+| EXP-1186 | 46400 | 2900 lb 0 oz | estimated vehicle weight | EQ-111 | existing profile candidate | — | Yes | asset not carried |
+| EXP-1187 | 54400 | 3400 lb 0 oz | estimated vehicle weight | EQ-111 | existing profile candidate | — | Yes | asset not carried |
+| EXP-1188 | 62400 | 3900 lb 0 oz | estimated vehicle weight | EQ-111 | existing profile candidate | — | Yes | asset not carried |
+| EXP-1189 | 51200 | 3200 lb 0 oz | estimated vehicle weight | EQ-111 | existing profile candidate | hybrid | Yes | asset not carried |
+| EXP-1190 | 56000 | 3500 lb 0 oz | estimated vehicle weight | EQ-111 | existing profile candidate | hybrid | Yes | asset not carried |
+| EXP-1191 | 59200 | 3700 lb 0 oz | estimated vehicle weight | EQ-111 | existing profile candidate | electric | Yes | asset not carried |
+| EXP-1192 | 57600 | 3600 lb 0 oz | estimated vehicle weight | EQ-111 | existing profile candidate | — | Yes | asset not carried |
+| EXP-1193 | 56000 | 3500 lb 0 oz | estimated vehicle weight | EQ-111 | existing profile candidate | — | Yes | asset not carried |
+| EXP-1194 | 70400 | 4400 lb 0 oz | estimated vehicle weight | EQ-111 | existing profile candidate | — | Yes | asset not carried |
+| EXP-1195 | 72000 | 4500 lb 0 oz | estimated vehicle weight | EQ-111 | existing profile candidate | — | Yes | asset not carried |
+| EXP-1196 | 78400 | 4900 lb 0 oz | estimated vehicle weight | EQ-111 | specialist fit requires GM | — | Yes | asset not carried |
+| EXP-1197 | 41600 | 2600 lb 0 oz | estimated vehicle weight | EQ-111 | existing profile candidate | — | Yes | asset not carried |
+| EXP-1198 | 54400 | 3400 lb 0 oz | estimated vehicle weight | EQ-111 | existing profile candidate | — | Yes | asset not carried |
+| EXP-1199 | 72000 | 4500 lb 0 oz | estimated vehicle weight | EQ-111 | existing profile candidate | — | Yes | asset not carried |
+| EXP-1200 | 57600 | 3600 lb 0 oz | estimated vehicle weight | EQ-111 | existing profile candidate | — | Yes | asset not carried |
+| EXP-1201 | 62400 | 3900 lb 0 oz | estimated vehicle weight | EQ-112 | existing profile candidate | — | Yes | asset not carried |
+| EXP-1202 | 67200 | 4200 lb 0 oz | estimated vehicle weight | EQ-112 | existing profile candidate | — | Yes | asset not carried |
+| EXP-1203 | 72000 | 4500 lb 0 oz | estimated vehicle weight | EQ-112 | existing profile candidate | — | Yes | asset not carried |
+| EXP-1204 | 76800 | 4800 lb 0 oz | estimated vehicle weight | EQ-112 | existing profile candidate | — | Yes | asset not carried |
+| EXP-1205 | 83200 | 5200 lb 0 oz | estimated vehicle weight | EQ-112 | existing profile candidate | — | Yes | asset not carried |
+| EXP-1206 | 116800 | 7300 lb 0 oz | estimated vehicle weight | EQ-112 | specialist fit requires GM | — | Yes | asset not carried |
+| EXP-1207 | 86400 | 5400 lb 0 oz | estimated vehicle weight | EQ-112 | existing profile candidate | — | Yes | asset not carried |
+| EXP-1208 | 91200 | 5700 lb 0 oz | estimated vehicle weight | EQ-112 | specialist fit requires GM | — | Yes | asset not carried |
+| EXP-1209 | 99200 | 6200 lb 0 oz | estimated vehicle weight | EQ-112 | specialist fit requires GM | — | Yes | asset not carried |
+| EXP-1210 | 76800 | 4800 lb 0 oz | estimated vehicle weight | EQ-111 | specialist fit requires GM | — | Yes | asset not carried |
+| EXP-1211 | 62400 | 3900 lb 0 oz | estimated vehicle weight | EQ-112 | existing profile candidate | — | Yes | asset not carried |
+| EXP-1212 | 80000 | 5000 lb 0 oz | estimated vehicle weight | EQ-112 | existing profile candidate | — | Yes | asset not carried |
+| EXP-1213 | 76800 | 4800 lb 0 oz | estimated vehicle weight | EQ-111 | specialist fit requires GM | — | Yes | asset not carried |
+| EXP-1214 | 27200 | 1700 lb 0 oz | estimated vehicle weight | EQ-115 | specialist fit requires GM | — | Yes | asset not carried |
+| EXP-1215 | 33600 | 2100 lb 0 oz | estimated vehicle weight | EQ-115 | specialist fit requires GM | — | Yes | asset not carried |
+| EXP-1216 | 12000 | 750 lb 0 oz | estimated vehicle weight | EQ-115 | existing profile candidate | — | Yes | asset not carried |
+| EXP-1217 | 4000 | 250 lb 0 oz | estimated vehicle weight | EQ-110 | specialist fit requires GM | — | Yes | asset not carried |
+| EXP-1218 | 5440 | 340 lb 0 oz | estimated vehicle weight | EQ-110 | existing profile candidate | — | Yes | asset not carried |
+| EXP-1219 | 6720 | 420 lb 0 oz | estimated vehicle weight | EQ-110 | existing profile candidate | — | Yes | asset not carried |
+| EXP-1220 | 12480 | 780 lb 0 oz | estimated vehicle weight | EQ-110 | specialist fit requires GM | — | Yes | asset not carried |
+| EXP-1221 | 4960 | 310 lb 0 oz | estimated vehicle weight | EQ-110 | existing profile candidate | — | Yes | asset not carried |
+| EXP-1222 | 7520 | 470 lb 0 oz | estimated vehicle weight | EQ-110 | existing profile candidate | — | Yes | asset not carried |
+| EXP-1223 | 4000 | 250 lb 0 oz | estimated vehicle weight | EQ-110 | specialist fit requires GM | — | Yes | asset not carried |
+| EXP-1224 | 5120 | 320 lb 0 oz | estimated vehicle weight | EQ-110 | specialist fit requires GM | electric | Yes | asset not carried |
+| EXP-1225 | 5440 | 340 lb 0 oz | estimated vehicle weight | EQ-110 | existing profile candidate | — | Yes | asset not carried |
+| EXP-1226 | 4960 | 310 lb 0 oz | estimated vehicle weight | EQ-110 | existing profile candidate | — | Yes | asset not carried |
+| EXP-1227 | 56000 | 3500 lb 0 oz | estimated vehicle weight | EQ-113 | existing profile candidate | — | Yes | asset not carried |
+| EXP-1228 | 78400 | 4900 lb 0 oz | estimated vehicle weight | EQ-113 | existing profile candidate | — | Yes | asset not carried |
+| EXP-1229 | 91200 | 5700 lb 0 oz | estimated vehicle weight | EQ-113 | existing profile candidate | — | Yes | asset not carried |
+| EXP-1230 | 99200 | 6200 lb 0 oz | estimated vehicle weight | EQ-113 | existing profile candidate | — | Yes | asset not carried |
+| EXP-1231 | 104000 | 6500 lb 0 oz | estimated vehicle weight | EQ-113 | specialist fit requires GM | — | Yes | asset not carried |
+| EXP-1232 | 97600 | 6100 lb 0 oz | estimated vehicle weight | EQ-113 | specialist fit requires GM | — | Yes | asset not carried |
+| EXP-1233 | 100800 | 6300 lb 0 oz | estimated vehicle weight | EQ-113 | specialist fit requires GM | — | Yes | asset not carried |
+| EXP-1234 | 96000 | 6000 lb 0 oz | estimated vehicle weight | EQ-113 | specialist fit requires GM | electric | Yes | asset not carried |
+| EXP-1235 | 56000 | 3500 lb 0 oz | estimated vehicle weight | EQ-113 | existing profile candidate | — | Yes | asset not carried |
+| EXP-1236 | 78400 | 4900 lb 0 oz | estimated vehicle weight | EQ-113 | existing profile candidate | — | Yes | asset not carried |
+| EXP-1237 | 91200 | 5700 lb 0 oz | estimated vehicle weight | EQ-113 | existing profile candidate | — | Yes | asset not carried |
+| EXP-1238 | 104000 | 6500 lb 0 oz | estimated vehicle weight | EQ-113 | specialist fit requires GM | — | Yes | asset not carried |
+| EXP-1239 | 136000 | 8500 lb 0 oz | estimated vehicle weight | — | no approved profile | — | Yes | asset not carried |
+| EXP-1240 | 200000 | 12500 lb 0 oz | estimated vehicle weight | — | no approved profile | — | Yes | asset not carried |
+| EXP-1241 | 240000 | 15000 lb 0 oz | estimated vehicle weight | — | no approved profile | — | Yes | asset not carried |
+| EXP-1242 | 184000 | 11500 lb 0 oz | estimated vehicle weight | — | no approved profile | — | Yes | asset not carried |
+| EXP-1243 | 168000 | 10500 lb 0 oz | estimated vehicle weight | — | no approved profile | — | Yes | asset not carried |
+| EXP-1244 | 336000 | 21000 lb 0 oz | estimated vehicle weight | — | no approved profile | — | Yes | asset not carried |
+| EXP-1245 | 248000 | 15500 lb 0 oz | estimated vehicle weight | — | no approved profile | — | Yes | asset not carried |
+| EXP-1246 | 304000 | 19000 lb 0 oz | estimated vehicle weight | — | no approved profile | — | Yes | asset not carried |
+| EXP-1247 | 136000 | 8500 lb 0 oz | estimated vehicle weight | — | no approved profile | — | Yes | asset not carried |
+| EXP-1248 | 184000 | 11500 lb 0 oz | estimated vehicle weight | — | no approved profile | — | Yes | asset not carried |
+| EXP-1249 | 10400 | 650 lb 0 oz | estimated empty weight | — | towed asset no independent profile | — | Yes | asset not carried |
+| EXP-1250 | 17600 | 1100 lb 0 oz | estimated empty weight | — | towed asset no independent profile | — | Yes | asset not carried |
+| EXP-1251 | 28800 | 1800 lb 0 oz | estimated empty weight | — | towed asset no independent profile | — | Yes | asset not carried |
+| EXP-1252 | 41600 | 2600 lb 0 oz | estimated empty weight | — | towed asset no independent profile | — | Yes | asset not carried |
+| EXP-1253 | 35200 | 2200 lb 0 oz | estimated empty weight | — | towed asset no independent profile | — | Yes | asset not carried |
+| EXP-1254 | 51200 | 3200 lb 0 oz | estimated empty weight | — | towed asset no independent profile | — | Yes | asset not carried |
+| EXP-1255 | 60800 | 3800 lb 0 oz | estimated empty weight | — | towed asset no independent profile | — | Yes | asset not carried |
+| EXP-1256 | 67200 | 4200 lb 0 oz | estimated empty weight | — | towed asset no independent profile | — | Yes | asset not carried |
+| EXP-1257 | 38400 | 2400 lb 0 oz | estimated empty weight | — | towed asset no independent profile | — | Yes | asset not carried |
+| EXP-1258 | 46400 | 2900 lb 0 oz | estimated empty weight | — | towed asset no independent profile | — | Yes | asset not carried |
+| EXP-1259 | 152000 | 9500 lb 0 oz | estimated vehicle weight | — | no approved profile | — | Yes | asset not carried |
+| EXP-1260 | 200000 | 12500 lb 0 oz | estimated vehicle weight | — | no approved profile | — | Yes | asset not carried |
+| EXP-1261 | 224000 | 14000 lb 0 oz | estimated vehicle weight | — | no approved profile | — | Yes | asset not carried |
+| EXP-1262 | 176000 | 11000 lb 0 oz | estimated vehicle weight | — | no approved profile | — | Yes | asset not carried |
+| EXP-1263 | 124800 | 7800 lb 0 oz | estimated vehicle weight | — | no approved profile | — | Yes | asset not carried |
+| EXP-1264 | 168000 | 10500 lb 0 oz | estimated vehicle weight | — | no approved profile | — | Yes | asset not carried |
