@@ -66,22 +66,22 @@ Labor hours = typical floor area x hours per square foot x complexity factor.
 - Hours per square foot: **2.0 for low-mechanization hand building (ASSUMPTION within the 2 to 2.5 range reported for hand-built houses; Open Source Ecology, a secondary source)**. The mechanized figure is **0.82** (SOURCE: US Bureau of Labor Statistics 1969, 1,337 on-site man-hours for a 1,622 sq ft new house). The mechanized figure is shown for comparison only, because Dead Zone is low-mechanization.
 - Complexity factor (ASSUMPTION): 0.75 simple shells (hut, storage, barn, warehouse), 1.00 ordinary enclosed buildings, 1.25 buildings with equipment or services (workshop, school), 1.50 service-loaded buildings (kitchen, clinic, industrial hall).
 
-| Facility | Typical area (sq ft) | Factor | Labor hours | Mechanized comparison | Scale | Crew max | Minimum days at full crew | Annual upkeep hours (F22C) |
+| Facility | Typical area (sq ft) | Factor | Labor hours | Mechanized comparison | Scale | Crew max | Full-crew workdays (exact ratio and estimate) | Annual upkeep hours (F22C) |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Shelter hut | 150 | 0.75 | 225 | 92 | 6 | 4 | 7.0 | 22 |
-| Small dwelling | 400 | 1.00 | 800 | 328 | 7 | 6 | 16.7 | 80 |
-| Family house | 1,000 | 1.00 | 2,000 | 820 | 8 | 8 | 31.2 | 200 |
-| Granary or storage | 600 | 0.75 | 900 | 369 | 7 | 6 | 18.8 | 90 |
-| Barn | 2,000 | 0.75 | 3,000 | 1,230 | 8 | 8 | 46.9 | 300 |
-| Workshop | 800 | 1.25 | 2,000 | 820 | 8 | 8 | 31.2 | 200 |
-| Office | 800 | 1.00 | 1,600 | 656 | 8 | 8 | 25.0 | 160 |
-| Kitchen or restaurant | 1,200 | 1.50 | 3,600 | 1,476 | 9 | 12 | 37.5 | 360 |
-| Clinic | 1,500 | 1.50 | 4,500 | 1,845 | 9 | 12 | 46.9 | 450 |
-| School | 1,500 | 1.25 | 3,750 | 1,538 | 9 | 12 | 39.1 | 375 |
-| Warehouse | 3,000 | 0.75 | 4,500 | 1,845 | 9 | 12 | 46.9 | 450 |
-| Community hall or headquarters | 2,500 | 1.00 | 5,000 | 2,050 | 9 | 12 | 52.1 | 500 |
-| Multi-unit residence (8 units) | 4,800 | 1.00 | 9,600 | 3,936 | 10 | 20 | 60.0 | 960 |
-| Industrial hall | 6,000 | 1.50 | 18,000 | 7,380 | 10 | 20 | 112.5 | 1,800 |
+| Shelter hut | 150 | 0.75 | 225 | 92 | 6 | 4 | 225 / 32 ≈ 7.0 | 22 |
+| Small dwelling | 400 | 1.00 | 800 | 328 | 7 | 6 | 800 / 48 ≈ 16.7 | 80 |
+| Family house | 1,000 | 1.00 | 2,000 | 820 | 8 | 8 | 2000 / 64 ≈ 31.2 | 200 |
+| Granary or storage | 600 | 0.75 | 900 | 369 | 7 | 6 | 900 / 48 ≈ 18.8 | 90 |
+| Barn | 2,000 | 0.75 | 3,000 | 1,230 | 8 | 8 | 3000 / 64 ≈ 46.9 | 300 |
+| Workshop | 800 | 1.25 | 2,000 | 820 | 8 | 8 | 2000 / 64 ≈ 31.2 | 200 |
+| Office | 800 | 1.00 | 1,600 | 656 | 8 | 8 | 1600 / 64 ≈ 25.0 | 160 |
+| Kitchen or restaurant | 1,200 | 1.50 | 3,600 | 1,476 | 9 | 12 | 3600 / 96 ≈ 37.5 | 360 |
+| Clinic | 1,500 | 1.50 | 4,500 | 1,845 | 9 | 12 | 4500 / 96 ≈ 46.9 | 450 |
+| School | 1,500 | 1.25 | 3,750 | 1,538 | 9 | 12 | 3750 / 96 ≈ 39.1 | 375 |
+| Warehouse | 3,000 | 0.75 | 4,500 | 1,845 | 9 | 12 | 4500 / 96 ≈ 46.9 | 450 |
+| Community hall or headquarters | 2,500 | 1.00 | 5,000 | 2,050 | 9 | 12 | 5000 / 96 ≈ 52.1 | 500 |
+| Multi-unit residence (8 units) | 4,800 | 1.00 | 9,600 | 3,936 | 10 | 20 | 9600 / 160 ≈ 60.0 | 960 |
+| Industrial hall | 6,000 | 1.50 | 18,000 | 7,380 | 10 | 20 | 18000 / 160 ≈ 112.5 | 1,800 |
 
 Eleven of the fourteen exceed the approved 1,200-hour ceiling. Infrastructure without floor area has its own labor basis in section 6.4.
 
@@ -97,16 +97,18 @@ Eleven of the fourteen exceed the approved 1,200-hour ceiling. Infrastructure wi
 3. Service capacity is function-specific, not one unit per facility: see [F22F](../../Rules/World-Systems/F22F-Facility-Service-Capacity.md) (Proposed).
 
 ## 5. Open decisions
-Approved: scales, the 2.0 hours per square foot, complexity factors, typical areas, supervising leads. Still open: the section 6 crew mix, era factors, site factors, curing days and infrastructure rates; the service-unit rule is replaced by the function-specific capacities of block D.
+Approved: scales, the 2.0 hours per square foot, complexity factors, typical areas, supervising leads. See DR-06 for crew mix, DR-07 for era, site and curing defaults and DR-08 for provisional infrastructure rates. The service-unit rule is replaced by the function-specific capacities of block D.
 
 ## 6. Crew valuation, era mechanization and infrastructure (PROPOSED, added 2026-12-07)
-The author approved scales 8, 9 and 10, supervising leads at 9 and 10, mandatory declared stages from scale 8, the 14 facility mappings, 2.0 hours per square foot (low mechanization) and the complexity factors as **adjustable defaults**. This section adds the pieces the author required. Crew shares, era factors, site factors, curing days and infrastructure rates are ASSUMPTIONs (the Core factor is the BLS 1969 ratio, 0.82 / 2.0).
+The author approved scales 8, 9 and 10, supervising leads at 9 and 10, mandatory declared stages from scale 8, the 14 facility mappings, 2.0 hours per square foot (low mechanization) and the complexity factors as **adjustable defaults**. This section adds the pieces the author required. Crew shares, era factors, site factors, curing days and infrastructure rates began as assumptions subject to the decisions below (the Core factor is the BLS 1969 ratio, 0.82 / 2.0).
 
 ### 6.1 Five things kept apart
 **Labor hours** (work content), **elapsed time** (labor hours divided by crew, at 8 hours per worker-day, plus curing and waiting that more workers cannot shorten), **crew availability** (the ladder maximum is a ceiling, not a promise), **equipment and materials** (needed before a stage starts; a missing one blocks the stage, it does not add hours), and **site conditions and complexity** (multiply labor hours: easy 0.90, ordinary 1.00, difficult 1.25, severe 1.50, on top of the facility complexity factor). Curing defaults: timber frame 0 days, masonry or mortar 7, earthen 14, concrete 28.
 
 ### 6.2 Mixed-competency crew value (Dead Zone BVU)
 Valuing every hour at the specialist wage overstates cost. Standard crew mix by labor hours: **15% lead at the required level, 35% skilled one level below, 50% general labor at level 2**. With wages 2, 3, 5, 8, 12 BVU per 8-hour day the blended wage per worker-day is level 1: 2.50, level 2: 2.65, level 3: 3.30, level 4: 4.45, level 5: 6.10 BVU. A family house (2,000 hours) is 1525 BVU at this mix against 3000 BVU if every hour were paid at level 5. Starting funds (100 BVU) still cannot buy it, so custody, shared construction and agreements remain the realistic routes. The mix is an **adjustable default** (author decision DR-06, 2026-12-08), not a mandatory distribution. A crew with a different composition uses its own shares with the same approved wage table: wage per worker-day = lead share × wage of the required level + skilled share × wage one level below (never below level 1) + general-labor share × wage of level 2; value = labor hours ÷ 8 × that wage. Shares must be exactly lead, skilled and labor, none negative, totalling 100%.
+
+Pricing does not establish crew eligibility. Check the competency gate and supervision separately, including the supervising lead at scales 9 and 10. A zero lead share in a valuation supplies no permission to bypass those requirements.
 
 Worked example, family house (2,000 hours, 250 worker-days, required level 5; wages 12, 8 and 3 BVU for lead, skilled and general labor): the default 15/35/50 gives 1.8 + 2.8 + 1.5 = 6.10 BVU a day and **1,525 BVU**. A non-default 30/30/40 gives 3.6 + 2.4 + 1.2 = 7.20 BVU a day and **1,800 BVU**. Boundaries: 100% lead gives 12.00 a day and 3,000 BVU (the all-specialist upper bound); 50% skilled and 50% general labor with no lead gives 5.50 a day and 1,375 BVU. A composition with no lead at the required level is computed but its legality is **undefined**: whether the requirement for a lead at the required level (and the supervising lead at scales 9 and 10) permits it is not stated, and no rule is invented here.
 
@@ -231,6 +233,8 @@ Values in BVU at the DR-06 default crew mix are in the 6.4 table and are unchang
 
 **Material dependencies (reference only; no quantity, price or record is created or duplicated).**
 
+For detailed procurement, leave undefined quantities open. The provisional labor rates do not establish material quantities or approve proposed stock.
+
 | Item | Materials already named in existing or Proposed records, and what is undefined |
 |---|---|
 | hand-dug well, lined | lining stone MAT-050 and mortar MAT-049 exist; binder MAT-100 is Proposed (F22H); quantity per foot undefined |
@@ -324,7 +328,7 @@ This section is the standard procedure. It changes no value; sections 1 to 6 are
 1. **What.** Name the structure: one of the 14 facilities of section 2, an infrastructure item of 6.4, or an unmapped structure (a generic class, 6.5b).
 2. **Materials.** Gather the structure's recorded materials (F22H and the catalogue records of section 3). Where no quantity is recorded, the GM records the list once before work starts; it is never recomputed.
 3. **Competency.** The lead competency at the listed level (section 2, 6.4, 6.4b). One level short is allowed under supervision at -10; ownership of tools confers no competency.
-4. **Time.** Read the **hours for the era** from the table in 6.3 and the **days at full crew** from section 2 (Dead Zone) or 6.3b (Core and Signal Lost). With half the crew the days double, with a quarter they quadruple; add curing days (timber 0, masonry 7, earthen 14, concrete 28). No wage, crew-mix, productivity or site-factor arithmetic is done at the table.
+4. **Time.** Use the era hours and crew ceiling in 6.3–6.3b, applying any site adjustment to baseline hours under DR-07. Record the final labor hours. Day estimates throughout these tables are for planning. Divide hours by eight times the actual crew within the ceiling. Halving the crew doubles only this work time. Add waiting and curing once (timber 0, masonry 7, earthen 14, concrete 28 days). At ordinary Dead Zone rates the hut needs 225 ÷ 32 = 7.03125 workdays. The house and workshop each need 2,000 ÷ 64 = 31.25 workdays. With seven days of curing the masonry workshop takes 38.25 days.
 5. **Checks and result.** One D100 per stage; stages are required only for major projects (scale 8 and above: site and foundation, structure, enclosure, services, finish), because each stage is a real decision about what to build first and what to leave unfinished. Success gives a usable structure with its function (F22F); a failed stage costs time or materials as the GM rules; quality or condition is recorded as usable, degraded, unusable or destroyed (F22C).
    **Default for a failed stage** (used only when no more specific established rule or previously announced consequence applies; an announced consequence always wins): (1) time and materials already spent remain spent; (2) the stage is recorded **Failed / Pending Rework**; (3) work may continue to later stages without automatically repeating the failed check, subject to existing completion requirements and prerequisites (competency, structural dependence of later stages); (4) the group may **redo that stage** as a new attempt, paying its applicable time and material costs again; (5) the stage is **unusable** or **destroyed** only when an existing authoritative rule requires it, when that result was announced beforehand, or on a natural 100 under the critical-failure rule. **A Failed / Pending Rework stage does not count as a successfully completed stage.** The structure receives the function of F22F only when every required stage has succeeded, so a project with a Failed / Pending Rework stage is not complete until that stage is redone and succeeds; meanwhile the GM may rule that a later stage cannot proceed where it structurally depends on the failed one. The default adds no number and bypasses no competency gate.
    *Stage status and building condition are different records.* "Failed / Pending Rework" is the status of a construction stage. **Degraded** is reserved for the F22C building-condition classification (enclosure or services damaged or lost, foundation and structure sound; half capacity), and F22C's Unusable and Destroyed classifications are unchanged. A stage status never sets a building condition by itself; the building condition is classified only by the F22C criteria.
