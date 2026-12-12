@@ -1575,3 +1575,12 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `Publications/Players-Handbook/Front-Matter/F03-credits-copyright-publication.md` — `0712825786647a687654d15f2714ec9d517c32a7`
 
 Destination `Publications/Player Handbook.md`, commit `6129b2fa317ccc4198548a378f9a8829a81a0334`. Complete file readback matched the submitted text at the commit and on main. Preserved F03 front matter including copyright, creator credit, fictional setting and reader notices. Appended for recovery only, front matter ordering pending. Stated intention for a separate SRD is not a license grant or an SRD release. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover Survival Handbook catalogue guidance — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `Publications/Survival-Handbook/SURVIVAL-HANDBOOK.md` — `2ed722693e8ae23448e1248a95f2c44328b5bbda`
+
+Destination `Rules and Mechanics/Survival.md`, commit `517111bffd4b6a673243458b2c3eedea2928042b`. Complete file readback matched the submitted text at the commit and on main. Proposed catalogue and activity guidance, including horse-only mount limit and reference ownership. GM-facing editorial use. No duplicated hazard profiles or new disease procedures. Layout and playtesting open. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
