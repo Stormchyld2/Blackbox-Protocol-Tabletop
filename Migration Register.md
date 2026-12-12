@@ -2095,3 +2095,9 @@ F07A and the page 5 specification now allow a blank Personality Traits field or 
 ### CC-03 — Personality Trait Catalogue — 2026-12-12
 
 Author approved the [F07A catalogue](Rules%20and%20Mechanics/Character%20Creation.md#personality-traits) for Core, Signal Lost and Dead Zone. Replaced the short sample list with 60 unique traits in six categories of ten and four illustrative behaviors. The existing page 5 field supports CC-02 unchanged. Players retain control and can leave it blank, choose or write two to four traits and revise them during play. No mechanical dependencies or changes to Resolve. All outstanding remediation findings remain open where previously recorded.
+
+### CC-04 — Standard Array — 2026-12-12
+
+Author-approved clarification of the existing [F07.2 Standard Array](Rules%20and%20Mechanics/Attributes.md#standard-array-at-native-creation). Choose one method at native creation. Match all seven entries once before adding the primary row. Point Allocation remains available separately. The sheet specification records the method and original assignment. The handbook and F07.1 follow the same order.
+
+Verified 5,040 distinct permutations against all 352 approved O-ID rows. All 1,774,080 combinations (730,800 Core, 433,440 Signal Lost, 609,840 Dead Zone) gave 345 before occupation and 350 after. Base scores ranged from 30 to 68. Checked five-point donor and recipient bounds per score against 15 plus its primary award and 80. Any permitted F07A redistribution conserves the total. Checked derived calculations at zero temporary adjustment, including base carry before Athletics, and 53,222,400 underlying skill bases. No changes to skills, competencies, qualifications, CDR, advancement, transitions, pregens or printable forms. All prior outstanding findings including PP-006 remain outstanding. CC-05 not started.

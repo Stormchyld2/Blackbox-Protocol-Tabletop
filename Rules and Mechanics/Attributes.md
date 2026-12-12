@@ -33,11 +33,19 @@ In Core, Signal Lost and Dead Zone, establish backgrounds first. Choose one meth
 
 Only point allocation uses discretionary spending and reclamation. For the other two methods assign whole entries. For example, rolls of 12 and 8 give 50 and 50. Rolls of 20 and 20 give 70 and 30. Rolls of 1 and 1 give 32 and 68. Together with 45 these total 345. Each pair always totals 100.
 
+### Standard Array at native creation
+
+After choosing your primary occupation and any permitted secondary backgrounds, assign the seven values in the Standard Array row above. Cross off each value as you use it. Each attribute gets one value. Check the original assignment against the row before applying any additions. A total of 345 alone does not establish a valid array.
+
+Use the array instead of discretionary spending and reclamation. Never combine generation methods or split values. The assignment is a creation record. Keep it separate from later changes to Base. No career change, retraining or era transition grants another array.
+
 ### Apply the primary once
 
 Add the full [primary allocation](Occupational%20Attribute%20Development.md) of five permanent Base points. Secondaries add zero. Never clip or reassign the award. Require **350** and at least **15 plus the award** through **80** for each attribute, both before and after any starting age trade. Continue with the same derived statistics, skill bases, allocations, competencies and qualifications. No occupation selection minimum applies. Injuries grant no points. The natural ceiling after creation remains 100.
 
 **Point allocation example.** For O-001, reclaim 10 STR and 5 CON. Spend 150 discretionary points (135 + 15) as DEX +20, INT +49, PER +38, WIL +29 and PRE +14. The subtotal is 345. Add INT +1, PER +2, WIL +1 and PRE +1 once. STR 20, CON 25, DEX 50, INT 80, PER 70, WIL 60 and PRE 45 total 350.
+
+**Standard Array check.** The largest possible starting entry is 65 + 3 = 68. Even after receiving five points in a permitted starting age trade it reaches only 73. The smallest entry can donate five and still retain 25 plus its primary award. Check the array before the award and the final limits after the trade. The adjusted Base scores need not match the original array.
 
 **Worked comparison.** Use O-001 in each case. For the array and random example, assign the values above in the order shown to STR, CON, DEX, INT, PER, WIL, PRE. These checks assume no age trade or temporary adjustment. Computing uses INT before skill allocations.
 
