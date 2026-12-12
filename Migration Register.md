@@ -1667,3 +1667,13 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `Rules/Combat-and-Health/F12C-Minor-NPCs-NPC-Groups-and-Group-Conflict.md` — `2801843d6f90430959f391f5f7266c59be762c06`
 
 Destination `Rules and Mechanics/Combat.md`, commit `2882013f01416e7cc0aae323e35496ac03d4848b`. Complete file readback matched the submitted text at the commit and on main. Sections 2–6, all three numeric tables and quick reference, six judgment calls and provisional approval note. GM only. Abstract dice procedures only. Omitted task examples from §4 and test implementation from §7. Earlier pending note is historical. Playtesting and balance review remain open. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover homebrew dependency and continuity requirements — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `Rules/Optional-and-Configuration/F27-Homebrew-and-Extensibility.md` — `1caa4087f61fc7bdec5e8ef935f4458b82f23fea`
+- `Rules/Optional-and-Configuration/F28-Complexity-and-Optional-Rules.md` — `661f6d2ea989527dbe1d39fc569e21b862ea76d5`
+
+Destination `Rules and Mechanics/Optional Rules.md`, commit `75bf94326d712221b70fc0af03d189b432b2e6cf`. Complete file readback matched the submitted text at the commit and on main. F27 package contract, F28.12 selection and dependency clauses. Preserved indirect dependencies, cycles, missing approvals, version ranges, campaign copy and orphan checks. Implementation, import and export instructions and tests excluded. Mixed manifest row remains partial. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
