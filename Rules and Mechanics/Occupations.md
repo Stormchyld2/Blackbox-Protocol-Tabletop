@@ -5654,3 +5654,3053 @@ No label grants competency or bonus. Non-exact labels remain descriptive-only by
 | O-350 | TAG-0821, TAG-0822, TAG-0858 |
 | O-351 | TAG-0859, TAG-0860, TAG-0803 |
 | O-352 | TAG-0861, TAG-0852, TAG-0862 |
+
+
+---
+
+## Occupational variations and qualifications
+
+Source status — individually reviewed: advantage, alternatives, resources, qualification and adaptation authored; mechanical grants unchanged.
+
+### Alternative skills
+
+Optional professional variation: with documented history and GM approval, one listed alternative may replace one ordered skill at that slot's points. Section 2.3 totals, setting weights, distinct-skill requirement and per-skill caps are unchanged; no competency, credential or authority is implied.
+
+### Specialization applications
+
+Read each tag in the context of the named occupation and label. Select governing skill and highest relevant validated competency from actual task scope. A descriptive application grants no automatic equivalence.
+
+### Qualification checks
+
+**Q1** — Verify documented role experience and applicable access/credentials; no automatic authority.
+
+**Q2** — verify relevant training and appointment or CCDD-22 equivalent; jurisdiction, custody powers and institutional access are separate campaign records. Specialist duties require documented additional training; no automatic rank or powers.
+
+**Q3** — record actual service history or CCDD-22 equivalent, specialist qualifications and appointment separately; no automatic command, institutional resources or authority. Additional specialist competencies require documented training.
+
+**Q4** — verify role-specific education, supervised practice and applicable credentials or CCDD-22 equivalent. No automatic prescribing, independent clinical practice or specialist privileges. General support roles do not confer clinical authority. Specialist grants require documented training.
+
+**Q5** — verify discipline-specific education, practical experience and any required credential or CCDD-22 equivalent. No automatic institutional access, authorization or specialist certification. Specialization grants require documented training.
+
+**Q6** — Verify trade experience, workshop access and required certification or CCDD-22 equivalent; no automatic ownership of tools or business. Specialist grants require documented training.
+
+**Q7** — Verify relevant field experience and local terrain familiarity; permits and equipment are separate. Specialist grants require documented training.
+
+**Q8** — Verify experience with relevant crops or animals and available land, stock and tools; no automatic property ownership. Specialist grants require documented training.
+
+**Q9** — Verify responder training, supervised experience and appointment or CCDD-22 equivalent; no automatic command or clinical authority. Specialist grants require documented training.
+
+**Q10** — Record fictional background and contacts separately; no automatic criminal network access, wealth or authority. Competencies represent abstract game capabilities, not real-world illicit procedures. Specialist grants require documented training.
+
+**Q11** — Verify discipline-specific study, teaching or research experience and any required credential or CCDD-22 equivalent. No automatic property, institutional access or authority. Specialist grants require documented training.
+
+**Q12** — Verify actual work or life experience; regulated roles require applicable credentials or CCDD-22 equivalent. Status-only roles do not establish a profession. No automatic property, institutional access or authority. Specialist grants require documented training.
+
+### Advantage checks
+
+**V1** — GM confirms the named contact, the documented relationship, consent and current availability; the contact offers only the stated access and may decline, lapse or ask for reciprocity. No automatic bonus, equipment or authority.
+
+**V2** — GM confirms the named mentor, availability and costs; the mentor provides instruction or assessment within their own validated competence only, and all CCDD-12/19/22 hours, prerequisites and assessments still apply.
+
+**V3** — Valid only while the named institution or service actually operates and recognizes the character; access is limited to the stated facility or service, may lapse, and grants no authority, equipment ownership or numerical bonus.
+
+**V4** — Once per in-world day, halve routine setup time for the stated familiar task only; never applies to training, assessment or hazardous procedures, and grants no success, reroll or bonus.
+
+**V5** — Identify ordinary appropriate supplies for the stated work without a roll only when the answer is obvious to a practitioner; uncertain identification still uses the governing skill. Grants no free resources or access.
+
+### Occupation details
+
+The Q and V references identify the checks above. An omitted entry grants no new authority, training or equipment.
+
+#### O-001 · Private Investigator (Q1, V1)
+
+- **Alternative skills** — Surveillance — Private investigators whose caseload is mostly lawful observation of public behaviour legitimately emphasize surveillance. Streetwise — Investigators who trace people through informal neighbourhood networks legitimately emphasize streetwise.
+- **Experience** — Documented case work as a private investigator, listing case types, clients and any supervising licensee.
+- **Credentials** — Private investigator licences recorded separately with jurisdiction, issuer and expiry.
+- **Authority** — A private licence grants no arrest, search or records-access powers beyond those of any member of the public.
+- **Specialist training** — Process serving, executive protection and digital forensics require separately documented training.
+- **Advantage** — professional contact — A former client or public-records librarian who recognizes the investigator's work. Recognition and introductions only; the contact opens no restricted records and vouches for nothing beyond what they saw.
+
+#### O-002 · Criminal Detective (Q1, V1)
+
+- **Alternative skills** — Surveillance — Detectives working organized crime through lawful observation legitimately emphasize surveillance. Communications — Detectives writing case files and liaising with prosecutors legitimately emphasize communications.
+- **Experience** — Documented detective work, listing case types, units and supervising officers.
+- **Credentials** — Police training and detective accreditation recorded separately with force, level and date.
+- **Authority** — Detective powers depend on a functioning force and jurisdiction; a former badge confers no authority.
+- **Specialist training** — Homicide management, covert operations and child abuse investigation require separately documented training.
+- **Advantage** — professional contact — A former case-file custodian who can identify the provenance of archived case material. Provenance opinions only; the custodian releases no files and holds no current police role.
+
+#### O-003 · Intelligence Analyst (Q1, V1)
+
+- **Alternative skills** — Communications — Intelligence analysts who brief decision makers legitimately emphasize communications. Surveillance — Analysts who interpret observation reports and imagery legitimately emphasize surveillance.
+- **Experience** — Documented analytical work, listing subject areas, report types and supervising analysts.
+- **Credentials** — Analytical training and degrees recorded separately with issuer and date; former clearances noted as historical.
+- **Authority** — Former clearances grant no current access; analysis carries weight only with those who choose to use it.
+- **Specialist training** — Signals analysis, imagery interpretation and counter-intelligence require separately documented training.
+- **Advantage** — professional contact — A former analyst colleague who can explain the provenance of a historical report. Background on reports only; the colleague shares no classified material and holds no current clearance.
+
+#### O-004 · Forensic Investigator (Q1, V1)
+
+- **Experience** — Documented crime scene work, listing scene types, roles and supervising examiners.
+- **Credentials** — Forensic science qualifications and scene examiner accreditation recorded separately with issuer and date.
+- **Authority** — Scene examination authority depends on a functioning force; it confers no power to enter property alone.
+- **Specialist training** — Bloodstain analysis, fire investigation and forensic anthropology require separately documented training.
+
+#### O-005 · Investigative Journalist (Q1, V1)
+
+- **Alternative skills** — Communications — Investigative journalists who broadcast and present their findings legitimately emphasize communications. Forensics — Journalists analysing documents and data for tampering legitimately emphasize forensics.
+- **Experience** — Documented investigative reporting, listing stories, outlets and editors.
+- **Credentials** — Journalism qualifications and press accreditation recorded separately with issuer and date.
+- **Authority** — Press accreditation grants no access to closed places or records and no protection beyond the law where it still applies.
+- **Specialist training** — Data journalism and reporting from conflict zones require separately documented training.
+- **Advantage** — professional contact — An editor or consenting source familiar with the journalist's published work. Recognition and background only; the contact publishes nothing on request and reveals no other sources.
+
+#### O-006 · Fraud Investigator (Q1, V1)
+
+- **Alternative skills** — Computing — Fraud investigators analysing transaction data in software legitimately emphasize computing. Communications — Investigators writing reports for prosecutors and insurers legitimately emphasize communications.
+- **Experience** — Documented fraud investigation work, listing case types, employers and supervisors.
+- **Credentials** — Fraud examiner or accounting qualifications recorded separately with issuer and date.
+- **Authority** — Fraud investigation authority comes from an employer or force; it grants no power to seize records independently.
+- **Advantage** — professional contact — An accountant familiar with the investigator's previous audit work. Professional opinion only; the accountant opens no client books and testifies to nothing on the investigator's behalf.
+
+#### O-007 · Corporate Investigator (Q1, V1)
+
+- **Alternative skills** — Surveillance — Corporate investigators observing misconduct lawfully legitimately emphasize surveillance. Resource Management — Investigators tracing misuse of company assets legitimately emphasize resource management.
+- **Experience** — Documented internal investigations, listing employers, case types and supervisors.
+- **Credentials** — Compliance or investigation certificates recorded separately with issuer and date.
+- **Authority** — Corporate investigation authority ends with the employer; it never included police powers.
+- **Specialist training** — Employment law and digital evidence handling require separately documented training.
+- **Advantage** — professional contact — A former compliance colleague who can clarify historical company policies. Policy explanations only; the colleague holds no company role and discloses no confidential material.
+
+#### O-008 · Crisis Investigator (Q1, V1)
+
+- **Experience** — Documented crisis investigation work, listing incidents, roles and supervisors.
+- **Credentials** — Investigation or emergency management certificates recorded separately with issuer and date.
+- **Authority** — Crisis investigation carries no authority to compel witnesses or seize records.
+- **Specialist training** — Mass fatality identification and structural failure analysis require separately documented training.
+- **Advantage** — professional contact — A relief records volunteer familiar with earlier incident documentation. Background on records only; the volunteer releases no personal data without consent.
+
+#### O-009 · Intelligence Coordinator (Q1, V1)
+
+- **Alternative skills** — Surveillance — Intelligence coordinators who task and interpret observers legitimately emphasize surveillance. Navigation — Coordinators mapping regional movements and threats legitimately emphasize navigation.
+- **Experience** — Documented intelligence coordination in the crisis, listing networks, report types and supervisors.
+- **Credentials** — Analytical or intelligence training recorded separately with issuer and date.
+- **Authority** — Coordinating intelligence gives no authority to direct observers or act on findings.
+- **Specialist training** — Running human sources and interception require separately documented training and lawful authorization.
+- **Advantage** — professional contact — A community information liaison who can identify the origin of public notices. Origin information only; the liaison passes on nothing confidential and controls no channels.
+
+#### O-010 · Independent Correspondent (Q1, V1)
+
+- **Alternative skills** — Communications — Correspondents broadcasting by radio legitimately emphasize communications. Navigation — Correspondents travelling between camps to report legitimately emphasize navigation.
+- **Experience** — Documented crisis reporting, listing stories, outlets and editors.
+- **Credentials** — Journalism qualifications and press credentials recorded separately with issuer and date.
+- **Authority** — Press credentials confer no access or protection; reporting depends on consent and goodwill.
+- **Advantage** — professional contact — A local editor or consenting interviewee familiar with previous reporting. Recognition only; the contact prints nothing for the correspondent and names no other sources.
+
+#### O-011 · Supply Investigator (Q1, V2)
+
+- **Alternative skills** — Surveillance — Supply investigators observing loading and issue points legitimately emphasize surveillance. Leadership — Investigators leading audit teams legitimately emphasize leadership.
+- **Experience** — Documented supply investigation work, listing stores audited, discrepancies found and supervisors.
+- **Credentials** — Audit or stores qualifications recorded separately with issuer and date.
+- **Authority** — Investigating supply losses gives no power to search people or seize goods.
+- **Specialist training** — Investigating theft for prosecution requires separately documented training.
+- **Advantage** — mentor relationship — A storekeeper familiar with historical stock records, who taught the investigator how to audit a store and still checks difficult reconciliations. Advice on method only; the storekeeper opens no store, shares no current records and vouches for no findings.
+
+#### O-012 · Missing Persons Specialist (Q1, V1)
+
+- **Alternative skills** — Communications — Missing persons specialists running message boards and radio appeals legitimately emphasize communications. Navigation — Specialists coordinating searches across terrain legitimately emphasize navigation.
+- **Experience** — Documented missing persons work, listing cases, agencies and supervisors.
+- **Credentials** — Investigation or registration certificates recorded separately with issuer and date.
+- **Authority** — Missing persons work grants no power to compel disclosure or detain anyone.
+- **Specialist training** — Family tracing in conflict zones and identification of remains require separately documented training.
+- **Advantage** — professional contact — A relief registration worker who can explain consent and record conventions. Explanations only; the worker releases no records without consent.
+
+#### O-013 · Settlement Investigator (Q1, V1)
+
+- **Alternative skills** — Leadership — Settlement investigators directing watch members on inquiries legitimately emphasize leadership. Streetwise — Investigators who work through settlement gossip and informal networks legitimately emphasize streetwise.
+- **Experience** — Documented inquiries for a settlement, listing disputes and offences investigated and councils served.
+- **Credentials** — Any surviving police or investigation papers recorded separately; council appointments noted with who made them.
+- **Authority** — The investigator gathers facts; judgement and any sanction belong to the council or assembly.
+- **Specialist training** — Investigating deaths requires separately documented training with an experienced healer or examiner.
+- **Advantage** — professional contact — A settlement clerk familiar with local dispute records, who can explain how past disputes were settled. Access to the clerk's knowledge only; the records belong to the council and the clerk shares them only as it allows.
+
+#### O-014 · Independent Investigator (Q1, V1)
+
+- **Alternative skills** — Navigation — Independent investigators travelling between settlements legitimately emphasize navigation. Streetwise — Investigators working through traders' and travellers' gossip legitimately emphasize streetwise.
+- **Experience** — Documented independent inquiries across settlements, listing cases, clients and outcomes.
+- **Credentials** — Any surviving investigation papers recorded separately; letters from clients or councils noted with who wrote them.
+- **Authority** — Independent inquiry grants no authority; cooperation depends on each settlement's consent.
+- **Advantage** — professional contact — A consenting community contact familiar with previous inquiries. Recollections only; the contact speaks for no one else and guarantees nothing about others' cooperation.
+
+#### O-015 · Intelligence Gatherer (Q1, V1)
+
+- **Alternative skills** — Surveillance — Intelligence gatherers observing movements on trade routes legitimately emphasize surveillance. Navigation — Gatherers mapping factions and territories legitimately emphasize navigation.
+- **Experience** — Documented intelligence gathering for settlements, listing regions, report types and councils served.
+- **Credentials** — Any surviving analytical papers recorded separately; council appointments noted with who made them.
+- **Authority** — Gathering information gives no authority to act on it or direct others.
+- **Specialist training** — Handling informants and running observation posts require separately documented training.
+- **Advantage** — professional contact — A community bulletin keeper who can identify sources of public reports. Source identification only; the keeper shares nothing private and posts nothing on request.
+
+#### O-016 · Historical Investigator (Q1, V1)
+
+- **Alternative skills** — Science — Historical investigators analysing materials and artifacts legitimately emphasize science. Scavenging — Investigators recovering records from ruins legitimately emphasize scavenging.
+- **Experience** — Documented historical inquiries, listing collections searched, artifacts identified and outcomes.
+- **Credentials** — Any surviving academic papers recorded separately; settlement recognition noted with who gave it.
+- **Authority** — Historical inquiry grants no ownership of records or artifacts found.
+- **Specialist training** — Conservation of fragile documents requires separately documented training.
+- **Advantage** — professional contact — An archive volunteer familiar with surviving historical collections, who can tell the investigator where old records lie and who now holds them. Directions and introductions only; the volunteer grants no access to any collection and removes nothing from one.
+
+#### O-017 · Community Chronicler (Q1, V2)
+
+- **Alternative skills** — Communications — Chroniclers reading their records aloud at gatherings legitimately emphasize communications. Leadership — Chroniclers organizing recording projects legitimately emphasize leadership.
+- **Experience** — Documented chronicling, listing events recorded, oral histories gathered and communities served.
+- **Credentials** — Any surviving writing or archive papers recorded separately; settlement recognition noted with who gave it.
+- **Authority** — Chronicling grants no authority over a community's history or the people recorded.
+- **Specialist training** — Recording sacred or restricted knowledge requires separately documented permission.
+- **Advantage** — mentor relationship — A consenting elder or local records keeper willing to share community history, who guides the chronicler's work. Guidance and permission only; the elder speaks for no one else.
+
+#### O-018 · Police Officer (Q2, V1)
+
+- **Alternative skills** — Forensics — Patrol officers who secure scenes and handle physical evidence for detectives legitimately emphasize forensics. Research — Officers whose duties centre on report writing and case preparation legitimately emphasize research. Athletics — Officers on foot patrol and pursuit duties legitimately emphasize athletics.
+- **Experience** — Documented patrol service, listing forces, beats, shifts and supervising sergeants.
+- **Credentials** — Police academy certification and driving authorizations recorded separately with force and date.
+- **Authority** — Police powers depend on a functioning force and jurisdiction; a former badge confers no arrest or search authority.
+- **Advantage** — professional contact — A neighborhood association representative familiar with prior public-service work. Recognition and local knowledge only; the representative commands no residents and grants no access to homes.
+
+#### O-019 · Sheriff's Deputy (Q2, V1)
+
+- **Alternative skills** — Communications — Rural deputies who run base radio and relay calls across large areas legitimately emphasize communications. Research — Deputies handling court paperwork and warrants legitimately emphasize research.
+- **Experience** — Documented service as a sheriff's deputy, listing counties, duties and supervising officers.
+- **Credentials** — Peace officer certification recorded separately with state, issuer and date.
+- **Authority** — Deputy powers derive from an elected sheriff and functioning county; they lapse when that authority fails.
+- **Specialist training** — Court security, prisoner transport and search and rescue command require separately documented training.
+- **Advantage** — professional contact — A county clerk familiar with historical jurisdiction records. Records knowledge only; the clerk confers no jurisdiction and opens no sealed files.
+
+#### O-020 · Federal Agent (Q2, V1)
+
+- **Alternative skills** — Surveillance — Federal agents working lawful observation in long investigations legitimately emphasize surveillance. Leadership — Agents leading task forces legitimately emphasize leadership.
+- **Experience** — Documented federal investigative service, listing agencies, case types and supervising agents.
+- **Credentials** — Federal agent training and credentials recorded separately with agency and date.
+- **Authority** — Federal authority ends with the agency; former credentials grant no powers in any surviving jurisdiction.
+- **Advantage** — professional contact — A former agency records liaison who can confirm the provenance of historical documents. Provenance confirmation only; the liaison holds no current agency role and releases nothing restricted.
+
+#### O-021 · Tactical Police Officer (Q2, V1)
+
+- **Advantage** — professional contact — A former crisis-service coordinator familiar with the officer's qualifications. Confirmation of past qualifications only; the coordinator dispatches no teams and provides no equipment.
+
+#### O-022 · Corrections Officer (Q2, V1)
+
+- **Alternative skills** — Research — Corrections officers who maintain records and professional standards legitimately emphasize research. Resource Management — Officers responsible for supplies, rations and facility stores legitimately emphasize resource management.
+- **Experience** — Documented corrections service, listing facilities, wings and supervising officers.
+- **Credentials** — Corrections officer certification recorded separately with issuer and date.
+- **Authority** — Custody powers existed only inside a lawful facility; they confer no authority to hold anyone now.
+- **Specialist training** — Mental health crisis response and use-of-force instruction require separately documented training.
+- **Advantage** — professional contact — A former facility welfare coordinator who knows historical care standards. Advice on standards only; the coordinator holds no facility role and controls no detainees or records.
+
+#### O-023 · Conservation Officer (Q2, V1)
+
+- **Alternative skills** — Forensics — Conservation officers who document wildlife crime scenes and handle evidence legitimately emphasize forensics. Science — Officers monitoring habitats, water and wildlife populations legitimately emphasize science. Research — Officers preparing case files on environmental offences legitimately emphasize research.
+- **Experience** — Documented conservation enforcement, listing regions, patrol types and supervising officers.
+- **Credentials** — Conservation officer certification recorded separately with agency and date.
+- **Authority** — Enforcement powers came from the conservation agency; they lapse with it and confer nothing over landowners now.
+- **Specialist training** — Wildlife immobilization and water rescue require separately documented training.
+
+#### O-024 · Probation Officer (Q2, V1)
+
+- **Alternative skills** — Medicine — Probation officers supporting clients with addiction and health needs legitimately emphasize medicine. Streetwise — Officers working with clients in informal communities legitimately emphasize streetwise.
+- **Experience** — Documented probation service, listing caseloads, programmes and supervising officers.
+- **Credentials** — Probation officer qualifications recorded separately with issuer and date.
+- **Authority** — Supervision powers came from courts; without them the officer can only offer voluntary support.
+- **Specialist training** — Supervising high-risk offenders and running treatment programmes require separately documented training.
+- **Advantage** — professional contact — A former social-service caseworker familiar with rehabilitation resources. Knowledge of resources only; the caseworker provides no placements or services.
+
+#### O-025 · Crisis Sheriff (Q2, V1)
+
+- **Alternative skills** — Research — Crisis sheriffs keeping records of complaints and decisions legitimately emphasize research. Navigation — Sheriffs covering wide rural areas without maps or radios legitimately emphasize navigation.
+- **Experience** — Documented crisis law enforcement, listing communities served, duties and who appointed the sheriff.
+- **Credentials** — Peace officer certification recorded separately with issuer and date; emergency appointments noted with who made them.
+- **Authority** — A crisis sheriff's authority rests on recognition by the communities served and lapses when withdrawn.
+- **Advantage** — professional contact — A rural community clerk who can confirm local service history. Confirmation of past service only; the clerk confers no office and commands no residents.
+
+#### O-026 · Emergency Peace Officer (Q2, V1)
+
+- **Alternative skills** — Research — Emergency peace officers recording complaints and agreements legitimately emphasize research. Navigation — Officers covering scattered camps legitimately emphasize navigation.
+- **Experience** — Documented emergency peacekeeping, listing camps or districts, incidents and supervisors.
+- **Credentials** — Police or security certificates recorded separately with issuer and date.
+- **Authority** — Emergency peace powers exist only as far as the community grants them; no judicial authority.
+- **Specialist training** — Detention and crowd control require separately documented training.
+- **Advantage** — professional contact — A community mediator familiar with previous public-service work. Recognition and mediation advice only; the mediator binds no party and holds no office.
+
+#### O-027 · Protective Services Officer (Q2, V1)
+
+- **Alternative skills** — Research — Protective services officers conducting risk assessments legitimately emphasize research. Surveillance — Officers watching facility perimeters and visitors legitimately emphasize surveillance.
+- **Experience** — Documented protective service, listing facilities, duties and supervisors.
+- **Credentials** — Security officer licences and protective training records recorded separately with issuer and date.
+- **Authority** — Protective authority covers only the facility that engages the officer and ends with that engagement.
+- **Advantage** — professional contact — A facility administrator who can verify prior service credentials. Verification only; the administrator assigns no posts and opens no facilities.
+
+#### O-028 · Community Patrol Officer (Q2, V1)
+
+- **Alternative skills** — Streetwise — Community patrol officers working among informal networks legitimately emphasize streetwise. Athletics — Officers on long foot patrols legitimately emphasize athletics.
+- **Experience** — Documented community patrol work, listing neighbourhoods, incidents and supervisors.
+- **Credentials** — Security or community safety certificates recorded separately with issuer and date.
+- **Authority** — Community patrol carries no arrest authority beyond any resident's; it depends on neighbours' consent.
+- **Advantage** — professional contact — A neighborhood representative willing to explain local concerns. Local concerns only; the representative commands no residents and offers no protection.
+
+#### O-029 · Detention Officer (Q2, V1)
+
+- **Alternative skills** — Research — Detention officers maintaining custody and welfare records legitimately emphasize research. Medicine — Officers responsible for detainee health and hygiene legitimately emphasize medicine.
+- **Experience** — Documented detention work, listing facilities, duties and supervisors.
+- **Credentials** — Corrections or custody certificates recorded separately with issuer and date.
+- **Authority** — Detention authority exists only under a recognised body; without one, holding anyone is unlawful.
+- **Specialist training** — Mental health crisis care and use-of-force instruction require separately documented training.
+- **Advantage** — professional contact — A welfare advocate familiar with facility records, who knows what care detainees were owed. Advice only; the advocate controls no facilities or detainees.
+
+#### O-030 · Settlement Marshal (Q2, V3)
+
+- **Alternative skills** — Forensics — Settlement marshals investigating serious offences legitimately emphasize forensics. Streetwise — Marshals keeping order among traders and travellers legitimately emphasize streetwise.
+- **Experience** — Documented service as a settlement marshal, listing settlements, incidents and councils served.
+- **Credentials** — Any surviving police papers recorded separately; council appointments noted with who made them.
+- **Authority** — The marshal enforces only what the council's charter delegates; judgement belongs to the council or assembly.
+- **Specialist training** — Investigating deaths and holding detainees require separately documented training.
+- **Advantage** — institutional access — A settlement council clerk who can verify the marshal's appointment, giving the marshal access to the council's charter and decision records. Records access only while the council recognises the appointment; the marshal holds no power the charter does not delegate.
+
+#### O-031 · Community Constable (Q2, V1)
+
+- **Alternative skills** — Research — Community constables keeping incident records legitimately emphasize research. Athletics — Constables walking long patrols legitimately emphasize athletics.
+- **Experience** — Documented service as a community constable, listing communities, patrols and councils served.
+- **Credentials** — Any surviving police or security papers recorded separately; council appointments noted with who made them.
+- **Authority** — The constable keeps the peace by consent and council delegation; no judicial power.
+- **Specialist training** — Holding detainees and investigating serious crime require separately documented training.
+- **Advantage** — professional contact — A community mediator who recognizes the constable's previous work. Recognition only; the mediator binds no party and speaks for no community.
+
+#### O-032 · Regional Peacekeeper (Q2, V1)
+
+- **Alternative skills** — Resource Management — Regional peacekeepers arranging aid exchanges as part of settlements legitimately emphasize resource management. Survival — Peacekeepers travelling between distant settlements legitimately emphasize survival.
+- **Experience** — Documented peacekeeping between settlements, listing disputes, agreements and councils served.
+- **Credentials** — Any surviving mediation papers recorded separately; letters of standing noted with the issuing councils.
+- **Authority** — A peacekeeper proposes; agreements bind settlements only when their councils ratify them.
+- **Advantage** — professional contact — A neutral intersettlement representative who can introduce consenting parties. Introductions only; the representative binds no settlement and guarantees no outcome.
+
+#### O-033 · Settlement Warden (Q2, V3)
+
+- **Alternative skills** — Research — Settlement wardens keeping occupancy and access records legitimately emphasize research. Medicine — Wardens responsible for hygiene in shared facilities legitimately emphasize medicine.
+- **Experience** — Documented service as a settlement warden, listing facilities, duties and councils served.
+- **Credentials** — Any surviving facility or security papers recorded separately; council appointments noted with who made them.
+- **Authority** — The warden controls access only under council rules; no authority over residents beyond them.
+- **Specialist training** — Holding detainees and managing outbreaks require separately documented training.
+- **Advantage** — institutional access — A settlement administrator familiar with facility maintenance records, whose sponsorship gives the warden keys to the shared facility. Keys and records only while appointed; the facility belongs to the settlement.
+
+#### O-034 · Frontier Law Officer (Q2, V1)
+
+- **Alternative skills** — Research — Frontier law officers keeping case records legitimately emphasize research. Forensics — Officers investigating serious offences in remote areas legitimately emphasize forensics.
+- **Experience** — Documented service as a frontier law officer, listing regions, cases and who appointed the officer.
+- **Credentials** — Any surviving police papers recorded separately; settlement appointments noted with who made them.
+- **Authority** — The officer's authority extends only to communities that recognise it, and lapses where they do not.
+- **Advantage** — professional contact — A rural records keeper familiar with local community agreements. Knowledge of agreements only; the keeper enforces nothing and represents no community.
+
+#### O-035 · Infantry Service Member (Q3, V1)
+
+- **Experience** — Documented enlistment, completed initial and unit training, and service in a line infantry role, including field exercises or deployment records.
+- **Authority** — Former service confers no current military, police or arrest authority; any present appointment must come from a functioning authority in the campaign.
+- **Specialist training** — Marksmanship instructor, demolitions, airborne or similar designations each require their own documented course record and are not implied by infantry service.
+- **Advantage** — professional contact — A former squad leader from the character's unit who now works at a regional veterans' service office and can confirm service history or point toward discharge records. Confirms only what the contact personally knows or can lawfully retrieve; does not vouch for later conduct or arrange equipment, transport or employment.
+
+#### O-036 · Military Officer (Q3, V1)
+
+- **Experience** — Commissioned service with documented assignments in command, staff or administrative posts, including performance evaluations.
+- **Credentials** — Commission and assignment record; staff college, legal or logistics courses are separate dated credentials.
+- **Authority** — Former rank grants no command over anyone in the campaign; current authority exists only through an appointment recognized by a functioning organization.
+- **Specialist training** — Operational planning and legal compliance beyond the listed baseline require documented staff training or assignment history.
+- **Advantage** — professional contact — A retired staff officer who served with the character and now advises a county emergency management office, able to explain how local agencies divide responsibilities. Offers advice and introductions only; carries no command authority, cannot task agency resources and may decline requests outside their remit.
+
+#### O-037 · Special Operations Veteran (Q3, V4)
+
+- **Experience** — Documented selection, qualification and service in a special operations unit, with deployment or exercise records consistent with the claimed role.
+- **Credentials** — Selection and qualification records; parachute, dive, language or medical courses are separate credentials with issuer and date.
+- **Authority** — Veteran status confers no current authority, security clearance or access to classified material in the campaign.
+- **Specialist training** — Advanced medical, demolitions or language specialist roles require their own documented course and are not implied by unit membership.
+- **Advantage** — practiced workflow — Practised field-kit routine: unpacking, checking and staging personal field medical and communications kit for a patrol or overnight stop. Applies only to the character's own familiar kit layout; does not speed medical treatment, radio repair or any hazardous procedure, and never applies during training or assessment.
+
+#### O-038 · Military Intelligence Specialist (Q3, V1)
+
+- **Credentials** — Intelligence course completion and assignment record; any clearance is historical and lapses with service.
+- **Authority** — Former clearance grants no current access to protected information or authority to collect on others.
+- **Specialist training** — Signals, imagery or human intelligence disciplines are distinct specialist training and require separate documentation.
+- **Advantage** — professional contact — A former analyst colleague now teaching at a university library programme who can help locate open historical reference collections and archived public reporting. Assists only with open sources; provides no classified material, clearances or access to government systems, and availability depends on their own schedule.
+
+#### O-039 · Military Engineer (Q3, V5)
+
+- **Alternative skills** — Leadership — Leading construction crews and work parties is routine for military engineers and is supported by the service procedures grant.
+- **Experience** — Documented service in an engineer unit performing construction, route clearance or infrastructure support tasks.
+- **Credentials** — Engineering degree, professional registration or military engineering course records are separate credentials; military service alone does not confer civilian licensure.
+- **Authority** — No authority to certify civilian structures or condemn property unless appointed by a functioning authority.
+- **Specialist training** — Demolitions, bridging and water treatment specialties require separate documented training.
+- **Advantage** — resource familiarity — Recognizing serviceable timber, steel sections, aggregates and fasteners for temporary bridges, culverts and field structures. Identification only where the answer is obvious to an engineer; load ratings and structural adequacy still require calculation and the governing skill.
+
+#### O-040 · Military Communications Specialist (Q3, V4)
+
+- **Experience** — Documented service operating and maintaining military radio and network equipment.
+- **Credentials** — Military communications course records; civilian amateur radio or commercial licences are separate credentials.
+- **Authority** — Former service grants no right to transmit on restricted frequencies or access protected networks.
+- **Specialist training** — Cryptographic, satellite or network administration roles require separate documented training.
+- **Advantage** — practiced workflow — Setting up, testing and logging a familiar field radio station, antenna and power supply. Covers only equipment types the character has operated; never speeds repair, unfamiliar equipment, or work near energized high-power systems.
+
+#### O-041 · Military Logistics Specialist (Q3, V4)
+
+- **Alternative skills** — Mechanics — Some logistics specialists document vehicle and equipment maintenance scheduling as a substantial duty.
+- **Experience** — Documented service in supply, transportation or equipment accountability posts.
+- **Credentials** — Military logistics course records; civilian supply chain certifications are separate credentials.
+- **Authority** — No authority to requisition, seize or allocate property beyond what a functioning organization assigns.
+
+#### O-042 · Military Medic (Q3, V2)
+
+- **Experience** — Documented service as a combat or field medic, with casualty care during exercises or deployments.
+- **Credentials** — Military medical training records; civilian emergency medical technician or paramedic certification is separate and must be documented.
+- **Authority** — No independent clinical practice, prescribing or controlled medication authority without a current recognized credential.
+- **Specialist training** — Advanced airway, surgical support or flight medicine require separate documented training.
+- **Advantage** — mentor relationship — A former battalion physician assistant who supervised the character and can provide case review and skills checks. Instruction only within the mentor's own validated competence; availability and any costs apply, and no clinical authority or supplies are provided.
+
+#### O-043 · Military Aviation Specialist (Q3, V5)
+
+- **Alternative skills** — Vehicle Operation — Ground support vehicle and aircraft taxi duties are legitimate variation supported by the aviation safety grant. Research — Maintenance records and incident documentation are central duties supported by the existing documentation grant.
+- **Experience** — Documented service in an aviation unit as a crew member, maintainer or flight operations specialist.
+- **Credentials** — Military aviation course records; civilian pilot or maintenance certificates are separate and must be documented.
+- **Authority** — No authority to fly, sign off maintenance or control airspace without current recognized qualification.
+- **Specialist training** — Pilot, crew chief or air traffic roles require separate documented training and are not implied by unit assignment.
+- **Advantage** — resource familiarity — Recognizing serviceable aviation fluids, fasteners, safety wire and ground support tools on a flight line or in a salvage yard. Identification only where obvious to an aviation maintainer; airworthiness judgments remain unavailable without qualified inspection.
+
+#### O-044 · National Guard Service Member (Q3, V3)
+
+- **Alternative skills** — Vehicle Operation — Many Guard members serve in transport or engineer roles where driving large vehicles is a core duty.
+- **Experience** — Documented part-time military service with state activations for disaster response or civil support.
+- **Credentials** — Unit service record and training certificates; state emergency management credentials are separate.
+- **Authority** — Activation orders confer authority only while valid and within their stated mission; no ongoing authority after release.
+- **Advantage** — institutional access — Access to the drill-floor facility and training records office of the character's former Guard unit while it continues operating. Limited to the records office and drill floor; no access to arms rooms, vehicles or stores, and it lapses when the unit disbands.
+
+#### O-045 · Military Crisis Coordinator (Q3, V1)
+
+- **Alternative skills** — Search — Situation assessment of damaged areas is a legitimate duty for some crisis coordinators with field experience.
+- **Experience** — Documented service planning or coordinating military support to civil authorities during crises.
+- **Credentials** — Staff and civil affairs course records; emergency management certifications are separate.
+- **Authority** — No authority to direct civilian agencies, commandeer property or declare emergencies.
+- **Specialist training** — Strategic planning or civil affairs specialties beyond baseline require documented assignments.
+- **Advantage** — professional contact — A former interagency liaison who remains active with a regional relief network and can explain which organizations still operate. Provides information and introductions only; cannot allocate relief supplies, and the network's capacity may change without notice.
+
+#### O-046 · Independent Security Contractor (Q3, V1)
+
+- **Alternative skills** — Research — Security risk assessment and incident documentation are governed by Research and supported by existing grants.
+- **Experience** — Documented employment with a security contractor in protective or site security roles.
+- **Authority** — Private security status confers no arrest, search or detention authority beyond what campaign law allows any person.
+- **Advantage** — professional contact — A former client's facilities manager who can describe site layouts and past security arrangements for a commercial property the character protected. Information is historical and may be outdated; provides no keys, codes or authorized entry.
+
+#### O-047 · Military Support Specialist (Q3, V5)
+
+- **Alternative skills** — Search — Equipment inspection and site safety checks are routine duties supported by the workplace safety grant.
+- **Experience** — Documented service in maintenance, supply or infrastructure support during military operations.
+- **Credentials** — Military maintenance or logistics course records; civilian trade certifications are separate.
+- **Authority** — No authority over military property or civilian infrastructure outside a functioning organization's assignment.
+- **Specialist training** — Electrical, fuel or vehicle specialist work requires separate documented training.
+- **Advantage** — resource familiarity — Recognizing serviceable generator parts, hand tools, fuel containers and spares in military or civilian stores. Identification only where obvious to a maintainer; fitness for a specific repair still requires the governing skill.
+
+#### O-048 · Civil Defense Coordinator (Q3, V1)
+
+- **Alternative skills** — Search — Building and route surveys for evacuation planning are legitimate civil defense duties.
+- **Experience** — Documented work planning community protection, evacuation or emergency organization with military or civil defense bodies.
+- **Credentials** — Civil defense or emergency management training records are separate from military service records.
+- **Authority** — No authority to order evacuations or requisition property without a current appointment.
+- **Advantage** — professional contact — A school principal who worked with the character on evacuation drills and knows local families and buildings. Provides local knowledge and introductions; cannot command school resources or guarantee community cooperation.
+
+#### O-049 · Community Defender (Q3, V1)
+
+- **Alternative skills** — Leadership — Community defenders who organize watches and duty rotas legitimately emphasize leadership.
+- **Experience** — Documented service defending a settlement through watches, drills and organized response.
+- **Credentials** — Any settlement-issued recognition is local and records its issuer and scope.
+- **Authority** — Authority exists only as granted by the settlement and does not extend beyond it.
+- **Advantage** — professional contact — A neighbouring settlement's watch captain who has trained with the character and shares warnings about raider movements. Shares information voluntarily; offers no reinforcements, and the relationship depends on reciprocity.
+
+#### O-050 · Militia Officer (Q3, V2)
+
+- **Credentials** — Settlement recognition of rank is local and records issuer and scope.
+- **Authority** — Authority depends on the settlement's continuing consent and does not extend outside it.
+
+#### O-051 · Frontier Scout (Q3, V5)
+
+- **Alternative skills** — Science — Weather observation is governed by Science and supported by an existing grant.
+- **Experience** — Documented scouting for a settlement or caravan, including written route reports.
+- **Credentials** — Settlement or caravan recognition as a scout, recorded with issuer, routes covered and date; it carries no weight elsewhere unless accepted.
+- **Authority** — No authority to claim territory, levy tolls or detain travellers.
+- **Specialist training** — Tracking, mapping or survival instruction require separate documented training.
+- **Advantage** — resource familiarity — Picking out serviceable field supplies in caches and salvage: water containers and filters still fit to use, rations within safe dates, and sound boots and packs. Applies only to obvious identification; doubtful filters, rations of unknown age and worn gear still require checks, and nothing is supplied.
+
+#### O-052 · Independent Mercenary (Q3, V1)
+
+- **Alternative skills** — Search — Site safety inspection is supported by the workplace safety grant. Research — Incident documentation is governed by Research and supported by an existing grant.
+- **Experience** — Documented paid protective or field work under written or witnessed contracts.
+- **Credentials** — No formal credential exists; record contracts and references.
+- **Authority** — Mercenary work confers no authority beyond the contract and local law.
+- **Advantage** — professional contact — A caravan master who has employed the character on past contracts and can vouch for completed work. Reference only; offers no future contracts, payment or protection.
+
+#### O-053 · Defense Logistics Specialist (Q3, V4)
+
+- **Alternative skills** — Vehicle Operation — Driving carts, wagons or recovered vehicles on depot runs is a substantial duty for some settlement logistics specialists.
+- **Experience** — Documented depot, convoy or equipment accountability work for a settlement or defense force.
+- **Credentials** — Settlement recognition as quartermaster or depot keeper, recorded with issuer, scope and date; depot ledgers kept by the character are supporting evidence.
+- **Authority** — Depot duties carry no authority to requisition, seize or tax goods; issues follow the rules the settlement sets.
+
+#### O-054 · Veteran Instructor (Q3, V2)
+
+- **Alternative skills** — Search — Training-area safety inspection is supported by the workplace safety grant.
+- **Experience** — Documented teaching of defense, safety or leadership skills to settlement members.
+- **Credentials** — Settlement recognition as an instructor, recorded with issuer, subjects taught and date; lesson records and former trainees serve as evidence.
+- **Authority** — No command authority over trainees outside training sessions.
+- **Advantage** — mentor relationship — A former drill instructor who trained the character and remains willing to observe lessons and give feedback. Feedback and instruction only within their own competence; no authority, equipment or students are provided.
+
+#### O-055 · Physician (Q4, V1)
+
+- **Alternative skills** — Communications — Some physicians hold substantial public health or telemedicine duties where clear transmission of clinical information is central.
+- **Experience** — Documented medical degree, supervised residency and independent practice in general or internal medicine.
+- **Credentials** — Medical licence and any board certification recorded separately with issuer, scope and status; a lapsed licence remains historical evidence of training.
+- **Authority** — Practising, prescribing and admitting rights depend on a recognized current licence or a CCDD-22 local recognition; neither travels automatically between jurisdictions.
+
+#### O-056 · Surgeon (Q4, V2)
+
+- **Alternative skills** — Leadership — Directing an operating team and trauma bay is a substantial duty for many surgeons.
+- **Experience** — Documented surgical residency with logged operative cases and independent practice.
+- **Credentials** — Medical licence and surgical board certification recorded separately with issuer and status.
+- **Authority** — Operating privileges belong to a facility; they lapse with the facility and are not carried by the surgeon.
+- **Specialist training** — Trauma, orthopaedic or vascular subspecialty work requires documented fellowship or supervised case log.
+- **Advantage** — mentor relationship — A retired trauma surgeon who supervised the character's residency and still reviews operative plans and technique. Teaching and review only within the mentor's competence; no operating rooms, instruments, staff or privileges are provided.
+
+#### O-057 · Nurse (Q4, V3)
+
+- **Alternative skills** — Leadership — Charge nurses routinely direct shift staffing and ward coordination.
+- **Experience** — Documented nursing education and supervised clinical placements followed by employment as a registered or practical nurse.
+- **Credentials** — Nursing licence recorded separately with issuer, level and status.
+- **Authority** — Medication administration and independent clinical decisions depend on a current recognized licence and local protocols.
+- **Specialist training** — Intensive care, emergency or community nursing specialisms require documented specialty courses or supervised placements.
+
+#### O-058 · Paramedic (Q4, V4)
+
+- **Alternative skills** — Leadership — Senior paramedics often lead multi-casualty scenes and supervise crews.
+- **Experience** — Documented paramedic programme with clinical and field placements, followed by ambulance service employment.
+- **Credentials** — Paramedic certification or licence recorded separately with issuer, level and expiry.
+- **Authority** — Advanced interventions and controlled drugs depend on current licence, medical direction and service protocols.
+- **Advantage** — practiced workflow — Checking and restocking a familiar ambulance or jump-bag layout at the start of a shift. Covers only kit the character has used before; never speeds patient treatment, drug preparation or driving.
+
+#### O-059 · Pharmacist (Q4, V5)
+
+- **Alternative skills** — Communications — Patient counselling and medication information services are a substantial duty for community pharmacists.
+- **Experience** — Documented pharmacy degree, supervised pre-registration practice and employment in community or hospital pharmacy.
+- **Credentials** — Pharmacist licence or registration recorded separately with issuer and status.
+- **Authority** — Dispensing controlled medicines requires current recognized authorization and lawful supply; knowledge does not confer stock or authority.
+- **Specialist training** — Compounding, oncology or clinical pharmacy specialisms require documented additional training.
+- **Advantage** — resource familiarity — Recognizing common medications, strengths and formulations from packaging, imprint codes and storage condition. Only where identification is obvious to a pharmacist; damaged or unmarked medications still require checks or are unavailable.
+
+#### O-060 · Psychologist (Q4, V1)
+
+- **Alternative skills** — Communications — Psychologists in public-facing or crisis-line services rely on structured communication as a core duty.
+- **Experience** — Documented graduate training in psychology with supervised clinical hours and practice in assessment or therapy.
+- **Credentials** — Psychology licence or registration recorded separately with issuer and status; test-administration qualifications are separate.
+- **Authority** — Clinical practice and formal assessments for legal purposes require current recognized authorization.
+- **Specialist training** — Trauma therapy, neuropsychological testing or forensic assessment require documented specialist training.
+- **Advantage** — professional contact — A former clinical supervisor who directs a community counselling service and accepts confidential case consultation. Consultation only, within professional confidentiality and the supervisor's competence; the supervisor may decline, and no referrals, services or facilities are promised.
+
+#### O-061 · Psychiatrist (Q4, V1)
+
+- **Alternative skills** — Communications — Psychiatric liaison and consultation duties involve structured communication with other services.
+- **Experience** — Documented medical training, psychiatry residency and independent practice.
+- **Credentials** — Medical licence and psychiatry certification recorded separately with issuer and status.
+- **Authority** — Involuntary treatment, prescribing and certification powers depend on current lawful authority, which does not persist after collapse.
+- **Specialist training** — Child, forensic or addiction psychiatry require documented subspecialty training.
+- **Advantage** — professional contact — A psychiatric nurse practitioner from the character's former unit who still knows local crisis services and medication supply channels. Information and liaison only; no prescriptions, beds or medications are provided, and the contact may be unavailable.
+
+#### O-062 · Medical Examiner (Q4, V3)
+
+- **Experience** — Documented medical training and forensic pathology or medicolegal death investigation practice.
+- **Credentials** — Medical licence and forensic pathology certification recorded separately.
+- **Authority** — Authority to order examinations or certify cause of death belongs to the appointing jurisdiction and ends with it.
+- **Specialist training** — Forensic anthropology, toxicology or neuropathology require separate documented training.
+
+#### O-063 · Dentist (Q4, V5)
+
+- **Experience** — Documented dental degree with supervised clinical training, followed by general or community dental practice.
+- **Credentials** — Dental licence or registration recorded separately with issuer and status; sedation or radiography permits are distinct entries.
+- **Authority** — Prescribing and surgical practice require current recognized authorization.
+- **Specialist training** — Oral surgery, orthodontics or prosthodontics require documented specialty training.
+
+#### O-064 · Veterinary Physician (Q4, V1)
+
+- **Experience** — Documented veterinary degree and clinical practice with companion or farm animals.
+- **Credentials** — Veterinary licence or registration recorded separately with issuer, species scope and status; a lapsed licence remains evidence of training only.
+- **Authority** — Prescribing veterinary medicines and certifying animal health require current recognized authority.
+- **Specialist training** — Large-animal surgery, equine or exotic animal practice require documented training.
+- **Advantage** — professional contact — A dairy cooperative manager who has relied on the vet for herd visits and can introduce local farmers. Introductions only; farmers decide for themselves whether to hire the vet, and no animals, medicines or payment are promised.
+
+#### O-065 · Medical Laboratory Technician (Q4, V4)
+
+- **Advantage** — practiced workflow — Setting up a familiar bench for routine microscopy and staining. Routine setup only; never speeds hazardous procedures, quality control or training.
+
+#### O-066 · Field Medic (Q4, V1)
+
+- **Alternative skills** — Navigation — Field medics who work between scattered shelters and roadside casualties often route themselves through damaged areas as a core part of the job.
+- **Experience** — Documented field care during the crisis, built on prior first aid or wilderness medicine training and witnessed by the people or teams the medic worked with.
+- **Credentials** — First aid, wilderness first responder or emergency medical technician cards are recorded separately with issuer and date; crisis experience does not convert into a licence.
+- **Authority** — Field medics have no independent clinical practice, prescribing or controlled drug authority; any local permission to treat must be recorded with its granting body.
+- **Specialist training** — Advanced airway management, intravenous therapy or prolonged field care each need their own documented course or supervised training record.
+- **Advantage** — professional contact — The coordinator of a church-run shelter network where the medic treated evacuees, who passes on word of where injured or sick people are gathering. Shares information only; cannot release shelter supplies, transport or volunteers, and the network may move or dissolve without notice.
+
+#### O-067 · Triage Physician (Q4, V4)
+
+- **Alternative skills** — Communications — Triage physicians routinely coordinate inbound casualty reports and liaise with receiving teams, making communication a legitimate primary emphasis.
+- **Experience** — Documented emergency medicine practice including mass-casualty triage during the crisis, supported by colleagues or incident records.
+- **Credentials** — Medical licence and emergency medicine board certification recorded separately with issuer and status; crisis triage work is evidence of experience, not a new credential.
+- **Authority** — Clinical authority depends on recognized current licensure or explicit community authorization; triage decisions bind only those who accept the physician's role.
+
+#### O-068 · Emergency Nurse (Q4, V3)
+
+- **Alternative skills** — Leadership — Emergency nurses frequently run the floor during surges, assigning staff and directing patient flow as a core duty.
+- **Experience** — Documented nursing practice in an emergency department or crisis clinic, including surge shifts during the emergency.
+- **Credentials** — Registered or practical nursing licence recorded separately with issuer and status; emergency nursing certificates are separate entries.
+- **Authority** — Medication administration and delegated procedures depend on recognized licence status and the protocols of the facility where the nurse works.
+- **Specialist training** — Trauma nursing, critical care or triage nurse roles require documented specialty courses or supervised placement.
+- **Advantage** — institutional access — Shift-staff access to the supply desk of a functioning emergency clinic where the nurse still picks up occasional shifts. Limited to items issued at the desk for clinic work; no personal stock, drugs or authority, and it ends if the clinic closes or the nurse stops working there.
+
+#### O-069 · Mobile Healthcare Provider (Q4, V5)
+
+- **Alternative skills** — Communications — Scheduling visits and carrying patient messages between communities is a substantial part of mobile healthcare work.
+- **Experience** — Documented mobile or remote healthcare delivery during the crisis, such as outreach clinics, home visits or travelling care rounds.
+- **Credentials** — Underlying nursing, paramedic or physician credentials recorded separately; mobile experience adds practice history, not a new licence.
+- **Authority** — Clinical authority follows the underlying credential or local recognition; travelling does not extend it into other communities.
+- **Specialist training** — Midwifery, advanced practice or prescribing roles require separate documented training.
+- **Advantage** — resource familiarity — Picking out clinic-ready supplies for an outreach run: dressings within date, intact sterile packs and medicines that have been stored correctly in transit. Applies only to obvious identification; heat-exposed medicines and packs of doubtful sterility still require checks or are rejected.
+
+#### O-070 · Crisis Counselor (Q4, V1)
+
+- **Alternative skills** — Communications — Counselors who staffed crisis lines or radio check-ins relied on structured communication as a core professional skill.
+- **Experience** — Documented crisis counselling or grief support during the emergency, through a relief agency, faith group or volunteer service.
+- **Credentials** — Counselling certificates or crisis-line training recorded separately; volunteer service is experience, not licensure.
+- **Authority** — Crisis counselors have no authority to diagnose, treat or detain; serious risk is referred to whoever holds that responsibility.
+- **Specialist training** — Trauma-focused therapy or suicide intervention programmes require documented specialist training.
+- **Advantage** — professional contact — A faith community leader who refers grieving families to the counselor and sometimes opens a quiet room for sessions. Referrals and room use only when the leader offers them; no authority, payment or material support follows.
+
+#### O-071 · Public Health Specialist (Q4, V1)
+
+- **Alternative skills** — Computing — Surveillance data management and analysis were substantial duties for many public health specialists before the collapse.
+- **Experience** — Documented public health practice in disease prevention, sanitation programmes or outbreak monitoring.
+- **Credentials** — Public health degree or certification recorded separately with issuer; field experience is not a professional registration.
+- **Authority** — Quarantine, closure or mandatory reporting powers belong to a lawful authority; the specialist may advise but not impose.
+- **Specialist training** — Field epidemiology or environmental health specialisms require documented training.
+- **Advantage** — professional contact — A former county epidemiologist who kept paper surveillance records through the crisis and will share outbreak patterns. Shares data and advice only; carries no authority to impose measures and controls no resources.
+
+#### O-072 · Emergency Pharmacist (Q4, V5)
+
+- **Alternative skills** — Communications — Explaining substitutions and dosing to patients and clinicians is a substantial duty during shortages.
+- **Experience** — Documented pharmacy practice during the crisis, managing shortages and emergency dispensing.
+- **Credentials** — Pharmacist registration recorded with issuer and status, plus any emergency dispensing authorization issued during the crisis as a separate dated entry.
+- **Authority** — Dispensing controlled medicines requires recognized authority; crisis practice does not create a licence.
+- **Specialist training** — Compounding or sterile preparation requires documented training.
+- **Advantage** — resource familiarity — Recognizing manufactured medicines from packaging, imprint codes and storage damage in salvaged or donated stock. Obvious identification only; unmarked, damaged or uncertain items require checks or are unavailable.
+
+#### O-073 · Settlement Physician (Q4, V2)
+
+- **Alternative skills** — Leadership — Settlement physicians often run the clinic, schedule volunteers and set care priorities.
+- **Experience** — Documented apprenticeship or local training programme in austere medicine with supervised patient care.
+- **Credentials** — Settlement or regional recognition recorded with issuer, scope and date; it is not a pre-collapse medical licence.
+- **Authority** — Clinical authority is granted by the recognizing community and does not extend beyond it.
+- **Specialist training** — Surgery, obstetrics or anaesthesia require separately documented supervised training.
+- **Advantage** — mentor relationship — A surviving pre-collapse physician who trained the character as an apprentice and still reviews difficult cases on request. Instruction and case review only within the mentor's own competence; costs and availability apply, and no supplies or authority are provided.
+
+#### O-074 · Frontier Medic (Q4, V5)
+
+- **Alternative skills** — Communications — Carrying patient messages and warnings between settlements is a frequent duty for frontier medics.
+- **Experience** — Documented frontier medical work with supervised training, such as caravan or patrol medical duty.
+- **Credentials** — Settlement or caravan recognition recorded with issuer and scope; no pre-collapse credential is implied.
+- **Authority** — Treatment authority extends only as far as the recognizing community or caravan accepts it.
+- **Specialist training** — Surgery, obstetrics or advanced wound care require separately documented training.
+
+#### O-075 · Settlement Nurse (Q4, V4)
+
+- **Alternative skills** — Leadership — Settlement nurses frequently organize volunteer carers and family members into care rotas, which makes leading others a legitimate professional emphasis.
+- **Experience** — Documented nursing training through a settlement apprenticeship or local programme, with a record of supervised patient care and recovery work.
+- **Credentials** — Settlement or regional recognition as a nurse, recorded with issuer, scope and date; it is not a pre-collapse nursing licence and is not recognized elsewhere automatically.
+- **Authority** — Nursing authority comes from the recognizing community and covers care within its clinic or homes; it confers no right to override a family or another community's healers.
+- **Advantage** — practiced workflow — Preparing a familiar recovery room for a new patient: bedding, wash water, hygiene supplies, observation chart and a way for the patient to call for help. Covers routine room preparation only; it never speeds nursing assessment, medication or infection-control procedures, and does not apply during training or assessment.
+
+#### O-076 · Midwife (Q4, V1)
+
+- **Alternative skills** — Leadership — Experienced midwives commonly train and supervise younger birth attendants, a duty in which leadership is central.
+- **Experience** — Documented midwifery training through apprenticeship, with a log of supervised antenatal visits and births.
+- **Credentials** — Settlement recognition as a midwife recorded with issuer, scope and date; it does not equal a pre-collapse midwifery or nursing licence.
+- **Authority** — The midwife's role at a birth rests on the family's consent and local recognition; it carries no authority over other communities or households.
+- **Specialist training** — Assisted delivery, suturing of serious tears or surgical obstetrics require separately documented training and are not implied by midwifery recognition.
+- **Advantage** — professional contact — An experienced birth attendant in a neighbouring settlement who will talk through difficult pregnancies and share what has worked in past complications. Advice only, offered when the attendant is free; no assistance at births, supplies or authority over the midwife's patients.
+
+#### O-077 · Apothecary (Q4, V5)
+
+- **Alternative skills** — Agriculture — Many apothecaries grow and harvest their own medicinal herbs, making cultivation a legitimate professional variation.
+- **Experience** — Documented apprenticeship preparing, storing and issuing remedies for a settlement or trading post.
+- **Credentials** — Local recognition as an apothecary recorded with issuer and scope; not a pharmacist licence.
+- **Authority** — Apothecaries prepare and issue remedies but carry no authority to diagnose, prescribe or treat beyond what their community accepts.
+- **Advantage** — resource familiarity — Recognizing common medicinal plants, the usable parts and the signs of spoilage or mould in dried stock. Identification only where obvious to an experienced apothecary; look-alike plants and doubtful stock still require checks or are rejected.
+
+#### O-078 · Community Mental Health Practitioner (Q4, V1)
+
+- **Alternative skills** — Communications — Some practitioners keep in touch with outlying homesteads through messages and radio check-ins, making structured communication a real duty.
+- **Experience** — Documented community mental health support work, such as peer support, grief groups or one-to-one listening for a settlement.
+- **Credentials** — Local recognition recorded with issuer and scope; no counselling licence is implied.
+- **Authority** — The practitioner has no authority to diagnose, medicate or confine anyone; serious risk is referred to whoever the community entrusts with that responsibility.
+- **Specialist training** — Trauma-focused therapy or work with severe mental illness require separately documented training.
+- **Advantage** — professional contact — A settlement elder who quietly sends people in distress to the practitioner and lends the meeting house for group sessions. Referrals and room use only when the elder offers them; no authority, payment or protection.
+
+#### O-079 · Community Dentist (Q4, V5)
+
+- **Alternative skills** — Leadership — Community dentists often train assistants and run a small clinic schedule.
+- **Experience** — Documented dental training through apprenticeship with supervised treatments.
+- **Credentials** — Local recognition as a dentist recorded with issuer and scope; not a pre-collapse dental licence.
+- **Authority** — Treatment authority is local and depends on the patient's consent and community recognition.
+- **Specialist training** — Oral surgery or prosthetics require separately documented training.
+- **Advantage** — resource familiarity — Recognizing usable dental instruments, filling materials and extraction tools in salvage. Obvious identification only; sterility and material safety still require checks.
+
+#### O-080 · Livestock Healthcare Practitioner (Q4, V1)
+
+- **Alternative skills** — Leadership — Coordinating seasonal herd health programmes across families is a duty for some practitioners.
+- **Experience** — Documented livestock health work through apprenticeship to a veterinarian or experienced herder.
+- **Credentials** — Local recognition recorded with issuer and scope; not a veterinary licence.
+- **Authority** — The practitioner may not destroy, seize or quarantine animals without owner consent or community decision.
+- **Specialist training** — Livestock surgery or obstetrics require separately documented training.
+- **Advantage** — professional contact — A herding family who rely on the practitioner and report disease signs from the high pastures. Information only; no animals, medicine or authority.
+
+#### O-081 · Sanitation Specialist (Q4, V4)
+
+- **Alternative skills** — Leadership — Leading work crews to dig latrines and build drainage is a substantial duty.
+- **Experience** — Documented sanitation work for a settlement, such as latrine siting, water point protection and hygiene programmes.
+- **Credentials** — Settlement recognition as sanitation specialist recorded with issuer, scope and date; inspection logbooks serve as supporting evidence.
+- **Authority** — The specialist may advise but cannot close facilities or fine households without a council decision.
+- **Specialist training** — Water treatment engineering or waste system design require separately documented training.
+- **Advantage** — practiced workflow — Setting up a familiar sanitation inspection route with checklists for latrines, water points and waste pits. Routine setup only; never speeds inspection judgments or hazardous waste handling.
+
+#### O-082 · Biologist (Q5, V1)
+
+- **Alternative skills** — Survival — Field ecologists and zoologists who spend long seasons in remote study sites legitimately emphasize outdoor self-reliance. Animal Husbandry — Zoologists who maintain study colonies or work with captive animals often build husbandry into their professional practice.
+- **Credentials** — Degrees recorded with institution and date; animal research, collection or biosafety permits are separate entries with their own expiry.
+
+#### O-083 · Chemist (Q5, V5)
+
+- **Credentials** — Degree records and any professional chemist registration recorded separately; hazardous substance permits are distinct entries.
+- **Authority** — No authority to acquire controlled precursors or declare sites safe without a functioning regulator's appointment.
+
+#### O-084 · Physicist (Q5, V1)
+
+- **Alternative skills** — Electronics — Experimental and instrumentation physicists commonly build and repair circuits as a central part of their work. Mechanics — Applied physicists working on energy systems often build and maintain mechanical apparatus.
+- **Experience** — Documented physics degree and work in applied physics, energy research or instrumentation.
+- **Credentials** — Degrees and any radiation safety or laser safety certificates recorded separately with issuer and date.
+- **Authority** — No authority to operate regulated radiation sources or licensed facilities without current authorization.
+
+#### O-085 · Geologist (Q5, V4)
+
+- **Alternative skills** — Navigation — Field geologists navigate remote terrain as a routine part of mapping work. Construction — Engineering geologists assess foundations, slopes and excavations alongside construction teams.
+- **Experience** — Documented geology degree and field mapping, mineral exploration or hazard assessment work.
+- **Credentials** — Professional geologist registration, if held, recorded separately; degrees and field camp records are distinct.
+- **Authority** — No authority to certify land as safe, condemn property or issue mining claims.
+- **Specialist training** — Blasting, underground work or geotechnical design require separately documented training.
+- **Advantage** — practiced workflow — Setting up a familiar field mapping kit: base map, compass-clinometer, hand lens, sample bags and field notebook. Routine setup of the character's own kit only; never speeds hazardous fieldwork, excavation or training.
+
+#### O-086 · Environmental Scientist (Q5, V3)
+
+- **Alternative skills** — Agriculture — Environmental scientists working on soil and land management often emphasize agricultural practice. Navigation — Field monitoring across remote sites makes route-finding a substantial duty for some environmental scientists.
+- **Experience** — Documented environmental science degree and work in pollution monitoring, ecosystem assessment or environmental consultancy.
+- **Authority** — No authority to close sites, issue fines or order remediation.
+- **Specialist training** — Contaminated land remediation, asbestos or radiological surveys require separately documented training.
+
+#### O-087 · Meteorologist (Q5, V1)
+
+- **Alternative skills** — Communications — Forecasters routinely brief the public, pilots or emergency managers, making communication a core professional skill.
+- **Experience** — Documented meteorology degree and forecasting or atmospheric research work.
+- **Credentials** — Degree records and any recognized forecaster certification recorded separately.
+- **Authority** — No authority to issue official warnings once the issuing service ceases.
+- **Specialist training** — Aviation forecasting, marine forecasting or radar operation require separately documented training.
+- **Advantage** — professional contact — A small-airport operations manager who relied on the meteorologist's briefings and still keeps a station barometer log. Shares records and observations only; no equipment, aircraft or authority.
+
+#### O-088 · Epidemiologist (Q5, V1)
+
+- **Alternative skills** — Communications — Communicating risk to the public and decision makers is a central duty for many epidemiologists.
+- **Experience** — Documented epidemiology training and work in disease surveillance or population health research.
+- **Credentials** — Public health or epidemiology degrees recorded separately; field epidemiology programme certificates are distinct.
+- **Authority** — Advisory role only; mandatory reporting, quarantine or closure powers belong to a lawful authority.
+- **Specialist training** — Genomic epidemiology, vaccine trials or biostatistics leadership require separately documented training.
+
+#### O-089 · Botanist (Q5, V5)
+
+- **Alternative skills** — Survival — Field botanists who forage or work remotely legitimately emphasize survival skills.
+- **Experience** — Documented botany degree and herbarium, field survey or plant science research work.
+- **Credentials** — Degree records and any plant collection or import permits recorded separately.
+- **Authority** — Botanical expertise gives no authority over land, harvesting rights or seed stores; identifications are advice to those who decide.
+
+#### O-090 · Food Scientist (Q5, V5)
+
+- **Alternative skills** — Crafting — Food scientists in product development often emphasize hands-on food preparation.
+- **Experience** — Documented food science degree and work in food safety, preservation or production.
+- **Credentials** — Degree records and any food safety auditor certification recorded separately.
+- **Authority** — The food scientist can recommend discarding unsafe stock but has no authority to condemn food or close kitchens without the owner's or community's decision.
+- **Advantage** — resource familiarity — Recognizing spoiled, contaminated or unsafe stored food from packaging condition, odour and texture. Obvious cases only; uncertain foods require testing.
+
+#### O-091 · Laboratory Scientist (Q5, V4)
+
+- **Authority** — Results carry no legal or regulatory standing unless issued under a recognized accreditation that still exists in the campaign.
+- **Specialist training** — Work with select agents, radioactive tracers or high-hazard synthesis requires separately documented training and approvals.
+- **Advantage** — practiced workflow — Preparing a familiar general analytical bench: levelling balances, laying out clean glassware, checking reference standards and opening the run logbook. Routine bench preparation only; it never shortens method validation, hazardous preparations, quality control or any training or assessment.
+
+#### O-092 · Disaster Scientist (Q5, V1)
+
+- **Alternative skills** — Communications — Disaster scientists who brief responders and communities emphasize clear risk communication as part of their role.
+- **Experience** — Documented disaster science or hazard assessment work before and during the crisis, such as flood, fire or earthquake response studies.
+- **Credentials** — Degree records and any incident command or hazard assessment certificates recorded separately.
+- **Authority** — The scientist advises; evacuation orders, closures and resource allocation belong to whoever holds lawful or community authority.
+- **Specialist training** — Structural damage assessment, dam safety or volcanic monitoring require separately documented training.
+- **Advantage** — professional contact — A county emergency manager who used the scientist's hazard briefings and still shares field damage reports from volunteer spotters. Information sharing only; no authority to order evacuations, no resources and no obligation to act on the scientist's advice.
+
+#### O-093 · Water Quality Scientist (Q5, V5)
+
+- **Alternative skills** — Construction — Water scientists who design or maintain treatment systems legitimately emphasize construction.
+- **Authority** — No authority to close wells or condemn water supplies without a community or lawful decision.
+- **Specialist training** — Operating a municipal treatment plant or handling chlorine gas requires separately documented training.
+- **Advantage** — resource familiarity — Picking out usable water testing and treatment supplies: in-date test strips and reagents, chlorine that has not degraded and filters that are still intact. Obvious cases only; expired reagents and doubtful filters still require checks, and water is never declared safe without testing.
+
+#### O-094 · Emergency Epidemiologist (Q5, V1)
+
+- **Alternative skills** — Communications — Communicating outbreak risk to frightened communities is a core duty in emergency epidemiology.
+- **Experience** — Documented emergency epidemiology during the crisis, such as shelter surveillance or outbreak response teams.
+- **Credentials** — Epidemiology or public health degrees recorded separately from crisis deployment records.
+- **Authority** — The epidemiologist recommends; isolation or quarantine decisions belong to whoever holds lawful or community authority.
+- **Advantage** — professional contact — A former shelter nurse who now runs a settlement clinic and reports unusual clusters of fever or diarrhoea. Shares observations within patient confidentiality; no records, samples or authority.
+
+#### O-095 · Applied Agricultural Scientist (Q5, V2)
+
+- **Alternative skills** — Resource Management — Food security work often requires planning seed, labour and storage across seasons.
+- **Experience** — Documented applied agricultural science work in crop adaptation or soil analysis during the crisis.
+- **Credentials** — Agronomy or agricultural science degrees recorded separately.
+- **Authority** — Crop recommendations are advisory; the scientist holds no authority over land allocation, seed stores or what farmers choose to plant.
+- **Specialist training** — Plant breeding or pesticide application require separately documented training.
+- **Advantage** — mentor relationship — A retired extension agronomist who supervised the scientist's field trials and will review crop plans and soil results. Advice and review within the mentor's competence only; no seed, land or equipment.
+
+#### O-096 · Environmental Hazard Specialist (Q5, V5)
+
+- **Alternative skills** — Survival — Field hazard specialists working in remote contaminated areas legitimately emphasize survival skills.
+- **Authority** — The specialist can recommend exclusion zones but holds no authority to close sites, seize property or order evacuations.
+- **Specialist training** — Radiological or asbestos work require separately documented training.
+
+#### O-097 · Independent Research Scientist (Q5, V4)
+
+- **Alternative skills** — Crafting — Independent scientists without suppliers routinely build their own apparatus, so hands-on fabrication is a legitimate emphasis.
+- **Experience** — Documented independent research carried out during the crisis without institutional support, with notebooks and findings shared with a community.
+- **Credentials** — Pre-crisis degrees recorded separately; crisis research produces evidence of experience, not a new qualification.
+- **Authority** — Findings carry only the weight a community chooses to give them; the scientist cannot compel anyone to act on them.
+
+#### O-098 · Applied Scientist (Q5, V4)
+
+- **Alternative skills** — Mechanics — Applied scientists in settlements frequently test and repair machinery, making mechanics a legitimate variation. Crafting — Building test rigs and prototypes by hand is a routine part of settlement problem-solving.
+- **Experience** — Documented applied science work for a settlement, such as testing materials, improving processes or solving practical technical problems.
+- **Credentials** — Settlement recognition recorded with issuer and scope; any pre-collapse or apprenticed training is recorded separately.
+- **Authority** — Recommendations have only advisory weight unless the settlement adopts them.
+
+#### O-099 · Naturalist (Q5, V5)
+
+- **Alternative skills** — Navigation — Naturalists who range widely through wild country legitimately emphasize navigation.
+- **Experience** — Documented naturalist work for a settlement, such as surveying wildlife, cataloguing plants and advising foragers.
+- **Credentials** — Settlement recognition recorded with issuer and scope; no academic credential is implied.
+- **Authority** — The naturalist's knowledge confers no authority over hunting seasons, foraging rights or land use; these remain community decisions.
+- **Specialist training** — Fungi identification for food or medicine requires separately documented training.
+- **Advantage** — resource familiarity — Recognizing local plants, fungi and animal signs, including edible, medicinal and dangerous species, in the habitats the naturalist knows. Obvious identification only in familiar habitats; unfamiliar species or look-alikes still require checks.
+
+#### O-100 · Agricultural Scientist (Q5, V2)
+
+- **Alternative skills** — Resource Management — Seasonal food production planning is a substantial duty for settlement agricultural scientists and is already supported by an existing grant governed by Resource Management.
+- **Experience** — Documented agricultural science work for a settlement, including soil testing, crop variety trials and plant disease management.
+- **Credentials** — Settlement or regional recognition recorded with issuer and scope; apprenticeship records with the mentor are kept as evidence.
+- **Authority** — Recommendations on planting or seed are advisory; land allocation and seed store decisions belong to the settlement's own process.
+- **Advantage** — mentor relationship — A senior farmer-scientist who taught the character to run plot trials and still reviews experiment plans before planting. Review and advice within the mentor's own competence; costs and availability apply, and no land, seed or labour is provided.
+
+#### O-101 · Water Scientist (Q5, V5)
+
+- **Alternative skills** — Agriculture — Water scientists advising on irrigation and runoff from fields legitimately emphasize agriculture.
+- **Experience** — Documented water stewardship work for a settlement: testing water, protecting springs, planning treatment and watershed care.
+- **Credentials** — Settlement recognition recorded with issuer and scope; any apprenticeship to a pre-collapse engineer is recorded separately.
+- **Authority** — The scientist advises on wells and water points; closing a source or allocating water rights needs a council decision.
+
+#### O-102 · Weather Observer (Q5, V4)
+
+- **Alternative skills** — Agriculture — Weather observers who advise growers on planting and harvest timing legitimately emphasize agriculture.
+- **Experience** — Documented service keeping weather records and local forecasts for a settlement.
+- **Credentials** — Settlement recognition recorded with issuer and scope; the station logbooks themselves are primary evidence.
+- **Authority** — Forecasts are advice; decisions on planting, travel or shelter belong to those affected.
+- **Specialist training** — Instrument construction or formal meteorology training require separately documented study.
+- **Advantage** — practiced workflow — Taking and recording the daily observation round at a familiar station: thermometer, rain gauge, wind vane, cloud notes and logbook. Routine observation setup only; forecasting judgments and instrument repair are unaffected.
+
+#### O-103 · Settlement Researcher (Q5, V3)
+
+- **Alternative skills** — Crafting — Settlement researchers who rebuild lost technologies often build working models by hand.
+- **Experience** — Documented research for a settlement: preserving knowledge, testing recovered methods and supporting technological development.
+- **Credentials** — Settlement recognition recorded with issuer and scope; any pre-collapse education recorded separately.
+- **Authority** — Research findings are advisory; adoption is a settlement decision.
+- **Advantage** — institutional access — Reading and copying rights at the settlement archive and library the researcher helped organize. Archive and library use only while the settlement keeps it; no right to remove originals or restrict others' access.
+
+#### O-104 · Anomaly Researcher (Q5, V4)
+
+- **Alternative skills** — Surveillance — Researchers who monitor sites over long periods for recurring phenomena legitimately emphasize surveillance.
+- **Experience** — Documented investigation of unexplained phenomena with notebooks, evidence logs and written assessments, used only where optional anomaly content is enabled.
+- **Credentials** — Settlement recognition recorded with issuer and scope; there is no credential for anomaly research and none is implied.
+- **Authority** — The researcher has no authority to quarantine sites, detain witnesses or seize objects; any such action needs a community decision.
+- **Specialist training** — Hazardous site work, forensic analysis beyond evidence preservation, or any supernatural knowledge requires separately documented training or explicit campaign content; none is granted by this profile.
+- **Advantage** — practiced workflow — Setting up a familiar documentation kit at a reported phenomenon site: scale markers, sketch sheets, sample bags, timing log and witness forms. Routine setup of documentation only; never speeds hazardous entry, evidence analysis, training or assessment.
+
+#### O-105 · Software Developer (Q5, V1)
+
+- **Alternative skills** — Science — Developers working on algorithms, simulation or data-heavy systems legitimately substitute mathematical and scientific depth for the hardware-oriented Mechanics slot. Persuasion — Developers in client-facing or lead roles spend much of their time gathering requirements and negotiating scope.
+- **Experience** — Documented employment or substantial project history in application, systems or database development, with code or references as evidence.
+- **Credentials** — Degrees, bootcamp certificates or vendor certifications recorded separately; none is required to establish development experience.
+- **Authority** — Knowing how a system works grants no authorization to access, alter or recover systems owned by others.
+- **Specialist training** — Security engineering, embedded firmware or safety-critical software require separately documented training or experience.
+- **Advantage** — professional contact — A former engineering manager from the developer's last employer who can vouch for the developer's code and knows which local businesses ran which systems. References and background knowledge only; no system credentials, source code, hardware or employment are provided.
+
+#### O-106 · IT Administrator (Q5, V3)
+
+- **Alternative skills** — Resource Management — Administrators responsible for hardware lifecycles, licences and IT budgets legitimately emphasize resource management over hands-on repair.
+- **Experience** — Documented employment administering servers, networks and user support in an organization.
+- **Credentials** — Vendor or networking certifications recorded separately with issuer and expiry; experience establishes competence on its own.
+- **Authority** — Administrative access belonged to the employer; credentials and system access lapse when the employment does.
+- **Specialist training** — Security operations, large-scale cloud architecture or telephony systems require separately documented training.
+- **Advantage** — institutional access — Contractor access to the server room and spare-parts cage of the municipal building where the administrator still supports the network. Limited to the server room and parts cage while the municipality employs the administrator; no authority over data, other departments or removal of equipment.
+
+#### O-107 · Cybersecurity Analyst (Q5, V1)
+
+- **Alternative skills** — Forensics — Analysts who preserve and examine compromised devices as evidence legitimately emphasize forensic method over hardware repair. Deception — Analysts with documented social engineering assessment work legitimately emphasize deception techniques, used only in authorized testing.
+- **Experience** — Documented employment in security monitoring, assessment or incident response.
+- **Credentials** — Security certifications recorded separately with issuer and expiry.
+- **Authority** — No authority to access, test or monitor systems without the owner's permission; prior authorization does not carry over.
+
+#### O-108 · Telecommunications Technician (Q5, V5)
+
+- **Alternative skills** — Construction — Field technicians who climb towers and trench cable legitimately emphasize construction.
+- **Experience** — Documented employment installing or maintaining cellular, fibre or wired telecommunications infrastructure.
+- **Credentials** — Telecom technician certifications, tower climbing and fibre splicing certificates recorded separately.
+- **Authority** — No authority to access carrier sites or equipment without owner permission.
+- **Specialist training** — Tower climbing, high-voltage power or microwave link alignment require separately documented training.
+- **Advantage** — resource familiarity — Recognizing usable cable, connectors, splice enclosures, batteries and antenna hardware in telecom sites and salvage. Obvious identification only; fitness and safety of specific components still require testing.
+
+#### O-109 · Electronics Technician (Q5, V4)
+
+- **Alternative skills** — Crafting — Power tool use is an existing Crafting-governed grant, and many technicians fabricate enclosures, brackets and fixtures as routine work. Mechanics — Technicians servicing electromechanical equipment such as printers, motors and appliances legitimately substitute mechanics for the Construction slot.
+- **Experience** — Documented employment diagnosing and repairing electronic equipment in a repair shop, service department or manufacturing line.
+- **Credentials** — Electronics technician certificates or apprenticeship records recorded separately with issuer and date.
+- **Authority** — Repair skill gives no right to work on mains installations or regulated equipment without the relevant licence.
+- **Specialist training** — Mains electrical installation, medical device servicing or radio frequency engineering require separately documented training.
+- **Advantage** — practiced workflow — Setting up a familiar repair bench: anti-static mat, soldering station, bench supply, meter and parts trays. Routine bench setup only; it never shortens fault diagnosis, mains-voltage work, training or assessment.
+
+#### O-110 · Radio Communications Specialist (Q5, V4)
+
+- **Alternative skills** — Construction — Specialists who erect masts and antennas legitimately emphasize construction work.
+- **Experience** — Documented work operating and maintaining radio communications equipment for a business, service or club.
+- **Credentials** — Amateur or commercial radio operator licences recorded separately with class, call sign and expiry.
+- **Authority** — A licence permits transmission only within its stated privileges; it confers no right to use restricted frequencies.
+- **Specialist training** — Tower work or broadcast transmitter maintenance require separately documented training.
+- **Advantage** — practiced workflow — Setting up a familiar radio station: transceiver, power supply, antenna feed, SWR check and logbook. Covers only equipment types the specialist has operated; never speeds repair, antenna climbing or high-power work.
+
+#### O-111 · Digital Intelligence Specialist (Q5, V1)
+
+- **Alternative skills** — Search — Specialists who verify locations and images from physical details legitimately emphasize search.
+- **Experience** — Documented work in open-source intelligence, digital research or verification.
+- **Credentials** — Degrees, verification fellowships or analytic training certificates recorded separately; published verification work can serve as evidence of experience.
+- **Authority** — The specialist may research only lawful public sources and gains no authority to monitor, collect on or identify private individuals.
+- **Specialist training** — Signals intelligence, imagery analysis or covert collection require separately documented training and are never implied by open-source work.
+- **Advantage** — professional contact — A newsroom fact-checker who worked with the specialist on verification projects and still keeps paper archives of local reporting. Shares archives and advice only; no access to restricted systems or sources.
+
+#### O-112 · Automation Technician (Q5, V5)
+
+- **Alternative skills** — Construction — Technicians installing conduit, panels and machine guarding legitimately emphasize construction.
+- **Experience** — Documented employment maintaining industrial controls, sensors or automated production systems.
+- **Credentials** — Industrial maintenance or controls certificates, and any electrical licence, recorded separately.
+- **Authority** — No authority to restart plant equipment or bypass safety interlocks without the owner's authorization.
+- **Specialist training** — High-voltage switchgear, robotics programming or safety system certification require separately documented training.
+- **Advantage** — resource familiarity — Recognizing usable sensors, relays, motor drives and controller modules in factory equipment and salvage. Obvious identification only; ratings and safe operation of specific parts still require testing.
+
+#### O-113 · Emergency Communications Technician (Q5, V4)
+
+- **Alternative skills** — Navigation — Emergency communicators who travel to remote relay points and hilltop sites as part of their duty legitimately emphasize navigation.
+- **Experience** — Documented emergency communications service during the crisis, such as running shelter nets, relief radio links or hospital back-up communications.
+- **Credentials** — Radio operator licence and any emergency communications course certificates recorded separately with class, issuer and date.
+- **Authority** — Emergency operation grants no right to commandeer frequencies, repeaters or other people's equipment; access depends on owners and current rules.
+- **Specialist training** — High-frequency long-haul, satellite terminal or digital mode network operation require separately documented training.
+- **Advantage** — practiced workflow — Deploying the technician's own familiar go-kit station: battery box, portable mast antenna, transceiver, message pads and net schedule card. Covers deployment of that familiar kit only; repairs, climbing, high-power operation, training and assessment are unaffected.
+
+#### O-114 · Offline Systems Administrator (Q5, V3)
+
+- **Alternative skills** — Crafting — Administrators keeping servers alive without suppliers routinely build enclosures, cooling and power arrangements by hand.
+- **Experience** — Documented work running offline servers, local information systems or data preservation projects during the crisis.
+- **Credentials** — Pre-crisis systems certifications recorded separately from crisis administration, which counts as experience rather than a credential.
+- **Authority** — Administering a shared system gives no authority over the data others store on it or over who may use it; that rests with the hosting community.
+- **Specialist training** — Component-level hardware repair or database design for large collections require separately documented training.
+- **Advantage** — institutional access — Keyholder access to the community library's offline server and backup cabinet, which the administrator set up and still maintains during the crisis. Covers the server and backup cabinet only while the library keeps the administrator on; no ownership of data or hardware and no right to restrict others' use.
+
+#### O-115 · Grid Communications Technician (Q5, V5)
+
+- **Alternative skills** — Construction — Grid technicians who restore cable routes and equipment shelters legitimately emphasize construction.
+- **Experience** — Documented infrastructure communications work during the crisis, such as restoring exchanges, linking utility control sites or repairing cable faults.
+- **Credentials** — Telecommunications technician certificates and any electrical permits recorded separately with issuer and date.
+- **Authority** — Restoration work gives no authority over carrier, utility or municipal equipment without the owner's or operator's direction.
+- **Specialist training** — Working near high-voltage utility lines, tower climbing or fibre fusion splicing require separately documented training.
+- **Advantage** — resource familiarity — Recognizing usable telecom batteries, rectifiers, splice kits, radios and network gear inside exchange buildings and street cabinets. Obvious identification only; safety and condition of specific equipment still require testing, and entry needs the owner's permission.
+
+#### O-116 · Independent Broadcaster (Q5, V1)
+
+- **Alternative skills** — Leadership — Broadcasters who run a volunteer station team legitimately emphasize leadership. Research — Broadcasters who verify reports before airing them emphasize research as a core duty.
+- **Experience** — Documented broadcasting during the crisis, such as running a community radio service, emergency bulletins or recorded news distribution.
+- **Credentials** — Any broadcast or radio licences and media training recorded separately; crisis broadcasting is experience, not a licence.
+- **Authority** — Broadcasting gives no authority to speak for any government or community unless that body authorizes it.
+- **Specialist training** — Transmitter engineering or high-power broadcast operation require separately documented training.
+- **Advantage** — professional contact — A former station engineer from a local radio station who kept a low-power transmitter and still helps with antenna and audio advice. Technical advice only; the engineer's transmitter, airtime and equipment remain theirs to lend or refuse.
+
+#### O-117 · Electronics Recovery Technician (Q5, V5)
+
+- **Alternative skills** — Search — Salvage assessment is an existing Search-governed grant, and finding usable equipment in ruined buildings is a core duty. Mechanics — Small appliance repair is an existing Mechanics-governed grant, reflecting work on electromechanical devices.
+- **Experience** — Documented crisis work recovering components and repairing radios, chargers, lights and small appliances for a community.
+- **Credentials** — Any pre-crisis repair certificates recorded separately; recovery work counts as experience rather than a credential.
+- **Authority** — Salvage confers no ownership; recovered goods belong to whoever holds rights under local rules.
+- **Specialist training** — Mains wiring, battery bank construction or medical device repair require separately documented training.
+- **Advantage** — resource familiarity — Recognizing salvageable boards, capacitors, power supplies, motors and wiring in dead appliances and electronics, and spotting swollen or burned parts. Obvious identification only; component values and safety still require testing before reuse.
+
+#### O-118 · Emergency Information Specialist (Q5, V1)
+
+- **Alternative skills** — Persuasion — Specialists who interview sources and calm rumour-driven crowds legitimately emphasize persuasion.
+- **Experience** — Documented crisis information work verifying reports, maintaining local information networks or curating offline archives.
+- **Credentials** — Pre-crisis library, journalism or information science qualifications recorded separately.
+- **Authority** — Verifying information confers no authority to censor, publish on behalf of others or compel sources to speak.
+- **Specialist training** — Archival conservation or database design require separately documented training.
+- **Advantage** — professional contact — A shelter registrar who kept lists of arrivals and missing persons and will cross-check names and places for the specialist. Shares records within privacy limits agreed by the shelter; no authority, access to sealed records or obligation.
+
+#### O-119 · Signal Keeper (Q5, V1)
+
+- **Alternative skills** — Navigation — Signal keepers who maintain distant relay towers travel remote routes as a regular duty. Construction — Erecting and repairing masts and relay huts is a substantial part of the work for many keepers.
+- **Experience** — Documented service operating and maintaining a settlement or regional radio relay station.
+- **Credentials** — Recognition by the settlement or network council recorded with issuer, station and date; logbooks serve as evidence.
+- **Authority** — The keeper decides traffic order only as the network's rules allow and holds no authority beyond the station.
+- **Specialist training** — Building transmitters or operating long-haul digital links require separately documented training.
+- **Advantage** — professional contact — The signal keeper of a neighbouring relay station who shares schedules, propagation notes and spare-part trades. Cooperation is voluntary and reciprocal; the neighbour may refuse requests, and no equipment, authority over the network or promise to relay traffic follows.
+
+#### O-120 · Electronics Tinkerer (Q5, V5)
+
+- **Alternative skills** — Mechanics — Small appliance repair is an existing Mechanics-governed grant and a common part of a tinkerer's work.
+- **Experience** — Documented work repairing and restoring electrical devices for a settlement, learned through apprenticeship or self-directed practice with assessment.
+- **Credentials** — Settlement recognition recorded with issuer and scope; finished repairs and customer references serve as evidence.
+- **Authority** — Repair work carries no authority over salvage rights or settlement power systems.
+- **Specialist training** — Settlement power distribution or battery bank construction require separately documented training.
+- **Advantage** — resource familiarity — Recognizing salvageable motors, switches, LEDs, batteries and wire in junk piles and abandoned appliances. Obvious identification only; component ratings and safety still require testing.
+
+#### O-121 · Knowledge Systems Technician (Q5, V3)
+
+- **Alternative skills** — Crafting — Knowledge technicians often bind books, build storage cases and copy documents by hand.
+- **Experience** — Documented work preserving offline libraries, copying records and maintaining the settlement's knowledge systems.
+- **Credentials** — Settlement recognition recorded with issuer and scope; catalogues and preservation records prepared by the technician serve as evidence.
+- **Authority** — The custodian follows the settlement's rules on access and cannot withhold knowledge from residents without a council decision.
+- **Specialist training** — Conservation of damaged rare materials or repair of computer hardware require separately documented training.
+- **Advantage** — institutional access — Custodian access to the settlement's preserved knowledge store: printed archives, binders, the reading room and a rarely powered offline computer. Access only while the settlement keeps the technician as custodian; no ownership, right to remove originals or power to restrict other residents.
+
+#### O-122 · Instrument Technician (Q5, V4)
+
+- **Alternative skills** — Mechanics — Instrument technicians who maintain mechanical gauges, balances and clockwork recorders legitimately emphasize mechanics.
+- **Experience** — Documented work maintaining and calibrating measuring devices and sensors for a settlement's workshops, clinic or fields.
+- **Credentials** — Settlement recognition recorded with issuer and scope; calibration logs and reference standards maintained by the technician serve as evidence.
+- **Authority** — Calibration certificates issued by the technician are recognized only where the settlement accepts them.
+- **Specialist training** — Pressure vessel testing or electrical metering of high-voltage systems require separately documented training.
+- **Advantage** — practiced workflow — Setting up a familiar calibration bench: reference weights, standard thermometer, meter, level and calibration log. Routine setup only; never speeds calibration judgments, electrical hazard work, training or assessment.
+
+#### O-123 · Technology Restoration Specialist (Q5, V5)
+
+- **Alternative skills** — Search — Salvage assessment is an existing Search-governed grant central to finding restorable equipment.
+- **Experience** — Documented work restoring legacy machinery, electronics or computers for a settlement.
+- **Credentials** — Settlement recognition recorded with issuer and scope; restored items and repair logs serve as evidence.
+- **Authority** — Restoration confers no ownership of recovered equipment or authority over its use.
+- **Specialist training** — Restoring vehicles, aircraft or hazardous industrial equipment requires separately documented training.
+- **Advantage** — resource familiarity — Recognizing restorable pre-collapse machines, control boards and data devices, and the spare parts that fit them, in salvage and abandoned buildings. Obvious identification only; actual condition, restorability and whether a repair is worth the effort still require testing and the governing skill.
+
+#### O-124 · Settlement Broadcaster (Q5, V1)
+
+- **Alternative skills** — Research — Broadcasters who verify reports before reading them out legitimately emphasize research.
+- **Experience** — Documented work producing community bulletins, public notices and spoken or recorded announcements for a settlement.
+- **Credentials** — Settlement recognition as public announcer or bulletin keeper, recorded with issuer and scope.
+- **Authority** — The broadcaster speaks for the council only when the council authorizes a notice; personal commentary carries no official weight.
+- **Specialist training** — Radio transmitter operation or printing press maintenance require separately documented training.
+- **Advantage** — professional contact — A travelling trader who carries the broadcaster's bulletins to distant settlements and brings back news. Carries messages only when travelling that way and willing; no authority, promised delivery or editorial control.
+
+#### O-125 · Civil Engineer (Q5, V1)
+
+- **Alternative skills** — Resource Management — Civil engineers managing public works budgets, contracts and material quantities legitimately emphasize resource management. Leadership — Resident engineers who direct site crews and contractors use leadership as a core professional skill.
+- **Experience** — Documented civil engineering degree and work designing or supervising roads, bridges or public infrastructure projects.
+- **Credentials** — Professional engineering licence recorded separately with jurisdiction and status; degree alone does not authorize sealing designs.
+- **Authority** — Approving public works, certifying structures or closing roads requires a current licence and an appointing authority that still functions.
+- **Specialist training** — Bridge load rating, geotechnical design or dam safety work require separately documented specialist training.
+- **Advantage** — professional contact — A county roads superintendent who worked with the engineer on bridge inspections and still holds plans and maintenance histories for local crossings. Shares plans and history only; no crews, equipment or authority to close or open roads.
+
+#### O-126 · Mechanical Engineer (Q5, V4)
+
+- **Alternative skills** — Crafting — Mechanical engineers who prototype parts by machining or fabrication legitimately emphasize hands-on making.
+- **Experience** — Documented mechanical engineering degree and work designing, testing or maintaining machinery and mechanical systems.
+- **Credentials** — Professional engineering licence recorded separately with jurisdiction and status.
+- **Authority** — The engineer cannot certify pressure systems, lifting equipment or vehicles as safe without current licensure and an authority that recognizes it.
+- **Specialist training** — Pressure vessel, HVAC or turbine design require separately documented specialist training.
+- **Advantage** — practiced workflow — Setting up a familiar machine inspection kit: dial indicators, feeler gauges, vibration notes, lockout tags and inspection checklist. Routine inspection setup only; never speeds design calculations, lockout procedures, hazardous testing, training or assessment.
+
+#### O-127 · Electrical Engineer (Q5, V1)
+
+- **Alternative skills** — Resource Management — Electrical engineers in utilities managing load forecasts, budgets and materials legitimately emphasize resource management.
+- **Experience** — Documented electrical engineering degree and work in power distribution, building electrical systems or generation.
+- **Credentials** — Professional engineering licence recorded separately; electrician licences are a distinct credential if held.
+- **Authority** — Energizing networks or certifying installations requires current authorization; knowledge does not grant control of utility equipment.
+- **Specialist training** — High-voltage transmission, protection relay design or switching operations require separately documented training.
+- **Advantage** — professional contact — An electrical inspector from the city permits office who reviewed the engineer's work and knows the local distribution layout. Shares knowledge of the network only; no permits, equipment or authority to energize circuits.
+
+#### O-128 · Structural Engineer (Q5, V1)
+
+- **Alternative skills** — Search — Structural engineers who inspect damaged buildings legitimately emphasize search and observation.
+- **Experience** — Documented structural engineering degree and work analysing and designing buildings and load-bearing systems.
+- **Credentials** — Professional or structural engineering licence recorded separately with jurisdiction and status.
+- **Authority** — Certifying occupancy or condemning a structure needs a current licence and an authority that still functions.
+- **Specialist training** — Seismic design, post-tensioned concrete or long-span structures require separately documented specialist training.
+- **Advantage** — professional contact — A building department plans examiner who reviewed the engineer's submissions and still keeps archived drawings for major local buildings. Shares archived drawings and history only; no authority to certify or condemn buildings.
+
+#### O-129 · Chemical Engineer (Q5, V5)
+
+- **Credentials** — Professional engineering licence and process safety certificates recorded separately.
+
+#### O-130 · Environmental Engineer (Q5, V3)
+
+- **Alternative skills** — Leadership — Environmental engineers supervising treatment works construction or operations crews emphasize leadership.
+- **Experience** — Documented environmental engineering degree and work designing water supply, wastewater or environmental infrastructure.
+- **Credentials** — Professional engineering licence and any water or wastewater operator certificates recorded separately.
+- **Authority** — Discharge permits, boil-water notices and plant operation decisions belong to a licensed operator and a functioning authority.
+- **Specialist training** — Hazardous waste remediation, landfill design or industrial effluent treatment require separately documented training.
+- **Advantage** — institutional access — Contractor access to the municipal wastewater plant's records room and operations logs, where the engineer consulted on upgrades. Records room and logs only while the plant operates and recognizes the contract; no control of plant equipment or authority over discharge decisions.
+
+#### O-131 · Industrial Engineer (Q5, V4)
+
+- **Alternative skills** — Resource Management — Project management is an existing Resource Management-governed grant, and many industrial engineers manage materials, scheduling and inventory flows.
+- **Experience** — Documented industrial engineering degree and work improving manufacturing, production systems or process efficiency.
+- **Credentials** — Professional engineering licence, quality or lean certifications recorded separately with issuer and date.
+- **Authority** — Process recommendations carry no authority to change production lines without management approval.
+- **Specialist training** — Safety system certification, ergonomics assessment or supply chain design require separately documented training.
+- **Advantage** — practiced workflow — Setting up a familiar time-and-motion study: station layout sketch, stopwatch sheets, sampling plan and observation schedule. Routine study setup only; never speeds safety-critical changes, quality decisions, training or assessment.
+
+#### O-132 · Energy Engineer (Q5, V5)
+
+- **Alternative skills** — Resource Management — Energy conservation is an existing Resource Management-governed grant, and energy auditing and load management are core duties.
+- **Experience** — Documented engineering work in renewable energy, energy storage or power systems.
+- **Credentials** — Professional engineering licence and any solar installer certificates recorded separately.
+- **Authority** — Grid connection and utility work require current authorization from a functioning operator.
+- **Specialist training** — Large-scale battery storage, wind turbine maintenance or hydro design require separately documented training.
+- **Advantage** — resource familiarity — Recognizing usable solar panels, inverters, charge controllers and batteries in salvage from their type, ratings labels and visible damage. Obvious identification only; actual capacity, condition and safety still require testing.
+
+#### O-133 · Infrastructure Engineer (Q5, V1)
+
+- **Alternative skills** — Search — Disaster damage observation is an existing Search-governed grant, and infrastructure assessment is a core duty.
+- **Experience** — Documented infrastructure engineering during the crisis, restoring utilities, assessing damage or managing emergency repairs.
+- **Credentials** — Professional engineering licence and incident management certificates recorded separately.
+- **Authority** — Restoration decisions belong to whoever controls the infrastructure; the engineer advises and directs only where appointed.
+- **Specialist training** — Dam safety, high-voltage restoration or gas network repair require separately documented training.
+- **Advantage** — professional contact — A former water utility shift supervisor who worked beside the engineer during the crisis and knows the condition of local pumping stations. Shares knowledge only; no keys, crews, equipment or authority over utility assets.
+
+#### O-134 · Emergency Power Engineer (Q5, V4)
+
+- **Alternative skills** — Resource Management — Emergency power engineers rationing fuel and allocating generator capacity among shelters emphasize resource management.
+- **Experience** — Documented crisis work providing backup power, temporary distribution or independent energy systems to shelters, clinics or relief sites.
+- **Credentials** — Professional engineering licence and any electrician licence recorded separately with jurisdiction and status.
+- **Authority** — Temporary power work confers no authority to connect to utility lines or private buildings without owner permission.
+- **Specialist training** — Generator overhaul, synchronizing large sets or high-voltage work require separately documented training.
+- **Advantage** — practiced workflow — Starting, loading and checking a familiar portable generator and distribution box: fuel and oil check, earthing, cable layout and load test. Covers only generator types the engineer has run; never speeds connection to building wiring, fault repair, training or assessment.
+
+#### O-135 · Water Systems Engineer (Q5, V1)
+
+- **Alternative skills** — Leadership — Water systems engineers directing repair crews legitimately emphasize leadership.
+- **Experience** — Documented crisis work restoring emergency water supply, pumping systems or wastewater services.
+- **Credentials** — Professional engineering licence and water operator certificates recorded separately.
+- **Authority** — Boil notices, rationing or closure of water sources require a community or lawful decision.
+- **Specialist training** — Dam safety or large reservoir design require separately documented training.
+- **Advantage** — professional contact — A former treatment plant operator who kept the station's paper logs and knows where spare pump parts were stored. Shares knowledge only; no access, parts or authority over the plant.
+
+#### O-136 · Structural Assessment Engineer (Q5, V4)
+
+- **Alternative skills** — Search — Disaster damage observation is an existing Search-governed grant, and structural assessment relies on careful inspection.
+- **Experience** — Documented crisis work assessing damaged buildings and advising on structural safety or emergency construction.
+- **Credentials** — Professional engineering licence and post-disaster safety evaluation certificates recorded separately.
+- **Authority** — Placarding or condemning buildings requires a functioning authority; the engineer can only advise owners and occupants.
+- **Specialist training** — Shoring design or demolition engineering require separately documented training.
+- **Advantage** — practiced workflow — Setting up a familiar rapid structural assessment: placard set, crack gauges, tape, camera or sketch sheets and assessment forms. Routine setup only; never speeds safety judgments, entry decisions, training or assessment.
+
+#### O-137 · Emergency Manufacturing Engineer (Q5, V5)
+
+- **Alternative skills** — Search — Salvage assessment is an existing Search-governed grant, central to finding usable equipment.
+- **Experience** — Documented crisis work adapting production lines, restoring equipment or improving material efficiency.
+- **Credentials** — Professional engineering licence and any manufacturing or quality certifications recorded separately with issuer and date.
+- **Authority** — Restoring production gives the engineer no ownership of factories, machines or output; owners or the community decide their use.
+- **Advantage** — resource familiarity — Recognizing usable machine tools, motors, dies and stock materials in shuttered factories and salvage yards. Obvious judgments only; condition and safety still require testing.
+
+#### O-138 · Transportation Infrastructure Engineer (Q5, V1)
+
+- **Alternative skills** — Resource Management — Project management is an existing Resource Management-governed grant, and transport engineers manage materials and crew schedules. Science — Physics and mathematics grants support engineers who emphasize analysis of bridges and pavements over vehicle operation.
+- **Experience** — Documented crisis work restoring roads, assessing bridges or operating transport networks for relief.
+- **Credentials** — Professional engineering licence and heavy vehicle or plant licences recorded separately.
+- **Authority** — Opening, closing or restricting routes requires authority from whoever controls them; the engineer advises.
+- **Specialist training** — Bridge load rating, rail signalling or traffic control systems require separately documented training.
+- **Advantage** — professional contact — A former highway maintenance foreman who knows which bridges, culverts and detours remained usable through the crisis. Shares route knowledge only; no crews, vehicles or authority over roads.
+
+#### O-139 · Reconstruction Engineer (Q5, V2)
+
+- **Alternative skills** — Search — Disaster damage observation is an existing Search-governed grant, and assessing ruins for reuse is a core duty.
+- **Experience** — Documented reconstruction engineering for a settlement, learned through apprenticeship or a local programme with supervised projects.
+- **Credentials** — Settlement or regional recognition as an engineer, recorded with issuer, scope and date; supervised project records serve as evidence.
+- **Authority** — Engineering approval is recognized only by the issuing community; it gives no authority over other settlements' works.
+- **Specialist training** — Dam, bridge or multi-storey design requires separately documented training and supervised projects.
+- **Advantage** — mentor relationship — A surviving pre-collapse civil engineer who supervised the character's apprenticeship on settlement projects and still checks designs. Design review within the mentor's competence; availability and costs apply, and no labour or materials are provided.
+
+#### O-140 · Off-Grid Energy Engineer (Q5, V5)
+
+- **Alternative skills** — Resource Management — Off-grid engineers who budget stored energy, battery stock and maintenance spares for a settlement legitimately emphasize resource management.
+- **Experience** — Documented work designing and maintaining independent power systems for a settlement.
+- **Credentials** — Settlement recognition as power engineer recorded with issuer and scope; commissioned systems and generation logs serve as evidence.
+- **Authority** — Deciding who receives power belongs to the settlement; the engineer designs, maintains and advises but does not allocate.
+- **Specialist training** — Hydroelectric dam design or high-voltage distribution require separately documented training.
+- **Advantage** — resource familiarity — Recognizing serviceable solar panels, alternators, wind blades, gearboxes and batteries in salvage from type, markings and visible damage. Obvious identification only; likely output, condition and safety still require testing.
+
+#### O-141 · Hydraulic Engineer (Q5, V1)
+
+- **Alternative skills** — Agriculture — Hydraulic engineers designing irrigation work closely with crop water needs, making agriculture a legitimate emphasis.
+- **Experience** — Documented work designing and maintaining water distribution, irrigation or pumping systems for settlements.
+- **Credentials** — Settlement recognition recorded with issuer and scope; built systems and flow records serve as evidence.
+- **Authority** — Water allocation and rights belong to the settlement's own decisions; the engineer designs and advises.
+- **Specialist training** — Dam construction or large reservoir design require separately documented training.
+- **Advantage** — professional contact — An orchard family whose irrigation the engineer designed, and who will show their system and water records to other growers. Demonstration and references only; no land, water rights or labour.
+
+#### O-142 · Settlement Engineer (Q5, V3)
+
+- **Alternative skills** — Resource Management — Project management is an existing Resource Management-governed grant and a large part of public works administration.
+- **Experience** — Documented work leading settlement public works: housing, workshops and shared infrastructure.
+- **Credentials** — Settlement appointment as works lead recorded with issuer, scope and term.
+- **Authority** — Authority covers assigned public works only and ends with the appointment.
+- **Specialist training** — Structural design of large buildings requires separately documented training.
+- **Advantage** — institutional access — Use of the settlement works office: plan chest, tool store register and meeting room for project planning. Access only while serving the settlement; no ownership of tools or authority beyond assigned works.
+
+#### O-143 · Mechanical Systems Engineer (Q5, V4)
+
+- **Alternative skills** — Crafting — Mechanical systems engineers who make their own parts at the forge or lathe emphasize crafting.
+- **Experience** — Documented work restoring machinery, building mechanical power systems and developing equipment for a settlement.
+- **Credentials** — Settlement recognition recorded with issuer and scope; restored machines and design records serve as evidence.
+- **Authority** — Machinery remains the property of its owners; the engineer has no authority over its use.
+- **Specialist training** — Steam boiler or pressure vessel work require separately documented training.
+- **Advantage** — practiced workflow — Setting up a familiar shaft-and-belt alignment check: straightedge, string line, feeler gauges and inspection sheet. Routine setup only; never speeds load testing, guarding work, training or assessment.
+
+#### O-144 · Industrial Restoration Engineer (Q5, V1)
+
+- **Alternative skills** — Search — Salvage assessment is an existing Search-governed grant and central to industrial restoration.
+- **Experience** — Documented work restarting manufacturing or production facilities for a settlement.
+- **Credentials** — Settlement recognition recorded with issuer and scope; restored production lines serve as evidence.
+- **Authority** — Restart management carries no ownership of facilities or output.
+- **Advantage** — professional contact — A trader who supplies spare parts from distant salvage markets and remembers what the engineer needs. Trades on normal terms; no credit, priority or obligation.
+
+#### O-145 · Carpenter (Q6, V5)
+
+- **Alternative skills** — Leadership — Lead carpenters and site foremen direct crews and sequence trades as a central part of the job.
+- **Experience** — Documented carpentry apprenticeship or employment in framing, cabinetry or finish work, with completed jobs and references.
+- **Credentials** — Journeyman card, trade certificate or contractor licence recorded separately with issuer and status.
+- **Authority** — Trade skill confers no right to build on others' land, sign off structural work or take building permits without a current licence.
+- **Specialist training** — Timber framing of large structures, stair building or formwork for concrete require separately documented experience or training.
+- **Advantage** — resource familiarity — Recognizing sound framing lumber, reclaimable joists, rot, insect damage and suitable fasteners on job sites and in demolition salvage. Obvious judgments only; structural adequacy of a specific member still requires the governing skill or an engineer.
+
+#### O-146 · Electrician (Q6, V1)
+
+- **Alternative skills** — Resource Management — Electricians running small contracting businesses manage materials, quotes and job scheduling as a substantial duty.
+- **Experience** — Documented electrical apprenticeship and employment in residential, commercial or industrial installation and maintenance.
+- **Credentials** — Electrician licence recorded separately with class, jurisdiction and status.
+- **Authority** — Connecting to supply networks or certifying installations requires a current licence and a functioning inspection authority.
+- **Specialist training** — High-voltage, hazardous-area or fire alarm system work require separately documented training.
+- **Advantage** — professional contact — An electrical supply house counter manager who knows the electrician's work and which local warehouses stocked cable, breakers and panels. Shares knowledge of stock locations and history only; no goods, credit or access to premises.
+
+#### O-147 · Plumber (Q6, V4)
+
+- **Alternative skills** — Electronics — Plumbers who install and service pump controls and water heaters legitimately emphasize electronics.
+- **Experience** — Documented plumbing apprenticeship and employment installing and repairing water supply, drainage and pipe systems.
+- **Credentials** — Plumbing licence recorded separately with class and jurisdiction; backflow or gas certificates are distinct.
+- **Authority** — Connecting to public water or sewer systems requires current authorization from whoever operates them.
+- **Specialist training** — Gas fitting, medical gas or large commercial systems require separately documented training.
+- **Advantage** — practiced workflow — Setting up a familiar pipe-fitting kit for a service call: shutoff check, cutters, fittings, sealants and test gauge. Routine setup only; never speeds gas work, pressure testing, training or assessment.
+
+#### O-148 · Automotive Mechanic (Q6, V5)
+
+- **Alternative skills** — Electronics — Automotive technicians specializing in diagnostics and electrical systems legitimately emphasize electronics. Vehicle Operation — Mechanics who road-test, recover and deliver vehicles drive as a regular part of the job.
+- **Experience** — Documented automotive apprenticeship or employment servicing gasoline and diesel vehicles.
+- **Credentials** — Automotive technician certifications recorded separately with issuer and expiry.
+- **Authority** — Repair skill gives no right to vehicles owned by others or to certify roadworthiness without authority.
+- **Specialist training** — Hybrid high-voltage systems, transmission rebuilding or air conditioning refrigerant handling require separately documented training.
+- **Advantage** — resource familiarity — Recognizing compatible vehicle parts across makes, models and years from part numbers, casting marks and fitment. Obvious matches only; uncertain compatibility still requires checks or trial fitting.
+
+#### O-149 · Heavy Equipment Mechanic (Q6, V1)
+
+- **Alternative skills** — Vehicle Operation — Heavy equipment mechanics routinely move, test and position machines on site.
+- **Experience** — Documented employment maintaining construction, agricultural or industrial machinery.
+- **Credentials** — Heavy equipment technician certificates and any crane or plant operator tickets recorded separately.
+- **Authority** — The mechanic has no right to operate or repossess equipment owned by others.
+- **Specialist training** — Crane inspection, engine rebuilding or hydraulic system design require separately documented training.
+- **Advantage** — professional contact — A farm equipment dealer's service manager who sent the mechanic out on field repairs and knows which farms run which machines. Introductions and fleet knowledge only; no parts, tools or work orders.
+
+#### O-150 · Welder (Q6, V4)
+
+- **Alternative skills** — Electronics — Welders maintaining welding machines and generators legitimately emphasize electronics.
+- **Experience** — Documented employment in structural welding and fabrication, with qualified procedures and completed jobs.
+- **Credentials** — Welding certifications recorded separately by process, position and expiry.
+- **Authority** — Certifying structural welds requires a current certificate and an inspection authority.
+- **Specialist training** — Pipeline, pressure vessel or underwater welding require separately documented certification.
+- **Advantage** — practiced workflow — Setting up a familiar welding station: ground clamp, screens, ventilation, rod or wire selection and test coupon. Routine setup only; never speeds hot work permits, structural inspection, training or assessment.
+
+#### O-151 · Machinist (Q6, V5)
+
+- **Alternative skills** — Science — Machinists working to tight tolerances from engineering drawings rely on measurement science and mathematics.
+- **Experience** — Documented employment in precision machining, tooling or mechanical component manufacture.
+- **Credentials** — Machinist apprenticeship completion or trade certificates recorded separately with issuer and date; inspection reports of past work are supporting evidence.
+- **Authority** — Machining skill gives no right to use shop equipment owned by others or to certify parts for safety-critical use.
+- **Specialist training** — CNC programming or tool and die making require separately documented training.
+- **Advantage** — resource familiarity — Recognizing usable machine tools, cutters, gauges and bar stock in shuttered machine shops and salvage. Obvious judgments only; machine accuracy and tool condition still require testing.
+
+#### O-152 · Mason (Q6, V1)
+
+- **Alternative skills** — Leadership — Masons who run crews on larger walls and foundations legitimately emphasize leadership.
+- **Experience** — Documented masonry apprenticeship or employment laying brick, stone and concrete.
+- **Credentials** — Bricklaying or stonemasonry trade certificates, or a masonry contractor licence, recorded separately with issuer and status.
+- **Authority** — Masonry skill gives no authority to certify structural adequacy, take building permits or build on land without the owner's consent.
+- **Specialist training** — Chimney and fireplace construction or restoration of historic stonework require separately documented training.
+- **Advantage** — professional contact — A quarry and building supplies yard owner who knows which local stone, sand and lime sources the mason has worked with. Shares material knowledge only; no supplies, credit or delivery.
+
+#### O-153 · HVAC Technician (Q6, V4)
+
+- **Alternative skills** — Resource Management — HVAC technicians managing service contracts, parts stock and refrigerant records legitimately emphasize resource management.
+- **Experience** — Documented employment servicing heating, ventilation and refrigeration systems in homes or commercial buildings.
+- **Credentials** — HVAC licence and refrigerant handling certification recorded separately with issuer and expiry.
+- **Authority** — Working on gas appliances or refrigerant systems requires current authorization; knowledge does not grant access to buildings.
+- **Specialist training** — Commercial refrigeration plant, boiler operation or building control systems require separately documented training.
+- **Advantage** — practiced workflow — Setting up a familiar service call on a heating or cooling unit: isolation, gauges, leak detector, filter stock and service sheet. Routine setup only; never speeds refrigerant recovery, gas or electrical hazard work, training or assessment.
+
+#### O-154 · Blacksmith (Q6, V2)
+
+- **Alternative skills** — Leadership — Smiths who run shops with apprentices legitimately emphasize leadership.
+- **Experience** — Documented blacksmithing practice through apprenticeship, heritage work or a craft business, with finished tools and decorative work.
+- **Credentials** — Craft guild membership or heritage forge course certificates recorded separately; finished work and the master's reference serve as primary evidence.
+- **Authority** — Smithing skill gives no right to use another person's forge or materials, and no licence to make regulated items.
+- **Specialist training** — Farrier work, bladesmithing or industrial forging require separately documented training.
+- **Advantage** — mentor relationship — The master smith at a heritage forge who trained the character and still welcomes questions on heat treatment and toolmaking. Instruction within the mentor's competence; forge time, fuel and costs apply, and no materials are supplied.
+
+#### O-155 · Locksmith (Q6, V5)
+
+- **Alternative skills** — Electronics — Locksmiths who install electronic access control and safes legitimately emphasize electronics.
+- **Experience** — Documented employment installing, servicing and repairing mechanical locks.
+- **Credentials** — Locksmith licence or registration recorded separately where the jurisdiction required one, with issuer and status.
+- **Authority** — Opening locks requires the owner's documented consent; locksmithing skill gives no authority to enter property or bypass security.
+- **Specialist training** — Safe opening or master key system design require separately documented training.
+- **Advantage** — resource familiarity — Recognizing lock types, quality grades and serviceable hardware from appearance and maker's marks. Identification only; it confers no right or method to open locks without the owner's consent.
+
+#### O-156 · Tailor (Q6, V1)
+
+- **Alternative skills** — Persuasion — Bespoke tailors spend much of their time consulting clients on fit, style and price.
+- **Experience** — Documented employment or business in garment construction, alterations and textile repair.
+- **Credentials** — Fashion or tailoring course certificates recorded separately; client references and finished garments are the main evidence.
+- **Authority** — Tailoring skill gives no right to others' fabric, machines or premises.
+- **Specialist training** — Pattern drafting for industry, protective clothing or upholstery require separately documented training.
+- **Advantage** — professional contact — A theatre wardrobe supervisor who hired the tailor for costume work and still keeps a stock of fabric, notions and patterns. Advice and pattern loans when offered; fabric and tools remain the supervisor's or theatre's to give or withhold.
+
+#### O-157 · Leatherworker (Q6, V5)
+
+- **Alternative skills** — Animal Husbandry — Leatherworkers making harness and tack work closely with draft and riding animals and their fit.
+- **Experience** — Documented work making and repairing leather goods, harness or saddlery.
+- **Credentials** — Craft course certificates recorded separately; finished goods serve as evidence.
+- **Authority** — Leatherworking skill gives no right to others' hides or tools.
+- **Specialist training** — Tanning or saddle tree making require separately documented training.
+- **Advantage** — resource familiarity — Recognizing usable hides, leather grades, thread and hardware, and spotting rot or poor tanning. Obvious judgments only; strength for load-bearing harness still requires testing.
+
+#### O-158 · Woodworker (Q6, V4)
+
+- **Alternative skills** — Persuasion — Woodworkers who work on commission spend substantial time agreeing designs, prices and timelines with clients.
+- **Experience** — Documented work making furniture and wood products with hand and machine tools, for a business, workshop or commissions.
+- **Credentials** — Woodworking course or apprenticeship certificates recorded separately; finished pieces and client references serve as evidence.
+- **Authority** — Woodworking skill gives no right to timber, machines or workshop space owned by others.
+- **Specialist training** — Boatbuilding, instrument making or wood turning at production scale require separately documented training.
+
+#### O-159 · Emergency Repair Technician (Q6, V4)
+
+- **Alternative skills** — Resource Management — Spare parts management is an existing Resource Management-governed grant and central to keeping equipment running.
+- **Experience** — Documented crisis work repairing pumps, generators, vehicles and tools in the field for relief efforts or communities.
+- **Credentials** — Any pre-crisis trade certificates recorded separately; crisis repair work counts as experience rather than a credential.
+- **Authority** — The technician has no right to equipment owned by others or to requisition parts.
+- **Specialist training** — Electrical installation, gas appliance or vehicle structural repair require separately documented training.
+- **Advantage** — practiced workflow — Laying out a familiar field repair kit for a breakdown call: diagnostic checklist, multimeter, spares box, fasteners and wiring. Covers routine field setup only; never speeds hazardous repairs, training or assessment.
+
+#### O-160 · Generator Mechanic (Q6, V5)
+
+- **Alternative skills** — Resource Management — Generator mechanics who manage fuel stocks and service schedules for many sites legitimately emphasize resource management.
+- **Experience** — Documented crisis work servicing and repairing generators, small engines and portable power equipment.
+- **Credentials** — Small engine or generator technician certificates recorded separately with issuer and date.
+- **Authority** — The mechanic has no authority over generator allocation or fuel stocks.
+- **Specialist training** — Large standby generator sets or electrical connection to buildings require separately documented training.
+- **Advantage** — resource familiarity — Recognizing serviceable generators, carburettors, ignition parts and fuel system components by make and condition. Obvious judgments only; output, fuel compatibility and safety still require testing.
+
+#### O-161 · Emergency Carpenter (Q6, V5)
+
+- **Alternative skills** — Resource Management — Emergency carpenters who manage material salvage and allocation across shelter sites emphasize resource management. Leadership — Emergency carpenters frequently lead volunteer crews building temporary facilities.
+- **Experience** — Documented crisis work building temporary shelters, repairing damaged structures and erecting relief facilities.
+- **Credentials** — Carpentry trade certificates recorded separately from crisis work, which counts as experience rather than a new credential.
+- **Authority** — Emergency building gives no right to occupy or alter property without the owner's or community's consent.
+- **Specialist training** — Structural shoring or multi-storey repairs require separately documented training.
+- **Advantage** — resource familiarity — Recognizing usable timber, sheeting, tarps and fasteners in debris, and spotting materials too rotten, bent or rusted to use. Obvious identification only; whether a damaged building can be patched for shelter still requires a structural assessment.
+
+#### O-162 · Utility Technician (Q6, V1)
+
+- **Alternative skills** — Resource Management — Utility technicians who track spares, fuel and repair schedules across scattered sites legitimately emphasize resource management.
+- **Experience** — Documented crisis work maintaining power and water utility infrastructure.
+- **Credentials** — Utility lineman, plant operator or electrical certificates recorded separately with issuer, class and status.
+- **Authority** — The technician has no authority over utility assets without the operator's direction, and none over private wiring without the owner's consent.
+- **Specialist training** — High-voltage line work or substation switching require separately documented training.
+- **Advantage** — professional contact — A former utility dispatcher who still tracks which substations and pumping stations remained intact. Shares knowledge only; no access, crews or authority.
+
+#### O-163 · Salvage Mechanic (Q6, V5)
+
+- **Alternative skills** — Vehicle Operation — Salvage mechanics who recover and tow vehicles and equipment from wreck sites drive as a regular part of the work.
+- **Experience** — Documented crisis work recovering components and restoring equipment from salvage for communities or relief efforts.
+- **Credentials** — Any pre-crisis mechanic certificates recorded separately; salvage work counts as experience rather than a credential.
+- **Authority** — Salvaging confers no ownership; recovered parts belong to whoever local rules or agreements assign them to.
+- **Specialist training** — Hazardous salvage such as fuel tanks, airbags, refrigerant systems or high-voltage batteries requires separately documented training.
+- **Advantage** — resource familiarity — Recognizing which abandoned vehicles, appliances and machines hold usable bearings, motors, pumps and fasteners worth removing. Obvious identification only; wear and part condition still require testing, and salvage rights follow local rules.
+
+#### O-164 · Emergency Fabricator (Q6, V4)
+
+- **Experience** — Documented crisis work fabricating replacement components, repairing metal equipment and adapting gear for relief or communities.
+- **Credentials** — Any welding or fabrication certificates recorded separately with process and expiry; crisis work is experience, not certification.
+- **Authority** — Fabrication skill gives no right to use others' workshops or materials without permission.
+- **Specialist training** — Pressure vessel, structural steel or lifting equipment fabrication require separately documented certification.
+- **Advantage** — practiced workflow — Setting up a familiar sheet-metal job: layout scribe, snips, brake, rivets, welding screen and pattern sheet. Routine setup only; never speeds hot work, structural fabrication, training or assessment.
+
+#### O-165 · Textile Repair Specialist (Q6, V1)
+
+- **Alternative skills** — Leadership — Textile repair specialists who organize shelter mending circles and teach volunteers legitimately emphasize leadership.
+- **Experience** — Documented crisis work repairing clothing, protective garments, tents and equipment textiles.
+- **Credentials** — Sewing, upholstery or tailoring certificates recorded separately; repaired items and references serve as evidence.
+- **Authority** — Repair work gives no right to fabric or equipment owned by others.
+- **Specialist training** — Fire-resistant garment repair or parachute and harness rigging require separately documented certification.
+- **Advantage** — professional contact — A former outdoor-gear repair shop owner who supplied the specialist with patterns and still trades heavy thread and webbing. Trades and shares patterns on normal terms; no credit, priority or obligation.
+
+#### O-166 · Blacksmith (Q6, V2)
+
+- **Alternative skills** — Agriculture — Settlement smiths who make and repair farm implements often work alongside growers on tool design and fit.
+- **Experience** — Documented apprenticeship and practice at a settlement forge making tools, hardware and agricultural implements.
+- **Credentials** — Settlement recognition as a smith recorded with issuer and scope; the master's reference and finished tools serve as evidence.
+- **Authority** — The smith has no claim on community iron stocks or charcoal beyond what the settlement allocates.
+- **Advantage** — mentor relationship — The older smith who took the character as an apprentice and still shares forge time on difficult heat treatments. Instruction within the mentor's competence; fuel and forge time cost something in trade, and the mentor may refuse.
+
+#### O-167 · Carpenter (Q6, V1)
+
+- **Alternative skills** — Leadership — Settlement carpenters lead raising crews for house frames and barns as a regular duty.
+- **Experience** — Documented apprenticeship and practice building houses, barns and furniture for a settlement.
+- **Credentials** — Settlement recognition as a carpenter recorded with issuer and scope; standing buildings and the master's reference serve as evidence.
+- **Authority** — The carpenter builds where the settlement or owner agrees and has no authority over land or timber allocation.
+- **Specialist training** — Bridge, mill or multi-storey framing requires separately documented training and supervised projects.
+- **Advantage** — professional contact — A sawyer at the settlement's pit-saw yard who keeps the best seasoned beams aside for the carpenter's projects. Holds timber only when asked and able; the yard's stock belongs to the settlement or the sawyer.
+
+#### O-168 · Mason (Q6, V5)
+
+- **Alternative skills** — Leadership — Masons leading wall-building crews and brickworks legitimately emphasize leadership.
+- **Experience** — Documented apprenticeship and practice building with stone and brick and making bricks and tiles for a settlement.
+- **Credentials** — Settlement recognition as a mason recorded with issuer and scope; standing walls and fired brick batches serve as evidence.
+- **Authority** — The mason has no right to quarry or dig clay without the landholder's or settlement's agreement.
+- **Specialist training** — Arches, vaults or kiln construction for other trades require separately documented training.
+
+#### O-169 · Fabricator (Q6, V5)
+
+- **Alternative skills** — Leadership — Fabricators running a settlement metal shop with helpers legitimately emphasize leadership.
+- **Experience** — Documented apprenticeship and practice reclaiming metal and fabricating replacement components for a settlement.
+- **Credentials** — Settlement recognition as a fabricator recorded with issuer and scope; finished parts and repairs serve as evidence.
+- **Authority** — Reclaiming metal gives no ownership of ruins or salvage beyond local rules.
+- **Specialist training** — Pressure vessels, lifting gear or structural steelwork require separately documented training.
+- **Advantage** — resource familiarity — Recognizing reclaimable steel, copper, aluminium and sheet stock in ruins by colour, weight, magnetism and markings. Obvious identification only; alloy, strength and suitability for critical parts still require testing.
+
+#### O-170 · Millwright (Q6, V4)
+
+- **Alternative skills** — Science — Millwrights who calculate water flow, head, gearing ratios and power output rely on practical physics as a professional emphasis.
+- **Experience** — Documented apprenticeship and practice installing and maintaining water, wind and animal-powered mills and machinery.
+- **Credentials** — Settlement recognition as millwright recorded with issuer and scope; working mills and maintenance logs serve as evidence.
+- **Authority** — The millwright maintains machinery but has no authority over water rights or mill use.
+- **Specialist training** — Building dams or turbine design require separately documented training.
+- **Advantage** — practiced workflow — Setting up a familiar mill inspection: belt and gear check, bearing temperatures, grease points and wear log. Routine inspection setup only; never speeds repairs to moving machinery, training or assessment.
+
+#### O-171 · Cooper (Q6, V5)
+
+- **Alternative skills** — Agriculture — Coopers supplying casks for harvests and brewing work closely with growers.
+- **Experience** — Documented apprenticeship and practice making barrels, tubs and storage vessels.
+- **Credentials** — Settlement recognition as cooper recorded with issuer and scope; tight casks in service serve as evidence.
+- **Authority** — The cooper has no claim on timber stocks beyond what is traded or allocated.
+- **Specialist training** — Making pressure-bearing or food-grade vessels for preservation requires separately documented training.
+- **Advantage** — resource familiarity — Recognizing suitable oak and other staves, hoop materials and sound casks from grain, splits and smell. Obvious judgments only; watertightness still requires testing.
+
+#### O-172 · Potter (Q6, V5)
+
+- **Alternative skills** — Science — Clay resource assessment is an existing Science-governed grant, and testing clays and glazes is central to the work.
+- **Credentials** — Settlement recognition as potter recorded with issuer and scope; fired wares in daily use serve as evidence.
+- **Authority** — The potter needs the landholder's agreement to dig clay or cut fuel.
+
+#### O-173 · Leatherworker (Q6, V1)
+
+- **Alternative skills** — Animal Husbandry — Leatherworkers making harness and tack fit them on working animals and work with their keepers.
+- **Experience** — Documented apprenticeship and practice tanning hides and making footwear, harness and equipment.
+- **Credentials** — Settlement recognition as leatherworker recorded with issuer and scope; finished goods serve as evidence.
+- **Authority** — The leatherworker has no right to hides or bark beyond what is traded or allocated.
+- **Advantage** — professional contact — A herder family who supplies hides to the leatherworker and expects good harness and boots in trade. Trade relationship on ordinary terms; supply depends on their herd and season.
+
+#### O-174 · Weaver (Q6, V4)
+
+- **Alternative skills** — Agriculture — Weavers who grow flax or keep sheep for fibre work closely with growers and herders.
+- **Experience** — Documented apprenticeship and practice spinning, dyeing and weaving cloth for a settlement.
+- **Credentials** — Settlement recognition as weaver recorded with issuer and scope; woven cloth in use serves as evidence.
+- **Authority** — The weaver has no claim on fibre stocks beyond what is traded or allocated.
+- **Specialist training** — Using toxic mordants or weaving technical textiles requires separately documented training.
+- **Advantage** — practiced workflow — Warping and dressing a familiar loom for a standard cloth: counting ends, threading heddles and tying on. Routine loom setup only; never speeds dye work with mordants, training or assessment.
+
+#### O-175 · Wheelwright (Q6, V5)
+
+- **Alternative skills** — Animal Husbandry — Wheelwrights building carts fitted to draft animals work closely with their keepers.
+- **Experience** — Documented apprenticeship and practice making wheels, carts and wooden transport equipment.
+- **Credentials** — Settlement recognition as wheelwright recorded with issuer and scope; carts in service serve as evidence.
+- **Authority** — The wheelwright has no authority over timber or vehicle allocation.
+- **Specialist training** — Tyre-setting with hot iron requires cooperation with a smith and separately documented training.
+- **Advantage** — resource familiarity — Recognizing seasoned ash, oak and elm suitable for spokes, felloes and hubs, and salvageable axles and bearings. Obvious judgments only; strength of specific pieces still requires testing.
+
+#### O-176 · General Mechanic (Q6, V4)
+
+- **Alternative skills** — Vehicle Operation — Settlement mechanics who drive the few working vehicles and tractors for testing emphasize vehicle operation.
+- **Experience** — Documented apprenticeship and practice repairing engines and machinery for a settlement.
+- **Credentials** — Settlement recognition as mechanic recorded with issuer and scope; working machines serve as evidence.
+- **Authority** — The mechanic has no authority over machinery allocation or fuel.
+- **Specialist training** — Rebuilding transmissions or electrical systems require separately documented training.
+- **Advantage** — practiced workflow — Setting up a familiar engine repair bench: drain pan, tool roll, parts trays, cleaning solvent and notes. Routine setup only; never speeds hazardous fuel work, training or assessment.
+
+#### O-177 · Handyman (Q6, V1)
+
+- **Alternative skills** — Electronics — Handymen who repair lights, wiring and simple appliances legitimately emphasize electronics. Persuasion — Handymen who find work through neighbours and agree jobs and trade terms rely on persuasion.
+- **Experience** — Documented practice maintaining houses, repairing household items and keeping equipment running for a settlement.
+- **Credentials** — Settlement recognition as handyman recorded with issuer and scope; satisfied households serve as evidence.
+- **Authority** — The handyman enters and works on property only with the occupant's consent.
+- **Specialist training** — Electrical installation, roofing large buildings or chimney work require separately documented training.
+- **Advantage** — professional contact — An elderly widow whose house the handyman keeps in repair and who knows every household on the lane and what needs fixing. Introductions and word-of-mouth only; no payment, materials or authority.
+
+#### O-178 · Toolmaker (Q6, V2)
+
+- **Alternative skills** — Agriculture — Toolmakers designing farm implements work alongside growers on the tools they need.
+- **Experience** — Documented apprenticeship and practice making and restoring hand tools for a settlement.
+- **Credentials** — Settlement recognition as toolmaker recorded with issuer and scope; tools in daily use serve as evidence.
+- **Authority** — The toolmaker has no claim on iron stocks or fuel beyond what is traded or allocated.
+- **Specialist training** — Precision measuring instruments or cutting tools for machine work require separately documented training.
+- **Advantage** — mentor relationship — The settlement's senior toolsmith who trained the character and still checks new tool designs. Instruction within the mentor's competence; forge and fuel use cost something in trade.
+
+#### O-179 · Glassworker (Q6, V5)
+
+- **Alternative skills** — Science — Glassworkers who test batch recipes and annealing schedules emphasize science.
+- **Experience** — Documented apprenticeship and practice making and repairing glass for a settlement.
+- **Credentials** — Settlement recognition as glassworker recorded with issuer and scope; glassware and glazing in use serve as evidence.
+- **Authority** — The glassworker has no claim on fuel or salvage beyond what is traded or allocated.
+- **Advantage** — resource familiarity — Recognizing suitable sand, ash and cullet for glassmaking, and salvageable panes and bottles. Obvious judgments only; batch composition still requires test melts.
+
+#### O-180 · Wilderness Guide (Q7, V1)
+
+- **Alternative skills** — Medicine — Many wilderness guides hold wilderness first responder training and treat clients' injuries as a core duty. Leadership — Guides leading groups through risky terrain make leadership of clients a central professional skill.
+- **Experience** — Documented guiding of clients on backcountry trips, with trip logs, client references or employer records.
+- **Credentials** — Guide certifications, wilderness first aid and any permits recorded separately with issuer and expiry.
+- **Authority** — Guiding gives no authority over public land use or other travellers; permits lapse with the issuing agency.
+- **Specialist training** — Technical climbing, whitewater, avalanche terrain or glacier travel require separately documented certification.
+- **Advantage** — professional contact — The owner of an outfitting store at the trailhead town who booked the guide's trips and knows which backcountry huts and caches exist. Shares local knowledge and introductions only; no gear, permits or access to private land.
+
+#### O-181 · Hunter (Q7, V5)
+
+- **Experience** — Documented hunting history with seasons, species and successful harvests, supported by licences, tags or companions.
+- **Authority** — Hunting skill gives no right to hunt on others' land or outside lawful seasons and limits where they still apply.
+- **Specialist training** — Guiding other hunters, butchery for sale or professional wildlife control require separately documented training.
+
+#### O-182 · Fisherman (Q7, V4)
+
+- **Alternative skills** — Mechanics — Commercial fishermen maintain outboard engines, winches and gear as a substantial duty.
+- **Experience** — Documented recreational or commercial fishing with boats, gear and catch records.
+- **Credentials** — Fishing licences, boat operator certificates and commercial permits recorded separately.
+- **Authority** — Fishing gives no right to fish closed waters or private ponds without permission.
+- **Specialist training** — Offshore commercial fishing, net mending at scale or marine engine repair require separately documented training.
+- **Advantage** — practiced workflow — Rigging a familiar boat for a day's fishing: tackle check, bait, safety gear, fuel and weather look. Routine rigging only; never speeds navigation in bad weather, repairs, training or assessment.
+
+#### O-183 · Trapper (Q7, V1)
+
+- **Alternative skills** — Crafting — Trappers who prepare and tan their own furs legitimately emphasize crafting.
+- **Experience** — Documented trapping history with seasons, species, trap lines and fur sales or nuisance-animal work.
+- **Credentials** — Trapping licences and trapper education certificates recorded separately.
+- **Authority** — Trapping gives no right to set lines on others' land or take protected species.
+- **Specialist training** — Nuisance wildlife control businesses or fur tanning for sale require separately documented training.
+- **Advantage** — professional contact — A fur buyer and taxidermist in the county who bought the trapper's pelts and knows which landowners allow trapping. Introductions and market knowledge only; no land access, payment guarantees or equipment.
+
+#### O-184 · Park Ranger (Q7, V3)
+
+- **Alternative skills** — Persuasion — Interpretive rangers educating visitors and resolving conflicts emphasize persuasion. Medicine — Rangers responding to visitor injuries often hold emergency medical training.
+- **Experience** — Documented employment as a park ranger in conservation, visitor services or resource management.
+- **Credentials** — Ranger training, law enforcement commission and emergency medical certificates recorded separately.
+- **Authority** — Ranger authority to enforce park rules exists only within the park and while the agency functions.
+- **Specialist training** — Law enforcement ranger duties, wildland firefighting or wildlife immobilization require separately documented training.
+- **Advantage** — institutional access — Use of the park visitor centre's records room, herbarium and radio base while the park service operates. Records room, herbarium and base radio only, while the ranger remains employed; no authority beyond the park and no vehicles or stores.
+
+#### O-185 · Forestry Worker (Q7, V5)
+
+- **Alternative skills** — Crafting — Forestry workers who fell and process timber with chainsaws and hand tools emphasize crafting. Mechanics — Forestry workers maintaining chainsaws, skidders and harvesters emphasize mechanics.
+- **Experience** — Documented employment in forestry: timber cruising, felling, planting or woodland management.
+- **Credentials** — Chainsaw, forestry or pesticide certificates recorded separately.
+- **Authority** — Forestry work gives no right to cut timber or clear land owned or claimed by others.
+- **Specialist training** — Tree climbing, large-diameter felling or controlled burning require separately documented training.
+- **Advantage** — resource familiarity — Recognizing timber species, quality, rot and windthrow hazards in woodland and estimating usable volume. Obvious judgments only; felling plans for hazardous trees still require assessment.
+
+#### O-186 · Outdoor Survival Instructor (Q7, V2)
+
+- **Alternative skills** — Persuasion — Teaching fundamentals is central to survival instruction, and instructors spend much of their time persuading and coaching students. Leadership — Instructors running multi-day courses lead groups through demanding conditions.
+- **Experience** — Documented employment or contracts teaching wilderness survival, shelter building and navigation courses.
+- **Credentials** — Instructor certifications, wilderness first aid and course provider credentials recorded separately.
+- **Authority** — Instructing gives no authority over land use or participants outside course activities.
+- **Specialist training** — Military survival instruction, cold-weather or desert specialisms require separately documented training.
+- **Advantage** — mentor relationship — The founder of the outdoor school where the instructor trained, who still reviews course plans and observes difficult sessions. Instruction and course review within the mentor's competence; no students, sites or equipment provided.
+
+#### O-187 · Expedition Specialist (Q7, V4)
+
+- **Alternative skills** — Leadership — Expedition specialists who lead teams rather than plan from base emphasize leadership. Communications — Expedition specialists handling satellite and radio schedules emphasize communications.
+- **Experience** — Documented work planning and supporting remote expeditions for research, film, adventure travel or clients.
+- **Credentials** — Expedition leader certifications, wilderness medical training and permits recorded separately.
+- **Authority** — Expedition planning gives no authority over land access, local communities or other parties met along the route.
+- **Specialist training** — Polar, high-altitude or maritime expedition specialisms require separately documented training.
+- **Advantage** — practiced workflow — Packing and weighing a familiar expedition load plan: food per day, fuel, water capacity and shared gear lists. Routine load planning only; never speeds route decisions, hazardous terrain, training or assessment.
+
+#### O-188 · Wilderness Scout (Q7, V5)
+
+- **Experience** — Documented route assessment and scouting during the crisis for convoys, evacuees or relief groups.
+- **Credentials** — Any pre-crisis navigation, guiding or orienteering certificates recorded separately; crisis route reports and the groups guided serve as evidence of experience.
+- **Authority** — Scouting gives no authority over routes, checkpoints or the groups that use them; the scout advises those who decide.
+- **Specialist training** — Long-range patrol techniques, roped climbing or swift-water crossing require separately documented training.
+- **Advantage** — resource familiarity — Picking out serviceable route kit from salvage: a true compass, maps still accurate enough to use, sound rope, water containers and footwear fit for long marches. Obvious identifications only; doubtful compasses, outdated maps and worn gear still require checks, and no kit is supplied.
+
+#### O-189 · Search and Rescue Guide (Q7, V1)
+
+- **Alternative skills** — Leadership — Search guides running field teams and managing volunteers legitimately emphasize leadership. Communications — Searchers who run base radio and team check-ins emphasize communications.
+- **Experience** — Documented crisis and pre-crisis wilderness search and rescue work, with team records or incident logs.
+- **Credentials** — Search and rescue team membership, wilderness first aid and technical rescue certificates recorded separately.
+- **Authority** — Searching gives no authority to enter private land or direct other people without their consent.
+- **Specialist training** — Rope rescue, swift-water rescue or search dog handling require separately documented training.
+- **Advantage** — professional contact — The county search coordinator from the volunteer team the guide served with, who still keeps maps of past search areas and lost-person patterns. Shares records and advice only; no volunteers, radios or authority to call out a search.
+
+#### O-190 · Emergency Forager (Q7, V5)
+
+- **Alternative skills** — Medicine — Foragers who gather and prepare medicinal plants for shelters work with medical uses as a core part of the job.
+- **Experience** — Documented crisis work gathering wild foods and useful plants to supplement relief supplies.
+- **Credentials** — Any pre-crisis botany, herbalism or foraging course certificates recorded separately.
+- **Authority** — Foraging gives no right to gather on private land or in protected areas without permission.
+- **Specialist training** — Wild mushroom identification for distribution to others requires separately documented training.
+- **Advantage** — resource familiarity — Recognizing safe edible and useful wild plants, fungi and their seasons in the regions the forager has worked. Obvious identification only in familiar regions; look-alikes and unfamiliar species still require checks.
+
+#### O-191 · Evacuation Guide (Q7, V1)
+
+- **Alternative skills** — Leadership — Evacuation guides leading frightened groups make leadership a core professional skill. Medicine — Guides caring for vulnerable evacuees on the move often provide first aid.
+- **Experience** — Documented crisis work leading evacuations or group movements on remote routes.
+- **Credentials** — Any pre-crisis guiding, transport or emergency management certificates recorded separately.
+- **Authority** — Guiding evacuations gives no authority to order people to move or to use others' property.
+- **Specialist training** — Mass evacuation management or hazardous route crossings require separately documented training.
+- **Advantage** — professional contact — A school bus driver who helped the guide move evacuees and knows the back roads and who lives along them. Shares route and local knowledge only; no vehicle, fuel or authority.
+
+#### O-192 · Remote Camp Specialist (Q7, V4)
+
+- **Alternative skills** — Medicine — Field sanitation is an existing Medicine-governed grant, and camp health is a core duty. Resource Management — Camp specialists managing food, fuel and water for many people emphasize resource management.
+- **Experience** — Documented crisis work establishing and running remote or temporary camps.
+- **Credentials** — Any pre-crisis outdoor leadership or camp management certificates recorded separately.
+- **Authority** — Running a camp gives no authority over residents beyond agreed camp rules.
+- **Specialist training** — Large refugee camp management or water treatment design require separately documented training.
+- **Advantage** — practiced workflow — Laying out a familiar remote camp: latrine siting, water point, kitchen, sleeping areas and waste pit. Routine camp setup only; never speeds hazardous site work, training or assessment.
+
+#### O-193 · Hunter (Q7, V1)
+
+- **Experience** — Documented subsistence hunting for a settlement, with seasons, game taken and processing work.
+- **Credentials** — Settlement recognition as a hunter recorded with issuer and scope; any hunting rights agreements are separate entries.
+- **Authority** — Hunting rights follow settlement and neighbouring agreements; the hunter has no right to hunt others' claimed grounds.
+- **Specialist training** — Guiding outsiders or training apprentice hunters require separately documented experience.
+- **Advantage** — professional contact — The settlement's butcher, who trades salt and smoking space for the hunter's game and knows which families need meat. Trade on ordinary terms; no meat, salt or space promised beyond agreed exchanges.
+
+#### O-194 · Trapper (Q7, V5)
+
+- **Alternative skills** — Crafting — Trappers who tan and sew furs into clothing legitimately emphasize crafting.
+- **Experience** — Documented subsistence trapping for a settlement, with lines, catches and fur preparation.
+- **Credentials** — Settlement recognition as a trapper recorded with issuer and scope; trapline agreements recorded separately.
+- **Authority** — Trapline rights follow settlement agreements; the trapper has no right to others' lines or grounds.
+- **Specialist training** — Tanning for trade or training apprentices require separately documented experience.
+
+#### O-195 · Forager (Q7, V5)
+
+- **Alternative skills** — Medicine — Foragers who supply the settlement's healers with medicinal plants legitimately emphasize medical knowledge. Agriculture — Foragers who replant and tend wild stands move into cultivation as part of the work.
+- **Experience** — Documented foraging for a settlement, including managing wild food stands and supplying healers.
+- **Credentials** — Settlement recognition as a forager recorded with issuer and scope; identification records serve as evidence.
+- **Authority** — Foraging rights follow settlement agreements; the forager cannot claim stands others manage.
+- **Specialist training** — Mushroom identification for distribution or preparing strong medicinal extracts require separately documented training.
+
+#### O-196 · Pathfinder (Q7, V4)
+
+- **Alternative skills** — Communications — Pathfinders who carry messages and maintain signal posts along routes emphasize communications.
+- **Experience** — Documented work finding and marking routes between settlements, with charts and guided journeys.
+- **Credentials** — Settlement recognition as pathfinder recorded with issuer and scope; charts produced serve as evidence.
+- **Authority** — Marking routes gives no authority over the land they cross or the people who use them.
+- **Specialist training** — Mountain, river or snow travel techniques require separately documented training.
+- **Advantage** — practiced workflow — Setting a familiar route-planning kit for a new journey: hand-drawn charts, compass, pace beads, landmark notes and journey log. Routine planning setup only; never speeds hazardous crossings, training or assessment.
+
+#### O-197 · Wilderness Guide (Q7, V1)
+
+- **Alternative skills** — Resource Management — Overland expedition logistics is an existing Resource Management-governed grant and central to guiding parties. Leadership — Guides leading expeditions make leadership of parties a core skill.
+- **Experience** — Documented work guiding parties through wilderness between settlements, with journeys completed.
+- **Credentials** — Settlement or caravan recognition as a guide recorded with issuer and scope; completed crossings and party references serve as evidence.
+- **Authority** — Guiding gives no authority over parties beyond the agreed terms, and none over the land or communities crossed.
+- **Specialist training** — Technical terrain such as glaciers or swift rivers requires separately documented training.
+- **Advantage** — professional contact — A caravan master who has hired the guide for several crossings and recommends the guide to other parties. References only; no contracts, supplies or protection.
+
+#### O-198 · Fisherman (Q7, V5)
+
+- **Alternative skills** — Crafting — Fishermen who make nets, traps, lines and boats legitimately emphasize crafting.
+- **Experience** — Documented work fishing for a settlement with boats, nets, traps or lines.
+- **Credentials** — Settlement recognition as a fisher recorded with issuer and scope; fishing rights agreements recorded separately.
+- **Authority** — Fishing rights follow settlement agreements; the fisherman has no right to others' weirs or waters.
+- **Specialist training** — Open-sea fishing or boatbuilding require separately documented training.
+- **Advantage** — resource familiarity — Picking out serviceable fishing supplies: sound net twine, hooks and line of the right strength, watertight floats and caulking fit for a small boat. Obvious identifications only; rotted nets, unknown cordage and hull repairs still require checks, and nothing is supplied.
+
+#### O-199 · Woodsman (Q7, V5)
+
+- **Alternative skills** — Navigation — Woodsmen who survey and travel the settlement's woodlands legitimately emphasize navigation.
+- **Experience** — Documented work managing woodlots, felling timber and supplying the settlement with wood.
+- **Credentials** — Settlement recognition as woodsman recorded with issuer and scope; woodlot records serve as evidence.
+- **Authority** — Felling rights follow settlement decisions; the woodsman has no right to cut others' trees.
+- **Specialist training** — Felling very large or hung-up trees or controlled burning require separately documented training.
+- **Advantage** — resource familiarity — Recognizing timber species, ages and quality in the settlement woodlots and judging which trees to fell or keep. Obvious judgments only; hazardous trees still require assessment.
+
+#### O-200 · Frontier Explorer (Q7, V1)
+
+- **Alternative skills** — Search — Frontier explorers who comb ruins and terrain for sign and resources legitimately emphasize search. Science — Explorers documenting plants, water and terrain on their journeys emphasize science.
+- **Experience** — Documented journeys exploring and mapping regions beyond settlement routes, with reports and charts.
+- **Credentials** — Settlement recognition as explorer recorded with issuer and scope; route reports, charts and archived copies serve as evidence.
+- **Authority** — Exploring gives no claim to territory, ruins or resources discovered, and no authority over people encountered.
+- **Specialist training** — Mountain or river exploration techniques require separately documented training.
+- **Advantage** — professional contact — A settlement archivist who copies the explorer's route reports and maps for travellers and councils. Copies and shares reports only; no funding, supplies or authority.
+
+#### O-201 · Crop Farmer (Q8, V1)
+
+- **Alternative skills** — Science — Crop farmers who run their own soil tests, variety trials and pest monitoring legitimately emphasize science. Vehicle Operation — Commercial crop farmers spend long seasons driving tractors and harvesters.
+- **Experience** — Documented operation of or employment on a commercial crop farm, with planting, harvest and sales records.
+- **Credentials** — Pesticide applicator licences, farm management courses or agricultural degrees recorded separately.
+- **Authority** — Farming skill gives no title to land, equipment or stored crops; ownership and leases are separate campaign records.
+- **Specialist training** — Restricted-use pesticide application, seed certification or irrigation design require separately documented training.
+
+#### O-202 · Livestock Farmer (Q8, V4)
+
+- **Experience** — Documented operation of or work on a livestock farm with cattle, sheep or goats, with herd records.
+- **Credentials** — Livestock handling, artificial insemination or farm management certificates recorded separately.
+- **Authority** — The farmer owns only animals recorded as theirs; stock movement and sale rules apply where they still exist.
+- **Specialist training** — Artificial insemination, veterinary procedures or slaughter for sale require separately documented training.
+- **Advantage** — practiced workflow — Running a familiar morning stock check: counting animals, checking water, feed, fences and signs of illness. Routine checks only; never speeds treatment, handling of dangerous animals, training or assessment.
+
+#### O-203 · Rancher (Q8, V5)
+
+- **Alternative skills** — Vehicle Operation — Ranchers spend much of their time driving trucks and quad bikes across range. Navigation — Ranchers moving herds across large unfenced range rely on navigation.
+- **Experience** — Documented ranching with grazing and herd management on large holdings, with stock and grazing records.
+- **Credentials** — Grazing leases, brand registrations and any livestock handling certificates recorded separately with issuer and status.
+- **Authority** — Ranching gives no title to land, water or unbranded stock; leases, water rights and brands are separate campaign records.
+- **Specialist training** — Horse breaking, rodeo or feedlot management require separately documented training.
+- **Advantage** — resource familiarity — Picking out sound ranch supplies: usable fencing wire and posts, tack in safe condition, mineral blocks and hay that is neither mouldy nor dusty. Obvious identifications only; doubtful feed, worn tack and unfamiliar supplements still require checks, and nothing is supplied.
+
+#### O-204 · Poultry Farmer (Q8, V1)
+
+- **Alternative skills** — Science — Poultry farmers who manage biosecurity, vaccination schedules and egg quality testing emphasize science.
+- **Experience** — Documented operation of or employment on a poultry farm producing eggs or meat birds, with flock records.
+- **Credentials** — Poultry health, biosecurity or food safety certificates recorded separately.
+- **Authority** — The farmer has no right to sell eggs or meat outside the rules of whatever authority still regulates food.
+- **Specialist training** — Hatchery management, vaccination programmes or slaughter for sale require separately documented training.
+- **Advantage** — professional contact — The manager of the regional hatchery that supplied the farmer's chicks, who still knows which breeds suit backyard flocks. Advice and introductions only; no chicks, feed or equipment.
+
+#### O-205 · Horticulturist (Q8, V3)
+
+- **Alternative skills** — Science — Horticulturists managing greenhouse climate, nutrient solutions and plant health emphasize science.
+- **Experience** — Documented employment in greenhouses, nurseries or intensive cultivation.
+- **Credentials** — Horticulture certificates, degrees and any pesticide applicator licence recorded separately with issuer and expiry.
+- **Authority** — Horticultural skill gives no claim on nursery stock, greenhouses, seed or land; use depends on the owner's agreement.
+- **Advantage** — institutional access — Staff access to the propagation house and seed room at the botanic nursery where the horticulturist still works part-time. Propagation house and seed room only while employed; no right to take stock or seed.
+
+#### O-206 · Orchardist (Q8, V4)
+
+- **Alternative skills** — Science — Orchardists monitoring pests, diseases and pollination emphasize science.
+- **Experience** — Documented work managing commercial or community fruit orchards with pruning, grafting and harvest records.
+- **Credentials** — Horticulture or fruit-growing certificates and any pesticide applicator licence recorded separately with issuer and expiry.
+- **Authority** — Orchard skill gives no claim on trees, fruit or land owned by others; harvest rights follow ownership or agreement.
+- **Specialist training** — Grafting nurseries or orchard pesticide programmes require separately documented training.
+- **Advantage** — practiced workflow — Setting up a familiar pruning round: sharpened saws and secateurs, ladder, disinfectant and tree records. Routine setup only; never speeds grafting judgments, ladder work at height, training or assessment.
+
+#### O-207 · Beekeeper (Q8, V5)
+
+- **Alternative skills** — Crafting — Beekeepers who build hives, render wax and make candles and balms legitimately emphasize crafting.
+- **Experience** — Documented beekeeping with managed colonies, honey harvests and inspection records, as a business or long-term hobby.
+- **Credentials** — Beekeeping association courses, apiary registrations or honey sale permits recorded separately with issuer and date.
+- **Authority** — Beekeeping gives no right to place hives on others' land or to sell honey outside whatever food rules still apply.
+- **Specialist training** — Queen rearing, commercial pollination contracts or treating notifiable bee diseases require separately documented training.
+- **Advantage** — resource familiarity — Picking out serviceable beekeeping supplies: sound hive boxes and frames, usable foundation and wax, smoker fuel, intact veils and gloves, and clean extraction gear. Obvious identifications only; second-hand equipment that may carry bee disease and unfamiliar hive designs still require checks, and nothing is supplied.
+
+#### O-208 · Agricultural Technician (Q8, V3)
+
+- **Alternative skills** — Construction — Agricultural technicians who lay out irrigation lines and build trial structures legitimately emphasize construction.
+- **Experience** — Documented employment as an agricultural technician running irrigation, equipment and crop monitoring.
+- **Credentials** — Agricultural technician diplomas and pesticide or irrigation certificates recorded separately with issuer and expiry.
+- **Authority** — Technician work gives no authority over farm decisions, station land or research resources; the station or farm owner decides their use.
+- **Advantage** — institutional access — Technician access to the agricultural research station's field plots and soil lab while the station operates. Field plots and soil lab only while the technician is employed there; no authority over station resources, land or other staff.
+
+#### O-209 · Homesteader (Q8, V4)
+
+- **Alternative skills** — Science — Food safety is an existing Science-governed grant, and homesteaders testing preservation methods and soil emphasize science. Construction — Homesteaders who build their own barns, fences and outbuildings legitimately emphasize construction.
+- **Experience** — Documented years running a mixed homestead with gardens, livestock and food preservation for household self-reliance.
+- **Credentials** — Any food preservation, livestock or permaculture course certificates recorded separately with issuer and date.
+- **Authority** — Homesteading skill gives no title to land or stock; ownership, leases and water rights are separate campaign records.
+- **Specialist training** — Pressure canning for sale, slaughter for sale or well drilling require separately documented training.
+- **Advantage** — practiced workflow — Running a familiar preserving day: jars sterilized, canner checked, produce sorted and batch labels ready. Routine preserving setup only; never shortens processing times or safety checks, and does not apply to training or assessment.
+
+#### O-210 · Aquaculture Farmer (Q8, V5)
+
+- **Alternative skills** — Construction — Aquaculture farmers who dig ponds and build raceways legitimately emphasize construction.
+- **Experience** — Documented operation of or employment on a fish farm or aquaponics system, with stock and water-quality records.
+- **Credentials** — Aquaculture certificates, water-use permits and fish health training recorded separately with issuer and expiry.
+- **Authority** — Fish farming gives no right to divert water or stock public waters without permission.
+- **Specialist training** — Hatchery spawning, fish disease treatment or recirculating system design require separately documented training.
+- **Advantage** — resource familiarity — Picking out usable aquaculture supplies: feed that has not gone rancid, sound pond liner, nets and fittings, and water test kits that are still in date. Obvious identifications only; doubtful feed, damaged liners and expired reagents still require checks, and nothing is supplied.
+
+#### O-211 · Emergency Food Producer (Q8, V1)
+
+- **Alternative skills** — Leadership — Emergency food producers who organize volunteer planting and harvest crews legitimately emphasize leadership. Survival — Producers supplementing crops with foraged foods legitimately emphasize survival skills.
+- **Experience** — Documented crisis work rapidly producing staple crops for community food supply on borrowed or reclaimed land.
+- **Credentials** — Any pre-crisis farming or horticulture certificates recorded separately; crisis production records serve as evidence.
+- **Authority** — Food production gives no claim on the land used or the harvest beyond agreements with landholders and the community.
+- **Specialist training** — Pesticide use, seed multiplication for distribution or irrigation design require separately documented training.
+- **Advantage** — professional contact — A church food pantry coordinator who distributed the producer's harvests and knows which households most need food. Shares distribution knowledge only; no land, seed or labour.
+
+#### O-212 · Community Gardener (Q8, V1)
+
+- **Alternative skills** — Leadership — Community gardeners coordinating volunteers and plot allocations legitimately emphasize leadership. Persuasion — Gardeners teaching neighbours and resolving plot disputes rely on persuasion.
+- **Experience** — Documented crisis work running shared gardens and seed exchanges for neighbourhoods.
+- **Credentials** — Any master gardener or horticulture certificates recorded separately with issuer and date.
+- **Authority** — Running a shared garden gives no ownership of plots or harvest beyond what members agree.
+- **Specialist training** — Seed saving for distribution or soil remediation of contaminated land require separately documented training.
+- **Advantage** — professional contact — A neighbourhood association leader who helped found the shared garden and still settles plot disputes. Introductions and mediation only; no land, water or authority over gardeners.
+
+#### O-213 · Independent Livestock Keeper (Q8, V4)
+
+- **Alternative skills** — Medicine — Livestock keepers who treat injuries and illness without veterinary support emphasize medical knowledge.
+- **Experience** — Documented crisis work keeping livestock alive independently, with breeding, feeding and sheltering records.
+- **Credentials** — Any pre-crisis livestock handling or veterinary assistant certificates recorded separately with issuer and date.
+- **Authority** — Keeping animals gives no ownership of strays or others' stock; ownership must be documented or agreed.
+- **Specialist training** — Castration, assisted birthing or slaughter for others require separately documented training.
+- **Advantage** — practiced workflow — Running a familiar evening shut-in: counting stock, checking water and bedding, securing pens and noting any animal off its feed. Routine checks only; never speeds treatment, birthing assistance, training or assessment.
+
+#### O-214 · Agricultural Recovery Specialist (Q8, V2)
+
+- **Alternative skills** — Mechanics — Recovery specialists adapting and repairing farm equipment legitimately emphasize mechanics.
+- **Experience** — Documented crisis work restoring abandoned or damaged farms, adapting equipment and rebuilding soils.
+- **Credentials** — Agronomy or agricultural science degrees recorded separately with institution and date.
+- **Authority** — Restoration work gives no title to abandoned farms, stored crops or the equipment found on them; claims follow community rules.
+- **Advantage** — mentor relationship — A retired agronomy professor who supervised the specialist's early work and still advises on soil recovery trials. Advice within the mentor's competence; availability and costs apply, and no land, seed or equipment is provided.
+
+#### O-215 · Seed Steward (Q8, V3)
+
+- **Alternative skills** — Science — Seed stewards running germination tests and tracking varieties emphasize scientific method.
+- **Experience** — Documented crisis work collecting, preserving and distributing seed and maintaining crop diversity.
+- **Credentials** — Any pre-crisis horticulture or seed-saving course certificates recorded separately with issuer and date.
+- **Authority** — The steward holds the collection for the community and cannot sell, withhold or give away seed without the community's agreement.
+- **Specialist training** — Plant breeding or certifying seed for disease freedom require separately documented training.
+- **Advantage** — institutional access — Keyholder access to the community seed library's cool store and germination records that the steward helped set up. Seed store and records only while the community keeps the steward in the role; no ownership of the collection.
+
+#### O-216 · Emergency Irrigation Specialist (Q8, V5)
+
+- **Alternative skills** — Leadership — Irrigation specialists organizing work crews to dig channels and lay pipe emphasize leadership.
+- **Experience** — Documented crisis work distributing water, maintaining irrigation and conserving water for crops.
+- **Credentials** — Any pre-crisis irrigation, plumbing or pump certificates recorded separately with issuer and date.
+- **Authority** — Irrigation work gives no right to divert water others depend on; water sharing follows community agreement.
+- **Specialist training** — Dam building or borehole drilling require separately documented training.
+
+#### O-217 · Homesteader (Q8, V4)
+
+- **Alternative skills** — Crafting — Settlement homesteaders who preserve food, make soap and repair tools legitimately emphasize crafting. Construction — Homesteaders building their own barns, fences and storage emphasize construction.
+- **Experience** — Documented years running a self-reliant homestead in the settlement era, with gardens, livestock and seasonal records.
+- **Credentials** — Settlement recognition of the homestead recorded with issuer, area and date; harvest and stock records serve as evidence.
+- **Authority** — Homestead rights follow settlement land rules; the homesteader cannot claim land, water or grazing beyond what is agreed.
+- **Specialist training** — Building mills, digging wells or slaughter for others require separately documented training.
+- **Advantage** — practiced workflow — Running a familiar season-opening routine: checking seed stores, tool repairs, fence lines and animal condition before planting. Routine preparation only; never speeds planting judgments, animal treatment, training or assessment.
+
+#### O-218 · Subsistence Farmer (Q8, V5)
+
+- **Alternative skills** — Crafting — Subsistence farmers who make and repair their own tools and storage emphasize crafting.
+- **Experience** — Documented years growing staple crops for a household or settlement with rotation and soil records.
+- **Credentials** — Settlement recognition of the holding recorded with issuer, area and date; harvest tallies and neighbours' testimony serve as evidence.
+- **Authority** — Farming rights follow settlement land rules; the farmer cannot claim fields, water or commons beyond what is agreed.
+- **Specialist training** — Irrigation design, mill operation or seed multiplication for others require separately documented training.
+- **Advantage** — resource familiarity — Picking out sound farm supplies: seed grain fit to sow rather than eat, well-rotted manure, serviceable hoes, sickles and ploughshares. Obvious identifications only; seed of unknown age or variety and damaged tools still require checks, and nothing is supplied.
+
+#### O-219 · Market Gardener (Q8, V1)
+
+- **Alternative skills** — Persuasion — Market gardeners who sell and trade their own produce rely on persuasion and bargaining.
+- **Experience** — Documented work growing vegetables intensively for trade in a settlement market.
+- **Credentials** — Settlement recognition of the garden holding and market stall recorded with issuer, scope and date; sales tallies serve as evidence.
+- **Authority** — Market trading follows settlement market rules; the gardener has no right to stall space or prices beyond them.
+- **Specialist training** — Seed multiplication for sale or greenhouse construction require separately documented training.
+- **Advantage** — professional contact — The settlement market warden who allots stall space and tells the gardener which vegetables traders are asking for. Market information only; stall allocation follows market rules and no sales are promised.
+
+#### O-220 · Livestock Keeper (Q8, V4)
+
+- **Alternative skills** — Medicine — Livestock keepers who treat injuries and assist births without a veterinarian emphasize medical knowledge.
+- **Experience** — Documented work caring for, breeding and feeding livestock for a settlement.
+- **Credentials** — Settlement recognition as a livestock keeper recorded with issuer and scope; herd books serve as evidence.
+- **Authority** — Ownership of animals follows settlement records and brands; the keeper cannot claim, sell or slaughter others' stock.
+- **Specialist training** — Assisted calving, selective breeding programmes for other settlements or slaughter for others require separately documented training.
+- **Advantage** — practiced workflow — Running a familiar breeding-season check: condition scoring, heat records, sire selection notes and pen arrangements. Routine checks only; never speeds assisted births, treatment, training or assessment.
+
+#### O-221 · Shepherd (Q8, V5)
+
+- **Alternative skills** — Crafting — Shepherds who shear, spin and prepare wool legitimately emphasize crafting.
+- **Experience** — Documented work grazing, managing and shearing flocks for a settlement.
+- **Credentials** — Settlement recognition as a shepherd recorded with issuer and scope; grazing agreements recorded separately.
+- **Authority** — Grazing rights follow settlement and neighbouring agreements; the shepherd cannot graze claimed land without permission.
+- **Specialist training** — Lambing complications, shearing for others or dog training require separately documented experience.
+- **Advantage** — resource familiarity — Picking out sound shepherding supplies: shears in working order, usable hurdles and fencing, salt licks, and fleece fit to keep rather than discard. Obvious identifications only; unfamiliar remedies, doubtful fleece and worn equipment still require checks, and nothing is supplied.
+
+#### O-222 · Dairy Farmer (Q8, V4)
+
+- **Alternative skills** — Mechanics — Dairy farmers who maintain churns, presses and milking gear legitimately emphasize mechanics.
+- **Experience** — Documented work milking, caring for a dairy herd and processing milk into cheese and butter.
+- **Credentials** — Settlement recognition as a dairy farmer recorded with issuer, scope and date; herd and dairy records serve as evidence.
+- **Authority** — Ownership of animals and dairy products follows settlement records; the farmer cannot sell others' milk or stock.
+- **Specialist training** — Cheese ageing for trade or treating mastitis require separately documented training.
+- **Advantage** — practiced workflow — Running a familiar milking and dairy routine: udder check, clean pails, straining, cooling and cheese-room hygiene. Routine dairy work only; never speeds treatment, food safety checks, training or assessment.
+
+#### O-223 · Poultry Keeper (Q8, V5)
+
+- **Alternative skills** — Crafting — Poultry keepers who build coops and incubators legitimately emphasize crafting.
+- **Experience** — Documented work keeping, breeding and feeding poultry for a settlement.
+- **Credentials** — Settlement recognition as a poultry keeper recorded with issuer and scope; flock records serve as evidence.
+- **Authority** — Ownership of birds and eggs follows settlement records; the keeper cannot claim others' flocks.
+- **Specialist training** — Incubator building or treating flock disease require separately documented training.
+- **Advantage** — resource familiarity — Picking out sound poultry supplies: feed free of mould, eggs fit to set rather than eat, usable nest boxes and wire that will keep predators out. Obvious identifications only; feed of uncertain origin, eggs of unknown age and homemade incubator parts still require checks, and nothing is supplied.
+
+#### O-224 · Orchard Keeper (Q8, V4)
+
+- **Alternative skills** — Crafting — Orchard keepers who press cider and dry fruit legitimately emphasize crafting.
+- **Experience** — Documented work tending settlement orchards with pruning, grafting and harvest records.
+- **Credentials** — Settlement recognition as orchard keeper recorded with issuer and scope; tree registers serve as evidence.
+- **Authority** — Orchard rights follow settlement agreements; the keeper cannot claim fruit or trees beyond them.
+- **Specialist training** — Running a grafting nursery for other settlements requires separately documented training.
+- **Advantage** — practiced workflow — Running a familiar winter pruning and tree-check round: tools sharpened, grafting wax, ladder and tree register. Routine preparation of the settlement's own orchard kit only; never speeds grafting decisions, work at height, training or assessment.
+
+#### O-225 · Beekeeper (Q8, V5)
+
+- **Alternative skills** — Crafting — Settlement beekeepers who build hives and render wax into candles and seals legitimately emphasize crafting.
+- **Experience** — Documented work keeping bees for a settlement, harvesting honey and wax and supporting crop pollination.
+- **Credentials** — Settlement recognition as beekeeper recorded with issuer and scope; apiary records serve as evidence.
+- **Authority** — Hive placement follows landholders' permission; the beekeeper cannot claim wild colonies on others' land.
+- **Specialist training** — Queen rearing for other settlements or treating notifiable bee disease require separately documented training.
+- **Advantage** — resource familiarity — Picking out sound settlement beekeeping supplies: skeps and boxes fit for use, clean wax for foundation, smoker fuel and protective veils. Obvious identifications only; equipment from colonies that may have died of disease and unfamiliar hive designs still require checks, and nothing is supplied.
+
+#### O-226 · Seed Keeper (Q8, V3)
+
+- **Alternative skills** — Science — Seed keepers running viability tests and selecting for traits emphasize science.
+- **Experience** — Documented work selecting, saving and preserving seed and keeping crop diversity for a settlement.
+- **Credentials** — Settlement recognition as seed keeper recorded with issuer and scope; the variety register serves as evidence.
+- **Authority** — The keeper holds seed for the settlement and cannot trade or withhold it without the council's agreement.
+- **Specialist training** — Formal plant breeding or exchanging seed with distant regions require separately documented training.
+- **Advantage** — institutional access — Keeper access to the settlement seed vault, its drying racks and the variety register. Seed vault, drying racks and register only while the settlement keeps the keeper in the role; no ownership of seed and no right to refuse other residents access.
+
+#### O-227 · Agricultural Cooperative Manager (Q8, V3)
+
+- **Alternative skills** — Persuasion — Cooperative managers negotiating with members, traders and other settlements rely on persuasion.
+- **Experience** — Documented work managing a farming cooperative, planning production, coordinating labour and distributing produce.
+- **Credentials** — Election or appointment by cooperative members recorded with date, term and scope.
+- **Authority** — The manager's authority comes from cooperative members and its rules, and ends with the term or a members' vote.
+- **Specialist training** — Long-distance trade contracts or managing food reserves for a whole region require separately documented experience.
+- **Advantage** — institutional access — Office use at the cooperative store: ledgers, work rosters, the weighing scales and the meeting room. Access only while the cooperative keeps the manager; no ownership of stores and no authority beyond cooperative rules.
+
+#### O-228 · Aquaculture Keeper (Q8, V5)
+
+- **Alternative skills** — Construction — Aquaculture keepers who dig and repair ponds and channels emphasize construction.
+- **Experience** — Documented work keeping fish ponds for a settlement with stocking, feeding and harvest records.
+- **Credentials** — Settlement recognition as pond keeper recorded with issuer, ponds covered and date; stocking and harvest records serve as evidence.
+- **Authority** — Pond and water rights follow settlement agreements; the keeper cannot divert water others need.
+- **Specialist training** — Fish breeding for other settlements or pond disease treatment require separately documented training.
+- **Advantage** — resource familiarity — Picking out sound pond supplies: clay fit for sealing banks, netting and traps in working order, and feed that has not spoiled. Obvious identifications only; doubtful clay, damaged nets and feed of uncertain origin still require checks, and nothing is supplied.
+
+#### O-229 · Firefighter (Q9, V1)
+
+- **Alternative skills** — Athletics — Firefighters whose role centres on ladder, hose and rescue work rely on athletic conditioning as a professional emphasis. Construction — Firefighters with building inspection or ventilation specialisms legitimately emphasize construction knowledge.
+- **Experience** — Documented service with a career or volunteer fire department in structural firefighting, rescue and hazardous incident response.
+- **Authority** — Fire service authority to enter property, close roads or command an incident exists only through a functioning department and appointment.
+- **Advantage** — professional contact — A retired fire captain from the firefighter's old station who knows hydrant locations, building layouts and which older structures burn worst. Shares local knowledge and advice only; no apparatus, crews, equipment or authority at an incident.
+
+#### O-230 · Search and Rescue Specialist (Q9, V1)
+
+- **Alternative skills** — Navigation — Search specialists working wilderness and rural searches rely heavily on navigation. Survival — Specialists in remote wilderness rescue emphasize survival skills for multi-day operations.
+- **Experience** — Documented membership in a search and rescue team with logged searches, rescues and training.
+- **Credentials** — Search and rescue certifications, wilderness medicine and rope rescue certificates recorded separately with issuer and expiry.
+- **Authority** — Search authority and access to private land come only through a functioning coordinating agency or the landholder's consent.
+- **Specialist training** — Swift-water, rope, confined-space or search dog handling require separately documented certification.
+- **Advantage** — professional contact — The regional search and rescue coordinator who dispatched the specialist's team and keeps records of past searches and lost-person behaviour. Shares records and advice only; no team members, radios or authority to start a search.
+
+#### O-231 · Emergency Management Specialist (Q9, V3)
+
+- **Alternative skills** — Research — Emergency management specialists writing plans, hazard analyses and after-action reports legitimately emphasize research.
+- **Experience** — Documented employment in emergency management planning, coordination or continuity programmes.
+- **Credentials** — Emergency management certifications and incident command training recorded separately with issuer and date.
+- **Authority** — Declaring emergencies, ordering evacuations or allocating public resources belongs to a functioning authority; the specialist advises and coordinates.
+- **Specialist training** — Hazard mitigation engineering, public health emergency planning or large-event security require separately documented training.
+- **Advantage** — institutional access — Use of the county emergency operations centre's planning room, plan library and contact lists while the centre operates. Planning room and records only while the specialist is employed; no authority to activate the centre or direct agencies.
+
+#### O-232 · Emergency Dispatcher (Q9, V4)
+
+- **Alternative skills** — Research — Incident documentation is an existing Research-governed grant, and accurate call records and reports are central to dispatch.
+- **Experience** — Documented employment as an emergency dispatcher or call-taker for police, fire or ambulance services.
+- **Credentials** — Dispatcher certifications and emergency medical dispatch protocols recorded separately with issuer and expiry.
+- **Authority** — Dispatch authority to assign units existed only within the service; it ends with employment and confers no command at scenes.
+- **Advantage** — practiced workflow — Setting up a familiar dispatch position: console check, call-taking scripts, unit status board, maps and incident log. Routine position setup only; never speeds call triage decisions, training or assessment.
+
+#### O-233 · Humanitarian Aid Worker (Q9, V1)
+
+- **Alternative skills** — Research — Aid workers conducting needs assessments and beneficiary surveys emphasize research. Survival — Aid workers posted to remote camps without services legitimately emphasize survival and field living.
+- **Experience** — Documented employment or volunteer service with humanitarian organizations in relief distribution or support for displaced populations.
+- **Credentials** — Humanitarian training certificates and agency service records recorded separately with issuer and date.
+- **Authority** — Former agency status gives no authority over relief supplies, camps or other agencies' staff.
+- **Specialist training** — Camp management, protection work or medical relief require separately documented training.
+- **Advantage** — professional contact — A former field coordinator from the aid agency the worker served with, who knows which relief groups still operate in the region. Information and introductions only; no supplies, funding or agency authority.
+
+#### O-235 · Disaster Relief Coordinator (Q9, V1)
+
+- **Alternative skills** — Persuasion — Relief coordinators who negotiate donations and calm shelter residents rely on persuasion.
+- **Experience** — Documented work coordinating disaster relief, volunteers, emergency supplies and shelters for an agency or charity.
+- **Credentials** — Disaster relief, shelter management or incident command certificates recorded separately with issuer and date.
+- **Authority** — Relief coordination gives no authority over property, supplies or people beyond what an agency or community grants.
+- **Specialist training** — Mass care planning, emergency logistics management or donations management for large events require separately documented training.
+- **Advantage** — professional contact — The manager of a big-box store's distribution centre who donated goods during past disasters and knows its stock patterns. Information and goodwill only; no goods, trucks or access to the warehouse.
+
+#### O-236 · Utility Emergency Responder (Q9, V4)
+
+- **Alternative skills** — Research — Incident documentation is an existing Research-governed grant, and utility outage reports are a substantial duty.
+- **Experience** — Documented employment responding to power, gas or water utility emergencies and restoring service.
+- **Credentials** — Utility responder qualifications, electrical permits and gas detection certificates recorded separately with issuer and expiry.
+- **Authority** — Isolating or restoring utilities requires the operator's authorization; skill gives no control over utility assets.
+- **Specialist training** — High-voltage switching, gas main repair or water main shutdown require separately documented training.
+- **Advantage** — practiced workflow — Setting up a familiar utility incident scene: cones, barriers, lockout tags, gas or voltage detector and incident log. Routine scene setup only; never speeds isolation decisions, live work, training or assessment.
+
+#### O-237 · Disaster Response Coordinator (Q9, V1)
+
+- **Alternative skills** — Research — Disaster response coordinators who compile situation reports and after-action reviews legitimately emphasize research.
+- **Experience** — Documented crisis work coordinating emergency operations and resource allocation among agencies and volunteers.
+- **Credentials** — Incident command and emergency management certificates recorded separately with issuer and date.
+- **Authority** — Coordination authority exists only where participating agencies and groups accept it; the coordinator cannot command independent organizations.
+- **Specialist training** — Large-scale disaster logistics, public health emergency coordination or mass-fatality management require separately documented training.
+- **Advantage** — professional contact — A former interagency liaison from the regional emergency operations centre who knows which groups still function. Information and introductions only; no authority or resources.
+
+#### O-238 · Evacuation Coordinator (Q9, V1)
+
+- **Alternative skills** — Leadership — Evacuation coordinators directing crowds and staff during movements legitimately emphasize leadership. Navigation — Coordinators planning evacuation routes across damaged areas emphasize navigation.
+- **Experience** — Documented crisis work planning and running evacuations, transport and shelter placement for displaced people.
+- **Credentials** — Emergency management or transport coordination certificates recorded separately with issuer and date.
+- **Authority** — The coordinator cannot order people to leave or commandeer vehicles; authority comes only from a functioning body or voluntary cooperation.
+- **Specialist training** — Hospital or care-home evacuation and hazardous-area evacuation require separately documented training.
+- **Advantage** — professional contact — A transit depot supervisor who lent buses during the evacuation and knows which drivers and vehicles remain. Information and introductions only; no vehicles, fuel or drivers are promised.
+
+#### O-239 · Emergency Shelter Manager (Q9, V3)
+
+- **Alternative skills** — Persuasion — Shelter managers resolving disputes among residents rely on persuasion.
+- **Experience** — Documented crisis work managing emergency shelters, including registration, sanitation and resident welfare.
+- **Credentials** — Shelter management or mass care certificates recorded separately with issuer and date.
+- **Authority** — Shelter rules bind residents only as far as the operating body and residents accept them; the manager cannot detain or expel without due process.
+- **Specialist training** — Medical shelter management or care of unaccompanied minors require separately documented training.
+- **Advantage** — institutional access — Manager's keys to the shelter's office, supply room and registration records in the school building used as a shelter. Office, supply room and records only while the shelter operates and the manager is appointed; no ownership of supplies or the building.
+
+#### O-240 · Relief Distribution Specialist (Q9, V5)
+
+- **Alternative skills** — Vehicle Operation — Relief distribution specialists who drive supply trucks and convoys between depots legitimately emphasize vehicle operation. Persuasion — Specialists negotiating fair-share rules with crowds and community leaders at distribution points legitimately rely on persuasion.
+- **Experience** — Documented relief work running food and supply distributions, including tally checks, queue control and loss reporting.
+- **Credentials** — Humanitarian logistics or food safety certificates recorded separately with the issuing body and date.
+- **Authority** — The specialist cannot requisition stock or decide eligibility alone; allocation authority rests with the operating agency or community body.
+- **Specialist training** — Cold-chain handling for medicines and infant-nutrition distribution require separately documented training.
+- **Advantage** — resource familiarity — Picking out usable relief stock: food within safe dates, intact packaging, water containers fit for drinking water, and blankets and hygiene supplies fit to issue. Obvious identifications only; damaged, relabelled or doubtful stock still requires checks, and nothing is supplied.
+
+#### O-241 · Community Rescue Worker (Q9, V1)
+
+- **Alternative skills** — Athletics — Community rescue workers who climb, carry and haul casualties across rubble legitimately emphasize athletics. Survival — Rescue workers operating in wild terrain and bad weather for long callouts emphasize survival.
+- **Experience** — Documented volunteer or paid rescue callouts, recording incident types, roles held and supervising team leaders.
+- **Credentials** — First aid, rope rescue or search certificates recorded separately with issuer, level and expiry.
+- **Authority** — The worker holds no power to enter property or order people away from a scene except through a functioning authority or consent.
+- **Specialist training** — Confined-space, swift-water and structural collapse rescue each require separately documented training and supervised exercises.
+- **Advantage** — professional contact — A former team leader from the volunteer rescue unit who still keeps the unit's callout list and can say who is reliable for rope or collapse work. Names and opinions only; the contact commands no team and cannot send anyone to an incident.
+
+#### O-242 · Crisis Communications Dispatcher (Q9, V4)
+
+- **Alternative skills** — Electronics — Dispatchers who maintain consoles, repeaters and backup radios legitimately emphasize electronics. Navigation — Dispatchers who direct units by map grid and landmark legitimately emphasize navigation.
+- **Experience** — Documented dispatch shifts handling emergency calls, unit tracking and incident logs under a supervisor.
+- **Credentials** — Emergency dispatch or amateur radio licences recorded separately with issuer, class and date.
+- **Authority** — The dispatcher relays assignments but cannot command responders; units act under their own chain of command.
+- **Specialist training** — Emergency medical call triage protocols and multi-agency incident command require separately documented training.
+- **Advantage** — practiced workflow — Fluent in a disciplined call-taking routine: location first, nature second, resources third, with read-back on every assignment. A habit of working, not equipment or a channel; gives no right to transmit on anyone's network.
+
+#### O-243 · Community Fire Warden (Q9, V2)
+
+- **Alternative skills** — Construction — Fire wardens who rebuild chimneys, firebreaks and safe hearths legitimately emphasize construction. Survival — Wardens who manage grass and brush fires around settlements emphasize survival skills.
+- **Experience** — Documented seasons of fire walks, hearth checks and drills in a named settlement, with incidents and outcomes recorded.
+- **Credentials** — Any surviving fire service papers or settlement warden appointments recorded separately with who issued them.
+- **Authority** — The warden advises households; any power to enforce fire rules comes only from the settlement's own council or custom.
+- **Specialist training** — Fighting fires in large or multi-storey buildings requires separately documented training with an experienced crew.
+- **Advantage** — mentor relationship — Learned from an older fire warden who still walks the lanes each autumn and will talk through how to judge a chimney, a hayrick or a cooking pit. Advice and judgement only; the mentor carries no office and cannot order anyone to change their hearth.
+
+#### O-244 · Settlement Emergency Coordinator (Q9, V3)
+
+- **Alternative skills** — Navigation — Settlement emergency coordinators who plan escape routes and refuges across the surrounding land legitimately emphasize navigation. Persuasion — Coordinators who must win cooperation from rival households and neighbours legitimately rely on persuasion.
+- **Experience** — Documented emergencies coordinated for a settlement, such as floods, raids or fires, with decisions and outcomes recorded.
+- **Credentials** — Any older emergency management papers or council appointments recorded separately with the appointing body.
+- **Authority** — The coordinator recommends; binding decisions belong to the council or assembly that appointed them, and lapse when it withdraws support.
+- **Specialist training** — Mass casualty planning and epidemic response require separately documented training with experienced practitioners.
+- **Advantage** — institutional access — Holds a seat at the settlement council's emergency table and access to its store ledgers and household rolls during declared emergencies. Seat and ledger access only while the council recognises the role; no personal right to stores or labour.
+
+#### O-245 · Rescue Specialist (Q9, V4)
+
+- **Alternative skills** — Athletics — Rescue specialists climbing ravines and carrying stretchers over long distances legitimately emphasize athletics. Navigation — Specialists working remote country by map and landmark emphasize navigation.
+- **Experience** — Documented rescues and searches in remote or ruined terrain, with roles, conditions and casualty outcomes recorded.
+- **Credentials** — Any surviving first aid or rescue papers recorded separately with issuer; settlement endorsements noted with who gave them.
+- **Authority** — The specialist cannot compel searchers or enter private ground without consent or a recognised settlement authority.
+- **Specialist training** — Cave rescue, swift-water rescue and rope work on cliffs each require separately documented training and supervised practice.
+- **Advantage** — practiced workflow — Works every search and rescue to the same pattern: scene safety, hasty search, casualty care, packaging, carry-out, with each stage called aloud. A drilled habit only; supplies no rope, stretcher or team and does not speed any roll.
+
+#### O-246 · Humanitarian Organizer (Q9, V1)
+
+- **Alternative skills** — Persuasion — Humanitarian organizers asking settlements to take in or feed refugees legitimately rely on persuasion. Survival — Organizers setting up camps for displaced families in open country legitimately emphasize survival and field shelter.
+- **Experience** — Documented relief work for displaced people in camps or settlements, including registration, distribution and volunteer teams.
+- **Credentials** — Any older humanitarian agency papers recorded separately; settlement letters of standing noted with who wrote them.
+- **Authority** — The organizer speaks for no settlement and cannot place refugees anywhere without the host community's agreement.
+- **Specialist training** — Child protection work and the care of injured or sick refugees require separately documented training.
+- **Advantage** — professional contact — A caravan trader who carries news between camps and knows which settlements have spare grain, cloth or shelter space this season. Information and introductions only; the trader gives nothing free and owes the organizer no goods.
+
+#### O-247 · Community Safety Inspector (Q9, V5)
+
+- **Experience** — Documented inspections of communal buildings, workshops and sanitation in named settlements, with findings recorded.
+- **Credentials** — Any surviving building or safety inspection papers recorded separately with issuer and date.
+- **Authority** — The inspector reports hazards; closing a building or ordering repairs belongs to the settlement council or the building's users.
+- **Advantage** — resource familiarity — Picking out sound repair and safety supplies: timber without rot, unrusted fixings, usable fire buckets and extinguishers, and rope fit to bear a load. Obvious identifications only; materials of unknown age or load rating still require checks, and nothing is supplied.
+
+#### O-248 · Disaster Recovery Coordinator (Q9, V3)
+
+- **Alternative skills** — Search — Recovery coordinators who walk damaged areas and assess losses first-hand legitimately emphasize search. Construction — Coordinators overseeing rebuilding of shelters and public structures legitimately emphasize construction.
+- **Experience** — Documented recovery projects across several settlements, recording damage assessments, plans, labour and outcomes.
+- **Credentials** — Any older disaster recovery or planning papers recorded separately; compact appointments noted with who made them.
+- **Authority** — The coordinator advises member settlements; decisions bind only through each settlement's own council and the compact's agreement.
+- **Specialist training** — Large-scale reclamation of contaminated or flooded land requires separately documented training with experienced specialists.
+- **Advantage** — institutional access — Holds a recognised place in the regional recovery compact, with access to its shared damage maps and reconstruction ledgers. Maps and ledgers only while the compact recognises the role; no authority over any settlement's labour or stores.
+
+#### O-249 · Burglar (Q10, V5)
+
+- **Experience** — Fictional history of property crime recorded as background, including any convictions, partners and areas worked.
+- **Credentials** — No credentials apply to the criminal work; any lawful trade papers, such as security or building work, are recorded separately.
+- **Authority** — A criminal past carries no authority; it gives no claim on fences, crews or territory beyond relationships established in play.
+- **Specialist training** — Any lawful specialist training, such as alarm installation or locksmithing, must be separately documented and is not implied by the background.
+- **Advantage** — resource familiarity — Picking out which household goods hold resale or barter value: jewellery, quality tools, small electronics and medicines, and spotting worthless imitations. Obvious identifications only; doubtful items still require checks, and it confers no means of entry and no right to any goods.
+
+#### O-250 · Con Artist (Q10, V4)
+
+- **Alternative skills** — Intimidation — Con artists who switch to pressure when charm fails legitimately use intimidation. Surveillance — Con artists who research marks' routines before approaching legitimately emphasize surveillance.
+- **Experience** — Fictional history of confidence schemes recorded as background, including notable victims, partners and any convictions.
+- **Credentials** — No credentials apply to confidence work; any lawful sales, acting or marketing qualifications are recorded separately.
+- **Authority** — Pretended authority is not authority; the character holds no office, licence or institutional standing from past deceptions.
+- **Specialist training** — Lawful skills such as stage performance or professional negotiation must be separately documented and are not implied by the background.
+- **Advantage** — practiced workflow — Reads people quickly: notes what they want to hear, what they fear and when attention drifts, and adjusts the conversation to match. A conversational habit only; no forged papers, no false identity and no bonus on any roll.
+
+#### O-251 · Smuggler (Q10, V1)
+
+- **Experience** — Fictional history of moving contraband recorded as background, including routes, partners, losses and any convictions.
+- **Specialist training** — Lawful specialist skills such as hazardous-goods transport must be separately documented and are not implied by the background.
+- **Advantage** — professional contact — A long-haul freight dispatcher who once looked the other way and still knows which routes, depots and border crossings run slow or lax. Information only; the dispatcher moves no cargo, forges no manifests and risks nothing personally.
+
+#### O-252 · Criminal Fixer (Q10, V1)
+
+- **Alternative skills** — Surveillance — Fixers who watch who meets whom before brokering a deal legitimately emphasize surveillance. Research — Fixers who check backgrounds before brokering deals legitimately emphasize research.
+- **Experience** — Fictional history of brokering deals between criminal parties recorded as background, including notable clients and disputes.
+- **Credentials** — No credentials apply to fixing; any lawful mediation, brokerage or legal-support qualifications are recorded separately.
+- **Authority** — A fixer's reputation gives no power to compel; parties honour arrangements only by choice or self-interest established in play.
+- **Specialist training** — Lawful skills such as formal mediation or paralegal work must be separately documented and are not implied by the background.
+- **Advantage** — professional contact — A bail clerk at the old courthouse who knows who is out, who owes whom and which lawyers take difficult clients. Information and introductions only; the clerk will not alter records or vouch for anyone.
+
+#### O-253 · Organized Crime Associate (Q10, V2)
+
+- **Alternative skills** — Intimidation — Associates who enforce agreements by pressure legitimately use intimidation. Search — Associates responsible for spotting informants and checking premises legitimately emphasize search.
+- **Experience** — Fictional history inside a criminal organisation recorded as background, including role, rank held and how the character left.
+- **Credentials** — No credentials apply; any lawful business management or security qualifications are recorded separately.
+- **Authority** — Former rank in an organisation confers nothing now; standing with any group must be re-established in play.
+- **Specialist training** — Lawful training such as business accounting or security management must be separately documented and is not implied.
+- **Advantage** — mentor relationship — Was brought up in the trade by an older associate, now retired, who still explains how organisations hold together and why they fall apart. Advice only; the mentor has no remaining crew, money or influence to lend.
+
+#### O-254 · Cybercriminal (Q10, V5)
+
+- **Experience** — Fictional history of online crime recorded as background, including handles used, associates and any convictions.
+- **Credentials** — No credentials apply; any lawful computing certifications are recorded separately with issuer and date.
+- **Specialist training** — Lawful specialist fields such as security auditing or forensics must be separately documented and are not implied.
+- **Advantage** — resource familiarity — Picking out usable computing hardware in salvage: working drives, laptops, routers, cables and power adapters, and spotting obviously dead or damaged units. Obvious identifications only; data recovery and whether a device works still require checks, and no access credentials come with it.
+
+#### O-255 · Illegal Gambling Operator (Q10, V5)
+
+- **Alternative skills** — Intimidation — Operators who collect debts by pressure legitimately use intimidation. Surveillance — Operators watching for cheats and informants legitimately emphasize surveillance.
+- **Experience** — Fictional history of running illegal games recorded as background, including venues, partners and debts.
+- **Credentials** — No credentials apply; any lawful bookkeeping or hospitality qualifications are recorded separately.
+- **Authority** — Running games conferred no authority; any claim on players, venues or debts must be established in play.
+- **Specialist training** — Lawful training such as accounting must be separately documented and is not implied by the background.
+
+#### O-256 · Fence (Q10, V1)
+
+- **Alternative skills** — Research — Fences who check provenance, catalogues and market prices legitimately emphasize research. Crafting — Fences who repair or alter goods before resale legitimately emphasize crafting.
+- **Experience** — Fictional history of buying and reselling stolen goods recorded as background, including suppliers, buyers and any convictions.
+- **Credentials** — No credentials apply; any lawful antiques, retail or valuation qualifications are recorded separately.
+- **Authority** — Being a known fence gives no claim on suppliers' goods; trading relationships must be established in play.
+- **Specialist training** — Lawful valuation of jewellery, art or antiques requires separately documented training.
+- **Advantage** — professional contact — A pawnbroker who still trades legitimately and will give an honest price estimate on goods without asking where they came from. Price opinions only; the pawnbroker buys nothing questionable and takes no risk for the character.
+
+#### O-257 · Black Market Trader (Q10, V3)
+
+- **Experience** — Fictional history of informal and black market trading recorded as background, including goods handled and partners.
+- **Credentials** — No credentials apply; any lawful market trading or retail qualifications are recorded separately.
+- **Authority** — A stall gives no authority over the market; rules bind only as far as stallholders and the camp accept them.
+- **Advantage** — institutional access — Has a recognised stall pitch at the camp's informal market and the stallholders' agreement on rules and dispute handling. Pitch and rules only while the market tolerates the trader; no stock, credit or protection.
+
+#### O-258 · Underground Fixer (Q10, V1)
+
+- **Alternative skills** — Surveillance — Underground fixers who watch meetings and movements legitimately emphasize surveillance. Search — Fixers who check claims and goods before brokering deals legitimately emphasize search.
+- **Experience** — Fictional history of brokering information and deals in the collapse recorded as background, including key contacts.
+- **Credentials** — No credentials apply; any lawful mediation or journalism qualifications are recorded separately.
+- **Authority** — A fixer's word binds no one; arrangements hold only as far as parties choose in play.
+- **Specialist training** — Formal mediation and records research require separately documented training.
+- **Advantage** — professional contact — A courier who runs messages between camps and knows which rumours have been checked and which are inventions. Rumour assessments only; the courier carries nothing for the fixer without payment and takes no sides.
+
+#### O-259 · Independent Smuggler (Q10, V5)
+
+- **Experience** — Fictional history of moving goods between camps in the collapse recorded as background, including routes and losses.
+- **Credentials** — No credentials apply; any lawful driving or mechanical licences are recorded separately.
+- **Authority** — Knowing routes gives no right of passage; tolls and permissions must be negotiated in play.
+- **Advantage** — resource familiarity — Picking out serviceable transport supplies: fuel that has not gone stale, spare tyres with safe tread, belts and hoses that fit common vehicles, and sound cargo straps. Obvious identifications only; fuel of unknown origin and worn parts still require checks, and no vehicle, fuel or passage comes with it.
+
+#### O-260 · Opportunistic Criminal (Q10, V4)
+
+- **Experience** — Fictional history of petty theft and opportunism in the collapse recorded as background, including any feuds created.
+- **Credentials** — No credentials apply; any lawful trade papers such as a craft apprenticeship are recorded separately.
+- **Authority** — Taking goods gives no ownership recognised by others; disputes over them are resolved in play.
+- **Specialist training** — Lawful craft or repair training must be separately documented and is not implied by the background.
+- **Advantage** — practiced workflow — Habitually checks every abandoned house for a usable store before moving on, working room by room and leaving no corner unchecked. A habit of looting order only; finds nothing that is not there and confers no right to the goods.
+
+#### O-261 · Criminal Organizer (Q10, V2)
+
+- **Alternative skills** — Intimidation — Criminal organizers who keep discipline by threat legitimately use intimidation. Surveillance — Organizers who watch rivals and members for betrayal legitimately emphasize surveillance.
+- **Experience** — Fictional history of running an illicit group in the collapse recorded as background, including size, territory and rivals.
+- **Credentials** — No credentials apply; any lawful management or union organizing records are recorded separately.
+- **Authority** — Leading a gang gives no authority recognised outside it; followers stay only as long as they choose in play.
+- **Specialist training** — Lawful training such as business management or mediation must be separately documented.
+- **Advantage** — mentor relationship — Was taught by an older gang leader, now settled, who explains how to share spoils fairly enough to keep followers loyal. Advice only; the mentor lends no followers, territory or reputation.
+
+#### O-262 · Black Market Merchant (Q10, V3)
+
+- **Alternative skills** — Scavenging — Black market merchants sourcing goods from ruins legitimately emphasize scavenging. Search — Merchants inspecting goods for faults and fakes legitimately emphasize search.
+- **Experience** — Fictional history of trading restricted goods at barter markets recorded as background, including suppliers and rivals.
+- **Credentials** — No credentials apply; any settlement trade tokens or letters are recorded separately with who issued them.
+- **Authority** — A token gives a stall, not authority; market rules bind only as the traders' circle agrees.
+- **Advantage** — institutional access — Holds a trader's token at the regional barter market, which grants a stall place and a voice in the traders' circle. Stall and voice only while the circle recognises the token; no stock, credit or protection.
+
+#### O-263 · Smuggler (Q10, V1)
+
+- **Experience** — Fictional history of moving goods between settlements outside agreed trade recorded as background, including routes and losses.
+- **Credentials** — No credentials apply; any settlement trade letters are recorded separately with who issued them.
+- **Advantage** — professional contact — A ferry keeper on the main river crossing who knows which caravans pass, when patrols come through and what they carry. Information only; the keeper ferries nothing free and will not hide goods.
+
+#### O-264 · Raider (Q10, V1)
+
+- **Experience** — Fictional history of raiding recorded as background, including group, victims, feuds and how the character left or stayed.
+- **Credentials** — No credentials apply; any settlement amnesty or pardon papers are recorded separately with who issued them.
+- **Authority** — A raiding past confers no authority; settlements may refuse the character entry, and standing must be earned in play.
+- **Specialist training** — Lawful skills such as guard duty or hunting must be separately documented.
+- **Advantage** — professional contact — A former raider who now farms at the edge of a settlement and will talk about which groups are dangerous and which can be bargained with. Information only; the contact rides with no one and offers no shelter.
+
+#### O-265 · Outlaw (Q10, V4)
+
+- **Experience** — Fictional history of living outside settlement law recorded as background, including why the character was outlawed.
+- **Credentials** — No credentials apply; any pardons or exile records are recorded separately with who issued them.
+- **Authority** — Outlawry removes rather than grants standing; any welcome must be earned in play.
+- **Specialist training** — Lawful skills such as hunting or trapping must be separately documented.
+
+#### O-266 · Criminal Broker (Q10, V1)
+
+- **Alternative skills** — Research — Criminal brokers who trade in verified information legitimately emphasize research. Surveillance — Brokers who gather information by watching people legitimately emphasize surveillance.
+- **Experience** — Fictional history of brokering information and illicit trade between settlements recorded as background, including clients.
+- **Credentials** — No credentials apply; any settlement letters of trade are recorded separately with who issued them.
+- **Authority** — A broker's deals bind no settlement; agreements hold only by the parties' choice in play.
+- **Specialist training** — Formal mediation and archival work require separately documented training.
+- **Advantage** — professional contact — A settlement archivist who trades in old maps and records and will say what is genuine and what is a forgery. Authenticity opinions only; the archivist sells nothing to the broker and keeps no secrets for them.
+
+#### O-267 · Underground Organizer (Q10, V2)
+
+- **Alternative skills** — Intimidation — Underground organizers who keep members in line by pressure legitimately use intimidation. Search — Organizers checking for informers and spies legitimately emphasize search.
+- **Experience** — Fictional history of organizing informal or illicit groups in settlements recorded as background, including members and rivals.
+- **Credentials** — No credentials apply; any settlement recognition is recorded separately with who gave it.
+- **Authority** — An underground group's rules bind only its members; it has no authority over the settlement around it.
+- **Specialist training** — Formal mediation and conflict resolution require separately documented training.
+- **Advantage** — mentor relationship — Learned from an older community organizer who holds no office but is trusted to settle quarrels across several hamlets. Advice and introductions only; the mentor lends no authority and will not settle disputes for the character.
+
+#### O-268 · Historian (Q11, V3)
+
+- **Alternative skills** — Search — Historians who work through uncatalogued boxes and field sites to find sources legitimately emphasize search. Communications — Historians who publish, lecture and broadcast their findings legitimately emphasize communications.
+- **Experience** — Documented research projects, publications or teaching in history, listing periods, archives used and supervisors.
+- **Credentials** — History degrees or postgraduate qualifications recorded separately with institution and year.
+- **Authority** — Academic standing gives no authority over archives, heritage sites or other researchers' work.
+- **Specialist training** — Palaeography, conservation of fragile documents and archival law require separately documented training.
+- **Advantage** — institutional access — Holds a reader's card and long-standing permission to use the county historical society's closed stacks and manuscript room. Reading-room access during opening hours only; no right to remove, copy restricted items or override the curator.
+
+#### O-269 · Archaeologist (Q11, V1)
+
+- **Alternative skills** — Construction — Archaeologists who shore trenches and reconstruct structures legitimately emphasize construction. Survival — Archaeologists working long seasons at remote sites legitimately emphasize survival. Forensics — Archaeologists analysing human remains and burial contexts legitimately emphasize forensics.
+- **Experience** — Documented excavation seasons, surveys and finds analysis, listing sites, roles and directors.
+- **Credentials** — Archaeology degrees and field school certificates recorded separately with institution and year.
+- **Authority** — Field experience grants no excavation permit or right to remove finds; those come from landowners or a functioning authority.
+- **Specialist training** — Human remains analysis, underwater archaeology and conservation of finds require separately documented training.
+- **Advantage** — professional contact — A former dig director who still holds site plans, finds registers and survey notes from several excavations across the region. Shares plans and notes only; holds no permits, crews or rights to any site.
+
+#### O-270 · Anthropologist (Q11, V4)
+
+- **Alternative skills** — Communications — Anthropologists who translate and publish across languages legitimately emphasize communications. Survival — Anthropologists living for long periods in remote communities legitimately emphasize survival.
+- **Experience** — Documented fieldwork in named communities, listing duration, research questions and supervisors.
+- **Credentials** — Anthropology degrees recorded separately with institution and year; ethics approvals noted with the approving body.
+- **Authority** — Research status gives no authority within any community and no right to its knowledge without consent.
+- **Specialist training** — Linguistic fieldwork and medical anthropology require separately documented training.
+- **Advantage** — practiced workflow — Enters new communities slowly: observes first, asks permission, keeps careful notes and checks interpretations with the people described. A method of approach only; gives no welcome, translator or right to stay in any community.
+
+#### O-271 · Professor (Q11, V2)
+
+- **Alternative skills** — Leadership — Professors who chair departments and lead research groups legitimately emphasize leadership. Communications — Professors who lecture widely and publish legitimately emphasize communications.
+- **Experience** — Documented university teaching and research, listing courses, students supervised and publications.
+- **Credentials** — Doctoral and professional teaching qualifications recorded separately with institution and year.
+- **Authority** — A professorship gives authority only within its institution while appointed; it carries no weight outside it.
+- **Advantage** — mentor relationship — Was supervised by a senior professor, now emeritus, who still reads drafts and advises on teaching difficult material to mixed audiences. Advice and reading only; the mentor holds no appointment power and cannot open any institution's doors.
+
+#### O-272 · Teacher (Q11, V4)
+
+- **Alternative skills** — Leadership — Teachers who run schools and lead staff legitimately emphasize leadership. Communications — Teachers who write materials and communicate with families legitimately emphasize communications.
+- **Experience** — Documented classroom teaching, listing age groups, subjects, schools and supervising staff.
+- **Credentials** — Teaching licences and degrees recorded separately with issuing body and year.
+- **Authority** — A teaching licence gives authority only in its school; it confers none over children or families elsewhere.
+- **Specialist training** — Special educational needs teaching and child safeguarding require separately documented training.
+- **Advantage** — practiced workflow — Plans every session the same way: a clear goal, a short demonstration, guided practice and a quick check of understanding. A teaching routine only; supplies no classroom, materials or pupils.
+
+#### O-273 · Librarian (Q11, V5)
+
+- **Alternative skills** — Communications — Librarians who run outreach and information services legitimately emphasize communications. Leadership — Librarians managing branches and volunteers legitimately emphasize leadership.
+- **Experience** — Documented library work, listing collections managed, reference services and supervisors.
+- **Credentials** — Library and information science degrees recorded separately with institution and year.
+- **Authority** — Library posts give authority only over their collections while appointed; no right to other institutions' holdings.
+- **Specialist training** — Rare book conservation and digital archive management require separately documented training.
+- **Advantage** — resource familiarity — Picking out the useful reference books in a mixed or damaged collection: current editions, complete sets and works with bindings sound enough to keep in use. Obvious identifications only; rare or fragile items still require checks, and it gives no access to closed libraries.
+
+#### O-274 · Archivist (Q11, V3)
+
+- **Alternative skills** — Crafting — Archivists who repair bindings and boxes legitimately emphasize crafting. Forensics — Archivists who assess forged or altered records legitimately emphasize forensics.
+- **Experience** — Documented archive work, listing collections, accessions processed and supervising archivists.
+- **Credentials** — Archives and records management qualifications recorded separately with institution and year.
+- **Authority** — An archive post gives authority only over its holdings while appointed; no right to records held elsewhere.
+- **Specialist training** — Conservation of fragile documents and photographs requires separately documented training.
+- **Advantage** — institutional access — Holds a key-holder role at the regional records office, with access to its strongrooms and accession registers. Strongroom access only while appointed; no right to remove records or bypass the office's rules.
+
+#### O-275 · Linguist (Q11, V1)
+
+- **Alternative skills** — Deception — Linguists who analyse false statements and disguised speech legitimately study deception. Leadership — Linguists leading translation teams legitimately emphasize leadership.
+- **Experience** — Documented language work, listing languages, translation or teaching projects and supervisors.
+- **Credentials** — Linguistics degrees and translation certifications recorded separately with issuer and year.
+- **Authority** — Language skill gives no authority to certify documents or speak for any party unless formally appointed.
+- **Specialist training** — Court or medical interpreting and sign language interpretation require separately documented training.
+- **Advantage** — professional contact — A court interpreter who knows which community members speak which languages and dialects in the region. Names and introductions only; the interpreter works for no one free and vouches for no translations.
+
+#### O-276 · Sociologist (Q11, V1)
+
+- **Alternative skills** — Leadership — Sociologists leading research teams and community projects legitimately emphasize leadership. Streetwise — Sociologists studying street life and informal economies legitimately emphasize streetwise.
+- **Experience** — Documented social research projects, listing methods, populations studied and supervisors.
+- **Credentials** — Sociology degrees recorded separately with institution and year; ethics approvals noted with the approving body.
+- **Authority** — Research standing gives no authority over communities or institutions studied.
+- **Specialist training** — Advanced statistical modelling and research with vulnerable groups require separately documented training.
+- **Advantage** — professional contact — A former survey director at a polling firm who still knows how to recruit respondents and design questionnaires for hard-to-reach groups. Advice only; the contact runs no surveys and lends no staff or data.
+
+#### O-277 · Political Scientist (Q11, V3)
+
+- **Alternative skills** — Communications — Political scientists who brief media and publish commentary legitimately emphasize communications. Streetwise — Political scientists studying local power networks legitimately emphasize streetwise.
+- **Experience** — Documented research, teaching or advisory work in political science, listing topics, institutions and supervisors.
+- **Credentials** — Political science degrees recorded separately with institution and year.
+- **Authority** — Academic or advisory status gives no governmental authority or right to speak for any body.
+- **Specialist training** — Electoral administration and diplomatic protocol require separately documented training.
+- **Advantage** — institutional access — Holds a visiting fellowship at a policy institute, with access to its library, briefing papers and seminar series. Library and seminars only while the fellowship lasts; no voice in policy or government.
+
+#### O-278 · Theologian (Q11, V5)
+
+- **Alternative skills** — Communications — Theologians who preach, publish and lecture legitimately emphasize communications. Leadership — Theologians who lead congregations or study groups legitimately emphasize leadership.
+- **Experience** — Documented theological study, teaching or ministry, listing traditions, institutions and supervisors.
+- **Credentials** — Theology degrees and any ordination recorded separately with issuing body and year.
+- **Authority** — Scholarship gives no religious authority; ordination binds only within its tradition.
+- **Specialist training** — Pastoral counselling and ancient language translation require separately documented training.
+- **Advantage** — resource familiarity — Picking out authentic religious texts, ritual objects and calendars of the region's traditions among salvaged or donated items. Obvious identifications only; disputed or unfamiliar texts still require study, and it gives no religious office or authority.
+
+#### O-279 · Knowledge Preservation Specialist (Q11, V4)
+
+- **Alternative skills** — Crafting — Preservation specialists binding and repairing books legitimately emphasize crafting. Electronics — Specialists recovering data from damaged devices legitimately emphasize electronics.
+- **Experience** — Documented work preserving records and references during the collapse, listing collections saved and methods.
+- **Credentials** — Library, archive or IT qualifications recorded separately with issuer and year.
+- **Authority** — Preservation work gives no ownership of collections or right to seize them.
+- **Specialist training** — Data recovery from damaged media and conservation of fragile documents require separately documented training.
+- **Advantage** — practiced workflow — Triage approach to knowledge: identifies what will be needed first, copies it to durable media and catalogues it before it degrades. A habit of work only; supplies no paper, printers or storage.
+
+#### O-280 · Emergency Educator (Q11, V2)
+
+- **Alternative skills** — Medicine — Emergency educators teaching first aid and hygiene legitimately emphasize medicine. Survival — Educators teaching practical survival skills legitimately emphasize survival.
+- **Experience** — Documented teaching or school leadership during emergencies, listing settings and learners.
+- **Credentials** — Teaching licences and school leadership certificates recorded separately with issuing body and year.
+- **Authority** — Educational roles give no authority over children or families except as parents and communities accept.
+- **Specialist training** — Child protection and trauma-informed teaching require separately documented training.
+- **Advantage** — mentor relationship — Learned from a veteran head teacher who ran schools through earlier disasters and still advises on keeping lessons going in shelters. Advice only; the mentor provides no school, staff or materials.
+
+#### O-281 · Crisis Social Researcher (Q11, V1)
+
+- **Alternative skills** — Resource Management — Crisis social researchers who assess needs and allocation legitimately emphasize resource management. Communications — Researchers who report findings to agencies and communities legitimately emphasize communications.
+- **Experience** — Documented social research in crisis settings, listing populations, methods and supervisors.
+- **Credentials** — Social science degrees recorded separately with institution and year; ethics approvals noted with the approving body.
+- **Authority** — Research gives no authority over displaced people, camps or relief decisions.
+- **Specialist training** — Research with children and trauma survivors requires separately documented training.
+- **Advantage** — professional contact — A relief agency field officer who shares displacement figures and camp locations gathered by aid teams. Figures and locations only; the officer provides no transport, supplies or agency authority.
+
+#### O-282 · Records Coordinator (Q11, V3)
+
+- **Alternative skills** — Leadership — Records coordinators running registration teams legitimately emphasize leadership. Resource Management — Coordinators linking records to rations and housing legitimately emphasize resource management.
+- **Experience** — Documented records work in camps or institutions, listing systems maintained and supervisors.
+- **Credentials** — Records management or clerical qualifications recorded separately with issuer and year.
+- **Authority** — Keeping records gives no power to decide eligibility, residence or rations.
+- **Specialist training** — Handling confidential medical or legal records requires separately documented training.
+- **Advantage** — institutional access — Keeps the camp's registration ledgers and has the coordinators' agreement to update and consult them. Ledger access only while coordinators recognise the role; no authority over residents.
+
+#### O-283 · Interpreter (Q11, V4)
+
+- **Alternative skills** — Leadership — Interpreters coordinating language teams legitimately emphasize leadership. Medicine — Interpreters working in clinics and field hospitals legitimately emphasize medicine.
+- **Experience** — Documented interpreting work, listing languages, settings and supervisors.
+- **Credentials** — Interpreting certifications recorded separately with issuing body and year.
+- **Authority** — Interpreting gives no authority; the interpreter speaks only for those who engage them.
+- **Specialist training** — Medical, legal and sign language interpreting require separately documented training.
+- **Advantage** — practiced workflow — Interprets in short chunks, checks meaning with both parties and flags cultural misunderstandings before they cause offence. A working habit only; gives no right to speak for any party.
+
+#### O-284 · Knowledge Keeper (Q11, V3)
+
+- **Alternative skills** — Crafting — Knowledge keepers binding and repairing books legitimately emphasize crafting. Communications — Keepers who teach and read aloud to the community legitimately emphasize communications.
+- **Experience** — Documented years keeping a settlement collection, listing works preserved and apprentices taught.
+- **Credentials** — Any surviving library or archive papers recorded separately; council appointments noted with who made them.
+- **Authority** — The keeper protects the collection but cannot deny the council access or claim ownership.
+- **Specialist training** — Repair of water-damaged books and making ink and paper require separately documented training.
+- **Advantage** — institutional access — Keeper of the settlement's book room, with the council's agreement to lend, copy and protect its contents. Book room keys only while the council recognises the role; the collection belongs to the settlement.
+
+#### O-285 · Settlement Teacher (Q11, V4)
+
+- **Alternative skills** — Leadership — Settlement teachers organizing schools and other teachers legitimately emphasize leadership. Agriculture — Teachers who build lessons around farm work legitimately emphasize agriculture.
+- **Experience** — Documented seasons of teaching in a settlement, listing pupils, subjects and results.
+- **Credentials** — Any surviving teaching papers recorded separately; council appointments noted with who made them.
+- **Authority** — The teacher instructs pupils by families' consent; no authority over children outside lessons.
+- **Specialist training** — Teaching children with disabilities requires separately documented training.
+- **Advantage** — practiced workflow — Teaches reading and arithmetic through everyday tasks such as tallying harvests, reading notices and measuring fields. A teaching method only; supplies no slates, books or pupils.
+
+#### O-286 · Vocational Instructor (Q11, V1)
+
+- **Alternative skills** — Crafting — Vocational instructors teaching craft trades legitimately emphasize crafting. Construction — Instructors teaching building trades legitimately emphasize construction.
+- **Experience** — Documented years training apprentices in trades, listing learners and their outcomes.
+- **Credentials** — Any trade or instructor papers recorded separately; guild or council recognition noted with who gave it.
+- **Authority** — The instructor directs training only; no authority over apprentices' families or workshops.
+- **Advantage** — professional contact — A master smith who takes apprentices and will tell the instructor which crafts are short of trained hands. Information only; the smith offers no apprenticeships or workshop space on the instructor's behalf.
+
+#### O-287 · Historian (Q11, V2)
+
+- **Alternative skills** — Communications — Historians who share history through storytelling and teaching legitimately emphasize communications. Search — Historians who search ruins for surviving records legitimately emphasize search.
+- **Experience** — Documented work collecting oral histories and surviving records in settlements, listing sources and projects.
+- **Credentials** — Any surviving academic papers recorded separately; council recognition noted with who gave it.
+- **Authority** — Historical knowledge gives no authority over communities or their memories.
+- **Specialist training** — Reading damaged pre-collapse documents requires separately documented training.
+- **Advantage** — mentor relationship — Learned from an elder who remembers the old world and the collapse, and helps the historian test oral accounts against each other. Advice only; the elder speaks only for themselves.
+
+#### O-288 · Settlement Archivist (Q11, V4)
+
+- **Alternative skills** — Communications — Archivists who read out records at council meetings and answer requests legitimately emphasize communications. Crafting — Archivists who make paper, ink and bindings legitimately emphasize crafting.
+- **Experience** — Documented years keeping settlement records, listing ledgers and censuses maintained.
+- **Credentials** — Any surviving archive papers recorded separately; council appointments noted with who made them.
+- **Authority** — The archivist records decisions but makes none; authority rests with the council.
+- **Specialist training** — Conservation of pre-collapse documents requires separately documented training.
+- **Advantage** — practiced workflow — Records every birth, death, land grant and agreement in the same ledger format with witnesses named. A record-keeping habit only; gives no authority to decide grants or disputes.
+
+#### O-289 · Cultural Scholar (Q11, V1)
+
+- **Alternative skills** — Communications — Cultural scholars who teach and perform traditions legitimately emphasize communications. Crafting — Scholars who preserve traditional crafts legitimately emphasize crafting.
+- **Experience** — Documented work recording community traditions, listing settlements and practices studied.
+- **Credentials** — Any surviving academic papers recorded separately; community recognition noted with who gave it.
+- **Authority** — Scholarship gives no authority over any community's traditions.
+- **Specialist training** — Recording sacred or restricted traditions requires separately documented permission and training.
+- **Advantage** — professional contact — A travelling storyteller who knows the customs, festivals and songs of many settlements in the region. Stories and introductions only; the storyteller speaks for no settlement.
+
+#### O-290 · Independent Scholar (Q11, V5)
+
+- **Alternative skills** — Crafting — Independent scholars who rebuild instruments and tools from old designs legitimately emphasize crafting. Scavenging — Scholars salvaging books and instruments legitimately emphasize scavenging.
+- **Experience** — Documented self-directed study and knowledge recovery, listing works studied and findings.
+- **Credentials** — Any surviving academic papers recorded separately; recognition from settlements noted with who gave it.
+- **Authority** — Independent scholarship gives no authority over settlements or collections.
+- **Advantage** — resource familiarity — Picking out surviving pre-collapse reference works in salvage: technical manuals, encyclopaedias and textbooks complete and legible enough to use. Obvious identifications only; whether a damaged copy is reliable still requires study, and it gives no claim on any collection.
+
+#### O-291 · Chef (Q12, V1)
+
+- **Alternative skills** — Leadership — Head chefs running a brigade of cooks under pressure legitimately emphasize leadership. Agriculture — Chefs who grow and source their own produce legitimately emphasize agriculture.
+- **Experience** — Documented kitchen work, listing restaurants, positions held from commis to head chef and supervising chefs.
+- **Credentials** — Culinary school diplomas and food hygiene certificates recorded separately with issuer and date.
+- **Authority** — A head chef's authority covers only the kitchen that employs them; it carries no weight elsewhere.
+- **Specialist training** — Pastry, butchery and allergen-safe catering each require separately documented training.
+- **Advantage** — professional contact — A produce wholesaler who supplied the chef's restaurant for years and still knows which growers and suppliers in the region are reliable. Names and opinions only; the wholesaler extends no credit and sets aside no stock for the chef.
+
+#### O-292 · Baker (Q12, V4)
+
+- **Alternative skills** — Agriculture — Bakers who grow and mill their own grain legitimately emphasize agriculture. Mechanics — Bakers who maintain mixers and ovens legitimately emphasize mechanics.
+- **Experience** — Documented baking work, listing bakeries, products and supervising bakers.
+- **Credentials** — Baking qualifications and food hygiene certificates recorded separately with issuer and date.
+- **Authority** — Running a bakery gives no authority over suppliers, customers or other businesses.
+- **Specialist training** — Commercial-scale production and allergen-free baking require separately documented training.
+- **Advantage** — practiced workflow — Works to a baker's rhythm: weighs everything, starts doughs on a schedule and judges proofing by look and feel rather than timers alone. A working routine only; supplies no oven, flour or yeast.
+
+#### O-293 · Butcher (Q12, V5)
+
+- **Alternative skills** — Animal Husbandry — Butchers who raise or select livestock legitimately emphasize animal husbandry. Survival — Butchers who process game in the field legitimately emphasize survival.
+- **Experience** — Documented butchery work, listing shops or plants, products and supervising butchers.
+- **Credentials** — Butchery qualifications and food hygiene certificates recorded separately with issuer and date.
+- **Authority** — A butcher has no authority over slaughter regulation, farms or markets.
+- **Specialist training** — Slaughter of live animals and curing of meat require separately documented training.
+
+#### O-294 · Restaurant Manager (Q12, V3)
+
+- **Alternative skills** — Science — Restaurant managers responsible for hygiene and food safety legitimately emphasize science. Communications — Managers handling bookings, suppliers and public relations legitimately emphasize communications.
+- **Experience** — Documented hospitality management, listing venues, staff led and supervisors.
+- **Credentials** — Hospitality management and licensing qualifications recorded separately with issuer and date.
+- **Authority** — A manager's authority covers only their venue and staff while employed.
+- **Specialist training** — Licensed bar management and large event catering require separately documented training.
+- **Advantage** — institutional access — Holds the keys and supplier accounts of the restaurant group's central store and kitchen. Store and accounts only while employed; no ownership of stock and no right to use it after the job ends.
+
+#### O-295 · Business Owner (Q12, V1)
+
+- **Alternative skills** — Leadership — Business owners who lead staff legitimately emphasize leadership. Communications — Owners who handle marketing and customer relations legitimately emphasize communications.
+- **Experience** — Documented business ownership, listing businesses, staff and trading history.
+- **Credentials** — Business licences and management qualifications recorded separately with issuer and date.
+- **Authority** — Owning a business gives authority only over its property and staff.
+- **Specialist training** — Regulated businesses such as pharmacies or bars require separately documented licences and training.
+- **Advantage** — professional contact — A local banker who knew the business's accounts and can say which other businesses were solvent before the crisis. Information only; the banker lends nothing and has no stake in the character's business.
+
+#### O-296 · Accountant (Q12, V4)
+
+- **Alternative skills** — Computing — Accountants working in accounting software and spreadsheets legitimately emphasize computing. Forensics — Accountants investigating fraud through financial records legitimately emphasize forensics.
+- **Experience** — Documented accounting work, listing firms, clients and supervising accountants.
+- **Credentials** — Professional accounting qualifications recorded separately with issuing body and date.
+- **Authority** — An accountant has no authority over a client's money or decisions beyond what an engagement grants.
+- **Specialist training** — Statutory audit and tax advice require separately documented qualifications and training.
+- **Advantage** — practiced workflow — Reconciles every account to source documents before trusting a balance, and notices quickly when figures have been massaged. An analytical habit only; gives no access to anyone's books.
+
+#### O-297 · Attorney (Q12, V2)
+
+- **Alternative skills** — Communications — Attorneys who draft pleadings and argue in court legitimately emphasize communications. Deception — Attorneys who test witness accounts for falsehood legitimately study deception.
+- **Experience** — Documented legal practice, listing areas of law, cases handled and supervising lawyers.
+- **Credentials** — Law degrees and bar admission recorded separately with jurisdiction and date.
+- **Authority** — Bar admission authorizes practice only in its jurisdiction and courts; it grants no power to arrest, judge or compel.
+- **Specialist training** — Criminal advocacy, family law and international law each require separately documented training.
+- **Advantage** — mentor relationship — Trained under a senior partner, now retired, who still discusses cases and how to argue fairly before any tribunal. Advice only; the mentor holds no practising certificate and cannot represent anyone.
+
+#### O-298 · Administrator (Q12, V3)
+
+- **Alternative skills** — Computing — Administrators managing databases and office systems legitimately emphasize computing. Communications — Administrators handling correspondence and phone lines legitimately emphasize communications.
+- **Experience** — Documented administrative work, listing offices, responsibilities and supervisors.
+- **Credentials** — Office administration and secretarial qualifications recorded separately with issuer and date.
+- **Authority** — Administrative roles carry no authority beyond what the employing organization delegates.
+- **Specialist training** — Handling confidential personnel or medical records requires separately documented training.
+- **Advantage** — institutional access — Holds administrative logins and filing cabinet keys for the office where they worked. Office records only while employed; no right to use them for private purposes.
+
+#### O-299 · Retail Worker (Q12, V5)
+
+- **Alternative skills** — Communications — Retail workers dealing with customers and suppliers legitimately emphasize communications. Surveillance — Retail workers trained in loss prevention legitimately emphasize surveillance.
+- **Experience** — Documented retail work, listing shops, roles and supervisors.
+- **Credentials** — Retail or customer service certificates recorded separately with issuer and date.
+- **Authority** — A retail job carries no authority over customers or stock beyond the employer's policies.
+- **Specialist training** — Pharmacy retail and licensed goods sales require separately documented training.
+
+#### O-300 · Warehouse Worker (Q12, V4)
+
+- **Alternative skills** — Vehicle Operation — Warehouse workers driving forklifts and delivery vans legitimately emphasize vehicle operation. Athletics — Warehouse workers lifting and moving heavy loads all shift legitimately emphasize athletics.
+- **Experience** — Documented warehouse work, listing sites, roles and shift supervisors.
+- **Credentials** — Forklift licences and manual handling certificates recorded separately with issuer and date.
+- **Authority** — A warehouse job carries no authority over stock or other workers beyond the employer's assignment.
+- **Specialist training** — Hazardous goods storage and cold-chain handling require separately documented training.
+- **Advantage** — practiced workflow — Stacks, labels and rotates stock so the oldest goes out first and nothing is buried or lost. A working habit only; gives no access to any warehouse or its contents.
+
+#### O-301 · Logistics Coordinator (Q12, V1)
+
+- **Alternative skills** — Vehicle Operation — Logistics coordinators who drive delivery runs themselves legitimately emphasize vehicle operation. Computing — Coordinators working in routing and tracking software legitimately emphasize computing. Navigation — Coordinators planning routes across regions legitimately emphasize navigation.
+- **Experience** — Documented logistics work, listing companies, supply chains managed and supervisors.
+- **Credentials** — Logistics and supply chain qualifications recorded separately with issuer and date.
+- **Authority** — Coordinating supply chains gives no authority over carriers, depots or goods beyond contracts.
+- **Specialist training** — Hazardous goods and international customs require separately documented training.
+- **Advantage** — professional contact — A rail freight planner who knows the region's depots, sidings and which yards hold idle wagons. Information only; the planner controls no trains or depots.
+
+#### O-302 · Truck Driver (Q12, V5)
+
+- **Alternative skills** — Mechanics — Truck drivers who handle their own roadside repairs legitimately emphasize mechanics. Navigation — Drivers planning unfamiliar routes without electronic aids legitimately emphasize navigation.
+- **Experience** — Documented commercial driving, listing employers, vehicle classes and routes driven.
+- **Credentials** — Commercial driving licences recorded separately with class, issuer and expiry.
+- **Authority** — A commercial licence grants no right to cargo, routes or vehicles beyond the employer's assignment.
+- **Specialist training** — Hazardous goods transport and oversize loads require separately documented training.
+- **Advantage** — resource familiarity — Picking out serviceable truck supplies: diesel that has not gone bad, tyres with safe tread, compatible filters and belts, and sound load straps. Obvious identifications only; contaminated fuel and worn parts still require checks, and no truck, fuel or right of passage comes with it.
+
+#### O-303 · Pilot (Q12, V3)
+
+- **Alternative skills** — Science — Pilots who read weather and plan flight conditions legitimately emphasize science. Navigation — Pilots navigating by chart and instrument legitimately emphasize navigation. Mechanics — Pilots who inspect and maintain their aircraft legitimately emphasize mechanics.
+- **Experience** — Documented flight hours, listing aircraft types, roles and supervising instructors.
+- **Credentials** — Pilot licences and type ratings recorded separately with issuer, class and expiry.
+- **Authority** — A pilot licence authorizes flying only under aviation rules; it grants no right to aircraft or airspace.
+- **Specialist training** — Instrument, night and rotary-wing flying each require separately documented training and ratings.
+- **Advantage** — institutional access — Holds a hangar key and logbook at the local airfield, with access to its fuel records and maintenance shed. Hangar and records only while recognised by the airfield; no ownership of aircraft or fuel.
+
+#### O-304 · Maritime Worker (Q12, V1)
+
+- **Alternative skills** — Navigation — Maritime workers navigating coastal and open water legitimately emphasize navigation. Mechanics — Maritime workers maintaining engines and pumps legitimately emphasize mechanics.
+- **Experience** — Documented maritime work, listing vessels, roles and supervising officers.
+- **Credentials** — Maritime certificates and boat licences recorded separately with issuer and date.
+- **Authority** — Maritime certificates authorize crew roles only; they grant no right to vessels or cargo.
+- **Specialist training** — Command of large vessels and diving work require separately documented training.
+- **Advantage** — professional contact — A harbourmaster who knows the region's ports, moorings and which vessels are still seaworthy. Information only; the harbourmaster assigns no berths or vessels to the character.
+
+#### O-305 · Artist (Q12, V1)
+
+- **Alternative skills** — Communications — Artists producing posters, signs and public messages legitimately emphasize communications. Science — Artists who make their own pigments and binders legitimately emphasize science.
+- **Experience** — Documented artistic work, listing exhibitions, commissions and teachers or studios.
+- **Credentials** — Art school degrees and diplomas recorded separately with institution and year.
+- **Authority** — Artistic reputation gives no authority over galleries, buyers or public spaces.
+- **Specialist training** — Art conservation and restoration of historic works require separately documented training.
+- **Advantage** — professional contact — A gallery owner who knows the region's artists, framers and art suppliers and which collectors still commission work. Introductions only; the owner buys nothing and promises no exhibitions.
+
+#### O-306 · Author (Q12, V4)
+
+- **Alternative skills** — Communications — Authors who give readings and broadcast interviews legitimately emphasize communications. Science — Authors writing on technical and scientific subjects legitimately emphasize science.
+- **Experience** — Documented writing work, listing publications, genres and editors.
+- **Credentials** — Writing degrees or journalism qualifications recorded separately with institution and year.
+- **Authority** — Authorship gives no authority over publishers, media or the people written about.
+- **Specialist training** — Investigative journalism and technical manual writing require separately documented training.
+- **Advantage** — practiced workflow — Drafts, revises and fact-checks systematically, keeping notes and sources organized so any claim can be traced back. A writing habit only; supplies no publisher, paper or audience.
+
+#### O-307 · Musician (Q12, V2)
+
+- **Alternative skills** — Communications — Musicians who promote shows and broadcast performances legitimately emphasize communications. Electronics — Musicians running their own sound systems legitimately emphasize electronics.
+- **Experience** — Documented musical work, listing performances, recordings and teachers or bands.
+- **Credentials** — Music degrees and grade examinations recorded separately with institution and year.
+- **Authority** — Musical reputation gives no authority over venues, audiences or other performers.
+- **Specialist training** — Instrument making and repair require separately documented training.
+- **Advantage** — mentor relationship — Learned from a veteran session musician who still teaches and knows how to hold an audience in any room. Advice only; the mentor lends no instruments or bookings.
+
+#### O-308 · Photographer (Q12, V5)
+
+- **Alternative skills** — Electronics — Photographers repairing cameras and flash units legitimately emphasize electronics. Forensics — Photographers documenting scenes for evidence legitimately emphasize forensics. Surveillance — Photographers working long-lens observation legitimately emphasize surveillance.
+- **Experience** — Documented photography work, listing clients, publications and studios.
+- **Credentials** — Photography degrees or diplomas recorded separately with institution and year.
+- **Authority** — Photography gives no right to enter property or photograph people without consent.
+- **Advantage** — resource familiarity — Picking out usable photographic supplies: working batteries and memory cards, film not fogged by heat, and lenses free of fungus or scratches. Obvious identifications only; doubtful film and damaged electronics still require checks, and nothing is supplied.
+
+#### O-309 · Social Worker (Q12, V1)
+
+- **Alternative skills** — Medicine — Social workers supporting people with health needs legitimately emphasize medicine. Streetwise — Social workers in street outreach legitimately emphasize streetwise. Communications — Social workers liaising across agencies legitimately emphasize communications.
+- **Experience** — Documented social work, listing agencies, case loads and supervisors.
+- **Credentials** — Social work degrees and registration recorded separately with issuing body and year.
+- **Authority** — Social work registration grants no power to remove children or detain anyone without a functioning legal process.
+- **Specialist training** — Child protection and mental health crisis work require separately documented training.
+- **Advantage** — professional contact — A former colleague at a family support charity who knows which shelters and community groups still help vulnerable people. Information only; the colleague provides no placements or funding.
+
+#### O-310 · Clergy Member (Q12, V3)
+
+- **Alternative skills** — Leadership — Clergy leading congregations and volunteer groups legitimately emphasize leadership. Medicine — Clergy who serve as hospital and hospice chaplains legitimately emphasize medicine. Communications — Clergy who preach and broadcast services legitimately emphasize communications.
+- **Experience** — Documented ministry, listing congregations served, roles and supervising clergy.
+- **Credentials** — Ordination and theological qualifications recorded separately with the ordaining body and year.
+- **Authority** — Religious authority binds only within the tradition and congregation that recognise it.
+- **Specialist training** — Hospital chaplaincy and bereavement counselling require separately documented training.
+- **Advantage** — institutional access — Holds the keys to the parish hall and church, with the congregation's agreement to use them for gatherings and care. Building access only while the congregation recognises the role; no ownership of the property.
+
+#### O-311 · Homemaker (Q12, V4)
+
+- **Alternative skills** — Agriculture — Homemakers who keep gardens and preserve produce legitimately emphasize agriculture. Leadership — Homemakers organizing family members and neighbours legitimately emphasize leadership.
+- **Experience** — Documented years of household management and caregiving, listing household size and responsibilities.
+- **Credentials** — Any childcare, first aid or nutrition certificates recorded separately with issuer and date.
+- **Authority** — Running a household gives no authority over other households or community resources.
+- **Specialist training** — Caring for people with disabilities or serious illness requires separately documented training.
+- **Advantage** — practiced workflow — Runs a household to a weekly plan of meals, cleaning, repairs and budgets, spotting shortages before they become emergencies. A household routine only; supplies no stores, tools or home.
+
+#### O-312 · Student (Q12, V3)
+
+- **Alternative skills** — Science — Students in science courses legitimately emphasize science. Communications — Students in media and language courses legitimately emphasize communications. Athletics — Students in competitive sport legitimately emphasize athletics.
+- **Experience** — Documented study, listing courses, institutions and supervising tutors.
+- **Credentials** — Exam results and any diplomas recorded separately with institution and year.
+- **Authority** — Student status gives no authority; it establishes study, not a profession.
+- **Advantage** — institutional access — Holds a student card for the university library and labs during term. Library and lab access only while enrolled and during term; no right to equipment or materials.
+
+#### O-313 · General Laborer (Q12, V1)
+
+- **Alternative skills** — Resource Management — Laborers who run site stores and tool cribs legitimately emphasize resource management. Endurance — Laborers working long shifts in hard conditions legitimately emphasize endurance. Mechanics — Laborers maintaining site machinery legitimately emphasize mechanics.
+- **Experience** — Documented manual labor, listing sites, employers and supervisors.
+- **Credentials** — Site safety cards and plant licences recorded separately with issuer and date.
+- **Authority** — Labor experience gives no authority over sites, crews or materials.
+- **Specialist training** — Scaffolding, demolition and machinery operation require separately documented training.
+- **Advantage** — professional contact — A site foreman who hired the laborer on many jobs and knows which builders, yards and crews are still working. Introductions only; the foreman offers no jobs or tools.
+
+#### O-314 · Government Administrator (Q12, V3)
+
+- **Alternative skills** — Communications — Government administrators handling public enquiries legitimately emphasize communications. Computing — Administrators working in government databases legitimately emphasize computing.
+- **Experience** — Documented public sector work, listing departments, responsibilities and supervisors.
+- **Credentials** — Public administration qualifications recorded separately with institution and year.
+- **Authority** — Public office authority lapses when the government that conferred it ceases to function.
+- **Specialist training** — Emergency management and electoral administration require separately documented training.
+- **Advantage** — institutional access — Holds a civil service pass to the council offices, with access to planning maps and public records during working hours. Office access only while employed; no authority over policy or other departments.
+
+#### O-315 · Unemployed (Q12, V1)
+
+- **Experience** — Documented work and life history before unemployment, listing jobs, informal work and self-directed learning.
+- **Credentials** — Any credentials from previous work or courses recorded separately with issuer and date.
+- **Authority** — Unemployed status gives no authority and does not establish a profession.
+- **Specialist training** — Specialist skills from past jobs require separately documented training before they apply.
+- **Advantage** — professional contact — A neighbour or former workmate from documented past jobs who can vouch for the character's reliability and skills. A reference only; the contact offers no work, money or authority.
+
+#### O-316 · Retiree (Q12, V2)
+
+- **Experience** — Documented career and life history before retirement, listing professions, roles and years.
+- **Credentials** — Credentials from the previous profession recorded separately with issuer and date, noting any lapsed licences.
+- **Authority** — Retirement ends professional authority; former titles confer nothing now.
+- **Specialist training** — Specialist skills from the former profession require documented training and may need refreshing.
+- **Advantage** — mentor relationship — Former colleagues from the retiree's long career who still respect their judgement and will discuss old cases or methods. Advice only; former colleagues provide no jobs, equipment or authority.
+
+#### O-317 · Emergency Kitchen Manager (Q12, V4)
+
+- **Alternative skills** — Science — Emergency kitchen managers responsible for hygiene and safe storage legitimately emphasize science. Leadership — Managers directing volunteer kitchen crews legitimately emphasize leadership.
+- **Experience** — Documented emergency or institutional catering, listing sites, meals served daily and supervisors.
+- **Credentials** — Food hygiene and catering management certificates recorded separately with issuer and date.
+- **Authority** — Running an emergency kitchen gives no authority over food stores or rationing decisions beyond the operating body's delegation.
+- **Specialist training** — Therapeutic feeding and allergen-safe mass catering require separately documented training.
+- **Advantage** — practiced workflow — Plans mass meals backwards from headcount and stock: portions first, then batches, then staffing, then service times. A planning habit only; supplies no kitchen, food or staff.
+
+#### O-318 · Community Cook (Q12, V1)
+
+- **Alternative skills** — Leadership — Community cooks organizing kitchen volunteers legitimately emphasize leadership. Agriculture — Cooks who tend kitchen gardens legitimately emphasize agriculture.
+- **Experience** — Documented cooking for communities, shelters or large households, listing settings and numbers fed.
+- **Credentials** — Food hygiene certificates recorded separately with issuer and date.
+- **Authority** — Cooking for the community gives no authority over food stores or who is fed.
+- **Specialist training** — Cooking for infants, the sick or people with allergies requires separately documented training.
+- **Advantage** — professional contact — A farmer on the edge of the camp who trades vegetables and eggs and knows which neighbours have food to spare. Trade and information only; the farmer gives nothing free and owes the cook nothing.
+
+#### O-319 · Food Preservation Specialist (Q12, V5)
+
+- **Alternative skills** — Mechanics — Food preservation specialists maintaining refrigeration and canning equipment legitimately emphasize mechanics. Agriculture — Specialists working with growers to time harvests legitimately emphasize agriculture.
+- **Experience** — Documented food preservation work, listing methods, quantities and supervisors.
+- **Credentials** — Food hygiene and preservation certificates recorded separately with issuer and date.
+- **Authority** — Preservation expertise gives no authority over food stores or their distribution.
+- **Specialist training** — Pressure canning of low-acid foods and meat curing require separately documented training.
+- **Advantage** — resource familiarity — Knows which foods can be canned, dried, salted or fermented safely and how long each keeps. Knowledge only; supplies no jars, salt or storage.
+
+#### O-320 · Emergency Logistics Coordinator (Q12, V3)
+
+- **Alternative skills** — Vehicle Operation — Emergency logistics coordinators driving convoys legitimately emphasize vehicle operation. Navigation — Coordinators planning routes across damaged regions legitimately emphasize navigation.
+- **Experience** — Documented emergency logistics work, listing operations, supplies moved and supervisors.
+- **Credentials** — Logistics or emergency management certificates recorded separately with issuer and date.
+- **Authority** — Coordinating logistics gives no authority to requisition vehicles or supplies.
+- **Specialist training** — Hazardous goods transport and medical supply chains require separately documented training.
+- **Advantage** — institutional access — Holds a seat on the regional relief committee, with access to its depot maps and vehicle lists. Seat and records only while the committee recognises the role; no ownership of vehicles or stock.
+
+#### O-321 · Independent Transporter (Q12, V1)
+
+- **Alternative skills** — Mechanics — Independent transporters maintaining their own vehicles legitimately emphasize mechanics. Navigation — Transporters picking routes across damaged roads legitimately emphasize navigation.
+- **Experience** — Documented transport work, listing vehicles, routes and clients.
+- **Credentials** — Driving licences recorded separately with class, issuer and expiry.
+- **Authority** — Independent transport gives no right to routes, fuel or cargo beyond agreements.
+- **Specialist training** — Hazardous goods and passenger transport require separately documented training.
+- **Advantage** — professional contact — A mechanic at the old bus depot who keeps vehicles running and knows who still has spare parts. Information only; the mechanic provides no vehicles, parts or fuel.
+
+#### O-322 · Community Organizer (Q12, V1)
+
+- **Alternative skills** — Communications — Community organizers running notice boards, newsletters and meetings legitimately emphasize communications. Medicine — Organizers coordinating care for vulnerable neighbours legitimately emphasize medicine.
+- **Experience** — Documented community organizing in the crisis, listing groups formed, volunteers coordinated and projects run.
+- **Credentials** — Any community development or volunteer management certificates recorded separately with issuer and date.
+- **Authority** — Organizing neighbours gives no authority over them; cooperation is voluntary and can be withdrawn.
+- **Specialist training** — Safeguarding vulnerable adults and children requires separately documented training.
+- **Advantage** — professional contact — The caretaker of the neighbourhood community centre, who knows which residents have useful skills and who needs help. Names and introductions only; the caretaker controls no supplies and speaks for no one.
+
+#### O-323 · Relief Administrator (Q12, V4)
+
+- **Alternative skills** — Computing — Relief administrators working in databases and spreadsheets legitimately emphasize computing. Leadership — Administrators supervising registration and distribution teams legitimately emphasize leadership.
+- **Experience** — Documented relief administration in the crisis, listing operations, records kept and supervisors.
+- **Credentials** — Administration or accounting certificates recorded separately with issuer and date.
+- **Authority** — Administering relief gives no power to decide eligibility or allocations beyond the operating body's delegation.
+- **Specialist training** — Handling confidential personal and medical records requires separately documented training.
+- **Advantage** — practiced workflow — Logs every relief transaction at the moment it happens, with signatures, so accounts can be checked later by anyone. A record-keeping habit only; gives no authority over relief stocks.
+
+#### O-324 · Independent Merchant (Q12, V5)
+
+- **Alternative skills** — Vehicle Operation — Independent merchants moving goods by van or truck legitimately emphasize vehicle operation. Streetwise — Merchants trading in informal markets legitimately emphasize streetwise.
+- **Experience** — Documented trading in the crisis, listing goods, markets and partners.
+- **Credentials** — Any business or trading licences recorded separately with issuer and date.
+- **Authority** — Trading gives no authority over markets, gatekeepers or other traders; each deal stands only on the parties' agreement.
+- **Specialist training** — Trading medicines or fuel safely requires separately documented knowledge.
+
+#### O-325 · Community Caregiver (Q12, V2)
+
+- **Alternative skills** — Leadership — Community caregivers organizing care rotas legitimately emphasize leadership. Agriculture — Caregivers growing food and herbs for those they look after legitimately emphasize agriculture.
+- **Experience** — Documented caregiving in the crisis, listing people cared for, households and supervisors.
+- **Credentials** — Care worker or first aid certificates recorded separately with issuer and date.
+- **Authority** — Caregiving gives no authority over dependants' families or medical decisions.
+- **Specialist training** — Nursing tasks such as wound care or medication management require separately documented training.
+- **Advantage** — mentor relationship — Learned from a district nurse who visited housebound people for years and still advises on caring with few supplies. Advice only; the nurse supplies no medicines or equipment.
+
+#### O-326 · Displaced Civilian (Q12, V1)
+
+- **Experience** — Documented work and life history before displacement, listing previous occupations and informal work since.
+- **Credentials** — Credentials from previous work recorded separately with issuer and date, noting any lost papers.
+- **Authority** — Displaced status gives no authority and does not establish a profession.
+- **Specialist training** — Specialist skills from past occupations require documented training before they apply.
+- **Advantage** — professional contact — A fellow evacuee from the same home town who can vouch for the character's documented past work and reliability. A reference only; the contact offers no shelter, goods or authority.
+
+#### O-327 · Crisis Administrator (Q12, V3)
+
+- **Alternative skills** — Communications — Crisis administrators issuing public notices legitimately emphasize communications. Medicine — Administrators coordinating public health measures legitimately emphasize medicine.
+- **Experience** — Documented crisis governance work, listing councils, services run and supervisors.
+- **Credentials** — Public administration or local government qualifications recorded separately with issuing institution and year.
+- **Authority** — Interim appointments carry authority only as long as the appointing council and residents accept them.
+- **Specialist training** — Emergency public health measures require separately documented training.
+- **Advantage** — institutional access — Holds an appointment from the interim council, with access to its records, meeting room and messenger rota. Records and meetings only while the council recognises the appointment; no personal command.
+
+#### O-328 · Community Counselor (Q12, V4)
+
+- **Alternative skills** — Leadership — Community counselors running support groups legitimately emphasize leadership. Communications — Counselors who run helplines and notices legitimately emphasize communications.
+- **Experience** — Documented counselling or support work in the crisis, listing settings, groups and supervisors.
+- **Credentials** — Counselling certificates recorded separately with issuer and date.
+- **Authority** — Counselling gives no authority over clients and no power to detain anyone.
+- **Specialist training** — Treating serious mental illness and trauma therapy require separately documented clinical training.
+- **Advantage** — practiced workflow — Listens first, names feelings back and agrees one practical next step before ending each conversation. A counselling habit only; gives no authority and no clinical role.
+
+#### O-329 · Settlement Cook (Q12, V3)
+
+- **Alternative skills** — Science — Settlement cooks responsible for safe storage and hygiene legitimately emphasize science. Leadership — Cooks directing kitchen helpers at harvest feasts legitimately emphasize leadership.
+- **Experience** — Documented seasons cooking for a settlement's communal meals, listing numbers fed and reserves managed.
+- **Credentials** — Any surviving catering papers recorded separately; council recognition of the kitchen role noted with who gave it.
+- **Authority** — The cook draws from the reserve only within the council's limits and decides nothing about rationing policy.
+- **Specialist training** — Feeding the sick, infants or people with food intolerances requires separately documented training.
+- **Advantage** — institutional access — Runs the settlement's long hall kitchen, with the council's leave to draw from the common food reserve for communal meals. Kitchen and agreed draws only; the reserve belongs to the settlement and the council sets the limits.
+
+#### O-330 · Baker (Q12, V4)
+
+- **Alternative skills** — Mechanics — Bakers who maintain mills and mixing gear legitimately emphasize mechanics. Construction — Bakers who build and repair clay and brick ovens legitimately emphasize construction.
+- **Experience** — Documented seasons baking for a settlement, listing products, oven types and masters learned from.
+- **Credentials** — Any surviving baking papers recorded separately; recognition by the settlement noted with who gave it.
+- **Authority** — Baking gives no authority over grain stores, mills or their allocation.
+- **Specialist training** — Running a water or wind mill requires separately documented training.
+- **Advantage** — practiced workflow — Starts the oven fire before dawn, judges heat by hand and sets bake order by what each loaf needs. A baking routine only; supplies no oven, grain or fuel.
+
+#### O-331 · Butcher (Q12, V5)
+
+- **Alternative skills** — Animal Husbandry — Butchers who choose and raise animals for slaughter legitimately emphasize animal husbandry. Survival — Butchers processing game brought in by hunters legitimately emphasize survival.
+- **Experience** — Documented seasons of slaughter and butchery for a settlement, listing animals processed and masters learned from.
+- **Credentials** — Any surviving butchery papers recorded separately; settlement recognition noted with who gave it.
+- **Authority** — Butchery gives no authority over herds, hunts or meat allocation.
+- **Specialist training** — Slaughter of large animals and tanning hides require separately documented training.
+- **Advantage** — resource familiarity — Picking out sound settlement butchery supplies: cleavers fit for use, curing salt, smokehouse wood that will not taint meat, and clean gut for casings. Obvious identifications only; carcasses of doubtful health still require checks, and no animals, salt or smokehouse come with it.
+
+#### O-332 · Food Preserver (Q12, V2)
+
+- **Alternative skills** — Science — Food preservers testing acidity and spoilage legitimately emphasize science. Construction — Preservers building smokehouses and drying sheds legitimately emphasize construction.
+- **Experience** — Documented seasons preserving settlement harvests, listing foods, methods and quantities.
+- **Credentials** — Any surviving food preservation papers recorded separately; settlement recognition noted with who gave it.
+- **Authority** — Preserving food gives no authority over its storage or distribution.
+- **Specialist training** — Preserving low-acid vegetables and meat safely requires separately documented training.
+- **Advantage** — mentor relationship — Learned from an old woman who kept a village through hard winters with jars, crocks and drying racks, and still checks the preserver's work. Advice only; the mentor supplies no jars, salt or storage.
+
+#### O-333 · Merchant (Q12, V1)
+
+- **Alternative skills** — Navigation — Merchants travelling between settlements by trail legitimately emphasize navigation. Animal Husbandry — Merchants who keep pack animals legitimately emphasize animal husbandry.
+- **Experience** — Documented trading between settlements, listing goods, partners and markets attended.
+- **Credentials** — Any settlement trade tokens or letters recorded separately with who issued them.
+- **Authority** — A merchant has no authority over markets; prices and rules follow each market's custom.
+- **Specialist training** — Trading in medicines or tools requiring judgement of quality needs separately documented knowledge.
+- **Advantage** — professional contact — A ferry family who carry traders across the river and know which settlements want what goods this season. Information only; the family ferries nobody free and takes no part in trade.
+
+#### O-334 · Caravan Master (Q12, V3)
+
+- **Alternative skills** — Navigation — Caravan masters choosing routes across wild country legitimately emphasize navigation. Leadership — Masters commanding drivers, guards and travellers legitimately emphasize leadership. Animal Husbandry — Masters responsible for draught animals legitimately emphasize animal husbandry.
+- **Experience** — Documented caravans led between settlements, listing routes, sizes and losses.
+- **Credentials** — Any caravan charters or letters recorded separately with the issuing settlements.
+- **Authority** — A caravan master directs travellers by agreement; no authority over settlements or other caravans.
+- **Specialist training** — Escort command and river crossings with animals require separately documented training.
+- **Advantage** — institutional access — Holds a caravan charter from three allied settlements, with use of their waystations and stabling. Waystations and stabling only while the settlements honour the charter; no right to their goods or guards.
+
+#### O-335 · Teamster (Q12, V4)
+
+- **Alternative skills** — Navigation — Teamsters picking routes for heavy wagons legitimately emphasize navigation. Endurance — Teamsters walking long days beside their teams legitimately emphasize endurance.
+- **Experience** — Documented work driving animal teams, listing animals, routes and loads hauled.
+- **Credentials** — Any surviving driving or animal care papers recorded separately with who issued them.
+- **Authority** — Driving a team gives no authority over cargo owners or routes beyond agreements.
+- **Specialist training** — Treating injured animals and shoeing horses require separately documented training.
+- **Advantage** — practiced workflow — Checks harness, hooves and loads at every halt and rests animals before they tire. A habit of care only; supplies no animals, wagons or feed.
+
+#### O-336 · Boatman (Q12, V5)
+
+- **Alternative skills** — Science — Boatmen reading weather and water conditions legitimately emphasize science. Navigation — Boatmen navigating unfamiliar waters legitimately emphasize navigation.
+- **Experience** — Documented work handling boats on rivers or coasts, listing vessels, routes and cargo.
+- **Credentials** — Any surviving boating papers recorded separately; settlement recognition noted with who gave it.
+- **Authority** — Boat handling gives no authority over waterways, cargo or passengers beyond agreements.
+- **Specialist training** — Open sea sailing and diving require separately documented training.
+- **Advantage** — resource familiarity — Picking out sound river-boat supplies: oars, caulking, pitch, rope and timber fit for repairing small craft. Obvious identifications only; rotted timber and doubtful rope still require checks, and no boat, crew or right of passage comes with it.
+
+#### O-337 · Quartermaster (Q12, V3)
+
+- **Alternative skills** — Agriculture — Quartermasters planning stores around harvest cycles legitimately emphasize agriculture. Search — Quartermasters inspecting stores for rot, pests and theft legitimately emphasize search.
+- **Experience** — Documented seasons managing a settlement's stores, listing goods, issues and audits.
+- **Credentials** — Any surviving stores or logistics papers recorded separately; council appointments noted with who made them.
+- **Authority** — The quartermaster issues stores only under council rules and cannot change allocations alone.
+- **Advantage** — institutional access — Holds the keys to the settlement storehouse and its tally boards, by appointment of the council. Storehouse keys only while appointed; the stores belong to the settlement and issues follow council rules.
+
+#### O-338 · Settlement Administrator (Q12, V4)
+
+- **Alternative skills** — Communications — Settlement administrators issuing notices and announcements legitimately emphasize communications. Search — Administrators inspecting settlement works and services legitimately emphasize search.
+- **Experience** — Documented seasons administering a settlement, listing services run, records kept and councils served.
+- **Credentials** — Any surviving public administration papers recorded separately; council appointments noted with who made them.
+- **Authority** — The administrator carries out council decisions; authority comes only from the council and lapses with its support.
+- **Specialist training** — Settlement law-making and dispute adjudication require separately documented training or appointment.
+- **Advantage** — practiced workflow — Brings every council matter forward the same way: written proposal, notice to residents, hearing, vote and record. A procedural habit only; gives no vote or authority of its own.
+
+#### O-339 · Community Leader (Q12, V2)
+
+- **Alternative skills** — Communications — Community leaders addressing assemblies legitimately emphasize communications. Medicine — Leaders responsible for settlement health decisions legitimately emphasize medicine.
+- **Experience** — Documented leadership of a settlement or group, listing roles, decisions and terms served.
+- **Credentials** — Any surviving leadership papers recorded separately; settlement recognition noted with who gave it.
+- **Authority** — A leader's authority rests on the community's consent and ends when that consent is withdrawn.
+- **Specialist training** — Settlement defence command and diplomacy require separately documented training.
+- **Advantage** — mentor relationship — Learned from a founding elder of the settlement who still advises on keeping factions together. Advice only; the elder lends no authority or followers.
+
+#### O-340 · Mediator (Q12, V1)
+
+- **Alternative skills** — Communications — Mediators recording and announcing agreements legitimately emphasize communications. Streetwise — Mediators working among rival factions and traders legitimately emphasize streetwise.
+- **Experience** — Documented mediation of disputes within or between settlements, listing cases and outcomes.
+- **Credentials** — Any surviving mediation papers recorded separately; settlement recognition noted with who gave it.
+- **Authority** — A mediator proposes; agreements bind only the parties who accept them.
+- **Advantage** — professional contact — A respected elder in each of two neighbouring settlements who trust the mediator and will bring disputants to the table. Introductions only; the elders bind no one to accept the mediator's proposals.
+
+#### O-341 · Innkeeper (Q12, V3)
+
+- **Alternative skills** — Science — Innkeepers responsible for food safety and hygiene legitimately emphasize science. Agriculture — Innkeepers growing produce for their kitchen legitimately emphasize agriculture.
+- **Experience** — Documented seasons keeping an inn or guesthouse, listing guests, services and staff.
+- **Credentials** — Any surviving hospitality papers recorded separately; council recognition noted with who gave it.
+- **Authority** — The innkeeper sets house rules only; no authority over travellers outside the inn.
+- **Specialist training** — Caring for sick travellers requires separately documented training.
+- **Advantage** — institutional access — Keeps the settlement's guesthouse, with the council's agreement to lodge travellers and collect agreed fees. Guesthouse use only while the council recognises the role; no authority over guests beyond house rules.
+
+#### O-342 · General Laborer (Q12, V1)
+
+- **Alternative skills** — Resource Management — Settlement laborers who keep communal tool stores and work rosters legitimately emphasize resource management. Agriculture — Laborers working harvests and field clearance legitimately emphasize agriculture. Endurance — Laborers working long days in heat and cold legitimately emphasize endurance.
+- **Experience** — Documented seasons of labour on settlement works and farms, listing projects and foremen.
+- **Credentials** — Any surviving trade or safety papers recorded separately; settlement endorsements noted with who gave them.
+- **Authority** — Labouring gives no authority over settlement works, crews or materials; tasks come from the foreman who hires.
+- **Specialist training** — Building walls, roofs and earthworks unsupervised requires separately documented training.
+- **Advantage** — professional contact — A builder who hires day labour for settlement works and knows which crews need hands each season. Introductions only; the builder promises no work or pay.
+
+#### O-343 · Community Caregiver (Q12, V4)
+
+- **Alternative skills** — Agriculture — Caregivers growing herbs and food for those in care legitimately emphasize agriculture. Leadership — Caregivers organizing rotas of family helpers legitimately emphasize leadership.
+- **Experience** — Documented seasons caring for children, elders or disabled residents, listing households and needs.
+- **Credentials** — Any surviving care papers recorded separately; settlement recognition noted with who gave it.
+- **Authority** — Caregiving gives no authority over dependants' families or healing decisions.
+- **Specialist training** — Midwifery and wound care require separately documented training.
+- **Advantage** — practiced workflow — Keeps a simple daily round: wash, feed, turn, check and record for each person in care, so changes are noticed early. A care routine only; supplies no medicines, bedding or helpers.
+
+#### O-344 · Artisan (Q12, V5)
+
+- **Alternative skills** — Mechanics — Artisans building lathes and treadle tools legitimately emphasize mechanics. Science — Artisans preparing dyes, glues and finishes legitimately emphasize science.
+- **Experience** — Documented craft work, listing goods made, buyers and masters learned from.
+- **Credentials** — Any surviving craft papers recorded separately; guild or settlement recognition noted with who gave it.
+- **Authority** — Craft skill gives no authority over workshops, materials or markets.
+- **Advantage** — resource familiarity — Knows the region's woods, which trees give good timber, carving stock or dyes, and when to cut them. Knowledge only; supplies no wood, tools or right to cut trees.
+
+#### O-345 · Storyteller (Q12, V2)
+
+- **Alternative skills** — Communications — Storytellers who carry news and messages between settlements legitimately emphasize communications. Deception — Storytellers who weave fiction and performance legitimately study deception.
+- **Experience** — Documented storytelling, listing tales told, audiences and teachers.
+- **Credentials** — Any surviving writing papers recorded separately; settlement recognition noted with who gave it.
+- **Authority** — Storytelling gives no authority over a community's history or customs.
+- **Specialist training** — Recording oral histories accurately for archives requires separately documented training.
+- **Advantage** — mentor relationship — Learned from an old storyteller who travelled the settlements and still corrects the storyteller's versions of the old tales. Advice only; the mentor lends no audience or reputation.
+
+#### O-346 · Musician (Q12, V1)
+
+- **Alternative skills** — Communications — Musicians who carry news in song legitimately emphasize communications. Leadership — Musicians leading bands and choirs legitimately emphasize leadership.
+- **Experience** — Documented musical performance and teaching, listing gatherings, pupils and teachers.
+- **Credentials** — Any surviving music papers recorded separately; settlement recognition noted with who gave it.
+- **Authority** — Musical skill gives no authority over gatherings or performers.
+- **Specialist training** — Making and repairing instruments such as fiddles or drums requires separately documented training.
+- **Advantage** — professional contact — A festival organizer in the regional market town who books musicians for gatherings and knows which settlements want them. Introductions only; the organizer promises no bookings or pay.
+
+#### O-347 · Spiritual Leader (Q12, V3)
+
+- **Alternative skills** — Leadership — Spiritual leaders guiding congregations legitimately emphasize leadership. Communications — Leaders who preach and teach legitimately emphasize communications.
+- **Experience** — Documented spiritual leadership, listing communities served, rites performed and teachers.
+- **Credentials** — Any ordination or recognition recorded separately with who gave it.
+- **Authority** — Spiritual authority binds only those who accept it; it gives no civil power.
+- **Specialist training** — Counselling the dying and bereaved requires separately documented training.
+- **Advantage** — institutional access — Keeps the settlement's shrine or meeting house, with the community's leave to hold gatherings and rites there. Building use only while the community recognises the role; no ownership or authority over beliefs.
+
+#### O-348 · Settlement Diplomat (Q12, V3)
+
+- **Alternative skills** — Communications — Settlement diplomats drafting treaties and messages legitimately emphasize communications. Navigation — Diplomats travelling between distant settlements legitimately emphasize navigation.
+- **Experience** — Documented negotiations between settlements, listing talks, agreements reached and councils served.
+- **Credentials** — Letters of standing and past treaties recorded separately with the issuing councils.
+- **Authority** — A diplomat negotiates; agreements bind the settlement only once its council ratifies them.
+- **Specialist training** — Negotiating ceasefires or prisoner exchanges requires separately documented training.
+- **Advantage** — institutional access — Carries a letter of standing from the settlement council, recognised by neighbouring councils as permission to speak on its behalf in talks. Speaking rights in talks only while the council stands behind the letter; agreements still need council ratification.
+
+#### O-349 · Independent Survivor (Q12, V4)
+
+- **Alternative skills** — Scavenging — Independent survivors living off salvage legitimately emphasize scavenging. Navigation — Survivors moving across open country legitimately emphasize navigation. Agriculture — Survivors keeping small gardens legitimately emphasize agriculture.
+- **Experience** — Documented years living independently outside settlements, listing regions and seasons survived.
+- **Credentials** — Any surviving outdoor or survival papers recorded separately with who issued them.
+- **Authority** — Independent survival gives no claim on settlement resources or standing.
+- **Specialist training** — Foraging for medicinal plants and fungi requires separately documented training.
+- **Advantage** — practiced workflow — Keeps a self-reliant routine: water first, shelter second, food third, and a fallback camp always ready. A survival habit only; supplies no gear, food or shelter.
+
+#### O-350 · Refugee (Q12, V1)
+
+- **Experience** — Documented history before flight, listing previous occupations and any work done during displacement.
+- **Credentials** — Credentials from previous work recorded separately with issuer and date, noting papers lost in flight.
+- **Authority** — Refugee status gives no authority and does not establish a profession.
+- **Specialist training** — Specialist skills from past occupations require documented training before they apply in a new settlement.
+- **Advantage** — professional contact — A fellow refugee from the same fallen town who can confirm the character's past work and reliability. Word of mouth only; the contact has nothing to share and no standing in the new settlement.
+
+#### O-351 · Apprentice (Q12, V2)
+
+- **Experience** — Documented apprenticeship, listing trade, master and time served.
+- **Credentials** — Any apprenticeship indentures or guild records recorded separately with who issued them.
+- **Authority** — Apprentice status gives no authority and does not yet establish a profession.
+- **Specialist training** — Dangerous trade tasks require the master's supervision until separately documented training is complete.
+- **Advantage** — mentor relationship — Apprenticed to a recognised master who teaches the trade and vouches for progress. Teaching and a reference only; the master grants no tools, workshop or standing of their own.
+
+#### O-352 · Retired Specialist (Q12, V2)
+
+- **Experience** — Documented career before retirement, listing specialisms, roles and years.
+- **Credentials** — Credentials from the former profession recorded separately with issuer and date, noting lapsed licences.
+- **Authority** — Retirement ends professional authority; former titles confer nothing in the settlement.
+- **Specialist training** — Specialist skills from the former career may need refreshing and require documented training.
+- **Advantage** — mentor relationship — Respected by former colleagues from a pre-collapse or early settlement career who still seek and value the specialist's advice. Respect and advice only; former colleagues provide no positions, equipment or authority.
