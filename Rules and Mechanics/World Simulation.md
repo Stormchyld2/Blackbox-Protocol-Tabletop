@@ -28,6 +28,19 @@ Event adjudication must respect due-event ordering, prerequisite checks, same-ti
 
 ## Advanced reference verification and F25 handoff (2026-11-26)
 
+### Regional record (F02.07)
+
+Use one row per indicator per region. Mark the four essentials separately when checking the seven-day threshold.
+
+| Essential | Other indicators |
+|---|---|
+| Electricity | Food distribution, healthcare |
+| Communications | Transportation, public order |
+| Water | Economy, industrial production |
+| Government | Population stability, emergency services |
+
+Each indicator stands alone. **Proposed scale** from Development/DESIGN-NOTES.md §8.1 (c7802a9, line 199) — 0 nonfunctional, 1 near failure, 2 critical, 3 severely degraded, 4 disrupted, 5 strained, 6 operational. Record trend, last update, cause, local exceptions, dependencies, recovery projects and who can see the information. A clinic with independent power can remain operational during a regional outage. Preserve local differences and adjudicate each consequence separately. Use the shared F24 timeline for consecutive days and retain the evidence for each threshold. The scale proposal does not change the following approved tests.
+
 **Approved DESIGN-NOTES 8.1 regional eligibility thresholds:** Signal Lost: four of twelve indicators at 3 or lower for fourteen consecutive days, **or** two of the four essentials (electricity, communications, water, government) at 2 or lower for seven consecutive days. Dead Zone: eight indicators at 2 or lower for 365 consecutive days **and** no outside restoration expected. Use the named essential indicators.
 
 **Reference disposition:** conditionally passed for 20 modeled invariants; **not** production- or human-playtest-complete. Era thresholds establish eligibility only; the GM adjudicates transitions, regional differences remain possible, and recovery never automatically reverses an established era. The batch reference rejects conflicting writes before mutation, but does not certify durable transactions, true concurrent processing or rollback after external side effects. Snapshot fixtures preserve a copy but do not establish a full audit-correction mechanism. F25 optional anomaly events must use F24's existing scheduler and provenance, not introduce a competing world clock or automatic public disclosure of GM-only truth.
