@@ -1,5 +1,7 @@
 # Survival
 
+**F20A lookup.** For food, household work and livestock use [Agriculture](Agriculture.md). For the D-01–D-12 illness profiles use [Disease](Disease.md).
+
 Migration draft. Original approval and playtest statuses retained. All numerical values are fictional tabletop references. Approved later rulings govern earlier working defaults. Historical analysis and unresolved findings are not new rules. Cross-subject references and final mechanical reconciliation remain pending.
 
 Source: [Rules/World-Systems/F20-Survival-and-Resources.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Rules/World-Systems/F20-Survival-and-Resources.md) · blob `7fce02c0808e4b7cb5b484c8358f66b2d2feabf3`.
@@ -813,7 +815,7 @@ Carrying reference uses F17A effective capacity C′, including its Athletics ad
 F19A owns gait, animal stamina, load, handling, feed and rest; F19B owns foot speed and exertion. Horses are the only supported mounts (owner-approved); cattle remain draft animals and dogs/goats/sheep retain non-mounted roles. Organize entries by riding, pack, draft and herd travel, with a route record and cross-reference to F17 load and F20 supplies. Preserve F19A's existing proposed values; no new species or travel calibration.
 
 ### Disease and illness
-Use F20A's existing D-01–D-12 entries. Catalogue fields: fictional exposure route, potency, contagion difficulty, incubation, interval/count, effect, treatment, prevention and ends/reassessment. Refer to F13 for resistance/harm and recovery, F20 for resources, F24 for settlement events and F14 for stress. No medical guidance or new real-world statistics. The twelve disease profiles are owner-approved; unreviewed granular parameters remain proposed. Under the approved recovery reconciliation, normal F14 stress recovery applies whenever rest qualifies. Sleepless may prevent eligible rest; its proposed halved eight-hour stamina recovery is physical only, not a stress-recovery exception. F36 tests interval pacing, recovery and supply choices. No new diseases, thresholds or effects.
+Use the existing D-01–D-12 entries in [F20A (Disease)](Disease.md). Catalogue fields: fictional exposure route, potency, contagion difficulty, incubation, interval/count, effect, treatment, prevention and ends/reassessment. Refer to F13 for resistance/harm and recovery, F20 for resources, F24 for settlement events and F14 for stress. No medical guidance or new real-world statistics. The twelve disease profiles are owner-approved; unreviewed granular parameters remain proposed. Under the approved recovery reconciliation, normal F14 stress recovery applies whenever rest qualifies. Sleepless may prevent eligible rest; its proposed halved eight-hour stamina recovery is physical only, not a stress-recovery exception. F36 tests interval pacing, recovery and supply choices. No new diseases, thresholds or effects.
 
 ## Blocks 5–6 applications
 Use F19D exploration and regional map guidance for unfamiliar terrain, F10A for work and learning during downtime, and F22A for homes, farms and workshops. F19/F20/F21/F22 retain travel, supplies, production and service ownership. Do not duplicate movement rates or introduce a new regional currency.
