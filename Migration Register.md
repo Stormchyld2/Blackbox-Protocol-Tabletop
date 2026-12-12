@@ -913,3 +913,12 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `Resources/GM-Support/GM-09-SURVIVAL-AND-RESOURCES-REFERENCE.md` — `1004f37eff72f4249a8b38ae875723541b224d39`
 
 Destination `Rules and Mechanics/Survival.md`, commit `2bbe7eb3901a46be541ecb229dd7e8dca2919e40`. Complete file readback matched the submitted text at the commit and on main. F17, F19–20, §§7.3, 4.3–4.4. Human playtest pending. Preserved tabletop content and source status as a desk aid within the owning subject. Source paths kept in governance or replaced by subject references. No rule precedence or calibration conflicts resolved. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover GM-10 economy and monthly finances reference — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `Resources/GM-Support/GM-10-ECONOMY-SCARCITY-AND-MONTHLY-FINANCES.md` — `b34bd99537c31959881f383b97d086a604d9f9b0`
+
+Destination `Rules and Mechanics/Economics and Trade.md`, commit `37d6eb2e6bd5f972a6ecc444ab7e0d3e234d59de`. Complete file readback matched the submitted text at the commit and on main. F18 and §7.2. Omitted automatic account tracking. Preserved tabletop content and source status as a desk aid within the owning subject. Source paths kept in governance or replaced by subject references. No rule precedence or calibration conflicts resolved. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
