@@ -1639,3 +1639,12 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 No duplicate transfer. F28 manifest comparison matched 163 owner and six-preset rows after formatting normalization. Five software/export rows excluded. Of 25 selection phrases, 22 matched, two concern software and one mixed F27 package rule remains flagged. All seven animal water values already appear in Travel and Environment. This match does not close RF-104.
 
 Human playtest files 00–09 are accounted for with the omissions above. No human test was performed. Mixed development decisions and historical variants remain subject to the existing unique-content and authority limits. Earlier withheld IDs and conflicts remain open. No source change, authority transfer or Step 2 sign-off.
+
+
+### Recover all competency level values by complexity — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `Mechanics/Characters/SKILL-NOTES.md` — `ae0330117c089369f6b0dc60b603da24bf483277`
+
+Destination `Rules and Mechanics/Competencies.md`, commit `392178b1ae3cc96bdb1894ad6cf6fe0c7ee3669c`. Complete file readback matched the submitted text at the commit and on main. Matched all 550 roster IDs and complexities. Each of 2,750 source rows matches its shared complexity table verbatim, including hours, days, PCP, both CDR columns and bonus. No new calculations or changes to access rules. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
