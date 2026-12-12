@@ -1916,3 +1916,39 @@ P0 blocks fundamental consistency, P1 blocks a major path, P2 requires interpret
 Only escalate after exhausting the controlling sources. CD-01 secondary backgrounds, CD-02 competing kits, CD-03 fractional bands, CD-04 conversions, CD-05 output approval, CD-06 crew eligibility, CD-07 takeoffs, CD-08 duration rounding, CD-09 facility and value calibration, CD-10 indivisible transactions, CD-11 seasonal dependencies, CD-12 illness and community procedures, CD-13 clock classifications. These are candidates, not rulings.
 
 Retain PP identifiers. Record Open, Existing ruling identified, Recovery pending, Creator decision required, Blocked, Corrected, Verified, Playtest pending or Deferred as applicable. Verify source authority, affected dependencies, exact committed content and applicable calculations before marking an issue verified. Gates A–E cover authority, mechanical coverage, dependency integrity, arithmetic and campaign continuity. Gate F requires independent human paper play. Gate G publication is deferred. Gate H requires separate owner authorization for cutover.
+
+
+### Phase 1 authority and consistency checkpoint — 2026-12-12
+
+Plan commit `f601c44b431d74730c681b018daa20805a688516` verified at its revision and on main. **Phase 1 remains open. Two findings verified, one blocked.** No new creator ruling requested. Only the existing approved interpretations were applied. No original files, exclusions, catalogue values, preset selections, publication files or authority changed.
+
+| Finding | Disposition | Verification |
+|---|---|---|
+| PP-007 | Existing ruling identified · edit blocked | The approved training revision removes global CDR eligibility gates and retains extra slot thresholds. Advancement and Training lines 311–313 still carry conflicting historical language. Automatic approval review rejected a full public replacement of the mixed training file as outside the scope of the targeted wording change. Its content at this checkpoint matches ae1cb3b exactly. No retry or closure credited. This is a delivery blocker, not a missing mechanic. |
+| PP-023 | Verified for reference disambiguation | Both original F20A IDs remain. Game Foundations indexes Agriculture and Disease separately, with different approval scopes and working subject links. Checked both targets and the mixed survival, recovery, GM and preset references. Subject-qualified shorthand remains within its own context. No renumbering. |
+| PP-027 | Verified for approval and activation labels | Checked the summary against F28 detail rows and the owning texts. F23A procedures remain proposed for explicit Custom playtest only. F25 is independent opt-in. Resolve is approved in concept, with proposed numbers only by explicit Custom playtest agreement. Forgiving does not activate it. Twelve disease profiles are retained, while unapproved granular procedures and epidemic clocks stay proposed. No preset or example confers new approval. |
+
+**Attribute check.** The Attributes reference matches F07.1 and F07.2 above. Seven starting scores of 30 plus 140 gives 350. The source example sums to 350 after 15 reclaimed and 155 allocated. No attribute correction was needed.
+
+**Verified commits.** Full text read back at each revision and on main, then checked together at `c51e79444c1ee87d65c49d9e0ae1eb7e0d2ad6b4`.
+
+- [Rules and Mechanics/Game Foundations.md](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/commit/31993741515a8ca092fca96c0715218c2f2a80f4) · `31993741515a8ca092fca96c0715218c2f2a80f4`
+- [Rules and Mechanics/Optional Rules.md](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/commit/4042ddd0cee1c4622437d35589e0de34a608521d) · `4042ddd0cee1c4622437d35589e0de34a608521d`
+- [Game Master/Human Playtest.md](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/commit/91aae4a75e768f541cb46d59a255e077296ce7a8) · `91aae4a75e768f541cb46d59a255e077296ce7a8`
+- [Game Master/Game Master Rules.md](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/commit/2fe5e74f367a2f3dc7bf099e7f640d0d0a87558e) · `2fe5e74f367a2f3dc7bf099e7f640d0d0a87558e`
+- [Rules and Mechanics/Survival.md](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/commit/ffa45f5274fcb56ac9fe0a73edcb86b651dd4862) · `ffa45f5274fcb56ac9fe0a73edcb86b651dd4862`
+- [Rules and Mechanics/Injuries and Recovery.md](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/commit/c12c017589c860f758c87df408e6b58ac07873cd) · `c12c017589c860f758c87df408e6b58ac07873cd`
+- [Rules and Mechanics/Psychology.md](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/commit/c51e79444c1ee87d65c49d9e0ae1eb7e0d2ad6b4) · `c51e79444c1ee87d65c49d9e0ae1eb7e0d2ad6b4`
+
+**Ruling sources.** Original `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`, in addition to the two creation sources recorded above.
+
+- `Mechanics/Characters/TRAINING-PROGRESSION-REVISION-2026-11-26.md` · `9012a918f545aad312e0f3d25c9a606163fab4af`
+- `Mechanics/Travel-and-Survival/F20A-Disease-Catalogue.md` · `71b28ab65e88374c81bc7a7bdc3b0e0d2bf732df`
+- `Rules/World-Systems/F20A-Agricultural-Production-Procedure.md` · `19074376d9702107058725535cad8eaf343232d1`
+- `Rules/Optional-and-Configuration/F28-Complexity-and-Optional-Rules.md` · `661f6d2ea989527dbe1d39fc569e21b862ea76d5`
+- `Rules/Optional-and-Configuration/F28A-Hero-Resource-and-Shared-Resolve.md` · `1f2d0a3005ac846695ae0f203fe690e61187a529`
+- `Rules/Optional-and-Configuration/F28B-Tone-and-Lethality-Dials.md` · `b4efa5a30c1160ac1cc3bcf963e58f29f9c27138`
+- `Rules/World-Systems/F23A-Followers-Allies-and-Hirelings.md` · `003dcc29f172a74e84b2467554e01a27770fb675`
+- `Rules/World-Systems/F25-Anomalies-and-Optional-Horror.md` · `7dbdbf24561cd8d25e7eec322ec1f073917cea46`
+
+Gate A remains open on PP-007. The next phase and its potential owner decisions have not been started.
