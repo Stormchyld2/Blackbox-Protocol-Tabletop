@@ -7290,3 +7290,279 @@ Confirm local stock and access. Use the product ID to identify the same item acr
 | EXP-1262 | — | no approved profile | — | no approved profile | — |
 | EXP-1263 | — | no approved profile | — | no approved profile | — |
 | EXP-1264 | — | no approved profile | — | no approved profile | — |
+
+
+---
+
+## Specialty equipment — Proposed
+
+
+### Tools
+
+#### CT-001 · Leatherworking hand tool set
+
+- **ID** — CT-001
+- **Name** — Leatherworking hand tool set
+- **Status** — proposed
+- **Decision** — approved in principle 2026-12-07 (D11); retained Proposed pending formal approval of the record; not promoted to the canonical product catalogue
+- **Retailer** — Cindrix Market
+- **Discipline id** — CRD-04
+- **Competencies** — G-057 · DZ-G-037 · DZ-G-016
+- **Scope** — Hand tools suited to nonhazardous leather goods; patterns and stock separate
+- **Package** — one named tool or set; no separate component stock
+- **Price cents** — 3999
+- **Weight oz** — 24
+- **Availability** — C/C
+- **Availability category** — durable general
+- **Availability basis** — R11 category rule (proposed); not GM-established
+- **Stock default** — —
+- **Inventory kind** — equipment
+- **Mechanics** — existing F21 tool adequacy only
+
+#### CT-002 · Textile shears and measuring set
+
+- **ID** — CT-002
+- **Name** — Textile shears and measuring set
+- **Status** — proposed
+- **Decision** — approved in principle 2026-12-07 (D11); retained Proposed pending formal approval of the record; not promoted to the canonical product catalogue
+- **Retailer** — Cindrix Market
+- **Discipline id** — CRD-05
+- **Competencies** — G-056 · DZ-G-034 · DZ-G-035 · DZ-G-038
+- **Scope** — Dedicated fabric cutting and measuring tools
+- **Package** — one named tool or set; no separate component stock
+- **Price cents** — 2499
+- **Weight oz** — 16
+- **Availability** — C/C
+- **Availability category** — durable general
+- **Availability basis** — R11 category rule (proposed); not GM-established
+- **Stock default** — —
+- **Inventory kind** — equipment
+- **Mechanics** — existing F21 tool adequacy only
+
+#### CT-003 · Household sewing machine
+
+- **ID** — CT-003
+- **Name** — Household sewing machine
+- **Status** — proposed
+- **Decision** — approved in principle 2026-12-07 (D11); retained Proposed pending formal approval of the record; not promoted to the canonical product catalogue
+- **Retailer** — Cindrix Market
+- **Discipline id** — CRD-05
+- **Competencies** — G-056 · DZ-G-034 · DZ-G-035 · DZ-G-038
+- **Scope** — Requires compatible power and needles; no automatic bonus
+- **Package** — one named tool or set; no separate component stock
+- **Price cents** — 15999
+- **Weight oz** — 192
+- **Availability** — C/Ra
+- **Availability category** — specialist power
+- **Availability basis** — R11 category rule (proposed); not GM-established
+- **Stock default** — —
+- **Inventory kind** — equipment
+- **Mechanics** — existing F21 tool adequacy only
+
+#### CT-004 · Manual weaving frame
+
+- **ID** — CT-004
+- **Name** — Manual weaving frame
+- **Status** — proposed
+- **Decision** — approved in principle 2026-12-07 (D11); retained Proposed pending formal approval of the record; not promoted to the canonical product catalogue
+- **Retailer** — Cindrix Market
+- **Discipline id** — CRD-05
+- **Competencies** — G-056 · DZ-G-034 · DZ-G-035 · DZ-G-038
+- **Scope** — Appropriate yarn and pattern separate
+- **Package** — one named tool or set; no separate component stock
+- **Price cents** — 3999
+- **Weight oz** — 48
+- **Availability** — C/C
+- **Availability category** — durable general
+- **Availability basis** — R11 category rule (proposed); not GM-established
+- **Stock default** — —
+- **Inventory kind** — equipment
+- **Mechanics** — existing F21 tool adequacy only
+
+#### CT-005 · Pottery hand tool set
+
+- **ID** — CT-005
+- **Name** — Pottery hand tool set
+- **Status** — proposed
+- **Decision** — approved in principle 2026-12-07 (D11); retained Proposed pending formal approval of the record; not promoted to the canonical product catalogue
+- **Retailer** — Cindrix Market
+- **Discipline id** — CRD-13
+- **Competencies** — DZ-G-027 · DZ-G-093 · DZ-G-028
+- **Scope** — Clay working tools only; kiln and suitable facility separate
+- **Package** — one named tool or set; no separate component stock
+- **Price cents** — 2499
+- **Weight oz** — 12
+- **Availability** — C/C
+- **Availability category** — durable general
+- **Availability basis** — R11 category rule (proposed); not GM-established
+- **Stock default** — —
+- **Inventory kind** — equipment
+- **Mechanics** — existing F21 tool adequacy only
+
+#### CT-006 · Pottery wheel
+
+- **ID** — CT-006
+- **Name** — Pottery wheel
+- **Status** — proposed
+- **Decision** — approved in principle 2026-12-07 (D11); retained Proposed pending formal approval of the record; not promoted to the canonical product catalogue
+- **Retailer** — Cindrix Market
+- **Discipline id** — CRD-13
+- **Competencies** — DZ-G-027 · DZ-G-093 · DZ-G-028
+- **Scope** — Facility, power where required and supervision separate
+- **Package** — one named tool or set; no separate component stock
+- **Price cents** — 34999
+- **Weight oz** — 640
+- **Availability** — C/Ra
+- **Availability category** — specialist power
+- **Availability basis** — R11 category rule (proposed); not GM-established
+- **Stock default** — —
+- **Inventory kind** — equipment
+- **Mechanics** — existing F21 tool adequacy only
+
+#### CT-007 · Basket weaving tool set
+
+- **ID** — CT-007
+- **Name** — Basket weaving tool set
+- **Status** — proposed
+- **Decision** — approved in principle 2026-12-07 (D11); retained Proposed pending formal approval of the record; not promoted to the canonical product catalogue
+- **Retailer** — Harvest & Homestead
+- **Discipline id** — CRD-16
+- **Competencies** — DZ-G-031 · DZ-G-030 · DZ-G-094 · SL-G-003
+- **Scope** — Prepared reed and suitable workspace separate
+- **Package** — one named tool or set; no separate component stock
+- **Price cents** — 2999
+- **Weight oz** — 16
+- **Availability** — C/C
+- **Availability category** — durable general
+- **Availability basis** — R11 category rule (proposed); not GM-established
+- **Stock default** — —
+- **Inventory kind** — equipment
+- **Mechanics** — existing F21 tool adequacy only
+
+#### CT-010 · Food fermentation vessel set
+
+- **ID** — CT-010
+- **Name** — Food fermentation vessel set
+- **Status** — proposed
+- **Decision** — approved in principle 2026-12-07 (D11); retained Proposed pending formal approval of the record; not promoted to the canonical product catalogue
+- **Retailer** — Harvest & Homestead
+- **Discipline id** — CRD-10
+- **Competencies** — DZ-G-007 · G-003 · G-005
+- **Scope** — Suitable food-grade equipment; no real-world preservation procedure
+- **Package** — one named tool or set; no separate component stock
+- **Price cents** — 3999
+- **Weight oz** — 48
+- **Availability** — C/C
+- **Availability category** — durable general
+- **Availability basis** — R11 category rule (proposed); not GM-established
+- **Stock default** — —
+- **Inventory kind** — equipment
+- **Mechanics** — existing F21 tool adequacy only
+
+#### CT-011 · Seedling propagation tray set
+
+- **ID** — CT-011
+- **Name** — Seedling propagation tray set
+- **Status** — proposed
+- **Decision** — approved in principle 2026-12-07 (D11); retained Proposed pending formal approval of the record; not promoted to the canonical product catalogue
+- **Retailer** — Harvest & Homestead
+- **Discipline id** — CRD-11
+- **Competencies** — G-011 · G-012 · G-013 · G-014 · G-015 · G-016 · G-017 · G-199 · DZ-G-001 · DZ-G-002
+- **Scope** — Reusable trays; seeds and medium separate
+- **Package** — one named tool or set; no separate component stock
+- **Price cents** — 1999
+- **Weight oz** — 24
+- **Availability** — C/C
+- **Availability category** — durable general
+- **Availability basis** — R11 category rule (proposed); not GM-established
+- **Stock default** — —
+- **Inventory kind** — equipment
+- **Mechanics** — existing F21 tool adequacy only
+
+#### CT-012 · Manual soil sieve
+
+- **ID** — CT-012
+- **Name** — Manual soil sieve
+- **Status** — proposed
+- **Decision** — approved in principle 2026-12-07 (D11); retained Proposed pending formal approval of the record; not promoted to the canonical product catalogue
+- **Retailer** — Harvest & Homestead
+- **Discipline id** — CRD-11
+- **Competencies** — G-011 · G-012 · G-013 · G-014 · G-015 · G-016 · G-017 · G-199 · DZ-G-001 · DZ-G-002
+- **Scope** — Material suitability remains a prerequisite
+- **Package** — one named tool or set; no separate component stock
+- **Price cents** — 2499
+- **Weight oz** — 32
+- **Availability** — C/C
+- **Availability category** — durable general
+- **Availability basis** — R11 category rule (proposed); not GM-established
+- **Stock default** — —
+- **Inventory kind** — equipment
+- **Mechanics** — existing F21 tool adequacy only
+
+#### CT-014 · Nonstructural masonry hand tool set
+
+- **ID** — CT-014
+- **Name** — Nonstructural masonry hand tool set
+- **Status** — proposed
+- **Decision** — approved in principle 2026-12-07 (D11); retained Proposed pending formal approval of the record; not promoted to the canonical product catalogue
+- **Retailer** — Ironfield Supply
+- **Discipline id** — CRD-15
+- **Competencies** — G-041 · G-042 · G-045 · G-046 · G-050 · DZ-G-028 · DZ-G-050 · DZ-G-051
+- **Scope** — Suitable site and material separate
+- **Package** — one named tool or set; no separate component stock
+- **Price cents** — 4999
+- **Weight oz** — 64
+- **Availability** — C/C
+- **Availability category** — durable general
+- **Availability basis** — R11 category rule (proposed); not GM-established
+- **Stock default** — —
+- **Inventory kind** — equipment
+- **Mechanics** — existing F21 tool adequacy only
+
+#### CT-015 · Prepared-base craft mold set
+
+- **ID** — CT-015
+- **Name** — Prepared-base craft mold set
+- **Status** — proposed
+- **Decision** — approved in principle 2026-12-07 (D11); retained Proposed pending formal approval of the record; not promoted to the canonical product catalogue
+- **Retailer** — Cindrix Market
+- **Discipline id** — CRD-14
+- **Competencies** — DZ-G-096 · G-060
+- **Scope** — Nonhazardous craft use; soap or candle competency remains task-specific
+- **Package** — one named tool or set; no separate component stock
+- **Price cents** — 1999
+- **Weight oz** — 16
+- **Availability** — C/C
+- **Availability category** — durable general
+- **Availability basis** — R11 category rule (proposed); not GM-established
+- **Stock default** — —
+- **Inventory kind** — equipment
+- **Mechanics** — existing F21 tool adequacy only
+
+#### CT-016 · Workshop bench anvil
+
+- **ID** — CT-016
+- **Name** — Workshop bench anvil
+- **Status** — proposed
+- **Decision** — approved in principle 2026-12-07 (D11); retained Proposed pending formal approval of the record; not promoted to the canonical product catalogue
+- **Retailer** — Ironfield Supply
+- **Discipline id** — CRD-02
+- **Competencies** — G-052 · G-051 · G-060 · DZ-G-029
+- **Scope** — Suitable supervised workshop and other prerequisites separate
+- **Package** — one named tool or set; no separate component stock
+- **Price cents** — 19999
+- **Weight oz** — 800
+- **Availability** — R/Ra
+- **Availability category** — facility specialist vehicle
+- **Availability basis** — R11 category rule (proposed); not GM-established
+- **Stock default** — —
+- **Inventory kind** — equipment
+- **Mechanics** — existing F21 tool adequacy only
+
+### Consolidations
+
+| Candidate | Canonical | Reason |
+|---|---|---|
+| CT-008 | EQ-128 | duplicate of the catalogued hand grain mill (EQ-128); same purpose, one canonical id |
+| CT-009 | EXP-1376 | functional equivalent: the catalogued commercial digital portion scale measures food mass for preparation; EXP-1052 (shipping scale) is an acceptable alternate |
+| CT-013 | TL-0064 · EXP-1430 | set decomposed into catalogued items: manual grain scoop (TL-0064) and food-grade 5 gal bucket (EXP-1430) |
