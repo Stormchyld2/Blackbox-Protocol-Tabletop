@@ -203,4 +203,4 @@ Event / intensity ______ | WIL result ______ | Stress gained ______ | Current ba
 
 **Pacing check:** meaningful distinct event? If no, **skip the WIL roll**. The psychology system is a tool for consequential fiction, not a check for every tense scene.
 
-Illness may prevent rest qualifying; whenever rest qualifies, normal F14 stress recovery applies. See F20A.
+Illness may prevent rest qualifying; whenever rest qualifies, normal F14 stress recovery applies. See [F20A (Disease)](Disease.md).
