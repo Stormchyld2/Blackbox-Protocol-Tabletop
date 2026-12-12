@@ -1205,3 +1205,12 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `Mechanics/Characters/OCCUPATION-INDEX.json` — `2ff65404c28a5cebeb7209cca0aef6c788a572fb`
 
 Destination `Rules and Mechanics/Occupations.md`, commit `46c36a4b92ed22e8259e92d9633adb486a876595`. Complete file readback matched the submitted text at the commit and on main. Verified all career-to-profile links against the structured reverse references. No extra competencies or career grants. Individual sourcebook fields still pending. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover 862 descriptive specialization mappings — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `Mechanics/Characters/OCCUPATION-INDEX.json` — `2ff65404c28a5cebeb7209cca0aef6c788a572fb`
+
+Destination `Rules and Mechanics/Occupations.md`, commit `8035a1f6593f1bbdfedbe87f1c5d7953602d6691`. Complete file readback matched the submitted text at the commit and on main. All 352 profiles, 1057 ordered links and 309 review candidates preserved. Every tag ID resolves. Exact competency and mapping ID arrays agree. No candidate promoted. Qualification, resource, variation and adaptation details still pending. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
