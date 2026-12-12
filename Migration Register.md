@@ -977,3 +977,12 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `data/dead-zone/supplier-branches.json` — `ac00c186144cf35e1258ee41bfe8bbb4a62abe2e`
 
 Destination `Inventory/Dead Zone Inventory.md`, commit `226979ebea6896086ee7f74caacd7d682e4ce14c`. Complete file readback matched the submitted text at the commit and on main. Verified 15 chains, 78 settlements, 283 distinct branch IDs and every chain-to-inventory reference. Preserved existing listing and approval statuses separately. H05.06B is the historical source. No stock, pricing, private identity or political control inferred. Master inventory contents remain outstanding. Separate blocker: public-repository review prevented the H05.06B history addition. H05.06C also deferred on that file. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover proposed 2051 settlement payment terms — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `data/dead-zone/settlement-payments.proposed.json` — `bc19802979c2d7b2c57fdfa92b519ed4be39c8ae`
+
+Destination `Inventory/Dead Zone Inventory.md`, commit `9f6a7a244ae8edf724f7d3df40a9b0f0f7db54c9`. Complete file readback matched the submitted text at the commit and on main. Matched all 78 settlement IDs, names, regions and economic anchors to the directory. Retained payment methods, currency IDs, primary modes, issuer scope, redemption and consent constraints. Uniform terms stated once. No universal exchange rate or price adopted. Proposed only. Commercial publication approval, operations and private identities remain separate. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
