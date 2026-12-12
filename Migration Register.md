@@ -996,3 +996,12 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `Publications/Anomaly-Compendium/ANOMALY-COMPENDIUM.md` — `b87cb3bc19b757afd4d38ae8f15c4734b65dd21f`
 
 Destination `Rules and Mechanics/Optional Rules.md`, commit `08963df0ea02123f5141b6afd9ec323a4d55ee7a`. Complete file readback matched the submitted text at the commit and on main. Owner explicitly authorized public migration of fictional GM material on 2026-12-12, with publication boundaries preserved. Supersedes prior visibility hold. All twelve dossiers, original status, template, six categories, F14 clarification and proposed interpretation guidance retained. Omitted digital enhancement, redundant scope, production and test instructions. Artwork and handouts pending. No human playtest claimed. Mixed dossier material bounded GM-only. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover H05.06B settlement capability reference — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `Development/Audits/H05-06B-REGIONAL-PRODUCTION-REGISTER.md` — `7f7d06141779cbdd14f008f6f937a22bb18bdd6e`
+
+Destination `History/Dead Zone History.md`, commit `54590ce5afde2c1e2f977eeae8b71fff315ca531`. Complete file readback matched the submitted text at the commit and on main. Distinct paper lookup from existing 08A/08B histories. 78 settlement IDs. No production quantities or current stock established. Excluded audit workflow and automated verification instructions. Supplier allocation, historical eligibility and prices remain separate. Temporary GM boundaries for historical reference. Prior visibility hold lifted by explicit owner authorization. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
