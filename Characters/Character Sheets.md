@@ -4,19 +4,19 @@ Status: **Creator-authorized Quick Start structure, 2026-12-06.** The original v
 
 | Page | Title | Contents |
 |---|---|---|
-| 1 | Primary character sheet | Identification; attributes; skills; derived statistics; Resolve; conditions and Condition Rating; initiative; other frequently referenced statistics |
+| 1 | Primary character sheet | Identification; attributes; skills; derived statistics; optional Resolve; conditions; initiative; other frequently referenced statistics |
 | 2 | Competencies & advancement | Competencies and levels; specializations; occupation-related competencies and benefits; training; advancement; progression records. Reconcile against the merged F28 matrix and authoritative advancement rules |
-| 3 | Equipment & combat | Carried equipment; weapons; armor; ammunition; equipment condition; carrying capacity; total carried weight; combat statistics and references. Pounds and ounces throughout |
+| 3 | Equipment & combat | Carried equipment; weapons; armor; ammunition; medical supplies; fuel and power; valuable materials; equipment condition; carrying capacity; total carried weight; combat statistics and references. Pounds and ounces throughout |
 | 4 | Finances & resources | Cash; bank balance; monthly net income; living expenses; debt balances and payments; remaining monthly income; other obligations; notes. Core economic mechanics for the Quick Start |
 | 5 | Character dossier | Detailed identity; personal background; languages; character history; relevant personal information; narrative notes |
 
-**Tracking-field note (2026-12-09, author-approved).** F17 stays the authority for tracked items. Page 3 names weapons, armor, ammunition, equipment condition, carrying capacity and total carried weight; it does not yet name three F17 tracked categories: **medical supplies, fuel and power, and valuable materials**. They currently fall under "carried equipment". A later sheet revision adds labels for them; no sheet or character-creation mechanic is changed by this note.
+**Tracking-field note (2026-12-09, author-approved).** F17 stays the authority for tracked items. Page 3 includes dedicated labels for **medical supplies, fuel and power, and valuable materials**, in addition to the previously specified tracking fields. This is a field-label specification correction, not a change to inventory or character-creation mechanics. Existing printable forms still require comparison against this specification.
 
 Approved placements: Resolve, conditions and initiative on page 1; cash, bank balances and debts on page 4; identity prompts and languages on page 5.
 
 ## Sheet conventions (2026-12-06)
 
-- **Condition Rating (retired 2026-12-06, N-011).** The page-1 list above names it historically; there is no such field. Earlier note: the glossary records the numerical Condition Rating rule as unresolved (no canonical source or approval found). The sheet therefore provides the canonical injury and condition record (severity, penalty, minimum rest), deprivation counters and per-item equipment condition (usable, degraded, unusable), and invents no rating number. Add the field when the owner source is approved.
+- **Condition Rating (retired 2026-12-06, N-011).** There is no standalone Condition Rating field. Retain the canonical injury and condition record (severity, penalty, minimum rest), deprivation counters and per-item equipment condition (usable, degraded, unusable). N-011 supersedes the earlier unresolved-field instruction.
 - **Resolve** is the optional F28A module (Proposed, 0–3). Its box is on page 1 and labeled optional.
 - Pregenerated sheet masses use the heaviest catalogue model of each kit item (the catalogue holds several models for some items); this is a sheet convention, stated on the sheet.
 - Pregenerated finances: Core $2,500 total accessible funds (F18); income, lifestyle and debts are GM-set before play.
