@@ -1543,3 +1543,12 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `World/Equipment-and-Commerce/EQUIPMENT-CATALOGUE.md` — `a982d808e5309dbde882d01ee005f515bc5726ae`
 
 Destination `Rules and Mechanics/Inventory Rules.md`, commit `75093cae77941dee8da1ceb025d92ffc4746889c`. Complete file readback matched the submitted text at the commit and on main. 2026-12-06 classification: EQ identifiers and availability definitions are supporting material only. F17D owns access. EQ-146 already recorded separately. Omitted technical checks, amendment workflow and weapon-related sections. Other held or mixed entries — EQ-028, EQ-029, EQ-031, EQ-032, EQ-034, EQ-049, EQ-050, EQ-052, EQ-053, EQ-082, EQ-094, EQ-097, EQ-118, EQ-135, EQ-136. The authority index classifies R6–R10 overlays including previously recovered R9 as historical only. Preserve its proposed label without using it as a rules or inventory authority. Only consolidated Core/Signal Lost and Dead Zone catalogues govern reference inventory. Proposal and supplier files remain supplemental. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover the consolidated specialty tool supplement — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `World/Equipment-and-Commerce/CORE-INVENTORY-CATALOGUE.json` — `63b82a3880bbf67edaf39915110e631823aff0d3`
+
+Destination `Inventory/Core Inventory.md`, commit `b5f135590507d8bcaea7da919c2e038ab0e469f5`. Complete file readback matched the submitted text at the commit and on main. 13 specialty tool records and three consolidation records. Kept distinct from the 16 proposed purchase references. No formal listing approval or stock inferred. F21 adequacy unchanged. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
