@@ -1729,3 +1729,12 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `World/Characters/CHARACTER-COMPANION.md` — `ce09fc9ef8962217c74b741fb1d69d16b3ce7a8a`
 
 Destination `Rules and Mechanics/Advancement and Training.md`, commit `56b46d63e9c0ca6c56b3134f201096a1331a57f3`. Complete file readback matched the submitted text at the commit and on main. MC-01–07, MC-08 tables 6–8, MC-11 and only the B.1 paper training-day table. No app design, code or retired eligibility matrix. MC-08 table 5 older complexity 6–7 hour bases conflict with MC-03 and are deferred. Adaptation remains under review. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover transitional skill values and career examples — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `Resources/Reference/MANUAL-CHARTS.md` — `7cb647a723a0faf95ae22ec0530a87487a1443d7`
+
+Destination `Rules and Mechanics/Advancement and Training.md`, commit `4bde38b51dcf6342ad4783b15ad758e0c7494a0f`. Complete file readback matched the submitted text at the commit and on main. MC-08 source table 1 partial, 26 numeric rows. Close Combat, Firearms, Archery and Computing rows omitted. Original SL to DZ heading versus BP-trained total wording left unresolved. Table 2 retains 14 occupational families and 42 example roles. Both R06 tables 3 and 4 already matched Resolution verbatim, including all 17 numeric rows. No change to active profiles. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
