@@ -394,3 +394,99 @@ Approved 2026-12-02. This directory identifies branches and their master invento
 | DZ-SET-078 | DZ-BR-078-11 | DZ-CHAIN-11 | DZ-INV-11 | approved |
 | DZ-SET-078 | DZ-BR-078-12 | DZ-CHAIN-12 | DZ-INV-12 | approved |
 | DZ-SET-078 | DZ-BR-078-08 | DZ-CHAIN-08 | DZ-INV-08 | approved |
+
+
+---
+
+## 2051 settlement payment terms — Proposed
+
+- **Local Only** — Yes
+- **Universal Exchange Rate** — None
+- **Foreign Currency** — Only by explicit transaction-specific consent; no automatic conversion.
+- **Barter** — Both parties specify item identity, quantity, unit, condition and consent before exchange.
+- **Labor** — Accepted only by prior agreement; record task, duration, completion and compensation; no automatic conversion between hours and accounting units.
+- **Issuer** — Proposed local market accounting arrangement, not a new faction or political jurisdiction. No guaranteed redemption in goods or universal acceptance.
+- **Pricing** — Integer local units or explicit barter quote; prices not established in this register.
+
+Settlement IDs refer to the 2051 supplier directory. Each listed currency is issued within its settlement, in units of one local accounting unit. Its type matches the primary mode. Redemption depends on local terms with no guaranteed commodity backing. External currency requires an explicit quote. All methods require consent. A dash indicates no currency listed.
+
+| Region | Settlement | Name | Primary mode | Currency ID | Currency | Methods |
+|---|---|---|---|---|---|---|
+| DZ-R01 | DZ-SET-001 | Fenwick | scrip | DZ-CUR-001 | Fenwick market scrip | local account, barter, labor agreement |
+| DZ-R01 | DZ-SET-002 | Alder Crossing | cooperative | DZ-CUR-002 | Alder Crossing cooperative credit | local account, barter, labor agreement |
+| DZ-R01 | DZ-SET-003 | Port Aldane | chits | DZ-CUR-003 | Port Aldane market chit | local account, barter, labor agreement |
+| DZ-R01 | DZ-SET-004 | Kestrel Bay | barter | — | — | barter, labor agreement |
+| DZ-R01 | DZ-SET-005 | Saint-Laurent Haven | chits | DZ-CUR-005 | Saint-Laurent Haven market chit | local account, barter, labor agreement |
+| DZ-R02 | DZ-SET-006 | The Heritage Settlement | scrip | DZ-CUR-006 | The Heritage Settlement market scrip | local account, barter, labor agreement |
+| DZ-R02 | DZ-SET-007 | Red Fork | cooperative | DZ-CUR-007 | Red Fork cooperative credit | local account, barter, labor agreement |
+| DZ-R02 | DZ-SET-008 | Prairie Junction | chits | DZ-CUR-008 | Prairie Junction market chit | local account, barter, labor agreement |
+| DZ-R02 | DZ-SET-009 | Cedar Weir | chits | DZ-CUR-009 | Cedar Weir market chit | local account, barter, labor agreement |
+| DZ-R03 | DZ-SET-010 | Hollis Gap | labor | DZ-CUR-010 | Hollis Gap labor credit | local account, barter, labor agreement |
+| DZ-R03 | DZ-SET-011 | Rainward | barter | — | — | barter, labor agreement |
+| DZ-R03 | DZ-SET-012 | Juniper Gate | barter | — | — | barter, labor agreement |
+| DZ-R03 | DZ-SET-013 | Estuary Point | chits | DZ-CUR-013 | Estuary Point market chit | local account, barter, labor agreement |
+| DZ-R04 | DZ-SET-014 | Tamarack Station | barter | — | — | barter, labor agreement |
+| DZ-R04 | DZ-SET-015 | Aurora Landing | labor | DZ-CUR-015 | Aurora Landing labor credit | local account, barter, labor agreement |
+| DZ-R04 | DZ-SET-016 | Copper Inlet | barter | — | — | barter, labor agreement |
+| DZ-R05 | DZ-SET-017 | Sierra Cistern | chits | DZ-CUR-017 | Sierra Cistern market chit | local account, barter, labor agreement |
+| DZ-R05 | DZ-SET-018 | Cayo Junction | cooperative | DZ-CUR-018 | Cayo Junction cooperative credit | local account, barter, labor agreement |
+| DZ-R05 | DZ-SET-019 | Canal Haven | chits | DZ-CUR-019 | Canal Haven market chit | local account, barter, labor agreement |
+| DZ-R06 | DZ-SET-020 | Cane Quay | cooperative | DZ-CUR-020 | Cane Quay cooperative credit | local account, barter, labor agreement |
+| DZ-R06 | DZ-SET-021 | Blue Anchorage | barter | — | — | barter, labor agreement |
+| DZ-R06 | DZ-SET-022 | Windward Cistern | chits | DZ-CUR-022 | Windward Cistern market chit | local account, barter, labor agreement |
+| DZ-R07 | DZ-SET-023 | Orinoco Landing | chits | DZ-CUR-023 | Orinoco Landing market chit | local account, barter, labor agreement |
+| DZ-R07 | DZ-SET-024 | Guiana Landing | barter | — | — | barter, labor agreement |
+| DZ-R07 | DZ-SET-025 | Rio Claro Depot | chits | DZ-CUR-025 | Rio Claro Depot market chit | local account, barter, labor agreement |
+| DZ-R07 | DZ-SET-026 | Magdalena Crossing | barter | — | — | barter, labor agreement |
+| DZ-R08 | DZ-SET-027 | Piedra Alta | cooperative | DZ-CUR-027 | Piedra Alta cooperative credit | local account, barter, labor agreement |
+| DZ-R08 | DZ-SET-028 | Quebrada Wells | labor | DZ-CUR-028 | Quebrada Wells labor credit | local account, barter, labor agreement |
+| DZ-R08 | DZ-SET-029 | Altiplano Forge | labor | DZ-CUR-029 | Altiplano Forge labor credit | local account, barter, labor agreement |
+| DZ-R09 | DZ-SET-030 | Pampa Gate | cooperative | DZ-CUR-030 | Pampa Gate cooperative credit | local account, barter, labor agreement |
+| DZ-R09 | DZ-SET-031 | Austral Quay | barter | — | — | barter, labor agreement |
+| DZ-R09 | DZ-SET-032 | Willow Ferry | chits | DZ-CUR-032 | Willow Ferry market chit | local account, barter, labor agreement |
+| DZ-R10 | DZ-SET-033 | Wrenford | cooperative | DZ-CUR-033 | Wrenford cooperative credit | local account, barter, labor agreement |
+| DZ-R10 | DZ-SET-034 | Marais Gate | labor | DZ-CUR-034 | Marais Gate labor credit | local account, barter, labor agreement |
+| DZ-R10 | DZ-SET-035 | Ribeira Haven | barter | — | — | barter, labor agreement |
+| DZ-R10 | DZ-SET-036 | Polder Exchange | chits | DZ-CUR-036 | Polder Exchange market chit | local account, barter, labor agreement |
+| DZ-R11 | DZ-SET-037 | Fjord Relay | labor | DZ-CUR-037 | Fjord Relay labor credit | local account, barter, labor agreement |
+| DZ-R11 | DZ-SET-038 | Birch Weir | barter | — | — | barter, labor agreement |
+| DZ-R11 | DZ-SET-039 | Basalt Harbor | barter | — | — | barter, labor agreement |
+| DZ-R12 | DZ-SET-040 | Iron Weir | labor | DZ-CUR-040 | Iron Weir labor credit | local account, barter, labor agreement |
+| DZ-R12 | DZ-SET-041 | Vistula Granary | cooperative | DZ-CUR-041 | Vistula Granary cooperative credit | local account, barter, labor agreement |
+| DZ-R12 | DZ-SET-042 | Alpine Gate | chits | DZ-CUR-042 | Alpine Gate market chit | local account, barter, labor agreement |
+| DZ-R13 | DZ-SET-043 | Reed Crossing | barter | — | — | barter, labor agreement |
+| DZ-R13 | DZ-SET-044 | Stone Quay | barter | — | — | barter, labor agreement |
+| DZ-R13 | DZ-SET-045 | Dnieper Haven | chits | DZ-CUR-045 | Dnieper Haven market chit | local account, barter, labor agreement |
+| DZ-R13 | DZ-SET-046 | Apennine Wells | chits | DZ-CUR-046 | Apennine Wells market chit | local account, barter, labor agreement |
+| DZ-R14 | DZ-SET-047 | Atlas Cistern | cooperative | DZ-CUR-047 | Atlas Cistern cooperative credit | local account, barter, labor agreement |
+| DZ-R14 | DZ-SET-048 | Salt Gate | barter | — | — | barter, labor agreement |
+| DZ-R14 | DZ-SET-049 | Delta Granary | cooperative | DZ-CUR-049 | Delta Granary cooperative credit | local account, barter, labor agreement |
+| DZ-R15 | DZ-SET-050 | Sahel Wells | chits | DZ-CUR-050 | Sahel Wells market chit | local account, barter, labor agreement |
+| DZ-R15 | DZ-SET-051 | Volta Granary | cooperative | DZ-CUR-051 | Volta Granary cooperative credit | local account, barter, labor agreement |
+| DZ-R15 | DZ-SET-052 | Mangrove Quay | chits | DZ-CUR-052 | Mangrove Quay market chit | local account, barter, labor agreement |
+| DZ-R16 | DZ-SET-053 | Rift Cistern | labor | DZ-CUR-053 | Rift Cistern labor credit | local account, barter, labor agreement |
+| DZ-R16 | DZ-SET-054 | Lake Reed | barter | — | — | barter, labor agreement |
+| DZ-R16 | DZ-SET-055 | Cape Breakwater | chits | DZ-CUR-055 | Cape Breakwater market chit | local account, barter, labor agreement |
+| DZ-R17 | DZ-SET-056 | Cedar Terrace | cooperative | DZ-CUR-056 | Cedar Terrace cooperative credit | local account, barter, labor agreement |
+| DZ-R17 | DZ-SET-057 | Salt Cistern | chits | DZ-CUR-057 | Salt Cistern market chit | local account, barter, labor agreement |
+| DZ-R17 | DZ-SET-058 | Zagros Gate | barter | — | — | barter, labor agreement |
+| DZ-R17 | DZ-SET-059 | Gulf Anchorage | chits | DZ-CUR-059 | Gulf Anchorage market chit | local account, barter, labor agreement |
+| DZ-R18 | DZ-SET-060 | Steppe Relay | chits | DZ-CUR-060 | Steppe Relay market chit | local account, barter, labor agreement |
+| DZ-R18 | DZ-SET-061 | Orchard Gate | cooperative | DZ-CUR-061 | Orchard Gate cooperative credit | local account, barter, labor agreement |
+| DZ-R18 | DZ-SET-062 | Pamir Cistern | labor | DZ-CUR-062 | Pamir Cistern labor credit | local account, barter, labor agreement |
+| DZ-R19 | DZ-SET-063 | Indus Weir | cooperative | DZ-CUR-063 | Indus Weir cooperative credit | local account, barter, labor agreement |
+| DZ-R19 | DZ-SET-064 | Deccan Granary | cooperative | DZ-CUR-064 | Deccan Granary cooperative credit | local account, barter, labor agreement |
+| DZ-R19 | DZ-SET-065 | Terai Gate | barter | — | — | barter, labor agreement |
+| DZ-R19 | DZ-SET-066 | Delta Reed | cooperative | DZ-CUR-066 | Delta Reed cooperative credit | local account, barter, labor agreement |
+| DZ-R19 | DZ-SET-067 | Cinnamon Quay | chits | DZ-CUR-067 | Cinnamon Quay market chit | local account, barter, labor agreement |
+| DZ-R20 | DZ-SET-068 | Jade Weir | labor | DZ-CUR-068 | Jade Weir labor credit | local account, barter, labor agreement |
+| DZ-R20 | DZ-SET-069 | Cedar Harbor | barter | — | — | barter, labor agreement |
+| DZ-R20 | DZ-SET-070 | Han Relay | labor | DZ-CUR-070 | Han Relay labor credit | local account, barter, labor agreement |
+| DZ-R20 | DZ-SET-071 | Mekong Granary | cooperative | DZ-CUR-071 | Mekong Granary cooperative credit | local account, barter, labor agreement |
+| DZ-R20 | DZ-SET-072 | Teak Crossing | barter | — | — | barter, labor agreement |
+| DZ-R20 | DZ-SET-073 | Strait Anchorage | chits | DZ-CUR-073 | Strait Anchorage market chit | local account, barter, labor agreement |
+| DZ-R20 | DZ-SET-074 | Island Cistern | chits | DZ-CUR-074 | Island Cistern market chit | local account, barter, labor agreement |
+| DZ-R21 | DZ-SET-075 | Red Earth Wells | barter | — | — | barter, labor agreement |
+| DZ-R21 | DZ-SET-076 | Southern Grain Gate | cooperative | DZ-CUR-076 | Southern Grain Gate cooperative credit | local account, barter, labor agreement |
+| DZ-R21 | DZ-SET-077 | Kauri Haven | barter | — | — | barter, labor agreement |
+| DZ-R21 | DZ-SET-078 | Reef Anchorage | barter | — | — | barter, labor agreement |
