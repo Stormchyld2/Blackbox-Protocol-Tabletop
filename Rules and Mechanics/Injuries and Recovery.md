@@ -47,7 +47,7 @@ Define an exposure by its route, onset, potency (Low/Moderate/High/Extreme), dur
 
 Use the D20 base and profile adjustments above, with **no degree bonus**; armor applies only if it genuinely protects against the specific exposure. A toxin may instead cause a defined functional condition or noninjurious stamina effect, not both by default. The GM sets intervals and duration according to the fictional exposure; do not add automatic daily damage or a universal poison counter. A qualified Medicine check with suitable supplies may stop or reduce further effects when treatment is feasible; success does not automatically restore lost HP. Extreme or explicitly life-threatening exposure at zero HP causes instability under the ordinary rules. Persistent illness uses the existing condition, reassessment and recovery framework rather than an independent injury system.
 
-*Optional:* F13A (proposed) lists lingering injuries and how they clear; F20A (approved twelve-profile catalogue; unreviewed granular values remain proposed) lists illnesses that use the poison and illness procedure.
+*Optional:* F13A (proposed) lists lingering injuries and how they clear; F20A Disease (approved twelve-profile catalogue; unreviewed granular values remain proposed) lists illnesses that use the poison and illness procedure.
 
 ## Recovery
 R=floor((2 effective CON+effective WIL)/3). Stable eligible rest per24h restores1 HP if R<60, otherwise2. One qualified care assessment per24h can add1 on strong or better with adequate resources; ordinary success/failure no bonus; critical failure declared fictional setback, not automatic harm. Max3 per interval, clamp Hmax. No recovery while unstable/deteriorating. No duplicate helpers or assessments. Minimum eligible rest intervals for reassessment: minor1, moderate3, severe7, critical14 days; not automatic clearance. **Ending an injury penalty (author decision A-7):** an injury penalty ends only when **both** conditions hold: (1) current HP has returned to maximum, and (2) the minimum eligible rest period for that injury's severity has elapsed. Neither alone ends it; HP at maximum before the rest period elapses leaves the penalty in place, and a completed rest period with HP below maximum does the same. Persistent conditions that reassessment finds unresolved continue to apply their own effects. This adds no recovery rate: HP recovery and the rest period run together (a critical injury needs 14 eligible days regardless of how quickly HP returns). Persistent conditions require appropriate reassessment and may last longer. Track eligible intervals separately from calendar elapsed; interruptions do not grant unearned rest. F11 governs time and resources.
@@ -104,7 +104,7 @@ Each entry is a functional effect on specific tasks. It uses the existing **−1
 | 13–14 | **Fine control loss** (tremor, numbness) | DEX tasks needing fine control (Crafting, Firearms, Electronics) | |
 | 15–16 | **Chronic pain** | Any check made after strenuous exertion, until the character has rested an hour | Eases with rest and care |
 | 17–18 | **Scarring or disfigurement** | PRE checks where appearance matters (GM call; rarely) | Often a story choice, not a roll |
-| 19–20 | **Complication** | The GM chooses a setback tied to the event: an infection scare (F20A), a medication dependency, a nerve problem | Resolves as an ordinary condition |
+| 19–20 | **Complication** | The GM chooses a setback tied to the event: an infection scare (F20A Disease), a medication dependency, a nerve problem | Resolves as an ordinary condition |
 
 ## 3. Recovery *(P)*
 
@@ -206,7 +206,7 @@ A character with recovery index **65**, stable and eligible to rest, gains **2 H
 
 **GM fields:** Character ____ | HP ____/____ | Injury severity ____ | Stability ____ | Boxes marked ____ / configured limit ____ | Care/resource ____ | Next recovery review ____ | Next injury reassessment ____.
 
-## Illness and exposure record (F20A)
-Use the existing D-01–D-12 catalogue; do not copy its disease-specific values here. Record exposure, infection check, incubation end, next resistance interval, intervals remaining, recovery progress and target, active effect, care/supplies and reassessment. For open-ended or settlement-scale entries use their specific end conditions rather than inventing an interval count. Apply the highest injury-type penalty once. Eligible rest restores stress normally under F14; illness can prevent eligibility or affect physical recovery. F20A's remaining proposed values retain their source status.
+## Illness and exposure record (F20A Disease)
+Use the existing D-01–D-12 catalogue; do not copy its disease-specific values here. Record exposure, infection check, incubation end, next resistance interval, intervals remaining, recovery progress and target, active effect, care/supplies and reassessment. For open-ended or settlement-scale entries use their specific end conditions rather than inventing an interval count. Apply the highest injury-type penalty once. Eligible rest restores stress normally under F14; illness can prevent eligibility or affect physical recovery. The remaining proposed values in [F20A (Disease)](Disease.md) retain their source status.
 
 Character ____ | Illness ID ____ | Exposure/date ____ | Infection result ____ | Incubation ends ____ | Next interval ____ | Progress ____ / ____ | Effect ____ | Care/supplies ____ | End/review ____.
