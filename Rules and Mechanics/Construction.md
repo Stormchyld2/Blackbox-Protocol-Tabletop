@@ -406,3 +406,69 @@ The author approved the 17 material forms (MAT-086 to MAT-102), their trade-unit
 
 ## 9. Pricing completion (author directive 2026-12-10, RF-05 and RF-07)
 Construction materials are pricing class **materials** (RF-106): a Dead Zone purchase is the exact reference BVU of the trade unit times the settlement's materials factor, applied once, rounded once to a quarter BVU. Whole packages (bulk or small) are paid in full and the remainder is stock; a merchant- or GM-quoted item carries the quote with no factor. **Applied by existing authority:** building wire (MAT-095) is the catalogue copper wire, 4 base points a foot divided by K=4, 1 BVU a foot, and structural steel angle (MAT-102) is scrap steel 5 points a pound divided by 4 times 3.19 lb a foot, 3.9875 BVU a foot; RF-05 is closed because the wire value is that authority and its weight in the take-off comes from the assumed 1,500 ft quantity. **Applied by creator decision (RF-07 pricing slice):** the fourteen labor-content valuations use exact assumed hours divided by eight times the approved wage; these hours are economic assumptions, not crafting or installation durations. Displayed values in section 2 remain rounded reference displays. **Applied by creator decision (RF-07 second pricing slice):** glass has a six-square-foot reference pane, 3.75 BVU per pane and 0.625 BVU per square foot; whole-pane purchases round up before settlement adjustment. Small package: one pane (6 sq ft); bulk package: 17 panes (102 sq ft). These are purchase quantities, not changes to the proposed house's consumed area. Five Core/Signal Lost dollar references are approved derived material valuations, not retail prices; twelve remaining forms require explicit GM quotes. Missing quotes are not zero. The proposed family-house take-off is not approved by this pricing decision. Pricing details are in [RF05-RF07-CONSTRUCTION-PRICING-2026-12-10.md](../../Development/Audits/RF05-RF07-CONSTRUCTION-PRICING-2026-12-10.md) as one decision table, and the forms stay Proposed (RF-07 stays open).
+
+
+---
+
+## Construction quantity and valuation assumptions — Proposed
+
+- **Status** — Proposed; author-authorized development 2026-12-07
+
+### Reference Details
+
+| ID | Mass Basis | Shipping Factor | Bulk Net Oz | Availability Category | Availability Basis | Note | DZ BVUMethod | Material ID |
+|---|---|---|---|---|---|---|---|---|
+| MAT-086 | ASSUMPTION typical bundle mass | 1.05 | 41600 | durable_general | R11 category rule (approved defaults, applied as Proposed); Dead Zone date eligibility per F17B | bulk = one pallet of 40 bundles | labor content: 6 hours of production or recovery at level 2 (3 BVU per 8-hour day) | — |
+| MAT-087 | ASSUMPTION fired clay tile | — | 16000 | durable_general | R11 category rule (approved defaults, applied as Proposed); Dead Zone date eligibility per F17B | fragile; shipping includes crating | labor content: 1.2 hours of production or recovery at level 3 (5 BVU per 8-hour day) | — |
+| MAT-088 | — | 1.05 | — | durable_general | R11 category rule (approved defaults, applied as Proposed); Dead Zone date eligibility per F17B | compressed for shipping | labor content: 5 hours of production or recovery at level 2 (3 BVU per 8-hour day) | — |
+| MAT-089 | ASSUMPTION typical bag | — | — | durable_general | R11 category rule (approved defaults, applied as Proposed); Dead Zone date eligibility per F17B | natural fills (straw, DZ-LOCAL-149) use the straw record | labor content: 4 hours of production or recovery at level 1 (2 BVU per 8-hour day) | — |
+| MAT-090 | — | 1.05 | 768 | durable_general | R11 category rule (approved defaults, applied as Proposed); Dead Zone date eligibility per F17B | in Dead Zone a tarpaulin (DZ-LOCAL-151) is the local analogue | labor content: 6 hours of production or recovery at level 2 (3 BVU per 8-hour day) | — |
+| MAT-091 | — | 1.10 | 173 | specialist_power | R11 category rule (approved defaults, applied as Proposed); Dead Zone date eligibility per F17B | shelf life limited | labor content: 2 hours of production or recovery at level 2 (3 BVU per 8-hour day) | — |
+| MAT-092 | SOURCE computed: glass density about 2.5 g/cm3 x 3.2 mm | 1.30 | 2672 | specialist_power | R11 category rule (approved defaults, applied as Proposed); Dead Zone date eligibility per F17B | approved 6 sq ft pane; bulk 17 panes, small 1 pane | existing catalogue valuation DZ-LOCAL-064 (15 points per pane); approved 6 sq ft per pane | — |
+| MAT-093 | ASSUMPTION typical type L wall | 1.10 | 460 | specialist_power | R11 category rule (approved defaults, applied as Proposed); Dead Zone date eligibility per F17B | salvage normal in Dead Zone; DZ-LOCAL-106 fittings are a separate lot | labor content: 0.4 hours of production or recovery at level 3 (5 BVU per 8-hour day) | — |
+| MAT-094 | — | 1.10 | — | specialist_power | R11 category rule (approved defaults, applied as Proposed); Dead Zone date eligibility per F17B | not produced locally in Dead Zone; salvage only | labor content: 0.3 hours of production or recovery at level 3 (5 BVU per 8-hour day) | — |
+| MAT-095 | — | 1.05 | — | specialist_power | R11 category rule (approved defaults, applied as Proposed); Dead Zone date eligibility per F17B | DZ catalogue values copper wire per foot with no stated gauge: gauge and insulation must be declared | existing catalogue valuation DZ-LOCAL-031 (4 points per ft); trade unit mapping needs a declared size | — |
+| MAT-096 | — | 1.15 | 4480 | specialist_power | R11 category rule (approved defaults, applied as Proposed); Dead Zone date eligibility per F17B | needs pipe; counts as one fitting | labor content: 12 hours of production or recovery at level 3 (5 BVU per 8-hour day) | — |
+| MAT-097 | — | 1.15 | — | specialist_power | R11 category rule (approved defaults, applied as Proposed); Dead Zone date eligibility per F17B | needs pipe | labor content: 8 hours of production or recovery at level 3 (5 BVU per 8-hour day) | — |
+| MAT-098 | — | 1.10 | — | specialist_power | R11 category rule (approved defaults, applied as Proposed); Dead Zone date eligibility per F17B | made from steel sheet MAT-007 | labor content: 3 hours of production or recovery at level 3 (5 BVU per 8-hour day) | — |
+| MAT-099 | — | 1.10 | — | durable_general | R11 category rule (approved defaults, applied as Proposed); Dead Zone date eligibility per F17B | — | labor content: 2 hours of production or recovery at level 2 (3 BVU per 8-hour day) | — |
+| MAT-100 | SOURCE standard US bag | 1.03 | 60160 | specialist_power | R11 category rule (approved defaults, applied as Proposed); Dead Zone date eligibility per F17B | kiln product; in Dead Zone only from salvage or a working kiln | labor content: 16 hours of production or recovery at level 4 (8 BVU per 8-hour day) | — |
+| MAT-101 | SOURCE standard US bag | 1.03 | 32000 | specialist_power | R11 category rule (approved defaults, applied as Proposed); Dead Zone date eligibility per F17B | usable as mortar or render binder | labor content: 10 hours of production or recovery at level 3 (5 BVU per 8-hour day) | — |
+| MAT-102 | SOURCE AISC shape table | — | 5100 | specialist_power | R11 category rule (approved defaults, applied as Proposed); Dead Zone date eligibility per F17B | value follows scrap steel per lb (DZ-LOCAL-134) times 3.19 lb per foot | existing catalogue valuation DZ-LOCAL-134 (5 points per lb, 4 points = 1 BVU) x 3.19 lb | — |
+| — | ASSUMPTION species-dependent: about 26 lb per cubic foot | — | — | — | — | — | labor content: 0.15 hours at level 2 | MAT-001 |
+| — | ASSUMPTION about 2.2 lb per square foot | — | — | — | — | — | labor content: 4 hours at level 3 | MAT-003 |
+| — | ASSUMPTION loose dry sand | — | — | — | — | — | labor content: 4 hours at level 1 | MAT-047 |
+| — | ASSUMPTION loose crushed gravel | — | — | — | — | — | labor content: 6 hours at level 1 | MAT-048 |
+| EQ-C01 | — | — | — | specialist_power | — | — | labor content: 16 hours at level 3 | — |
+| EQ-C02 | — | — | — | specialist_power | — | — | labor content: 6 hours at level 3 | — |
+| EQ-C03 | — | — | — | durable_general | — | — | labor content: 24 hours at level 2 | — |
+| EQ-C04 | — | — | — | durable_general | — | — | labor content: 4 hours at level 2 | — |
+| EQ-C05 | — | — | — | durable_general | — | — | labor content: 2 hours at level 2 | — |
+| EQ-C06 | — | — | — | durable_general | — | — | labor content: 8 hours at level 3 | — |
+
+### Calibration
+
+
+#### Plank
+
+- **ID** — DZ-LOCAL-108
+- **BVU** — 2.5
+- **Implied Hours At Level2** — 6.7
+
+#### Timber piece
+
+- **ID** — DZ-LOCAL-153
+- **BVU** — 3
+- **Implied Hours At Level2** — 8.0
+
+#### Glass pane
+
+- **ID** — DZ-LOCAL-064
+- **BVU** — 3.75
+- **Implied Hours At Level2** — 10.0
+
+#### Tarpaulin
+
+- **ID** — DZ-LOCAL-151
+- **BVU** — 7
+- **Implied Hours At Level2** — 18.7
