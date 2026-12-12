@@ -696,3 +696,12 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `Resources/GM-Support/GM-14-FIRST-SESSION-CHECKLIST.md` — `9d3b857bdcca01716d77e1a6c11cf30fd24e9cc6`
 
 Destination `Game Master/Campaign Management.md`, commit `1d43c3aca658f952b9e460f611c8deec608ee626`. Complete file readback matched the submitted text at the commit and on main. GM-16 procedure, questions, continuity options and GM-14 five sections retained. Proposed aids. Removed tool choices, test scripts and phase metadata. Resource tier follows DESIGN-NOTES 2.6. Human and physical trials pending. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover GM-18 campaign creation and continuity — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `Resources/GM-Support/GM-18-CAMPAIGN-CREATION-AND-CONTINUITY.md` — `c9b1dbcff3b01b097b2eeac9c63c72f016373144`
+
+Destination `Game Master/Campaign Management.md`, commit `1f93c900956eef3eb369344dcbcffefd3b1fa1b6`. Complete file readback matched the submitted text at the commit and on main. Approved 2026-12-01 with later continuity rulings. Preserved both paths, rank distribution, split-party procedures and five printable records. Excluded reconstructed software acceptance and verification history. Source reports the historical eight-of-ten report missing. Human playtesting still required. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
