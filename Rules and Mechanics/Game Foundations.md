@@ -1,5 +1,7 @@
 # Game Foundations
 
+**Reading F20A references.** Two original subjects share the identifier. Food production, household labor, yields and livestock use [F20A (Agriculture)](Agriculture.md). Illness profiles D-01–D-12 and epidemic clocks use [F20A (Disease)](Disease.md). The subject in parentheses identifies the reference, without changing its original number.
+
 Migration status: approved design principles retain their status; historical notes are not current mechanics. The historical foundation summary is included below for provenance and orientation, not as a separate numerical rules authority.
 
 Source: [Rules/Foundation/F01-GAME-IDENTITY.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Rules/Foundation/F01-GAME-IDENTITY.md) · blob `841c3438ee28867f3683496279c0c6196e5d8271`.
@@ -366,8 +368,8 @@ Source definitions, not new mechanics. (P) denotes Proposed source rules; approv
 | Gait / Animal stamina (P) | Animal travel pace and exertion; only horses support riding | F19A |
 | Terrain / Pace / Travel day | Approved strategic travel references | F19B |
 | Exposure interval (P) | Declared consequential hazard interval | F19C, F13 |
-| Potency / Incubation / Contagion (P) | Fictional illness exposure and progression | F20A |
-| Unwell / Ill / Weakened / Sleepless (P) | Proposed illness conditions | F20A |
+| Potency / Incubation / Contagion (P) | Fictional illness exposure and progression | F20A (Disease) |
+| Unwell / Ill / Weakened / Sleepless (P) | Proposed illness conditions | F20A (Disease) |
 | Contact / Ally / Hireling / Follower (P) | Helper relationships and obligations | F23A |
 | Resolve / Team Resolve (P) | Optional resource only; no Core hero pool | F28A |
 | Tone / Lethality dial | Approved campaign settings, playtest required | F28B |
@@ -399,7 +401,7 @@ Each line has one owning book. These subdivide the broad index entries, not relo
 | Lifestyle and income | Core Rulebook | F18A |
 | Core hazard procedure | Core Rulebook | F19C |
 | Hazard and animal catalogue | Survival Handbook | HAZARDS-AND-ANIMALS, F19A |
-| Disease catalogue | Survival Handbook | F20A |
+| Disease catalogue | Survival Handbook | F20A (Disease) |
 | Helpers | GM Handbook | F23A |
 | Optional Resolve | Core Rulebook | F28A |
 | Tone and lethality | Core Rulebook | F28B |
@@ -410,7 +412,7 @@ Each line has one owning book. These subdivide the broad index entries, not relo
 | First-session checklist and desk reference | GM Handbook | GM-14, GM-15 |
 | Dead Air scenario and specific handouts | Zero Day | F26, GM-13 kit, docs/manuscripts/zero-day/ |
 
-F20A Sleepless remains Proposed, requiring owner review; F14 remains authoritative. Dead Zone history deferred by Jason.
+F20A (Disease) Sleepless remains Proposed, requiring owner review; F14 remains authoritative. Dead Zone history deferred by Jason.
 
 **Judgment-call register:** (P) Glossary wording and ownership subdivisions only, no numerical changes. Not playtested; F36 must test lookup usability.
 
@@ -425,7 +427,8 @@ Identifiers are unique. **F18B** is purchase financing (Mechanics/Equipment-and-
 | F17B | Dead Zone campaign-date applicability | Proposed | Rules/World-Systems/F17B-Dead-Zone-Campaign-Date-Applicability.md |
 | F17C | Dead Zone local candidates: assessment and activation | Proposed | Rules/World-Systems/F17C-Dead-Zone-Local-Candidates.md |
 | F18C | Signal Lost market procedure (dollars only) | Proposed | Rules/World-Systems/F18C-Signal-Lost-Market-Procedure.md |
-| F20A | Agricultural production (reference parameters approved) | Proposed sections 5a, 5b, 6 | Rules/World-Systems/F20A-Agricultural-Production-Procedure.md |
+| F20A (Agriculture) | [Agricultural production](Agriculture.md) | Reference parameters, conversion method, shortage handling and livestock structure approved. Food values in §§5a/5c and biological figures in §6 remain proposed except where separately approved. | Rules/World-Systems/F20A-Agricultural-Production-Procedure.md |
+| F20A (Disease) | [Disease catalogue](Disease.md) | Retention of D-01–D-12 approved. Granular procedures and epidemic clocks proposed. F13 and F14 govern existing effects and recovery. | Mechanics/Travel-and-Survival/F20A-Disease-Catalogue.md |
 | F22 | Construction and settlements | Approved | Mechanics/Crafting-and-Construction/F22-Construction-and-Settlements.md |
 | F22A | Property and headquarters | Approved scope | Rules/World-Systems/F22A-Property-and-Headquarters.md |
 | F22B | Property acquisition and operating costs (lease formula withdrawn) | Proposed | Rules/World-Systems/F22B-Property-Acquisition-and-Operating-Costs.md |
