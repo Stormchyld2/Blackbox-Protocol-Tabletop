@@ -1658,3 +1658,12 @@ Destination `Rules and Mechanics/Competencies.md`, commit `392178b1ae3cc96bdb189
 ### Record skipped F09B examples — 2026-12-12
 
 **Blocked — not migrated.** `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89` → `Rules/Characters/F09B-General-Skill-Examples.md` (blob `98045f33a69bffe426b1ba12e52e5323939054ee`) → `Rules and Mechanics/Skills.md`. Automatic approval review rejected the public full-file write because the existing skill catalogue contains mixed weapons and computing entries. All 30 proposed example rows and six worked checks remain outside this batch. Existing framework unchanged. Original preserved.
+
+
+### Recover optional F12C NPC group and force rating tables — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `Rules/Combat-and-Health/F12C-Minor-NPCs-NPC-Groups-and-Group-Conflict.md` — `2801843d6f90430959f391f5f7266c59be762c06`
+
+Destination `Rules and Mechanics/Combat.md`, commit `2882013f01416e7cc0aae323e35496ac03d4848b`. Complete file readback matched the submitted text at the commit and on main. Sections 2–6, all three numeric tables and quick reference, six judgment calls and provisional approval note. GM only. Abstract dice procedures only. Omitted task examples from §4 and test implementation from §7. Earlier pending note is historical. Playtesting and balance review remain open. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
