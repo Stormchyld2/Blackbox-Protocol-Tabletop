@@ -667,3 +667,13 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `Publications/Players-Handbook/Chapters/01.02-what-is-a-tabletop-roleplaying-game.md` — `9acd7e370f403bc2377f08c9bcb84f4ef99f5a23`
 
 Destination `Publications/Player Handbook.md`, commit `9db37321b1dffa86aaa55f57a1d241fd8c4c058a`. Complete file readback matched the submitted text at the commit and on main. Chapter 1 working draft (F01, F02.01, CCDD-15) and 1.1–1.2 manuscripts kept distinct without harmonizing overlap. Removed the app and software alternatives. Derivative manuscript only. Chapter references and consistency with owning rules remain unverified. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover Player Handbook resolution and character chapters — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `Publications/Players-Handbook/Chapters/02-resolution.md` — `0162d8e12fb60df6518e58feea4f9fe221a48e4d`
+- `Publications/Players-Handbook/Chapters/12-creating-a-character.md` — `754f3ec68c10c1118dd4a4df913b21fa65245c3c`
+
+Destination `Publications/Player Handbook.md`, commit `a21685f0e47b674ad7881021180edffe78ee5732`. Complete file readback matched the submitted text at the commit and on main. Chapter 2 covers R01–R06 and remaining resolution defaults §1.4. Chapter 12 covers F07.1–12, F07A/B, F08, F09, F18, F28A, DESIGN-NOTES 1.5 and 2.3–2.6, CCDD-12/20 and starting inventories. F07.1 and standard F07A age bands approved 2026-12-01. Kept provisional numbers, Proposed language rules, worked examples and tables. Removed software review and digital parity text only. Chapters 3–11 absent from this batch. Derivative manuscript only. Chapter references and consistency with owning rules remain unverified. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
