@@ -1654,3 +1654,126 @@ Catalogue requirements, prerequisite levels, CCDD-19 CDR thresholds, hours and a
 | O-348 | G-123 | 2 | Negotiating a trade agreement with a practice partner, assessed by an experienced negotiator. |
 | O-349 | G-023 | 3 | Setting up and keeping a safe camp, assessed by an experienced outdoorsperson. |
 | O-349 | G-198 | 2 | Planning household stores and fallback routes, assessed by an experienced preparedness instructor. |
+
+
+---
+
+## Manual learning and transition charts
+
+Publication reference only. The approved November 26 progression applies. CDR grants extra concurrent slots. There is no global CDR eligibility gate. Preserve the illustrative examples separately from current catalogue assignments.
+
+### MC-01 Catalogue coverage (Core, Signal Lost, Dead Zone)
+| Publication | New general | New occupational | New total | Cumulative total |
+|---|---:|---:|---:|---:|
+| Core | 200 | 150 | 350 | 350 |
+| Signal Lost | 35 | 15 | 50 | 400 |
+| Dead Zone | 120 | 30 | 150 | 550 |
+| Total | 355 | 195 | 550 | 550 |
+
+### MC-02 Progression and proficiency (Core)
+| Level | Meaning | Bonus | PCP multiplier | Baseline level multiplier (complexities 1–5) | Cumulative CDR multiplier |
+|---|---|---:|---:|---:|---:|
+| I | Fundamentals | 0 | 1 | 1 | 1 |
+| II | Basic practical | +5 | 2 | 2 | 3 |
+| III | Independent | +10 | 4 | 4 | 7 |
+| IV | Advanced | +15 | 8 | 8 | 15 |
+| V | Mastery | +20 | 16 | 16 | 31 |
+
+### MC-03 Training hours by complexity (Core)
+| Complexity | I | II | III | IV | V | Total |
+|---|---:|---:|---:|---:|---:|---:|
+| 1 | 4 | 8 | 16 | 32 | 64 | 124 |
+| 2 | 8 | 16 | 32 | 64 | 128 | 248 |
+| 3 | 16 | 32 | 64 | 128 | 256 | 496 |
+| 4 | 40 | 80 | 160 | 320 | 640 | 1240 |
+| 5 | 80 | 160 | 320 | 640 | 1280 | 2480 |
+| 6 | 50 | 100 | 200 | 400 | 1600 | 2350 |
+| 7 | 90 | 180 | 360 | 720 | 2880 | 4230 |
+
+### MC-04 Complexity 4 worked example (Core)
+| Level | Hours | PCP total | CDR gain | Competency CDR total | Bonus |
+|---|---:|---:|---:|---:|---:|
+| I | 40 | 4 | 400 | 400 | +0 |
+| II | 80 | 8 | 800 | 1200 | +5 |
+| III | 160 | 16 | 1600 | 2800 | +10 |
+| IV | 320 | 32 | 3200 | 6000 | +15 |
+| V | 640 | 64 | 6400 | 12400 | +20 |
+
+### MC-05 Learning capacity by setting (Core/Transition)
+| Setting | Personal creation PCP | Base slots | Maximum slots | Career retraining subset |
+|---|---:|---:|---:|---:|
+| Core | 10 | 2 | 8 | 1 |
+| Signal Lost | 15 | 3 | 9 | 1 |
+| Dead Zone | 20 | 4 | 10 | 2 |
+
+### MC-06 Learning queue and eligibility flow (Core/GM Handbook)
+Planned → check prior level, prerequisites or scoped equivalency, access, resources, supervision → locked if unmet; otherwise ready → active when slot and time available → assessment pending after hours → completed after assessment and GM approval → award CDR and recalculate capacity. Pause/resume preserves hours. Illustrative queue: 18400 CDR, Core 3 slots; complexity-4 project III 104/160 hours (65%), complexity-2 project II 24/16 is invalid; use 12/16 (75%), complexity-3 project II 8/32 (25%). Queued projects have no credit until active. Use progress bars with numeric labels. No automatic acquisition or spending.
+
+### MC-07 Leadership transition example (Transition Handbook)
+| Stage | Underlying skill | Context penalty | Effective before other modifiers |
+|---|---:|---:|---:|
+| Core | 75 | 0 | 75 |
+| Signal Lost | 75 | -5 | 70 |
+| Dead Zone | 75 | -10 | 65 |
+| First adaptation milestone | 75 | -5 | 70 |
+| Second adaptation milestone | 75 | 0 | 75 |
+
+Adaptation mechanics remain subject to outstanding audit.
+
+### MC-08 — Source table 6: CDR and capacity
+
+| Threshold inclusive | Extra slots |
+|---:|---:|
+| 0 | 0 |
+| 10000 | 1 |
+| 25000 | 2 |
+| 50000 | 3 |
+| 100000 | 4 |
+| 200000 | 5 |
+| 400000 | 6 |
+
+### MC-08 — Source table 7: CDR and capacity
+
+| Competency | c | L | CDR |
+|---|---:|---:|---:|
+| Patrol Procedures | 3 | III | 2100 |
+| Criminal Law | 4 | III | 2800 |
+| Report Writing | 2 | III | 1400 |
+| Evidence Handling | 3 | II | 900 |
+| Investigative Interviewing | 4 | II | 1200 |
+| Criminal Investigation | 4 | II | 1200 |
+| Conflict De-escalation | 3 | III | 2100 |
+| Police Communications | 2 | III | 1400 |
+| First Aid | 2 | II | 600 |
+
+### MC-08 — Source table 8: Eligibility and prerequisite efficiency
+
+| Criminal Investigation target | Criminal Law | Evidence Handling | Interviewing |
+|---|---:|---:|---:|
+| I | II | I | I |
+| II | II | II | II |
+| III | III | II | II |
+| IV | III | III | III |
+| V | IV | IV | IV |
+
+### MC-11 Universal competency modifier (Core)
+User-approved competency modifier: B(L)=5×max(0,L−1), for integer L=0–5. Level I grants no D100 bonus but retains CDR, training and prerequisite value. Each level II–V adds +5 percentage points to the same competency's total (0/5/10/15/20 for I–V). Apply only the highest relevant competency total once per check; never sum separate competencies or previous level totals, never permanently increase underlying general skill. Final possible D100 target remains capped at 99. All other learning mechanics unchanged.
+
+| Level | Increment | Total modifier | Example underlying 60 |
+|---|---:|---:|---:|
+| I | 0 | 0 | 60 |
+| II | +5 | +5 | 65 |
+| III | +5 | +10 | 70 |
+| IV | +5 | +15 | 75 |
+| V | +5 | +20 | 80 |
+
+### B.1 — Training days calculator (undiscounted complexity 4)
+| Level | Hours | 1h/day | 2h/day | 4h/day | 8h/day |
+|---|---:|---:|---:|---:|---:|
+| I | 40 | 40 | 20 | 10 | 5 |
+| II | 80 | 80 | 40 | 20 | 10 |
+| III | 160 | 160 | 80 | 40 | 20 |
+| IV | 320 | 320 | 160 | 80 | 40 |
+| V | 640 | 640 | 320 | 160 | 80 |
+
+Total 1240 hours; excludes prerequisite training, assessment and interruptions. Calendar finish requires actual approved schedule.
