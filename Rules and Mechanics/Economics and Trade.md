@@ -1215,3 +1215,327 @@ An override of a state, factor or limit is written in the Note column so it pers
 - **Converted** — 39
 - **Unresolved** — 2
 - **Not Applicable** — 1
+
+
+---
+
+## Proposed household affordability scenarios
+
+- **Decision** — DR-04 Option B with affordability safeguards, 2026-12-08
+- **Status** — Proposed; observations of the existing economy, not target bands; nothing is approved or adjusted
+
+### Parameters
+
+- **Usable Worker Days** — 266
+- **Paid Day Ceiling** — 159.6
+- **Paid Day Basis** — RF-86: usable days less the 40% household share (shared labor budget); employment shares apply to this ceiling
+- **Rations Per Person Year** — 365
+- **Employment Shares** — 1 · 0.5
+- **Food Price Factors** — 0.85 · 1 · 1.15
+- **Market Multipliers Sensitivity** — 1 · 1.5 · 2
+- **Caveats** — paid work is never assumed continuous · non-food living expenses are undefined for the Dead Zone, so every residual is an upper bound · employment shares, baskets and market multipliers are analysis parameters, not rules · food price factors read as percent of base points is an ASSUMPTION (catalogue does not document the reading)
+
+#### Wage BVU Per Day
+
+- **1** — 2
+- **2** — 3
+- **3** — 5
+- **4** — 8
+- **5** — 12
+
+#### Basket BVU Per Ration Equivalent
+
+- **B1 grain only** — 1.333333
+- **B2 grain and dried beans (70/30)** — 1.417204
+- **B3 illustrative varied (grain 55, beans 20, potatoes 10, eggs 5, carrots 5, dried meat 5)** — 2.314065
+
+### Individual Level 1
+
+| Case | Persons | Earner Levels | Employment Share | Food Price Factor | Annual Earnings | Annual Food Cost | Food Share Of Earnings | Food Residual | Food Affordable | Basket |
+|---|---|---|---|---|---|---|---|---|---|---|
+| individual level 1 | 1 | 1 | 1 | 0.85 | 319.20 | 413.67 | 1.2959 | -94.47 | No | B1 |
+| individual level 1 | 1 | 1 | 0.5 | 0.85 | 159.60 | 413.67 | 2.5919 | -254.07 | No | B1 |
+| individual level 1 | 1 | 1 | 1 | 1 | 319.20 | 486.67 | 1.5246 | -167.47 | No | B1 |
+| individual level 1 | 1 | 1 | 0.5 | 1 | 159.60 | 486.67 | 3.0493 | -327.07 | No | B1 |
+| individual level 1 | 1 | 1 | 1 | 1.15 | 319.20 | 559.67 | 1.7533 | -240.47 | No | B1 |
+| individual level 1 | 1 | 1 | 0.5 | 1.15 | 159.60 | 559.67 | 3.5067 | -400.07 | No | B1 |
+| individual level 1 | 1 | 1 | 1 | 0.85 | 319.20 | 439.69 | 1.3775 | -120.49 | No | B2 |
+| individual level 1 | 1 | 1 | 0.5 | 0.85 | 159.60 | 439.69 | 2.7549 | -280.09 | No | B2 |
+| individual level 1 | 1 | 1 | 1 | 1 | 319.20 | 517.28 | 1.6205 | -198.08 | No | B2 |
+| individual level 1 | 1 | 1 | 0.5 | 1 | 159.60 | 517.28 | 3.2411 | -357.68 | No | B2 |
+| individual level 1 | 1 | 1 | 1 | 1.15 | 319.20 | 594.87 | 1.8636 | -275.67 | No | B2 |
+| individual level 1 | 1 | 1 | 0.5 | 1.15 | 159.60 | 594.87 | 3.7273 | -435.27 | No | B2 |
+| individual level 1 | 1 | 1 | 1 | 0.85 | 319.20 | 717.94 | 2.2492 | -398.74 | No | B3 |
+| individual level 1 | 1 | 1 | 0.5 | 0.85 | 159.60 | 717.94 | 4.4984 | -558.34 | No | B3 |
+| individual level 1 | 1 | 1 | 1 | 1 | 319.20 | 844.63 | 2.6461 | -525.43 | No | B3 |
+| individual level 1 | 1 | 1 | 0.5 | 1 | 159.60 | 844.63 | 5.2922 | -685.03 | No | B3 |
+| individual level 1 | 1 | 1 | 1 | 1.15 | 319.20 | 971.33 | 3.0430 | -652.13 | No | B3 |
+| individual level 1 | 1 | 1 | 0.5 | 1.15 | 159.60 | 971.33 | 6.0860 | -811.73 | No | B3 |
+
+### Individual Skilled Level 3
+
+| Case | Persons | Earner Levels | Employment Share | Food Price Factor | Annual Earnings | Annual Food Cost | Food Share Of Earnings | Food Residual | Food Affordable | Basket |
+|---|---|---|---|---|---|---|---|---|---|---|
+| individual level 3 | 1 | 3 | 1 | 0.85 | 798.00 | 413.67 | 0.5184 | 384.33 | Yes | B1 |
+| individual level 3 | 1 | 3 | 0.5 | 0.85 | 399.00 | 413.67 | 1.0368 | -14.67 | No | B1 |
+| individual level 3 | 1 | 3 | 1 | 1 | 798.00 | 486.67 | 0.6099 | 311.33 | Yes | B1 |
+| individual level 3 | 1 | 3 | 0.5 | 1 | 399.00 | 486.67 | 1.2197 | -87.67 | No | B1 |
+| individual level 3 | 1 | 3 | 1 | 1.15 | 798.00 | 559.67 | 0.7013 | 238.33 | Yes | B1 |
+| individual level 3 | 1 | 3 | 0.5 | 1.15 | 399.00 | 559.67 | 1.4027 | -160.67 | No | B1 |
+| individual level 3 | 1 | 3 | 1 | 0.85 | 798.00 | 439.69 | 0.5510 | 358.31 | Yes | B2 |
+| individual level 3 | 1 | 3 | 0.5 | 0.85 | 399.00 | 439.69 | 1.1020 | -40.69 | No | B2 |
+| individual level 3 | 1 | 3 | 1 | 1 | 798.00 | 517.28 | 0.6482 | 280.72 | Yes | B2 |
+| individual level 3 | 1 | 3 | 0.5 | 1 | 399.00 | 517.28 | 1.2964 | -118.28 | No | B2 |
+| individual level 3 | 1 | 3 | 1 | 1.15 | 798.00 | 594.87 | 0.7455 | 203.13 | Yes | B2 |
+| individual level 3 | 1 | 3 | 0.5 | 1.15 | 399.00 | 594.87 | 1.4909 | -195.87 | No | B2 |
+| individual level 3 | 1 | 3 | 1 | 0.85 | 798.00 | 717.94 | 0.8997 | 80.06 | Yes | B3 |
+| individual level 3 | 1 | 3 | 0.5 | 0.85 | 399.00 | 717.94 | 1.7993 | -318.94 | No | B3 |
+| individual level 3 | 1 | 3 | 1 | 1 | 798.00 | 844.63 | 1.0584 | -46.63 | No | B3 |
+| individual level 3 | 1 | 3 | 0.5 | 1 | 399.00 | 844.63 | 2.1169 | -445.63 | No | B3 |
+| individual level 3 | 1 | 3 | 1 | 1.15 | 798.00 | 971.33 | 1.2172 | -173.33 | No | B3 |
+| individual level 3 | 1 | 3 | 0.5 | 1.15 | 399.00 | 971.33 | 2.4344 | -572.33 | No | B3 |
+
+### Single Income Household 4
+
+#### Level 1
+
+| Case | Persons | Earner Levels | Employment Share | Food Price Factor | Annual Earnings | Annual Food Cost | Food Share Of Earnings | Food Residual | Food Affordable | Basket |
+|---|---|---|---|---|---|---|---|---|---|---|
+| single income level 1, household of 4 | 4 | 1 | 1 | 0.85 | 319.20 | 1654.67 | 5.1838 | -1335.47 | No | B1 |
+| single income level 1, household of 4 | 4 | 1 | 0.5 | 0.85 | 159.60 | 1654.67 | 10.3676 | -1495.07 | No | B1 |
+| single income level 1, household of 4 | 4 | 1 | 1 | 1 | 319.20 | 1946.67 | 6.0986 | -1627.47 | No | B1 |
+| single income level 1, household of 4 | 4 | 1 | 0.5 | 1 | 159.60 | 1946.67 | 12.1972 | -1787.07 | No | B1 |
+| single income level 1, household of 4 | 4 | 1 | 1 | 1.15 | 319.20 | 2238.67 | 7.0134 | -1919.47 | No | B1 |
+| single income level 1, household of 4 | 4 | 1 | 0.5 | 1.15 | 159.60 | 2238.67 | 14.0267 | -2079.07 | No | B1 |
+| single income level 1, household of 4 | 4 | 1 | 1 | 0.85 | 319.20 | 1758.75 | 5.5099 | -1439.55 | No | B2 |
+| single income level 1, household of 4 | 4 | 1 | 0.5 | 0.85 | 159.60 | 1758.75 | 11.0197 | -1599.15 | No | B2 |
+| single income level 1, household of 4 | 4 | 1 | 1 | 1 | 319.20 | 2069.12 | 6.4822 | -1749.92 | No | B2 |
+| single income level 1, household of 4 | 4 | 1 | 0.5 | 1 | 159.60 | 2069.12 | 12.9644 | -1909.52 | No | B2 |
+| single income level 1, household of 4 | 4 | 1 | 1 | 1.15 | 319.20 | 2379.49 | 7.4545 | -2060.29 | No | B2 |
+| single income level 1, household of 4 | 4 | 1 | 0.5 | 1.15 | 159.60 | 2379.49 | 14.9091 | -2219.89 | No | B2 |
+| single income level 1, household of 4 | 4 | 1 | 1 | 0.85 | 319.20 | 2871.75 | 8.9967 | -2552.55 | No | B3 |
+| single income level 1, household of 4 | 4 | 1 | 0.5 | 0.85 | 159.60 | 2871.75 | 17.9934 | -2712.15 | No | B3 |
+| single income level 1, household of 4 | 4 | 1 | 1 | 1 | 319.20 | 3378.53 | 10.5844 | -3059.33 | No | B3 |
+| single income level 1, household of 4 | 4 | 1 | 0.5 | 1 | 159.60 | 3378.53 | 21.1688 | -3218.93 | No | B3 |
+| single income level 1, household of 4 | 4 | 1 | 1 | 1.15 | 319.20 | 3885.31 | 12.1720 | -3566.11 | No | B3 |
+| single income level 1, household of 4 | 4 | 1 | 0.5 | 1.15 | 159.60 | 3885.31 | 24.3441 | -3725.71 | No | B3 |
+
+#### Level 3
+
+| Case | Persons | Earner Levels | Employment Share | Food Price Factor | Annual Earnings | Annual Food Cost | Food Share Of Earnings | Food Residual | Food Affordable | Basket |
+|---|---|---|---|---|---|---|---|---|---|---|
+| single income level 3, household of 4 | 4 | 3 | 1 | 0.85 | 798.00 | 1654.67 | 2.0735 | -856.67 | No | B1 |
+| single income level 3, household of 4 | 4 | 3 | 0.5 | 0.85 | 399.00 | 1654.67 | 4.1470 | -1255.67 | No | B1 |
+| single income level 3, household of 4 | 4 | 3 | 1 | 1 | 798.00 | 1946.67 | 2.4394 | -1148.67 | No | B1 |
+| single income level 3, household of 4 | 4 | 3 | 0.5 | 1 | 399.00 | 1946.67 | 4.8789 | -1547.67 | No | B1 |
+| single income level 3, household of 4 | 4 | 3 | 1 | 1.15 | 798.00 | 2238.67 | 2.8053 | -1440.67 | No | B1 |
+| single income level 3, household of 4 | 4 | 3 | 0.5 | 1.15 | 399.00 | 2238.67 | 5.6107 | -1839.67 | No | B1 |
+| single income level 3, household of 4 | 4 | 3 | 1 | 0.85 | 798.00 | 1758.75 | 2.2039 | -960.75 | No | B2 |
+| single income level 3, household of 4 | 4 | 3 | 0.5 | 0.85 | 399.00 | 1758.75 | 4.4079 | -1359.75 | No | B2 |
+| single income level 3, household of 4 | 4 | 3 | 1 | 1 | 798.00 | 2069.12 | 2.5929 | -1271.12 | No | B2 |
+| single income level 3, household of 4 | 4 | 3 | 0.5 | 1 | 399.00 | 2069.12 | 5.1858 | -1670.12 | No | B2 |
+| single income level 3, household of 4 | 4 | 3 | 1 | 1.15 | 798.00 | 2379.49 | 2.9818 | -1581.49 | No | B2 |
+| single income level 3, household of 4 | 4 | 3 | 0.5 | 1.15 | 399.00 | 2379.49 | 5.9636 | -1980.49 | No | B2 |
+| single income level 3, household of 4 | 4 | 3 | 1 | 0.85 | 798.00 | 2871.75 | 3.5987 | -2073.75 | No | B3 |
+| single income level 3, household of 4 | 4 | 3 | 0.5 | 0.85 | 399.00 | 2871.75 | 7.1974 | -2472.75 | No | B3 |
+| single income level 3, household of 4 | 4 | 3 | 1 | 1 | 798.00 | 3378.53 | 4.2338 | -2580.53 | No | B3 |
+| single income level 3, household of 4 | 4 | 3 | 0.5 | 1 | 399.00 | 3378.53 | 8.4675 | -2979.53 | No | B3 |
+| single income level 3, household of 4 | 4 | 3 | 1 | 1.15 | 798.00 | 3885.31 | 4.8688 | -3087.31 | No | B3 |
+| single income level 3, household of 4 | 4 | 3 | 0.5 | 1.15 | 399.00 | 3885.31 | 9.7376 | -3486.31 | No | B3 |
+
+#### Level 4
+
+| Case | Persons | Earner Levels | Employment Share | Food Price Factor | Annual Earnings | Annual Food Cost | Food Share Of Earnings | Food Residual | Food Affordable | Basket |
+|---|---|---|---|---|---|---|---|---|---|---|
+| single income level 4, household of 4 | 4 | 4 | 1 | 0.85 | 1276.80 | 1654.67 | 1.2959 | -377.87 | No | B1 |
+| single income level 4, household of 4 | 4 | 4 | 0.5 | 0.85 | 638.40 | 1654.67 | 2.5919 | -1016.27 | No | B1 |
+| single income level 4, household of 4 | 4 | 4 | 1 | 1 | 1276.80 | 1946.67 | 1.5246 | -669.87 | No | B1 |
+| single income level 4, household of 4 | 4 | 4 | 0.5 | 1 | 638.40 | 1946.67 | 3.0493 | -1308.27 | No | B1 |
+| single income level 4, household of 4 | 4 | 4 | 1 | 1.15 | 1276.80 | 2238.67 | 1.7533 | -961.87 | No | B1 |
+| single income level 4, household of 4 | 4 | 4 | 0.5 | 1.15 | 638.40 | 2238.67 | 3.5067 | -1600.27 | No | B1 |
+| single income level 4, household of 4 | 4 | 4 | 1 | 0.85 | 1276.80 | 1758.75 | 1.3775 | -481.95 | No | B2 |
+| single income level 4, household of 4 | 4 | 4 | 0.5 | 0.85 | 638.40 | 1758.75 | 2.7549 | -1120.35 | No | B2 |
+| single income level 4, household of 4 | 4 | 4 | 1 | 1 | 1276.80 | 2069.12 | 1.6205 | -792.32 | No | B2 |
+| single income level 4, household of 4 | 4 | 4 | 0.5 | 1 | 638.40 | 2069.12 | 3.2411 | -1430.72 | No | B2 |
+| single income level 4, household of 4 | 4 | 4 | 1 | 1.15 | 1276.80 | 2379.49 | 1.8636 | -1102.69 | No | B2 |
+| single income level 4, household of 4 | 4 | 4 | 0.5 | 1.15 | 638.40 | 2379.49 | 3.7273 | -1741.09 | No | B2 |
+| single income level 4, household of 4 | 4 | 4 | 1 | 0.85 | 1276.80 | 2871.75 | 2.2492 | -1594.95 | No | B3 |
+| single income level 4, household of 4 | 4 | 4 | 0.5 | 0.85 | 638.40 | 2871.75 | 4.4984 | -2233.35 | No | B3 |
+| single income level 4, household of 4 | 4 | 4 | 1 | 1 | 1276.80 | 3378.53 | 2.6461 | -2101.73 | No | B3 |
+| single income level 4, household of 4 | 4 | 4 | 0.5 | 1 | 638.40 | 3378.53 | 5.2922 | -2740.13 | No | B3 |
+| single income level 4, household of 4 | 4 | 4 | 1 | 1.15 | 1276.80 | 3885.31 | 3.0430 | -2608.51 | No | B3 |
+| single income level 4, household of 4 | 4 | 4 | 0.5 | 1.15 | 638.40 | 3885.31 | 6.0860 | -3246.91 | No | B3 |
+
+#### Level 5
+
+| Case | Persons | Earner Levels | Employment Share | Food Price Factor | Annual Earnings | Annual Food Cost | Food Share Of Earnings | Food Residual | Food Affordable | Basket |
+|---|---|---|---|---|---|---|---|---|---|---|
+| single income level 5, household of 4 | 4 | 5 | 1 | 0.85 | 1915.20 | 1654.67 | 0.8640 | 260.53 | Yes | B1 |
+| single income level 5, household of 4 | 4 | 5 | 0.5 | 0.85 | 957.60 | 1654.67 | 1.7279 | -697.07 | No | B1 |
+| single income level 5, household of 4 | 4 | 5 | 1 | 1 | 1915.20 | 1946.67 | 1.0164 | -31.47 | No | B1 |
+| single income level 5, household of 4 | 4 | 5 | 0.5 | 1 | 957.60 | 1946.67 | 2.0329 | -989.07 | No | B1 |
+| single income level 5, household of 4 | 4 | 5 | 1 | 1.15 | 1915.20 | 2238.67 | 1.1689 | -323.47 | No | B1 |
+| single income level 5, household of 4 | 4 | 5 | 0.5 | 1.15 | 957.60 | 2238.67 | 2.3378 | -1281.07 | No | B1 |
+| single income level 5, household of 4 | 4 | 5 | 1 | 0.85 | 1915.20 | 1758.75 | 0.9183 | 156.45 | Yes | B2 |
+| single income level 5, household of 4 | 4 | 5 | 0.5 | 0.85 | 957.60 | 1758.75 | 1.8366 | -801.15 | No | B2 |
+| single income level 5, household of 4 | 4 | 5 | 1 | 1 | 1915.20 | 2069.12 | 1.0804 | -153.92 | No | B2 |
+| single income level 5, household of 4 | 4 | 5 | 0.5 | 1 | 957.60 | 2069.12 | 2.1607 | -1111.52 | No | B2 |
+| single income level 5, household of 4 | 4 | 5 | 1 | 1.15 | 1915.20 | 2379.49 | 1.2424 | -464.29 | No | B2 |
+| single income level 5, household of 4 | 4 | 5 | 0.5 | 1.15 | 957.60 | 2379.49 | 2.4848 | -1421.89 | No | B2 |
+| single income level 5, household of 4 | 4 | 5 | 1 | 0.85 | 1915.20 | 2871.75 | 1.4995 | -956.55 | No | B3 |
+| single income level 5, household of 4 | 4 | 5 | 0.5 | 0.85 | 957.60 | 2871.75 | 2.9989 | -1914.15 | No | B3 |
+| single income level 5, household of 4 | 4 | 5 | 1 | 1 | 1915.20 | 3378.53 | 1.7641 | -1463.33 | No | B3 |
+| single income level 5, household of 4 | 4 | 5 | 0.5 | 1 | 957.60 | 3378.53 | 3.5281 | -2420.93 | No | B3 |
+| single income level 5, household of 4 | 4 | 5 | 1 | 1.15 | 1915.20 | 3885.31 | 2.0287 | -1970.11 | No | B3 |
+| single income level 5, household of 4 | 4 | 5 | 0.5 | 1.15 | 957.60 | 3885.31 | 4.0573 | -2927.71 | No | B3 |
+
+### Two Income Household 4
+
+#### 1+1
+
+| Case | Persons | Earner Levels | Employment Share | Food Price Factor | Annual Earnings | Annual Food Cost | Food Share Of Earnings | Food Residual | Food Affordable | Basket |
+|---|---|---|---|---|---|---|---|---|---|---|
+| two incomes levels (1, 1), household of 4 | 4 | 1 · 1 | 1 | 0.85 | 638.40 | 1654.67 | 2.5919 | -1016.27 | No | B1 |
+| two incomes levels (1, 1), household of 4 | 4 | 1 · 1 | 0.5 | 0.85 | 319.20 | 1654.67 | 5.1838 | -1335.47 | No | B1 |
+| two incomes levels (1, 1), household of 4 | 4 | 1 · 1 | 1 | 1 | 638.40 | 1946.67 | 3.0493 | -1308.27 | No | B1 |
+| two incomes levels (1, 1), household of 4 | 4 | 1 · 1 | 0.5 | 1 | 319.20 | 1946.67 | 6.0986 | -1627.47 | No | B1 |
+| two incomes levels (1, 1), household of 4 | 4 | 1 · 1 | 1 | 1.15 | 638.40 | 2238.67 | 3.5067 | -1600.27 | No | B1 |
+| two incomes levels (1, 1), household of 4 | 4 | 1 · 1 | 0.5 | 1.15 | 319.20 | 2238.67 | 7.0134 | -1919.47 | No | B1 |
+| two incomes levels (1, 1), household of 4 | 4 | 1 · 1 | 1 | 0.85 | 638.40 | 1758.75 | 2.7549 | -1120.35 | No | B2 |
+| two incomes levels (1, 1), household of 4 | 4 | 1 · 1 | 0.5 | 0.85 | 319.20 | 1758.75 | 5.5099 | -1439.55 | No | B2 |
+| two incomes levels (1, 1), household of 4 | 4 | 1 · 1 | 1 | 1 | 638.40 | 2069.12 | 3.2411 | -1430.72 | No | B2 |
+| two incomes levels (1, 1), household of 4 | 4 | 1 · 1 | 0.5 | 1 | 319.20 | 2069.12 | 6.4822 | -1749.92 | No | B2 |
+| two incomes levels (1, 1), household of 4 | 4 | 1 · 1 | 1 | 1.15 | 638.40 | 2379.49 | 3.7273 | -1741.09 | No | B2 |
+| two incomes levels (1, 1), household of 4 | 4 | 1 · 1 | 0.5 | 1.15 | 319.20 | 2379.49 | 7.4545 | -2060.29 | No | B2 |
+| two incomes levels (1, 1), household of 4 | 4 | 1 · 1 | 1 | 0.85 | 638.40 | 2871.75 | 4.4984 | -2233.35 | No | B3 |
+| two incomes levels (1, 1), household of 4 | 4 | 1 · 1 | 0.5 | 0.85 | 319.20 | 2871.75 | 8.9967 | -2552.55 | No | B3 |
+| two incomes levels (1, 1), household of 4 | 4 | 1 · 1 | 1 | 1 | 638.40 | 3378.53 | 5.2922 | -2740.13 | No | B3 |
+| two incomes levels (1, 1), household of 4 | 4 | 1 · 1 | 0.5 | 1 | 319.20 | 3378.53 | 10.5844 | -3059.33 | No | B3 |
+| two incomes levels (1, 1), household of 4 | 4 | 1 · 1 | 1 | 1.15 | 638.40 | 3885.31 | 6.0860 | -3246.91 | No | B3 |
+| two incomes levels (1, 1), household of 4 | 4 | 1 · 1 | 0.5 | 1.15 | 319.20 | 3885.31 | 12.1720 | -3566.11 | No | B3 |
+
+#### 1+3
+
+| Case | Persons | Earner Levels | Employment Share | Food Price Factor | Annual Earnings | Annual Food Cost | Food Share Of Earnings | Food Residual | Food Affordable | Basket |
+|---|---|---|---|---|---|---|---|---|---|---|
+| two incomes levels (1, 3), household of 4 | 4 | 1 · 3 | 1 | 0.85 | 1117.20 | 1654.67 | 1.4811 | -537.47 | No | B1 |
+| two incomes levels (1, 3), household of 4 | 4 | 1 · 3 | 0.5 | 0.85 | 558.60 | 1654.67 | 2.9622 | -1096.07 | No | B1 |
+| two incomes levels (1, 3), household of 4 | 4 | 1 · 3 | 1 | 1 | 1117.20 | 1946.67 | 1.7425 | -829.47 | No | B1 |
+| two incomes levels (1, 3), household of 4 | 4 | 1 · 3 | 0.5 | 1 | 558.60 | 1946.67 | 3.4849 | -1388.07 | No | B1 |
+| two incomes levels (1, 3), household of 4 | 4 | 1 · 3 | 1 | 1.15 | 1117.20 | 2238.67 | 2.0038 | -1121.47 | No | B1 |
+| two incomes levels (1, 3), household of 4 | 4 | 1 · 3 | 0.5 | 1.15 | 558.60 | 2238.67 | 4.0076 | -1680.07 | No | B1 |
+| two incomes levels (1, 3), household of 4 | 4 | 1 · 3 | 1 | 0.85 | 1117.20 | 1758.75 | 1.5742 | -641.55 | No | B2 |
+| two incomes levels (1, 3), household of 4 | 4 | 1 · 3 | 0.5 | 0.85 | 558.60 | 1758.75 | 3.1485 | -1200.15 | No | B2 |
+| two incomes levels (1, 3), household of 4 | 4 | 1 · 3 | 1 | 1 | 1117.20 | 2069.12 | 1.8521 | -951.92 | No | B2 |
+| two incomes levels (1, 3), household of 4 | 4 | 1 · 3 | 0.5 | 1 | 558.60 | 2069.12 | 3.7041 | -1510.52 | No | B2 |
+| two incomes levels (1, 3), household of 4 | 4 | 1 · 3 | 1 | 1.15 | 1117.20 | 2379.49 | 2.1299 | -1262.29 | No | B2 |
+| two incomes levels (1, 3), household of 4 | 4 | 1 · 3 | 0.5 | 1.15 | 558.60 | 2379.49 | 4.2597 | -1820.89 | No | B2 |
+| two incomes levels (1, 3), household of 4 | 4 | 1 · 3 | 1 | 0.85 | 1117.20 | 2871.75 | 2.5705 | -1754.55 | No | B3 |
+| two incomes levels (1, 3), household of 4 | 4 | 1 · 3 | 0.5 | 0.85 | 558.60 | 2871.75 | 5.1410 | -2313.15 | No | B3 |
+| two incomes levels (1, 3), household of 4 | 4 | 1 · 3 | 1 | 1 | 1117.20 | 3378.53 | 3.0241 | -2261.33 | No | B3 |
+| two incomes levels (1, 3), household of 4 | 4 | 1 · 3 | 0.5 | 1 | 558.60 | 3378.53 | 6.0482 | -2819.93 | No | B3 |
+| two incomes levels (1, 3), household of 4 | 4 | 1 · 3 | 1 | 1.15 | 1117.20 | 3885.31 | 3.4777 | -2768.11 | No | B3 |
+| two incomes levels (1, 3), household of 4 | 4 | 1 · 3 | 0.5 | 1.15 | 558.60 | 3885.31 | 6.9555 | -3326.71 | No | B3 |
+
+#### 3+3
+
+| Case | Persons | Earner Levels | Employment Share | Food Price Factor | Annual Earnings | Annual Food Cost | Food Share Of Earnings | Food Residual | Food Affordable | Basket |
+|---|---|---|---|---|---|---|---|---|---|---|
+| two incomes levels (3, 3), household of 4 | 4 | 3 · 3 | 1 | 0.85 | 1596.00 | 1654.67 | 1.0368 | -58.67 | No | B1 |
+| two incomes levels (3, 3), household of 4 | 4 | 3 · 3 | 0.5 | 0.85 | 798.00 | 1654.67 | 2.0735 | -856.67 | No | B1 |
+| two incomes levels (3, 3), household of 4 | 4 | 3 · 3 | 1 | 1 | 1596.00 | 1946.67 | 1.2197 | -350.67 | No | B1 |
+| two incomes levels (3, 3), household of 4 | 4 | 3 · 3 | 0.5 | 1 | 798.00 | 1946.67 | 2.4394 | -1148.67 | No | B1 |
+| two incomes levels (3, 3), household of 4 | 4 | 3 · 3 | 1 | 1.15 | 1596.00 | 2238.67 | 1.4027 | -642.67 | No | B1 |
+| two incomes levels (3, 3), household of 4 | 4 | 3 · 3 | 0.5 | 1.15 | 798.00 | 2238.67 | 2.8053 | -1440.67 | No | B1 |
+| two incomes levels (3, 3), household of 4 | 4 | 3 · 3 | 1 | 0.85 | 1596.00 | 1758.75 | 1.1020 | -162.75 | No | B2 |
+| two incomes levels (3, 3), household of 4 | 4 | 3 · 3 | 0.5 | 0.85 | 798.00 | 1758.75 | 2.2039 | -960.75 | No | B2 |
+| two incomes levels (3, 3), household of 4 | 4 | 3 · 3 | 1 | 1 | 1596.00 | 2069.12 | 1.2964 | -473.12 | No | B2 |
+| two incomes levels (3, 3), household of 4 | 4 | 3 · 3 | 0.5 | 1 | 798.00 | 2069.12 | 2.5929 | -1271.12 | No | B2 |
+| two incomes levels (3, 3), household of 4 | 4 | 3 · 3 | 1 | 1.15 | 1596.00 | 2379.49 | 1.4909 | -783.49 | No | B2 |
+| two incomes levels (3, 3), household of 4 | 4 | 3 · 3 | 0.5 | 1.15 | 798.00 | 2379.49 | 2.9818 | -1581.49 | No | B2 |
+| two incomes levels (3, 3), household of 4 | 4 | 3 · 3 | 1 | 0.85 | 1596.00 | 2871.75 | 1.7993 | -1275.75 | No | B3 |
+| two incomes levels (3, 3), household of 4 | 4 | 3 · 3 | 0.5 | 0.85 | 798.00 | 2871.75 | 3.5987 | -2073.75 | No | B3 |
+| two incomes levels (3, 3), household of 4 | 4 | 3 · 3 | 1 | 1 | 1596.00 | 3378.53 | 2.1169 | -1782.53 | No | B3 |
+| two incomes levels (3, 3), household of 4 | 4 | 3 · 3 | 0.5 | 1 | 798.00 | 3378.53 | 4.2338 | -2580.53 | No | B3 |
+| two incomes levels (3, 3), household of 4 | 4 | 3 · 3 | 1 | 1.15 | 1596.00 | 3885.31 | 2.4344 | -2289.31 | No | B3 |
+| two incomes levels (3, 3), household of 4 | 4 | 3 · 3 | 0.5 | 1.15 | 798.00 | 3885.31 | 4.8688 | -3087.31 | No | B3 |
+
+#### 1+5
+
+| Case | Persons | Earner Levels | Employment Share | Food Price Factor | Annual Earnings | Annual Food Cost | Food Share Of Earnings | Food Residual | Food Affordable | Basket |
+|---|---|---|---|---|---|---|---|---|---|---|
+| two incomes levels (1, 5), household of 4 | 4 | 1 · 5 | 1 | 0.85 | 2234.40 | 1654.67 | 0.7405 | 579.73 | Yes | B1 |
+| two incomes levels (1, 5), household of 4 | 4 | 1 · 5 | 0.5 | 0.85 | 1117.20 | 1654.67 | 1.4811 | -537.47 | No | B1 |
+| two incomes levels (1, 5), household of 4 | 4 | 1 · 5 | 1 | 1 | 2234.40 | 1946.67 | 0.8712 | 287.73 | Yes | B1 |
+| two incomes levels (1, 5), household of 4 | 4 | 1 · 5 | 0.5 | 1 | 1117.20 | 1946.67 | 1.7425 | -829.47 | No | B1 |
+| two incomes levels (1, 5), household of 4 | 4 | 1 · 5 | 1 | 1.15 | 2234.40 | 2238.67 | 1.0019 | -4.27 | No | B1 |
+| two incomes levels (1, 5), household of 4 | 4 | 1 · 5 | 0.5 | 1.15 | 1117.20 | 2238.67 | 2.0038 | -1121.47 | No | B1 |
+| two incomes levels (1, 5), household of 4 | 4 | 1 · 5 | 1 | 0.85 | 2234.40 | 1758.75 | 0.7871 | 475.65 | Yes | B2 |
+| two incomes levels (1, 5), household of 4 | 4 | 1 · 5 | 0.5 | 0.85 | 1117.20 | 1758.75 | 1.5742 | -641.55 | No | B2 |
+| two incomes levels (1, 5), household of 4 | 4 | 1 · 5 | 1 | 1 | 2234.40 | 2069.12 | 0.9260 | 165.28 | Yes | B2 |
+| two incomes levels (1, 5), household of 4 | 4 | 1 · 5 | 0.5 | 1 | 1117.20 | 2069.12 | 1.8521 | -951.92 | No | B2 |
+| two incomes levels (1, 5), household of 4 | 4 | 1 · 5 | 1 | 1.15 | 2234.40 | 2379.49 | 1.0649 | -145.09 | No | B2 |
+| two incomes levels (1, 5), household of 4 | 4 | 1 · 5 | 0.5 | 1.15 | 1117.20 | 2379.49 | 2.1299 | -1262.29 | No | B2 |
+| two incomes levels (1, 5), household of 4 | 4 | 1 · 5 | 1 | 0.85 | 2234.40 | 2871.75 | 1.2852 | -637.35 | No | B3 |
+| two incomes levels (1, 5), household of 4 | 4 | 1 · 5 | 0.5 | 0.85 | 1117.20 | 2871.75 | 2.5705 | -1754.55 | No | B3 |
+| two incomes levels (1, 5), household of 4 | 4 | 1 · 5 | 1 | 1 | 2234.40 | 3378.53 | 1.5121 | -1144.13 | No | B3 |
+| two incomes levels (1, 5), household of 4 | 4 | 1 · 5 | 0.5 | 1 | 1117.20 | 3378.53 | 3.0241 | -2261.33 | No | B3 |
+| two incomes levels (1, 5), household of 4 | 4 | 1 · 5 | 1 | 1.15 | 2234.40 | 3885.31 | 1.7389 | -1650.91 | No | B3 |
+| two incomes levels (1, 5), household of 4 | 4 | 1 · 5 | 0.5 | 1.15 | 1117.20 | 3885.31 | 3.4777 | -2768.11 | No | B3 |
+
+### Subsistence Farming Household
+
+- **Cultivated Acres** — 3.11
+- **Production Rations** — 1752
+- **Need Rations** — 1460
+- **Surplus Rations** — 292
+- **Food Purchases BVU** — 0
+- **Spare Worker Days** — 224
+- **Surplus Value At Grain Price BVU** — 389.33
+- **Note** — food is self-supplied in a normal year; non-food needs are undefined; the surplus and spare days are not assumed to have a buyer or an employer
+
+### Trade Supplement Poor Year
+
+| Food Price Factor | Wage Level | Employment Share | Poor Year Shortfall Rations | Purchase Cost BVU | Spare Day Earnings BVU | Working Days Needed | Spare Days | Covered | Coverage Share |
+|---|---|---|---|---|---|---|---|---|---|
+| 0.85 | 1 | 1 | 409 | 463.53 | 448.00 | 231.77 | 224 | No | 0.9665 |
+| 0.85 | 1 | 0.5 | 409 | 463.53 | 224.00 | 231.77 | 224 | No | 0.4832 |
+| 0.85 | 2 | 1 | 409 | 463.53 | 672.00 | 154.51 | 224 | Yes | 1.4497 |
+| 0.85 | 2 | 0.5 | 409 | 463.53 | 336.00 | 154.51 | 224 | No | 0.7249 |
+| 0.85 | 3 | 1 | 409 | 463.53 | 1120.00 | 92.71 | 224 | Yes | 2.4162 |
+| 0.85 | 3 | 0.5 | 409 | 463.53 | 560.00 | 92.71 | 224 | Yes | 1.2081 |
+| 1 | 1 | 1 | 409 | 545.33 | 448.00 | 272.67 | 224 | No | 0.8215 |
+| 1 | 1 | 0.5 | 409 | 545.33 | 224.00 | 272.67 | 224 | No | 0.4108 |
+| 1 | 2 | 1 | 409 | 545.33 | 672.00 | 181.78 | 224 | Yes | 1.2323 |
+| 1 | 2 | 0.5 | 409 | 545.33 | 336.00 | 181.78 | 224 | No | 0.6161 |
+| 1 | 3 | 1 | 409 | 545.33 | 1120.00 | 109.07 | 224 | Yes | 2.0538 |
+| 1 | 3 | 0.5 | 409 | 545.33 | 560.00 | 109.07 | 224 | Yes | 1.0269 |
+| 1.15 | 1 | 1 | 409 | 627.13 | 448.00 | 313.57 | 224 | No | 0.7144 |
+| 1.15 | 1 | 0.5 | 409 | 627.13 | 224.00 | 313.57 | 224 | No | 0.3572 |
+| 1.15 | 2 | 1 | 409 | 627.13 | 672.00 | 209.04 | 224 | Yes | 1.0715 |
+| 1.15 | 2 | 0.5 | 409 | 627.13 | 336.00 | 209.04 | 224 | No | 0.5358 |
+| 1.15 | 3 | 1 | 409 | 627.13 | 1120.00 | 125.43 | 224 | Yes | 1.7859 |
+| 1.15 | 3 | 0.5 | 409 | 627.13 | 560.00 | 125.43 | 224 | No | 0.8930 |
+
+### Seasonal Shortage Sensitivity
+
+| Market Multiplier | Grain BVU Per Ration | Level 1Rations Per Working Day | Level 1Working Days Per Person Year Of Grain | Paid Day Ceiling | Level 1Feeds Self With Paid Days | Level 3Working Days Per Person Year Of Grain |
+|---|---|---|---|---|---|---|
+| 1 | 1.3333 | 1.5000 | 243.33 | 159.6 | No | 97.33 |
+| 1.5 | 2.0000 | 1.0000 | 365.00 | 159.6 | No | 146.00 |
+| 2 | 2.6667 | 0.7500 | 486.67 | 159.6 | No | 194.67 |
+
+### Recovery After Poor Year
+
+- **Bridge Cost BVU At Grain** — 545.33
+- **Level 1Working Days To Bridge** — 272.67
+- **Spare Days** — 224
+- **Note** — the shortfall is bought in the poor year; two normal years rebuild a store (F20A); the purchase is not a debt, but the earnings that paid for it are not available for anything else
+
+#### Years
+
+| Year | Production | Shortfall Rations | Store After |
+|---|---|---|---|
+| P | 1051 | 409 | 0 |
+| N | 1752 | 0 | 263 |
+| N | 1752 | 0 | 499 |
