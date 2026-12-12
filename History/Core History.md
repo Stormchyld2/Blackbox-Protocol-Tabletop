@@ -8438,3 +8438,154 @@ SUPPLEMENTARY DOCUMENTATION NOT RECOVERED
 **TOP SECRET — RESTRICTED DISTRIBUTION**
 
 **GM ONLY — END**
+
+
+---
+
+**GM ONLY — BEGIN**
+
+# CORE SETTING CANON — APPROVED DECISIONS AND INTEGRATION STATUS
+Date: 2026-11-25
+Scope: Blackbox Protocol Core, contemporary default year 2026.
+Status: The **decisions** below are approved; any newly proposed named incidents/NPCs in other drafts remain provisional until reconciled.
+
+## Identity
+Blackbox Protocol Core is a globally playable, classless, skill-based, open-world tabletop RPG with a recognizable contemporary world altered by a plausible alternate history. It is a **story-rich geopolitical, investigative and adventure setting**, not merely a modern-life simulation and not a compulsory conspiracy campaign.
+
+The world is **morally neutral**. Government agencies, military units, corporations, communities and other institutions contain both ethical and corrupt individuals. Institutions are not intrinsically villains. Corruption, legitimate national security, accountability, humanitarian success, and ordinary life coexist. A rumor is not evidence and not every mystery is a conspiracy.
+
+Campaigns may involve civilian exploration, journalism, law, public service, rescue, corporate employment, criminal investigation, diplomacy, private security, intelligence, military operations or command. Players choose their objectives. No single campaign track is mandatory.
+
+## Alternate history and classified legacy
+- Project Looking Glass: conceptual origins in 1962, with Cold War continuity planning and a later Blackbox Architecture.
+- **1991**: principal historical divergence and formal activation of the **Blackbox Initiative**, initially intended to protect essential continuity during geopolitical emergencies.
+- **2001–2015**: gradual emergence of the designation **Blackbox Protocol** for sensitive procedures and a widening institutional legacy. Preserve the name evolution; do not retroactively rename the 1991 initiative.
+- **2016–2026**: contested legacy, oversight and reform, corporate and state competition, and fragments of classified history. The program is not omnipotent and does not control all events.
+- The GM-only historical foundation includes Continuity Zero, but its present operational status can be reserved for campaign treatment. Reconcile details against the master alternate-history and GM Secret History manuscripts before publication.
+
+## Real places and fictional events
+Real countries, cities, geographic features, and military installations may be used in fictional settings, including **Clarksville, Tennessee**, and **Fort Campbell, Kentucky**. Their inclusion does not imply endorsement or real misconduct. Invented officers, missions, corruption incidents and conspiracies should be clearly fictional. Prefer fictional private organizations and personnel for significant wrongdoing. Preserve geographic and institutional accuracy where feasible, and add a standard alternate-history fiction disclaimer to publications.
+
+## West Virginia starting town
+**Briar Hollow, West Virginia** is the approved fictional town name, replacing the working title 'The Quiet Town' / 'The Quiet County'. The county is intentionally **unnamed**. Stories may involve countywide government, courts, law enforcement, infrastructure and neighboring areas without establishing a real or fictional county name. The town's detailed history, geography, characters and scenarios require further authoring and review.
+
+## Global reach
+The United States receives detailed initial coverage, but the setting must support campaigns worldwide, including the Philippines and other regions with locally grounded perspectives, agency, institutions and histories. Avoid treating foreign countries solely as adversaries or scenery.
+
+## Era dates and editorial firewall
+- **Core:** 2026–2030 default setting period.
+- **Signal Lost:** starts **2031**.
+- **Dead Zone:** starts **2046**, **15 years after Signal Lost begins**.
+These dates are approved metadata, **not authorization to write the future eras' lore in Core documents**.
+The Core Player's Handbook describes a functioning but unsettled world, without revealing a destined collapse. The Core GM Handbook may conclude with classified, uncertain warning signs late in Core; no fixed cause or inevitability is established. Core campaigns can continue independently.
+
+## Approved Moderate Divergence and open-world longevity — 2026-11-28
+Creator approves Level 3 Moderate Divergence, with selected regions potentially approaching Level 4. The 98/2 guideline applies to individual real events, not the overall world. Core remains recognizable and functioning but more turbulent and regionally less secure, including the United States; original conflicts, institutions, political and economic developments create substantial exploration opportunities. Maintain ordinary life, regional variation, independent histories, credible reform and player-defined campaigns that need never involve Blackbox. Apply Moderate Divergence Standard from G01 onward; reconcile earlier content in HW-17/18. No predetermined collapse, mandatory metaplot, new mechanics or additional publication approval.
+
+**GM ONLY — END**
+
+
+---
+
+**GM ONLY — BEGIN**
+
+# Moderate Divergence — approved setting standard
+
+Creator approval: 2026-11-28. Level 3 (Moderate Divergence) is the global Core baseline. Selected regions may approach Level 4 where justified by their own history; this is a qualitative editorial scale, not a numerical world-state mechanic.
+
+## Historical fidelity
+The approximate 98% factual / 2% fictional balance applies to treatment of each real historical event, NOT to the proportion of actual versus invented events across the setting. Preserve documented causes, principal participants, chronology and outcomes; limited explicitly fictional corporate, political and administrative influences may supplement the historical context without inventing misconduct by real people or replacing documented causes. The ratio is a qualitative writing target, not a counted quota. Separate original events carry the substantial divergence. Follow the encyclopedia standard's provenance and verification requirements.
+
+## Recognizable Earth, greater turmoil
+Retain recognizable geography, most national borders, major institutions, ordinary technology, cultures and daily life. Introduce substantial original wars, localized armed conflicts, diplomatic crises, economic shifts, scientific advances, new institutions, political scandals and cultural developments. Core is more turbulent and less uniformly secure than factual Earth, including the United States, but remains a functioning modern civilization. Develop plausible regional differences in security, state capacity, organized crime, militias, private security and military contracting, domestic unrest, and corporate leverage. Attribute these to specific historical causes and actors; do not make entire populations, political identities or occupations inherently culpable. No uniform lawlessness, mandatory civil war, or predetermined global collapse. Preserve successful peace, prosperity, reform, ordinary life and independent regional agency alongside turmoil.
+
+## Open-world longevity
+Setting history is a resource for GM/player agency, not a mandatory storyline. Build consequential places, people, institutions and unresolved tensions supporting civilian life, business, exploration, investigation, criminal and legal drama, politics, diplomacy, military and operator campaigns, rescue, community development and other player-defined pursuits. Characters need not encounter Blackbox. A campaign may remain in Core indefinitely; Signal Lost and Dead Zone remain separate playable environments with optional scenario overlays and no canonical universal collapse. Support years of replay with distinct objectives, local histories, and campaign-specific outcomes. Familiarity reduces entry burden; original material rewards exploration. Do not rewrite ordinary real-world details without a meaningful setting purpose.
+
+## Implementation
+Apply to all G01–G12 dossiers, adventures, setting guides and encyclopedia-ready records. Document divergence scope, local causes, consequences and public/GM knowledge boundaries. Later regional specifics are developed as working canon, not automatically fixed by this qualitative approval. HW-17/18 reconcile earlier material. No mechanics, publication count or release plan changed.
+
+## Limited national interventions — creator direction 2026-11-28
+Develop a few geographically bounded national governmental breakdowns in Core history where Blackbox-derived assistance genuinely preserves services and supports restoration. Include contrasting successes, dependence and policy blowback when former beneficiaries later misuse inherited resources or authority. Preserve local sovereignty, lawful limits, independent actors, historical fidelity and the absence of any inevitable global collapse. See [Limited Interventions and Blowback](../Shared/LIMITED-INTERVENTIONS-AND-BLOWBACK.md). Identify candidates in HW-08; develop public histories in HW-09 and classified decisions in HW-10; reconcile in HW-15/17/18. Exact countries, dates and case count remain open. No new mechanics.
+
+## Post-2001 divergence and global antagonists — creator direction 2026-11-28
+Preserve September 11, 2001 entirely as factual history; develop original subsequent events that contribute to relative American weakening and regional insecurity while retaining a functioning major power. Develop independent fictional global and domestic antagonists and armed organizations, including intervention blowback, without collective guilt, universal villainy or mandatory conflict. See [Post-2001 Divergence and Global Antagonists](../Shared/POST-2001-DIVERGENCE-AND-ANTAGONISTS.md). Apply in HW-08/09/10/14/15; exact cases, names and outcomes remain open.
+
+## GE03-C05 — Event provenance and publication treatment
+
+Use three editorial provenance categories: REAL (documented historical event), FICTIONAL (original setting event), and MIXED (documented event or trend with explicitly distinguished fictional context). Mixed treatment never changes the documented cause or outcome. Separate unrelated real and fictional events even when they share a date. Record provenance in source headings, chronology tables or an editorial companion register; do not require intrusive labels in immersive prose. Provenance is independent of approval, disclosure and era availability. A fictional label never authorizes publication of restricted history. The September 11 attacks remain entirely factual. No new canon is established by assigning a provenance category.
+
+For GE01–GE06, retain the existing Core and Shared history manuscripts as sources, and the GM-classified history as restricted canon. Resolve disagreements against current creator decisions before handbook assembly. Factual source verification is a separate C06 gate; proposed fictional material retains its proposed status.
+
+**GM ONLY — END**
+
+
+---
+
+**GM ONLY — BEGIN**
+
+# Historical Continuity and Global Stress Doctrine
+
+Creator-approved direction: 2026-12-09. Applies across all three eras. This is an editorial standard, not a new gameplay mechanic or mandatory historical trajectory.
+
+## 01 — Historical foundations
+Apply the [Moderate Divergence Standard](MODERATE-DIVERGENCE-STANDARD.md) and [Encyclopedic History Standard](ENCYCLOPEDIC-HISTORY-STANDARD.md). Preserve documented real history under the existing qualitative 98/2 real-event guideline. Ground fictional developments in recognizable geography, institutions, cultures and human behavior.
+
+## 02 — Global stress
+Portray prolonged, uneven political, economic, social, environmental and institutional pressures, with observable local consequences and credible responses. Distinguish confirmed setting events, documented consequences, attributed interpretations and unresolved questions. Do not prescribe a universal causal sequence.
+
+## 03 — Governmental instability
+Consider international, national, federal, state, provincial, district, county and municipal institutions as appropriate to each country's actual structure. Develop credible continuity, reform, disputes, administrative change and successor institutions. Governmental instability does not automatically imply dissolution.
+
+## 04 — International relationships
+Account for changing alliances, diplomatic relationships, peace agreements, trade and humanitarian cooperation. Relationships may weaken, survive, recover or be reconstituted. Fractured peace does not imply universal warfare.
+
+## 05 — Corporate continuity
+Develop individual histories of corporate survival, dissolution, restructuring, acquisition, fragmentation and succession according to established corporate records. Preserve the approved Northreach/Axiom split and reconcile its era-specific history before expanding it. Do not assign new definitive corporate outcomes through this doctrine.
+
+## 06 — Economic continuity
+Account for changing employment, ownership, commercial institutions, production, currencies and trade. Connect surviving businesses, personnel, knowledge and assets to credible settlement-store histories where appropriate; independent businesses need not have corporate predecessors. Preserve authoritative inventory identities and supplier relationships.
+
+## 07 — Regional restructuring
+Justify regional changes through credible local history. Distinguish geographical atlas classifications, cultural identities and political jurisdictions. Preserve national continuity where plausible; do not assume all countries dissolve. Review existing regional names, boundaries and recognition dates before approving revisions.
+
+## 08 — Settlement development
+Distinguish original founding, administrative reorganization, renaming, affiliation and later recognition. Respect local languages, geography and culture. Avoid uniform founding dates or naming patterns unsupported by individual histories. Preserve permanent settlement IDs.
+
+## 09 — Human and institutional continuity
+Preserve ordinary life, cultural and national identities, education, families, professions and independent regional agency. Attribute conduct to specific actors and decisions rather than collective identity. Organizations and factions may survive, adapt, fragment or dissolve.
+
+## 10 — Resilience and recovery
+Include credible successes, reforms, cooperation and periods of recovery alongside deterioration. No predetermined universal outcome: survival is as historically legitimate as failure.
+
+## 11 — Unresolved causality and campaign independence
+No single definitive cause of global societal collapse is established, including in GM-only material. Core and Signal Lost remain independently playable; no canonical civilization-wide collapse event, fixed chain of causes, irreversible threshold or mandatory transition is introduced. Dead Zone provides a possible starting condition; its antecedent histories are conditional where they imply a particular transition. Preserve established local facts and approved setting baselines without imposing them on every campaign. The [Collapse Scenario Overlay Framework](../Shared/COLLAPSE-SCENARIO-OVERLAY-FRAMEWORK.md) and existing rules retain authority over campaign-specific causes and outcomes. Blackbox may mitigate, exacerbate or be absent from particular crises.
+
+
+**GM ONLY — END**
+
+
+---
+
+**GM ONLY — BEGIN**
+
+# Blackbox field personnel and compromised operations
+
+Creator direction, 2026-11-28. Develop a credible history of Blackbox field operators, including personnel identifiable by the BP patch as depicted on the Player's Handbook cover, and fictional abuses by particular corrupt officials and compromised operational elements.
+
+## Institutional boundary
+Blackbox remains a fragmented lineage of programs and agreements, not a sovereign military or universal command agency. Develop directly assigned or seconded field personnel under participating authorities and contracted personnel as distinct categories. The BP patch is an approved visual and setting anchor for identifiable Blackbox-assigned personnel; exact insignia standards, unit names, chains of command, employment status, national affiliations and public recognition remain to be developed. Do not infer that every person wearing the patch knows classified history. Distinguish operational identity from Cindrix corporate employment. The public cover is not evidence of a publicly disclosed classified mission.
+
+## Legitimate operations
+Develop humanitarian assistance, protective assignments, emergency communications, continuity restoration, authorized intelligence support and limited security missions. Personnel include technical, medical, logistics, investigative and security specialists, not solely armed operators. Show successful missions, professional standards, disagreement, lawful refusals and accountability. Preserve the existing 05B Cindrix classified operations proposals (including Field Services Group 7 / Seven) without conflating that contractor unit with all Blackbox personnel or prematurely promoting its proposed dates and incidents to fixed canon.
+
+## Compromised operations
+Develop a limited set of wholly fictional false-flag incidents (deliberate misattribution of responsibility), unauthorized political interference and governmental destabilization, and misuse of Blackbox-assigned operators by particular corrupt decision-makers. Narrate historical motives, disputed authorizations, human consequences, failures, evidence, investigations and long-term political blowback; do not provide operational methods for staging attacks, overthrowing governments or concealing wrongdoing. Distinguish personnel knowingly complicit from those misled, those refusing and those exposing misconduct. Local actors have independent motives and agency. Some incidents may create new domestic or international antagonists; others may end in prosecution, reform or reconciliation. Never assign invented culpability to real people or real attacks, including September 11. No universal hidden controller, automatic right of intervention, or predetermined global collapse.
+
+## Delivery
+HW-08 identifies regional candidate histories and relationships; HW-09 develops public consequences of original events; HW-10 owns substantive classified operational history, including field personnel, command boundaries, authorized and unauthorized missions, distinct Cindrix relationship and evidence trails. HW-14 develops individual biographies, HW-15 contemporary operational context, HW-17 public/GM firewall (including player-facing career and insignia treatment), HW-18 final continuity review. Existing 1991 authorization and Continuity Zero limits remain unchanged. No new rules, equipment records, fixed unit roster or cover-art revision authorized by this direction.
+
+## Institutional infiltration and competing agendas — creator-approved direction 2026-11-28
+Develop compromised individuals and overlapping informal networks at multiple levels of Blackbox, participating governments, contracting organizations and field commands. Motives include personal enrichment, career protection, ideological conviction, institutional self-preservation, competing national interests and deliberate abuses of authority. Some cooperate; others compete, expose wrongdoing or refuse unlawful orders. Corruption can reach senior leadership and ordinary operational personnel but is neither universal nor centrally directed. Preserve existing Halden schools and GM tendencies as distinct intellectual or professional alignments, not inherently criminal factions. No single hidden organization has infiltrated or commands everything; genuine humanitarian service, lawful oversight, internal resistance, reform and successful accountability remain consequential. Use original fictional personnel, institutions and incidents, not borrowed characters, organizations or plotlines. Establish concrete relationships and historically grounded consequences in HW-10/14, with public/GM evidence boundaries and campaign-specific unresolved questions in HW-15/17/18. No mandatory purge, predetermined collapse or new mechanics.
+
+**GM ONLY — END**
