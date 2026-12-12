@@ -787,3 +787,18 @@ Each seed gives premise, date and era, audience, duration, tone, entry hook, cor
 Approved direction, 2026-11-25. Seed text remains provisional.
 
 **GM ONLY — END**
+
+
+---
+
+**GM ONLY — BEGIN**
+
+## Divergent Futures — campaign materials
+
+Creator-approved publication brief (2026-11-28). Working title and pagination. Manuscript unwritten.
+
+Provide fourindependent playable short campaigns demonstrating reusable GM-defined collapse overlays, with an existing shared starting setting where practical. Include printable worksheets, maps, handouts, pregenerated and custom character support, multiple outcomes and recovery paths. Use existing rules and do not mandate collapse or transition. No purchase required. The supplement owns adventure content, not shared mechanics; the Player's Handbook introduces overlays, the GM Handbook owns comprehensive overlay guidance, and the Transition Handbook owns transition procedures. Zero Day remains the starter adventure.
+
+Human playtesting, rights/accessibility, disclosure review, production and release approval remain outstanding.
+
+**GM ONLY — END**
