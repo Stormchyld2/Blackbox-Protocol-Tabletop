@@ -1617,3 +1617,54 @@ Use F18 Unified financial procedure: show planned remainder, post salary once an
 
 ## Optional business demand (approved 2026-11-30)
 Use F22A's optional D20 table only for uncertain customer demand during a meaningful operating period. Established demand needs no roll. Determine available capacity and actual completed and paid transactions, deduct actual expenses once, then record any agreed distribution. Do not confuse receipts, receivables and personal net income. No guaranteed profit or mandatory business simulation. F22A owns the table; use existing property and business records in GM-17.
+
+
+---
+
+**GM ONLY — BEGIN**
+
+## Fictional marketplace operations
+
+Proposed campaign defaults for GM review and F18/F36 calibration. Not playtested. All payments, orders and shipments are fictional.
+
+## Checkout defaults
+All figures below are proposed fictional defaults, configurable per campaign. F18 local quotes and GM overrides prevail. Tax off by default; when enabled use a configurable destination rate, initial sample 6% general merchandise, 0% grocery and medical. These are fictional simplifications, not real tax law. Tax applies to discounted taxable merchandise only, not shipping, under default policy. Round half-up to integer cents once per tax class per seller order. No tax on barter unless GM explicitly defines one.
+
+| Class | Standard fee | Standard delivery | Expedited |
+|---|---:|---|---|
+| Parcel | $5.99 plus $0.40 per lb above 5 lb | 3–5 business days | $12.99 plus $0.75 per lb above 5 lb; 1–2 days |
+| Heavy parcel | $24.99 plus $0.60 per lb above 40 lb | 5–8 business days | GM quote |
+| Freight | $89 plus $0.35 per lb above 70 lb | 7–14 business days | GM quote |
+| Local collection | $0 | 1–3 business days to prepare | Not offered |
+| Controlled collection | $0 | GM approval then 1–3 business days | Not offered |
+
+Round billable parcel weight up to next whole pound, including packing allowance: max(4 oz, ceil(merchandise oz × 0.10)) per shipment; freight packing allowance 5% rounded up. Split by seller and shipping class; controlled and local collection lines are separate. Freight above 500 lb, vehicles, animals and unusual destinations require explicit GM quote or collection; do not calculate a misleading automatic freight fee. Freight availability is not guaranteed. Standard parcel shipping free on eligible seller subtotal of $75 or more after discounts. Cindrix Plus proposed $9.99 per 30 campaign days, free standard parcel shipping on Cindrix Market and $5.99 expedited base fee plus normal weight surcharge; no benefits at other stores. No automatic renewal unless opted in. No stacking shipping discounts. Store pickup is free where GM confirms stock and access.
+
+## Logistics
+Each retailer has a virtual national warehouse network and regional outlets. Initial stock per SKU is a scenario seed, not unlimited inventory. GM assigns region, facility, accessible stock, service coverage, working days and local lead-time modifier. No exact facility locations are canon yet. Standard delivery defaults to upper end of quoted window for deterministic simulation; GM can set exact arrival. Order states: draft, quoted, reserved, paid, processing, dispatched, delivered, collected, cancelled, failed, returned. Collection skips dispatch. Quote expires after one campaign day by default. Validate stock, funds, restrictions, destination, service and consent at confirmation. Record payment and stock reservation together under one unique transaction ID. Confirm only once. On dispatch move reserved stock to shipment; on delivery or collection transfer once to inventory. No inventory transfer at payment. Cancel before dispatch releases stock and refunds payment; after dispatch GM adjudicates loss or return. Default return window 30 campaign days for unused eligible merchandise; consumables opened, controlled goods and special orders require GM review. Refund actual paid merchandise and applicable tax; original shipping refunded only for seller fault by default. No real calendar dependency.
+
+## Era behavior
+BP: normal service unless scenario overrides. SL: GM enables only surviving regions, facilities, payment methods and routes; use explicit local quotes, revised stock and delivery estimates. No automatic universal inflation or guaranteed shipping. DZ: storefronts offline by default; browse archived catalogue for reference, not live orders. Local trade uses F18 accepted units and barter; no automatic USD conversion. Existing orders and currency ownership persist as records even when fulfillment or acceptance fails.
+
+## Cross-system reconciliation addendum
+
+F17: catalogue ounces convert to kilograms at 0.028349523125 kg/oz for existing STR×0.5 kg reference; packaging is shipping mass only, unless retained and carried. Commercial condition (new/used/salvaged) is separate from functional condition (usable/degraded/unusable). F18: Means and cash are mutually exclusive; Means purchases require GM adjudication and do not debit a cash wallet. Local quotes override reference prices; SL scarcity suggestions plentiful ×1, short ×2–5, scarce ×5–20, unavailable no sale, applied only by GM. DZ barter has no universal USD conversion. Starting occupational kits are not charged to wallets; no duplicate secondary kit. F20: retail package is not a ration/use conversion; require explicit GM or approved resource mapping before consumption, no implicit replenishment. F21: purchase supplies into F17 ledger once; reserve/consume only at declared project stages; no automatic recipe from product name. F22: purchased facility equipment is stock, not installed capacity; require construction, handover, staffing and inputs. No automatic resale at retail price or profitable purchase/resale loop; local quote and consent required. Tax and shipping defaults remain configurable and untested.
+
+## Cindrix Financial purchase financing (2026-12-03)
+
+F18B governs cross-retailer financing and supersedes any implication that checkout must be entirely wallet-funded. Eligible durable purchases only; quote/confirm through the existing transaction and stock flow; down payment and nonfinanced costs from wallet, lender-funded remainder recorded against seller order, no player cash grant. Count each monthly installment once in existing expenses.
+
+## Repossession history and subsequent financing
+
+Under F18B §7, a completed repossession within the active campaign and character requires discretionary GM review of later financed orders even if ordinary affordability passes. No cross-campaign or global player credit flags, no automated surcharge, no impact on cash purchases. Record repossession under F17 custody.
+
+## Basic banking checkout
+
+Use F18 existing physical cash and bank balances for cash/debit purchases and eligible financed down payments. Validate correct balance and authorized access; record once in shared ledger. No extra wallet or duplicate monthly direct deposit.
+
+## Unified financial transaction boundary
+
+F18 Unified financial procedure governs selected cash/bank funding, access, actual receipts/outflows and no duplicate monthly posting. Checkout confirmation is not a second income source or an inventory grant; first financing installment follows next regular cycle per F18B. No silent fallback to inaccessible funds.
+
+F17 owns stock and custody, F18 trade/resale/barter and compensation, F18B financing. No second inventory ledger in finance or marketplace. Shipping/tax/financing defaults remain proposed unless separately approved.
+**GM ONLY — END**
