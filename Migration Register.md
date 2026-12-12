@@ -627,3 +627,12 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `World/Setting/HAZARDS-AND-ANIMALS.md` — `7a4fa051a88b552bd3d90cebfc93c3df962cac57`
 
 Destination `Worldbuilding/Hazards and Animals.md`, commit `50258d233b195c483fbae85add7f493d1832522f`. Complete file readback matched the submitted text at the commit and on main. All H-01–H-22 and AN-01–AN-12 rows and the F19C travel cross-reference retained verbatim. Approved direction, statistics provisional pending playtest. No changes to travel or harm rules. Temporary GM-only boundaries pending review. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover the three-region sample settlement records — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `World/Setting/REGIONS-AND-SETTLEMENTS.md` — `0abe6135e1336cc2037ea6d70cff4ffb36b50236`
+
+Destination `Worldbuilding/Settlements.md`, commit `922ab8d804a08e26ac913dde0f8b52a03a2246b9`. Complete file readback matched the submitted text at the commit and on main. Full F22 sample manuscript, R1–R3 and five settlements. Kept the region key with the records. Provisional examples only, including later-era states. No automatic changes inferred. Relationship to the 2051 atlas and the Zero Day location remains unreconciled. Temporary GM-only boundaries pending review. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
