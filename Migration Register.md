@@ -597,3 +597,14 @@ Carry forward Step 2 audience and editorial review, G01 corrections, regional co
 Recovered `History/GM-Classified/GE03-HISTORICAL-SOURCE-PRESERVATION.md` from `Stormchyld2/Blackbox-Protocol` at `c7802a998b21f92d883dadb69f96e56fb7d1db89`, blob `e65dbcb8857fc22ad56a6b8d1c7b2cb2d5340c35`, into `History/Core History.md` at `56b7935f2e7daf1d9402010bb6ef429a90ed9782`. Full destination readback matched the previous file plus one paired GM-only section containing the exact companion. All 136 original line entries retained with source blob references (alternate history 100, expanded global events 32, global events 4). No companion omissions.
 
 GM/editorial only. Overlapping accounts are historical variants, not additional events. H05 and later creator rulings supersede old disclosure claims. GM Secret History and dedicated HW histories retain narrative priority. Separate GE03 development branch comparison, Step 2 editorial and audience review, conflict reconciliation and independent paper-play verification remain open. No new approval, source edits or authority transfer.
+
+
+### Recover 2051 atlas geographic findings and authority limits — 2026-12-12
+
+Source: `Stormchyld2/Blackbox-Protocol` at `c7802a998b21f92d883dadb69f96e56fb7d1db89`. Destination: `History/Dead Zone History.md`, commit `721d055fef42de65326b0353bccba79a1ba29d46`. Full commit readback verified the previous content and exact addition.
+
+- `Development/Audits/H05-G04-FACTION-FOUNDING-DATES.md` — `b531b9bde008656b3251931dba46555a1bb1870d`
+- `Development/Audits/H05-G05-FACTION-LEADERSHIP-PROPOSAL.md` — `c87c3df08688c5a61f3339ccafc4fb70210d21c6`
+- `Development/Audits/H05-GEOGRAPHIC-ASSIGNMENT-REGISTER.md` — `6422c26ea7e88e4e7d4ddd74034b60ab22b4511d`
+
+Recovered GEO-01–10, G04 closing qualifications and G05 authority limitations. G05 is titled proposal but explicitly approved for 2051. Kept the source findings as recorded. Existing 08A regional profiles and assignment tables were not copied again. History/Reference mirrors contain the original texts. Excluded audit workflow, scan metadata and forward planning. The G05 identity check excluded 51 files. No claim of row-level reconciliation. Temporary GM boundaries pending Step 2. Exact Prairie Junction coordinates, smaller islands, dependency coverage, Urals course and marine and land boundaries remain open. No jurisdiction inferred, no source changes or authority transfer.
