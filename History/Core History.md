@@ -7024,3 +7024,86 @@ Specific new geography, named organizations and actors, state/provincial jurisdi
 
 
 **GM ONLY — END**
+
+
+---
+
+## Recovered G02 restricted regional companion
+
+**GM ONLY — BEGIN**
+
+# G02 — Restricted regional companion
+**GM-only | January 2026 | HW-08 planning and initial reconciliation**
+
+## Intervention candidate G02-IC01 — a limited successful handover
+
+Proposed location: Dominica. Proposed period: 2006–2008. This is a wholly fictional candidate, not an assertion about actual Dominican history. A separate invented administrative and fiscal crisis temporarily disrupts national government capacity; a lawful surviving authority requests outside assistance, including narrowly assigned Blackbox-linked technical, medical and logistics personnel. Local institutions lead restoration and retain sovereignty. Assistance ends through a negotiated handover. The candidate illustrates the humanitarian purpose of Blackbox and offers a contrasting case to later dependence and blowback elsewhere.
+
+Do not identify an actual officeholder as responsible for the invented crisis, alter any actual disaster, or establish specific parties, legal instruments, dates or operational activity before HW-09/10 reconciliation. Confirm regional historical suitability before adoption; alternative placement remains available. The public Dominica entry does not establish this event. The Mountain Service Partnership remains an independent later civilian initiative unless explicitly reconciled otherwise.
+
+## Antagonist development
+
+The Sierra Corridor Cases (MX-F02), Municipal Protection Controversy (SV-F02) and Inland Commercial Security Cases (HN-F02) provide independent fictional origins for regional criminal and compromised security organizations. These are separate histories; no common sponsor, shared hierarchy or Blackbox connection is established. Named antagonist organizations and individual biographies remain to be developed in HW-09/10/14. No operational criminal methods are specified.
+
+The Pacific Freight Ownership Dispute and Isthmian Commercial Liability Dispute can intersect with the existing 2023 Sovereignty Reviews through public commercial debate. Do not attribute involvement to Cindrix, Vantrell or other established corporations without source reconciliation.
+
+## Belize regional compound — approved location and Canadian ownership (BZ-F02)
+
+The creator selected Belize and delegated the choice of Canadian or Australian ownership; Canada is selected. Northreach Global Security Ltd. (NGS), an independent Canadian private security and defence company, acquires or leases former British training facilities through a fictional agreement with Belize following British withdrawal prompted by a separate severe domestic emergency. Preserve Belize Defence Force authority and property. The real 2011 reduction provides the historical anchor; the later withdrawal and transfer are explicitly fictional divergences. G04/HW-09 develops the British crisis. Working dates: transfer around 2015, redevelopment 2016–2019, modernization 2020–2025. No actual property transaction, base layout or specific real personnel are implied.
+
+Northreach was founded in Ottawa in 2003 by retired Lieutenant-Colonel Daniel Bellerose, a former Joint Task Force 2 officer, whose ambition was to create an international private military and security organization recruiting experienced personnel from around the world. Security and defence contracting are its core business; logistics, maritime, aviation and emergency response are supporting functions. Its permanent Belize compound serves as the Central American and Caribbean Regional Headquarters, with regional leadership accountable to Ottawa. The company motto is 'Beyond Borders. Without Compromise.' It is independent of established US corporations, a strategic commercial partner of Cindrix and aligned with US interests without being government-owned or subject to universal command. The founder's detailed personal biography, detailed governance, precise facility identity and legal instrument remain open. Earlier American ownership, Blackwater Point/Stann Creek placement and 2005–2006 compound dates are superseded by creator direction. Preserve the permanent campus functions and civilian economic relationships. The compound cannot have participated in the proposed 2006–2008 Dominica intervention; any involvement by the Canadian parent through earlier civilian services remains a separate open question, not established history.
+
+Develop several competing original regional criminal organizations with distinct histories and rival economic interests, including competition over supplies and illicit markets at a narrative level. Names and relationships remain open; the company is not inherently hostile. No compulsory cartel conflict or operational criminal methods are established.
+
+## Boundaries and handoff
+
+The real Cuban Missile Crisis, Central American conflicts, Haiti's earthquake and actual political crises retain their documented causes and outcomes. No invented culpability assigned to real people. Preserve local sovereignty, Level 3 baseline, the small global intervention count, the distinction between Blackbox and contractor personnel and warning-only global collapse. Candidate G02-IC01 belongs to HW-09/10 development and is not an approved intervention event. No rules changed.
+
+**GM ONLY — END**
+
+
+---
+
+## Recovered G03 restricted regional companion
+
+**GM ONLY — BEGIN**
+
+# G03 — Restricted regional companion: Sovereignty and Competing Interests
+**GM-only | 1 January 2026 | HW-08 creator-approved initial companion | 28 November 2026**
+
+## Authority and canon boundaries
+
+All twelve sovereign dossiers and French Guiana's territorial profile are creator-approved public history. Their fictional developments are independent unless an explicit relationship already exists. South America is not a single Blackbox jurisdiction. The founding nucleus remains as established in HW-04; no South American country is promoted to founding membership or assigned a binding agreement by this companion. French Guiana is part of France, whose participation requires G04 reconciliation. Cindrix and Northreach remain separate entities; the Belize headquarters is not a South American command authorization. No new facility, intervention, unit or treaty is adopted here.
+
+## Creator-approved restricted development concepts
+
+**G03-GM01 | 2010–2011 | Uruguay — Eastern Lagoon Emergency (UY-F06).** Candidate for a limited humanitarian cooperation case: local authorities retain responsibility while an invited technical liaison associated with a participating Blackbox authority offers continuity expertise. Local responders lead recovery. The proposed classified record concerns disputed costs and a successful termination of outside assistance, not a secret cause of the emergency. Whether Blackbox personnel actually participated, their authority and dates require HW-10 reconciliation. This is not a national governmental breakdown.
+
+**G03-GM02 | 2008–2014 | Andean research independence (SA-F02, EC-F03, PE-F03, BO-F03).** Candidate: a fictional outside continuity analyst seeks access to privately held survey records, but independent communities and researchers enforce contractual access restrictions. A restricted administrative dispute illustrates a lawful refusal and eventual respect for local consent. No Halden research program, anomaly, intelligence operation or common conspiracy is established by the public histories. The liaison and outcome are approved as development concepts; specifics remain for HW-10.
+
+**G03-GM03 | 2019–2025 | Colombian accountability (CO-F07).** Candidate: a fictional contractor compliance officer reports suspected improper commercial influence through an authorized oversight channel. The investigation may uncover misconduct by particular fictional individuals, not automatic culpability of Cindrix, Northreach or Blackbox. Proposed restricted evidence consists of a contested compliance report and its independent review. No relationship with CO-F08 or actual Colombian organizations is inferred.
+
+**G03-GM04 | 2013–2019 | French Guiana — Payload Attribution Affair (GF-F05).** Candidate: competing fictional aerospace subcontractors dispute ownership of technical records; a restricted commercial due-diligence review may reveal an unauthorized disclosure by an individual. No actual space mission or agency is implicated. Any contractor identity and classified relationship remain open; reconcile with G04 France before adoption.
+
+## Independent regional actors and campaign entry points
+
+- Brazil and Argentina: BR-F01, BR-F02, AR-F01 and AR-F04 offer commercial disputes, industrial autonomy and archival investigation. No hidden sponsor assigned. SA-F01 remains a civilian exchange.
+- Chile and Paraguay: CL-F01, CL-F03, PY-F03 and PY-F04 support rescue, astronomical research, field-station governance and energy access. No intelligence installation or compulsory military involvement established.
+- Uruguay: UY-F03 and UY-F07 remain independent exploration and scientific achievements; GM01 does not retroactively affiliate their participants.
+- Colombia: Cártel de los Barragán and Salcedo retain the periods and relationships in CO-F01/02. CO-F08 remains an independent investigation without an established named faction. No new alliance or common sponsor is adopted. Glass Ledger Prosecutions remain a distinct case.
+- Ecuador, Peru and Bolivia: preserve EC-F07 as an independent investigation without an established named faction, separate from Hermanos Villacorta (PE-F07); BO-F06 remains an independent missing-person investigation. PE-F04 is an archaeological mystery, not an established anomaly.
+- Venezuela: Cártel Valderrama (VE-F08) and Estuary Accounts Affair (VE-F06) remain distinct unless their owning histories specify otherwise. No covert role in actual political crises or territorial disputes.
+- Guyana, Suriname and French Guiana: GY-F05, GY-F07, SR-F07 and GF-F07 offer independent commercial and criminal investigations. Paramaribo Exports and Réseau Delatour have no established alliance. SA-F03 remains a civilian skills and supply network. No secret control of offshore oil, rainforest research or cultural institutions is established.
+
+## Public/GM firewall and audit handoff
+
+The creator approved all four restricted development concepts on 28 November 2026. This approval does not finalize operational specifics, personnel, authorities or affiliations reserved for HW-10 and G04. Public records remain unchanged. Restricted evidence can support individual responsibility, lawful cooperation, disagreement and accountability, not universal hidden control. Do not use actual political officeholders, actual disasters, space missions or territorial disputes as invented covert incidents. Preserve Essequibo, Tigri/New River Triangle and the French Guiana–Suriname boundary situation. No assigned fictional coordinates, operational methods, compulsory collapse, new mechanics or mandatory storyline. HW-10 owns any approved operational detail; HW-14 owns biographies; HW-17 owns information boundaries; HW-18 owns final continuity. Comprehensive G03 audit is underway, covering all public dossiers and this companion. Primary historical sources, names and aliases, cartography, chronology, cross-references, master index, regional repetition and era integrity remain to be reconciled.
+
+References: G03 regional overview and national dossiers; G01/G02 GM companions; BLACKBOX-FIELD-OPERATIONS-STANDARD.md; HW-10-CLASSIFIED-OPERATIONS-INITIAL-OUTLINE-GM.md; MODERATE-DIVERGENCE-STANDARD.md.
+
+
+**OF02 naming reconciliation (2026-12-05):** Creator-approved regional names supersede earlier English working names; event IDs, documented activity periods and independence remain unchanged. Earlier screening notes relate to superseded names; new-name external collision clearance remains outstanding.
+
+**OF02 roster reduction (2026-12-05):** Creator-directed removal of the named faction associated with CO-F08 and EC-F07 (both named factions). Retain the underlying investigations and dates; do not treat the removed identities as active or historical canonical organizations.
+
+**GM ONLY — END**
