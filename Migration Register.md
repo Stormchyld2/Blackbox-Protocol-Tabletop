@@ -1593,3 +1593,19 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `Development/Playtesting/HUMAN-PLAYTEST-PACKAGE/08-ERA-PREGENS.generated.md` — `702a4ddb7bb1d0480b54bac2762e63d19059ac38`
 
 Destination `Characters/Pregenerated Characters.md`, commit `d6de25be2c2b87d666886edceaf1a2d32695d564`. Complete file readback matched the submitted text at the commit and on main. File 08, Signal Lost B-1–3 and Dead Zone C-1–4. Printed snapshots only. No generator, no changes to approved roster. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover human playtest forms, era tracks and reference cards — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `Development/Playtesting/HUMAN-PLAYTEST-PACKAGE/00-README-AND-SOURCE-AUTHORITY.md` — `efa6c2b01f764daae6a6edbeea1e18609cfa8d7f`
+- `Development/Playtesting/HUMAN-PLAYTEST-PACKAGE/01-GM-GUIDE-SETUP-AND-FORMS.md` — `e55ce527264bba861d3af50d11bf92e83d6b8793`
+- `Development/Playtesting/HUMAN-PLAYTEST-PACKAGE/02-TRACK-A-CORE.md` — `d07ef709798aa647304e4d9e315053b20e52e9a3`
+- `Development/Playtesting/HUMAN-PLAYTEST-PACKAGE/03-TRACK-B-SIGNAL-LOST.md` — `239f51c3e016a3c462dd453fcbf7f9d932e9ae7f`
+- `Development/Playtesting/HUMAN-PLAYTEST-PACKAGE/04-TRACK-C-DEAD-ZONE.md` — `b13e5eb2fce56a899d0a2b06382ffe7f63cee60b`
+- `Development/Playtesting/HUMAN-PLAYTEST-PACKAGE/05-CROSS-ERA-AND-PRESET-VALIDATION.md` — `fcac9047455b95e5b28a8e96ec2754d0cecec6e4`
+- `Development/Playtesting/HUMAN-PLAYTEST-PACKAGE/06-REFERENCE-SHEETS.md` — `91df0a0ee1d5f2517d83110984b0a9c6cef7f6b1`
+- `Development/Playtesting/HUMAN-PLAYTEST-PACKAGE/07-COVERAGE-AND-BLOCKERS.md` — `ebc105b2d17c8ff6bdd9e1235483e79094a9e0b8`
+
+Destination `Game Master/Human Playtest.md`, commit `0f7bca8db25fb1b5878a37a3de317a33d19bcd7a`. Complete file readback matched the submitted text at the commit and on main. Files 00 (ground rules) and 01–07. A2.2 weapon exercise withheld. Source filenames shortened to reference titles. RF-103, RF-104, RF-105 and Advanced drill scheduling remain open as recorded. No sessions claimed. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
