@@ -1140,3 +1140,13 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `History/GM-Classified/HW-10-CLASSIFIED-OPERATIONS-INITIAL-OUTLINE-GM.md` — `a40829e4a0ff024504d33b4a43e14bd0f2dbe48a`
 
 Destination `History/Core History.md`, commit `1bd8f25d2a3f2b00ba1ae9276fdbbd92c4a1a1b1`. Complete file readback matched the submitted text at the commit and on main. Draft 1 historical foundation and initial classified planning outline kept separately bounded. Full source text, public and restricted labels and approvals preserved. No new event adopted. Later source precedence and overlapping GE03 passages remain unreconciled. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover campaign overlays and six adventure seeds — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `History/Shared/COLLAPSE-SCENARIO-OVERLAY-FRAMEWORK.md` — `d3c52c6426727694c36ce2f1a2a4d6725c556d2b`
+- `Resources/Reference/SUPPORTING-CONTENT.md` — `ce8385860fc55aab97361f5cdebe580b42ee3071`
+
+Destination `Game Master/Campaign Management.md`, commit `4bc2e83895f8cd15dbcaec6294600c2e023b6ab3`. Complete file readback matched the submitted text at the commit and on main. Retained optional collapse framework, four planned showcase concepts, replay limits and S-01–S-06. Excluded software integration and distribution instructions. Free PDF distribution requirement remains a publication matter. No completed showcase manuscripts implied. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
