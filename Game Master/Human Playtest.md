@@ -211,7 +211,7 @@ Use the manifest, not memory. For each preset the GM checks one line per item an
 
 1. The preset id exists in `presets`, and exactly one preset is marked default (standard).
 2. The preset only changes detail and record depth; arithmetic and character systems are unchanged (manifest `invariants`).
-3. Proposed and provisional options are not active (for example F19A, F19C, F19D, F20A diseases, F23A, F28A, F18B financing defaults stay off).
+3. Leave proposed options off in these exercises. The F20A (Disease) profiles are retained, but granular illness procedures and epidemic clocks remain proposed. F23A helper procedures and the numerical rules for F28A Resolve are also proposed. This exercise does not test them. Keep the proposed F19A, F19C, F19D and F18B options off.
 4. Era applicability: the options the scene uses apply to the era (Core, Signal Lost, Dead Zone); no Dead Zone barter in Signal Lost, no dollars in Dead Zone.
 5. Tracking fields: the sheet or tracker has a field for every record the preset asks for (table in section 4).
 6. Standard versus Advanced: run S-B in Standard, then in Advanced with F17A encumbrance (option `blackbox:f28:option:f17a-encumbrance`, off in Quick Start, Casual and Standard; Advanced and Simulation detail; Custom may select it).
@@ -317,7 +317,7 @@ A day with at least half a ration counts as supplied. Four consecutive fully sup
 | RF-104 | F19A animal water (horse 4 units) not reconciled with the one-quart planning unit | Observation point C2.6 only |
 | RF-105 | Corrected 2026-12-09 (wording only): GM-09 and F28 now describe the Standard whole-day lookup. The Quick Start and Casual labels and some historical notes may still say ticks | The package uses the whole-day lookup; the GM notes any older tick wording a participant reads |
 | RF-12 | Dead Zone food conversions are Proposed | Not used as rules; observation only |
-| Proposed | F19A, F19C, F19D, F20A, F23A, F28A are Proposed and off | Not exercised |
+| Proposed | Proposed options from F19A, F19C and F19D, F20A (Disease) granular procedures, F23A helpers and F28A Resolve numbers are off | Not exercised |
 | No human evidence | C5b recovery pacing, C9a low-HP lethality, S3c Dead Zone starting advantage are open | Items A2.4, A2.2 and C1.2 collect evidence for them; the result is not a verdict |
 
 ### 3. Remaining preparation before scheduling
