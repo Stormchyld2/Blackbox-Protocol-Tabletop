@@ -578,3 +578,15 @@ Recovered `Development/Approved-Organization-Histories.md` from `Stormchyld2/Bla
 ### Recovery-first G01 GM companion — 2026-12-11
 
 Recovered `History/GM-Classified/G01-GM-COMPANION.md` (source blob `7d194502c2fff5463c4051e559cb6141b26cb86d`) into `History/Core History.md` with GM-only boundaries. Full source text verified by destination readback at commit `56bfb06d3324288d7d46992fd04360e7ff2370cd`. Owner explicitly directs later correction and historical canon review: reconcile legal instruments and signatories, unresolved geography and organizational/actor details, jurisdiction, source verification, Indigenous consultation references, and cross-region continuity. Preserve existing canon and working-fiction status pending review. Other regional GM companions remain unconfirmed, not assumed missing. No original source changes or new mechanics.
+
+
+### Recovery-first G02 and G03 GM companions — 2026-12-12
+
+Source: `Stormchyld2/Blackbox-Protocol` at `c7802a998b21f92d883dadb69f96e56fb7d1db89`. Destination: `History/Core History.md` on main, commit `1772e6edbd1b3c05d3bc39481c96bd9aacb1b447`.
+
+- `History/GM-Classified/G02-GM-COMPANION.md` — blob `211e29d6c8ebcb47d56afd907f3c0b4d29dc69f3`
+- `History/GM-Classified/G03-GM-COMPANION.md` — blob `1c3d76b12ff7651a707a929f94f5f7ce1c0cd65c`
+
+Verified by reading back the entire destination at that commit. Both manuscripts occur once in separate paired GM-only boundaries, with the preceding file unchanged. G02-IC01 remains proposed. The Belize decision retains its own approval. G03-GM01 through GM04 retain concept approval only, including the limits on further development. Both OF02 corrections remain in place. No omissions from these two files. The pinned History tree lists G01–G03 as the only files named Gxx-GM-COMPANION.md. This does not establish coverage under other names or on other revisions.
+
+Carry forward Step 2 audience and editorial review, G01 corrections, regional continuity and later authority checks, and independent paper-play verification. No source changes or authority cutover.
