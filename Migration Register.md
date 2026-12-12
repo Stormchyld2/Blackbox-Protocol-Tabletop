@@ -733,3 +733,12 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `Resources/Character-Sheets/README.md` — `a296d041ea46185d9315291a7563c30791e15c19`
 
 Destination `Characters/Character Sheets.md`, commit `dccc900f3793c284b511ade9ab6440f54de2821e`. Complete file readback matched the submitted text at the commit and on main. Structure, approved placements, F17 tracking note, tracker categories and field references only. No generated sheets or build instructions copied. Original mockup missing. Historical page 1 list and conditional addition text conflict with N-011 retirement of Condition Rating. Preserved both, no new field. Older three-page and Quick Start printable assets and physical validation remain outstanding. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover ten approved pregenerated character records — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `World/Characters/PREGENERATED-CHARACTERS.md` — `26d187134b3b41cd35a9f78f8934385ae2abcb89`
+
+Destination `Characters/Pregenerated Characters.md`, commit `71bf9810a12796f9e11c4743df844dfbe0f9a05b`. Complete file readback matched the submitted text at the commit and on main. All ten 2026-12-01 profiles, competency corrections, custody and load qualifications, and historical arithmetic report. Excluded script paths and execution descriptions. GM validation and playtests remain separate. No approval inferred for derivative sheets. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
