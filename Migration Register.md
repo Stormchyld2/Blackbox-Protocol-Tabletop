@@ -958,3 +958,13 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `World/Equipment-and-Commerce/MARKET-VEHICLES-R9.json` — `1ea3603ba9304bf97c176db32e0c17eab9b5a60d`
 
 Destination `Rules and Mechanics/Inventory Rules.md`, commit `7aac4494747ac2da77fd3dbc84c583494b277457`. Complete file readback matched the submitted text at the commit and on main. All 130 records. 82 existing candidates, 15 towed assets, 17 specialist fits and 16 without approved profiles. Dashes preserve empty values. No new profiles or automatic approvals. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover both EQ-146 veterinary kit records — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `World/Equipment-and-Commerce/EQ-146-VETERINARY-FIELD-KIT.json` — `91406a69a6c557383ccaab81c492c681a277dcd2`
+- `World/Equipment-and-Commerce/VETERINARY-ARCHETYPE.proposed.json` — `f8b85c62154b8296ce9a40bc5ebe8d0bd03a77c6`
+
+Destination `Rules and Mechanics/Inventory Rules.md`, commit `042a3d0324cb26d02bff5d47f1943beedcaa41a5`. Complete file readback matched the submitted text at the commit and on main. The proposed 96 oz, 13 h, 8.12 BVU version with price range differs from DR-17 at 60 oz, 9 h, 5.62 BVU and no dollar price. Component, availability and O-080 differences preserved. No selection, sum correction or price supplied. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
