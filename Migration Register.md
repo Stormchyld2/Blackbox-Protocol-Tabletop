@@ -656,3 +656,14 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `Publications/Players-Handbook/Front-Matter/F08-what-you-need-to-play.md` — `027d5340d08f6b6521fa651212b824e7fc4a541e`
 
 Destination `Publications/Player Handbook.md`, commit `d45b1a8a44f67c191317a97e132ccebef8871c96`. Complete file readback matched the submitted text at the commit and on main. F05 intact. F07 book promotion and F08 digital modes excluded. Preserved paper requirements and optional materials. F01 disclosure and F03 publication metadata deferred. Derivative manuscript only. Chapter references and consistency with owning rules remain unverified. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover Player Handbook opening chapter and sections — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `Publications/Players-Handbook/Chapters/01-what-this-game-is.md` — `c6870115819046ce11d70f0c9a7be61edf7ef85c`
+- `Publications/Players-Handbook/Chapters/01.01-welcome-to-blackbox-protocol.md` — `5b11af0c13c6bfd80a30e7c6f0f8bfe2460e3279`
+- `Publications/Players-Handbook/Chapters/01.02-what-is-a-tabletop-roleplaying-game.md` — `9acd7e370f403bc2377f08c9bcb84f4ef99f5a23`
+
+Destination `Publications/Player Handbook.md`, commit `9db37321b1dffa86aaa55f57a1d241fd8c4c058a`. Complete file readback matched the submitted text at the commit and on main. Chapter 1 working draft (F01, F02.01, CCDD-15) and 1.1–1.2 manuscripts kept distinct without harmonizing overlap. Removed the app and software alternatives. Derivative manuscript only. Chapter references and consistency with owning rules remain unverified. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
