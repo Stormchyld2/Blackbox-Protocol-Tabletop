@@ -1609,3 +1609,12 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `Development/Playtesting/HUMAN-PLAYTEST-PACKAGE/07-COVERAGE-AND-BLOCKERS.md` — `ebc105b2d17c8ff6bdd9e1235483e79094a9e0b8`
 
 Destination `Game Master/Human Playtest.md`, commit `0f7bca8db25fb1b5878a37a3de317a33d19bcd7a`. Complete file readback matched the submitted text at the commit and on main. Files 00 (ground rules) and 01–07. A2.2 weapon exercise withheld. Source filenames shortened to reference titles. RF-103, RF-104, RF-105 and Advanced drill scheduling remain open as recorded. No sessions claimed. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover Core A1 walkthrough and facilitator script — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `Development/Playtesting/HUMAN-PLAYTEST-PACKAGE/09-SESSION-A1-EXECUTION-KIT.md` — `45ffcb8e9390d6b0ffbc5cc3de1ee980e35e7585`
+
+Destination `Game Master/Human Playtest.md`, commit `75a9fee3eeb303cb436586eb711bcb88cab1630a`. Complete file readback matched the submitted text at the commit and on main. File 09. Paper fixtures and original findings only. Package check omitted. No human results or issue resolutions inferred. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
