@@ -658,6 +658,15 @@ Open decisions: exact competency mappings, durability calibration, material cata
 
 ---
 
+## From a package to an inventory entry
+
+Use Block 4 for ordinary work. The proposed crosswalk below and the proposed Core projects do not authorize new conversions or inventory entries.
+
+1. **Confirm feasibility.** Check the actual lot, unit, usable quantity, condition and compatibility. A listing or a supplier quote alone proves neither stock nor yield. For an unresolved package, leave that conversion pending. For example, SKU-0353 and SKU-0354 give no verified seed count. Keep the original packet on the inventory until there is a supported transaction. No skill roll supplies missing data.
+2. **Check the project.** Confirm the lead’s competency, level and prerequisites, then tools, workspace, power, capacity and available time. Use routine handling where Block 4 allows it. When detailed reservations apply, keep reserved stock unavailable for other work, post actual consumption once and release only unspent quantities. Record labor separately from minimum elapsed time.
+3. **Resolve once.** For uncertain work use the existing D100 result for both success and workmanship. At target 60, level 3, rolls of 6, 7, 40 and 52 give Exceptional, Superior, Standard and Basic respectively. A 61 fails. Retain spent work, apply the declared consequence and recheck inputs before any allowed rework.
+4. **Check the destination before posting.** Repair updates the existing item. A stock transformation must account for its source stock. For manufacture, check the corresponding definition, unit, quantity and approval separately. CR-BP-045 lists two units, but CO-BP-045 blocks inventory use. Leave both unposted. No successful roll releases a D8 hold or establishes a sale price.
+
 ## Container and package crosswalk — Proposed
 
 - **Status** — proposed crosswalk; no inventory or price changes

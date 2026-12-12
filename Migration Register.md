@@ -2121,3 +2121,9 @@ Owner-approved follow-up to CC-05 at `ed6c64c`. Applies to Core, Signal Lost and
 - **CC-10** — Personal settlement, residence, responsibility, property, occupancy, lease and business interests link to existing records and F18 obligations. No settlement operations, acquisition bypass or new allowance.
 
 This completes the focused CC-01–CC-10 rules and specification work only. Preserve all outstanding findings including PP-006 and PP-029, physical sheet reconciliation and independent human validation. No changes to pregens, printable documents, occupation rows, competencies, CDR, advancement or approval classifications. Migration remediation remains paused.
+
+### Phase 5 — Reconcile crafting checks and output holds — 2026-12-12
+
+From 27ad47d. Crafting, F21 Block 4, approved 2026-11-30 thresholds, proposed package crosswalk and project records. PP-013 remains partial. Ten conditional container rows and 45 distinct unresolved SKU rows, zero unconditional consumable conversions. Missing quantities and compatibility require source evidence. No estimates added.
+
+PP-014 reference reconciliation verified. All 50 proposed projects have lead IDs in the 550 roster and fields for level, workspace, tools, capacity, consumption, labor, elapsed time, resolution, quality, failure and rework. Eleven repairs and six existing-stock transformations do not create new catalogue products. All 33 manufacture references match definition units and quantities. 32 proposed definitions and one blocked (CO-BP-045). D8 remains pending for the recipes. At T=60 the Superior and Standard margins are 21 and 9. CR-BP-001 illustrates 120 labor minutes plus 30 rework minutes if required, with no free retry. These are desk checks only. PP-006 still limits assessment evidence. No held output approved.
