@@ -1476,3 +1476,14 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `Mechanics/Crafting-and-Construction/CONSTRUCTION-MATERIALS-FAMILIES.proposed.json` — `afcd9d7e06e69297a589ab4b6e7ed4311186603f`
 
 Destination `Rules and Mechanics/Construction.md`, commit `d43af7d9ac8a2c5ef6068de678b82a4168d87495`. Complete file readback matched the submitted text at the commit and on main. Additional mass, availability, package and labor bases for MAT-086–102, four existing forms and six equipment references. Preserved calibration figures. Existing construction tables and takeoff not recopied. Remaining field-level parity unverified. Paper rendering omits schema metadata. Dashes represent absent values. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover the 2051 local goods directory and branch links — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `data/dead-zone/DEAD-ZONE-CATALOGUE.json` — `e537e31fc76d25da4875b79f53d7a0569694592c`
+- `data/dead-zone/equipment-catalogue.proposed.json` — `7c42fcd95fd668ce6281a31c0f4777708f0b012d`
+- `data/dead-zone/supplier-master-inventories.json` — `98cc1d9bff52c6cc0621048828521dc96491b463`
+
+Destination `Inventory/Dead Zone Inventory.md`, commit `8405e8d4fe7e771be44fde7b90c7f01e5c69bb92`. Complete file readback matched the submitted text at the commit and on main. 176 provisional identities, matching equipment records and all 265 local links across 15 inventories. Verified all linked IDs. DZ-LOCAL-030, 112 and 147 are aliases without separate price records. No stock inferred. Legacy product section remains outstanding. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
