@@ -1177,3 +1177,13 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `World/Setting/CORPORATE-AND-RETAIL-GUIDE.md` — `f23e1cf6b8031c70f83895a13d9e069927a42f26`
 
 Destination `Worldbuilding/Corporations.md`, commit `f4c5d0e838ef55178e1be44f348a5f5e2618220a`. Complete file readback matched the submitted text at the commit and on main. Historical creative direction, retailer profiles, illustrative listings, service distinctions, unresolved Dead Zone succession and ownership preserved. Removed interactive marketplace implementation and integration queue. Name screening, legal availability, later finance decisions and historical contradictions remain open. Corporate continuity matrix already matched verbatim in Corporate History. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover the Quick Start roster and compatibility decisions — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `Development/Audits/QUICKSTART-PREGEN-SELECTION-2026-12-06.md` — `b5a0ca6d93aae1f73436da49f17fe4c50e0cf4ec`
+- `Publications/Quick-Start-Rules/QUICK-START-RULES.md` — `0fe33eb793c7eb2b3dbb84056c3feddf4eeb917d`
+
+Destination `Characters/Pregenerated Characters.md`, commit `2ba70152316f5b695bd7c29ee4a24b2c473bb196`. Complete file readback matched the submitted text at the commit and on main. Selection audit approves the six named characters on 2026-12-06, program still says pending. Both labels retained without adjudication. Preserved alternate suggestion, missing GM fill-ins, QS-Q1, F28 and creation guidance. Review history, implementation fixtures, release and layout planning excluded. No mechanical validation claimed. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
