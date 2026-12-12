@@ -272,3 +272,59 @@ C Common, R Restricted (needs a licence, credential, contact or seller), Ra Rare
 **Tabletop restricted goods:** Apply the item's fictional access code, the GM's campaign authorization, and actual local stock. Ownership, access, and availability are distinct; a refused transaction does not transfer funds or goods. Item-specific restricted-equipment transaction examples remain in the pinned source, not in this general tabletop reference.
 
 **Era-transition continuity:** At BP→SL→DZ transitions preserve the character's **owned** equipment, ammunition counts, physical condition, location, and acquisition history. Recompute only current **local access, available sellers, repairability and supply** under the new era and location. No magical confiscation, automatic restock, retroactive license, or conversion of a 2026 USD price to barter. Settlement/party shared stores retain a single authoritative stock count; withdrawals and transfers cannot duplicate inventory.
+
+
+---
+
+## Dead Zone water vessels
+
+- **Decision** — C4 (author, 2026-12-10): standardized gameplay reference specifications for the three Dead Zone water vessels; not assertions that real containers share one size or weight. Filled mass = empty mass + quarts held x 2.1 lb (C3).
+- **Water Mass Oz Per Quart** — 33.6
+- **Rules** — A container acquired is empty unless the record or the GM's declared fiction says otherwise; acquiring a container, acquiring water and a filled container are separate inventory events. · Quarts held never exceed capacity; a transfer conserves quantity (what leaves one vessel enters the other, up to the destination's free capacity). · Emptying a vessel removes the water mass and keeps the vessel's empty mass. · Standard counts the vessel as one item; the mass columns apply in Advanced and Simulation only. · One quart is one F20 water ration unit; partial fills count quarts actually held.
+
+### Vessels
+
+#### DZ-LOCAL-158 · Water barrel
+
+- **ID** — DZ-LOCAL-158
+- **Name** — Water barrel
+- **Construction** — Wooden barrel (oak staves)
+- **Capacity Us Gallons** — 30
+- **Capacity Quarts** — 120
+- **Empty Mass Oz** — 1248
+- **Empty Mass Lb** — 78
+- **Max Contents Mass Oz** — 4032.0
+- **Full Mass Oz** — 5280.0
+- **Full Mass Lb** — 330
+- **Mass Basis** — Median of three listed weights for new 30 US gal American oak barrels: 60 lb, 78 lb, 85 lb (spread 60 to 85 lb). Listed product weights, not stated as empty weights; treated as empty because the barrels are sold empty.
+
+
+#### DZ-LOCAL-159 · Water container
+
+- **ID** — DZ-LOCAL-159
+- **Name** — Water container
+- **Construction** — Rigid portable container
+- **Capacity Us Gallons** — 1
+- **Capacity Quarts** — 4
+- **Empty Mass Oz** — 8
+- **Empty Mass Lb** — 0.5
+- **Max Contents Mass Oz** — 134.4
+- **Full Mass Oz** — 142.4
+- **Full Mass Lb** — 8.9
+- **Mass Basis** — Derived from two existing catalogue records of rigid food-grade containers, both 2 oz per quart of capacity: food storage container 12 qt = 24 oz, food-grade storage bucket 5 gal (20 qt) = 40 oz; 4 qt x 2 oz = 8 oz. Outside range for context: HDPE 1 gal jug about 3.2 oz shipping weight; Igloo 1 gal insulated jug 1.26 lb (20 oz).
+
+- **Reference Classification** — Derived and creator-approved (2026-12-10) standardized gameplay reference assumption: 2 oz per quart from the catalogue buckets (EXP-0063 12 qt = 24 oz, EXP-1430 5 gal = 40 oz); not an independently sourced physical specification.
+
+#### DZ-LOCAL-160 · Water storage vessel
+
+- **ID** — DZ-LOCAL-160
+- **Name** — Water storage vessel
+- **Construction** — Rigid food-grade storage vessel
+- **Capacity Us Gallons** — 5
+- **Capacity Quarts** — 20
+- **Empty Mass Oz** — 40
+- **Empty Mass Lb** — 2.5
+- **Max Contents Mass Oz** — 672.0
+- **Full Mass Oz** — 712.0
+- **Full Mass Lb** — 44.5
+- **Mass Basis** — Author-approved existing catalogue record: Food-grade storage bucket, 5 gal, 40 oz.
