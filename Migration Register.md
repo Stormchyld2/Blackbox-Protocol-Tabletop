@@ -1025,3 +1025,12 @@ Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d
 - `Publications/Zero-Day/Manuscript/HANDOUT-PAGES.md` — `a64c4120750b9e3c21e6cb8ad80a6b50569c8fc0`
 
 Destination `Adventures/Zero Day.md`, commit `99ff2f892ae1b1a491de25c6909f57dca1a52989`. Complete file readback matched the submitted text at the commit and on main. DEAD-AIR.md identifies itself as Zero Day. One subject used to avoid duplicating the scenario under its other title. Proposed GM manuscript and GM-13 notes bounded separately. H-1 through H-7 player pages outside both boundaries. Consolidated 27 identical quoted lines. H-4 GM-set amount and player blank both retained. In-world fault preserved. Software test statements and old paths excluded. F36, naming and print review pending. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
+
+
+### Recover The Late Return solo tutorial — 2026-12-12
+
+Pinned source `Stormchyld2/Blackbox-Protocol@c7802a998b21f92d883dadb69f96e56fb7d1db89`
+
+- `Publications/Quick-Start-Rules/Manuscript/THE-LATE-RETURN.md` — `c45f5f83f96649e0d61d986ccd8350e6334d9a8c`
+
+Destination `Adventures/Solo Adventures.md`, commit `662b0aecf5bfd33d9e31d629ccc401b4a531241d`. Complete file readback matched the submitted text at the commit and on main. Approved scope, revised 2026-12-06. Tutorial remains solo player-facing. Remove-before-print notes isolated from the player text. Excluded software test reference. Human comprehension, layout and artwork pending. Step 2 publication classification and independent paper-play review remain open. Sources unchanged.
