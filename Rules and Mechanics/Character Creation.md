@@ -574,11 +574,17 @@ Example: a character has expressive 3 and reading 2. An uncertain feasible task 
 - Milestones are sequential and assessed. A failed assessment preserves credited hours and requires corrective practice.
 - No CDR or PCP is awarded.
 
-### Missing assessment procedure (unresolved)
+### Assess a language milestone
 
-No rule states who may assess a language milestone, what evidence passes each rating in each modality, or whether assessment uses a roll.
+**Author decision, 2026-12-13.** Language assessment is an evidence-based GM determination, not a dice roll. The GM weighs the fictional character's evidence against the capability description of the target rating in the table above. The player does not need to demonstrate any real foreign-language ability. A suitable fictional instructor or qualified assessor may provide evidence; the GM makes the final decision.
 
-*Recommendation, not adopted:* the GM judges fictional evidence against the capability text of the target rating, with no roll; an assessor or reference covers that modality at the target rating or higher. This follows the pattern of [R-01](Competency%20Assessment%20Approval.md), which currently covers competencies only.
+| Outcome | Result |
+|---|---|
+| Pass | Raise the assessed modality by one rating. |
+| Not yet competent | Keep credited training hours and record the corrective practice required. |
+| Insufficient evidence | Leave the assessment pending. |
+
+Sequential advancement, shared training slot accounting, documented equivalency and the provisional numbers above still apply.
 
 ### Translation, interpretation and sign language
 

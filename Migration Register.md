@@ -2351,3 +2351,34 @@ Combined spoken and receptive language rating (four modalities); undefined langu
 | AR-08 | Source F-notes and the §2.2 roster not compared line by line; some source equipment and combat tables excluded; full parity of §§7.1–8.4 not verified. |
 | AR-09 | Controlling specifications not fully in this repository: SKILL-NOTES (individual records), MANUAL-CHARTS, OCCUPATION-PACKAGES, CAREER-INDEX, TRAINING-PROGRESSION-REVISION-2026-11-26, OPEN-LEARNING-TRAINING-RULES-2026-11-26, Block completion reviews and the 2026-12-02 to 03 owner decision log, individual competency assessments (PP-006). |
 | AR-10 | World indicator 0–6 descriptive scale remains Proposed. |
+
+## Consolidated authority corrections (2026-12-13)
+
+Baseline `7a41efb`. Migration is **not** declared complete. Phase 2 validation and the completeness audit have not begun.
+
+| Decision | Applied in | State |
+|---|---|---|
+| D1 language assessment | Character Creation F07B; Optional Rules | Implemented; numbers still provisional |
+| D2 G-099 applications | Competencies; Advancement and Training; Character Sheets specification | Implemented; second-application accounting open (AR-11) |
+| D3 professional language prerequisites | Competencies | Implemented |
+| D4 G-100 | Competencies; Advancement and Training | Existing standards recorded; new wording Proposed (AR-05) |
+| D5 O-283 practice example | Advancement and Training | Implemented |
+| D6 G-063 prerequisite | Competencies note only | **Not implemented.** The original SKILL-NOTES row has not been verified; reading it was blocked by the session's access control. Roster unchanged (AR-07) |
+
+Also: the G-063 reverse index entry now identifies O-149, and the duplicate upload `Blackbox Character Sheet Rev5 all pages.docx` was removed after confirming it was byte-identical to `Blackbox_Character_Sheet_Rev5_Template.docx`, which is retained.
+
+### Status of findings
+
+| ID | Status |
+|---|---|
+| AR-01 | Closed by D1. |
+| AR-02 | Coverage and carry-over closed by D2; accounting moved to AR-11. |
+| AR-03, AR-04 | Closed by D3. |
+| AR-05 | Open: G-100 level descriptions, assessment criteria, training, resources, practice example and occupational applicability are Proposed. No occupation grants it. |
+| AR-06 | Closed by D5. |
+| AR-07 | Open: replacement approved subject to source verification. |
+| AR-08, AR-09, AR-10 | Open. |
+| AR-11 | New, open: hours and overlap, CDR and creation PCP for a second G-099 application. |
+| AR-12 | New, open: the Occupations reverse index disagrees with the roster baselines in 326 of 550 entries (245 omit a granting occupation; 163 list an occupation whose baseline does not grant it; some entries do both). Only the G-063 entry was corrected. For example, O-149 grants G-062 but the G-062 entry omits it. |
+
+Also still open: missing controlling specifications; unverified source parity; PP-006 assessment records; missing resource summaries; provisional language calibration and playtesting; provisional Resolve calibration; credential procedures; adaptation transition examples.

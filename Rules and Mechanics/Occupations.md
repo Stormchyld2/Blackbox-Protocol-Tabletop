@@ -3020,7 +3020,7 @@ Every competency listed; unassigned means general independent learning or mappin
 - G-060 Workshop safety: O-145, O-146, O-147, O-148, O-149, O-150, O-151, O-152, O-153, O-154, O-155, O-156, O-157, O-158, O-159, O-160, O-161, O-162, O-163, O-164, O-165, O-166, O-167, O-168, O-169, O-170, O-171, O-172, O-173, O-174, O-175, O-176, O-177, O-178, O-179
 - G-061 Automotive maintenance: O-126, O-143, O-148, O-149, O-159, O-160, O-163, O-170, O-176, O-302, O-321, O-335
 - G-062 Small engine maintenance: O-160
-- G-063 Diesel engine fundamentals: Unassigned — review
+- G-063 Diesel engine fundamentals: O-149 (Heavy Equipment Mechanic; granted at Level II, career target Level III)
 - G-064 Mechanical troubleshooting: O-109, O-112, O-117, O-120, O-122, O-126, O-143, O-148, O-149, O-153, O-155, O-159, O-160, O-163, O-170, O-176
 - G-065 Hydraulics fundamentals: O-126, O-143
 - G-066 Pneumatics fundamentals: Unassigned — review

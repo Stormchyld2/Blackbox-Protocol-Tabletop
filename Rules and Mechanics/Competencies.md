@@ -44,25 +44,87 @@ Catalogue specification; playtest outcomes are recorded separately. Governing sk
 
 ## Professional language competencies
 
-Recovered from [DESIGN-NOTES](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Development/DESIGN-NOTES.md) (commit `c7802a9`, blob `e6530996cc1ce96d8a65fa3802650baa477e73e5`), §3.3, and applied by author decision 2026-12-13. Ordinary language ability is recorded under [F07B](Character%20Creation.md#f07b--languages); these competencies cover professional work between two languages.
+Recovered from [DESIGN-NOTES](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Development/DESIGN-NOTES.md) (commit `c7802a9`, blob `e6530996cc1ce96d8a65fa3802650baa477e73e5`), §3.3, applied by author decision 2026-12-13 and completed by the author's consolidated corrections of the same date. Ordinary language ability is recorded under [F07B](Character%20Creation.md#f07b--languages); these competencies cover professional work between two languages.
 
-| Work | Competency | Modalities required in **both** working languages |
+| Work | Competency | Modalities required in **both** the source and destination languages |
 |---|---|---|
 | Spoken interpretation | G-099 | expressive and receptive |
 | Written translation | G-099 | reading and writing |
 | Signed-language interpretation | G-100 | expressive and receptive |
 
-| Stage | Minimum rating in each required modality |
-|---|---|
-| Level I–II training, supervised | 3 |
-| Level III–V independent assessment | 4 |
+### Minimum language ratings
 
+| Target competency level | Minimum rating in each required modality | Practice |
+|---|---:|---|
+| I | 3 | Supervised |
+| II | 3 | Supervised |
+| III | 4 | Independent permitted |
+| IV | 4 | Independent permitted |
+| V | 4 | Independent permitted |
+
+- The minimum applies throughout training toward the target level and at assessment.
+- A GM-approved equivalency assessment may establish that the character has the required language proficiency. It does not waive the requirement.
 - Record the two working languages and the kind of work on the project.
 - Language ratings are not competencies and grant no level, CDR or hours.
 - An occupation that awards one of these levels needs matching starting ratings, established by occupational history with GM approval. There is no extra creation budget.
-- G-100 no longer measures signing ability; that is the F07B record. Its individual assessment and resource records are missing, so a project stays pending where mandatory evidence cannot be established.
 
-**Unresolved:** whether a G-099 level earned in one kind of work applies to the other; the rating needed while training toward levels III–V before assessment; whether the supporting-prerequisite equivalency procedure can satisfy a language rating; how to treat levels already recorded without ratings.
+### Recorded levels without language ratings
+
+For an existing character who has a recorded professional competency level but no language ratings:
+
+1. Review documented character history and evidence.
+2. Establish the supported proficiency through the existing GM-approved process.
+3. Keep earned competency levels and credited development.
+4. Do not grant unsupported proficiency automatically.
+5. Flag unresolved qualifications as pending reconciliation.
+
+Existing occupational awards and CDR are unchanged.
+
+### G-099 professional applications
+
+G-099 is one competency ID with two separately recorded applications: **written translation** and **spoken interpretation**.
+
+- Record the qualified application and its language pair beside the competency.
+- A level earned in one application does not qualify the character in the other.
+- The second application needs its own documented training or approved equivalency, the applicable prerequisites and a successful assessment.
+- Overlapping learning earns no duplicate training credit, CDR or PCP.
+- The O-275 grant is written translation. The O-283 grant is spoken interpretation.
+
+**Unresolved implementation dependency:** the advancement framework records levels, hours and CDR per competency ID. It does not say how many hours a second application needs or what counts as overlapping learning, whether completing a level in a second application awards CDR, or what a second application costs in PCP at creation. No new rule is introduced here.
+
+### G-100 supporting record
+
+G-100 is professional signed-language interpretation. It is distinct from ordinary signed-language ability, which is the F07B record.
+
+**Existing standards that apply:**
+
+| Item | Requirement |
+|---|---|
+| Governing skill | Communications (INT) |
+| Complexity | 4 |
+| Effective hours, levels I to V | 40 / 80 / 160 / 320 / 640 |
+| Supporting competency | none listed |
+| Language prerequisite | Expressive and receptive ratings in both languages, at the minimum ratings above |
+| Level standards and assessment | [R-01.1 to R-01.3](Competency%20Assessment%20Approval.md), applied to signed-language interpretation |
+| Access and instruction | Supporting prerequisites, training modes and CCDD-22 routes as for other competencies |
+
+**Proposed, awaiting author approval.** The wording below is not approved and is not mandatory evidence.
+
+| Level | Proposed level description and assessment case |
+|---|---|
+| I | Explains the interpreter's role, impartiality and limits, and when to ask for clarification or decline. |
+| II | With supervision, interprets a short routine exchange between a signer and a speaker, in both directions. |
+| III | Independently interprets a representative conversation or meeting, keeps both participants' meaning, and says when something was missed. |
+| IV | Handles a complex scenario, such as several participants or unfamiliar specialist terms, and justifies the choices made. |
+| V | Shows repeatable expert performance across different settings and evaluates alternative renderings. |
+
+- **Proposed assessment criteria:** meaning conveyed accurately in both directions; impartial conduct; omissions or uncertainty stated openly.
+- **Proposed training requirements:** qualified fictional instructor, observed practice with participants who use each language, and feedback on each session.
+- **Proposed resources:** a qualified signer or interpreter as instructor or assessor, practice partners, a setting with clear sightlines, and scenario materials.
+- **Proposed practice example:** "The character interprets a fictional discussion between a signer and a speaker, conveying each participant's meaning accurately and impartially."
+- **Proposed occupational applicability:** O-275 Linguist and O-283 Interpreter may pursue G-100 as a development project through the normal gates. Neither receives a grant or starting level.
+
+A project stays pending where mandatory evidence cannot be established.
 
 ## Era-neutral professional qualification routes (CCDD-22)
 
@@ -81,7 +143,7 @@ Record competency ID, target level, route, instructor or assessor and their evid
 
 Examples: a settlement apprentice learns civil engineering from a surviving engineer through supervised local projects; a locally recognized mediator pursues community justice through legal research and conflict resolution without having been an attorney; a trade envoy pursues regional diplomacy through negotiation and cross-cultural communication without a former diplomatic appointment.
 
-**Unresolved:** CCDD-22 says G-063 requires mechanical troubleshooting; the roster lists G-062 Small engine maintenance. No prerequisite was changed.
+**Pending verification:** CCDD-22 says G-063 requires mechanical troubleshooting; the roster lists G-062 Small engine maintenance. On 2026-12-13 the author directed that G-064 replace G-062, subject to checking the original catalogue row. That check has not been performed, so the roster is unchanged.
 
 ## Competency roster
 

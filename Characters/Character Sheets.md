@@ -10,6 +10,7 @@ These govern where older text below differs. Current draft: [Character Sheet Rev
 - No optional-module section and no complexity-setting field. Enabled modules may be written in notes. Artwork, PDF production and fillable forms are deferred.
 - Page 1 shows **Base** prominently in each attribute box with a small **Modifier** field (no Effective or Notes field), and prints the eight derived formulas under their labels.
 - Languages are a standard mechanic: expressive, receptive, reading, writing and a history or evidence reference ([F07B](../Rules%20and%20Mechanics/Character%20Creation.md#f07b--languages)).
+- For G-099, write the application (written translation or spoken interpretation) and the language pair beside the competency entry; each application has its own level ([rules](../Rules%20and%20Mechanics/Competencies.md#g-099-professional-applications)). The sheet layout is unchanged.
 - Ammunition and medical rows on page 4 are summaries of page 3 entries, not separate inventory ledgers.
 - Ruleset version, creation validation and exceptions belong on a supplementary character creation worksheet.
 - General combat reference material belongs in supplementary quick-reference material; the sheet keeps character-specific abstract game records.
