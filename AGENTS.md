@@ -436,3 +436,68 @@ Owner directive, 2026-12-13. Applies to all five audit phases. It adds to the re
 9. Never bypass repository access restrictions or invent missing canonical authority.
 10. Stop when all assigned work is complete or no further authorized work can proceed.
 11. Formal phase closure and advancement require explicit author approval.
+
+
+## Anti-Hamster Protocol — Mandatory Forward Progress
+
+Owner directive, 2026-12-13. Applies within the authorized assignment and all five audit phases; existing repository isolation and approval restrictions remain in force.
+
+The project prohibits repetitive audit and remediation cycles that repeatedly identify the same deficiencies without resolving them.
+
+### 1. Audit once, remediate, verify
+
+Do not repeat a completed audit unless:
+
+- Canonical material has materially changed.
+- A correction requires targeted revalidation.
+- Evidence demonstrates the previous audit was incomplete or incorrect.
+
+### 2. Persistent findings
+
+Every identified deficiency must have a persistent unique identifier, source reference, required correction, acceptance criteria and current status in the existing Migration Register or its established finding records.
+
+Rediscovering an existing deficiency does not constitute a new finding or forward progress.
+
+### 3. Mandatory progress accounting
+
+Every remediation report must identify:
+
+- Outstanding findings at the beginning of the assignment.
+- Existing findings resolved.
+- Newly discovered unique findings.
+- Reopened findings and justification.
+- Outstanding findings at the end of the assignment.
+- Net reduction in outstanding deficiencies.
+- Evidence supporting each closure.
+
+### 4. Remediation takes precedence
+
+When a deficiency is already identified and sufficient authority exists to correct it, implement the correction instead of conducting another general audit.
+
+Do not repeatedly survey known deficiencies.
+
+### 5. No administrative closure
+
+A finding is not resolved merely because it has been documented, registered, reclassified, transferred, deferred or assigned to another work package.
+
+Substantive resolution requires implementation and verification against acceptance criteria.
+
+### 6. Preserve completed work
+
+Maintain a persistent record of completed remediation and supporting evidence.
+
+Do not restart completed work without a documented reason.
+
+### 7. Continuous execution
+
+Continue through authorized remediation packages without stopping after individual commits.
+
+Consolidate genuine blockers and author decisions.
+
+### 8. Phase advancement
+
+A phase cannot advance while unresolved deficiencies within its required scope remain.
+
+Mechanically complete rules awaiting scheduled playtesting are not equivalent to incomplete mechanical specifications.
+
+The objective is measurable forward progress toward a complete, executable tabletop roleplaying game, not the production of increasingly detailed audit reports.
