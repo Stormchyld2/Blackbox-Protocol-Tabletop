@@ -155,7 +155,7 @@ Handguns are one-handed; other ranged weapons need two hands. There is no hit-lo
 
 A weapon that cannot spend the loads an action needs cannot take that action, and a reload never exceeds capacity or the loads held. A relevant critical failure may jam or empty the weapon, costing a main action to clear; it is not automatic breakage. A Suppress from a support weapon may cover up to the near band; other weapons cover one engaged band or a doorway, corridor or window.
 
-**Proposed (playtest required):** Suppress takes the main action, with no attack roll or harm; participants in the covered area have the Suppressed condition (F12B: −10 to attacks) until the shooter's next turn.
+**Suppress** (F12, approved rule recovered 2026-12-13 from [F12](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Rules/Combat-and-Health/F12-Combat.md)). Instead of dealing immediate harm, make one Firearms D100 check at ordinary difficulty to establish temporary covering pressure over a feasible area until the shooter's next turn. On success, exposed characters in the area take **−10 to attacks** while the pressure lasts; cover and fictional positioning matter. It takes the place of the attack. It causes no automatic harm, free attack, loss of reaction or separate stress roll. The load cost is the F12A value above, which the author approved after F12's earlier draft cost was set aside.
 
 ### Armor
 
@@ -357,13 +357,24 @@ An area effect is any source that harms or affects everyone in a region: an expl
 
 Witnessing a large effect is a distinct pressure event for F14; the GM declares moderate (10) or high (20) intensity. This pack adds no stress rule of its own.
 
+**Balance reference (approved source analysis; exact enumeration, not playtest).** Expected HP loss per exposed target at the origin:
+
+| Evasion target | Low | Moderate | High | Extreme |
+|---|---:|---:|---:|---:|
+| 30, unarmored | 1.90 | 2.67 | 3.45 | 4.22 |
+| 50, unarmored | 1.50 | 2.12 | 2.75 | 3.37 |
+| 70, unarmored | 1.10 | 1.57 | 2.05 | 2.52 |
+| 50, armor 2 | 0.38 | 0.75 | 1.31 | 1.87 |
+
+An area effect is intentionally stronger than one attack against one defender (about 1.4 times a same-profile single attack at target 50), because everyone in Reach is exposed and it is rarely repeated.
+
 ### 3. Weapon-linked conditions
 
 Called shots do not exist. The Advanced functional objective option (F12, −20) remains: shooting out a tire or an engine, binding hands, or blinding a lamp gives a temporary functional condition instead of extra harm. Vehicle-specific objectives are in Section 4.
 
 ### 4. Vehicle combat
 
-Vehicles use the F12 chase rules and hazard H-12; Vehicle Operation is the driving skill, and passengers use their own skills. Animals and riders use the animal's Health and the same rules where applicable.
+Vehicles reuse the chase subsystem (F12), the collision hazard H-12 and the ordinary action economy. Vehicle Operation is the skill for driving; passengers use their own skills. Animals and riders use the animal's Health ([Hazards and Animals](../Worldbuilding/Hazards%20and%20Animals.md)) and the same rules where applicable.
 
 **Vehicle record.** A vehicle has a **Hull** pool (integer, like HP), a **Hull armor** 0–3 (against Projectile and Impact only), a **speed class** (Slow = Low, Urban = Moderate, Road = High, Highway = Extreme, used for collision harm), and whether it is **enclosed** or **open**.
 

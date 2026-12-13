@@ -2773,3 +2773,41 @@ Also recorded: weapon-linked conditions, shooting from a vehicle, attacking a ve
 | AR-17 | F12A refers to an existing "F12 Suppress" rule. That rule is in `F12-Combat.md`, is not in this vault and was outside this authorization, so the Proposed resolution cannot be confirmed as having no approved equivalent | Authorize a read of the Suppress passage in `Rules/Combat-and-Health/F12-Combat.md`, or accept the Proposed resolution |
 
 Verification: internal links, whitespace and a line comparison of the transferred F12B text. No human playtest was performed.
+
+## Phase 1 AR-17: F12 Suppress reconciliation and final dispositions (2026-12-13)
+
+Current finding status. Earlier sections remain as history. Phase 2 has not begun.
+
+The author authorized a read-only review of the Suppress passage in `Rules/Combat-and-Health/F12-Combat.md` at `c7802a998b21f92d883dadb69f96e56fb7d1db89`. The text search used to locate it also displayed the adjacent Press, harm and companion-number paragraphs; nothing from them was transferred. The source was not modified.
+
+### Progress accounting
+
+| Measure | Count | Identifiers |
+|---|---:|---|
+| Open at the start | 1 | AR-17 |
+| Resolved | 1 | AR-17 |
+| New unique findings | 0 | |
+| Reopened | 0 | None |
+| Open at the end | 0 | None |
+| Net reduction | 1 | |
+
+### AR-17 evidence
+
+The Proposed resolution (no roll) is replaced by the approved F12 rule: one Firearms D100 check, then −10 to attacks in the area until the shooter's next turn. Checked against F12A areas and loads, the F12B Suppressed condition, the F11 one-main-action economy and NPC Group pinning.
+
+**Load cost precedence.** F12 says an earlier automatic free-attack and fixed six-load draft is not adopted. F12A, approved by Jason on 2026-11-30 as drafted, assigns itself the ammunition numbers and lists Suppress at 6 loads in judgment call 6, which notes the figure previously appeared only in validation scenarios. The vault applies F12A's 6 loads. The free attack stays not adopted.
+
+### F12B comparison differences
+
+| Difference | Disposition |
+|---|---|
+| Balance paragraph not transferred | Now recorded as a table; unarmored and armor 2 figures reproduced by enumeration |
+| Vehicle introductory sentence had been reworded by the agent, without author authority | Source wording restored; only the file path became a vault link |
+
+### Author dispositions
+
+The previously disclosed, mechanically complete Proposed records are accepted. Their approval status is unchanged; they remain Proposed and require playtest. Human playtesting is not a closure criterion.
+
+### Closure position
+
+No Phase 1 finding is open. No blocker is known. Phase 1 is ready for the author's formal closure and is not closed until the author approves it.
