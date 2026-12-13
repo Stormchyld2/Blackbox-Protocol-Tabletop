@@ -2309,3 +2309,45 @@ Administrative correction. Earlier entries are kept as written; this entry gover
 - Development inclusion is not canonical approval or publication readiness. Rev5 awaits final author approval; printable reconciliation and physical validation remain outstanding.
 - Language capability is approved as a standard mechanic. F07B calibration stays provisional and playtest required; the F07B migration row status is unchanged and source parity is not newly claimed.
 - Still unresolved: missing DESIGN-NOTES authority; abstract combat reference completeness; language calibration, hours per modality, translation prerequisites and the G-100 overlap; Resolve calibration; credential procedures; PP-006; adaptation transition examples.
+
+## Authorized canonical authority remediation (2026-12-13)
+
+Migration is **not** declared complete. Phase 2 validation and the completeness audit have not begun.
+
+**Source.** `Stormchyld2/Blackbox-Protocol`, `Development/DESIGN-NOTES.md`, commit `c7802a998b21f92d883dadb69f96e56fb7d1db89`, blob `e6530996cc1ce96d8a65fa3802650baa477e73e5`. Unchanged and not copied as a whole.
+
+### Recovered provisions
+
+| Provision | Source section | Destination | Classification (unchanged) |
+|---|---|---|---|
+| Language rules: native clause, additional languages, slot, ledger type, per-modality advancement | §3.3, §5.7 | Character Creation F07B; Advancement and Training §5 | Delegated working default; author decisions 2026-12-13; numbers provisional |
+| Translation and interpretation rating requirements | §3.3 | Competencies, Professional language competencies; O-275, O-283 | Delegated working default; applied by author decision 2026-12-13 |
+| Transition rows (Close Combat, Firearms, Archery, Computing), headings, origin-era calculation | §1.7, §5.3 | Advancement and Training, source table 1 | Delegated; provisional |
+| Cascade, Quiet Spread, Insolvency (GM only) | §8.3 | Campaign Management | Approved 2026-11-25; provisional, playtest required |
+| Professional access routes | CCDD-22 | Competencies | Delegated correction |
+| Task-to-skill guidance | §3.2 | Skills | Delegated working default |
+| Health scale commentary | §3.5 | Injuries and Recovery | Provisional calibration |
+| D100 and D20 only | §7.2a | Resolution | Owner approved 2026-11-26 |
+
+### Superseded and not restored
+
+Combined spoken and receptive language rating (four modalities); undefined language prerequisites; D4/D6/D8/D10 harm dice; global CDR eligibility gate (including its mention in CCDD-22); earlier transition column headings; G-100 as a measure of signing ability; the Effective field on sheet page 1. The §8.3 recurring organizations proposal was not transferred.
+
+### DESIGN-NOTES references (152 identified)
+
+114 controlling references replaced, with provenance kept. 38 retained as history or records: 21 historical notes, 3 history dossier source lists, 14 register entries. Replacing a reference does not establish source parity: matching numbers were not treated as parity, and source notes, the occupational roster and excluded tables remain uncompared or excluded.
+
+### Open findings and outstanding dependencies
+
+| ID | Finding |
+|---|---|
+| AR-01 | No language assessment standard (assessor, evidence, pass criteria, use of a roll). |
+| AR-02 | G-099: confirm it covers both spoken interpretation and written translation, and whether a level earned in one applies to the other. |
+| AR-03 | Rating required while training toward G-099 or G-100 levels III–V before assessment is unstated. |
+| AR-04 | Whether supporting-prerequisite equivalency may satisfy a language rating; treatment of levels already recorded without ratings. |
+| AR-05 | G-100 has no individual assessment record, resource summary, practice line or occupation grant. |
+| AR-06 | O-283 practice line describes translating texts, while interpretation needs spoken modalities. |
+| AR-07 | CCDD-22 says G-063 requires mechanical troubleshooting; the roster lists G-062 Small engine maintenance. |
+| AR-08 | Source F-notes and the §2.2 roster not compared line by line; some source equipment and combat tables excluded; full parity of §§7.1–8.4 not verified. |
+| AR-09 | Controlling specifications not fully in this repository: SKILL-NOTES (individual records), MANUAL-CHARTS, OCCUPATION-PACKAGES, CAREER-INDEX, TRAINING-PROGRESSION-REVISION-2026-11-26, OPEN-LEARNING-TRAINING-RULES-2026-11-26, Block completion reviews and the 2026-12-02 to 03 owner decision log, individual competency assessments (PP-006). |
+| AR-10 | World indicator 0–6 descriptive scale remains Proposed. |

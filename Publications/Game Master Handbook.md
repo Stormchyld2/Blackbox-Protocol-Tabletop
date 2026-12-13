@@ -75,6 +75,6 @@ Original case files, evidence, interviews, forensics, research, deduction and cr
 Official core/settings/supplements/homebrew/campaign overrides; preserve originals, explicit dependencies and conflicts, versioned packages, no coding required. Custom occupations, skills, NPCs, monsters, settings, adventures and rules. Licensing pending.
 
 
-Use DESIGN-NOTES §§8.1–8.2 for approved provisional regional eligibility calibration and canonical chronology; detailed implementation and human playtesting remain open. F02/F24 govern GM-authorized forward-only transitions, F10 governs character continuity, and the GM Handbook owns comprehensive overlay preparation. The optional free Divergent Futures supplement owns its adventure content, not shared rules.
+Use [World Simulation](../Rules%20and%20Mechanics/World%20Simulation.md) (historical §§8.1–8.2) for approved provisional regional eligibility calibration and canonical chronology; detailed implementation and human playtesting remain open. F02/F24 govern GM-authorized forward-only transitions, F10 governs character continuity, and the GM Handbook owns comprehensive overlay preparation. The optional free Divergent Futures supplement owns its adventure content, not shared rules.
 
 **GM ONLY — END**

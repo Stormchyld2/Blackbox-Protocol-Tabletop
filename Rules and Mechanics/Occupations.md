@@ -10,7 +10,7 @@ Source: [Mechanics/Characters/F08-Occupational-Framework.md](https://github.com/
 
 ## F08 — Occupational framework and structural audit
 
-Status: foundation working reference; individual profile editorial work remains separate. Canonical authority: Development/DESIGN-NOTES.md, OCCUPATION-PACKAGES.md, SKILL-NOTES.md, CAREER-INDEX.md and F07. No new mechanics.
+Status: foundation working reference; individual profile editorial work remains separate. Tabletop authority: this file with [Competencies](Competencies.md) and F07. Historical sources: DESIGN-NOTES, OCCUPATION-PACKAGES, SKILL-NOTES and CAREER-INDEX (not fully compared). No new mechanics.
 
 ## Framework
 
@@ -50,7 +50,7 @@ Source: [Mechanics/Characters/OCCUPATION-PACKAGES.md](https://github.com/Stormch
 
 ## Occupational packages and career tracks — working data
 
-Delegated draft, not validated professional credentials. Source roster: DESIGN-NOTES Section 2.2. Each setting entry has a stable profile ID; same family/name shares track identity. Listed grants are proposed qualified baseline, not automatic authority. General foundations II, matched discipline III; restricted grants require documented authorized history and GM validation, otherwise omit. Trainee reduces baseline to I only where credible; experienced/specialist/supervisor tiers require individual documented upgrades, not blanket promotion. Prior careers merge max level. No competency grants for status-only backgrounds without documented history. Their primary Base allocation still applies. Career targets are recommendations, not prerequisites. This generated mapping is a first pass requiring individual review; do not treat as final occupational data.
+Delegated draft, not validated professional credentials. Historical source roster: DESIGN-NOTES Section 2.2 (not compared line by line). Each setting entry has a stable profile ID; same family/name shares track identity. Listed grants are proposed qualified baseline, not automatic authority. General foundations II, matched discipline III; restricted grants require documented authorized history and GM validation, otherwise omit. Trainee reduces baseline to I only where credible; experienced/specialist/supervisor tiers require individual documented upgrades, not blanket promotion. Prior careers merge max level. No competency grants for status-only backgrounds without documented history. Their primary Base allocation still applies. Career targets are recommendations, not prerequisites. This generated mapping is a first pass requiring individual review; do not treat as final occupational data.
 
 ### O-001 — Private Investigator (Blackbox Protocol)
 Family: Investigator. Specializations: Missing persons, surveillance, background investigations.
@@ -2323,6 +2323,7 @@ Qualification and authority: Verify discipline-specific study, teaching or resea
 Family: Academic & Researcher. Specializations: Languages, translation, linguistic analysis.
 Suggested primary general allocation (occupation-specific): Communications +30; Persuasion +25; Research +20; Science +15; Computing +10. 
 Qualified baseline: G-099 Translation fundamentals III; G-126 Cross-cultural communication II; G-119 Research methodology II
+Language capability for the G-099 III grant: reading and writing at rating 4 in two named languages, established by occupational history with GM approval, with no extra creation budget. Without them, omit the grant and recalculate CDR. See [Competencies](Competencies.md#professional-language-competencies).
 Conditional baseline CDR (all listed grants validated): 2900. Prerequisite grants require documented history; otherwise omit dependent grants and recalculate CDR.
 Career targets: G-099 IV; G-126 III; G-119 III
 Qualification and authority: Verify discipline-specific study, teaching or research experience and any required credential or CCDD-22 equivalent. No automatic property, institutional access or authority. Specialist grants require documented training.
@@ -2389,6 +2390,7 @@ Qualification and authority: Verify discipline-specific study, teaching or resea
 Family: Academic & Researcher. Specializations: Translation, cross-cultural communication, humanitarian assistance.
 Suggested primary general allocation (occupation-specific): Communications +25; Persuasion +20; Research +15; Science +10; Computing +10. Apply documented secondary background allocations under existing rules.
 Qualified baseline: G-099 Translation fundamentals III; G-126 Cross-cultural communication II; G-121 Active listening II
+Language capability for the G-099 III grant: expressive and receptive at rating 4 in two named languages, established by occupational history with GM approval, with no extra creation budget. Without them, omit the grant and recalculate CDR. See [Competencies](Competencies.md#professional-language-competencies).
 Conditional baseline CDR (all listed grants validated): 2600. Prerequisite grants require documented history; otherwise omit dependent grants and recalculate CDR.
 Career targets: G-099 IV; G-126 III; G-121 III
 Qualification and authority: Verify discipline-specific study, teaching or research experience and any required credential or CCDD-22 equivalent. No automatic property, institutional access or authority. Specialist grants require documented training.
@@ -3055,7 +3057,7 @@ Every competency listed; unassigned means general independent learning or mappin
 - G-097 Public speaking: Unassigned — review
 - G-098 Technical writing: O-082, O-083, O-084, O-085, O-086, O-087, O-088, O-089, O-090, O-091, O-092, O-093, O-094, O-095, O-096, O-097, O-098, O-099, O-100, O-101, O-102, O-103, O-104, O-105, O-106, O-107, O-108, O-109, O-110, O-111, O-112, O-113, O-114, O-115, O-116, O-117, O-118, O-119, O-120, O-121, O-122, O-123, O-124, O-268, O-269, O-270, O-271, O-272, O-273, O-274, O-275, O-276, O-277, O-278, O-279, O-280, O-281, O-282, O-283, O-284, O-285, O-286, O-287, O-288, O-289, O-290, O-306, O-345
 - G-099 Translation fundamentals: O-275, O-283
-- G-100 Sign language: Unassigned — review
+- G-100 Sign language interpretation: Unassigned — review
 - G-101 First aid: O-012, O-018, O-019, O-020, O-021, O-022, O-023, O-024, O-025, O-026, O-027, O-028, O-029, O-030, O-031, O-032, O-033, O-034, O-035, O-036, O-037, O-038, O-039, O-040, O-041, O-042, O-043, O-044, O-045, O-046, O-047, O-048, O-049, O-050, O-051, O-052, O-053, O-054, O-058, O-066, O-074, O-180, O-181, O-182, O-183, O-184, O-185, O-186, O-187, O-188, O-189, O-190, O-191, O-192, O-193, O-194, O-195, O-196, O-197, O-198, O-199, O-200, O-229, O-230, O-231, O-232, O-233, O-234, O-235, O-236, O-237, O-238, O-239, O-240, O-241, O-242, O-243, O-244, O-245, O-246, O-247, O-248
 - G-102 CPR and AED awareness: O-042, O-058, O-066, O-074
 - G-103 Human anatomy fundamentals: O-055, O-056, O-057, O-058, O-059, O-060, O-061, O-062, O-063, O-064, O-065, O-066, O-067, O-068, O-069, O-070, O-071, O-072, O-073, O-074, O-075, O-076, O-077, O-078, O-079, O-080, O-081
@@ -3514,7 +3516,7 @@ Supporting prerequisites expanded transitively at required levels for proposed b
 CAREER-INDEX.md supplies family-level search associations for every competency. These do not grant levels. Exact occupational and specialization grants remain subject to documented history. Detective baseline corrected to separate homicide and cold-case specializations.
 
 ## CCDD-22 prerequisite reconciliation
-Rechecked all 352 proposed baseline profiles against corrected prerequisite graph; 0 additions/upgrades required. Previously proposed supporting competencies retained as optional historical learning only where credible; no automatic grant of obsolete requirements. Professional access may be met by era-neutral routes in DESIGN-NOTES CCDD-22. Individual profile relevance remains subject to audit.
+Rechecked all 352 proposed baseline profiles against corrected prerequisite graph; 0 additions/upgrades required. Previously proposed supporting competencies retained as optional historical learning only where credible; no automatic grant of obsolete requirements. Professional access may be met by [era-neutral routes](Competencies.md#era-neutral-professional-qualification-routes-ccdd-22) (historical CCDD-22). Individual profile relevance remains subject to audit.
 
 
 ### Mathematical review checkpoint
@@ -3629,7 +3631,7 @@ All 550 competencies have discovery associations to occupational families. These
 | G-097 Public speaking | Academic & Researcher; Civilian |
 | G-098 Technical writing | Academic & Researcher; Civilian |
 | G-099 Translation fundamentals | Academic & Researcher; Civilian |
-| G-100 Sign language | Academic & Researcher; Civilian |
+| G-100 Sign language interpretation | Academic & Researcher; Civilian |
 | G-101 First aid | Medical; Emergency Responder |
 | G-102 CPR and AED awareness | Medical; Emergency Responder |
 | G-103 Human anatomy fundamentals | Medical; Emergency Responder |
@@ -5141,7 +5143,7 @@ No label grants competency or bonus. Non-exact labels remain descriptive-only by
 | TAG-0700 | Document preservation | descriptive-only | — | — |
 | TAG-0701 | historical records | descriptive-only | — | G-145 Records management (Research) |
 | TAG-0702 | information organization | descriptive-only | — | — |
-| TAG-0703 | Languages | descriptive-only | — | G-100 Sign language (Communications) |
+| TAG-0703 | Languages | descriptive-only | — | — |
 | TAG-0704 | translation | descriptive-only | — | G-099 Translation fundamentals (Communications) |
 | TAG-0705 | linguistic analysis | descriptive-only | — | — |
 | TAG-0706 | Social structures | descriptive-only | — | — |

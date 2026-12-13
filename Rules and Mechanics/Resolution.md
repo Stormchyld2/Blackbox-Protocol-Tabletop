@@ -6,7 +6,7 @@ Source: [Rules/Foundation/R01-R06-CORE-RESOLUTION.md](https://github.com/Stormch
 
 # R01–R06 Core resolution rules (rule owner)
 
-**Status:** authoritative rule owner for universal resolution, created 2026-12-06 (CICA Block 5). The rule text below derives from `Development/DESIGN-NOTES.md` ("Core resolution specification — audit items 2.1–2.6"), where it was approved as delegated working rules subject to playtest. Changes require creator approval; source provenance is retained.
+**Status:** authoritative rule owner for universal resolution, created 2026-12-06 (CICA Block 5). The rule text below derives from the historical DESIGN-NOTES ("Core resolution specification — audit items 2.1–2.6"), where it was approved as delegated working rules subject to playtest. Changes require creator approval; source provenance is retained.
 
 **Mirrors and consumers:** Players Handbook chapter 2 (`Publications/Players-Handbook/Chapters/02-resolution.md`), `Resources/GM-Support/GM-01-DIFFICULTY-AND-CHECKS-REFERENCE.md` and `Resources/Reference/MANUAL-CHARTS.md` state these rules for readers; combat (`Mechanics/Combat-and-Health/`), psychology (`F14`) and project systems reference these rules rather than duplicate them.
 
@@ -118,7 +118,7 @@ Advanced and Simulation keep cumulative penalties with no −30 cap (step 2 is s
 |---|---:|---:|---:|---:|---:|---:|
 | Bonus to the D100 target | +0 | +0 | +5 | +10 | +15 | +20 |
 
-Apply only the **highest** applicable competency bonus once per check; never sum overlapping competencies or earlier level totals (DESIGN-NOTES, B(L)=5×max(0,L−1)). Example: skill 60, Difficult (−20), competency IV (+15) gives a target of 55.
+Apply only the **highest** applicable competency bonus once per check; never sum overlapping competencies or earlier level totals (historical source: DESIGN-NOTES; B(L)=5×max(0,L−1)). Example: skill 60, Difficult (−20), competency IV (+15) gives a target of 55.
 
 ## D100 outcome bands (R06)
 For final target **T**, after clamp: 01 critical success; rolls **02 through floor(T/5)** exceptional; rolls **floor(T/5)+1 through floor(T/2)** strong; remaining rolls through **T** standard; rolls above T through **99** failure; 100 critical failure. Empty ranges do not apply. A higher degree always takes precedence.
@@ -181,3 +181,7 @@ R05: Psychological pressure uses existing D100/stress rules, **not** a separate 
 6. **Independent consequence:** repair check succeeds, optional D20 result 5 gives minor complication such as extra spare part consumed; **repair remains successful**.
 
 **Investigation caution (F15):** obvious essential evidence is not withheld by a failed roll. Roll for uncertain interpretation, reliability, timing or additional detail, not whether the plot can proceed.
+
+## Required dice
+
+Recovered from [DESIGN-NOTES](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Development/DESIGN-NOTES.md) (commit `c7802a9`, blob `e6530996cc1ce96d8a65fa3802650baa477e73e5`), §7.2a (owner approved 2026-11-26). **D100 and D20 are the only required dice** in all three eras and every play mode. D100 resolves checks and attacks. D20 resolves harm, table picks or optional independent circumstances, never an automatic second check. No rule may require another die type without explicit owner approval. Earlier D4, D6, D8 and D10 harm dice are superseded.

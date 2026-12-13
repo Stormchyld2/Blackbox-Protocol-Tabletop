@@ -6,7 +6,7 @@ Source: [Rules/World-Systems/F15-Investigation-and-Evidence.md](https://github.c
 
 # F15 Investigation and Evidence
 
-Canonical DESIGN-NOTES F15; existing F04–F14 mechanics remain authoritative. Delegated working foundation, not final publication or human-tested rules.
+This file is the tabletop authority for this subject (historical source: DESIGN-NOTES F15, not compared line by line); existing F04–F14 mechanics remain authoritative. Delegated working foundation, not final publication or human-tested rules.
 
 ## Case construction
 GM records objective fictional truth, timeline, actors, motives, locations and essential conclusions separately from player-visible evidence. Each essential conclusion needs at least two independent discovery routes (delegated minimum); prefer three where practical. Routes sharing one inaccessible prerequisite are not independent. Obvious accessible evidence is revealed without a roll. Use Search for observation, Research for records, Forensics for interpretation, PER for immediate cues; one lead check and existing competency modifiers. Failed checks may cost declared time, detail or reliability, never erase an obvious clue. No automatic truth detection.

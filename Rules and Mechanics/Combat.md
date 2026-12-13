@@ -6,7 +6,7 @@ Source: [Rules/Combat-and-Health/F12-Combat.md](https://github.com/Stormchyld2/B
 
 # F12 — Combat
 
-Fictional tabletop conflict reference. Canonical DESIGN-NOTES Section4.1–4.2, R01–R06, F06 and F11. No real-world weapon performance or tactical instruction. No new numeric rules except the F11 section 4 additions: rolled initiative approved 2026-12-01 (conversion values require playtest); surprise, delay/ready and joiner procedures remain provisional.
+Fictional tabletop conflict reference. This file is the tabletop authority, with [Resolution](Resolution.md) (R01–R06), F06 and F11 (historical source: DESIGN-NOTES Section 4.1–4.2, not compared line by line; some equipment tables are deliberately excluded). No real-world weapon performance or tactical instruction. No new numeric rules except the F11 section 4 additions: rolled initiative approved 2026-12-01 (conversion values require playtest); surprise, delay/ready and joiner procedures remain provisional.
 
 ## Encounter procedure
 Establish fictional stakes, participants, awareness, positions, feasible actions and consequences. Use F11 six-second rounds, the F11 4.1 initiative roll (D20 + Initiative modifier), one main, movement and reaction; main may convert to movement. No banked actions. Surprised participants lose round 1 actions per F11 4.2; there is no extra surprise round and no automatic hit. End when stakes resolve, disengagement occurs or meaningful opposition ends. Player agency remains; surrender and negotiation are legitimate outcomes.
@@ -62,7 +62,7 @@ Fictional tabletop reference. Companion to F12 (combat procedure and harm formul
 
 **Authority.** F12 owns the harm formula and range-band procedure. This file owns the *numbers* that equipment entries point to: harm profile per weapon class, the range-band modifier table, per-entry firearm statistics for FW-001 to FW-024, ammunition and reload costs, and armor ratings and coverage. The catalogue rows (EQ-xxx, FW-xxx) keep price, mass and availability and point here for combat numbers.
 
-**Marking.** *Canon* means it restates an approved rule (DESIGN-NOTES 4.1, 4.2, 7.1 and the catalogue's generic EQ-098 to EQ-104 entries). *(P)* marks a judgment call that is not restated canon; Jason approved every (P) as drafted on 2026-11-30 (Section 9). The marker stays so playtests know which values were design choices.
+**Marking.** *Canon* means it restates an approved rule (historical §§4.1, 4.2, 7.1, and the catalogue's generic EQ-098 to EQ-104 entries). *(P)* marks a judgment call that is not restated canon; Jason approved every (P) as drafted on 2026-11-30 (Section 9). The marker stays so playtests know which values were design choices.
 
 The detailed equipment tables remain pending abstraction review. The existing fictional D100 check, D20 harm profiles, degree bonuses and armor cap remain unchanged.
 

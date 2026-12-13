@@ -6,7 +6,7 @@ Source: [Rules/World-Systems/F23-Factions-and-Organizations.md](https://github.c
 
 # F23 Factions and Organizations
 
-Canonical DESIGN-NOTES F23; delegated working foundation, not final publication. Existing shared mechanics remain authoritative.
+This file is the tabletop authority for this subject (historical source: DESIGN-NOTES F23, not compared line by line); delegated working foundation, not final publication. Existing shared mechanics remain authoritative.
 
 ## Faction record
 Stable ID, purpose, leadership, membership, assets, territory, influence, relationships, objectives, projects, known/hidden information and history. F16 owns individual reputation/authority; F17 assets; F22 facilities; F24 event queue. No single global score: faction strength is read from ledgers, and attitude is recorded as **standing** toward a named audience (below).
@@ -18,7 +18,7 @@ Each faction records an integer standing of **−10 to +10** toward each relevan
 - **Records.** Faction record gains a standing list: audience, standing, scope, source, date, event ID, public or GM-only. Hidden standing stays GM-only until observable effects are disclosed.
 ## Independent actions
 GM selects plausible objective, verifies resources/access, declares action, time, cost and uncertainty, schedules through F24, resolves existing checks where meaningful, applies consequences once. Delegated optional progress clock: positive integer target steps set before project, advance only on evidenced milestones, cap at target; completion requires actual prerequisites, not clock alone. No universal faction turn duration; review at meaningful campaign intervals. Concurrent factions share world clock, not player action budgets. Hidden intent remains GM-only; observable effects may be disclosed.
-**Project reference (DESIGN-NOTES §8.4, F16 and Optional Rules).** The named targets are 4 steps for a minor project, 6 significant, 8 major and 12 regional. A regional project uses the major standing tier. For another positive target, such as five, the step count alone supplies no standing tier. Use F16 judgment on the evidenced benefit or harm to each audience. Record the event once on the shared F24 timeline. Do not count a check, project completion and an era change as separate awards for the same effect. Retain the existing record through a transition.
+**Project reference (the restated §8.4 rule, F16 and Optional Rules).** The named targets are 4 steps for a minor project, 6 significant, 8 major and 12 regional. A regional project uses the major standing tier. For another positive target, such as five, the step count alone supplies no standing tier. Use F16 judgment on the evidenced benefit or harm to each audience. Record the event once on the shared F24 timeline. Do not count a check, project completion and an era change as separate awards for the same effect. Retain the existing record through a transition.
 
 ## Change and continuity
 Cooperation, disputes, succession, split, merger, dissolution and rebuilding record provenance and asset transfers atomically; no duplicated membership/stock. Membership may overlap when fiction permits, but labor hours cannot. Standard goals/attitudes; Advanced projects/resources/clocks; Simulation internal divisions and regional competition. Example two communities negotiate shared service capacity without compulsory conflict. Faction sheet, relationship map and event tracker. F36 tests agency, pacing and bookkeeping.

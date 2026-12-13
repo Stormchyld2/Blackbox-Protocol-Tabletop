@@ -6,7 +6,7 @@ Source: [Mechanics/Characters/SKILL-NOTES.md](https://github.com/Stormchyld2/Bla
 
 ## Blackbox Protocol — Skill Notes
 
-Canonical named competency roster. DESIGN-NOTES.md owns learning mechanics and design decisions; this file owns catalogue names and IDs. Publication introduction is not an era lock. Core is inherited by Signal Lost; both are inherited by Dead Zone. General access may require resources/prerequisites; occupational (Professional Learning Tree) access requires credible occupational or qualification gates. All entries have levels I–V. Core conditionally approved subject to occupation and gameplay coverage; expansion selections are working drafts. Exact names and IDs preserved from CCDD-16–18. Semantic overlap, prerequisites, complexity, assessment and occupation mapping remain pending. Ordinary hunting/trapping and wilderness first aid are placed in Signal Lost additions for now, but are learnable in Core campaigns; review whether to relocate to Core during coverage audit without changing totals. Training-hour targets use the approved 2026-11-26 revision.
+Canonical named competency roster. [Advancement and Training](Advancement%20and%20Training.md) owns learning mechanics (historical source: DESIGN-NOTES, CCDD); this file owns catalogue names and IDs. Publication introduction is not an era lock. Core is inherited by Signal Lost; both are inherited by Dead Zone. General access may require resources/prerequisites; occupational (Professional Learning Tree) access requires credible occupational or qualification gates. All entries have levels I–V. Core conditionally approved subject to occupation and gameplay coverage; expansion selections are working drafts. Exact names and IDs preserved from CCDD-16–18. Semantic overlap, prerequisites, complexity, assessment and occupation mapping remain pending. Ordinary hunting/trapping and wilderness first aid are placed in Signal Lost additions for now, but are learnable in Core campaigns; review whether to relocate to Core during coverage audit without changing totals. Training-hour targets use the approved 2026-11-26 revision.
 
 | Publication | General | Occupational | Total |
 |---|---:|---:|---:|
@@ -41,6 +41,47 @@ Catalogue specification; playtest outcomes are recorded separately. Governing sk
 
 
 
+
+## Professional language competencies
+
+Recovered from [DESIGN-NOTES](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Development/DESIGN-NOTES.md) (commit `c7802a9`, blob `e6530996cc1ce96d8a65fa3802650baa477e73e5`), §3.3, and applied by author decision 2026-12-13. Ordinary language ability is recorded under [F07B](Character%20Creation.md#f07b--languages); these competencies cover professional work between two languages.
+
+| Work | Competency | Modalities required in **both** working languages |
+|---|---|---|
+| Spoken interpretation | G-099 | expressive and receptive |
+| Written translation | G-099 | reading and writing |
+| Signed-language interpretation | G-100 | expressive and receptive |
+
+| Stage | Minimum rating in each required modality |
+|---|---|
+| Level I–II training, supervised | 3 |
+| Level III–V independent assessment | 4 |
+
+- Record the two working languages and the kind of work on the project.
+- Language ratings are not competencies and grant no level, CDR or hours.
+- An occupation that awards one of these levels needs matching starting ratings, established by occupational history with GM approval. There is no extra creation budget.
+- G-100 no longer measures signing ability; that is the F07B record. Its individual assessment and resource records are missing, so a project stays pending where mandatory evidence cannot be established.
+
+**Unresolved:** whether a G-099 level earned in one kind of work applies to the other; the rating needed while training toward levels III–V before assessment; whether the supporting-prerequisite equivalency procedure can satisfy a language rating; how to treat levels already recorded without ratings.
+
+## Era-neutral professional qualification routes (CCDD-22)
+
+Recovered from [DESIGN-NOTES](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Development/DESIGN-NOTES.md) (commit `c7802a9`, blob `e6530996cc1ce96d8a65fa3802650baa477e73e5`), CCDD-22 (delegated correction). Professional competency is distinct from credential, appointment and jurisdictional authority. These routes apply to every professional competency in all settings. A modern discipline does not require a surviving modern institution. The professional access gate is met when the GM validates evidence for one route:
+
+| Route | Source of training and assessment |
+|---|---|
+| A | A functioning institution, academy or authorized employer |
+| B | A qualified surviving practitioner, or a locally recognized practitioner with demonstrated competence: supervised apprenticeship and assessment |
+| C | A locally organized training program with competent assessors, suitable facilities and documented practice |
+| D | Recovered knowledge, supervised practical training and independent competent assessment |
+
+A manual alone is insufficient. Without a competent assessor or safe practice resources, the project is queued or paused. A competent peer panel may assess demonstrated work in a nonhazardous discipline; regulated or hazardous practice needs qualified supervision and resources. Local recognition is not a pre-collapse license and grants no authority outside its jurisdiction.
+
+Record competency ID, target level, route, instructor or assessor and their evidence of competence, resources, supervision, assessment evidence, GM decision and any separate local credential or authority. Supporting prerequisites (or approved equivalency), sequential levels, hours, slot limits and assessments are unchanged. There is no minimum CDR to start or complete a level. Earlier documented occupational history follows the creation rules; never invent levels or CDR. Native Dead Zone characters may learn Core professional competencies. Changed access may pause training but does not erase knowledge.
+
+Examples: a settlement apprentice learns civil engineering from a surviving engineer through supervised local projects; a locally recognized mediator pursues community justice through legal research and conflict resolution without having been an attorney; a trade envoy pursues regional diplomacy through negotiation and cross-cultural communication without a former diplomatic appointment.
+
+**Unresolved:** CCDD-22 says G-063 requires mechanical troubleshooting; the roster lists G-062 Small engine maintenance. No prerequisite was changed.
 
 ## Competency roster
 
@@ -144,8 +185,8 @@ Catalogue specification; playtest outcomes are recorded separately. Governing sk
 | G-096 | Telephone and messaging systems | Communications (INT) | 2 | none proposed |
 | G-097 | Public speaking | Persuasion (PRE) | 2 | none proposed |
 | G-098 | Technical writing | Research (INT) | 2 | none proposed |
-| G-099 | Translation fundamentals | Communications (INT) | 2 | none proposed |
-| G-100 | Sign language | Communications (INT) | 4 | none proposed |
+| G-099 | Translation fundamentals | Communications (INT) | 2 | language ratings; see Professional language competencies |
+| G-100 | Sign language interpretation | Communications (INT) | 4 | language ratings; see Professional language competencies |
 | G-101 | First aid | Medicine (INT) | 2 | none proposed |
 | G-102 | CPR and AED awareness | Medicine (INT) | 2 | none proposed |
 | G-103 | Human anatomy fundamentals | Medicine (INT) | 3 | none proposed |

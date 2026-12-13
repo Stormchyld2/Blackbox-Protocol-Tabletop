@@ -8,7 +8,7 @@ Source: [Mechanics/Characters/F09-Skills-and-Specializations.md](https://github.
 
 ## F09 — Skills and specializations: framework and catalogue arithmetic audit
 
-Canonical authorities: DESIGN-NOTES.md (MC-08, CCDD-12/19/20/22), SKILL-NOTES.md (catalogue), MANUAL-CHARTS.md (reference). F07/F08 creation and occupation rules apply. Earlier fixed specialization counts and flat grants are superseded by competency model. No source mechanics changed.
+Tabletop authorities: this file, [Competencies](Competencies.md) (catalogue) and [Advancement and Training](Advancement%20and%20Training.md) (learning mechanics, MC-08). Historical sources: DESIGN-NOTES, SKILL-NOTES and MANUAL-CHARTS (not fully compared). F07/F08 creation and occupation rules apply. Earlier fixed specialization counts and flat grants are superseded by competency model. No source mechanics changed.
 
 ## Framework
 
@@ -53,9 +53,24 @@ Source: [Rules/Characters/F09B-General-Skill-Examples.md](https://github.com/Sto
 | **Leadership** (PRE) | Directing others, rallying, giving orders under pressure |
 | **Deception** (PRE) | Lying, disguise, misdirection, false identity |
 
+## Resolve by task, not job title
+
+Recovered from [DESIGN-NOTES](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Development/DESIGN-NOTES.md) (commit `c7802a9`, blob `e6530996cc1ce96d8a65fa3802650baa477e73e5`), §3.2 (delegated working default). No new general skills.
+
+| Task | Lead |
+|---|---|
+| Reading people | PER for immediate cues; Persuasion to clarify through conversation; Research to compare accounts; Medicine for qualified clinical assessment |
+| Spotting deception (opposed) | PER for immediate observation, or the learned skill for a specific investigative method, opposed under R01–R03 |
+| Law and bureaucracy | Research for interpretation and records; Resource Management for administration; Persuasion for negotiation |
+| Finance | Resource Management for budgets and accounts; Research for audit evidence |
+| Security | Search for inspection; Mechanics or Electronics for authorized technical evaluation; Computing for authorized digital systems |
+| Performance | Crafting for artistic technique; Persuasion for audience communication; Athletics for physical execution |
+
+Use one lead skill and the highest applicable competency bonus. Qualifications, access and evidence stay separate. Success at spotting deception reveals inconsistencies or cues, not certainty. No skill or clinical training is a universal lie detector.
+
 ## Approved supporting-prerequisite equivalency — 2026-11-26
 
-A supporting prerequisite may be fulfilled by the recorded required competency level **or** a GM-approved, target-specific equivalency assessment demonstrating the same knowledge and performance. Document prerequisite ID/required level, target competency ID/level, evidence, assessor and outcome. Professional experience or a higher related competency is evidence to examine, not automatic exemption. Passing satisfies only that prerequisite for that target; no level, task bonus, CDR, credited hours, license or institutional access is granted. Failed assessment requires further demonstrated competence or normal training. Target's sequential level, resources, supervision, hours and final assessment remain mandatory. See DESIGN-NOTES approved rule. The removal of global CDR eligibility gates has since been approved and is now the active rule; prerequisite equivalency remains a separate scoped mechanism.
+A supporting prerequisite may be fulfilled by the recorded required competency level **or** a GM-approved, target-specific equivalency assessment demonstrating the same knowledge and performance. Document prerequisite ID/required level, target competency ID/level, evidence, assessor and outcome. Professional experience or a higher related competency is evidence to examine, not automatic exemption. Passing satisfies only that prerequisite for that target; no level, task bonus, CDR, credited hours, license or institutional access is granted. Failed assessment requires further demonstrated competence or normal training. Target's sequential level, resources, supervision, hours and final assessment remain mandatory. This is the approved rule (historical source: DESIGN-NOTES). The removal of global CDR eligibility gates has since been approved and is now the active rule; prerequisite equivalency remains a separate scoped mechanism.
 
 ## Approved CDR revision — 2026-11-26
 

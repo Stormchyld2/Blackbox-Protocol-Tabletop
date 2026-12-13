@@ -2,7 +2,7 @@
 
 # F26 Adventures and Campaign Design
 
-Canonical DESIGN-NOTES F26; delegated working foundation, not final publication. Existing shared mechanics remain authoritative.
+This file is the tabletop authority for this subject (historical source: DESIGN-NOTES F26, not compared line by line); delegated working foundation, not final publication. Existing shared mechanics remain authoritative.
 
 ## Adventure contract
 Support starter, case file, operation, incident, crisis, expedition, survival scenario, campaign, sandbox, chronicle and toolkit. Template: ID/version, premise, era/date, audience, duration, tone/boundaries, prerequisites, briefing, locations, NPCs/factions, objectives, essential/optional clues, events, obstacles, alternative approaches, consequences, scaling, handouts and continuation. GM-only truth separate from player materials. No forced plot outcome or mandatory combat.
@@ -28,7 +28,7 @@ Support assigned missions, public contracts, targeted/private assignments, group
 GM-18 operationalizes this foundation through Quick Start and Guided Creation, ongoing continuity and optional worksheet sources. The Shared Workshop walkthrough is instructional, not required canon. Existing rule owners remain authoritative; no mandatory adventure, investigation, combat or collapse. Human and physical print acceptance remain open.
 
 ## Optional campaign overlays
-The creator-approved Collapse Scenario Overlay Framework supplies campaign-specific initiating pressures and preparation guidance without new mechanics. F02 and DESIGN-NOTES §§8.1–8.2 govern eligibility and chronology; F24 owns actual consequences. Never require collapse or import campaign outcomes into official canon.
+The creator-approved Collapse Scenario Overlay Framework supplies campaign-specific initiating pressures and preparation guidance without new mechanics. F02 and [World Simulation](../Rules%20and%20Mechanics/World%20Simulation.md) (historical §§8.1–8.2) govern eligibility and chronology; F24 owns actual consequences. Never require collapse or import campaign outcomes into official canon.
 
 
 ---
@@ -755,7 +755,7 @@ A financial and supply-chain crisis; prolonged environmental pressures; internat
 The same baseline can support a new campaign with a new overlay, a variant of a previous overlay, or no collapse pressures at all. Preserve the original campaign record. Reuse scenario definitions separately from outcomes, and permit custom GM-created overlays. Use physical worksheets.
 
 ## Publication and reconciliation
-Use existing publication scopes, particularly Signal Lost, Dead Zone, Transition Handbook and GM Handbook, without introducing a new mandatory purchase. HW-16 reviews earlier narratives as optional example histories rather than universal outcomes. HW-17 checks information firewalls and HW-18 checks dependencies and continuity. Consult existing rules before proposing procedures or numeric thresholds; avoid duplicate simulation engines. The GM decides whether and when a campaign changes eras. Canonical dated chronology is Core 2026–2030, Signal Lost 2031–2045, Dead Zone begins in 2046 (DESIGN-NOTES 8.2, H04); alternate campaign dates require explicit GM selection. Dates are not automatic triggers. DESIGN-NOTES 8.1 owns approved provisional regional eligibility thresholds and the twelve 0–6 indicators; these are guidance, not automatic triggers. Existing three scenario concepts in 8.3 remain distinct from the four proposed showcase adventures below.
+Use existing publication scopes, particularly Signal Lost, Dead Zone, Transition Handbook and GM Handbook, without introducing a new mandatory purchase. HW-16 reviews earlier narratives as optional example histories rather than universal outcomes. HW-17 checks information firewalls and HW-18 checks dependencies and continuity. Consult existing rules before proposing procedures or numeric thresholds; avoid duplicate simulation engines. The GM decides whether and when a campaign changes eras. Canonical dated chronology is Core 2026–2030, Signal Lost 2031–2045, Dead Zone begins in 2046 ([Game Foundations](../Rules%20and%20Mechanics/Game%20Foundations.md) (historical §8.2), H04); alternate campaign dates require explicit GM selection. Dates are not automatic triggers. [World Simulation](../Rules%20and%20Mechanics/World%20Simulation.md) (historical §8.1) owns approved provisional regional eligibility thresholds and the twelve 0–6 indicators; these are guidance, not automatic triggers. Existing three scenario concepts in 8.3 remain distinct from the four proposed showcase adventures below.
 
 ## Required publication delivery and free showcase — 2026-11-28
 Creator directs brief player-facing treatment in Player's Handbook and comprehensive GM-facing treatment in GM Handbook, and now requires a free promotional supplement demonstrating replayability. Adopt four playable short campaigns under the working title *Blackbox Protocol: Divergent Futures*, targeting 96–128 illustrated pages. This is the required thirteenth planned publication, additional to the original twelve, not a replacement for Zero Day or a required purchase. See F29's dated addendum; the original branch-only planning restriction is historical; this framework is now consolidated on main without editing the paused handbook manuscript.
@@ -800,5 +800,38 @@ Creator-approved publication brief (2026-11-28). Working title and pagination. M
 Provide fourindependent playable short campaigns demonstrating reusable GM-defined collapse overlays, with an existing shared starting setting where practical. Include printable worksheets, maps, handouts, pregenerated and custom character support, multiple outcomes and recovery paths. Use existing rules and do not mandate collapse or transition. No purchase required. The supplement owns adventure content, not shared mechanics; the Player's Handbook introduces overlays, the GM Handbook owns comprehensive overlay guidance, and the Transition Handbook owns transition procedures. Zero Day remains the starter adventure.
 
 Human playtesting, rights/accessibility, disclosure review, production and release approval remain outstanding.
+
+**GM ONLY — END**
+
+---
+
+**GM ONLY — BEGIN**
+
+## Official collapse scenarios (fictional)
+
+Recovered from [DESIGN-NOTES](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Development/DESIGN-NOTES.md) (commit `c7802a9`, blob `e6530996cc1ce96d8a65fa3802650baa477e73e5`), §8.3. Status: approved 2026-11-25 (user decision), provisional, playtest required. Three original scenarios, each complete on its own; a campaign uses one, combines them or replaces them. None is mandatory. Numbers such as "1–2" are levels of the [world indicators](../Rules%20and%20Mechanics/World%20Simulation.md) (0–6); they do not trigger an era change by themselves. Names are working names.
+
+**1. Cascade** — infrastructure failure.
+- *Onset:* fast. A regional grid failure spreads through linked systems during an extreme-weather event; repairs are slowed by damaged control systems and long-lead replacement parts.
+- *Stages:* days 1–3 electricity and communications drop to 1–2, water and fuel distribution follow; weeks 1–2 healthcare, transport and food distribution reach 2–3 (Signal Lost eligible); months 2–12 partial restoration in some regions while others stay dark; Dead Zone only where restoration fails for a year.
+- *What survives:* buildings, vehicles without fuel, stored goods, local generators, people's skills. Batteries and refrigeration fail first.
+- *Recovery hooks:* local microgrids, fuel rationing, repairing substations, manual water systems.
+- *Early warning signs (for [Zero Day](../Adventures/Zero%20Day.md)):* rolling outages, falsified maintenance records, unexplained control-system faults.
+
+**2. Quiet Spread** — disease and supply-chain failure.
+- *Onset:* gradual. A severe, fictional respiratory illness with no named real pathogen. Absenteeism hollows out the workforce before services fail.
+- *Stages:* months 1–2 healthcare reaches 2, emergency services 3; months 3–6 transport, food distribution and industrial production fall as workers are sick or caring for family (Signal Lost eligible); year 1+ population stability and government decline; Dead Zone where depopulation makes services unsustainable.
+- *What survives:* infrastructure is physically intact but unstaffed. Power and water may run for months on automation and skeleton crews.
+- *Recovery hooks:* staffing skeleton services, quarantine-zone trade, training replacements, clinics. Tone stays grounded; there are no zombies (F25).
+- *Early warning signs:* clusters of illness, overloaded clinics, rumours dismissed by officials.
+
+**3. Insolvency** — financial and state failure.
+- *Onset:* stepped. A financial crisis leaves governments and utilities unable to pay staff or suppliers; currency loses trust.
+- *Stages:* months 1–3 economy 2, public order 3–4; months 3–9 government, emergency services and utilities degrade as workers go unpaid (Signal Lost eligible); year 1+ local authorities, companies and communities fill gaps unevenly; Dead Zone where no authority restores services.
+- *What survives:* everything physical. The collapse is of organization and money, which suits the [local-currency and barter rules](../Rules%20and%20Mechanics/Economics%20and%20Trade.md).
+- *Recovery hooks:* local scrip, cooperatives, private security, community governance, reopening services under new owners.
+- *Early warning signs:* missed payrolls, bank limits, contracts quietly cancelled.
+
+**Not included by default:** a climate/compound-disaster scenario and an anomalous cause. The GM can build these from the same template, and the anomalous cause belongs to the Anomaly Compendium.
 
 **GM ONLY — END**

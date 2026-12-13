@@ -36,7 +36,7 @@ Source: [Rules/World-Systems/F18-Economics-and-Trade.md](https://github.com/Stor
 
 # F18 Economics and Trade
 
-Canonical DESIGN-NOTES F18; existing F04–F14 mechanics remain authoritative. Delegated working foundation, not final publication or human-tested rules.
+This file is the tabletop authority for this subject (historical source: DESIGN-NOTES F18, not compared line by line); existing F04–F14 mechanics remain authoritative. Delegated working foundation, not final publication or human-tested rules.
 
 ## Markets and value
 Market ID, location, date, accepted currencies/units, stock, demand, price quote, validity, access and counterparties. Blackbox Protocol era uses actual local currency (2026 USD for the US baseline); Signal Lost permits mixed currency and exchange where accepted; Dead Zone defaults to local accounting/barter. There is no universal exchange rate. Prices are local explicit quotes, not inferred from era. Standard GM affordability and agreed exchange; Advanced quantities and regional quotes; Simulation production/labor/transport and trends. Currency ownership persists when acceptance disappears.
@@ -56,7 +56,7 @@ GM adjustments for unusually costly locations, other campaign years, shared hous
 Reference fixture only: 3 units at 400 cents each cost 1,200 cents; 2,000 cents becomes 800 cents. Existing fictional-product catalogue price tiers are not researched retail prices. Signal Lost scarcity pricing follows the dollar-only market procedure in [F18C](F18C-Signal-Lost-Market-Procedure.md) (Proposed): market states Surplus ×0.75, Normal ×1.00, Limited ×1.25, Shortage ×1.50, Critical ×2.00, Unavailable = no ordinary purchase, set by events and never by the calendar; ×3 and ×10 are exceptional crisis pricing options only. Category purchase and rationing limits and the merchant rate are in F18B. F36 economic calibration remains pending.
 
 ## Approved calibration (2026-11-25)
-User-approved numbers for this foundation are recorded in Development/DESIGN-NOTES.md, Outstanding work 7.2. That section is authoritative where it fills values this file left to calibration.
+The user-approved numbers stated in this file govern (historical source: DESIGN-NOTES, Outstanding work 7.2). Full source parity is not verified; a value stated neither here nor in another tabletop file is unresolved.
 
 ## Foundation verification status (2026-11-26)
 
@@ -106,9 +106,9 @@ Source: [Mechanics/Equipment-and-Economy/F18A-Lifestyle-and-Income-Calibration.m
 
 # F18A — Lifestyle and Income Calibration
 
-Fictional tabletop reference. Companion to F18 (economics and trade), DESIGN-NOTES 7.2 and GM-10. **Status: approved by Jason 2026-11-30 (Block 2 ruling 4, as drafted); numbers still need playtest. Originally Proposed.** The approved method (monthly take-home pay minus one lifestyle cost minus significant debt payments) had no dollar figures. This file gives one monthly reference cost for each of the five lifestyle labels and a ladder of approximate 2026 US net monthly pay, so a GM and the sheet's money fields can be filled in. It adds no new mechanic, no tax, household or credit mini-game, and no itemized bills.
+Fictional tabletop reference. Companion to F18 (economics and trade), the restated §7.2 rule and GM-10. **Status: approved by Jason 2026-11-30 (Block 2 ruling 4, as drafted); numbers still need playtest. Originally Proposed.** The approved method (monthly take-home pay minus one lifestyle cost minus significant debt payments) had no dollar figures. This file gives one monthly reference cost for each of the five lifestyle labels and a ladder of approximate 2026 US net monthly pay, so a GM and the sheet's money fields can be filled in. It adds no new mechanic, no tax, household or credit mini-game, and no itemized bills.
 
-**Marking.** *(P)* is a new number. Figures are rounded, illustrative 2026 US single-adult levels after tax, not a statistical survey, and the GM adjusts them for a costly or cheap place or a different campaign year (DESIGN-NOTES 7.2). Section 5 lists the judgment calls.
+**Marking.** *(P)* is a new number. Figures are rounded, illustrative 2026 US single-adult levels after tax, not a statistical survey, and the GM adjusts them for a costly or cheap place or a different campaign year (the restated §7.2 rule). Section 5 lists the judgment calls.
 
 ## 0. Simple monthly model (Block 1 simplification, author direction 2026-12-09)
 This section is the default Core procedure and overrides any reading below that asks for itemized or recurring bookkeeping. It adds no number: every figure is in sections 1 and 2.
@@ -164,11 +164,11 @@ Net monthly income − lifestyle cost − significant debt payments = **monthly 
 
 *The surgeon's "$1,200 mortgage extra" is an illustrative scheduled debt payment above the lifestyle (counted once as significant debt, below). It is not a rule: F18B has no real-property category and no mortgage origination terms (RF-95), and nothing here adds any.*
 
-**Starting funds.** Every character starts with $2,500 total (F18), which is about one Modest month. A character who spends more than their income for a few months is in trouble by arithmetic, with no hardship track needed (DESIGN-NOTES 7.2).
+**Starting funds.** Every character starts with $2,500 total (F18), which is about one Modest month. A character who spends more than their income for a few months is in trouble by arithmetic, with no hardship track needed (the restated §7.2 rule).
 
 ## 4. Other eras and Means
 
-- **Signal Lost and Dead Zone.** There is no automatic grant and no fixed lifestyle cost. For Signal Lost the daily reference wage table of F22G 9a applies in nominal dollars (the GM's recorded wage overrides it), and prices use the market states and price factors in [F18C](../../Rules/World-Systems/F18C-Signal-Lost-Market-Procedure.md) on a local reference (dollars only); run Dead Zone on barter and local accounting with the days-of-food comparison in DESIGN-NOTES 7.2. Characters begin with assigned housing or shelter and no routine household expense tracking (Block 2, F22G 16).
+- **Signal Lost and Dead Zone.** There is no automatic grant and no fixed lifestyle cost. For Signal Lost the daily reference wage table of F22G 9a applies in nominal dollars (the GM's recorded wage overrides it), and prices use the market states and price factors in [F18C](../../Rules/World-Systems/F18C-Signal-Lost-Market-Procedure.md) on a local reference (dollars only); run Dead Zone on barter and local accounting with the days-of-food comparison in the restated §7.2 rule. Characters begin with assigned housing or shelter and no routine household expense tracking (Block 2, F22G 16).
 - **Means.** A table using Means (0 to 6) does not use the dollar ladder. If it must convert, use the matching column in section 1.
 - **Other places and years.** Multiply the lifestyle costs and the income ladder by one local factor the GM sets once for the campaign. Do not apply it item by item.
 

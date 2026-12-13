@@ -6,7 +6,7 @@ Source: [Rules/World-Systems/F16-Social-Interaction-and-Reputation.md](https://g
 
 # F16 Social Interaction and Reputation
 
-Canonical DESIGN-NOTES F16; existing F04–F14 mechanics remain authoritative. Delegated working foundation, not final publication or human-tested rules.
+This file is the tabletop authority for this subject (historical source: DESIGN-NOTES F16, not compared line by line); existing F04–F14 mechanics remain authoritative. Delegated working foundation, not final publication or human-tested rules.
 
 ## Social resolution
 Record NPC goals, boundaries, relationship, trust, obligations, affiliation, contextual reputation and actual authority separately. Declare intent, leverage and plausible outcome; routine agreement no roll, impossible concession no roll, uncertain interaction uses existing Persuasion/Intimidation/Deception/Leadership or justified attribute. Opposed checks use R01–R03. Success achieves feasible declared outcome, not mind control or hidden truth. Failure changes only justified consequences; no repeated unchanged requests for rerolls. Players control their own beliefs and choices.

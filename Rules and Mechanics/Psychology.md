@@ -6,7 +6,7 @@ Source: [Mechanics/Combat-and-Health/F14-Psychological-Mechanics.md](https://git
 
 # F14 — Psychological Mechanics
 
-Fictional game mechanics, not clinical assessment or advice. Canonical DESIGN-NOTES Section4.4, F03 player agency, F06 derived attributes, F11 clock, F13 physical recovery. No new numerical defaults.
+Fictional game mechanics, not clinical assessment or advice. This file is the tabletop authority (historical source: DESIGN-NOTES Section 4.4, not compared line by line), with F03 player agency, F06 derived attributes, F11 clock, F13 physical recovery. No new numerical defaults.
 
 ## Pressure and resilience
 Stress is integer0–100, initially0 unless agreed history. P=floor((effective WIL+effective CON)/2) is resilience reference, not a spendable pool. HP and stamina remain separate. GM establishes meaningful distinct pressure event, intensity low5/moderate10/high20 and stakes before one WIL check using R01–R03. Routine or unchanged repeated stimulus does not trigger repeated checks. Possible uncertain checks clamp1–99; natural01 critical success,100 critical failure. Ordinary success adds floor(intensity/2); strong, exceptional or critical success adds0; failure adds intensity; critical failure adds intensity+5. Clamp stress0–100. No additional pressure die.

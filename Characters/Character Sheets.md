@@ -8,7 +8,7 @@ These govern where older text below differs. Current draft: [Character Sheet Rev
 
 - One universal five-page sheet for Core, Signal Lost and Dead Zone. Earlier provision for separate primary sheets is superseded. Keep the existing visual template and page organization; add no pages.
 - No optional-module section and no complexity-setting field. Enabled modules may be written in notes. Artwork, PDF production and fillable forms are deferred.
-- Page 1 labels a space **Effective** above Base and Modifier, and prints the eight derived formulas under their labels.
+- Page 1 shows **Base** prominently in each attribute box with a small **Modifier** field (no Effective or Notes field), and prints the eight derived formulas under their labels.
 - Languages are a standard mechanic: expressive, receptive, reading, writing and a history or evidence reference ([F07B](../Rules%20and%20Mechanics/Character%20Creation.md#f07b--languages)).
 - Ammunition and medical rows on page 4 are summaries of page 3 entries, not separate inventory ledgers.
 - Ruleset version, creation validation and exceptions belong on a supplementary character creation worksheet.
@@ -17,7 +17,7 @@ These govern where older text below differs. Current draft: [Character Sheet Rev
 
 **Fields added in Rev5:** character name on pages 3 and 4; attribute generation method; starting age trade; advancement mark per skill; load-band effects; custom-reference rationale; personality traits; motivation and short- and long-term goals; significant places, treasured possessions and moral boundaries; property terms and business interests; continuing psychological conditions.
 
-**Page 1 attribute fields (owner revision, 2026-12-12).** Give STR, CON, DEX, INT, PER, WIL and PRE two entries each, **Base** (permanent score including earned advancement) and **Modifier** (net authorized temporary adjustment, signed, default 0). Apply stacking limits first. Keep situational check penalties off this line unless a rule explicitly changes the attribute. Read the effective score by adding them, e.g. 65 + 3 = 68. Page 1 also labels a space **Effective** for writing the current total (author decision 2026-12-13); Base and Modifier remain the records of authority. Track adjustment sources and expiry under conditions. Refresh affected derived values when either entry changes. See [Attributes](../Rules%20and%20Mechanics/Attributes.md). On legacy forms with a stored effective total, relabel the second field Modifier before entering a signed adjustment. For an existing total, subtract Base once to convert it (68 − 65 = +3).
+**Page 1 attribute fields (owner revision, 2026-12-12).** Give STR, CON, DEX, INT, PER, WIL and PRE two entries each, **Base** (permanent score including earned advancement) and **Modifier** (net authorized temporary adjustment, signed, default 0). Apply stacking limits first. Keep situational check penalties off this line unless a rule explicitly changes the attribute. Read the effective score by adding them, e.g. 65 + 3 = 68. Page 1 has no Effective field (author decision 2026-12-13, superseding the earlier decision to print one); Base and Modifier remain the records of authority. Track adjustment sources and expiry under conditions. Refresh affected derived values when either entry changes. See [Attributes](../Rules%20and%20Mechanics/Attributes.md). On legacy forms with a stored effective total, relabel the second field Modifier before entering a signed adjustment. For an existing total, subtract Base once to convert it (68 − 65 = +3).
 
 **Attribute Generation Method** (native creation, mark one)   ☐ Point Allocation   ☐ Standard Array   ☐ Random Generation
 
@@ -106,11 +106,11 @@ Carry an unresolved requirement as pending. On resumption check the outcome ID b
 | Stress and bands | Section 4.4 |
 | Injury severity, penalties, minimum rest | Section 4.3 |
 | Deprivation counters and thresholds | Section 7.3 |
-| Skills and default governing attributes | DESIGN-NOTES 1.3; MANUAL-CHARTS Source table 1 |
+| Skills and default governing attributes | [Skills](../Rules%20and%20Mechanics/Skills.md) (historical: [Skills](../Rules%20and%20Mechanics/Skills.md) (historical §1.3); MANUAL-CHARTS source table 1) |
 | Occupational and personal points, ceilings, advancement marks | F07/F07A/F08/F09/F10; age exception and D20 advancement |
 | Competency bonus by level | CCDD-20 |
 | CDR, personal budget, training slots | F09/F10/F10C; CCDD-12; no global CDR eligibility gate |
-| Languages | F07B in Character Creation (earlier text cited DESIGN-NOTES §3.3, which is not in this repository) |
+| Languages | F07B in Character Creation (historical source: DESIGN-NOTES §3.3) |
 | Adaptation deficits and milestones | Sections 5.1–5.3 |
 | Equipment fields, condition, harm, armor | Section 7.1, Section 4.2, F17 |
 | Load bands and Athletics capacity | F17/F17A; approved pounds/ounces, Advanced/Simulation load bands |

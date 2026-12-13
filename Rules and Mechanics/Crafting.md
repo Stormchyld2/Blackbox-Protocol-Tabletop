@@ -6,7 +6,7 @@ Source: [Mechanics/Crafting-and-Construction/F21-Crafting-and-Manufacturing.md](
 
 # F21 Crafting and Manufacturing
 
-Canonical DESIGN-NOTES F21; delegated working foundation, not final publication. Existing shared mechanics remain authoritative.
+This file is the tabletop authority for this subject (historical source: DESIGN-NOTES F21, not compared line by line); delegated working foundation, not final publication. Existing shared mechanics remain authoritative.
 
 ## Project contract
 Use F11 time and F17/F20 stock ledgers, not a separate inventory. Recipe/project ID, version, output/unit, prerequisites, competency, tools, workspace, input quantities, substitutions, labor hours, elapsed minimum, capacity, difficulty, quality criteria, maintenance and waste. Repair targets existing instance; manufacture creates new lot. Declare all requirements and failure consequences before work. No real-world hazardous fabrication instructions.
@@ -18,7 +18,7 @@ Delegated qualitative outcomes: ordinary success meets specification, strong or 
 Standard recipe card and completion block; Advanced components, substitutions and repair quality; Simulation production chain, workshop capacity and scheduling. Example fictional project requires 12 labor hours and 6 elapsed hours, two eligible workers each contribute6; completion possible after6h, not3h. F22 uses same project schema; F36 calibrates recipe times, quality and costs. Catalogue recipe data remains production work.
 
 ## Approved calibration (2026-11-25)
-User-approved numbers for this foundation are recorded in Development/DESIGN-NOTES.md, Outstanding work 7.4. That section is authoritative where it fills values this file left to calibration.
+The user-approved numbers stated in this file govern (historical source: DESIGN-NOTES, Outstanding work 7.4). Full source parity is not verified; a value stated neither here nor in another tabletop file is unresolved.
 
 ## Progressive crafting expansion
 User-approved direction 2026-11-25: specialist-oriented small Core crafting system and corporate supplier opportunities, expanded Signal Lost crafting, comprehensive post-collapse Dead Zone crafting. See `Mechanics/Crafting-and-Construction/PROGRESSIVE-CRAFTING-PLAN.md` for discipline mapping, cumulative recipe targets and implementation dependencies. Existing F21 project contract remains authoritative; proposed ratings and recipe allocations are not final mechanics.
@@ -71,7 +71,7 @@ This is the standard procedure; it changes no approved value and the sections ab
 1. **Routine work (no roll).** If the crafter has the competency, the tools and the materials, and nothing uncertain depends on the result, the work succeeds. Spend the listed time and materials and update the inventory once. No roll, reservation, staging or ledger.
 2. **Important work (one D100).** If a meaningful risk or a quality choice exists (a rare or specialized item, damaged or poor materials, a deadline, a repair that matters), roll once against the approved roll-under workmanship thresholds with one lead and the usual helpers. Success meets the specification; a strong result may improve one quality criterion named before work; failure means rework (declared extra time and materials, usable work kept) or a declared imperfect output; critical failure triggers the setback the GM named before work. No roll per hour.
 3. **Repair decisions.** A repair restores the item one condition step; the player decides whether to repair, rebuild or replace. A routine repair with tools and parts needs no roll; a repair that matters is important work.
-4. **Major projects.** **Named facilities.** For a named facility (the 14 mapped in F22D), the hours, crew, scale and stages come from `Mechanics/Crafting-and-Construction/F22D-Construction-Scale-Extension-and-Facility-Mapping.md` (author decision DR-09, 2026-12-09); the generic size classes in DESIGN-NOTES 7.4 apply only where F22D has no mapping. Staged construction and production chains follow F22D section 7 and keep their stages and checks; a failed construction stage without an announced consequence follows the F22D 7 default (spent time and materials stay spent, stage recorded Failed / Pending Rework and not completed, redo allowed). Repairs keep the rework rule of item 2.
+4. **Major projects.** **Named facilities.** For a named facility (the 14 mapped in F22D), the hours, crew, scale and stages come from `Mechanics/Crafting-and-Construction/F22D-Construction-Scale-Extension-and-Facility-Mapping.md` (author decision DR-09, 2026-12-09); the generic size classes in the restated §7.4 rule apply only where F22D has no mapping. Staged construction and production chains follow F22D section 7 and keep their stages and checks; a failed construction stage without an announced consequence follows the F22D 7 default (spent time and materials stay spent, stage recorded Failed / Pending Rework and not completed, redo allowed). Repairs keep the rework rule of item 2.
 5. **Resources.** Valuable materials, specialized equipment and power are spent as listed; ordinary consumables covered by a lifestyle are not tracked.
 
 Component lots, reservations, workshop capacity and scheduling are optional detail for a GM who wants them. Paper play needs only the recipe card, the inventory list and one D100.

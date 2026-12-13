@@ -6,23 +6,23 @@ Source: [Rules/World-Systems/F24-Persistent-World-Simulation.md](https://github.
 
 # F24 Persistent World Simulation
 
-Canonical DESIGN-NOTES F24; delegated working foundation, not final publication. Existing shared mechanics remain authoritative.
+This file is the tabletop authority for this subject (historical source: DESIGN-NOTES F24, not compared line by line); delegated working foundation, not final publication. Existing shared mechanics remain authoritative.
 
 ## Authoritative state
 F02 owns era/calendar principles; F11 owns clock; F17/F20 stock; F22 settlements; F23 factions. World record references those entities, not copies. Track actual state separately from character knowledge, regional indicators, dependencies, trends, scheduled events and immutable history. No automatic era transition or universal collapse threshold introduced.
 ## Update cycle
 GM authorizes elapsed interval; stop at next meaningful due event; evaluate prerequisites against current state; resolve uncertainty with existing dice; apply approved effects atomically; record event ID, time, before/after, source and visibility; expose observable consequences; continue remaining interval. Same-time events adjudicated together; conflicting effects require GM resolution. Triggered events use unique IDs and causal links; repeated unchanged trigger cannot duplicate outcome. Failed prerequisites mark blocked or reschedule explicitly; no silent completion. Prevent infinite same-instant cycles by requiring GM review of recurring trigger chain.
 ## Modes and continuity
-Standard relevant event list; Advanced regional clocks/indicators; Simulation linked resource flows only where relevant. GM-directed, scheduled and triggered events coexist. No real-world wall-clock advancement or simulation of irrelevant regions. Example transport restoration enables market reopening only when access and stock prerequisites hold. Snapshot and history preserve continuity; corrections audited. Maintain an event list and history. Era thresholds now approved in DESIGN-NOTES 8.1; three independent collapse scenario concepts and the modular overlay framework are approved directions; detailed scenario content remains production work, and no universal collapse cause is mandatory; F36 tests causal consistency and workload.
+Standard relevant event list; Advanced regional clocks/indicators; Simulation linked resource flows only where relevant. GM-directed, scheduled and triggered events coexist. No real-world wall-clock advancement or simulation of irrelevant regions. Example transport restoration enables market reopening only when access and stock prerequisites hold. Snapshot and history preserve continuity; corrections audited. Maintain an event list and history. Era thresholds now approved in the restated §8.1 rule; three independent collapse scenario concepts and the modular overlay framework are approved directions; detailed scenario content remains production work, and no universal collapse cause is mandatory; F36 tests causal consistency and workload.
 
 ## Approved calibration (2026-11-25)
-User-approved numbers for this foundation are recorded in Development/DESIGN-NOTES.md, Outstanding work 8.1 (era thresholds) and 8.2 (Dead Zone timeframe). That section is authoritative where it fills values this file left to calibration.
+The user-approved numbers stated in this file govern (historical source: DESIGN-NOTES, Outstanding work 8.1 (era thresholds) and 8.2 (Dead Zone timeframe)). Full source parity is not verified; a value stated neither here nor in another tabletop file is unresolved.
 
 ## Initial reference verification (2026-11-26)
 
 Event adjudication must respect due-event ordering, prerequisite checks, same-time GM adjudication, distinct event IDs and trigger causes, provenance, visibility, blocked events and deliberate campaign-clock advancement. F11 owns the campaign clock; F17/F20/F22/F23 own their actual records. Human tabletop playtesting remains outstanding.
 
-**Authority and causality:** F11 owns elapsed campaign time; F24 orchestrates events against authoritative entity references rather than shadow copies. A blocked event requires an explicit new decision to reschedule or abandon. Same-time conflicts must be resolved before applying competing effects, with GM approval and a traceable history. Queued hidden events do not grant players GM-only knowledge. Era transitions use approved DESIGN-NOTES 8.1 thresholds and require their specified adjudication; this suite does not implement or validate those thresholds.
+**Authority and causality:** F11 owns elapsed campaign time; F24 orchestrates events against authoritative entity references rather than shadow copies. A blocked event requires an explicit new decision to reschedule or abandon. Same-time conflicts must be resolved before applying competing effects, with GM approval and a traceable history. Queued hidden events do not grant players GM-only knowledge. Era transitions use approved the restated §8.1 rule thresholds and require their specified adjudication; this suite does not implement or validate those thresholds.
 
 **Open acceptance gates:** same-time conflict adjudication and correction, causal cycle termination, cross-rule consistency, regional workload bounds, era threshold verification, F36 scenario calibration and human playtesting.
 
@@ -41,7 +41,7 @@ Use one row per indicator per region. Mark the four essentials separately when c
 
 Each indicator stands alone. **Proposed scale** from Development/DESIGN-NOTES.md §8.1 (c7802a9, line 199) — 0 nonfunctional, 1 near failure, 2 critical, 3 severely degraded, 4 disrupted, 5 strained, 6 operational. Record trend, last update, cause, local exceptions, dependencies, recovery projects and who can see the information. A clinic with independent power can remain operational during a regional outage. Preserve local differences and adjudicate each consequence separately. Use the shared F24 timeline for consecutive days and retain the evidence for each threshold. The scale proposal does not change the following approved tests.
 
-**Approved DESIGN-NOTES 8.1 regional eligibility thresholds:** Signal Lost: four of twelve indicators at 3 or lower for fourteen consecutive days, **or** two of the four essentials (electricity, communications, water, government) at 2 or lower for seven consecutive days. Dead Zone: eight indicators at 2 or lower for 365 consecutive days **and** no outside restoration expected. Use the named essential indicators.
+**Approved the restated §8.1 rule regional eligibility thresholds:** Signal Lost: four of twelve indicators at 3 or lower for fourteen consecutive days, **or** two of the four essentials (electricity, communications, water, government) at 2 or lower for seven consecutive days. Dead Zone: eight indicators at 2 or lower for 365 consecutive days **and** no outside restoration expected. Use the named essential indicators.
 
 **Reference disposition:** conditionally passed for 20 modeled invariants; **not** production- or human-playtest-complete. Era thresholds establish eligibility only; the GM adjudicates transitions, regional differences remain possible, and recovery never automatically reverses an established era. The batch reference rejects conflicting writes before mutation, but does not certify durable transactions, true concurrent processing or rollback after external side effects. Snapshot fixtures preserve a copy but do not establish a full audit-correction mechanism. F25 optional anomaly events must use F24's existing scheduler and provenance, not introduce a competing world clock or automatic public disclosure of GM-only truth.
 
@@ -53,7 +53,7 @@ Each indicator stands alone. **Proposed scale** from Development/DESIGN-NOTES.md
 **GM ONLY — BEGIN**
 
 ## Event tables (F24, optional)
-Roll a D20 or choose. Each entry lists an indicator effect (F02.07, 0–6). The GM applies it only if it fits the region's state (DESIGN-NOTES 8.1) and records the event (F24). Effects are one step unless stated.
+Roll a D20 or choose. Each entry lists an indicator effect (F02.07, 0–6). The GM applies it only if it fits the region's state (the restated §8.1 rule) and records the event (F24). Effects are one step unless stated.
 
 **Blackbox Protocol era**
 1 Local power outage (grid −1 for a day) · 2 Heavy storm warning · 3 Road closure for repairs · 4 Hospital capacity alert (healthcare −1) · 5 Phone or network outage (communications −1) · 6 Water main break (water −1) · 7 Contract dispute at a utility · 8 Election or council fight · 9 Factory layoff (economy −1) · 10 Rumor of a data breach · 11 Fire at a warehouse · 12 Volunteer drive · 13 Fuel price spike · 14 Freight delay (food distribution −1) · 15 Missing person report · 16 Public safety campaign · 17 Heat wave or cold snap · 18 Opportunity: a new training grant · 19 Local festival boosts trade · 20 Quiet week.

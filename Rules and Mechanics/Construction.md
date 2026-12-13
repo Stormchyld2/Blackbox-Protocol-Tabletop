@@ -6,18 +6,18 @@ Source: [Mechanics/Crafting-and-Construction/F22-Construction-and-Settlements.md
 
 # F22 Construction and Settlements
 
-Canonical DESIGN-NOTES F22; delegated working foundation, not final publication. Existing shared mechanics remain authoritative.
+This file is the tabletop authority for this subject (historical source: DESIGN-NOTES F22, not compared line by line); delegated working foundation, not final publication. Existing shared mechanics remain authoritative.
 
 ## Settlement record
 Stable ID, location/map, population, leadership, housing, water, sanitation, food, energy, healthcare, workshops, storage, education, trade, labor, morale and infrastructure. Separate installed capacity, operational capacity, demand and actual service. Ownership/access and stock reference F17/F20. No prescribed political system.
 ## Construction and operations
-**Named facilities.** For a named facility (the 14 mapped in F22D), the hours, crew, scale and stages come from `Mechanics/Crafting-and-Construction/F22D-Construction-Scale-Extension-and-Facility-Mapping.md` (author decision DR-09, 2026-12-09); the generic size classes in DESIGN-NOTES 7.4 apply only where F22D has no mapping.
+**Named facilities.** For a named facility (the 14 mapped in F22D), the hours, crew, scale and stages come from `Mechanics/Crafting-and-Construction/F22D-Construction-Scale-Extension-and-Facility-Mapping.md` (author decision DR-09, 2026-12-09); the generic size classes in the restated §7.4 rule apply only where F22D has no mapping.
 Use F21 project contract with land/access, dependencies, labor, materials, tools, elapsed minimum, inspection and handover. Completed construction creates facility record, not automatic service. Operational capacity=min(installed capacity, staffing-supported capacity, input-supported capacity) in consistent service units; unavailable prerequisite can reduce to0. Demand shortfall=max(0,demand−delivered), delivered=min(demand,operational capacity). Declare staffing and upkeep per interval; no double-booked workers or stock. Maintenance/repair uses F21. Population changes through recorded arrivals, departures and other fictional events; no negative population, no automatic demographic rates.
 ## Governance and modes
 Leadership/authority F16, factions F23, markets F18, world events F24. Standard summary and project queue; Advanced capacity, labor and upkeep; Simulation linked production and population trends. Example clinic installed capacity10, staffing6, supplies4 delivers at most4 service units; construction alone does not create care. Settlement sheet, map, facility and population tracker. Provisional capacity abstraction requires F36 calibration; actual construction and service tables remain production content.
 
 ## Approved calibration (2026-11-25)
-User-approved numbers for this foundation are recorded in Development/DESIGN-NOTES.md, Outstanding work 7.4 (construction). That section is authoritative where it fills values this file left to calibration.
+The user-approved numbers stated in this file govern (historical source: DESIGN-NOTES, Outstanding work 7.4 (construction)). Full source parity is not verified; a value stated neither here nor in another tabletop file is unresolved.
 
 ## Reference verification (2026-11-26)
 
@@ -38,7 +38,7 @@ Review completion, inspection, access, retry, activation after handover, supply 
 **Property application:** F22A applies F22 capacity and F21 project records to individual and shared premises, without a second facility or economy system.
 
 ## Current calibration pointer (2026-11-30 reconciliation)
-DESIGN-NOTES §8.4 contains the owner-approved working service-unit, service-rating, labor, upkeep, morale and review defaults. Use them where applicable rather than assuming generic unit conversion or upkeep is absent. These are fictional abstractions, playtest required; specialized facility inputs, detailed yields and scenario-specific service data remain production work. No changes to the numerical defaults. A service shortfall alone does not automatically create casualties, hostility or population change; apply the recorded review rules and actual fictional events.
+[Property and Facilities](Property%20and%20Facilities.md) contains the owner-approved working service-unit, service-rating, labor, upkeep, morale and review defaults. Use them where applicable rather than assuming generic unit conversion or upkeep is absent. These are fictional abstractions, playtest required; specialized facility inputs, detailed yields and scenario-specific service data remain production work. No changes to the numerical defaults. A service shortfall alone does not automatically create casualties, hostility or population change; apply the recorded review rules and actual fictional events.
 
 ## Maintenance interval pointer (2026-12-07)
 Routine maintenance is annual, 10% of construction labor hours, labor only, with the backlog and recovery procedure of Rules/World-Systems/F22C-Property-Maintenance-and-Deterioration.md. DESIGN-NOTES 8.4 was amended to match by author decision.

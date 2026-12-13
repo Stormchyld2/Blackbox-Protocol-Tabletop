@@ -105,7 +105,7 @@ Personal skill selections represent education, hobbies, secondary experience and
 
 All selections must satisfy applicable prerequisites, starting proficiency limits and allocation costs.
 
-**Alternative skills.** At creation, a GM-approved, occupation-relevant alternative general skill may replace exactly one ordered occupational skill at that slot's original point value. This is a one-for-one substitution, not an additional grant: the replaced skill receives no points from that slot and the alternative receives exactly the slot's points. Totals, distinct-skill requirements, the per-skill combined occupational cap of 30 and the creation ceiling of 85 still apply. Record the original slot, the replacement skill, the rationale and the GM's approval. Alternatives listed in an occupation profile are suggestions, not automatic permission; an unlisted alternative needs the same approval and the same occupational relevance. The authority is DESIGN-NOTES 2.3 (approved 2026-11-25).
+**Alternative skills.** At creation, a GM-approved, occupation-relevant alternative general skill may replace exactly one ordered occupational skill at that slot's original point value. This is a one-for-one substitution, not an additional grant: the replaced skill receives no points from that slot and the alternative receives exactly the slot's points. Totals, distinct-skill requirements, the per-skill combined occupational cap of 30 and the creation ceiling of 85 still apply. Record the original slot, the replacement skill, the rationale and the GM's approval. Alternatives listed in an occupation profile are suggestions, not automatic permission; an unlisted alternative needs the same approval and the same occupational relevance. This rule is the tabletop authority (historical source: DESIGN-NOTES 2.3, approved 2026-11-25).
 
 ### 7.1.9 Competency Development
 
@@ -348,7 +348,7 @@ Completion gate: canonical references reconciled, numerical examples verified, a
 
 ## Canonical reconciliation — controlling rules references
 
-The following clarifications supersede any ambiguous wording above and in F07.1. Source: Development/DESIGN-NOTES.md, delegated character mechanics, Section 3 derived-stat revision, CCDD-12/19/20/22 and subsequent creation audit resolutions. The source rules remain authoritative.
+The following clarifications supersede any ambiguous wording above and in F07.1. Historical source: DESIGN-NOTES, delegated character mechanics, Section 3 derived-stat revision, CCDD-12/19/20/22 and subsequent creation audit resolutions. The source rules remain authoritative.
 
 - Attributes: STR, CON, DEX, INT, PER, WIL, PRE. Generate 345 by point allocation, Standard Array or Random Generation (F07.2), then add the primary O-ID’s five permanent Base points. Final total exactly 350, each 15 plus award through 80. Injuries do not grant points. No occupation selection minimum. Protect 15 plus the row value per attribute through the starting age trade. Natural ceiling 100 after creation.
 - General skills: 30 canonical skills; base floor(underlying governing attribute/2). Occupational total 100: BP primary 100 (30/25/20/15/10); SL primary 80 (25/20/15/10/10) and secondary 20; DZ primary 60 (20/15/10/10/5) and two secondary 20 each. Secondary distribution 10/5/5. Combined occupational cap 30 per skill; redistribute excess in relevant skills in increments of five. Personal general pool 100, maximum 20 per skill except one skill may receive up to 25 for a character aged 50+ under F07A §2.4; underlying creation cap 85. Reallocate excess, do not convert pools. Custom occupations and unemployed characters use documented campaign-approved background allocation, not an automatic full professional package.
@@ -543,11 +543,11 @@ Source: [Rules/Characters/F07B-Languages.md](https://github.com/Stormchyld2/Blac
 
 ## F07B — Languages
 
-**Status (author decisions, 2026-12-13).** Language capability is a **standard character mechanic**, not an optional module, in Core, Signal Lost and Dead Zone. The design below is approved as direction. The **numerical calibration (ceilings and learning hours) stays provisional and requires playtest.** This section is the working specification. It restates earlier source material that cited DESIGN-NOTES §3.3; that document is not in this repository and has not been recovered. Human characters only; F07 creation and the F10 shared learning ledger remain in force.
+**Status (author decisions, 2026-12-13).** Language capability is a **standard character mechanic**, not an optional module, in Core, Signal Lost and Dead Zone. The design below is approved as direction. The **numerical calibration (ceilings and learning hours) stays provisional and requires playtest.** This section is the tabletop authority. Recovered from [DESIGN-NOTES](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Development/DESIGN-NOTES.md) (commit `c7802a9`, blob `e6530996cc1ce96d8a65fa3802650baa477e73e5`), §3.3 and §5.7; the source marks §3.3 as a delegated working default. The author's four-rating decision supersedes the source's combined spoken and receptive rating. Human characters only; F07 creation and the F10 shared learning ledger remain in force.
 
 ### Record what you can communicate
 
-Record each language separately, with four independent ratings: **expressive** communication (speaking or signing), **receptive** communication (hearing or viewing), **reading** and **writing**. Spoken and signed languages use the same record. Literacy is separate from conversation: a fluent speaker or signer is not automatically literate. Your character's history establishes starting ratings with GM approval. Record the history or evidence reference. Moving into another era does not grant language proficiency. There is no extra creation budget.
+Record each language separately, with four independent ratings (modalities): **expressive** communication (speaking or signing), **receptive** communication (hearing or viewing), **reading** and **writing**. Spoken and signed languages use the same record. Literacy is separate from conversation: a fluent speaker or signer is not automatically literate. Your character's history establishes starting ratings with GM approval. A native or equivalent documented background may justify rating 5 in the relevant modalities; it does not grant reading or writing. Additional starting languages require a credible history and GM approval. Record the history or evidence reference. Moving into another era does not grant language proficiency. There is no extra creation budget.
 
 | Rating | Capability | Ceiling on uncertain feasible checks (provisional) |
 |---|---|---|
@@ -560,25 +560,29 @@ Record each language separately, with four independent ratings: **expressive** c
 
 ### Use a language
 
-Routine communication within capability needs no roll. If content exceeds ability, seek an interpreter, reference or simplified exchange instead of attempting to roll for fluency. For uncertain feasible communication use the relevant existing skill (Persuasion, Research or Communications). Apply the ceiling of the **lowest required rating** after ordinary modifiers and before the final R03 clamp. An interpreter uses their own capability, not an automatic bonus.
+Routine communication within capability needs no roll. If content exceeds ability, seek an interpreter, reference or simplified exchange instead of attempting to roll for fluency. For uncertain feasible communication use the relevant existing skill (Persuasion, Research or Communications). Apply the ceiling of the **lowest required rating** after ordinary modifiers and before the final R03 clamp. An interpreter uses their own capability, not an automatic bonus. No rating is a guarantee of real-world fluency.
 
 Example: a character has expressive 3 and reading 2. An uncertain feasible task requiring both uses the reading ceiling 40. A modified Research target of 65 therefore becomes 40; the task does not increase the character's ability.
 
 ### Learn a language
 
-Language advancement uses the shared F10 training and assessment ledger and its time and slot accounting; no duplicate time, CDR or PCP awards. Milestones are sequential and assessed. The provisional incremental active hours are 20 / 60 / 120 / 240 / 480, read in order toward ratings 1 to 5, with documented GM-approved equivalence only. A failed assessment preserves credited hours and requires corrective practice.
+- One language training project advances **one modality of one language** by one step. Record language, modality, prior rating and target rating.
+- Each active project occupies one training slot and uses the shared [F10 development ledger](Advancement%20and%20Training.md), project type **language modality**.
+- Provisional incremental active hours for **each** modality: 20 / 60 / 120 / 240 / 480 for ratings 1 to 5. One modality from 0 to 5 totals 920 hours; all four total 3,680. Playtest required.
+- One qualifying hour counts once. No hour is shared with competency training or any other credit.
+- Competency training multipliers do **not** apply automatically. A documented GM-approved equivalence may reduce the requirement.
+- Milestones are sequential and assessed. A failed assessment preserves credited hours and requires corrective practice.
+- No CDR or PCP is awarded.
 
-**Unresolved: how the hours apply to the four ratings.** No rule in this repository says whether one increment raises one rating, a pair, or the whole language. The development ledger lists "language modality" as a project type but states no hours per modality.
+### Missing assessment procedure (unresolved)
 
-*Recommendation, not adopted:* one increment raises one rating of one language by one step, and the project records language, rating, prior and target value. From 0 to 5 that is 920 hours per rating and 3,680 hours for all four, which playtest should check. The alternative, one increment for a pair (expressive with receptive, or reading with writing), gives 1,840 hours for all four.
+No rule states who may assess a language milestone, what evidence passes each rating in each modality, or whether assessment uses a roll.
+
+*Recommendation, not adopted:* the GM judges fictional evidence against the capability text of the target rating, with no roll; an assessor or reference covers that modality at the target rating or higher. This follows the pattern of [R-01](Competency%20Assessment%20Approval.md), which currently covers competencies only.
 
 ### Translation, interpretation and sign language
 
-Professional translation and interpretation are distinct from ordinary language proficiency. A language rating alone grants no professional competency, credential or authority.
-
-**Unresolved: professional prerequisites.** The competency catalogue lists G-099 Translation fundamentals with no supporting prerequisite and has no professional interpreting competency. The earlier text referred to §3.3 prerequisites and supervision, which are not available here, so none are stated. *Recommendation, not adopted:* the author sets the language ratings needed in each working language as the supporting prerequisite.
-
-**Unresolved: G-100 Sign language.** Signed-language proficiency is recorded in the language record above. The catalogue also lists G-100 Sign language, with no prerequisite or practice record, and no rule relates the two. *Recommendation, not adopted:* redefine G-100 as a sign-language interpreting competency, or retire it as a measure of proficiency.
+Professional translation and interpretation are distinct from ordinary language proficiency. A language rating alone grants no professional competency, credential or authority. The competencies and their language requirements are in [Competencies](Competencies.md#professional-language-competencies).
 
 ### Character sheet record
 
@@ -598,7 +602,7 @@ Status: **Approved by Jason 2026-11-29** (proposed 2026-11-25 at his request). K
 ## Six pregen-specific corrections (2026-11-25)
 O-291 Chef uses EQ-076 Cookset instead of EQ-030 Hand saw for its ordinary kit. Other generic Crafting-family occupations are unchanged. For the six pregenerated characters, ownership and stored/issued status are specified in Pregenerated Characters: work radios and other agency gear require assignment, Priya's heavy tools stay at the garage unless carried, and Samuel's EQ-064 consists only of ordinary nonprescription medications. These access notes do not award extra equipment.
 
-## Rules this implements (DESIGN-NOTES 2.6, unchanged)
+## Rules this implements (historical source: DESIGN-NOTES 2.6, unchanged)
 - Each primary profile has a **modest personal kit**: ordinary clothing, personal effects (not catalogued, no stats), basic portable occupational tools or substitutes, **one plausible contact** and an **access record** for employer or community facilities if applicable. Secondary backgrounds grant no duplicate kits.
 - The GM sets a campaign **resource tier**: constrained, ordinary or well-supported. **Ordinary** = the kit below. **Constrained** = an incomplete kit: the player leaves out two items of the GM's choice. **Well-supported** = the kit plus the occupation's *well-supported extras* (listed in the detailed records and per family below) or authorized shared access, never unrestricted ownership.
 - **No starting cash** comes from the occupation. Every Blackbox Protocol character begins with the flat **$2,500 total** accessible funds (F07.1 7.1.13, F18); Signal Lost starting funds are $1,500 and Dead Zone starting funds are 100 BVU (F18, decision D1). Vehicles and buildings are not kit items: they are starting assets acquired under F07.1 7.1.13 (starting funds, F18B financing where executable, or a campaign configuration entry).

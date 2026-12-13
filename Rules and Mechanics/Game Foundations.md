@@ -96,7 +96,7 @@ Source: [Rules/Foundation/F02-SETTING-STRUCTURE.md](https://github.com/Stormchyl
 ### F02.05 — Setting transition requirements
 - Approved Option D: conditional progression with GM authorization. World conditions inform eligibility; no automatic transitions.
 - All 25 principles approved: GM authorization; world-state eligibility; no mandatory dates; independent infrastructure deterioration; duration distinguishes temporary and sustained collapse; regional variation; localized disasters do not automatically transition campaigns; preserve character records and knowledge; new competencies require learning; no replacement starting gear; wealth/resources may lose value; authority may diminish; relationships and affiliations evolve; introduce mechanics as relevant; native setting creation; dedicated transitional adaptation; reconstruction never reverses timeline; manual tracking; record transitions; GM may postpone; preparation through gameplay; individual/group/community transitions; Transition Handbook worked examples for both transitions.
-- The twelve indicators and 0–6 scale are confirmed, and DESIGN-NOTES §8.1 records the owner-approved provisional eligibility calibration (2026-11-25); playtesting remains required. Detailed procedures and worksheets must follow the current owning rules.
+- The twelve indicators and 0–6 scale are confirmed, and [World Simulation](World%20Simulation.md) records the owner-approved provisional eligibility calibration (2026-11-25; historical §8.1); playtesting remains required. Detailed procedures and worksheets must follow the current owning rules.
 
 
 ### F02.06–10
@@ -105,7 +105,7 @@ Persistent native/transitional character paths, transferable learning, competenc
 
 ### Current decisions and superseded pending notes — 2026-11-27
 
-- **Continuity:** Blackbox Protocol → Signal Lost → Dead Zone remains a forward-only optional campaign progression. Starting directly in any setting is supported. The twelve indicators, 0–6 scores and regional eligibility guidance are approved as provisional calibration in DESIGN-NOTES §8.1; they are not automatic transition triggers.
+- **Continuity:** Blackbox Protocol → Signal Lost → Dead Zone remains a forward-only optional campaign progression. Starting directly in any setting is supported. The twelve indicators, 0–6 scores and regional eligibility guidance are approved as provisional calibration in [World Simulation](World%20Simulation.md) (historical §8.1); they are not automatic transition triggers.
 - **Character creation:** The original “rounding, allocation and caps pending” and “fourteen occupations unresolved” statements are historical. Current character creation is governed by [F07](../Characters/F07.1-Character-Creation-Sequence.md), [F08](../../Mechanics/Characters/F08-Occupational-Framework.md) and [F09](../../Mechanics/Characters/F09-Skills-and-Specializations.md). F08 records fourteen occupation *families* and 352 catalogue profiles across settings; these are not fourteen individual occupations. F09 sets thirty shared skills, a governing-attribute/2 base floor, creation cap 85, advancement cap 99, and competency progression. Do not infer additional starting grants from this document.
 - **Adaptation and advancement:** [F10](../Characters/F10-Advancement-and-Career-Evolution.md) defines context-specific adaptation milestones and retraining; transition preserves history and does **not** award a fresh creation budget or automatically remove underlying skills. F09/F10 no longer impose a global cumulative CDR training gate. Resource/qualification requirements still apply.
 - **Conflict and harm:** [F12](../Combat-and-Health/F12-Combat.md) uses D100 checks/opposed actions and D20 harm; [F13](../../Mechanics/Combat-and-Health/F13-Damage-Injuries-and-Recovery.md) owns injury, environmental harm, illness and recovery. The historical “D20 secondary circumstance system” refers to optional R04 consequences. The separately approved [GM chance roll](Resolution.md#gm-chance-roll) covers only circumstances outside character ability and existing procedures. [F14](../../Mechanics/Combat-and-Health/F14-Psychological-Mechanics.md) owns psychological pressure.
@@ -113,7 +113,7 @@ Persistent native/transitional character paths, transferable learning, competenc
 - **Still open:** Detailed transition threshold calibration, selected world-state procedures, publication worked examples, integrated verification and human playtesting remain subject to their owning rules and [roadmap](../../Development/Roadmaps/POST-BRANCH-CLEANUP-OUTSTANDING-WORK-2026-11-27.md). Historical proposals below are retained for traceability, not reapproved.
 
 ### Campaign overlay concordance — 2026-12-03
-The [Collapse Scenario Overlay Framework](../../History/Shared/COLLAPSE-SCENARIO-OVERLAY-FRAMEWORK.md) records the approved modular campaign direction and proposed preparation templates. DESIGN-NOTES §8.2 owns default dated chronology: Core 2026–2030, Signal Lost 2031–2045, Dead Zone begins in 2046. Alternate dates may be expressly chosen by the GM; no date or indicator score automatically changes the campaign era. Established campaign outcomes are not official setting canon. F24 owns event resolution and F10 character continuity.
+The [Collapse Scenario Overlay Framework](../../History/Shared/COLLAPSE-SCENARIO-OVERLAY-FRAMEWORK.md) records the approved modular campaign direction and proposed preparation templates. This file records the default dated chronology (historical §8.2): Core 2026–2030, Signal Lost 2031–2045, Dead Zone begins in 2046. Alternate dates may be expressly chosen by the GM; no date or indicator score automatically changes the campaign era. Established campaign outcomes are not official setting canon. F24 owns event resolution and F10 character continuity.
 
 
 ---
@@ -126,7 +126,7 @@ Source: [Rules/CANON-AND-SESSION-ZERO.md](https://github.com/Stormchyld2/Blackbo
 
 Status: **Approved.** The original thirteen semicolon-separated clauses are preserved in meaning; the combined fourth clause is separated into three distinct principles. This resolves the historical fifteen-versus-thirteen discrepancy without adding new setting commitments.
 
-Source: DESIGN-NOTES.md, F02.02 (also Rules/Foundation/F02-SETTING-STRUCTURE.md). The original combined wording was: “no mandatory ideology, political outcome or global conspiracy.”
+Historical source: DESIGN-NOTES, F02.02 (also Rules/Foundation/F02-SETTING-STRUCTURE.md). The original combined wording was: “no mandatory ideology, political outcome or global conspiracy.”
 
 1. Flexible starting year.
 2. Real history as context.
@@ -214,7 +214,7 @@ User authorizes recommended options and supporting principles consistent with es
 - F37: all twenty approved guardrails; authoritative mechanics, dependencies, research, versioning, no duplication or silent changes.
 Exact procedures, numerical balance, research and publication manuscripts remain unfinished. No new specialized publications authorized.
 
-See [Design Notes and Decision Register](../../Development/DESIGN-NOTES.md) for decisions, proposals, research and outstanding work.
+**Historical sources.** A citation marked "historical" or "historical source" names where a rule came from; it does not control. The owning tabletop file governs. The [Design Notes and Decision Register](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Development/DESIGN-NOTES.md) stays unchanged in the original repository. Open findings are in the [Migration Register](../Migration%20Register.md).
 
 ## Foundation review
 - User accepts consolidated sections I, III, V and VI; section IV accepted in direction, with publication content subject to user reading and feedback. Section II working defaults are established; audit items remain under delegated development.
@@ -240,9 +240,9 @@ See [Design Notes and Decision Register](../../Development/DESIGN-NOTES.md) for 
 
 ---
 
-# Glossary and rules index (DESIGN-NOTES 9.3 and 9.4)
+# Glossary and rules index (historical source: DESIGN-NOTES 9.3 and 9.4)
 
-Status: **Approved sequencing 2026-11-25; approved definitions plus marked Proposed references.** Definitions restate DESIGN-NOTES and add no rules. Terminology: "Blackbox" is the game, the contemporary era is "the Blackbox Protocol era" (9.1, 9.2).
+Status: **Approved sequencing 2026-11-25; approved definitions plus marked Proposed references.** Definitions restate the owning rules and add none. Terminology: "Blackbox" is the game, the contemporary era is "the Blackbox Protocol era" (9.1, 9.2).
 
 ## Part 1 — Glossary
 | Term | Definition | Source |
@@ -331,7 +331,7 @@ One owning book per mechanic. Other books summarize and reference; they never re
 | Complexity modes | Core Rulebook | F28 |
 
 ## 2026-11-26 rule update
-The former global CDR eligibility matrix is retired. Supporting-prerequisite equivalency is a GM-approved, evidence-backed waiver scoped to one prerequisite and target competency/level; it grants no level, CDR, hours, bonus or license. DESIGN-NOTES.md is authoritative.
+The former global CDR eligibility matrix is retired. Supporting-prerequisite equivalency is a GM-approved, evidence-backed waiver scoped to one prerequisite and target competency/level; it grants no level, CDR, hours, bonus or license. [Competencies](Competencies.md) and [Advancement and Training](Advancement%20and%20Training.md) are authoritative.
 
 ## Block 3 glossary supplement (P)
 

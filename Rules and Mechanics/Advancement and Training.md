@@ -6,7 +6,7 @@ Source: [Rules/Characters/F10-Advancement-and-Career-Evolution.md](https://githu
 
 # F10 — Advancement and Career Evolution
 
-Foundation working reference. DESIGN-NOTES.md controls mechanics; F07–F09 and CCDD-12/19/20/22 control creation and competencies. No new character levels or numeric defaults.
+Foundation working reference. This file is the tabletop authority for advancement (historical source: DESIGN-NOTES, F10 and CCDD); F07–F09 control creation and [Competencies](Competencies.md) the catalogue. No new character levels or numeric defaults.
 
 ## 1. General skill advancement
 One mark per skill per meaningful scenario or distinct completed 40 active hours of relevant nonroutine practice. Stakes or feedback required; no roll farming. Partial hours carry forward. Resolve marks chronologically: D100 strictly above current underlying skill grants 1–4 (D20 quarter-band: 1–5→1, 6–10→2, 11–15→3, 16–20→4) capped99; failure consumes mark; at99 no check needed. Advancement roll is not task resolution: 100 qualifies for advancement below99. No competency bonus or contextual modifier on advancement. Training credit assigned once to primary route; distinct incidental activity may qualify separately.
@@ -23,7 +23,7 @@ Use F09 sequential gates, supporting prerequisites or approved target-specific e
 Track context-specific deficit magnitude separately from underlying skill. Do not stack era defaults; prior relevant history can reduce or waive deficit. Each distinct accepted milestone removes min(5,outstanding deficit). Familiarization, guided practice, independent application and advanced adaptation are evidence types, not automatic weekly awards. Normally at least8 active hours plus demonstration, or GM-approved equivalent meaningful field experience. No duplicated evidence. Leadership75 with DZ deficit10 resolves at65 before other modifiers; two distinct milestones restore75. Missing facilities remain feasibility constraints. Declare new learning objectives on transition; no fresh creation package or budget.
 
 ## 5. Shared development ledger
-Project fields: ID, character, type, target/context, prior state, requirements, route, instructor/resources, planned/credited active hours, evidence IDs, assessment, state, timestamps, approval, outcome transaction ID. States planned/locked/ready/active/paused/assessment pending/completed. Only active and assessment pending consume slots; pause preserves progress. Validate time availability, allocate each entry once, deduplicate evidence and outcome transactions. Completion atomically applies one outcome; failed assessment retains eligible hours and requires corrective practice. Failed general advancement consumes mark. Standard summarizes, Advanced itemizes, Simulation schedules; outcomes identical. Transition reevaluates access/capacity without erasing earned progress.
+Project fields: ID, character, type, target/context, prior state, requirements, route, instructor/resources, planned/credited active hours, evidence IDs, assessment, state, timestamps, approval, outcome transaction ID. Project types (outcomes): competency next level, adaptation milestone, **language modality**, general skill practice and career retraining (a classification, not an extra reward). A language modality project records language, modality, prior and target rating, takes one active slot, earns no CDR or PCP and does not take competency credit multipliers automatically; see [F07B](Character%20Creation.md#f07b--languages). No activity or hour is credited to two projects. States planned/locked/ready/active/paused/assessment pending/completed. Only active and assessment pending consume slots; pause preserves progress. Validate time availability, allocate each entry once, deduplicate evidence and outcome transactions. Completion atomically applies one outcome; failed assessment retains eligible hours and requires corrective practice. Failed general advancement consumes mark. Standard summarizes, Advanced itemizes, Simulation schedules; outcomes identical. Transition reevaluates access/capacity without erasing earned progress.
 
 ## 6. Career evolution
 Retain original occupation and chronological roles. New role requires actual demonstrated capability, training or equivalent qualification, appointment where applicable, and access; no automatic promotion or free package. Record scope, issuer/equivalent, restrictions and expiry separately from competencies. Leadership, relationships, reputation and community achievements are narrative/world outcomes, not automatic skill or CDR awards. Use F16/F23/F24 for social and world mechanics when authored. Retirement/succession: archive character history, transfer only legitimately transferable assets/duties subject to campaign authority; successor uses F07 or documented history, never inherits percentages/CDR. This procedural treatment is a delegated interpretation of F10 goals, not a new reward system.
@@ -155,7 +155,7 @@ Source: [Mechanics/Characters/F10B-Advancement-Checkpoints.md](https://github.co
 
 Fictional tabletop reference. Companion to F09, F10 and F06. **Status: Proposed, playtest required; the three rulings of 2026-12-01 in section 7 are approved.** F10 stays the authority for what earns a mark, how much a roll grants and the caps. F10B adds the one thing F10 left loose: *when* the checks are made, in what order, and what a record must contain, so a table or a program can run them the same way. It adds no die, pool or track.
 
-**Marking.** *(P)* marks an originally proposed number or judgment call. The dated approvals and §7 disposition take precedence over historical *(P)* labels. Everything not marked *(P)* restates approved F10 and DESIGN-NOTES text.
+**Marking.** *(P)* marks an originally proposed number or judgment call. The dated approvals and §7 disposition take precedence over historical *(P)* labels. Everything not marked *(P)* restates approved F10 and historical DESIGN-NOTES text.
 
 ## 1. Three checkpoints
 
@@ -476,7 +476,7 @@ Catalogue requirements, prerequisite levels, CCDD-19 CDR thresholds, hours and a
 | G-095 | Antenna fundamentals | Electronics | Antenna selection and compatibility; applies only to tasks within this discipline, not adjacent specialties or independent legal authority | antenna samples, compatibility references; resource verification: representative records or scenario materials, appropriate references and means to capture assessment evidence; Equivalent accessible training resources may substitute only when they support the same assessment evidence |
 | G-097 | Public speaking | Persuasion | Oral presentations; applies only to tasks within this discipline, not adjacent specialties or independent legal authority | presentation venue, audience feedback; resource verification: representative records or scenario materials, appropriate references and means to capture assessment evidence; Equivalent accessible training resources may substitute only when they support the same assessment evidence |
 | G-098 | Technical writing | Research | Technical documentation; applies only to tasks within this discipline, not adjacent specialties or independent legal authority | technical references, writing tools, sample documents; resource verification: representative records or scenario materials, appropriate references and means to capture assessment evidence; Equivalent accessible training resources may substitute only when they support the same assessment evidence |
-| G-099 | Translation fundamentals | Communications | Basic language translation; applies only to tasks within this discipline, not adjacent specialties or independent legal authority | bilingual texts, language feedback; resource verification: representative records or scenario materials, appropriate references and means to capture assessment evidence; Equivalent accessible training resources may substitute only when they support the same assessment evidence |
+| G-099 | Translation fundamentals | Communications | Basic language translation and spoken interpretation; requires language ratings: reading and writing (written) or expressive and receptive (spoken), in both working languages (see [Competencies](Competencies.md#professional-language-competencies)); applies only to tasks within this discipline, not adjacent specialties or independent legal authority | bilingual texts, language feedback; resource verification: representative records or scenario materials, appropriate references and means to capture assessment evidence; Equivalent accessible training resources may substitute only when they support the same assessment evidence |
 | G-101 | First aid | Medicine | Immediate first aid in ordinary accessible settings with expected access to emergency services; excludes prolonged remote-care adaptations (SL-G-004) and professional clinical practice | first aid training kit, manikin, instructor; resource verification: representative case materials, suitable simulation equipment and qualified review; Equivalent accessible training resources may substitute only when they support the same assessment evidence |
 | G-102 | CPR and AED awareness | Medicine | Resuscitation awareness; applies only to tasks within this discipline, not adjacent specialties or independent legal authority | CPR manikin, AED trainer, instructor; resource verification: representative case materials, suitable simulation equipment and qualified review; Equivalent accessible training resources may substitute only when they support the same assessment evidence |
 | G-103 | Human anatomy fundamentals | Medicine | Body structure recognition; applies only to tasks within this discipline, not adjacent specialties or independent legal authority | anatomical models, references; resource verification: representative case materials, suitable simulation equipment and qualified review; Equivalent accessible training resources may substitute only when they support the same assessment evidence |
@@ -1797,14 +1797,25 @@ Total 1240 hours; excludes prerequisite training, assessment and interruptions. 
 
 ## MC-08 — Cross-era manuscript reference
 
-These are reference examples. The first table is partial. Preserve its original transition headings pending review against the later origin-era and adaptation rules. Do not add the two columns together.
+These are reference examples. Recovered from [DESIGN-NOTES](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Development/DESIGN-NOTES.md) (commit `c7802a9`, blob `e6530996cc1ce96d8a65fa3802650baa477e73e5`), §1.7 and §5.3; delegated, provisional game-design estimates that require playtest. References elsewhere to the "Section 5.3 table" mean source table 1.
+
+Both columns are totals for a Blackbox Protocol-trained character in unfamiliar conditions. Never add them together. Apply a value only to genuinely unfamiliar methods; reduce or waive it where history justifies. Native characters have no automatic deficit.
+
+**Signal Lost-trained character meeting unfamiliar Dead Zone conditions:** reference deficit = Dead Zone value − Signal Lost value, minimum 0, only if documented Signal Lost experience covers the matching methods. Otherwise use the Blackbox Protocol-trained Dead Zone value adjusted for actual experience. Native Dead Zone experience does not give universal familiarity.
+
+**Blackbox Protocol-trained character entering Dead Zone:** start from the Dead Zone value and subtract 5 for each earlier accepted milestone whose evidence still applies. Count other justified experience only once. Record the transfer reason and keep the original evidence.
+
+Examples: Computing references are 15 (SL) and 25 (DZ). Two applicable Signal Lost milestones reduce the Dead Zone value to 15; unrelated milestones reduce nothing. A Signal Lost-trained user with matching demonstrated methods starts at 10.
 
 ### Source table 1: Transitional Skill Deficit System — delegated extension to 1.7
 
-| Skill | Default governing attribute | BP to SL | SL to DZ |
+| Skill | Default governing attribute | BP-trained, unfamiliar SL | BP-trained, unfamiliar DZ |
 |---|---|---:|---:|
 | Athletics | STR | 0 | 0 |
 | Endurance | CON | -5 | -10 |
+| Close Combat | DEX | 0 | 0 |
+| Firearms | DEX | 0 | 0 |
+| Archery | DEX | 0 | 0 |
 | Stealth | DEX | 0 | 0 |
 | Vehicle Operation | DEX | -5 | -10 |
 | Search | PER | 0 | 0 |
@@ -1814,6 +1825,7 @@ These are reference examples. The first table is partial. Preserve its original 
 | Streetwise | PER | -10 | -15 |
 | Electronics | INT | -10 | -15 |
 | Mechanics | INT | -5 | -10 |
+| Computing | INT | -15 | -25 |
 | Science | INT | -10 | -15 |
 | Communications | INT | -15 | -20 |
 | Medicine | INT | -10 | -20 |

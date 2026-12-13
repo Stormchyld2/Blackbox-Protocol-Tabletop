@@ -6,7 +6,7 @@ Source: [Rules/World-Systems/F19-Travel-and-Environment.md](https://github.com/S
 
 # F19 Travel and Environment
 
-Canonical DESIGN-NOTES F19; existing F04–F14 mechanics remain authoritative. Delegated working foundation, not final publication or human-tested rules.
+This file is the tabletop authority for this subject (historical source: DESIGN-NOTES F19, not compared line by line); existing F04–F14 mechanics remain authoritative. Delegated working foundation, not final publication or human-tested rules.
 
 ## Route model
 Map actual geography separately from character knowledge. Record route segments, distance, mode, terrain, access, weather, declared speed/duration, supplies, load and hazard events. F11 clock advances actual elapsed time, including stops and detours; no per-mile mandatory roll. F06 encounter movement conversion is not sustained travel speed. F17 load reference and F20 resources remain authoritative.
@@ -206,7 +206,7 @@ Vehicle speeds are **travel speeds**, not combat movement (F12B owns that). A ro
 3. Roll only when a hazard or deadline makes the outcome uncertain (GM-08 step 5). A Survival or Navigation check uses R03 as usual; a lost party loses time, not HP.
 4. At the end of the day, apply F13 and F20 rest and ration rules once.
 
-Standard play uses the preprinted day table in section 3 and does no live multiplication (DESIGN-NOTES 7.2a); Advanced may compute v segment by segment.
+Standard play uses the preprinted day table in section 3 and does no live multiplication (historical §7.2a arithmetic limit); Advanced may compute v segment by segment.
 
 Quick table for the GM: foot Steady road 4 km/h, 32 km/day. Trail 24. Rough 16. Difficult 8. Add 2 stamina per hour per traveler; double if burdened.
 
