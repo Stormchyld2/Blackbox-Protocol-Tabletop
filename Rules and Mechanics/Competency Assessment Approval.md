@@ -54,3 +54,29 @@ These suffixes lack an individual resource summary. Combine each with the prefix
 | DZ-P- | 002–005, 007–010, 012, 015, 017–023, 025–027, 029–030 |
 
 Also check supporting records for G-005, G-006, G-008, G-053, P-054, P-055, P-061, P-063, P-064, P-093, P-095, P-096, SL-G-012, DZ-G-005, DZ-G-041, DZ-P-006, DZ-P-013. Each has its own summary but a listed prerequisite chain reaches at least one missing summary. Check the relevant prior grant or evidence before treating the gap as a blocker. For all 550 IDs the common rubric is available. The detailed individual assessment set remains unavailable.
+
+### Supporting evidence lookup for the 17 indirect exceptions
+
+Use this index when checking the prior level and supporting records. Read a row from the target toward its prerequisites. The last column flags missing summary references anywhere along the listed chains. It does not impose extra prerequisites. Check the actual target level, previously validated grants and any approved target-specific equivalency before looking for new evidence. Preserve existing awards.
+
+| Target with summary | Direct supporting IDs | Summary IDs to check in the chain |
+|---|---|---|
+| DZ-G-005 | G-060 | G-060 |
+| DZ-G-041 | G-064 | G-064 |
+| DZ-P-006 | P-054 | G-112, P-053 |
+| DZ-P-013 | G-123, G-126 | G-126 |
+| G-005 | G-003 | G-003 |
+| G-006 | G-003 | G-003 |
+| G-008 | G-001, G-003 | G-003 |
+| G-053 | G-060, G-051 | G-060 |
+| P-054 | P-052, P-053 | G-112, P-053 |
+| P-055 | P-052, P-053 | G-112, P-053 |
+| P-061 | G-103, G-106 | G-106 |
+| P-063 | G-103, G-106 | G-106 |
+| P-064 | G-019, G-114 | G-114 |
+| P-093 | G-064 | G-064 |
+| P-095 | G-053 | G-060 |
+| P-096 | G-064 | G-064 |
+| SL-G-012 | G-003 | G-003 |
+
+For each unresolved gate, write one line against the existing F10 project. Record the target and level, required supporting ID and level, prior grant or equivalent reference, missing evidence and next review condition. A resource summary addresses resources only. A practice example establishes neither completion nor an individual assessment. A missing summary alone does not invalidate an independently evidenced gate. Where mandatory evidence is absent, use the pending or paused procedure above. Keep fictional evidence at the table. No player demonstration is required.

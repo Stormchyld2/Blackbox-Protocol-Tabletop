@@ -653,3 +653,17 @@ Finding RF-58 is closed by D5.
 
 ## 17. Block 3: valuation and rent are optional detail (author direction 2026-12-09)
 Replacement value, cost rent, depreciation schedules, upkeep terms, crew valuation and the financial reserve readings in this document are **optional reference** for a GM pricing an exceptional sale or lease. Standard play needs none of them: starting housing is assigned (sections 14 and 16), property is bought, built, repaired or improved as voluntary projects (F22B, F22D, F22C 6d), and no recurring property expense, depreciation or reserve is tracked. Where the optional detail is used, section 15 keeps depreciation (renovation) and upkeep (routine maintenance) distinct. No value in this document changes.
+
+## Paper service and obligation check
+
+| Date and property | Owner / occupant / right | Function and authority | Workers assigned | Required water / sanitation / power | Actual service and limiting input |
+|---|---|---|---|---|---|
+| | | | | | |
+
+| Obligation and liable party | Due date | Amount and governing terms | Included in lifestyle? | Payment reference | Outstanding |
+|---|---|---|---|---|---|
+| | | | | | |
+
+Check the function’s declared needs under D3 and D4. Keep sanitation status separate from optional unit accounting. Distinguish an absent required service from a capacity figure that has never been established. Apply the existing zero-capacity rule to the former. Leave unsupported numerical output unresolved for the latter. Record the reason and recheck when service or evidence changes. Do not turn a proposed demand or staffing value into a default by entering it here.
+
+Before posting a charge, match the property, party and period against the lifestyle and transaction records. If the same obligation was already covered, link the entry and do not debit it again. Ownership, occupancy, service availability and a paid bill are separate facts.

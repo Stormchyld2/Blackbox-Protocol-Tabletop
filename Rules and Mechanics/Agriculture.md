@@ -80,7 +80,7 @@ Rules that apply to every row:
 | Sweet, oil, bread | honey 0.69 per lb; jam 0.63 per 16 oz jar; hard bread 0.095 each (1.7 oz cracker; about 1,800 kcal for the historical 9 to 10 a day); cod liver oil 3.93 per US quart | |
 | Seasoning | salt 0; vinegar 0.10 per US quart | |
 
-Use §5c-ii for unidentified whole fish and in-shell mollusks. Record gross weight separately from edible weight and apply yield once.
+Whole-fish and in-shell yields remain unavailable. Neither gross weight may be substituted for edible weight.
 
 ## 5c-i. Approval of the verified energy conversions (author-approved 2026-12-10, C5)
 The author approved the energy bases in 5c on condition that each record was verified individually. Each of the 23 conversions was checked for item identity, edible quantity, energy source (USDA FoodData Central SR Legacy, or a second independent mirror where the value was mirror-only), units, package quantity, arithmetic (kilocalories per sale unit = grams x kilocalories per 100 g / 100; ration units = kilocalories / 2,000) and edible versus non-edible treatment, and against the approved interpretations (nine staples, 2,000 kilocalorie basis, jerky default, 16 oz jam jar, 1.7 oz hard bread, shellfish by shucked meat). All passed and are approved in `DZ-FOOD-ENERGY-BASIS.proposed.json` (file name kept; each record carries `status` and `verification`). Salt carries no caloric value. Animal feed and hay give no ration units. A lot of identified contents converts by the identified ingredient's record. Energy equivalence only; prices and BVU valuations are unchanged.
@@ -154,11 +154,11 @@ Livestock are a supplement, not the staple. Reference defaults per animal (the f
 
 | Animal | Forage acres | Care worker-days/yr | Water units/yr | Mortality/yr | Weaned young per female/yr | Usable rations/yr |
 |---|---|---|---|---|---|---|
-| draft animal | 1 | 91 | 16,060 for draft cattle only (other species use F19A §6a) | 0.02 | 0.42 | 0 |
-| dairy cow | 2 | 68 | 36,500 while milking | 0.03 | 0.85 | 691 |
-| goat | 0.2 | 23 | 2,920 | 0.05 | 1.20 | 165 |
-| sheep | 0.2 | 11 | 2,190 | 0.05 | 1.02 | 22 |
-| laying hen | 0 | 2 | 109.5 | 0.20 | 0.00 | 6 |
+| draft animal | 1 | 91 | 2920 | 0.02 | 0.42 | 0 |
+| dairy cow | 2 | 68 | 2920 | 0.03 | 0.85 | 691 |
+| goat | 0.2 | 23 | 365 | 0.05 | 1.20 | 165 |
+| sheep | 0.2 | 11 | 365 | 0.05 | 1.02 | 22 |
+| laying hen | 0 | 2 | 36 | 0.20 | 0.00 | 6 |
 
 - **Feed and water:** forage acres come from the holding; hens need bought or grown grain (60 rations a year each). Water is counted in units per year and is a care obligation (F20 water). The daily water per animal is the shared table in F19A section 6a (draft cattle 44, milking cow 100, goat 8, sheep 6, laying hen 0.3 US quarts a day, author-approved 2026-12-10); the annual figure is that value times 365 at reference conditions, exact and unrounded (draft cattle 16,060, milking cow 36,500, goat 2,920, sheep 2,190, laying hen 109.5), and conditions already counted day by day are not applied again. These are standardized gameplay references.
 - **Seasons:** output and births follow the quarter shares in the tool (dairy and goats peak in spring and summer, sheep lamb in spring, hens lay mostly in spring and summer). Winter needs stored feed; without it treat the animal as underfed.
@@ -400,3 +400,19 @@ Q1 winter has zero field days. At each close sum only matching activity and plot
 **Check by hand.** With the §15 example and sufficient peak capacity, spring planting of 4.40 against 8.80 and all other windows met supports half of the planned area. Another 4.40 of planting in summer changes nothing. A worker already committed to 35 paid days and 2 maintenance days in spring can supply only 2.78 more days that quarter. The other 1.62 of that 4.40 needs another eligible worker or a real reassignment before spring closes. The displayed window requirements total 29.32, shown as 29.3. Keep the original precision for settlement.
 
 **Close the ledger.** Record actual harvest against the plot. Apply supported area and the declared crop condition once. Ordinary seed and storage deductions are already in net yields. Record the tenant share on tenant harvest only, carrying indivisible fractions under RF-88. Count only delivered stock. Reconcile harvest entries against the annual total rather than adding production again. Post actual wages and supported purchases, allocate food and use F20 for unmet needs. Apply the 10% carry loss only to unallocated stores carried forward. Do not post forecast food, turn shortages into debt or count annual allocations again during daily play.
+
+### Seasonal continuation sheet · D-94A and F20D
+
+Use one worker line per quarter across the whole household and settlement. Link each field entry to the existing plot and activity record. A paid assignment on another holding occupies the same worker’s time once. Preserve the annual household provision and the quarterly ceilings in §16.
+
+| Worker and quarter | Paid days | Other productive days | Field days by plot | Total unique days | Remaining quarterly capacity |
+|---|---|---|---|---|---|
+| | | | | | |
+
+| Plot and crop | Requirement source and window | Timely days / required | Supported area | Actual net harvest | Tenant share due and prior fraction | Delivered units and balance carried |
+|---|---|---|---|---|---|---|
+| | | | | | | |
+
+**Carry example under RF-88.** For the same obligation and parties, a prior 0.6 unit plus 1.7 newly owed gives 2.3. If two whole units are delivered, debit two from the payer and credit two to the recipient. Carry 0.3. If nothing has been delivered, the recipient has no new food. These example amounts do not set a share rate.
+
+Check a crop’s requirements before applying the supported-area calculation. If a packet count is known but viable quantity or area per viable quantity is missing, record the packets and the missing reference separately. Annual worker-days alone cannot supply a planting fraction. Keep unresolved area out of promised deliveries and post actual harvest only once under the closing procedure.

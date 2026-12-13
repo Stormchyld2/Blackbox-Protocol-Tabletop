@@ -347,6 +347,22 @@ This section is the standard procedure. It changes no value; sections 1 to 6 are
 2. Check usable stock and D13 recoveries by condition, suitability and custody. Count a recovered lot once. If restoration is needed, use the existing time, parts and checks before crediting the restored result. A condition discount gives no physical yield.
 3. Obtain the shortfall through F18. Separate ordered from delivered. Buy permitted whole packages, keep the remainder in F17, and reserve only eligible stock. A mandatory shortage or unverified requirement blocks the affected stage. Never treat a quote, plan or provisional CMU as delivered stock.
 4. Record actual time and consumed material once. Subtract spent amounts from reservations, retain unused stock and apply §7 on failure. On rework carry forward usable work and obtain the required new time and inputs. Release unspent reservations when work ends. Check function, utilities and condition under F22F/C before offering service.
+
+### Paper continuation for §7a · one project, one material account
+
+Copy the headings needed for the selected detail level. Keep the project and stage identifiers on each line. In Standard use the coverage states in §7a without requiring a bill of quantities. When tracking quantities, keep units identical within each balance.
+
+| Stage and prior stage | Required lead and supervision | Actual crew hours credited / remaining | Check and disposition | Work retained or paused |
+|---|---|---|---|---|
+| | | | | |
+
+| Need and source | Coverage or verified quantity | Order outstanding | Delivered lot and condition | Reserved | Consumed | Released |
+|---|---|---|---|---|---|---|
+| | | | | | | |
+
+**Reservation check.** Suppose a qualifying lot contains 10 units. Reserve 6 for a stage. Four remain free. Issue 4 from the reservation. Physical stock now equals 6, including the 2 still reserved, so free stock is still 4. Release those 2 when work ends and all 6 are free. A delivery or compatible recovery already in that lot receives no second credit. These example quantities demonstrate bookkeeping only.
+
+If the required supervisor leaves after the issue, retain completed progress and the issued quantity. Pause affected work. On resumption verify authority, remaining inputs and prior results before the next entry. Refer operating eligibility to [Property and Facilities](Property%20and%20Facilities.md). A completed shell alone does not establish an operating service.
 5. Keep labor, consumed materials, reusable equipment and property acquisition separate. A purchase debits funds once. A later issue from stock records use without a second payment. An inclusive contract cannot also generate an itemized charge for the same supply.
 
 **Paper line** — Stage ___ • lead / supervisor ___ • dependency ___ • required ___ • held ___ • ordered ___ • received ___ • reserved ___ • spent ___ • remainder ___ • labor credited ___ • check / condition ___ • pause or next step ___.
