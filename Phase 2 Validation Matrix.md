@@ -4,14 +4,14 @@ For Codex. Prepared 2026-12-13 from existing evidence; no validation was run to 
 
 ## Execution results (2026-12-13)
 
-Executed by Claude under the owner's Phase 2 authorization. Desk checks only; no human playtest. "Pass" means the package criterion is met with the listed corrections, several of which are Proposed wording awaiting the owner.
+Executed by Claude under the owner's Phase 2 authorization. Per-scenario results are in the [Scenario Record](Phase%202%20Scenario%20Record.md). Desk checks only; no human playtest. "Pass" means the package criterion is met with the listed corrections, several of which are Proposed wording awaiting the owner.
 
 | WP | Result | Findings | Open decisions |
 |---|---|---|---|
 | 1 Resolution | Pass | P2-001, 002 | None |
 | 2 Creation | Pass | P2-003, 004 | D-P2-09 |
 | 3 Competencies | Pass | P2-005, 006 | None |
-| 4 Inventory and load | Pass | P2-007 to 009 | D-P2-01 |
+| 4 Inventory and load | Pass | P2-007 to 009, 033 | D-P2-01, 11 |
 | 5 Encounters | Pass | P2-010 | D-P2-02 |
 | 6 Economy | Pass | P2-011, 012 | None |
 | 7 Crafting and property | Pass (CO-BP-045 and packages stay on the approved D8 hold) | P2-013 to 015 | None |

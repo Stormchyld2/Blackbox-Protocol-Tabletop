@@ -4,7 +4,7 @@ Continuation record for Phase 2 mechanical validation (authorized 2026-12-13). R
 
 ## Continuation point
 
-All eleven work packages are executed and the deliverables are written. Nothing remains to execute. Waiting on the owner: decisions D-P2-01 to D-P2-10 and Phase 2 closure. See [Phase 2 Verification Handoff](Phase%202%20Verification%20Handoff.md).
+All eleven work packages are executed and the deliverables are written. Nothing remains to execute. Waiting on the owner: decisions D-P2-01 to D-P2-11 and Phase 2 closure. See [Phase 2 Verification Handoff](Phase%202%20Verification%20Handoff.md).
 
 ## Work packages
 
@@ -22,7 +22,7 @@ All eleven work packages are executed and the deliverables are written. Nothing 
 | 10 Optional rules and GM procedures | Complete | see git log |
 | 11 Cross-era desk walkthroughs | Complete | see git log |
 
-Latest commit before this record: `c306283e6bf9adc7850ac19f0eb8982c037a0f43`.
+Latest commit before this record: `15e98bb5c6a79b540f99555e81d42ca7aad1f80b`.
 
 ## Verification evidence
 
