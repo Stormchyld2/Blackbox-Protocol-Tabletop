@@ -2864,11 +2864,13 @@ Maintained during Phase 2 execution (authorized 2026-12-13). This is the single 
 | P2-007 | 4 | Low | F17A worked example gave 63 lb 5 oz by scaling a rounded capacity, against its own round-once rule | 63 lb 6 oz, 94.8 percent | Resolved | Inventory Rules F17A section 5 |
 | P2-008 | 4 | Medium | No-movement line cited C although section 4 moves every threshold to the Athletics-adjusted capacity | Cite C prime | Resolved | Inventory Rules F17A section 2 note 2 |
 | P2-009 | 4 | Medium | No procedure for load when a carried item has no listed mass (Dead Zone local goods sold by count or volume) | State how mass is recorded, following the EQ-118 handling; labelled Proposed | Resolved | Inventory Rules F17A section 2 |
+| P2-010 | 5 | Medium | Attacking a vehicle gave difficulty at near and far but none at engaged range | Engaged uses the near value (+10), labelled Proposed | Resolved | Combat F12B section 4 |
 
-Progress: open at Phase 2 start 0; new 9; resolved 9; reopened 0; open now 0.
+Progress: open at Phase 2 start 0; new 10; resolved 10; reopened 0; open now 0.
 
 ### Author decisions
 
 | ID | Question | Interim handling | Affects |
 |---|---|---|---|
+| D-P2-02 | Confirm or change the difficulty for attacking a vehicle at engaged range (no approved value existed). | Proposed: +10, the same as near | Combat F12B section 4; WP5 |
 | D-P2-01 | EQ-146 Veterinary field kit has no dollar price (deliberately unset). Set a Core and Signal Lost price? | Issued with O-080 as a kit item; no dollar price is invented; Dead Zone uses its recorded 5.62 BVU | Inventory Rules DR-17; O-080 kit; WP4, WP6 |

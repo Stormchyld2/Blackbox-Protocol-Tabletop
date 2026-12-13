@@ -4,7 +4,7 @@ Continuation record for Phase 2 mechanical validation (authorized 2026-12-13). R
 
 ## Continuation point
 
-WP1 to WP4 are complete. Start WP5 (encounters).
+WP1 to WP5 are complete. Start WP6 (economy and trade).
 
 ## Work packages
 
@@ -14,7 +14,7 @@ WP1 to WP4 are complete. Start WP5 (encounters).
 | 2 Character creation, occupations | Complete | see git log |
 | 3 Competencies, advancement, assessment | Complete | see git log |
 | 4 Inventory and load | Complete | see git log |
-| 5 Encounters | Not started | - |
+| 5 Encounters | Complete | see git log |
 | 6 Economy and trade | Not started | - |
 | 7 Crafting, construction, property | Not started | - |
 | 8 Agriculture, survival, disease, travel | Not started | - |
@@ -22,7 +22,7 @@ WP1 to WP4 are complete. Start WP5 (encounters).
 | 10 Optional rules and GM | Not started | - |
 | 11 Cross-era walkthroughs | Not started | - |
 
-Latest commit before this record: `1b838dc966a28b82aa278f75442457b78a7f13fc`.
+Latest commit before this record: `3fd698057087be3d511852a71b4aee013df9456e`.
 
 ## Verification evidence
 
@@ -53,6 +53,13 @@ Checks were run as desk walkthroughs and arithmetic recomputation. No human play
 - Band boundaries: exactly 50, 75 and 100 percent stay in the lower band; capacity examples for STR 30, 50 and 80 and the 1,058 oz boundary recomputed.
 - All 352 occupations, ordinary and well-supported totals (mass in ounces and kilograms, price range) recomputed from catalogue items; 704 totals match. EQ-146 remains unpriced in O-080 as recorded.
 - Seven era pregen kit masses recomputed from the heaviest catalogue model.
+
+### WP5
+
+- Opposed attack probability table (9 pairs), D20 harm means and ranges, and area-effect expected loss table (16 values) recomputed by enumeration; all match.
+- Stress expected values at WIL target 50, band thresholds at resilience 50 and the F14A worked rows recomputed; all match. Initiative conversion bands and fall bands checked at boundaries.
+- Weapon class profiles, range bands, load costs against capacities, and Press and Suppress tags are consistent. Range and cover modifiers are outside the -30 cap, which lists only injury, stress and condition penalties.
+- GM desk reference examples (elapsed time, finances) recomputed; no conflicting encounter values.
 
 ## Carried to later phases
 
