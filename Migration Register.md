@@ -2846,3 +2846,22 @@ Other migration-time file banners ("migration draft", "final reconciliation rema
 Human playtesting and physical print testing are outside scope and are not closure criteria. Phase 2 has not begun.
 
 Closure commit: `08016bd9448e814f6d7bcb5135a8fc57899a8203`. Continuation instructions: [Phase 2 Handoff](Phase%202%20Handoff.md).
+
+## Phase 2 findings and decision register
+
+Maintained during Phase 2 execution (authorized 2026-12-13). This is the single Phase 2 findings and decision register. Phase 2 is not closed.
+
+### Findings
+
+| ID | WP | Severity | Deficiency and source | Correction and acceptance | Status | Evidence |
+|---|---|---|---|---|---|---|
+| P2-001 | 1 | Low | Resolution pointed to three sections as pending (3.2, item 4.4, item 7.4) although the mechanics exist elsewhere | Point to the owning files; no pending pointer remains | Resolved | Resolution R01, R05, R02 |
+| P2-002 | 1 | Medium | R03 stated no universal modifier cap without pointing to the approved Standard-preset penalty cap in Combat | Cross-reference the cap from R03 | Resolved | Resolution R03 |
+| P2-003 | 2 | Medium | Secondary background 10/5/5 split did not say how the three skills are chosen; the rule appeared only on the era pregens | State it in the controlling creation rule | Resolved | Character Creation, canonical reconciliation |
+| P2-004 | 2 | Low | Pregen Callum Reid listed G-027 under Survival; the catalogue governs it by Search | Match the catalogue; totals unchanged | Resolved | Pregenerated Characters |
+
+Progress: open at Phase 2 start 0; new 4; resolved 4; reopened 0; open now 0.
+
+### Author decisions
+
+None pending.

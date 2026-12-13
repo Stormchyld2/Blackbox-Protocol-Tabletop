@@ -1,0 +1,46 @@
+# Phase 2 Execution Record
+
+Continuation record for Phase 2 mechanical validation (authorized 2026-12-13). Read with the [Validation Matrix](Phase%202%20Validation%20Matrix.md). Findings and decisions are in the [Migration Register](Migration%20Register.md), "Phase 2 findings and decision register". Phase 2 is not closed; Phase 3 has not begun.
+
+## Continuation point
+
+WP1 and WP2 are complete. Start WP3 (competencies, advancement and assessment).
+
+## Work packages
+
+| WP | Status | Commit |
+|---|---|---|
+| 1 Resolution, attributes, skills | Complete | see git log |
+| 2 Character creation, occupations | Complete | see git log |
+| 3 Competencies, advancement, assessment | Not started | - |
+| 4 Inventory and load | Not started | - |
+| 5 Encounters | Not started | - |
+| 6 Economy and trade | Not started | - |
+| 7 Crafting, construction, property | Not started | - |
+| 8 Agriculture, survival, disease, travel | Not started | - |
+| 9 Campaign layers | Not started | - |
+| 10 Optional rules and GM | Not started | - |
+| 11 Cross-era walkthroughs | Not started | - |
+
+Latest commit before this record: `f99a49b0843b4dcb7b5e7da702055eb07e36eb63`.
+
+## Verification evidence
+
+Checks were run as desk walkthroughs and arithmetic recomputation. No human playtest.
+
+### WP1
+
+- R06 bands recomputed for every target 1 to 99; all eleven printed rows and six opposed-contest rows match enumeration.
+- Attribute worked comparison (three methods, eight derived values each) and age-trade limits recomputed; all match.
+- 30 skills, one governing attribute each, 30 example rows; six worked checks recomputed.
+
+### WP2
+
+- 346 occupation profiles with allocations: five distinct valid skills, correct era distribution, grant and target IDs in the 550 catalogue, targets at or above grants. Six status-only profiles carry no allocation by design. All have a primary attribute row summing to 5.
+- Creation fixtures A to C recomputed.
+- 17 native pregens: ledger 345 plus 5, derived values, carry, walk, skill ratings, caps. Ten Core sheets: competency costs total 10 and CDR matches.
+- Boundary: ages under 18 have no trade band; 30 to 49 none; 50 and over reverse direction.
+
+## Carried to later phases
+
+- Phase 3: the supplementary creation worksheet named in Character Creation 7.1.16 is not yet produced.

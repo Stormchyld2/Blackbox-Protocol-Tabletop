@@ -289,7 +289,7 @@ A seasonal wilderness guide who knows the back country better than the roads. Qu
 |---|---|---|---:|---:|---:|---:|---:|
 | G-023 | Wilderness camping | Survival | 2 | 3 | 3 | +10 | 0 |
 | G-031 | Map reading | Navigation | 2 | 2 | 3 | +10 | 4 |
-| G-027 | Outdoor risk assessment | Survival | 2 | 2 | 3 | +10 | 4 |
+| G-027 | Outdoor risk assessment | Search | 2 | 2 | 3 | +10 | 4 |
 | G-021 | Sheltercraft | Survival | 2 | 0 | 1 | +0 | 2 |
 
 Personal competency points spent: **10 of 10**. Character CDR: **4400**.
