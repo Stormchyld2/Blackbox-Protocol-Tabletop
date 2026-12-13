@@ -2571,13 +2571,13 @@ Current finding status. Earlier sections remain as history. Phase 1 is **not** c
 | Measure | Count | Identifiers |
 |---|---:|---|
 | Open at the start | 25 | PP-006, 008, 012–016, 018–022, 024, 026, 028, 029; AR-05, 08–11, 13; AD-1, 2, 6 |
-| Resolved | 22 | PP-006, 008, 013–016, 018–022, 024, 026, 028; AR-05, 09, 10, 11, 13; AD-1, 2, 6 |
+| Resolved | 23 | PP-006, 008, 012–016, 018–022, 024, 026, 028; AR-05, 09, 10, 11, 13; AD-1, 2, 6 |
 | New unique findings | 1 | AR-14 |
 | Reopened | 0 | None |
-| Open at the end | 4 | PP-012, PP-029, AR-08, AR-14 |
-| Net reduction | 21 | |
+| Open at the end | 3 | PP-029, AR-08, AR-14 |
+| Net reduction | 22 | |
 
-PP-028 is resolved by author disposition (D12): the publication work is deferred, not performed.
+PP-028 is resolved by author disposition (D12): the publication work is deferred, not performed. PP-012 is removed from Phase 1 by the owner directive in AGENTS.md (commit `8a2b408`): human playtesting and observed timings are the owner's later responsibility. No timing was observed and no human validation is claimed.
 
 ### Measured before and after
 
@@ -2597,6 +2597,7 @@ PP-028 is resolved by author disposition (D12): the publication work is deferred
 |---|---|
 | PP-006, AD-1 | Resource appendix in Advancement and Training and "Individual assessment records" in Competency Assessment Approval each hold all 550 IDs |
 | PP-008 | Human Playtest A2.2 replacement cites sections present in this vault; GM-02 is not required |
+| PP-012 | Owner directive, `8a2b408`; earlier planned-minute estimates are preserved as estimates |
 | PP-013, PP-014, AD-2 | Crafting: non-transferable hold with stated effect on play; 45 package rows and CO-BP-045 (D8). No quantity invented |
 | PP-015, PP-016 | Construction, "Author rulings D9" |
 | PP-018, PP-019, PP-020 | Property and Facilities, "Author ruling D10" |
@@ -2627,7 +2628,6 @@ Also applied: D3 credential procedure (Advancement and Training §4), D4 languag
 
 | ID | Required correction | Acceptance criteria | Status |
 |---|---|---|---|
-| PP-012 | Observed session lengths | Timed human play, or author waiver for Phase 1 | Playtest pending |
 | PP-029 | Remaining exclusions: partial F12, F12A–C and F15A extracts; withheld product and supplier IDs; retailer planning; EQ-146 variants; 12 equipment and 111 channel visibility differences; revision citations | Author accepts them as permanent Phase 1 exclusions, or authorizes named sources | Author decision. Their sources were outside Q1 |
 | AR-08 | Clause-by-clause comparison of DESIGN-NOTES notes outside the structured data | Comparison recorded, or author waives it for Phase 1 | Author decision. Wording differs widely, so automated matching cannot settle it |
 | AR-14 | Rev5 page 1 still labels Resolve "Proposed" | Label reads provisional, or author accepts the difference | Author decision; sheet layout is frozen |
