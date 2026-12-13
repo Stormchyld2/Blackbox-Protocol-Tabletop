@@ -2,7 +2,22 @@
 
 Status: **Creator-authorized Quick Start structure, 2026-12-06.** The original visual mockup was not recovered. Field organization follows the existing rules. Final styling remains open.
 
-**Page 1 attribute fields (owner revision, 2026-12-12).** Give STR, CON, DEX, INT, PER, WIL and PRE two entries each, **Base** (permanent score including earned advancement) and **Modifier** (net authorized temporary adjustment, signed, default 0). Apply stacking limits first. Keep situational check penalties off this line unless a rule explicitly changes the attribute. Read the effective score by adding them, e.g. 65 + 3 = 68. A separate Effective field is unnecessary. Track adjustment sources and expiry under conditions. Refresh affected derived values when either entry changes. See [Attributes](../Rules%20and%20Mechanics/Attributes.md). On legacy forms with a stored effective total, relabel the second field Modifier before entering a signed adjustment. For an existing total, subtract Base once to convert it (68 − 65 = +3).
+## Author decisions, 2026-12-13
+
+These govern where older text below differs. Current draft: [Character Sheet Rev5](Printable/Blackbox_Character_Sheet_Rev5_Template.docx), a development draft pending final author approval. [Rev4](Printable/Blackbox_Character_Sheet_Rev4_Template.docx) is retained as the previous draft.
+
+- One universal five-page sheet for Core, Signal Lost and Dead Zone. Earlier provision for separate primary sheets is superseded. Keep the existing visual template and page organization; add no pages.
+- No optional-module section and no complexity-setting field. Enabled modules may be written in notes. Artwork, PDF production and fillable forms are deferred.
+- Page 1 labels a space **Effective** above Base and Modifier, and prints the eight derived formulas under their labels.
+- Languages are a standard mechanic: expressive, receptive, reading, writing and a history or evidence reference ([F07B](../Rules%20and%20Mechanics/Character%20Creation.md#f07b--languages)).
+- Ammunition and medical rows on page 4 are summaries of page 3 entries, not separate inventory ledgers.
+- Ruleset version, creation validation and exceptions belong on a supplementary character creation worksheet.
+- General combat reference material belongs in supplementary quick-reference material; the sheet keeps character-specific abstract game records.
+- The Resolve box stays optional, and its numbers stay Proposed.
+
+**Fields added in Rev5:** character name on pages 3 and 4; attribute generation method; starting age trade; advancement mark per skill; load-band effects; custom-reference rationale; personality traits; motivation and short- and long-term goals; significant places, treasured possessions and moral boundaries; property terms and business interests; continuing psychological conditions.
+
+**Page 1 attribute fields (owner revision, 2026-12-12).** Give STR, CON, DEX, INT, PER, WIL and PRE two entries each, **Base** (permanent score including earned advancement) and **Modifier** (net authorized temporary adjustment, signed, default 0). Apply stacking limits first. Keep situational check penalties off this line unless a rule explicitly changes the attribute. Read the effective score by adding them, e.g. 65 + 3 = 68. Page 1 also labels a space **Effective** for writing the current total (author decision 2026-12-13); Base and Modifier remain the records of authority. Track adjustment sources and expiry under conditions. Refresh affected derived values when either entry changes. See [Attributes](../Rules%20and%20Mechanics/Attributes.md). On legacy forms with a stored effective total, relabel the second field Modifier before entering a signed adjustment. For an existing total, subtract Base once to convert it (68 − 65 = +3).
 
 **Attribute Generation Method** (native creation, mark one)   ☐ Point Allocation   ☐ Standard Array   ☐ Random Generation
 
@@ -25,7 +40,7 @@ Check each attribute appears once. Keep the original 345 assignment, the primary
 |---|---|---|
 | 1 | Primary character sheet | Identification; attributes; skills; derived statistics; optional Resolve; conditions; initiative; other frequently referenced statistics |
 | 2 | Competencies & advancement | Competencies and levels; specializations; occupation-related competencies and benefits; training; advancement; progression records. Reconcile against the merged F28 matrix and authoritative advancement rules |
-| 3 | Equipment & combat | Carried equipment; weapons; armor; ammunition; medical supplies; fuel and power; valuable materials; equipment condition; carrying capacity; total carried weight; combat statistics and references. Pounds and ounces throughout |
+| 3 | Equipment & combat | Carried equipment; weapons; armor; ammunition; medical supplies; fuel and power; valuable materials; equipment condition; carrying capacity; total carried weight; character-specific abstract game records. Pounds and ounces throughout |
 | 4 | Finances & resources | Cash; bank balance; monthly net income; living expenses; debt balances and payments; remaining monthly income; other obligations; notes. Core economic mechanics for the Quick Start |
 | 5 | Character dossier | Detailed identity; personal background; languages; character history; personal profile, relationships, home and financial records below |
 
@@ -95,7 +110,7 @@ Carry an unresolved requirement as pending. On resumption check the outcome ID b
 | Occupational and personal points, ceilings, advancement marks | F07/F07A/F08/F09/F10; age exception and D20 advancement |
 | Competency bonus by level | CCDD-20 |
 | CDR, personal budget, training slots | F09/F10/F10C; CCDD-12; no global CDR eligibility gate |
-| Languages | Section 3.3 |
+| Languages | F07B in Character Creation (earlier text cited DESIGN-NOTES §3.3, which is not in this repository) |
 | Adaptation deficits and milestones | Sections 5.1–5.3 |
 | Equipment fields, condition, harm, armor | Section 7.1, Section 4.2, F17 |
 | Load bands and Athletics capacity | F17/F17A; approved pounds/ounces, Advanced/Simulation load bands |
@@ -106,6 +121,23 @@ Carry an unresolved requirement as pending. On resumption check the outcome ID b
 | Combat round, defense, cover | Section 4.1 |
 | Project ledger fields and states | Section 5.7 |
 | Extended task progress, crafting and construction | R02, Section 7.4 |
+
+## Supplementary records and the primary sheet
+
+The primary sheet holds a character's current values. Supplementary records hold working detail and refer back to the same project, item or condition; they do not create a second balance, inventory or advancement pool.
+
+| Record | Where it is | Relationship to the sheet |
+|---|---|---|
+| Encounter tracker | [trackers.pdf](Printable/trackers.pdf), page 1 | Temporary encounter state; carry lasting harm, stress and uses back to pages 1 and 3 |
+| Development project and time ledger | trackers.pdf, with the continuation fields above | Detail behind the page 2 training record and advancement log, including language projects |
+| Adaptation milestone record | trackers.pdf | Evidence behind page 2 adaptation deficits |
+| Survival and supply tracker | trackers.pdf, with the Standard correction above | Daily intake and shortage streaks; page 1 keeps the counters, F17 keeps the stock |
+| Extended task and project tracker | trackers.pdf | Longer activities; post results to the sheet once |
+| Pregenerated sheets and earlier blank forms | PDFs listed below | Earlier provisional assets; not updated to Rev5 |
+| Character creation worksheet | **Not yet produced** | Point spend, array check-off, random dice, ruleset version, validation and exceptions |
+| Combat quick reference | **Not yet produced** | General combat reference; not repeated on the sheet |
+
+The tracker pack was not changed or reissued. Its footer still cites DESIGN-NOTES, which is not in this repository.
 
 ## Related procedures and production limits
 
@@ -118,6 +150,8 @@ Carry an unresolved requirement as pending. On resumption check the outcome ID b
 
 The original December 6 Quick Start five-page forms and December 3 table trackers are preserved as provisional paper-play assets. The original three-page form is retained separately as a legacy reference. The corrected field specification above governs subsequent revisions; the recovered PDFs are unchanged source copies and are not yet certified against it.
 
+- [Character Sheet Rev5, Word draft](Printable/Blackbox_Character_Sheet_Rev5_Template.docx) (current development draft)
+- [Character Sheet Rev4, Word draft](Printable/Blackbox_Character_Sheet_Rev4_Template.docx) (previous draft)
 - [Blank five-page character sheet](Printable/blank-character-sheet.pdf)
 - [Table trackers](Printable/trackers.pdf)
 - Pregenerated sheets: [Dana Reyes](Printable/pregen-dana-reyes.pdf), [Elena Vasquez](Printable/pregen-elena-vasquez.pdf), [Marcus Oyelaran](Printable/pregen-marcus-oyelaran.pdf), [Priya Nair](Printable/pregen-priya-nair.pdf), [Samuel Okafor](Printable/pregen-samuel-okafor.pdf), [Tomas Whitfield](Printable/pregen-tomas-whitfield.pdf).

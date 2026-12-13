@@ -7,7 +7,7 @@ In Core, Signal Lost and Dead Zone, record two fields per attribute.
 - **Base** is the permanent value, including any legal creation trade and earned advancement. Temporary effects never change Base.
 - **Modifier** is the net temporary numerical adjustment explicitly authorized for that attribute. Apply the governing stacking restrictions before totaling it. Count each effect once. Write 0 when none apply. Keep the sources and durations with the relevant conditions.
 
-**Effective Attribute = Base + Modifier.** Calculate it when needed. No third field or ability-score conversion is required. A Base of 65 with +3 gives 68. With −3 it gives 62. When the adjustment ends, remove it and refresh dependent values. Never add an adjustment already included in Base.
+**Effective Attribute = Base + Modifier.** Calculate it when needed. No third record or ability-score conversion is required; the printed sheet has a space labelled Effective above Base and Modifier for writing the current total. A Base of 65 with +3 gives 68. With −3 it gives 62. When the adjustment ends, remove it and refresh dependent values. Never add an adjustment already included in Base.
 
 Use the effective score for raw attribute checks and derived statistics, including carry capacity. Apply a check’s difficulty separately and only once. At a monthly advancement checkpoint compare the D100 with Base, without the temporary Modifier. A qualifying success increases Base by 1 up to the existing natural ceiling of 100. Recalculate the skill base and affected derived values with any still-active effects. Keep current pools within changed maxima without refilling them. See [Advancement and Training](Advancement%20and%20Training.md).
 

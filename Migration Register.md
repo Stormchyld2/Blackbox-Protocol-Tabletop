@@ -13,7 +13,7 @@ Initial source discovery from `tests/fixtures/canonical-manifest.json` (blob `5f
 | `Mechanics/Characters/F08-Occupational-Framework.md` | Rules and Mechanics/Occupations.md | Source text verified — final reconciliation pending |
 | `Mechanics/Characters/F09-Skills-and-Specializations.md` | Rules and Mechanics/Skills.md; Competencies.md (separate at migration) | Partial — framework present; approved prerequisite and CDR decisions restored (016c6bc); residual source comparison open |
 | `Mechanics/Characters/F10B-Advancement-Checkpoints.md` | Rules and Mechanics/Advancement and Training.md | Source text verified — final reconciliation pending |
-| `Mechanics/Characters/F10C-Training-Credit-Reconciliation-2026-12-01.md` | Rules and Mechanics/Advancement and Training.md | Reviewed — sheet requirements carried into the Character Sheets text specification; sheet is an outstanding development deliverable (Rev3 intentionally withheld as unfinished; Rev4 under development, not approved for inclusion) |
+| `Mechanics/Characters/F10C-Training-Credit-Reconciliation-2026-12-01.md` | Rules and Mechanics/Advancement and Training.md | Reviewed — sheet requirements carried into the Character Sheets text specification; sheet is an outstanding development deliverable (Rev3 intentionally withheld as unfinished; Rev4 and Rev5 authorized for inclusion as development drafts 2026-12-13; neither is canonically approved or publication ready) |
 | `Mechanics/Characters/OCCUPATION-INDEX.json` | Rules and Mechanics/Occupations.md | Partial — held fields, adaptation and practice records remain excluded; batch commit 46c36a4, 8035a1f, f5fd9ad, b65378d, f2e9758; compare structured profile fields with Markdown |
 | `Mechanics/Characters/OCCUPATION-PACKAGES.md` | Rules and Mechanics/Occupations.md | Source text verified — final reconciliation pending |
 | `Mechanics/Characters/OPEN-LEARNING-TRAINING-RULES-2026-11-26.md` | Rules and Mechanics/Advancement and Training.md | Source text verified — final reconciliation pending |
@@ -2297,7 +2297,15 @@ Retain AD-1 through AD-6 above. No change to PA-02 or PP-029 exclusions. PA-03/0
 Administrative correction. Earlier entries are kept as written; this entry governs where they differ.
 
 - Character Sheet Rev3 was intentionally withheld from the repository because it was unfinished. Its absence is not an unsuccessful file transfer.
-- Character Sheet Rev4 is under active development and is not yet approved for repository inclusion. It is an outstanding development deliverable.
+- Character Sheet Rev4 is under active development and is not yet approved for repository inclusion. It is an outstanding development deliverable. *(Superseded 2026-12-13: see "Author authorization" below.)*
 - This supersedes the reading of N10 (exact Rev3 document required) and Phase 1 audit finding MIG-09 as a migration gap. Sheet validation, printable reconciliation and physical validation remain outstanding.
 - Publication planning and layout remain deferred.
 - No mechanic, approval classification, gameplay document or other finding changes.
+
+## Author authorization — Rev4 inclusion and Rev5 correction (2026-12-13)
+
+- Rev4 is authorized for repository inclusion as a development draft (added at `b471caa`).
+- Rev5 was produced from Rev4 under the authorized correction assignment and is stored beside it in `Characters/Printable/`.
+- Development inclusion is not canonical approval or publication readiness. Rev5 awaits final author approval; printable reconciliation and physical validation remain outstanding.
+- Language capability is approved as a standard mechanic. F07B calibration stays provisional and playtest required; the F07B migration row status is unchanged and source parity is not newly claimed.
+- Still unresolved: missing DESIGN-NOTES authority; abstract combat reference completeness; language calibration, hours per modality, translation prerequisites and the G-100 overlap; Resolve calibration; credential procedures; PP-006; adaptation transition examples.

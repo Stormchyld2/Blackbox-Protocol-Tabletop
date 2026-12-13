@@ -233,6 +233,8 @@ The finalized character record must contain:
 - Validation results.
 - Applicable ruleset version.
 
+**Where creation checks are recorded (author decision 2026-12-13).** Ruleset version, creation validation results and authorized exceptions belong on a supplementary character creation worksheet, not the primary sheet. That worksheet has not yet been produced.
+
 Finalization establishes the character's starting mechanical state. Subsequent development must follow the established advancement system.
 
 ### 7.1.17 Acceptance Criteria
@@ -372,7 +374,7 @@ C. BP-origin character entering DZ retains original BP budget10, earned levels a
 Canonical reconciliation and arithmetic fixtures address the identified draft conflicts. Catalogue-level character examples, cross-rule verification, balance/playtesting and final publication acceptance remain open. Do not represent these fixtures as complete playable character sheets .
 
 ## Language capability
-Record languages using DESIGN-NOTES §3.3 and the player-facing F07B reference. No additional creation budget or automatic literacy. Jason's ruling 2026-12-01: languages, Resolve, the identity prompts and the cash/bank split belong on the printed character sheet (a multipage Blackbox Protocol sheet that Jason is designing; Signal Lost and Dead Zone will get separate sheets with their own fields).
+Language capability is a standard character mechanic (author decision 2026-12-13); record it as specified in F07B below. No additional creation budget or automatic literacy. Jason's ruling of 2026-12-01 placed languages, Resolve, the identity prompts and the cash/bank split on the printed character sheet. Its provision for separate Signal Lost and Dead Zone sheets is **superseded** (2026-12-13): one universal five-page sheet serves Core, Signal Lost and Dead Zone.
 
 
 Source: [Rules/Characters/F07A-Personal-Identity-Age-and-Succession.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Rules/Characters/F07A-Personal-Identity-Age-and-Succession.md) · blob `8bb226c8fbad36bd285de295324db9a045b1ee07`.
@@ -541,13 +543,13 @@ Source: [Rules/Characters/F07B-Languages.md](https://github.com/Stormchyld2/Blac
 
 ## F07B — Languages
 
-**Status: Proposed, playtest required.** Player-facing restatement of DESIGN-NOTES §3.3, the authoritative language specification. No new numerical calibration or general skill. Human characters only; F07 creation and F10 shared learning ledger remain in force.
+**Status (author decisions, 2026-12-13).** Language capability is a **standard character mechanic**, not an optional module, in Core, Signal Lost and Dead Zone. The design below is approved as direction. The **numerical calibration (ceilings and learning hours) stays provisional and requires playtest.** This section is the working specification. It restates earlier source material that cited DESIGN-NOTES §3.3; that document is not in this repository and has not been recovered. Human characters only; F07 creation and the F10 shared learning ledger remain in force.
 
-## Record what you can communicate
+### Record what you can communicate
 
-Record each language separately, with a rating for speaking/reception, reading and writing. Signed languages use expressive and receptive modalities; literacy remains separate. Your character's history establishes starting ability with GM approval. A fluent speaker is not automatically literate. Moving into another era does not grant a language.
+Record each language separately, with four independent ratings: **expressive** communication (speaking or signing), **receptive** communication (hearing or viewing), **reading** and **writing**. Spoken and signed languages use the same record. Literacy is separate from conversation: a fluent speaker or signer is not automatically literate. Your character's history establishes starting ratings with GM approval. Record the history or evidence reference. Moving into another era does not grant language proficiency. There is no extra creation budget.
 
-| Existing rating | Capability | Existing ceiling on uncertain feasible checks |
+| Rating | Capability | Ceiling on uncertain feasible checks (provisional) |
 |---|---|---|
 | 0 | None | Infeasible without adequate aid |
 | 1 | Isolated familiar expressions | 20 |
@@ -556,23 +558,33 @@ Record each language separately, with a rating for speaking/reception, reading a
 | 4 | Complex communication | 80 |
 | 5 | Nuanced fluent use | 99 |
 
-Routine communication within ability needs no roll. If content exceeds ability, seek an interpreter, reference or simplified exchange instead of attempting to roll for fluency. For uncertain feasible communication use the relevant existing skill (Persuasion, Research or Communications). Apply the lowest required modality's ceiling after ordinary modifiers and before the final R03 clamp. An interpreter uses their own capability, not an automatic bonus.
+### Use a language
 
-Example: a character has spoken ability 3 and reading 2. An uncertain feasible task requiring both uses the reading ceiling 40. A modified Research target of 65 therefore becomes 40; the task does not increase the character's ability.
+Routine communication within capability needs no roll. If content exceeds ability, seek an interpreter, reference or simplified exchange instead of attempting to roll for fluency. For uncertain feasible communication use the relevant existing skill (Persuasion, Research or Communications). Apply the ceiling of the **lowest required rating** after ordinary modifiers and before the final R03 clamp. An interpreter uses their own capability, not an automatic bonus.
 
-## Learning and professional work
+Example: a character has expressive 3 and reading 2. An uncertain feasible task requiring both uses the reading ceiling 40. A modified Research target of 65 therefore becomes 40; the task does not increase the character's ability.
 
-Use the existing sequential assessed language milestones in §3.3 (provisional incremental active hours 20/60/120/240/480, with documented GM-approved equivalence only). Use shared F10 time and slot accounting; no duplicate time, CDR or PCP awards. Failed assessment preserves credited hours and requires corrective practice. Professional interpretation or translation remains a separate competency with §3.3 prerequisites and supervision; language capability alone does not grant it.
+### Learn a language
 
-## Character sheet field specification (P)
+Language advancement uses the shared F10 training and assessment ledger and its time and slot accounting; no duplicate time, CDR or PCP awards. Milestones are sequential and assessed. The provisional incremental active hours are 20 / 60 / 120 / 240 / 480, read in order toward ratings 1 to 5, with documented GM-approved equivalence only. A failed assessment preserves credited hours and requires corrective practice.
 
-Repeatable language row: language name/identifier | spoken/receptive rating | reading | writing | history or evidence reference. For signed languages provide expressive and receptive labels and separate literacy fields as applicable. Record learning progress in the existing development ledger, not in a new pool. Jason ruled on 2026-12-01 that languages belong on the printed Blackbox Protocol sheet, which he is designing (Signal Lost and Dead Zone get separate sheets). Do not alter existing sheet PDFs; Jason delivers the new sheet.
+**Unresolved: how the hours apply to the four ratings.** No rule in this repository says whether one increment raises one rating, a pair, or the whole language. The development ledger lists "language modality" as a project type but states no hours per modality.
 
-## Judgment-call register
+*Recommendation, not adopted:* one increment raises one rating of one language by one step, and the project records language, rating, prior and target value. From 0 to 5 that is 920 hours per rating and 3,680 hours for all four, which playtest should check. The alternative, one increment for a pair (expressive with receptive, or reading with writing), gives 1,840 hours for all four.
 
-1. (P) Field labels and placement as a repeatable capability record. Existing §3.3 numbers and provisional status retained; no new thresholds.
+### Translation, interpretation and sign language
 
-## Acceptance
+Professional translation and interpretation are distinct from ordinary language proficiency. A language rating alone grants no professional competency, credential or authority.
+
+**Unresolved: professional prerequisites.** The competency catalogue lists G-099 Translation fundamentals with no supporting prerequisite and has no professional interpreting competency. The earlier text referred to §3.3 prerequisites and supervision, which are not available here, so none are stated. *Recommendation, not adopted:* the author sets the language ratings needed in each working language as the supporting prerequisite.
+
+**Unresolved: G-100 Sign language.** Signed-language proficiency is recorded in the language record above. The catalogue also lists G-100 Sign language, with no prerequisite or practice record, and no rule relates the two. *Recommendation, not adopted:* redefine G-100 as a sign-language interpreting competency, or retire it as a measure of proficiency.
+
+### Character sheet record
+
+Repeatable row on page 5: language | expressive | receptive | reading | writing | history or evidence reference. Record learning progress in the existing development ledger, not in a new pool.
+
+### Acceptance
 
 Not playtested; F36 must test whether language-dependent scenes remain playable without arbitrary barriers.
 

@@ -646,8 +646,10 @@ If the same competency appears more than once, keep the highest justified level.
 
 **Development Record.** Add up each unique competency's value as 100 × c × (2^L − 1). The total is your **Competency Development Rating (CDR)**. You cannot spend it. It sets how many training slots you have as you advance (Chapter 11).
 
-## 12.8 Languages [Proposed]
-Record each language separately, with a rating from 0 to 5 for speaking and understanding, for reading, and for writing. A fluent speaker is not automatically literate. Your history sets your starting languages, with the GM's approval, and there is no extra budget. The ratings and what they allow are in F07B. Moving into a new era never grants a language.
+## 12.8 Languages
+Record each language separately, with a rating from 0 to 5 for each of four abilities: expressive (speaking or signing), receptive (hearing or viewing), reading and writing. A fluent speaker or signer is not automatically literate. Note the history or evidence behind the ratings. Your history sets your starting languages, with the GM's approval, and there is no extra budget. The ratings and what they allow are in F07B. Moving into a new era never grants a language.
+
+The check ceilings and learning hours in F07B are provisional **[Proposed]** until playtested.
 
 ## 12.9 Starting funds and gear
 **Funds.** In the Blackbox Protocol era you begin with **$2,500 total**. You divide it between cash in hand and money in a bank account, however you like. It is one allowance, not $2,500 of each. The GM may change the amount for the campaign. Extra savings, property, vehicles and debts must come from your history with the GM's approval. Your occupation does not multiply your funds, and kit items are never turned into cash.
@@ -687,7 +689,7 @@ Before play begins, go through the list in order. The GM reviews it with you.
 5. Personal skill points total 100, at most 20 per skill, no skill above 85.
 6. Granted competencies recorded; personal competency points do not exceed the budget; prerequisites hold.
 7. One advantage recorded with its scope.
-8. Languages and identity notes recorded (optional).
+8. Languages recorded. Identity notes recorded (optional).
 9. Funds equal the campaign's starting amount, split between cash and bank.
 10. Kit matches the resource tier; restricted gear has the GM's approval.
 11. Check standing for each relevant audience under 12.10. Start stress at 0 and injuries at none unless the table agreed a history.

@@ -280,7 +280,7 @@ Status: **Approved sequencing 2026-11-25; approved definitions plus marked Propo
 | Initiative | floor((DEX+PER)/2) stat. Encounter initiative score = D20 + IM, IM=floor((Initiative−50)/10). | 3.4, 4.1A |
 | Surprise (round 1) | Surprised participants lose main action, movement and reaction in round 1 only. | 4.1A |
 | Injury severity | Minor 1, moderate 2–3, severe 4–6, critical 7+ post-protection loss. | 4.3 |
-| Language modality | Spoken, reading, writing, each 0–5. | 3.3 |
+| Language modality | Expressive, receptive, reading, writing, each 0–5 (standard mechanic). | F07B |
 | Means | Optional 0–6 simplified wealth rating. | 7.2 |
 | Movement index | floor((STR+DEX+CON)/3). | 3.4 |
 | Native / transitional character | Created in an era vs. moved between eras. | F02.02, 5.4 |
@@ -340,7 +340,7 @@ Source definitions, not new mechanics. (P) denotes Proposed source rules; approv
 | Term | Definition | Source |
 |---|---|---|
 | Age review / successor (P) | Optional aging review and replacement character without inherited skill or CDR | F07A |
-| Language ceiling | Lowest required modality limits uncertain feasible checks | DESIGN-NOTES 3.3, F07B |
+| Language ceiling | Lowest required modality limits uncertain feasible checks. Numerical values provisional (P); playtest required | F07B |
 | Aim / Help / Hide / Take cover / Use item / Operate (P) | Standard action options | F11A |
 | Delay / Ready / Joiner | Initiative handling for later actions, triggers and new participants | F11 |
 | Range band (P) | Engaged, near, far or out of reach; class-dependent modifiers | F12A |
@@ -391,7 +391,7 @@ Each line has one owning book. These subdivide the broad index entries, not relo
 | Mechanic or aid | Owning book | Source |
 |---|---|---|
 | Identity, age and succession | Core Rulebook | F07A |
-| Languages | Core Rulebook | F07B, DESIGN-NOTES 3.3 |
+| Languages | Core Rulebook | F07B |
 | General skill examples | Core Rulebook | F09B |
 | Post-play corrections | Core Rulebook | F10 |
 | Advancement checkpoints, attribute advancement ledger (P) | Core Rulebook | F10B |
