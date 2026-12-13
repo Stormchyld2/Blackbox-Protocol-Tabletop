@@ -87,6 +87,11 @@ For Signal Lost and Dead Zone (and Core in a local emergency), an outbreak in a 
 - **Prevention.** Vaccination, repellents, filters and hygiene are equipment and routine tasks (F17, F20, F22). The GM treats them as reductions of contagion difficulty by one or two steps, or as making exposure not happen.
 - **Recovery after.** Once an illness ends the character recovers per F13 (rest and care) and F14 (stress). A severe illness can leave a lingering effect (F13A) if the table uses that file.
 
+**Clarifications (Proposed 2026-12-13, playtest required).**
+- **Unstated treatment result.** Where an entry does not say what a successful Medicine check does, it shortens the illness by 1 interval, as D-01 and D-10 do. For D-09, success within 3 days of exposure prevents onset.
+- **D-04 count.** While untreated, one interval is resolved each day. Treatment is a successful Medicine check: two further daily intervals are then resolved and the illness ends, with none beyond those two. One recovery progress in that period ends it sooner.
+- **D-08 contagion.** In crowded quarters no CON check is rolled: an established exposure infects. Elsewhere use a standard (0) check.
+
 ## 6. Table safety
 
 Illness, contagion and death are sensitive subjects. Session Zero (CANON-AND-SESSION-ZERO) sets the table's boundaries. Any entry can be omitted or abstracted. D-05 and D-09 are the most serious and are included only for tables that want them. No scene needs to describe suffering, and no illness is imposed on a player character without a warning that exposure could occur.

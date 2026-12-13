@@ -4,7 +4,7 @@ Continuation record for Phase 2 mechanical validation (authorized 2026-12-13). R
 
 ## Continuation point
 
-WP1 to WP7 are complete. Start WP8 (agriculture, survival, disease, travel).
+WP1 to WP8 are complete. Start WP9 (campaign layers).
 
 ## Work packages
 
@@ -17,12 +17,12 @@ WP1 to WP7 are complete. Start WP8 (agriculture, survival, disease, travel).
 | 5 Encounters | Complete | see git log |
 | 6 Economy and trade | Complete | see git log |
 | 7 Crafting, construction, property | Complete | see git log |
-| 8 Agriculture, survival, disease, travel | Not started | - |
+| 8 Agriculture, survival, disease, travel | Complete | see git log |
 | 9 Campaign layers | Not started | - |
 | 10 Optional rules and GM | Not started | - |
 | 11 Cross-era walkthroughs | Not started | - |
 
-Latest commit before this record: `df293b4c9eb1f4e53f5ddeda451b3b594daf62f9`.
+Latest commit before this record: `7e63c25d2b5403f634eef78fd7dd0e451af53df6`.
 
 ## Verification evidence
 
@@ -73,6 +73,12 @@ Checks were run as desk walkthroughs and arithmetic recomputation. No human play
 - Workmanship distribution at target 60 for levels 1 to 5 recomputed; all rows total 100.
 - Facility hours, 6.3b elapsed days, repair and restoration examples, maintenance backlog sequences, material budget table, capacity worked checks and rent table recomputed.
 - Partial days (7.03125), missing materials, unqualified lead, unusable property and storage reservation have defined outcomes (D8, D9, D10).
+
+### WP8
+
+- Ration conversions, livestock annual water, reference farm scenarios, poor-year, store and deprivation day counts, the fourteen household cases, indivisible-share carry and labor-budget figures recomputed; consistent within stated rounding.
+- Packaged ration energy figures, animal stamina and load, foot travel day table, fractional exertion lookup, planning example and example journey times recomputed.
+- Zero supplies, competing claims, seller stock, horse water (36 quarts), load-band change while travelling, epidemic clock completion and disease intervals have defined outcomes.
 
 ## Carried to later phases
 

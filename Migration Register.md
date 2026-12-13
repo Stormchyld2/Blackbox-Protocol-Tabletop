@@ -2870,12 +2870,22 @@ Maintained during Phase 2 execution (authorized 2026-12-13). This is the single 
 | P2-013 | 7 | Medium | GM construction table still printed crews of 6, 12 and 30, superseded by the ladder (RF-47) | Show ladder crews 4, 8 and 12 to 20 | Resolved | Game Master Rules construction table; Construction 6.5b and 6.5c |
 | P2-014 | 7 | Low | Valuation finding said condition 0.65 lowers rent about 11 percent, computed before residential upkeep was removed | State 35 percent for a residence and about 11 percent for the barn | Resolved | Property and Facilities F22G section 4 |
 | P2-015 | 7 | Low | Shelter hut annual upkeep shown as 22 hours against the 10 percent rule on 225 hours | 22.5 | Resolved | Construction F22D section 2 |
+| P2-016 | 8 | High | Two approved travel speed sets conflicted (25 November miles-per-hour table and F19B); foot, bicycle, road vehicle and boat journeys had two different times | F19B governs where it gives a speed, as F19D and the later approval state; older table kept for other modes | Resolved | Travel and Environment, Core Travel precedence note |
+| P2-017 | 8 | Low | Wagon row in the animal table was missing its ID cell, shifting every column | Add the cell | Resolved | Travel and Environment F19A section 5 |
+| P2-018 | 8 | Medium | D-04 had no defined interval count, and its two texts disagreed on what treatment does | Proposed procedure reconciling both | Resolved | Disease section 5 |
+| P2-019 | 8 | Medium | Seven illness entries gave no result for a successful treatment check | Proposed default: shorten by 1 interval | Resolved | Disease section 5 |
+| P2-020 | 8 | Medium | D-08 contagion was Routine (no check) without saying whether that avoids or causes infection | Proposed: exposure in crowded quarters infects | Resolved | Disease section 5 |
+| P2-021 | 8 | Low | Household production text still listed seller stock and competing claims as open after the D10 rulings | Point to section 17 | Resolved | Agriculture F20D sections 9 and 10 |
 
-Progress: open at Phase 2 start 0; new 15; resolved 15; reopened 0; open now 0.
+Progress: open at Phase 2 start 0; new 21; resolved 21; reopened 0; open now 0.
 
 ### Author decisions
 
 | ID | Question | Interim handling | Affects |
 |---|---|---|---|
+| D-P2-03 | Confirm F19B speeds over the older travel table. F19B gives 60 km/h on an intact road; the older table gave 60 mph on a highway. Should motorway travel be faster than 60 km/h? | F19B governs | Travel and Environment; WP8 |
+| D-P2-04 | Confirm the D-04 wound infection procedure | Proposed: daily until a successful Medicine check, then two further intervals | Disease section 5; WP8 |
+| D-P2-05 | Confirm the default result of a successful illness treatment where none is stated | Proposed: shortens by 1 interval; D-09 within 3 days prevents onset | Disease section 5; WP8 |
+| D-P2-06 | Confirm how D-08 infection works in crowded quarters | Proposed: no roll, exposure infects; standard check elsewhere | Disease section 5; WP8 |
 | D-P2-02 | Confirm or change the difficulty for attacking a vehicle at engaged range (no approved value existed). | Proposed: +10, the same as near | Combat F12B section 4; WP5 |
 | D-P2-01 | EQ-146 Veterinary field kit has no dollar price (deliberately unset). Set a Core and Signal Lost price? | Issued with O-080 as a kit item; no dollar price is invented; Dead Zone uses its recorded 5.62 BVU | Inventory Rules DR-17; O-080 kit; WP4, WP6 |

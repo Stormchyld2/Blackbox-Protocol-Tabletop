@@ -83,7 +83,7 @@ An animal's **carrying reference** is the same STR formula as characters (about 
 | AN-02 | Horse | 1.25 × v | 2 × v | 4 × v | 30 | Rider or pack; the mount of this file |
 | AN-03 | Cattle | 0.75 × v | none | none | 32 | Draft only: pulls load doubled; does not carry riders |
 | AN-05 | Goat or sheep | 1 × v | 1.5 × v | none | 22 | A very light pack up to STR × 1.1 lb ×1; herd travel at their pace |
-| Wagon with a team | 0.75 × v | 1.25 × v | none | the team's | Needs a road or firm ground; Vehicle Operation for the rig |
+| — | Wagon with a team | 0.75 × v | 1.25 × v | none | the team's | Needs a road or firm ground; Vehicle Operation for the rig |
 
 Other animals (AN-04, AN-06 to AN-12) are not travel animals. Taming a wild animal does not make it a supported mount.
 
@@ -334,6 +334,7 @@ Standard: declare intent, meaningful stakes, owner, duration and cost; use no ro
 ---
 
 # Core Travel and Transportation — Approved Working Rules
+**Precedence (reconciled 2026-12-13).** [F19 and F19B](#f19b--travel-speed-and-exertion-calibration) are the travel-time and exertion authorities (F19D). Where F19B gives a speed (foot, bicycle, motor vehicle, rowed or engine boat), use F19B (approved 2026-11-30) and not the 2026-11-25 figure below. The tables below remain the planning reference for modes F19B does not cover, such as rail, air and ship.
 Status: Owner-approved 2026-11-25. Speeds are planning defaults, not maximum speeds or verified specifications for a particular vehicle. Expanded transport speeds remain subject to calibration against representative real-world vehicles. Applies to Blackbox Protocol (2026), Signal Lost, and Dead Zone; availability changes by era, not the underlying travel calculation.
 
 ## Scope and calculation
