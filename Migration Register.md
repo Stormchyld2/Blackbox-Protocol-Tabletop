@@ -2861,9 +2861,14 @@ Maintained during Phase 2 execution (authorized 2026-12-13). This is the single 
 | P2-004 | 2 | Low | Pregen Callum Reid listed G-027 under Survival; the catalogue governs it by Search | Match the catalogue; totals unchanged | Resolved | Pregenerated Characters |
 | P2-005 | 3 | Medium | Competencies introduction said prerequisites, complexity, assessment and mapping remain pending although all are present | State the completed, checked position; keep classifications | Resolved | Competencies introduction |
 | P2-006 | 3 | Low | MC-07 said adaptation mechanics await an audit, contradicting the complete F10 procedure | Remove the stale pending statement | Resolved | Advancement and Training MC-07 |
+| P2-007 | 4 | Low | F17A worked example gave 63 lb 5 oz by scaling a rounded capacity, against its own round-once rule | 63 lb 6 oz, 94.8 percent | Resolved | Inventory Rules F17A section 5 |
+| P2-008 | 4 | Medium | No-movement line cited C although section 4 moves every threshold to the Athletics-adjusted capacity | Cite C prime | Resolved | Inventory Rules F17A section 2 note 2 |
+| P2-009 | 4 | Medium | No procedure for load when a carried item has no listed mass (Dead Zone local goods sold by count or volume) | State how mass is recorded, following the EQ-118 handling; labelled Proposed | Resolved | Inventory Rules F17A section 2 |
 
-Progress: open at Phase 2 start 0; new 6; resolved 6; reopened 0; open now 0.
+Progress: open at Phase 2 start 0; new 9; resolved 9; reopened 0; open now 0.
 
 ### Author decisions
 
-None pending.
+| ID | Question | Interim handling | Affects |
+|---|---|---|---|
+| D-P2-01 | EQ-146 Veterinary field kit has no dollar price (deliberately unset). Set a Core and Signal Lost price? | Issued with O-080 as a kit item; no dollar price is invented; Dead Zone uses its recorded 5.62 BVU | Inventory Rules DR-17; O-080 kit; WP4, WP6 |

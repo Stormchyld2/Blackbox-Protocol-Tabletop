@@ -61,10 +61,12 @@ The mockup's four percentage bands are adopted as the sheet's bands. Its 100 per
 
 Notes:
 1. Penalties use the ordinary +-10 modifier ladder (R03). They do not stack with each other: apply the single listed number per skill. Armor and weapon handling rules (F12A) are separate and unchanged.
-2. Over **200%** of C the character cannot move under their own power unaided. Between 150% and 200% they may take one movement per round and no main action that round besides dropping load.
+2. Over **200%** of C′ (the Athletics-adjusted capacity, section 4) the character cannot move under their own power unaided. Between 150% and 200% they may take one movement per round and no main action that round besides dropping load.
 3. Dropping or stowing load re-computes the band immediately. Reading R is a GM and player bookkeeping step, not a roll.
 4. Weight does not change the armor value, harm or any F12 number.
 5. A mounted rider's, vehicle's or pack animal's capacity follows F19A and F12B, not this table.
+
+**Carried item with no listed mass (Proposed, playtest required).** In Advanced and Simulation, when a carried item has no catalogue mass, including Dead Zone local goods sold by count or volume, the GM records its actual mass when the character takes it, as for EQ-118. The recorded value then stays with that item. Water uses its simplified mass (section 7).
 
 ## 3. Weight class (P): replaced by a derived field
 The mockup's absolute classes (Light up to 60 lb, Standard 61 to 100, Heavy 101 to 150, Overload over 150) conflict with a capacity that scales with STR: a STR 50 character's capacity is 55 lb, so a 60 lb "Light" load is already Overloaded. Jason's ruling: drop the absolute classes. The sheet's weight-class spot is filled by a **derived Load class**: current load as a percentage of total capacity, and the band that percentage falls in (section 2). It is computed, never chosen.
@@ -92,7 +94,7 @@ Interaction:
 - Does not apply to vehicles, mounts or shared stock (F19A, F12B, F17).
 
 ## 5. Worked example
-A character with STR 50 and Athletics 25 (C' = 55 lb 1 oz). Protective vest 8 lb, rigid helmet 3 lb, work clothing 4 lb, Rook Patrol 7 lb 1 oz, backpack 3 lb and 15 lb of gear: L = 40 lb 1 oz, R = 72.8% (shown as 72%), Encumbered: Stealth -10. Adding 20 lb of water and supplies makes L = 60 lb 1 oz, R = 109%: Overloaded, Stealth and Athletics -20, Close Combat and Firearms -10, walk allowance halved, foot travel x0.75. After training Athletics to 70 (+15%), C' = 63 lb 5 oz and the same 60 lb 1 oz load is R = 94.9% (shown as 94%): Heavily Encumbered, with no travel penalty.
+A character with STR 50 and Athletics 25 (C' = 55 lb 1 oz). Protective vest 8 lb, rigid helmet 3 lb, work clothing 4 lb, Rook Patrol 7 lb 1 oz, backpack 3 lb and 15 lb of gear: L = 40 lb 1 oz, R = 72.8% (shown as 72%), Encumbered: Stealth -10. Adding 20 lb of water and supplies makes L = 60 lb 1 oz, R = 109%: Overloaded, Stealth and Athletics -20, Close Combat and Firearms -10, walk allowance halved, foot travel x0.75. After training Athletics to 70 (+15%), C' = 63 lb 6 oz and the same 60 lb 1 oz load is R = 94.8% (shown as 94%): Heavily Encumbered, with no travel penalty.
 
 ## 6. Sheet fields (all fill in)
 | Field | Source |

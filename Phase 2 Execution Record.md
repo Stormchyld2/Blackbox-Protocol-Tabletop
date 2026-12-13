@@ -4,7 +4,7 @@ Continuation record for Phase 2 mechanical validation (authorized 2026-12-13). R
 
 ## Continuation point
 
-WP1 to WP3 are complete. Start WP4 (inventory and load).
+WP1 to WP4 are complete. Start WP5 (encounters).
 
 ## Work packages
 
@@ -13,7 +13,7 @@ WP1 to WP3 are complete. Start WP4 (inventory and load).
 | 1 Resolution, attributes, skills | Complete | see git log |
 | 2 Character creation, occupations | Complete | see git log |
 | 3 Competencies, advancement, assessment | Complete | see git log |
-| 4 Inventory and load | Not started | - |
+| 4 Inventory and load | Complete | see git log |
 | 5 Encounters | Not started | - |
 | 6 Economy and trade | Not started | - |
 | 7 Crafting, construction, property | Not started | - |
@@ -22,7 +22,7 @@ WP1 to WP3 are complete. Start WP4 (inventory and load).
 | 10 Optional rules and GM | Not started | - |
 | 11 Cross-era walkthroughs | Not started | - |
 
-Latest commit before this record: `387f5e12df8fb984426e06d56537fdd6abc7dfda`.
+Latest commit before this record: `1b838dc966a28b82aa278f75442457b78a7f13fc`.
 
 ## Verification evidence
 
@@ -47,6 +47,12 @@ Checks were run as desk walkthroughs and arithmetic recomputation. No human play
 - Training hours for complexities 1 to 7 match the doubling formula and the MC-03 and Competencies tables; CDR and slot charts recomputed.
 - 550 catalogue entries: 184 with prerequisites, no missing ID, no cycle, no prerequisite from a later-era group. 549 individual assessment rows plus the G-100 supporting record; 25 families.
 - Language ratings, training hours (920 per modality, 3,680 for four), assessment outcomes, G-099 second application and CCDD-22 routes each have inputs, rule and outcome.
+
+### WP4
+
+- Band boundaries: exactly 50, 75 and 100 percent stay in the lower band; capacity examples for STR 30, 50 and 80 and the 1,058 oz boundary recomputed.
+- All 352 occupations, ordinary and well-supported totals (mass in ounces and kilograms, price range) recomputed from catalogue items; 704 totals match. EQ-146 remains unpriced in O-080 as recorded.
+- Seven era pregen kit masses recomputed from the heaviest catalogue model.
 
 ## Carried to later phases
 
