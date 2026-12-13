@@ -6,19 +6,19 @@
 
 **GM ONLY — BEGIN**
 
-**NONCANONICAL — PLAYTEST ONLY.** File 08 is in Pregenerated Characters. Share only player-facing sheets. Scene A2.2 is absent from this copy.
+**NONCANONICAL — PLAYTEST ONLY.** File 08 is in Pregenerated Characters. Share only player-facing sheets. Scene A2.2 is a Proposed replacement; the original scene is not in this copy.
 
 ### Facilitator schedule and continuity
 
 | Session | Planned minutes | Compared with three hours |
 |---|---:|---|
 | A1 | 190 | 10 over with A1.3 parallel to A1.2. The existing 15-minute interview option brings this to 180. |
-| A2 | 130 retained | Incomplete. No time or coverage assigned to A2.2. |
+| A2 | 160 (130 retained + 30 Proposed A2.2) | 20 under |
 | B1 | 200 | 20 over |
 | C1 | 210 | 30 over |
 | C2 | 185 | 5 over |
 
-Allow for the listed estimates or record where play paused. Record actual times separately. Skip A2.2. Use A2.3 only with its stated starting condition and sufficient injury information for F13. Mark any missing prerequisites or dependent exercises untested. Do not infer an encounter result.
+Allow for the listed estimates or record where play paused. Record actual times separately. Use A2.3 only with its stated starting condition and sufficient injury information for F13. Mark any missing prerequisites or dependent exercises untested. Do not infer an encounter result.
 
 **C1–C2 fixture assumption.** Before departure record the actual travelers, opening supplies and planned outbound travel days d within the four-day round trip. Count a hired NPC only if traveling. Three travelers need 12 traveler-days of ordinary provision and four need 16. Project both legs, then debit only elapsed days under F20. Carry the same roster, date, stock, funds, shortages and travel-day number across sessions. Apply the day-three filter event once on whichever leg reaches it. Track delays and work at the settlement separately on the same calendar, including their consumption. Record actual changes of party size when they occur.
 
@@ -119,7 +119,7 @@ Stop at the time limit even mid-scene. Write down the state so the next session 
 | # | Scene (minutes) | Setup and decision points | Canonical rules | Expected mechanical procedure | Observation checkpoints |
 |---|---|---|---|---|---|
 | A2.1 | Recap and bookkeeping (15) | Restore the A1 sheets and ledger; month line per F18A | F18A Lifestyle and Income Calibration §"0. Simple monthly model" | Month line recalculated once | Time; errors |
-| A2.2 | Scene omitted from this transfer | | | | |
+| A2.2 | **Proposed replacement:** tense encounter (30) | An unnamed opponent stands in the group's way. The players choose to talk, withdraw or contest | [Time and Actions](../Rules%20and%20Mechanics/Time%20and%20Actions.md) §"4.1 Initiative roll (D20)"; [Combat](../Rules%20and%20Mechanics/Combat.md) §"Encounter procedure" and §"Resolution" | If it becomes a contest: initiative, declarations, opposed checks and harm as written, for at most three rounds; it ends on withdrawal or agreement | Whether the round order and the ways out were clear; time taken |
 | A2.3 | Injury and stabilization (25) | A player character reaches zero HP; a teammate attempts stabilization | GM 03 INJURY AND RECOVERY REFERENCE §"At zero HP"; F13 [Injuries and Recovery](../Rules%20and%20Mechanics/Injuries%20and%20Recovery.md) §"Saving a fallen teammate (existing stabilization rules)"; same file §"Zero HP and deterioration" | Severity from harm after protection; teammate Medicine check; instability and deterioration intervals as written | Whether the table understood what zero HP means; C9a lethality note |
 | A2.4 | Psychological consequence (20) | A meaningful pressure event follows the encounter | GM 04 STRESS AND PSYCHOLOGICAL PRESSURE REFERENCE §"2. Meaningful pressure event: one WIL check"; same file §"3. Apply the current band"; F14 Psychological Mechanics §"Pressure and resilience" | One WIL check; apply the band; optional major event only with the table's consent (GM-16) | Comfort level; content boundaries respected |
 | A2.5 | Recovery and treatment (25) | Advance days: care and rest; one infection check if the GM names a dirty wound | F13 Damage Injuries and Recovery §"Recovery"; GM 03 INJURY AND RECOVERY REFERENCE §"Recovery"; F20A Disease Catalogue | Recovery at the printed daily rate when eligible; care adds as printed; record days | C5b: does the pace suit the clock? |
@@ -255,7 +255,7 @@ The recovery rule is in the manifest (`moduleLifecycle.recoveryPolicy`): explici
 
 ### 1. Core (Track A) reference
 - Check: D100 roll-under against skill; difficulty and modifiers per GM-01 (GM 01 DIFFICULTY AND CHECKS REFERENCE).
-- A2.2 excluded. GM-02 availability is unconfirmed. Use F13 in Injuries and Recovery for the separate A2.3 exercise.
+- A2.2 uses the Proposed replacement above with the Combat and Time and Actions rules; GM-02 is not required. Use F13 in Injuries and Recovery for the separate A2.3 exercise.
 - Zero HP and recovery: GM-03 §"At zero HP", §"Recovery".
 - Pressure: GM-04 §"2. Meaningful pressure event: one WIL check", §"3. Apply the current band".
 - Investigation: GM-06; social: GM-07; desk summary: GM-15 §"1. Desk reference: one task in six steps".
@@ -317,7 +317,7 @@ A day with at least half a ration counts as supplied. Four consecutive fully sup
 | Social | A1.5 | B1.7 | C1.5 |
 | Equipment and purchasing | A1.6 | B1.4, B1.5 | C1.2, C1.5 |
 | GM adjudication | A1.6, A1.7 | all | all |
-| Initiative and combat | A2.2 excluded, untested | not run | not run |
+| Initiative and combat | A2.2 (Proposed replacement), not yet run | not run | not run |
 | Injury, medical, recovery | A2.3 and A2.5 if supported | B1.3 (treating the wounded NPC) | not run |
 | Psychological consequences | A2.4 if supported | not run | not run |
 | Advancement and training | A2.6 | not run | not run |
@@ -336,7 +336,7 @@ A day with at least half a ration counts as supplied. Four consecutive fully sup
 | RF-105 | Corrected 2026-12-09 (wording only): GM-09 and F28 now describe the Standard whole-day lookup. The Quick Start and Casual labels and some historical notes may still say ticks | The package uses the whole-day lookup; the GM notes any older tick wording a participant reads |
 | RF-12 | C5 approves verified food records only | Use F20A Agriculture §5c-i for matching items. Leave unsupported yields open |
 | Proposed | Proposed options from F19A, F19C and F19D, F20A (Disease) granular procedures, F23A helpers and F28A Resolve numbers are off | Not exercised |
-| No human evidence | C5b recovery pacing, C9a low-HP lethality, S3c Dead Zone starting advantage are open | A2.5 and C1.2 can inform recovery and starting resources. A2.2 is excluded. A2.3 cannot establish encounter lethality |
+| No human evidence | C5b recovery pacing, C9a low-HP lethality, S3c Dead Zone starting advantage are open | A2.5 and C1.2 can inform recovery and starting resources. A2.2 is a Proposed replacement and has not been run. A2.3 cannot establish encounter lethality |
 
 ### 3. Remaining preparation before scheduling
 1. Recruit 3 players for Core and for Signal Lost and 3 or 4 for Dead Zone; at least one independent GM who has not authored the rules.
