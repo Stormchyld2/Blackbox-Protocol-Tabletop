@@ -2737,3 +2737,39 @@ Also recorded: FW-001 to FW-024 class, profile, loads, feed and tags (checked ro
 | AR-16 | `F12B-Conditions-Area-Effects-and-Vehicles.md` is recorded as holding an approved area-effect rule, and its omitted sections may cover collisions. It was outside this authorization, so the two Proposed rules above are unreconciled | Authorize a read of F12B at the pinned revision, or accept the two Proposed rules |
 
 Verification covered the changed files only: internal links, whitespace and the weapon table comparison. No human playtest was performed.
+
+## Phase 1 AR-16: F12B reconciliation (2026-12-13)
+
+Current finding status. Earlier sections remain as history. Phase 1 is **not** closed and needs explicit author approval. Phase 2 has not begun.
+
+The author authorized a read-only review of `F12B-Conditions-Area-Effects-and-Vehicles.md` at `c7802a998b21f92d883dadb69f96e56fb7d1db89`; its path there is `Rules/Combat-and-Health/`. No other source file was read and the source was not modified.
+
+### Progress accounting
+
+| Measure | Count | Identifiers |
+|---|---:|---|
+| Open at the start | 1 | AR-16 |
+| Resolved | 1 | AR-16 |
+| New unique findings | 1 | AR-17 |
+| Reopened | 0 | None |
+| Open at the end | 1 | AR-17 |
+| Net reduction | 0 | |
+
+### AR-16 evidence
+
+| Earlier Proposed rule | Disposition |
+|---|---|
+| Area effects: DEX evasion success avoids | Replaced by the approved one-roll procedure, evasion ladder, distance falloff, cover, armor, riders and effect classes |
+| Vehicle collision: occupants use their own armor | Replaced by the approved collision procedure; worn armor does not mitigate |
+
+Also recorded: weapon-linked conditions, shooting from a vehicle, attacking a vehicle and ramming. Conditions, vehicle records, driving and Hull states already matched the source. Balance figures, test references and the judgment register were not transferred. The source states that explosive entries are abstract game classes with no construction or deployment detail.
+
+**Suppress check.** The Proposed resolution agrees with the approved Suppressed condition (F12B), its load cost and area (F12A), the one-main-action economy and the unlisted-action rule (F11A). No conflict was found with those.
+
+### Open
+
+| ID | Finding | Decision needed |
+|---|---|---|
+| AR-17 | F12A refers to an existing "F12 Suppress" rule. That rule is in `F12-Combat.md`, is not in this vault and was outside this authorization, so the Proposed resolution cannot be confirmed as having no approved equivalent | Authorize a read of the Suppress passage in `Rules/Combat-and-Health/F12-Combat.md`, or accept the Proposed resolution |
+
+Verification: internal links, whitespace and a line comparison of the transferred F12B text. No human playtest was performed.

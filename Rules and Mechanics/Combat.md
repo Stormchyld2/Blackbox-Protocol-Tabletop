@@ -1,6 +1,6 @@
 # Combat
 
-Tabletop combat rules for this vault. Detailed equipment tables, per-model statistics and operational examples are permanently outside the tabletop scope (author decision, 2026-12-13); the approved abstract F12A values are recorded here, and any remaining stand-in is clearly marked **Proposed**. Existing approval states are unchanged.
+Tabletop combat rules for this vault. Operational examples and real-world weapon detail are permanently outside the tabletop scope (author decision, 2026-12-13). The approved abstract F12A and F12B values, including the fictional firearm entries, are recorded here; any remaining stand-in is clearly marked **Proposed**.
 
 Source: [Rules/Combat-and-Health/F12-Combat.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Rules/Combat-and-Health/F12-Combat.md) · blob `d083350a4e316d9e64b6fbeda8d585f18229e8a1`.
 
@@ -18,14 +18,7 @@ One D100 using existing relevant skill, contextual attribute adjustment, highest
 On a successful harmful action, roll **one D20** for base harm: 1–5 = 1, 6–10 = 2, 11–15 = 3, 16–20 = 4. Add harm-profile adjustment **Low +0 / Moderate +1 / High +2 / Extreme +3** and degree bonus **standard +0 / strong +1 / exceptional +2 / critical +3**; subtract applicable armor **0–3 once**. **Stacked armor (approved by Jason 2026-11-30, playtest required):** a character wearing several armor pieces adds their armor ratings, capped at **3** total, and subtracts that single total once per hit; pieces count only where each genuinely protects against the harm type. Penetrating harm before the current-HP clamp = max(0, base harm + profile adjustment + degree bonus − armor), where armor is the capped stacked total. No D4/D6/D8/D10 dice, no minimum penetrating damage, extra harm die or armor roll. Environmental harm uses the same D20 conversion and profile adjustment without a degree bonus unless specified. F13 owns HP clamp, injury classification and care. Feasible genuinely noninjurious effects use stamina rather than HP; declaration alone cannot make harmful acts harmless. Zero stamina blocks strenuous activity, no automatic HP conversion. Advanced fictional functional objective may use existing -20 modifier and temporary condition instead of additional harm; no anatomical tables. Simulation tracks equipment state only on explicit wear events. F17 owns equipment assignments.
 
 ## Companion numbers and conditions (approved 2026-11-30; playtest required)
-Weapon, range, ammunition and armor values are in **F12A**, later in this file. Conditions and vehicle records are in **F12B**, later in this file.
-
-## Area effects and collisions
-
-**Proposed (2026-12-13; playtest required).** The approved F12B area-effect rule is not in this vault; these stand in until it is reconciled.
-
-- **Area effects.** Before rolling, the GM declares which participants are exposed and the harm profile. An exposed participant who is aware and can reach cover may spend their reaction on a DEX evasion check; success avoids the effect. Each other exposed participant takes one D20 environmental harm roll, with armor once and no degree bonus.
-- **Vehicle collision.** Use the vehicle's speed class as the harm profile. Make one D20 environmental harm roll and apply it to Hull and to each occupant separately, each with its own armor, without a degree bonus.
+Weapon, range, ammunition and armor values are in **F12A**, later in this file. Conditions, area effects and vehicle combat are in **F12B**, later in this file.
 
 ## Modes and records
 Standard abstract positions and most consequential condition; Advanced distance and conditions; Simulation equipment and resource records, same checks. Encounter sheet: participant ID, initiative, awareness, position, action usage, declared intent, target, modifiers, roll/category, opposition, abstract harm, protection, pool change, condition reference, elapsed time. GM adjudicates incompatible simultaneous actions. No automatic morale roll; F14/F16 govern pressure and social consequences.
@@ -162,7 +155,7 @@ Handguns are one-handed; other ranged weapons need two hands. There is no hit-lo
 
 A weapon that cannot spend the loads an action needs cannot take that action, and a reload never exceeds capacity or the loads held. A relevant critical failure may jam or empty the weapon, costing a main action to clear; it is not automatic breakage. A Suppress from a support weapon may cover up to the near band; other weapons cover one engaged band or a doorway, corridor or window.
 
-**Proposed (playtest required):** Suppress takes the main action, with no attack roll or harm; participants in the covered area have the Suppressed condition until the shooter's next turn.
+**Proposed (playtest required):** Suppress takes the main action, with no attack roll or harm; participants in the covered area have the Suppressed condition (F12B: −10 to attacks) until the shooter's next turn.
 
 ### Armor
 
@@ -187,7 +180,7 @@ Fictional tabletop reference. Companion to F12, F12A, F13 and F14. **Status: App
 
 **Marking.** *(P)* marks a judgment call; Jason approved every (P) as drafted on 2026-11-30 (Section 5). The marker stays so playtests know which values were design choices.
 
-Conditions and vehicle records follow later in this file under F12B; area effects and collisions use the Proposed rules above.
+Conditions, area effects and vehicle combat follow later in this file under F12B.
 
 ---
 
@@ -235,7 +228,7 @@ The number of hits is capped by the number of minor NPCs who can reach the targe
 
 **Why this is not a bonus.** The NPC Group does not get a numeric bonus to hit. It gets *more chances to land harm when it wins*, in proportion to its size, and a defender's single reaction still opposes it. A single defender facing four minor NPCs faces the same attack check as one minor NPC but a larger expected harm result.
 
-**NPC Group attrition.** When the NPC Group takes harm, each hit that gets through removes **one minor NPC** (one-hit rule). Area effects (see the area-effect rule above) remove any minor NPC inside the area on a hit. Suppress (F12) pins an NPC Group like any group.
+**NPC Group attrition.** When the NPC Group takes harm, each hit that gets through removes **one minor NPC** (one-hit rule). Area effects (F12B section 2) remove any minor NPC inside the area on a hit. Suppress (F12) pins an NPC Group like any group.
 
 **Mixed groups.** A mixed group may be divided into NPC Groups by relevant equipment or capabilities. A named NPC leader acts separately.
 
@@ -304,9 +297,9 @@ Items 4–6 are retained as approved for provisional tabletop use during publica
 
 ---
 
-## F12B — Conditions and vehicle records
+## F12B — Conditions, area effects and vehicle records
 
-**Approved 2026-11-30. Playtesting required.** The (P) markers identify approved judgment calls. The penalty order below carries the later author decision.
+**Approved 2026-11-30. Playtesting required.** Covers conditions, area effects and vehicle combat. The (P) markers identify approved judgment calls. The penalty order below carries the later author decision.
 
 ### 1. Conditions
 
@@ -337,7 +330,40 @@ A condition is a short-lived state with a fixed effect, a cause and an end. Cond
 - An adjacent character can use a main action to wake a character put to sleep or stunned by a non-injury cause; this is routine unless a drug or poison is involved, in which case the exposure rules (F13) apply. Waking an unstable unconscious character needs stabilization first.
 - Nonlethal intent still follows F12: noninjurious effects spend stamina, not HP, and "knocked out" by declaration alone is not a harm substitute.
 
-### 4. Vehicle records, driving and Hull states
+### 2. Area effects (one rule)
+
+An area effect is any source that harms or affects everyone in a region: an explosive, a fire burst, a flare, a gas release, a collapsing structure. Use this one procedure.
+
+**Record.** Each effect has a *Profile* (Low to Extreme, or none for non-harm effects), a *Reach* (**Contained** = the origin's engaged band; **Wide** = engaged and near; **Massive** = engaged, near and far) and any *Rider* (a condition or fire).
+
+**Procedure.**
+1. Place the origin in a band. For a thrown or launched device, the placer makes one Athletics or Firearms check at the ordinary difficulty: on success it lands where intended; on failure the GM shifts the origin one band; on critical failure the GM chooses a worse spot, possibly the placer's own band. Timed effects trigger at the start of the placer's next turn; instant effects trigger when placed. Anyone may spend movement before a timed trigger.
+2. Roll **one D20 once** for the whole effect: base harm 1–4, plus the Profile adjustment. This is the **effect total**.
+3. Every character, NPC or object in Reach checks **one D100 evasion** (DEX, as a reaction; the usual one reaction per round). The difficulty is the GM's R03 choice, standard by default. Partial cover is +10 and substantial cover is +20 on this check (cover helps here instead of penalizing an attacker). Complete obstruction means the target is unaffected by the direct effect.
+4. Outcome (the same ladder as F13 exposure): **strong or better**, no harm; **standard success**, half the effect total, rounded down; **failure**, the full effect total; **critical failure**, the full effect total and the GM may add a condition from Section 1 (no extra harm).
+5. Distance: targets in the origin's band take the Profile as given. Each band farther lowers the Profile one step (Low steps to none). Apply this before halving.
+6. Subtract armor once, only if it protects against the harm type (explosive and fire effects: Impact or Fire and heat as the entry says). No degree bonus on area effects.
+7. Riders: a fire rider sets failing targets **Burning**; a flash rider and smoke rider resolve as in the table.
+
+| Effect class | Profile | Reach | Rider |
+|---|---|---|---|
+| Flash and noise device | none | Wide | Strong+: unaffected. Standard: Dazed. Failure: Dazed, Blinded and Deafened. |
+| Smoke or obscurant | none | Wide | Area becomes Dark for ten rounds; ordinary sight rules apply. |
+| Fragmentation device | High | Wide | None. |
+| Incendiary or fuel burst | High | Contained | Failure: Burning; the area becomes a fire hazard until it burns out. |
+| Demolition charge | Extreme | Wide | Against vehicles and structures the effect total is doubled before armor. (P) |
+| Hazard explosion (fuel fire, H-11) | High to Extreme by scale | GM sets | As the hazard entry. |
+| Gas or toxin release | Per exposure | GM sets | Use the F13 exposure rule instead for intervals. |
+
+Witnessing a large effect is a distinct pressure event for F14; the GM declares moderate (10) or high (20) intensity. This pack adds no stress rule of its own.
+
+### 3. Weapon-linked conditions
+
+Called shots do not exist. The Advanced functional objective option (F12, −20) remains: shooting out a tire or an engine, binding hands, or blinding a lamp gives a temporary functional condition instead of extra harm. Vehicle-specific objectives are in Section 4.
+
+### 4. Vehicle combat
+
+Vehicles use the F12 chase rules and hazard H-12; Vehicle Operation is the driving skill, and passengers use their own skills. Animals and riders use the animal's Health and the same rules where applicable.
 
 **Vehicle record.** A vehicle has a **Hull** pool (integer, like HP), a **Hull armor** 0–3 (against Projectile and Impact only), a **speed class** (Slow = Low, Urban = Moderate, Road = High, Highway = Extreme, used for collision harm), and whether it is **enclosed** or **open**.
 
@@ -359,7 +385,20 @@ All values are approved judgment calls (P), on the same 2–20 range as characte
 
 **Hull states.** At half Hull or less the vehicle is **damaged**: −10 to Vehicle Operation. At zero Hull it is **disabled**: it coasts to a stop within the round and the chase ends; repair uses F21 and Mechanics. Wrecked (not repairable by ordinary means) is a GM judgment for demolition and fire. Hull recovers only through repair.
 
+**Shooting from a vehicle.** A passenger attacks with their weapon at −20 from a moving vehicle (−10 if the vehicle is Slow, no penalty if stationary). The driver cannot make a ranged attack from a moving vehicle with a two-handed weapon; a one-handed weapon takes the same penalty and costs the driver's main action. (P)
+
+**Attacking a vehicle.** The vehicle is a large object: attack difficulty is favorable (+10) at near and standard at far. A moving vehicle's driver may use the reaction on Vehicle Operation as the defense check. On a hit, roll harm normally; subtract Hull armor if the damage is Projectile or Impact; the result reduces Hull. Occupants are *not* harmed by an attack on the vehicle itself; an attack aimed at occupants takes the cover rule: partial cover (−10) for enclosed vehicles, none for open. A functional-objective attack (−20) can disable wheels, an engine or steering instead of dealing Hull harm. (P)
+
+**Ramming and collisions.** At engaged range a driver may use a main action to ram or sideswipe: opposed Vehicle Operation against the defender's reaction. The attacker wins on the ordinary rule. Collisions and crashes (losing control after a critical failure, a ram, hitting an obstacle) resolve with the F12 environmental harm procedure:
+
+1. **Profile by speed class:** Slow Low, Urban Moderate, Road High, Highway Extreme (H-12). A sideswipe or same-direction ram uses one class lower (minimum Low); a head-on or fixed-obstacle collision uses the current class.
+2. Roll **one D20** for the whole collision. Each vehicle takes the profile result against its Hull, minus Hull armor. If one vehicle's Hull exceeds the other's by 6 or more, the smaller vehicle takes +1 profile step (maximum Extreme) and the larger takes −1 (minimum Low). (P)
+3. **Occupants** take the same result: enclosed vehicle, one profile step lower (minimum Low); open vehicle, the full result. Worn armor does not mitigate a collision (F13 falls rule). No evasion check, no degree bonus.
+4. Fuel fire after a severe collision is the GM's call under hazard H-11 and then uses Section 2.
+
 Vehicle damage never double-counts: harm to Hull and harm to occupants are separate events from one roll.
+
+Area effects and these vehicle procedures were recovered 2026-12-13 from [F12B](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Rules/Combat-and-Health/F12B-Conditions-Area-Effects-and-Vehicles.md); approved 2026-11-30, playtest required.
 
 
 ---
