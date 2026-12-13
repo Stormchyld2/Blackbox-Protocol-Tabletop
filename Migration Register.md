@@ -2882,13 +2882,16 @@ Maintained during Phase 2 execution (authorized 2026-12-13). This is the single 
 | P2-025 | 9 | Medium | Helper price was undefined for a hirer with no daily earning | Proposed fallback to a comparable recorded wage | Resolved | Factions and Followers F23A section 3 |
 | P2-026 | 9 | Low | Faction split, merger and disputed ownership listed as open with no procedure | Proposed single-owner procedure | Resolved | Factions and Followers F23 |
 | P2-027 | 9 | Low | Indicator limits and repeated same-instant triggers had no stated outcome | Proposed clamp and once-per-instant rule | Resolved | World Simulation F24 update cycle |
+| P2-028 | 10 | Medium | No single statement of each optional module's prerequisites, conflicts and fallback when off | Compiled closure table from the owning rules; unstated fallbacks marked Proposed | Resolved | Optional Rules F28.9 |
+| P2-029 | 10 | Low | Resolve option B pointed to section 4 but the module is section 5 | Correct the reference | Resolved | Optional Rules F28A section 3 |
 
-Progress: open at Phase 2 start 0; new 27; resolved 27; reopened 0; open now 0.
+Progress: open at Phase 2 start 0; new 29; resolved 29; reopened 0; open now 0.
 
 ### Author decisions
 
 | ID | Question | Interim handling | Affects |
 |---|---|---|---|
+| D-P2-08 | Confirm the Proposed fallbacks in the optional module closure table, in particular no load penalty when F17A encumbrance is off | Table in place, fallbacks marked Proposed | Optional Rules F28.9; WP10 |
 | D-P2-07 | Confirm the WP9 Proposed clarifications: alert states, heist preparation step, legal clock, helper wage fallback, faction splits, indicator and trigger limits | Proposed text in place | Investigation, Social Interaction, Factions, World Simulation; WP9 |
 | D-P2-03 | Confirm F19B speeds over the older travel table. F19B gives 60 km/h on an intact road; the older table gave 60 mph on a highway. Should motorway travel be faster than 60 km/h? | F19B governs | Travel and Environment; WP8 |
 | D-P2-04 | Confirm the D-04 wound infection procedure | Proposed: daily until a successful Medicine check, then two further intervals | Disease section 5; WP8 |

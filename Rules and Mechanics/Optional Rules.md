@@ -873,6 +873,37 @@ The first cross-check of the detailed six-preset sections (F28.1–F28.8) agains
 
 Before changing a preset, check the owning rules and layer precedence, module approval, era, inputs, records, dependencies, conflicts, event ownership, continuity and disclosure. GM reviews affected characters, records, events and history and approves at a meaningful boundary.
 
+### Optional module closure table (compiled 2026-12-13)
+This table gathers what the owning rules already say. It approves and activates nothing; each module keeps its recorded status. Where an owner stated no fallback, the fallback here is **Proposed, playtest required**. A module that is off has no hidden default.
+
+| Module | Needs | Conflicts or limits | When off |
+|---|---|---|---|
+| R02 push | A failed, non-critical check | Once per check | The result stands |
+| R04 circumstance D20 | An independent uncertainty declared before the D100 | Not on every check | No circumstance roll |
+| F07A Gentle death or No death | Agreement recorded before play; F13 | One of the two, not both | Standard mortality (F13) |
+| F10 disuse review | Advanced, Simulation or Custom; F10 records | None stated | No disuse review |
+| F12C force clashes | GM choice; F12 | Player characters are never abstracted | Resolve with F12, using NPC groups where useful |
+| F14 persistent conditions | Player and GM agreement | No automatic diagnosis | F14 stress bands only |
+| F16 standing modifier | A Supportive or Hostile band | Single modifier, never stacked | Standing is a cue only |
+| GM-18 starting rank table | An eligible appointment | Never rerolls an appointment | GM assigns rank |
+| F17A encumbrance | Item masses; effective STR | Apply a load class once | No load class or speed factor; GM judges what is feasible |
+| F18 Means 0–6 | Campaign-level choice | Excludes cash accounting and so F18B | Cash accounting |
+| F18B financing defaults | Cash accounting; seller access | Excludes Means; defaults are proposed | Terms are agreed and recorded for each offer |
+| F19A mounted numbers | A horse; F19 route | Horses only for riding | GM declares mounted speed and care under F19 |
+| F19C hazard procedure | F12, F13, F14 | No duplicate harm for one event | GM declares harm and checks under F12 and F13 |
+| F19D exploration applications | R01–R06, F19 | No new action economy | Ordinary checks |
+| F20A illness parameters and epidemic clock | An established exposure; table boundaries | Values are provisional (D6) | GM adjudicates illness with F13 resistance; outbreaks are F24 events |
+| F22A business demand roll | An operating business record | No passive or duplicate income | Only recorded transactions pay |
+| F23 progress clocks | A declared positive-integer target | A clock never replaces prerequisites | Record milestones only |
+| F23A helpers | Custom playtest agreement; F16 standing | Proposed; no preset activates it | Helpers are ordinary GM-run NPCs, with no command limit or price ratios |
+| F25 anomalies | Session Zero consent and boundaries | Off by default in every preset | Grounded play, complete without them |
+| F26 collapse overlays | Campaign choice | No forced era transition | The era is unchanged |
+| F27 homebrew | Validated package, preview, GM approval | Competing same-layer overrides block activation | Official layer only |
+| F28A Resolve | Custom playtest agreement at Session Zero | Individual or Team, never both; no preset activates it | Push and assistance only |
+| F28B dials | Campaign agreement | Forgiving does not switch on Resolve | Tense tone and Standard lethality |
+
+Turning any module off follows the event continuity rule in F28.12.
+
 ### Consolidation disposition
 
 - **F28-A inventory:** all eight planned source-family blocks A.1–A.8 are recorded. This closes the planned inventory pass, subject to the cross-system audit and source corrections below.
@@ -1017,7 +1048,7 @@ Push is already a risk-for-reroll valve. What the game lacks is a way for a *pla
 | Option | What it is | For | Against |
 |---|---|---|---|
 | **A. None** | Written down as a deliberate choice. Push, assistance and recoverable stress are the safety valves. | No new bookkeeping. Keeps the grounded thriller tone and the D100 probabilities in R06 intact. Matches canon that failure has costs but never kills the story. | A player at a crucial roll has only Push. No way to reward a character taking on a complication. |
-| **B. Optional Resolve module** (section 4) | A small per-session pool. Spend one for +10 before a roll or to halve one stress gain. | Gives players one deliberate lever. Bounded and refreshes, so it never builds into permanent power. | One more thing to track. Pushes outcomes toward success. |
+| **B. Optional Resolve module** (section 5) | A small per-session pool. Spend one for +10 before a roll or to halve one stress gain. | Gives players one deliberate lever. Bounded and refreshes, so it never builds into permanent power. | One more thing to track. Pushes outcomes toward success. |
 | **C. Core hero point** | Every character always has Resolve and it is part of the rules text. | The most consistent with other games. | Changes the core probabilities. Weakens the tension the game is built on. |
 
 ## 4. Decision (approved by Jason, 2026-11-30)

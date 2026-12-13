@@ -4,7 +4,7 @@ Continuation record for Phase 2 mechanical validation (authorized 2026-12-13). R
 
 ## Continuation point
 
-WP1 to WP9 are complete. Start WP10 (optional rules and GM procedures).
+WP1 to WP10 are complete. Start WP11 (cross-era desk walkthroughs), then final deliverables.
 
 ## Work packages
 
@@ -19,10 +19,10 @@ WP1 to WP9 are complete. Start WP10 (optional rules and GM procedures).
 | 7 Crafting, construction, property | Complete | see git log |
 | 8 Agriculture, survival, disease, travel | Complete | see git log |
 | 9 Campaign layers | Complete | see git log |
-| 10 Optional rules and GM | Not started | - |
+| 10 Optional rules and GM procedures | Complete | see git log |
 | 11 Cross-era walkthroughs | Not started | - |
 
-Latest commit before this record: `7413f9f5764043cf483f03a50a08cdaa38a509e9`.
+Latest commit before this record: `37dfd6ea6a68005f84fceaddfc90fcf0538c520b`.
 
 ## Verification evidence
 
@@ -84,6 +84,11 @@ Checks were run as desk walkthroughs and arithmetic recomputation. No human play
 
 - Standing bands cover every integer from -10 to +10; project targets 4/6/8/12 and the untiered 5-step case are defined; command limit and helper figures recomputed; era eligibility counts match the twelve indicators and four essentials.
 - Missed clue, barrier, intrusion, operation, social approach, legal consequence, faction project and world turn walked through; each clock and project now has one advance per cause and a defined end.
+
+### WP10
+
+- Twelve NPC archetypes: attribute totals, derived values and tier targets recomputed; eleven D20 tables cover 1 to 20; GM-17 bands and joint probability recomputed.
+- Presets, optional modules, layer precedence, incompatible pairs, mid-campaign change and Resolve empty, full and refresh states walked through.
 
 ## Carried to later phases
 
