@@ -113,12 +113,14 @@ Use the existing development and extended-task trackers; no new form is necessar
 | 6 | 400 | 4 | IV |
 | 7 | 1,200 | 6 | V |
 
-| Construction size | Labor hours | Max crew |
+| Construction size (Dead Zone base) | Labor hours | Max crew |
 |---|---:|---:|
 | Small | 40 | 2 |
-| Medium | 400 | 6 |
-| Large | 2,000 | 12 |
-| Major | 8,000+ | 30 |
+| Medium | 400 | 4 |
+| Large | 2,000 | 8 |
+| Major | 8,000+ | 12 to 20, by ladder scale |
+
+The F22D ladder governs crews (author decision 2026-12-09, RF-47). Read the era hours first; the scale read sets the crew maximum (Construction sections 6.5b and 6.5c).
 
 Apply declared prerequisites, capacity, actual worker hours, elapsed minimum and material commitments. Construction elapsed days = labor / (crew × actual hours/day; default 8); Large/Major use stages. Completion is not automatic service: F22 limits operation by installed, staffing and input capacity. Qualified routine crafting can choose guaranteed Standard. For rolled workmanship use F21's approved roll-under table: on success, Exceptional first at L3/4/5 on rolls ≤6/11/16; otherwise Superior at L2+ with margin ≥ceil(0.35T), Standard at margin ≥ceil(0.15T), otherwise Basic. Natural 100 fails; tier gates remain. These values are approved but require playtest; historical roll-high tables are not operational.
 

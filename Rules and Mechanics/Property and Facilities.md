@@ -437,7 +437,7 @@ Purchase, rental, lease, custody, cooperative ownership, labor agreements and re
 | industrial hall | 198218 | 26264 | 29485 | 13725 | 1818 | 2041 | 363.6 (1.37) |
 | workshop | 22024 | 3010 | 3413 | 1525 | 208 | 236 | 41.6 (0.16) |
 
-Condition 0.65 lowers the rent by about 11%; the market state 1.5 raises it by 50%. The industrial hall serves 24 worker-stations, so its rent is shared among its workers or a cooperative; one tenant household cannot bear it.
+Condition 0.65 lowers the rent by 35% for a qualifying residence (no upkeep term, section 12; family house 991 to 644) and by less where upkeep is charged (barn 4,791 to 4,271, about 11%); the market state 1.5 raises it by 50%. The industrial hall serves 24 worker-stations, so its rent is shared among its workers or a cooperative; one tenant household cannot bear it.
 
 ## 5. Dead Zone land use value
 A cultivated acre yields about 576 net rations in the F20A mix (60% grain, 20% potatoes, 20% beans). A landlord share of 25% (P) gives a use value of **144 BVU per acre per year** at 1 BVU per ration. This is high next to the wage scale (a field laborer earns 3 BVU a day) because one ration is the unit of both: the wage scale and the ration anchor imply that land is worth far more than labor. This is reported, not resolved; the share is the adjustable parameter.

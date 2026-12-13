@@ -68,7 +68,7 @@ Labor hours = typical floor area x hours per square foot x complexity factor.
 
 | Facility | Typical area (sq ft) | Factor | Labor hours | Mechanized comparison | Scale | Crew max | Full-crew workdays (exact ratio and estimate) | Annual upkeep hours (F22C) |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Shelter hut | 150 | 0.75 | 225 | 92 | 6 | 4 | 225 / 32 ≈ 7.0 | 22 |
+| Shelter hut | 150 | 0.75 | 225 | 92 | 6 | 4 | 225 / 32 ≈ 7.0 | 22.5 |
 | Small dwelling | 400 | 1.00 | 800 | 328 | 7 | 6 | 800 / 48 ≈ 16.7 | 80 |
 | Family house | 1,000 | 1.00 | 2,000 | 820 | 8 | 8 | 2000 / 64 ≈ 31.2 | 200 |
 | Granary or storage | 600 | 0.75 | 900 | 369 | 7 | 6 | 900 / 48 ≈ 18.8 | 90 |

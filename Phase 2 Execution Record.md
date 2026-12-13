@@ -4,7 +4,7 @@ Continuation record for Phase 2 mechanical validation (authorized 2026-12-13). R
 
 ## Continuation point
 
-WP1 to WP6 are complete. Start WP7 (crafting, construction, property).
+WP1 to WP7 are complete. Start WP8 (agriculture, survival, disease, travel).
 
 ## Work packages
 
@@ -16,13 +16,13 @@ WP1 to WP6 are complete. Start WP7 (crafting, construction, property).
 | 4 Inventory and load | Complete | see git log |
 | 5 Encounters | Complete | see git log |
 | 6 Economy and trade | Complete | see git log |
-| 7 Crafting, construction, property | Not started | - |
+| 7 Crafting, construction, property | Complete | see git log |
 | 8 Agriculture, survival, disease, travel | Not started | - |
 | 9 Campaign layers | Not started | - |
 | 10 Optional rules and GM | Not started | - |
 | 11 Cross-era walkthroughs | Not started | - |
 
-Latest commit before this record: `18fe55c5f0a9ff8faefba3bb160089c541773b89`.
+Latest commit before this record: `df293b4c9eb1f4e53f5ddeda451b3b594daf62f9`.
 
 ## Verification evidence
 
@@ -66,6 +66,13 @@ Checks were run as desk walkthroughs and arithmetic recomputation. No human play
 - All 198 household affordability and poor-year rows and 39 converted food price rows recomputed; 3 rows are unresolved or not applicable with stated reasons.
 - F18C validation cases, lifestyle and financing examples, transaction fixtures and the cross-era paper reconciliation example recomputed; all match.
 - Zero, exact and insufficient funds, stock limits, held barter, unavailable stock and financing each end in a defined money, stock and ownership state.
+
+### WP7
+
+- All 50 proposed Core recipes checked: inputs, tools, output definitions, lead competencies and failure handling resolve. CR-BP-045 stays blocked from inventory as recorded.
+- Workmanship distribution at target 60 for levels 1 to 5 recomputed; all rows total 100.
+- Facility hours, 6.3b elapsed days, repair and restoration examples, maintenance backlog sequences, material budget table, capacity worked checks and rent table recomputed.
+- Partial days (7.03125), missing materials, unqualified lead, unusable property and storage reservation have defined outcomes (D8, D9, D10).
 
 ## Carried to later phases
 

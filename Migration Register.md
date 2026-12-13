@@ -2867,8 +2867,11 @@ Maintained during Phase 2 execution (authorized 2026-12-13). This is the single 
 | P2-010 | 5 | Medium | Attacking a vehicle gave difficulty at near and far but none at engaged range | Engaged uses the near value (+10), labelled Proposed | Resolved | Combat F12B section 4 |
 | P2-011 | 6 | Medium | GM-10 scarcity table and checkout addendum still gave x2 to x5 and x5 to x20 Signal Lost ranges, conflicting with the approved five market states (DR-20) | GM sheet shows the F18C states; old ranges marked superseded | Resolved | Economics and Trade GM-10 and addendum |
 | P2-012 | 6 | Low | F18 sent readers to F18B for category limits and merchant rate, which are in F18C; three F18B and F18C links and one F22G link pointed to files that do not exist in the vault | Point to the in-file sections | Resolved | Economics and Trade; Property and Facilities |
+| P2-013 | 7 | Medium | GM construction table still printed crews of 6, 12 and 30, superseded by the ladder (RF-47) | Show ladder crews 4, 8 and 12 to 20 | Resolved | Game Master Rules construction table; Construction 6.5b and 6.5c |
+| P2-014 | 7 | Low | Valuation finding said condition 0.65 lowers rent about 11 percent, computed before residential upkeep was removed | State 35 percent for a residence and about 11 percent for the barn | Resolved | Property and Facilities F22G section 4 |
+| P2-015 | 7 | Low | Shelter hut annual upkeep shown as 22 hours against the 10 percent rule on 225 hours | 22.5 | Resolved | Construction F22D section 2 |
 
-Progress: open at Phase 2 start 0; new 12; resolved 12; reopened 0; open now 0.
+Progress: open at Phase 2 start 0; new 15; resolved 15; reopened 0; open now 0.
 
 ### Author decisions
 
