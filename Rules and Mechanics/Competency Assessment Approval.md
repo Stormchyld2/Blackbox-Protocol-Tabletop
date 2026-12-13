@@ -78,6 +78,9 @@ These records describe evidence about a fictional character. The player is never
 | 24 | Documented scenario performance and assessor feedback | Identify expected outcomes, boundaries and assessment criteria for [discipline]. | Complete a guided scenario and record assessor feedback for [discipline]. | Complete an independent scenario meeting predefined outcomes for [discipline]. | Adapt to competing scenario constraints and justify decisions for [discipline]. | Pass two contrasting complex scenarios with reviewed outcomes and documented limitations for [discipline]. |
 | 25 | Lighting allocation ledger, runtime calculation and verified coverage plan | Identify essential lighting tasks, energy limits and safety constraints. | Prepare a guided lighting allocation and calculate expected runtime. | Independently allocate available lighting to required locations and demonstrate adequate coverage within energy limits. | Reallocate under equipment failure or reduced energy and reconcile the revised runtime ledger. | Validate two contrasting shortage scenarios with measured coverage, documented tradeoffs and consistent safety controls. |
 
+**Proposed family corrections (2026-12-13; playtest required).** The source bound these records to an evidence family that does not fit their scope, so the family is reassigned (source family in brackets). No level, hour, prerequisite or scope changed.
+SL-G-013 → 15 [16]; SL-G-014 → 12 [16]; SL-G-015 → 3 [16]; SL-G-016 → 7 [16]; SL-G-017 → 15 [16]; SL-G-018 → 15 [16]; SL-G-019 → 15 [16]; SL-G-020 → 8 [16]; G-186 → 22 [15]; G-198 → 7 [4]; G-159 → 8 [4]; G-060 → 12 [4]; DZ-P-017 → 10 [15]; DZ-P-018 → 7 [15]; P-137 → 7 [10]; P-139 → 7 [10]; P-140 → 7 [10].
+
 ### Competency records
 
 G-099 applies this record separately to each application (written translation, spoken interpretation). G-100 uses the [G-100 supporting record](Competencies.md#g-100-supporting-record) instead of a family row, because the source row described signing ability rather than interpretation.
@@ -220,8 +223,8 @@ G-099 applies this record separately to each application (written translation, s
 | DZ-P-014 | Settlement public works administration | 7 | Settlement public works oversight. | — |
 | DZ-P-015 | Reconstruction finance administration | 7 | Reconstruction budgets and fiscal oversight. | — |
 | DZ-P-016 | Industrial restart management | 15 | Industrial service restart coordination. | — |
-| DZ-P-017 | Metallurgical production engineering | 15 | Metallurgical production system evaluation. | — |
-| DZ-P-018 | Regional agricultural extension practice | 15 | Regional agricultural advice and education. | — |
+| DZ-P-017 | Metallurgical production engineering | 10 | Metallurgical production system evaluation. | — |
+| DZ-P-018 | Regional agricultural extension practice | 7 | Regional agricultural advice and education. | — |
 | DZ-P-019 | Seed bank administration | 15 | Seed bank program oversight. | — |
 | DZ-P-020 | Reconstruction supply network management | 15 | Regional reconstruction supply coordination. | — |
 | DZ-P-021 | Forestry management practice | 7 | Professional forest resource management. | — |
@@ -293,7 +296,7 @@ G-099 applies this record separately to each application (written translation, s
 | G-057 | Leatherworking | 4 | Leather product fabrication. | — |
 | G-058 | Adhesives and fastening | 4 | Joint and fastener selection. | — |
 | G-059 | Small appliance repair | 4 | Diagnosis and servicing of small powered household appliances. | — |
-| G-060 | Workshop safety | 4 | Workshop hazard control. | — |
+| G-060 | Workshop safety | 12 | Workshop hazard control. | — |
 | G-061 | Automotive maintenance | 5 | Routine vehicle servicing. | — |
 | G-062 | Small engine maintenance | 5 | Small motor servicing. | — |
 | G-063 | Diesel engine fundamentals | 5 | Diesel system recognition. | — |
@@ -392,7 +395,7 @@ G-099 applies this record separately to each application (written translation, s
 | G-156 | Journalism fundamentals | 4 | News reporting. | — |
 | G-157 | Music performance | 4 | Musical performance. | — |
 | G-158 | Visual arts | 4 | Visual art creation. | — |
-| G-159 | Media literacy | 4 | Media source evaluation. | — |
+| G-159 | Media literacy | 8 | Media source evaluation. | — |
 | G-160 | Event production | 4 | Event coordination. | — |
 | G-161 | Observation and note taking | 22 | Accurate observation records. | — |
 | G-162 | Evidence preservation fundamentals | 23 | Evidence integrity. | — |
@@ -419,7 +422,7 @@ G-099 applies this record separately to each application (written translation, s
 | G-183 | Cargo handling | 15 | Cargo handling safety. | — |
 | G-184 | Resource rationing | 15 | Resource ration allocation. | — |
 | G-185 | Emergency shelter management | 15 | Day-to-day temporary shelter organization and resident support. | — |
-| G-186 | Disaster damage observation | 15 | Damage documentation. | — |
+| G-186 | Disaster damage observation | 22 | Damage documentation. | — |
 | G-187 | Mutual aid coordination | 15 | Mutual aid organization. | — |
 | G-188 | Emergency food distribution | 15 | Food distribution. | — |
 | G-189 | Continuity planning fundamentals | 15 | Continuity preparation. | — |
@@ -431,7 +434,7 @@ G-099 applies this record separately to each application (written translation, s
 | G-195 | Elder support | 6 | Elder assistance. | — |
 | G-196 | Animal first aid awareness | 2 | Animal injury recognition. | — |
 | G-197 | Consumer product repair | 4 | Repair of nonpowered consumer goods and household articles. | — |
-| G-198 | Household emergency planning | 4 | Household emergency roles, contact arrangements and immediate response plans. | — |
+| G-198 | Household emergency planning | 7 | Household emergency roles, contact arrangements and immediate response plans. | — |
 | G-199 | Community gardening | 1 | Shared garden coordination. | — |
 | G-200 | Library and archive organization | 8 | Library organization. | — |
 | P-001 | Patrol procedures | 7 | Routine police duties and public interaction. | — |
@@ -570,10 +573,10 @@ G-099 applies this record separately to each application (written translation, s
 | P-134 | Geological surveying practice | 10 | Geological field surveying and interpretation. | — |
 | P-135 | Agricultural science practice | 10 | Agricultural research and crop-system evaluation. | — |
 | P-136 | Scientific instrumentation | 10 | Scientific instrument selection and validation. | — |
-| P-137 | Research ethics administration | 10 | Research ethics review and compliance. | — |
+| P-137 | Research ethics administration | 7 | Research ethics review and compliance. | — |
 | P-138 | Professional classroom instruction | 17 | Formal classroom instruction and evaluation. | — |
-| P-139 | Educational administration | 10 | School administration and staffing. | — |
-| P-140 | Academic program management | 10 | Academic curriculum and program oversight. | — |
+| P-139 | Educational administration | 7 | School administration and staffing. | — |
+| P-140 | Academic program management | 7 | Academic curriculum and program oversight. | — |
 | P-141 | Professional accounting | 15 | Professional financial statements and accounting. | — |
 | P-142 | Financial auditing | 15 | Independent financial record examination. | — |
 | P-143 | Banking operations | 15 | Banking service administration. | — |
@@ -596,14 +599,14 @@ G-099 applies this record separately to each application (written translation, s
 | SL-G-010 | Emergency lighting management | 25 | Temporary lighting allocation. | — |
 | SL-G-011 | Temporary power distribution | 16 | Temporary electrical service coordination. | — |
 | SL-G-012 | Portable refrigeration management | 16 | Portable cold-storage operation. | — |
-| SL-G-013 | Household fuel conservation | 16 | Household fuel budgeting. | — |
-| SL-G-014 | Emergency heating safety | 16 | Temporary heating risk recognition. | — |
-| SL-G-015 | Temporary shelter repair | 16 | Temporary shelter maintenance. | — |
-| SL-G-016 | Emergency transport coordination | 16 | Emergency journey and vehicle coordination. | — |
-| SL-G-017 | Vehicle fuel management | 16 | Vehicle fuel budgeting. | — |
-| SL-G-018 | Supply substitution planning | 16 | Evaluation of substitute supplies. | — |
-| SL-G-019 | Household ration planning | 16 | Household food reserve allocation. | — |
-| SL-G-020 | Community needs assessment | 16 | Assessment of community service needs. | — |
+| SL-G-013 | Household fuel conservation | 15 | Household fuel budgeting. | — |
+| SL-G-014 | Emergency heating safety | 12 | Temporary heating risk recognition. | — |
+| SL-G-015 | Temporary shelter repair | 3 | Temporary shelter maintenance. | — |
+| SL-G-016 | Emergency transport coordination | 7 | Emergency journey and vehicle coordination. | — |
+| SL-G-017 | Vehicle fuel management | 15 | Vehicle fuel budgeting. | — |
+| SL-G-018 | Supply substitution planning | 15 | Evaluation of substitute supplies. | — |
+| SL-G-019 | Household ration planning | 15 | Household food reserve allocation. | — |
+| SL-G-020 | Community needs assessment | 8 | Assessment of community service needs. | — |
 | SL-G-021 | Displaced household support | 15 | Support for displaced households. | — |
 | SL-G-022 | Family reunification support | 15 | Family contact and reunification records. | — |
 | SL-G-023 | Emergency animal sheltering | 15 | Temporary animal shelter care. | — |
