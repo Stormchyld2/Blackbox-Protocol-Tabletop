@@ -2413,3 +2413,28 @@ The five level descriptions are author-approved as **provisional playtest standa
 ### Dependency noted during D6 checks
 
 G-064 has no individual resource summary (already listed under Resource exceptions in [Competency Assessment Approval](Rules%20and%20Mechanics/Competency%20Assessment%20Approval.md)). G-063 now depends on G-064, but that file's list of records whose prerequisite chain reaches a missing summary does not include G-063. The list was not edited. This stays under the open finding for missing resource summaries; a missing summary alone does not invalidate an independently evidenced gate.
+
+## Phase 1 completion (2026-12-13)
+
+Baseline `77d2f45`. Migration is **not** declared complete. Phase 2 has not begun.
+
+### P1-A: occupational reverse index (AR-12)
+
+Authority used: the `Qualified baseline` line of all 352 occupations (1,370 grants) and the two O-002 specialization options (P-014, P-015). All 1,023 occupation practice rows in Advancement and Training agree with those baselines. Career targets and family discovery associations confer no grant.
+
+| Measure | Before | After |
+|---|---:|---:|
+| Entries out of step with the grants | 323 | 0 |
+| Missing occupation-competency pairs | 553 | 0 |
+| Pairs with no grant behind them | 1,342 | 0 |
+| Duplicates within an entry | 0 | 0 |
+| Entries marked Unassigned | 317 (138 wrongly) | 185 |
+| Pairs in the index | 2,161 | 1,372 |
+
+The earlier figure of 326 entries counted the two specialization options as errors and predates the G-063 correction. Occupation entries, grants, levels and career targets were not edited. Removed pairs can be read from `77d2f45`. **AR-12 closed.**
+
+### New finding
+
+| ID | Finding |
+|---|---|
+| AR-13 | Open: 443 granted occupation-competency pairs (161 competencies) have an occupation family that the separate family-level Career discovery index does not list for that competency. That index is a search recommendation from CAREER-INDEX and confers no grant; it was not edited. |

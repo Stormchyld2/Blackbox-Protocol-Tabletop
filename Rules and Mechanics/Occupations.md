@@ -2956,309 +2956,309 @@ Career targets: Select according to documented interests and history.
 Qualification and authority: Verify actual work or life experience; regulated roles require applicable credentials or CCDD-22 equivalent. Status-only roles do not establish a profession. No automatic property, institutional access or authority. Specialist grants require documented training.
 
 ## Reverse career index
-Every competency listed; unassigned means general independent learning or mapping still needed, not inaccessible.
+Every competency is listed. Each entry names every occupation whose qualified baseline grants it, with specialization options marked; levels and career targets are in the occupation entry. Unassigned means no occupation grants it, not that it is inaccessible: independent learning remains available, and mapping may still be needed.
 
-- G-001 Culinary fundamentals: O-291, O-292, O-294, O-317, O-318, O-329, O-330
+- G-001 Culinary fundamentals: O-291, O-292, O-317, O-318, O-329, O-330, O-341
 - G-002 Baking: O-292, O-330
-- G-003 Food safety: O-083, O-090, O-291, O-292, O-293, O-294, O-317, O-318, O-319, O-329, O-330, O-331, O-332
-- G-004 Meal planning and nutrition: O-291, O-294, O-317, O-318, O-329
-- G-005 Food preservation: O-319, O-332
+- G-003 Food safety: O-077, O-090, O-209, O-291, O-292, O-293, O-317, O-318, O-319, O-329, O-330, O-331, O-332, O-341
+- G-004 Meal planning and nutrition: O-311
+- G-005 Food preservation: O-209, O-293, O-319, O-332
 - G-006 Butchery and meat preparation: O-293, O-331
 - G-007 Outdoor cooking: Unassigned — review
-- G-008 Bulk meal preparation: O-291, O-294, O-317, O-318, O-329
-- G-009 Food inventory: O-291, O-294, O-317, O-318, O-329
-- G-010 Hospitality service: Unassigned — review
-- G-011 Vegetable gardening: O-201, O-205, O-209, O-211, O-212, O-217, O-218, O-219
-- G-012 Field crop cultivation: O-095, O-100, O-201, O-205, O-208, O-209, O-211, O-212, O-217, O-218, O-219
-- G-013 Soil management: O-095, O-100, O-201, O-202, O-203, O-204, O-205, O-206, O-207, O-208, O-209, O-210, O-211, O-212, O-213, O-214, O-215, O-216, O-217, O-218, O-219, O-220, O-221, O-222, O-223, O-224, O-225, O-226, O-227, O-228
-- G-014 Plant propagation: O-201, O-205, O-209, O-211, O-212, O-215, O-217, O-218, O-219, O-226
-- G-015 Plant pest management: O-095, O-100, O-201, O-205, O-206, O-208, O-209, O-211, O-212, O-217, O-218, O-219, O-224
+- G-008 Bulk meal preparation: O-291, O-317, O-318, O-329, O-341
+- G-009 Food inventory: O-292, O-294
+- G-010 Hospitality service: O-341
+- G-011 Vegetable gardening: O-089, O-201, O-205, O-206, O-208, O-209, O-212, O-215, O-217, O-219, O-224, O-226
+- G-012 Field crop cultivation: O-201, O-211, O-218
+- G-013 Soil management: O-095, O-100, O-201, O-202, O-206, O-208, O-211, O-212, O-214, O-218, O-224
+- G-014 Plant propagation: O-089, O-205, O-206, O-215, O-219, O-224, O-226
+- G-015 Plant pest management: O-201, O-205, O-206, O-208
 - G-016 Orchard management: O-206, O-224
 - G-017 Greenhouse cultivation: Unassigned — review
 - G-018 Poultry keeping: O-204, O-223
-- G-019 Livestock care: O-064, O-080, O-202, O-203, O-213, O-220, O-221, O-222
+- G-019 Livestock care: O-064, O-080, O-202, O-203, O-209, O-213, O-217, O-220, O-221, O-222, O-335
 - G-020 Beekeeping: O-207, O-225
-- G-021 Sheltercraft: O-051, O-180, O-186, O-187, O-188, O-189, O-191, O-192, O-196, O-197
+- G-021 Sheltercraft: O-186, O-192
 - G-022 Firecraft: Unassigned — review
-- G-023 Wilderness camping: O-051, O-180, O-186, O-187, O-188, O-189, O-191, O-192, O-196, O-197
-- G-024 Foraging identification: O-082, O-089, O-099, O-190, O-195
+- G-023 Wilderness camping: O-180, O-186, O-192, O-197, O-265, O-349
+- G-024 Foraging identification: O-099, O-190, O-195
 - G-025 Fishing: O-182, O-198
 - G-026 Wildlife tracking: O-181, O-183, O-193, O-194
-- G-027 Outdoor risk assessment: O-035, O-037, O-044, O-180, O-181, O-182, O-183, O-184, O-185, O-186, O-187, O-188, O-189, O-190, O-191, O-192, O-193, O-194, O-195, O-196, O-197, O-198, O-199, O-200
-- G-028 Weather observation: O-087, O-102, O-180, O-181, O-182, O-183, O-184, O-185, O-186, O-187, O-188, O-189, O-190, O-191, O-192, O-193, O-194, O-195, O-196, O-197, O-198, O-199, O-200
+- G-027 Outdoor risk assessment: O-051, O-180, O-181, O-182, O-183, O-184, O-186, O-187, O-188, O-190, O-193, O-194, O-197, O-198, O-200, O-264, O-265, O-349
+- G-028 Weather observation: O-051, O-087, O-102, O-303, O-336
 - G-029 Cold weather living: Unassigned — review
-- G-030 Emergency evacuation planning: O-048, O-092, O-231, O-235, O-237, O-244, O-248, O-349
-- G-031 Map reading: O-180, O-181, O-182, O-183, O-184, O-185, O-186, O-187, O-188, O-189, O-190, O-191, O-192, O-193, O-194, O-195, O-196, O-197, O-198, O-199, O-200
-- G-032 Compass navigation: O-051, O-180, O-186, O-187, O-188, O-189, O-191, O-192, O-196, O-197
+- G-030 Emergency evacuation planning: O-191, O-238
+- G-031 Map reading: O-019, O-023, O-034, O-051, O-180, O-184, O-187, O-188, O-189, O-191, O-196, O-200
+- G-032 Compass navigation: O-188, O-196
 - G-033 GPS navigation: Unassigned — review
-- G-034 Route planning: O-012, O-043, O-051, O-180, O-186, O-187, O-188, O-189, O-191, O-192, O-196, O-197, O-230, O-303
-- G-035 Land surveying fundamentals: O-085, O-125, O-128, O-136, O-138, O-142
-- G-036 Road driving: O-302, O-321, O-335
+- G-034 Route planning: O-019, O-187, O-191, O-196
+- G-035 Land surveying fundamentals: O-125, O-138, O-269
+- G-036 Road driving: O-302, O-321
 - G-037 Off-road driving: Unassigned — review
 - G-038 Bicycle operation: Unassigned — review
 - G-039 Small boat handling: O-182, O-198, O-304, O-336
-- G-040 Travel logistics: O-302, O-304, O-321, O-335, O-336
-- G-041 Carpentry: O-145, O-158, O-161, O-167, O-171, O-175, O-227
+- G-040 Travel logistics: O-053, O-069, O-187, O-191, O-251, O-259, O-263, O-301, O-302, O-321, O-335
+- G-041 Carpentry: O-145, O-161, O-167
 - G-042 Masonry: O-152, O-168
-- G-043 Plumbing fundamentals: O-147
+- G-043 Plumbing fundamentals: O-141, O-147, O-216
 - G-044 Roofing: Unassigned — review
 - G-045 Painting and finishing: Unassigned — review
 - G-046 Insulation and weatherproofing: Unassigned — review
-- G-047 Building maintenance: O-313, O-342
-- G-048 Hand tool use: O-145, O-146, O-147, O-148, O-149, O-150, O-151, O-152, O-153, O-154, O-155, O-156, O-157, O-158, O-159, O-160, O-161, O-162, O-163, O-164, O-165, O-166, O-167, O-168, O-169, O-170, O-171, O-172, O-173, O-174, O-175, O-176, O-177, O-178, O-179, O-185, O-199, O-227, O-313, O-342
-- G-049 Power tool use: Unassigned — review
-- G-050 Site measurement: O-145, O-146, O-147, O-148, O-149, O-150, O-151, O-152, O-153, O-154, O-155, O-156, O-157, O-158, O-159, O-160, O-161, O-162, O-163, O-164, O-165, O-166, O-167, O-168, O-169, O-170, O-171, O-172, O-173, O-174, O-175, O-176, O-177, O-178, O-179, O-227
+- G-047 Building maintenance: O-142, O-155, O-177
+- G-048 Hand tool use: O-120, O-145, O-155, O-157, O-158, O-165, O-167, O-171, O-175, O-177, O-199, O-313, O-342, O-344
+- G-049 Power tool use: O-109
+- G-050 Site measurement: O-039, O-122, O-125, O-128, O-136, O-145, O-151, O-152, O-155, O-156, O-158, O-161, O-171, O-179, O-185
 - G-051 Metalworking fundamentals: O-150, O-151, O-154, O-164, O-166, O-169, O-178
 - G-052 Blacksmithing fundamentals: O-154, O-166, O-178
-- G-053 Welding fundamentals: O-150, O-164, O-169
-- G-054 Sheet metal fabrication: O-150, O-164, O-169
-- G-055 Woodworking: O-145, O-158, O-161, O-167, O-171, O-175, O-227
-- G-056 Sewing and textile repair: O-156, O-165, O-174
+- G-053 Welding fundamentals: O-150, O-164
+- G-054 Sheet metal fabrication: O-164, O-169
+- G-055 Woodworking: O-158, O-167, O-171, O-175, O-344
+- G-056 Sewing and textile repair: O-156, O-157, O-165, O-173
 - G-057 Leatherworking: O-157, O-173
-- G-058 Adhesives and fastening: Unassigned — review
-- G-059 Small appliance repair: Unassigned — review
-- G-060 Workshop safety: O-145, O-146, O-147, O-148, O-149, O-150, O-151, O-152, O-153, O-154, O-155, O-156, O-157, O-158, O-159, O-160, O-161, O-162, O-163, O-164, O-165, O-166, O-167, O-168, O-169, O-170, O-171, O-172, O-173, O-174, O-175, O-176, O-177, O-178, O-179
-- G-061 Automotive maintenance: O-126, O-143, O-148, O-149, O-159, O-160, O-163, O-170, O-176, O-302, O-321, O-335
-- G-062 Small engine maintenance: O-160
+- G-058 Adhesives and fastening: O-165, O-177
+- G-059 Small appliance repair: O-117, O-120
+- G-060 Workshop safety: O-150, O-152, O-154, O-156, O-164, O-166, O-172, O-178, O-179, O-330
+- G-061 Automotive maintenance: O-148
+- G-062 Small engine maintenance: O-149, O-160, O-176
 - G-063 Diesel engine fundamentals: O-149 (Heavy Equipment Mechanic; granted at Level II, career target Level III)
-- G-064 Mechanical troubleshooting: O-109, O-112, O-117, O-120, O-122, O-126, O-143, O-148, O-149, O-153, O-155, O-159, O-160, O-163, O-170, O-176
-- G-065 Hydraulics fundamentals: O-126, O-143
+- G-064 Mechanical troubleshooting: O-123, O-126, O-143, O-148, O-149, O-153, O-159, O-160, O-163, O-170, O-176, O-330
+- G-065 Hydraulics fundamentals: O-149
 - G-066 Pneumatics fundamentals: Unassigned — review
-- G-067 Lubrication and bearings: O-126, O-143, O-148, O-149, O-159, O-160, O-163, O-170, O-176
+- G-067 Lubrication and bearings: O-170, O-175
 - G-068 Bicycle maintenance: Unassigned — review
 - G-069 Equipment recovery: Unassigned — review
-- G-070 Spare parts management: O-126, O-143, O-148, O-149, O-159, O-160, O-163, O-170, O-176
-- G-071 Electrical fundamentals: O-109, O-112, O-117, O-120, O-122, O-127, O-132, O-134, O-140, O-146, O-162
-- G-072 Battery systems: O-127, O-132, O-134, O-140
-- G-073 Solar power fundamentals: O-127, O-132, O-134, O-140
-- G-074 Generator operation: O-160
-- G-075 Electrical troubleshooting fundamentals: O-109, O-112, O-117, O-120, O-122, O-146, O-153, O-162
-- G-076 Water collection: Unassigned — review
-- G-077 Water treatment fundamentals: O-086, O-093, O-096, O-101, O-210, O-228
-- G-078 Pump maintenance: O-130, O-135, O-141, O-147, O-216
-- G-079 Household sanitation: O-071, O-081, O-088, O-094
-- G-080 Energy conservation: Unassigned — review
-- G-081 Computer literacy: O-105, O-106, O-107, O-108, O-109, O-110, O-111, O-112, O-113, O-114, O-115, O-116, O-117, O-118, O-119, O-120, O-121, O-122, O-123, O-124
-- G-082 Operating system administration fundamentals: O-106, O-114, O-121
+- G-070 Spare parts management: O-148, O-159, O-163, O-176
+- G-071 Electrical fundamentals: O-108, O-109, O-110, O-112, O-115, O-117, O-120, O-122, O-123, O-127, O-132, O-134, O-140, O-146, O-153, O-160, O-162
+- G-072 Battery systems: O-132, O-134, O-140
+- G-073 Solar power fundamentals: O-132, O-140
+- G-074 Generator operation: O-134, O-160
+- G-075 Electrical troubleshooting fundamentals: O-108, O-109, O-112, O-115, O-117, O-120, O-122, O-123, O-146, O-153, O-162
+- G-076 Water collection: O-216
+- G-077 Water treatment fundamentals: O-093, O-101, O-135, O-210, O-228
+- G-078 Pump maintenance: O-135, O-141, O-147, O-216
+- G-079 Household sanitation: O-081
+- G-080 Energy conservation: O-132
+- G-081 Computer literacy: O-105, O-106, O-107, O-108, O-111, O-112, O-114, O-115, O-118, O-121, O-123, O-254, O-279, O-312
+- G-082 Operating system administration fundamentals: O-106, O-114
 - G-083 Spreadsheet analysis: Unassigned — review
-- G-084 Programming fundamentals: O-105
-- G-085 Database fundamentals: O-105
-- G-086 Network fundamentals: O-106, O-107, O-111, O-114, O-121, O-254
+- G-084 Programming fundamentals: O-105, O-112
+- G-085 Database fundamentals: O-105, O-114
+- G-086 Network fundamentals: O-106, O-107, O-108, O-115, O-254
 - G-087 Digital privacy: O-107, O-111, O-254
-- G-088 Data backup and recovery: O-105, O-106, O-107, O-108, O-109, O-110, O-111, O-112, O-113, O-114, O-115, O-116, O-117, O-118, O-119, O-120, O-121, O-122, O-123, O-124
-- G-089 Digital document management: Unassigned — review
-- G-090 Open-source information research: O-001, O-002, O-003, O-004, O-005, O-006, O-007, O-008, O-009, O-010, O-011, O-012, O-013, O-014, O-015, O-016, O-017, O-038, O-107, O-111, O-254
-- G-091 Radio fundamentals: O-040, O-108, O-110, O-113, O-115, O-116, O-119, O-124
-- G-092 Radio equipment maintenance: O-040, O-108, O-110, O-113, O-115, O-116, O-119, O-124
-- G-093 Message handling: O-035, O-036, O-037, O-038, O-039, O-040, O-041, O-042, O-043, O-044, O-045, O-046, O-047, O-048, O-049, O-050, O-051, O-052, O-053, O-054, O-108, O-110, O-113, O-115, O-116, O-119, O-124, O-229, O-230, O-231, O-232, O-233, O-234, O-235, O-236, O-237, O-238, O-239, O-240, O-241, O-242, O-243, O-244, O-245, O-246, O-247, O-248
-- G-094 Emergency communications: Unassigned — review
-- G-095 Antenna fundamentals: O-108, O-110, O-113, O-115, O-116, O-119, O-124
+- G-088 Data backup and recovery: O-105, O-106, O-114, O-121, O-123
+- G-089 Digital document management: O-274
+- G-090 Open-source information research: O-001, O-003, O-005, O-007, O-015, O-111, O-118, O-273
+- G-091 Radio fundamentals: O-040, O-108, O-110, O-113, O-115, O-119, O-242
+- G-092 Radio equipment maintenance: O-040, O-110, O-113, O-119
+- G-093 Message handling: O-009, O-015, O-028, O-031, O-035, O-040, O-043, O-049, O-052, O-058, O-110, O-113, O-116, O-118, O-119, O-124, O-232, O-242
+- G-094 Emergency communications: O-113, O-115, O-119, O-242
+- G-095 Antenna fundamentals: O-110
 - G-096 Telephone and messaging systems: Unassigned — review
-- G-097 Public speaking: Unassigned — review
-- G-098 Technical writing: O-082, O-083, O-084, O-085, O-086, O-087, O-088, O-089, O-090, O-091, O-092, O-093, O-094, O-095, O-096, O-097, O-098, O-099, O-100, O-101, O-102, O-103, O-104, O-105, O-106, O-107, O-108, O-109, O-110, O-111, O-112, O-113, O-114, O-115, O-116, O-117, O-118, O-119, O-120, O-121, O-122, O-123, O-124, O-268, O-269, O-270, O-271, O-272, O-273, O-274, O-275, O-276, O-277, O-278, O-279, O-280, O-281, O-282, O-283, O-284, O-285, O-286, O-287, O-288, O-289, O-290, O-306, O-345
+- G-097 Public speaking: O-116, O-124, O-345
+- G-098 Technical writing: O-306
 - G-099 Translation fundamentals: O-275, O-283
 - G-100 Sign language interpretation: Unassigned — review
-- G-101 First aid: O-012, O-018, O-019, O-020, O-021, O-022, O-023, O-024, O-025, O-026, O-027, O-028, O-029, O-030, O-031, O-032, O-033, O-034, O-035, O-036, O-037, O-038, O-039, O-040, O-041, O-042, O-043, O-044, O-045, O-046, O-047, O-048, O-049, O-050, O-051, O-052, O-053, O-054, O-058, O-066, O-074, O-180, O-181, O-182, O-183, O-184, O-185, O-186, O-187, O-188, O-189, O-190, O-191, O-192, O-193, O-194, O-195, O-196, O-197, O-198, O-199, O-200, O-229, O-230, O-231, O-232, O-233, O-234, O-235, O-236, O-237, O-238, O-239, O-240, O-241, O-242, O-243, O-244, O-245, O-246, O-247, O-248
-- G-102 CPR and AED awareness: O-042, O-058, O-066, O-074
-- G-103 Human anatomy fundamentals: O-055, O-056, O-057, O-058, O-059, O-060, O-061, O-062, O-063, O-064, O-065, O-066, O-067, O-068, O-069, O-070, O-071, O-072, O-073, O-074, O-075, O-076, O-077, O-078, O-079, O-080, O-081
-- G-104 Human physiology fundamentals: O-055, O-056, O-057, O-058, O-059, O-060, O-061, O-062, O-063, O-064, O-065, O-066, O-067, O-068, O-069, O-070, O-071, O-072, O-073, O-074, O-075, O-076, O-077, O-078, O-079, O-080, O-081
-- G-105 Personal hygiene: Unassigned — review
-- G-106 Infection prevention: O-055, O-056, O-057, O-058, O-059, O-060, O-061, O-062, O-063, O-064, O-065, O-066, O-067, O-068, O-069, O-070, O-071, O-072, O-073, O-074, O-075, O-076, O-077, O-078, O-079, O-080, O-081, O-088, O-094
-- G-107 Caregiving: O-057, O-068, O-075, O-076, O-309, O-311, O-325, O-343
-- G-108 Health observation: O-042, O-055, O-056, O-057, O-058, O-059, O-060, O-061, O-062, O-063, O-064, O-065, O-066, O-067, O-068, O-069, O-070, O-071, O-072, O-073, O-074, O-075, O-076, O-077, O-078, O-079, O-080, O-081
+- G-101 First aid: O-021, O-026, O-028, O-034, O-037, O-042, O-044, O-049, O-058, O-066, O-074, O-189, O-229, O-230, O-241, O-245
+- G-102 CPR and AED awareness: O-058
+- G-103 Human anatomy fundamentals: O-055, O-056, O-057, O-059, O-061, O-062, O-063, O-067, O-068, O-069, O-072, O-073, O-075, O-076, O-079
+- G-104 Human physiology fundamentals: O-055, O-056, O-059, O-061, O-067, O-069, O-072, O-073, O-076
+- G-105 Personal hygiene: O-325, O-343
+- G-106 Infection prevention: O-029, O-033, O-042, O-055, O-056, O-057, O-063, O-064, O-066, O-067, O-068, O-069, O-071, O-073, O-075, O-076, O-079, O-081, O-094
+- G-107 Caregiving: O-057, O-069, O-074, O-075, O-076, O-325, O-343
+- G-108 Health observation: O-042, O-066, O-068, O-074, O-076
 - G-109 Mental health literacy: O-060, O-061, O-070, O-078, O-328
-- G-110 Physical conditioning: O-035, O-037, O-044
-- G-111 Scientific method: O-082, O-083, O-084, O-085, O-086, O-087, O-088, O-089, O-090, O-091, O-092, O-093, O-094, O-095, O-096, O-097, O-098, O-099, O-100, O-101, O-102, O-103, O-104
-- G-112 Chemistry fundamentals: O-065, O-083, O-086, O-090, O-091, O-093, O-096, O-101, O-129
-- G-113 Physics fundamentals: O-084
-- G-114 Biology fundamentals: O-082, O-089, O-099
-- G-115 Environmental observation: O-082, O-085, O-086, O-087, O-089, O-093, O-096, O-099, O-101, O-102, O-185, O-190, O-195, O-199
-- G-116 Mathematics: O-084, O-125, O-126, O-127, O-128, O-129, O-130, O-131, O-132, O-133, O-134, O-135, O-136, O-137, O-138, O-139, O-140, O-141, O-142, O-143, O-144
-- G-117 Statistics fundamentals: O-071, O-081, O-082, O-083, O-084, O-085, O-086, O-087, O-088, O-089, O-090, O-091, O-092, O-093, O-094, O-095, O-096, O-097, O-098, O-099, O-100, O-101, O-102, O-103, O-104, O-270, O-276, O-281
-- G-118 Laboratory safety fundamentals: O-065, O-083, O-090, O-091, O-129
-- G-119 Research methodology: O-082, O-083, O-084, O-085, O-086, O-087, O-088, O-089, O-090, O-091, O-092, O-093, O-094, O-095, O-096, O-097, O-098, O-099, O-100, O-101, O-102, O-103, O-104, O-268, O-269, O-270, O-271, O-272, O-273, O-274, O-275, O-276, O-277, O-278, O-279, O-280, O-281, O-282, O-283, O-284, O-285, O-286, O-287, O-288, O-289, O-290
-- G-120 Technical drawing: O-125, O-126, O-127, O-128, O-129, O-130, O-131, O-132, O-133, O-134, O-135, O-136, O-137, O-138, O-139, O-140, O-141, O-142, O-143, O-144
-- G-121 Active listening: O-060, O-061, O-070, O-078, O-310, O-322, O-328, O-339, O-340, O-347, O-348
-- G-122 General interviewing: O-001, O-002, O-003, O-004, O-005, O-006, O-007, O-008, O-009, O-010, O-011, O-012, O-013, O-014, O-015, O-016, O-017, O-250, O-252, O-258, O-270, O-276, O-281
-- G-123 Negotiation: O-249, O-250, O-251, O-252, O-253, O-254, O-255, O-256, O-257, O-258, O-259, O-260, O-261, O-262, O-263, O-264, O-265, O-266, O-267, O-324, O-333
-- G-124 Conflict resolution: O-018, O-019, O-020, O-021, O-022, O-023, O-024, O-025, O-026, O-027, O-028, O-029, O-030, O-031, O-032, O-033, O-034, O-243, O-310, O-322, O-339, O-340, O-347, O-348
+- G-110 Physical conditioning: O-035, O-037
+- G-111 Scientific method: O-097, O-098, O-103, O-104, O-290
+- G-112 Chemistry fundamentals: O-055, O-056, O-059, O-061, O-062, O-065, O-072, O-073, O-077, O-083, O-090, O-093, O-101, O-129, O-130
+- G-113 Physics fundamentals: O-039, O-084, O-087, O-125, O-126, O-128, O-133, O-136, O-137, O-138, O-139, O-142, O-143
+- G-114 Biology fundamentals: O-064, O-080, O-082, O-088, O-089, O-095, O-099, O-210, O-228
+- G-115 Environmental observation: O-023, O-085, O-086, O-092, O-096, O-099, O-130, O-184, O-185, O-190, O-195, O-207, O-225
+- G-116 Mathematics: O-039, O-071, O-083, O-084, O-086, O-087, O-088, O-092, O-094, O-097, O-102, O-103, O-125, O-126, O-127, O-128, O-129, O-130, O-131, O-132, O-133, O-134, O-136, O-137, O-138, O-139, O-140, O-142, O-143, O-276
+- G-117 Statistics fundamentals: O-071, O-083, O-086, O-087, O-088, O-092, O-094, O-097, O-102, O-103, O-131, O-276
+- G-118 Laboratory safety fundamentals: O-062, O-065, O-082, O-083, O-091, O-093, O-096, O-098, O-129
+- G-119 Research methodology: O-003, O-009, O-016, O-038, O-060, O-062, O-071, O-082, O-084, O-085, O-086, O-088, O-089, O-090, O-091, O-092, O-094, O-095, O-097, O-098, O-100, O-101, O-103, O-104, O-111, O-130, O-268, O-269, O-270, O-271, O-275, O-276, O-277, O-278, O-281, O-287, O-289, O-290, O-306, O-312
+- G-120 Technical drawing: O-039, O-085, O-098, O-109, O-122, O-125, O-126, O-127, O-128, O-135, O-137, O-139, O-142, O-143
+- G-121 Active listening: O-060, O-070, O-078, O-250, O-252, O-283, O-309, O-310, O-328, O-340, O-347
+- G-122 General interviewing: O-001, O-002, O-005, O-006, O-007, O-008, O-010, O-012, O-013, O-014, O-017, O-020, O-024, O-060, O-061, O-270, O-276, O-281
+- G-123 Negotiation: O-032, O-250, O-252, O-253, O-257, O-258, O-261, O-266, O-267, O-324, O-348
+- G-124 Conflict resolution: O-018, O-019, O-021, O-022, O-023, O-024, O-025, O-026, O-028, O-029, O-030, O-031, O-032, O-033, O-034, O-050, O-070, O-078, O-233, O-309, O-328, O-340
 - G-125 Public relations: Unassigned — review
-- G-126 Cross-cultural communication: O-275, O-283
-- G-127 Behavioral observation: O-249, O-250, O-251, O-252, O-253, O-254, O-255, O-256, O-257, O-258, O-259, O-260, O-261, O-262, O-263, O-264, O-265, O-266, O-267
-- G-128 Group facilitation: O-054, O-186, O-271, O-272, O-280, O-285, O-286, O-310, O-322, O-339, O-340, O-347, O-348
-- G-129 Teaching fundamentals: O-054, O-186, O-268, O-269, O-270, O-271, O-272, O-273, O-274, O-275, O-276, O-277, O-278, O-279, O-280, O-281, O-282, O-283, O-284, O-285, O-286, O-287, O-288, O-289, O-290
-- G-130 Mentoring: O-054, O-186, O-271, O-272, O-280, O-285, O-286
-- G-131 Bookkeeping: O-006, O-262, O-295, O-296, O-299, O-324, O-333, O-341
-- G-132 Personal finance: Unassigned — review
-- G-133 Budget planning: O-106, O-114, O-227, O-239, O-294, O-296, O-298, O-314, O-317, O-323, O-327, O-338
-- G-134 Retail operations: O-262, O-295, O-299, O-324, O-333, O-341
-- G-135 Sales: O-251, O-256, O-257, O-259, O-262, O-263, O-266, O-295, O-299, O-324, O-333, O-341
-- G-136 Purchasing: O-251, O-256, O-257, O-259, O-262, O-263, O-266, O-324, O-333
-- G-137 Inventory management: O-041, O-053, O-059, O-072, O-077, O-201, O-202, O-203, O-204, O-205, O-206, O-207, O-208, O-209, O-210, O-211, O-212, O-213, O-214, O-215, O-216, O-217, O-218, O-219, O-220, O-221, O-222, O-223, O-224, O-225, O-226, O-227, O-228, O-251, O-256, O-257, O-259, O-262, O-263, O-266, O-300, O-301, O-320, O-324, O-333, O-337
-- G-138 Entrepreneurship: O-262, O-295, O-299, O-324, O-333, O-341
-- G-139 Market research: Unassigned — review
-- G-140 Contract literacy: O-297
-- G-141 Team leadership: O-035, O-036, O-037, O-038, O-039, O-040, O-041, O-042, O-043, O-044, O-045, O-046, O-047, O-048, O-049, O-050, O-051, O-052, O-053, O-054
-- G-142 Project management: O-106, O-114, O-125, O-126, O-127, O-128, O-129, O-130, O-131, O-132, O-133, O-134, O-135, O-136, O-137, O-138, O-139, O-140, O-141, O-142, O-143, O-144, O-227, O-239, O-294, O-298, O-314, O-317, O-323, O-327, O-338
-- G-143 Personnel scheduling: O-106, O-114, O-227, O-239, O-291, O-294, O-298, O-314, O-317, O-318, O-323, O-327, O-329, O-338
-- G-144 Meeting administration: Unassigned — review
-- G-145 Records management: O-001, O-002, O-003, O-004, O-005, O-006, O-007, O-008, O-009, O-010, O-011, O-012, O-013, O-014, O-015, O-016, O-017, O-106, O-114, O-227, O-239, O-268, O-269, O-270, O-271, O-272, O-273, O-274, O-275, O-276, O-277, O-278, O-279, O-280, O-281, O-282, O-283, O-284, O-285, O-286, O-287, O-288, O-289, O-290, O-294, O-298, O-314, O-317, O-323, O-327, O-338
-- G-146 Civic literacy: O-277, O-314, O-338
-- G-147 Public policy literacy: O-277, O-314, O-338
-- G-148 Legal research fundamentals: O-297
-- G-149 Community organizing: O-310, O-322, O-339, O-340, O-347, O-348
-- G-150 Volunteer coordination: Unassigned — review
-- G-151 Photography: O-005, O-010, O-017, O-308
-- G-152 Video production: Unassigned — review
-- G-153 Audio recording: O-307, O-346
-- G-154 Graphic design: O-250, O-305, O-308, O-344
-- G-155 Creative writing: O-005, O-010, O-017, O-306, O-345
-- G-156 Journalism fundamentals: O-005, O-010, O-017
+- G-126 Cross-cultural communication: O-032, O-270, O-275, O-278, O-283, O-289, O-310, O-348
+- G-127 Behavioral observation: O-070, O-250
+- G-128 Group facilitation: O-272, O-280, O-285, O-310, O-346, O-347
+- G-129 Teaching fundamentals: O-054, O-271, O-272, O-280, O-285, O-286, O-312
+- G-130 Mentoring: O-054, O-286
+- G-131 Bookkeeping: O-006, O-011, O-255, O-256, O-262, O-296, O-333, O-341
+- G-132 Personal finance: O-255, O-260
+- G-133 Budget planning: O-295, O-296, O-323
+- G-134 Retail operations: O-255, O-256, O-257, O-262, O-299, O-324
+- G-135 Sales: O-295, O-299, O-333
+- G-136 Purchasing: Unassigned — review
+- G-137 Inventory management: O-011, O-041, O-053, O-059, O-072, O-077, O-204, O-207, O-225, O-240, O-251, O-259, O-263, O-299, O-300, O-337
+- G-138 Entrepreneurship: O-295
+- G-139 Market research: O-256
+- G-140 Contract literacy: O-052, O-249, O-251, O-252, O-253, O-258, O-261, O-266, O-297
+- G-141 Team leadership: O-036, O-050, O-054, O-253, O-261, O-267, O-339
+- G-142 Project management: O-131, O-133, O-138, O-139, O-142, O-144
+- G-143 Personnel scheduling: O-050, O-053, O-294, O-298
+- G-144 Meeting administration: O-298
+- G-145 Records management: O-007, O-017, O-020, O-024, O-029, O-033, O-065, O-097, O-103, O-273, O-274, O-282, O-288, O-298, O-314, O-323
+- G-146 Civic literacy: O-277
+- G-147 Public policy literacy: O-277, O-314
+- G-148 Legal research fundamentals: O-030, O-297
+- G-149 Community organizing: O-309, O-322
+- G-150 Volunteer coordination: O-048, O-233, O-243, O-246, O-322
+- G-151 Photography: O-305, O-308
+- G-152 Video production: O-116, O-308
+- G-153 Audio recording: O-116, O-124, O-307
+- G-154 Graphic design: O-305, O-308
+- G-155 Creative writing: O-017, O-306, O-345
+- G-156 Journalism fundamentals: O-005, O-010
 - G-157 Music performance: O-307, O-346
-- G-158 Visual arts: O-250, O-305, O-344
-- G-159 Media literacy: Unassigned — review
-- G-160 Event production: Unassigned — review
-- G-161 Observation and note taking: O-001, O-002, O-003, O-004, O-005, O-006, O-007, O-008, O-009, O-010, O-011, O-012, O-013, O-014, O-015, O-016, O-017, O-018, O-019, O-020, O-021, O-022, O-023, O-024, O-025, O-026, O-027, O-028, O-029, O-030, O-031, O-032, O-033, O-034
-- G-162 Evidence preservation fundamentals: O-001, O-004, O-006, O-007, O-008, O-011, O-013, O-014, O-016, O-062
-- G-163 Document examination fundamentals: O-001, O-004, O-006, O-007, O-008, O-011, O-013, O-014, O-016, O-062
-- G-164 Missing-person search coordination fundamentals: O-012, O-189, O-230
-- G-165 Personal safety planning: O-027, O-046, O-049, O-052, O-107, O-249, O-250, O-251, O-252, O-253, O-254, O-255, O-256, O-257, O-258, O-259, O-260, O-261, O-262, O-263, O-264, O-265, O-266, O-267
+- G-158 Visual arts: O-305, O-344
+- G-159 Media literacy: O-010
+- G-160 Event production: O-307, O-346
+- G-161 Observation and note taking: O-001, O-004, O-008, O-011, O-012, O-013, O-014, O-015, O-016, O-018, O-019, O-021, O-023, O-025, O-026, O-028, O-031, O-034, O-051, O-099, O-102, O-104, O-189, O-230, O-241, O-245, O-249, O-268, O-269
+- G-162 Evidence preservation fundamentals: O-002, O-004, O-006, O-012, O-013, O-020, O-062, O-104
+- G-163 Document examination fundamentals: O-014, O-016, O-268
+- G-164 Missing-person search coordination fundamentals: O-012, O-189, O-230, O-241, O-245
+- G-165 Personal safety planning: O-027, O-249, O-260, O-264
 - G-166 Fire safety: O-229, O-243
-- G-167 Workplace safety: O-145, O-146, O-147, O-148, O-149, O-150, O-151, O-152, O-153, O-154, O-155, O-156, O-157, O-158, O-159, O-160, O-161, O-162, O-163, O-164, O-165, O-166, O-167, O-168, O-169, O-170, O-171, O-172, O-173, O-174, O-175, O-176, O-177, O-178, O-179, O-234, O-313, O-342
-- G-168 Hazard recognition: O-105, O-106, O-107, O-108, O-109, O-110, O-111, O-112, O-113, O-114, O-115, O-116, O-117, O-118, O-119, O-120, O-121, O-122, O-123, O-124, O-125, O-126, O-127, O-128, O-129, O-130, O-131, O-132, O-133, O-134, O-135, O-136, O-137, O-138, O-139, O-140, O-141, O-142, O-143, O-144, O-201, O-202, O-203, O-204, O-205, O-206, O-207, O-208, O-209, O-210, O-211, O-212, O-213, O-214, O-215, O-216, O-217, O-218, O-219, O-220, O-221, O-222, O-223, O-224, O-225, O-226, O-227, O-228, O-229, O-230, O-231, O-232, O-233, O-234, O-235, O-236, O-237, O-238, O-239, O-240, O-241, O-242, O-243, O-244, O-245, O-246, O-247, O-248
-- G-169 Incident documentation: O-018, O-019, O-020, O-021, O-022, O-023, O-024, O-025, O-026, O-027, O-028, O-029, O-030, O-031, O-032, O-033, O-034, O-046, O-049, O-052, O-107, O-229, O-230, O-231, O-232, O-233, O-234, O-235, O-236, O-237, O-238, O-239, O-240, O-241, O-242, O-243, O-244, O-245, O-246, O-247, O-248
-- G-170 Emergency preparedness: O-349
+- G-167 Workplace safety: O-035, O-037, O-046, O-047, O-052, O-054, O-185, O-234, O-247, O-313, O-342
+- G-168 Hazard recognition: O-096, O-234, O-236, O-247
+- G-169 Incident documentation: O-008, O-022, O-023, O-026, O-027, O-030, O-031, O-033, O-043, O-046, O-052, O-232, O-236
+- G-170 Emergency preparedness: O-044, O-048, O-049
 - G-171 Swimming: Unassigned — review
 - G-172 Running technique: Unassigned — review
 - G-173 Climbing fundamentals: Unassigned — review
-- G-174 Strength training: Unassigned — review
+- G-174 Strength training: O-313, O-342
 - G-175 Martial arts fundamentals: Unassigned — review
 - G-176 Recreational archery: Unassigned — review
 - G-177 Sport shooting safety: Unassigned — review
-- G-178 Equestrian fundamentals: Unassigned — review
+- G-178 Equestrian fundamentals: O-203, O-335
 - G-179 Team sports coaching: Unassigned — review
 - G-180 Physical rehabilitation awareness: Unassigned — review
-- G-181 Supply planning: O-035, O-036, O-037, O-038, O-039, O-040, O-041, O-042, O-043, O-044, O-045, O-046, O-047, O-048, O-049, O-050, O-051, O-052, O-053, O-054, O-201, O-202, O-203, O-204, O-205, O-206, O-207, O-208, O-209, O-210, O-211, O-212, O-213, O-214, O-215, O-216, O-217, O-218, O-219, O-220, O-221, O-222, O-223, O-224, O-225, O-226, O-227, O-228, O-233, O-235, O-240, O-246, O-300, O-301, O-320, O-323, O-337
-- G-182 Warehouse operations: O-300, O-301, O-320, O-337
-- G-183 Cargo handling: O-300, O-301, O-320, O-337
-- G-184 Resource rationing: Unassigned — review
-- G-185 Emergency shelter management: O-048, O-092, O-231, O-235, O-237, O-239, O-244, O-248
-- G-186 Disaster damage observation: Unassigned — review
-- G-187 Mutual aid coordination: O-048, O-092, O-231, O-233, O-235, O-237, O-240, O-244, O-246, O-248, O-323
-- G-188 Emergency food distribution: O-233, O-235, O-240, O-246, O-323
-- G-189 Continuity planning fundamentals: Unassigned — review
-- G-190 Salvage assessment: Unassigned — review
-- G-191 Household maintenance: Unassigned — review
+- G-181 Supply planning: O-041, O-047, O-053, O-248, O-301, O-320, O-334, O-337
+- G-182 Warehouse operations: O-041, O-300
+- G-183 Cargo handling: O-300, O-304, O-336
+- G-184 Resource rationing: O-211, O-317
+- G-185 Emergency shelter management: O-239
+- G-186 Disaster damage observation: O-092, O-133, O-136, O-139, O-231, O-248
+- G-187 Mutual aid coordination: O-025, O-032, O-044, O-045, O-047, O-048, O-049, O-050, O-231, O-235, O-237, O-238, O-244, O-327
+- G-188 Emergency food distribution: O-233, O-235, O-240, O-246, O-318
+- G-189 Continuity planning fundamentals: O-133
+- G-190 Salvage assessment: O-117, O-123, O-137, O-144, O-163
+- G-191 Household maintenance: O-311
 - G-192 Cleaning and disinfection: Unassigned — review
 - G-193 Waste sorting and disposal: Unassigned — review
-- G-194 Childcare: O-309, O-311, O-325, O-343
-- G-195 Elder support: O-309, O-311, O-325, O-343
-- G-196 Animal first aid awareness: O-064, O-080, O-202, O-203, O-204, O-213, O-220, O-221, O-222, O-223
+- G-194 Childcare: O-311
+- G-195 Elder support: Unassigned — review
+- G-196 Animal first aid awareness: O-064, O-080, O-202, O-203, O-204, O-213
 - G-197 Consumer product repair: Unassigned — review
-- G-198 Household emergency planning: O-349
-- G-199 Community gardening: Unassigned — review
-- G-200 Library and archive organization: O-268, O-273, O-274, O-279, O-284, O-287, O-288
-- P-001 Patrol procedures: O-018, O-019, O-020, O-021, O-025, O-026, O-028, O-030, O-031, O-034
-- P-002 Police report standards: O-018, O-019, O-020, O-021, O-025, O-026, O-028, O-030, O-031, O-034
-- P-003 Departmental communications: O-018, O-019, O-020, O-021, O-025, O-026, O-028, O-030, O-031, O-034
-- P-004 Police evidence handling: O-002, O-018, O-019, O-020, O-021, O-025, O-026, O-028, O-030, O-031, O-034
-- P-005 Custody procedures: Unassigned — review
+- G-198 Household emergency planning: O-260, O-264, O-265, O-349
+- G-199 Community gardening: O-212
+- G-200 Library and archive organization: O-016, O-121, O-268, O-273, O-274, O-278, O-279, O-282, O-284, O-287, O-288, O-290
+- P-001 Patrol procedures: O-018, O-019, O-021, O-023, O-025, O-026
+- P-002 Police report standards: O-018, O-019
+- P-003 Departmental communications: O-018, O-021
+- P-004 Police evidence handling: O-002, O-004, O-006, O-012, O-020
+- P-005 Custody procedures: O-022, O-029
 - P-006 Traffic enforcement: Unassigned — review
-- P-007 Police crisis intervention: O-018, O-019, O-020, O-021, O-025, O-026, O-028, O-030, O-031, O-034
-- P-008 Police field supervision: Unassigned — review
+- P-007 Police crisis intervention: Unassigned — review
+- P-008 Police field supervision: O-025
 - P-009 Police administration: Unassigned — review
-- P-010 Police professional standards: Unassigned — review
-- P-011 Criminal investigation: O-002
-- P-012 Investigative interviewing: O-002
-- P-013 Crime scene examination: O-002, O-004, O-062
-- P-014 Homicide case management: O-002
-- P-015 Cold case review: O-002
+- P-010 Police professional standards: O-021, O-022, O-024
+- P-011 Criminal investigation: O-002, O-006, O-012, O-020
+- P-012 Investigative interviewing: O-002, O-006, O-012, O-020
+- P-013 Crime scene examination: O-004
+- P-014 Homicide case management: O-002 (specialization option)
+- P-015 Cold case review: O-002 (specialization option)
 - P-016 Financial crime investigation: O-006
-- P-017 Missing-person investigation: Unassigned — review
+- P-017 Missing-person investigation: O-012
 - P-018 Digital evidence examination: Unassigned — review
-- P-019 Forensic laboratory practice: O-004, O-062
+- P-019 Forensic laboratory practice: O-062
 - P-020 Case prosecution liaison: Unassigned — review
-- P-021 Military service procedures: O-035, O-036, O-037, O-044, O-045, O-050
-- P-022 Military personnel administration: O-036, O-045, O-050
-- P-023 Military communications procedures: O-035, O-037, O-040, O-044
-- P-024 Military field logistics: O-035, O-037, O-041, O-044, O-053
+- P-021 Military service procedures: O-035, O-037, O-039, O-043, O-044
+- P-022 Military personnel administration: O-036, O-045
+- P-023 Military communications procedures: O-040
+- P-024 Military field logistics: O-041, O-047
 - P-025 Military training management: Unassigned — review
-- P-026 Military operational planning: O-036, O-045, O-050
-- P-027 Military command and staff work: O-036, O-045, O-050
-- P-028 Military intelligence assessment: Unassigned — review
-- P-029 Military medical support coordination: Unassigned — review
-- P-030 Military civil affairs: Unassigned — review
+- P-026 Military operational planning: O-036
+- P-027 Military command and staff work: O-036
+- P-028 Military intelligence assessment: O-038
+- P-029 Military medical support coordination: O-042
+- P-030 Military civil affairs: O-045, O-048
 - P-031 Joint staff coordination: Unassigned — review
 - P-032 Defense policy planning: Unassigned — review
 - P-033 Strategic resource allocation: Unassigned — review
 - P-034 Military readiness assessment: Unassigned — review
 - P-035 Installation management: Unassigned — review
-- P-036 Military transportation coordination: O-041, O-053
+- P-036 Military transportation coordination: Unassigned — review
 - P-037 Defense acquisition: Unassigned — review
 - P-038 Coalition coordination: Unassigned — review
-- P-039 Military legal compliance: Unassigned — review
-- P-040 Strategic crisis management: Unassigned — review
-- P-041 Intelligence analysis: O-003, O-009, O-015, O-038, O-111
+- P-039 Military legal compliance: O-036
+- P-040 Strategic crisis management: O-045
+- P-041 Intelligence analysis: O-003, O-009, O-038, O-111
 - P-042 Intelligence collection management: Unassigned — review
-- P-043 Intelligence reporting standards: O-003, O-009, O-015, O-038, O-111
+- P-043 Intelligence reporting standards: O-003, O-009, O-038
 - P-044 Counterintelligence assessment: Unassigned — review
 - P-045 Information security governance: Unassigned — review
 - P-046 Security clearance administration: Unassigned — review
-- P-047 Protective service management: Unassigned — review
-- P-048 Security risk assessment: O-027, O-046, O-049, O-052, O-107
+- P-047 Protective service management: O-027
+- P-048 Security risk assessment: O-027, O-046
 - P-049 Security incident management: Unassigned — review
-- P-050 Contract security administration: Unassigned — review
-- P-051 Clinical patient assessment: O-055, O-056, O-064, O-067, O-073
-- P-052 Clinical diagnostics: O-055, O-056, O-064, O-067, O-073
-- P-053 Clinical pharmacology: O-059, O-072, O-077
-- P-054 Internal medicine: O-055, O-056, O-064, O-067, O-073
+- P-050 Contract security administration: O-046
+- P-051 Clinical patient assessment: O-055, O-056, O-061, O-067, O-069, O-073, O-076
+- P-052 Clinical diagnostics: O-055, O-056, O-061, O-067, O-073
+- P-053 Clinical pharmacology: O-055, O-056, O-059, O-061, O-072, O-073
+- P-054 Internal medicine: O-055, O-073
 - P-055 General surgery: O-056
-- P-056 Anesthesia practice: O-056
-- P-057 Emergency medicine: Unassigned — review
+- P-056 Anesthesia practice: Unassigned — review
+- P-057 Emergency medicine: O-067
 - P-058 Pediatric medicine: Unassigned — review
 - P-059 Obstetric care: O-076
-- P-060 Clinical documentation: O-055, O-056, O-064, O-067, O-073
+- P-060 Clinical documentation: O-055, O-056, O-057, O-059, O-061, O-063, O-067, O-068, O-072, O-073, O-079
 - P-061 Nursing practice: O-057, O-068, O-075
-- P-062 Paramedic practice: O-042, O-058, O-066, O-074
+- P-062 Paramedic practice: O-058
 - P-063 Dental practice: O-063, O-079
 - P-064 Veterinary medicine: O-064, O-080
-- P-065 Medical laboratory diagnostics: O-065, O-091
+- P-065 Medical laboratory diagnostics: O-065
 - P-066 Diagnostic imaging: Unassigned — review
 - P-067 Physical therapy: Unassigned — review
-- P-068 Clinical mental health practice: O-060, O-061, O-070, O-078, O-328
-- P-069 Public health practice: O-071, O-081, O-088, O-094
-- P-070 Pharmacy practice: O-059, O-072, O-077
-- P-071 Fire service operations: O-229, O-243
+- P-068 Clinical mental health practice: O-060, O-061
+- P-069 Public health practice: O-071, O-088, O-094
+- P-070 Pharmacy practice: O-059, O-072
+- P-071 Fire service operations: O-229
 - P-072 Fire incident command: Unassigned — review
-- P-073 Technical rescue coordination: Unassigned — review
+- P-073 Technical rescue coordination: O-241, O-245
 - P-074 Hazardous materials response management: O-234
 - P-075 Emergency dispatch: O-232, O-242
-- P-076 Disaster incident management: O-048, O-092, O-231, O-235, O-237, O-244, O-248
+- P-076 Disaster incident management: O-133, O-231, O-235, O-237, O-244, O-248, O-320
 - P-077 Emergency operations center management: Unassigned — review
 - P-078 Mass casualty coordination: Unassigned — review
 - P-079 Emergency shelter administration: O-239
-- P-080 Search and rescue management: O-012, O-189, O-230
-- P-081 Civil engineering practice: O-125, O-128, O-136, O-138, O-142
-- P-082 Structural engineering practice: O-125, O-128, O-136, O-138, O-142
-- P-083 Mechanical engineering practice: O-126, O-143
+- P-080 Search and rescue management: O-230
+- P-081 Civil engineering practice: O-039, O-125, O-128, O-133, O-136, O-138, O-139, O-142
+- P-082 Structural engineering practice: O-128, O-136
+- P-083 Mechanical engineering practice: O-126, O-137, O-143
 - P-084 Electrical engineering practice: O-127, O-132, O-134, O-140
 - P-085 Chemical engineering practice: O-129
-- P-086 Environmental engineering practice: O-130, O-135, O-141
-- P-087 Water utility operations: O-130, O-135, O-141
-- P-088 Power utility operations: Unassigned — review
-- P-089 Telecommunications infrastructure engineering: Unassigned — review
-- P-090 Engineering inspection: Unassigned — review
-- P-091 Industrial electrical installation: O-146, O-162
+- P-086 Environmental engineering practice: O-130
+- P-087 Water utility operations: O-135, O-141
+- P-088 Power utility operations: O-162, O-236
+- P-089 Telecommunications infrastructure engineering: O-108, O-115
+- P-090 Engineering inspection: O-136
+- P-091 Industrial electrical installation: O-146
 - P-092 Commercial plumbing installation: O-147
 - P-093 HVAC service: O-153
 - P-094 Industrial machining: O-151
-- P-095 Certified structural welding: Unassigned — review
-- P-096 Industrial maintenance: Unassigned — review
+- P-095 Certified structural welding: O-150
+- P-096 Industrial maintenance: O-149
 - P-097 Heavy equipment operation: Unassigned — review
-- P-098 Industrial process control: O-131, O-137, O-144
-- P-099 Industrial quality assurance: O-131, O-137, O-144
+- P-098 Industrial process control: O-112, O-131, O-137, O-144
+- P-099 Industrial quality assurance: O-131
 - P-100 Occupational safety management: Unassigned — review
-- P-101 Enterprise systems administration: O-106, O-114, O-121
+- P-101 Enterprise systems administration: O-106
 - P-102 Enterprise network engineering: Unassigned — review
 - P-103 Software engineering practice: O-105
 - P-104 Database administration: Unassigned — review
@@ -3268,186 +3268,186 @@ Every competency listed; unassigned means general independent learning or mappin
 - P-108 Enterprise data governance: Unassigned — review
 - P-109 Industrial network administration: Unassigned — review
 - P-110 IT service management: Unassigned — review
-- P-111 Commercial road transport: Unassigned — review
+- P-111 Commercial road transport: O-302
 - P-112 Rail operations: Unassigned — review
-- P-113 Commercial maritime operations: Unassigned — review
-- P-114 Aircraft piloting: O-043, O-303
+- P-113 Commercial maritime operations: O-304
+- P-114 Aircraft piloting: O-303
 - P-115 Aircraft maintenance: Unassigned — review
 - P-116 Air traffic services: Unassigned — review
 - P-117 Transport dispatch management: Unassigned — review
 - P-118 Fleet management: Unassigned — review
 - P-119 Aviation safety management: O-043, O-303
-- P-120 Transport infrastructure operations: Unassigned — review
-- P-121 Public administration: O-277, O-314, O-338
+- P-120 Transport infrastructure operations: O-138
+- P-121 Public administration: O-314, O-327, O-338
 - P-122 Legislative procedure: Unassigned — review
 - P-123 Regulatory administration: Unassigned — review
 - P-124 Diplomatic practice: Unassigned — review
 - P-125 Public finance administration: Unassigned — review
 - P-126 Legal practice: O-297
 - P-127 Judicial procedure: Unassigned — review
-- P-128 Corrections administration: O-022, O-029, O-033, O-243
+- P-128 Corrections administration: Unassigned — review
 - P-129 Public procurement: Unassigned — review
 - P-130 Government continuity management: Unassigned — review
-- P-131 Professional laboratory research: O-065, O-083, O-090, O-091
+- P-131 Professional laboratory research: O-082, O-083, O-089, O-090, O-091
 - P-132 Clinical research administration: Unassigned — review
-- P-133 Environmental field research: O-082, O-086, O-089, O-093, O-096, O-099, O-101
+- P-133 Environmental field research: O-086, O-093, O-096
 - P-134 Geological surveying practice: O-085
-- P-135 Agricultural science practice: O-095, O-100, O-208
-- P-136 Scientific instrumentation: O-084, O-109, O-112, O-117, O-120, O-122
+- P-135 Agricultural science practice: O-095, O-100, O-208, O-214
+- P-136 Scientific instrumentation: O-084, O-087, O-091, O-122
 - P-137 Research ethics administration: Unassigned — review
-- P-138 Professional classroom instruction: O-054, O-186, O-271, O-272, O-280, O-285, O-286
-- P-139 Educational administration: Unassigned — review
+- P-138 Professional classroom instruction: O-271, O-272
+- P-139 Educational administration: O-280
 - P-140 Academic program management: Unassigned — review
 - P-141 Professional accounting: O-296
 - P-142 Financial auditing: Unassigned — review
 - P-143 Banking operations: Unassigned — review
 - P-144 Insurance assessment: Unassigned — review
-- P-145 Commercial supply chain management: Unassigned — review
+- P-145 Commercial supply chain management: O-301
 - P-146 Human resources administration: Unassigned — review
 - P-147 Commercial facility management: Unassigned — review
 - P-148 Corporate governance: Unassigned — review
-- P-149 Institutional food service management: O-291, O-294, O-317, O-318, O-329
+- P-149 Institutional food service management: O-294, O-317
 - P-150 Commercial agricultural management: Unassigned — review
 - SL-G-001 Emergency water storage: Unassigned — review
-- SL-G-002 Emergency signaling: Unassigned — review
+- SL-G-002 Emergency signaling: O-113
 - SL-G-003 Ropework and knotcraft: Unassigned — review
-- SL-G-004 Wilderness first aid: Unassigned — review
+- SL-G-004 Wilderness first aid: O-066, O-074, O-189, O-245
 - SL-G-005 Heat and desert survival: Unassigned — review
-- SL-G-006 Field sanitation: Unassigned — review
-- SL-G-007 Emergency equipment maintenance: Unassigned — review
+- SL-G-006 Field sanitation: O-192
+- SL-G-007 Emergency equipment maintenance: O-159
 - SL-G-008 Hunting: O-181, O-193
 - SL-G-009 Trapping: O-183, O-194
 - SL-G-010 Emergency lighting management: Unassigned — review
-- SL-G-011 Temporary power distribution: Unassigned — review
-- SL-G-012 Portable refrigeration management: Unassigned — review
+- SL-G-011 Temporary power distribution: O-134, O-162
+- SL-G-012 Portable refrigeration management: O-319
 - SL-G-013 Household fuel conservation: Unassigned — review
 - SL-G-014 Emergency heating safety: Unassigned — review
-- SL-G-015 Temporary shelter repair: Unassigned — review
-- SL-G-016 Emergency transport coordination: Unassigned — review
-- SL-G-017 Vehicle fuel management: Unassigned — review
-- SL-G-018 Supply substitution planning: Unassigned — review
+- SL-G-015 Temporary shelter repair: O-161
+- SL-G-016 Emergency transport coordination: O-238, O-320
+- SL-G-017 Vehicle fuel management: O-259, O-321
+- SL-G-018 Supply substitution planning: O-072, O-211, O-214
 - SL-G-019 Household ration planning: Unassigned — review
-- SL-G-020 Community needs assessment: Unassigned — review
-- SL-G-021 Displaced household support: Unassigned — review
+- SL-G-020 Community needs assessment: O-281, O-322
+- SL-G-021 Displaced household support: O-325
 - SL-G-022 Family reunification support: Unassigned — review
-- SL-G-023 Emergency animal sheltering: Unassigned — review
+- SL-G-023 Emergency animal sheltering: O-213
 - SL-G-024 Temporary sanitation facilities: Unassigned — review
 - SL-G-025 Emergency laundry management: Unassigned — review
-- SL-G-026 Offline information access: Unassigned — review
-- SL-G-027 Paper-based record continuity: Unassigned — review
-- SL-G-028 Community rumor verification: Unassigned — review
+- SL-G-026 Offline information access: O-114, O-118, O-121, O-279
+- SL-G-027 Paper-based record continuity: O-282, O-323, O-327
+- SL-G-028 Community rumor verification: O-118, O-258
 - SL-G-029 Emergency volunteer reception: Unassigned — review
-- SL-G-030 Donation sorting and distribution: Unassigned — review
-- SL-G-031 Temporary market organization: Unassigned — review
+- SL-G-030 Donation sorting and distribution: O-240
+- SL-G-031 Temporary market organization: O-257, O-324
 - SL-G-032 Emergency cash management: Unassigned — review
 - SL-G-033 Neighborhood welfare checks: Unassigned — review
-- SL-G-034 Emergency accessibility planning: Unassigned — review
+- SL-G-034 Emergency accessibility planning: O-239
 - SL-G-035 Household continuity planning: Unassigned — review
 - SL-P-001 Hospital continuity operations: Unassigned — review
 - SL-P-002 Emergency utility restoration coordination: Unassigned — review
 - SL-P-003 Emergency telecommunications restoration: Unassigned — review
-- SL-P-004 Disaster logistics administration: Unassigned — review
+- SL-P-004 Disaster logistics administration: O-248, O-320
 - SL-P-005 Emergency procurement administration: Unassigned — review
 - SL-P-006 Public health emergency coordination: Unassigned — review
 - SL-P-007 Temporary clinical facility administration: Unassigned — review
-- SL-P-008 Emergency school continuity: Unassigned — review
+- SL-P-008 Emergency school continuity: O-280
 - SL-P-009 Emergency financial service continuity: Unassigned — review
-- SL-P-010 Critical infrastructure continuity management: Unassigned — review
+- SL-P-010 Critical infrastructure continuity management: O-133
 - SL-P-011 Displaced population services administration: Unassigned — review
 - SL-P-012 Emergency veterinary service coordination: Unassigned — review
 - SL-P-013 Emergency transport service restoration: Unassigned — review
-- SL-P-014 Interagency crisis coordination: Unassigned — review
+- SL-P-014 Interagency crisis coordination: O-237
 - SL-P-015 Emergency public information administration: Unassigned — review
 - DZ-G-001 Seed saving and seed banking: O-215, O-226
-- DZ-G-002 Crop rotation and intercropping: Unassigned — review
+- DZ-G-002 Crop rotation and intercropping: O-218
 - DZ-G-003 Animal-powered cultivation: Unassigned — review
-- DZ-G-004 Dryland agriculture: Unassigned — review
-- DZ-G-005 Small-scale grain milling: Unassigned — review
+- DZ-G-004 Dryland agriculture: O-218
+- DZ-G-005 Small-scale grain milling: O-330
 - DZ-G-006 Root cellar management: Unassigned — review
 - DZ-G-007 Traditional fermentation: Unassigned — review
-- DZ-G-008 Community food reserve management: Unassigned — review
-- DZ-G-009 Livestock breeding management: Unassigned — review
-- DZ-G-010 Pasture and forage management: O-080, O-202, O-203, O-213, O-220, O-221, O-222
+- DZ-G-008 Community food reserve management: O-227, O-329
+- DZ-G-009 Livestock breeding management: O-220
+- DZ-G-010 Pasture and forage management: O-221
 - DZ-G-011 Animal traction: Unassigned — review
-- DZ-G-012 Traditional dairying: Unassigned — review
-- DZ-G-013 Small-scale hatchery management: Unassigned — review
-- DZ-G-014 Animal feed production: Unassigned — review
-- DZ-G-015 Herd health observation: Unassigned — review
+- DZ-G-012 Traditional dairying: O-222
+- DZ-G-013 Small-scale hatchery management: O-223
+- DZ-G-014 Animal feed production: O-223
+- DZ-G-015 Herd health observation: O-080, O-220, O-221, O-222
 - DZ-G-016 Working animal harness maintenance: Unassigned — review
-- DZ-G-017 Gravity-fed water systems: Unassigned — review
+- DZ-G-017 Gravity-fed water systems: O-141
 - DZ-G-018 Rainwater harvesting systems: Unassigned — review
 - DZ-G-019 Manual well maintenance: Unassigned — review
-- DZ-G-020 Small-scale irrigation systems: O-216
-- DZ-G-021 Community wastewater management: Unassigned — review
+- DZ-G-020 Small-scale irrigation systems: O-141, O-216
+- DZ-G-021 Community wastewater management: O-081
 - DZ-G-022 Composting sanitation: Unassigned — review
-- DZ-G-023 Watershed stewardship: Unassigned — review
+- DZ-G-023 Watershed stewardship: O-101
 - DZ-G-024 Community water allocation: Unassigned — review
-- DZ-G-025 Charcoal production: Unassigned — review
+- DZ-G-025 Charcoal production: O-166
 - DZ-G-026 Traditional lime production: Unassigned — review
 - DZ-G-027 Ceramics and pottery: O-172
-- DZ-G-028 Brick and tile making: Unassigned — review
-- DZ-G-029 Hand tool manufacturing: Unassigned — review
+- DZ-G-028 Brick and tile making: O-168
+- DZ-G-029 Hand tool manufacturing: O-166, O-178
 - DZ-G-030 Traditional rope making: Unassigned — review
 - DZ-G-031 Basketry: Unassigned — review
 - DZ-G-032 Glassworking fundamentals: O-179
 - DZ-G-033 Fiber cultivation and processing: Unassigned — review
-- DZ-G-034 Hand spinning: Unassigned — review
-- DZ-G-035 Hand weaving: Unassigned — review
-- DZ-G-036 Natural dyeing: Unassigned — review
-- DZ-G-037 Traditional tanning: Unassigned — review
+- DZ-G-034 Hand spinning: O-174
+- DZ-G-035 Hand weaving: O-174
+- DZ-G-036 Natural dyeing: O-174
+- DZ-G-037 Traditional tanning: O-173
 - DZ-G-038 Clothing manufacture: Unassigned — review
 - DZ-G-039 Paper making: Unassigned — review
-- DZ-G-040 Material reclamation: Unassigned — review
-- DZ-G-041 Waterwheel systems: Unassigned — review
+- DZ-G-040 Material reclamation: O-169
+- DZ-G-041 Waterwheel systems: O-170
 - DZ-G-042 Wind-powered mechanical systems: Unassigned — review
 - DZ-G-043 Pedal-powered machinery: Unassigned — review
-- DZ-G-044 Mechanical power transmission: Unassigned — review
+- DZ-G-044 Mechanical power transmission: O-143, O-170, O-175
 - DZ-G-045 Wood fuel management: Unassigned — review
 - DZ-G-046 Passive solar building design: Unassigned — review
-- DZ-G-047 Low-power electrical distribution: Unassigned — review
+- DZ-G-047 Low-power electrical distribution: O-140
 - DZ-G-048 Mechanical workshop organization: Unassigned — review
-- DZ-G-049 Timber framing: Unassigned — review
+- DZ-G-049 Timber framing: O-167
 - DZ-G-050 Earthen construction: Unassigned — review
-- DZ-G-051 Dry stone construction: Unassigned — review
-- DZ-G-052 Traditional joinery: Unassigned — review
+- DZ-G-051 Dry stone construction: O-168
+- DZ-G-052 Traditional joinery: O-167, O-171
 - DZ-G-053 Community road maintenance: Unassigned — review
 - DZ-G-054 Small bridge maintenance: Unassigned — review
-- DZ-G-055 Settlement site planning: Unassigned — review
-- DZ-G-056 Communal building maintenance: Unassigned — review
-- DZ-G-057 Austere caregiving: Unassigned — review
-- DZ-G-058 Community hygiene programs: Unassigned — review
-- DZ-G-059 Medical supply stewardship: Unassigned — review
+- DZ-G-055 Settlement site planning: O-142
+- DZ-G-056 Communal building maintenance: O-247
+- DZ-G-057 Austere caregiving: O-074, O-343
+- DZ-G-058 Community hygiene programs: O-081
+- DZ-G-059 Medical supply stewardship: O-077
 - DZ-G-060 Patient transport organization: Unassigned — review
 - DZ-G-061 Community nutrition monitoring: Unassigned — review
-- DZ-G-062 Home nursing support: Unassigned — review
+- DZ-G-062 Home nursing support: O-075
 - DZ-G-063 Community disability support: Unassigned — review
-- DZ-G-064 Bereavement and community support: Unassigned — review
-- DZ-G-065 Barter market organization: Unassigned — review
-- DZ-G-066 Local exchange accounting: Unassigned — review
-- DZ-G-067 Cooperative management: Unassigned — review
-- DZ-G-068 Community resource allocation: Unassigned — review
-- DZ-G-069 Community mediation: Unassigned — review
-- DZ-G-070 Local governance procedures: Unassigned — review
-- DZ-G-071 Apprenticeship organization: Unassigned — review
-- DZ-G-072 Community census and records: Unassigned — review
+- DZ-G-064 Bereavement and community support: O-078, O-347
+- DZ-G-065 Barter market organization: O-262, O-266, O-333
+- DZ-G-066 Local exchange accounting: O-262, O-333, O-341
+- DZ-G-067 Cooperative management: O-227
+- DZ-G-068 Community resource allocation: O-244, O-246, O-337, O-339
+- DZ-G-069 Community mediation: O-267, O-340
+- DZ-G-070 Local governance procedures: O-030, O-338, O-339
+- DZ-G-071 Apprenticeship organization: O-286
+- DZ-G-072 Community census and records: O-288, O-338
 - DZ-G-073 Print reproduction and bookbinding: Unassigned — review
-- DZ-G-074 Offline knowledge preservation: Unassigned — review
-- DZ-G-075 Manual cartography: Unassigned — review
-- DZ-G-076 Regional trade logistics: Unassigned — review
+- DZ-G-074 Offline knowledge preservation: O-121, O-279, O-284, O-288
+- DZ-G-075 Manual cartography: O-196, O-200
+- DZ-G-076 Regional trade logistics: O-263, O-334
 - DZ-G-077 Community workshop planning: Unassigned — review
 - DZ-G-078 Resource prospecting fundamentals: Unassigned — review
-- DZ-G-079 Reclamation project planning: Unassigned — review
-- DZ-G-080 Community education programs: Unassigned — review
+- DZ-G-079 Reclamation project planning: O-248
+- DZ-G-080 Community education programs: O-285
 - DZ-G-081 Aquaculture management: O-210, O-228
 - DZ-G-082 Mushroom cultivation: Unassigned — review
 - DZ-G-083 Traditional oilseed processing: Unassigned — review
 - DZ-G-084 Traditional sugar production: Unassigned — review
-- DZ-G-085 Food dehydration systems: O-319, O-332
-- DZ-G-086 Salt curing and smoking: O-319, O-332
-- DZ-G-087 Seed viability testing: Unassigned — review
-- DZ-G-088 Seasonal food production planning: Unassigned — review
-- DZ-G-089 Woodlot management: O-185, O-199
-- DZ-G-090 Timber harvesting: Unassigned — review
+- DZ-G-085 Food dehydration systems: O-332
+- DZ-G-086 Salt curing and smoking: O-331, O-332
+- DZ-G-087 Seed viability testing: O-215, O-226
+- DZ-G-088 Seasonal food production planning: O-100, O-217, O-219, O-224, O-227
+- DZ-G-089 Woodlot management: O-199
+- DZ-G-090 Timber harvesting: O-199
 - DZ-G-091 Manual sawmilling: Unassigned — review
 - DZ-G-092 Stone quarrying fundamentals: Unassigned — review
 - DZ-G-093 Clay resource assessment: O-172
@@ -3459,41 +3459,41 @@ Every competency listed; unassigned means general independent learning or mappin
 - DZ-G-099 Mechanical refrigeration fundamentals: Unassigned — review
 - DZ-G-100 Microhydropower maintenance: Unassigned — review
 - DZ-G-101 Biogas system management: Unassigned — review
-- DZ-G-102 Independent radio network maintenance: Unassigned — review
+- DZ-G-102 Independent radio network maintenance: O-119
 - DZ-G-103 Lightning protection fundamentals: Unassigned — review
 - DZ-G-104 Community drainage maintenance: Unassigned — review
-- DZ-G-105 Subsistence hunting: Unassigned — review
-- DZ-G-106 Subsistence trapping: Unassigned — review
-- DZ-G-107 Wild food resource management: Unassigned — review
-- DZ-G-108 Pack animal transport: Unassigned — review
-- DZ-G-109 Overland expedition logistics: Unassigned — review
+- DZ-G-105 Subsistence hunting: O-193
+- DZ-G-106 Subsistence trapping: O-194
+- DZ-G-107 Wild food resource management: O-195
+- DZ-G-108 Pack animal transport: O-335
+- DZ-G-109 Overland expedition logistics: O-197, O-200, O-334
 - DZ-G-110 Remote camp maintenance: Unassigned — review
 - DZ-G-111 Seasonal migration planning: Unassigned — review
-- DZ-G-112 Traditional weather forecasting: Unassigned — review
+- DZ-G-112 Traditional weather forecasting: O-102
 - DZ-G-113 Firewood reserve planning: Unassigned — review
-- DZ-G-114 Community fire prevention: Unassigned — review
+- DZ-G-114 Community fire prevention: O-243
 - DZ-G-115 Orphan and dependent care coordination: Unassigned — review
 - DZ-G-116 Population relocation support: Unassigned — review
 - DZ-G-117 Community dispute arbitration: Unassigned — review
 - DZ-G-118 Local weights and measures: Unassigned — review
-- DZ-G-119 Public notice and bulletin systems: Unassigned — review
-- DZ-G-120 Intergenerational knowledge transfer: Unassigned — review
-- DZ-P-001 Reconstruction engineering practice: Unassigned — review
+- DZ-G-119 Public notice and bulletin systems: O-124
+- DZ-G-120 Intergenerational knowledge transfer: O-284, O-287, O-289, O-345
+- DZ-P-001 Reconstruction engineering practice: O-139
 - DZ-P-002 Independent utility system design: Unassigned — review
 - DZ-P-003 Regional infrastructure restoration: Unassigned — review
 - DZ-P-004 Community sanitation engineering: Unassigned — review
 - DZ-P-005 Small-scale industrial engineering: Unassigned — review
-- DZ-P-006 Austere clinical medicine: Unassigned — review
+- DZ-P-006 Austere clinical medicine: O-073
 - DZ-P-007 Austere surgical service management: Unassigned — review
 - DZ-P-008 Community epidemiology practice: Unassigned — review
 - DZ-P-009 Medical facility reconstruction: Unassigned — review
 - DZ-P-010 Regional healthcare coordination: Unassigned — review
-- DZ-P-011 Settlement administration: Unassigned — review
+- DZ-P-011 Settlement administration: O-338
 - DZ-P-012 Community justice administration: Unassigned — review
-- DZ-P-013 Regional intersettlement diplomacy: Unassigned — review
-- DZ-P-014 Settlement public works administration: Unassigned — review
+- DZ-P-013 Regional intersettlement diplomacy: O-348
+- DZ-P-014 Settlement public works administration: O-142
 - DZ-P-015 Reconstruction finance administration: Unassigned — review
-- DZ-P-016 Industrial restart management: Unassigned — review
+- DZ-P-016 Industrial restart management: O-144
 - DZ-P-017 Metallurgical production engineering: Unassigned — review
 - DZ-P-018 Regional agricultural extension practice: Unassigned — review
 - DZ-P-019 Seed bank administration: Unassigned — review
@@ -3501,16 +3501,16 @@ Every competency listed; unassigned means general independent learning or mappin
 - DZ-P-021 Forestry management practice: Unassigned — review
 - DZ-P-022 Mining engineering practice: Unassigned — review
 - DZ-P-023 Regional food security administration: Unassigned — review
-- DZ-P-024 Independent power system engineering: Unassigned — review
+- DZ-P-024 Independent power system engineering: O-140
 - DZ-P-025 Industrial materials testing: Unassigned — review
 - DZ-P-026 Regional transport reconstruction: Unassigned — review
 - DZ-P-027 Community veterinary service management: Unassigned — review
-- DZ-P-028 Regional disaster recovery administration: Unassigned — review
+- DZ-P-028 Regional disaster recovery administration: O-248
 - DZ-P-029 Reconstruction workforce development: Unassigned — review
 - DZ-P-030 Intersettlement treaty administration: Unassigned — review
 
 ## Prerequisite closure amendment
-Supporting prerequisites expanded transitively at required levels for proposed baseline grants. Added/upgraded 116 instances, including 11 professional instances. These are conditional requirements, not automatic extra training. Validate semantic relevance and access before accepting any profile. Career targets remain original recommended discipline targets; prerequisite additions are not automatic career goals. Reverse index above reflects initial discipline mapping, not closure additions.
+Supporting prerequisites expanded transitively at required levels for proposed baseline grants. Added/upgraded 116 instances, including 11 professional instances. These are conditional requirements, not automatic extra training. Validate semantic relevance and access before accepting any profile. Career targets remain original recommended discipline targets; prerequisite additions are not automatic career goals. The reverse index above was synchronized with the qualified baselines, including closure additions, on 2026-12-13.
 
 ## Career discovery extension
 CAREER-INDEX.md supplies family-level search associations for every competency. These do not grant levels. Exact occupational and specialization grants remain subject to documented history. Detective baseline corrected to separate homicide and cold-case specializations.
