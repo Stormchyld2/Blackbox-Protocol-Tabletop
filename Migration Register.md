@@ -2635,3 +2635,58 @@ Also applied: D3 credential procedure (Advancement and Training §4), D4 languag
 ### Character sheet revalidation
 
 Rules changed under D1–D13 were checked against the sheet specification. No attribute, formula, threshold or page layout changed. Credential recording is noted in Character Sheets. The only difference found is AR-14. The sheet image was not edited or print-tested.
+
+## Phase 1 final findings: PP-029, AR-08 and AR-14 (2026-12-13)
+
+Current finding status. Earlier sections remain as history. Phase 1 is **not** closed and needs explicit author approval. Phase 2 has not begun.
+
+### Progress accounting
+
+| Measure | Count | Identifiers |
+|---|---:|---|
+| Open at the start | 3 | PP-029, AR-08, AR-14 |
+| Resolved | 4 | PP-029, AR-08, AR-14, AR-15 |
+| New unique findings | 1 | AR-15 (assessment families that did not fit their competency) |
+| Reopened | 0 | None |
+| Open at the end | 0 | None |
+| Net reduction | 3 | |
+
+### Closure evidence
+
+| ID | Evidence |
+|---|---|
+| AR-14 | Rev5 page 1 Resolve label reads "Provisional"; only that image area changed |
+| AR-08 | Comparison method and corrections below |
+| PP-029 | Exclusion classification and stand-ins below |
+| AR-15 | Seventeen records reassigned as Proposed in Competency Assessment Approval; eight matching resource entries and fourteen Proposed practice rows brought into line |
+
+### AR-08: DESIGN-NOTES comparison
+
+Source: `Development/DESIGN-NOTES.md` at `c7802a9`. The roster table (lines 386–1034) was compared earlier and not repeated. The rest was split into 2,521 clauses. A script matched 369 by shared four-word sequences (75% or more); those are software matches, and the inexact ones containing numbers were also read. The other 2,152 were read, and the rules they name were checked against the vault. History, software, publication plans and superseded proposals were not carried over.
+
+Corrected: transition Character Development Plan and daily training-time guidance (Advancement and Training); one primary occupational advantage and its five types, and creation of a transitional or replacement character (Character Creation); class harm profiles (Combat); four retired damage-die entries converted to harm profiles (Core Inventory). Superseded rules were not restored.
+
+### PP-029: exclusion classification
+
+| Exclusion | Classification | How play works without it |
+|---|---|---|
+| Software, application design, implementation | Permanent | Paper procedures only |
+| Retailer planning targets and department guidance | Permanent | Catalogue and market rules stand |
+| Operational weapon, security and intrusion detail; per-model firearm statistics | Permanent | Class harm profiles; Proposed range, ammunition, area and collision rules (Combat) |
+| F12A per-class range modifiers and other approved table values | Not transferred | Approved bow ruling and class profiles, plus Proposed stand-ins; no approved value replaced |
+| F15A–C detailed grades and procedures | Permanent for operational detail | Proposed barrier, intrusion and operation procedures (Investigation) |
+| F12C task examples | Permanent | Group procedures already present |
+| Withheld product, listing and supplier IDs | Permanent | Catalogue rows and market rules stand |
+| Kit items with no catalogue row | Required; resolved | Mass and price derived from kit totals (Inventory Rules). EQ-082 has no recorded name and has a Proposed handling |
+| Unresolved package contents and barter holds | Unresolved source data | Stated non-transferable hold; held barter needs an explicit agreed exchange |
+| Price and channel visibility differences | Not a rules gap | Proposed: GM-private until learned |
+| EQ-146 variants; revision citations | Not a rules gap | Both records kept; citations are provenance |
+
+MC-08 table 1 and MC-11 section 5 were found already present.
+
+### Closure checks
+
+- Assessment records: 550 of 550 present, with unique titles and focus lines. They are shared evidence families (25) applied to each competency's title and focus, with the GM setting tolerances before the assessment. They are not individually scripted scenarios.
+- Proposed records: 347 practice links, 65 adaptation examples and playtest scene A2.2 have their required fields.
+- Package holds: each held package states its effect on play.
+- Internal links and whitespace checks pass. No human playtest was performed.
