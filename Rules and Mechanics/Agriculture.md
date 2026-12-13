@@ -416,3 +416,24 @@ Use one worker line per quarter across the whole household and settlement. Link 
 **Carry example under RF-88.** For the same obligation and parties, a prior 0.6 unit plus 1.7 newly owed gives 2.3. If two whole units are delivered, debit two from the payer and credit two to the recipient. Carry 0.3. If nothing has been delivered, the recipient has no new food. These example amounts do not set a share rate.
 
 Check a crop’s requirements before applying the supported-area calculation. If a packet count is known but viable quantity or area per viable quantity is missing, record the packets and the missing reference separately. Annual worker-days alone cannot supply a planting fraction. Keep unresolved area out of promised deliveries and post actual harvest only once under the closing procedure.
+
+## 17. Author rulings (2026-12-13)
+
+### RF-89 seller stock (D10)
+
+Before a food sale, the GM records what the seller holds: item, unit, quantity and date. Only recorded stock can be sold. Each sale reduces the record. No record means no stock for sale until the GM makes one.
+
+### RF-92 competing claims (D10)
+
+1. The GM names the authority that allocates the plot (landlord or settlement body).
+2. Each claimant states the acreage wanted.
+3. The authority decides in the fiction and the GM records holder, acreage, conditions and date. No claim has automatic priority.
+4. Acreage with no recorded decision stays unoccupied.
+
+### Seasonal labor timing, RF-94 (D11)
+
+Before each quarter starts, the player declares the days each activity takes in that quarter. The declared days must fit the existing quarterly ceiling, and D-94A still applies. Missed windows have their existing consequences; there is no new penalty. No fixed spring and summer split is introduced.
+
+### Status of values
+
+The values in this file flagged for review remain provisional playtest values (D10).

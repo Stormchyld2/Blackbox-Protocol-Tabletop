@@ -93,7 +93,7 @@ Custom selections must satisfy declared dependencies and incompatibilities. Obta
 **Remaining gates:** verify optional-rule dependencies, existing scheduled events, campaign continuity, preset workload and F36 human playtesting. F29 presentation must not create new gameplay calculations or make optional detail mandatory.
 
 ## Quick-Start publishing interpretation (2026-12-06; no mechanical changes)
-The six-row matrix above describes **examples** of increasing detail from Standard to Advanced to Simulation; it is not an exhaustive list of all Blackbox Protocol systems or a complete settings table for Quick Start, Casual or Custom. A publication using Quick Start introduces only the core subsystems needed to play its guided scenarios, using their approved numbers, core D100 arithmetic and existing character records. Simplifying instructions, reference charts or tracking must not silently disable essential rules or overwrite approved injury, stress, evidence, equipment, time or advancement consequences. Optional detail is identified by its authoritative rule ID, not inferred from a matrix cell. F28A Resolve is an optional concept with proposed numerical procedures, not an automatic Quick-Start resource; F28B tone/lethality choices remain separate from the complexity preset and do not authorize unapproved optional mechanics. For the two Quick-Start handbooks, see [their shared publication program](../../Publications/Quick-Start-Rules/QUICK-START-RULES.md).
+The six-row matrix above describes **examples** of increasing detail from Standard to Advanced to Simulation; it is not an exhaustive list of all Blackbox Protocol systems or a complete settings table for Quick Start, Casual or Custom. A publication using Quick Start introduces only the core subsystems needed to play its guided scenarios, using their approved numbers, core D100 arithmetic and existing character records. Simplifying instructions, reference charts or tracking must not silently disable essential rules or overwrite approved injury, stress, evidence, equipment, time or advancement consequences. Optional detail is identified by its authoritative rule ID, not inferred from a matrix cell. F28A Resolve is an optional module with provisional playtest values, not an automatic Quick-Start resource; F28B tone/lethality choices remain separate from the complexity preset and do not authorize unapproved optional mechanics. For the two Quick-Start handbooks, see their shared publication program (not in this vault).
 
 A complete six-preset cross-subsystem mapping would be a distinct, reviewed extension to F28. Any such expansion must enumerate actual approved modules and explicit dependencies, clarify unsupported/irrelevant cases and validate conversion without altering authoritative mechanics. Do not interpret absence from the illustrative matrix as omission from the game.
 
@@ -101,7 +101,7 @@ A complete six-preset cross-subsystem mapping would be a distinct, reviewed exte
 
 **Draft configuration expansion for owner review; no new mechanical approvals.** This register covers the gameplay families in the current Rules/README.md index, including its later expansion entries. The original six-row detail matrix remains authoritative within its stated scope. This register does not establish additional numerical settings or claim exhaustive individual module closure.
 
-**Read the subject before the preset.** F20A (Disease) covers the twelve retained profiles. Their inclusion does not activate proposed illness parameters or epidemic clocks. F20A (Agriculture) governs production and its separately labeled assumptions. F23 faction rules do not activate proposed F23A helpers. F25 anomalies require agreement on tone and boundaries. Resolve has no Core pool. Its proposed numbers, including Team Resolve, require explicit Custom playtest agreement. Forgiving does not activate it.
+**Read the subject before the preset.** F20A (Disease) covers the twelve retained profiles. Their inclusion does not by itself activate the optional illness parameters or epidemic clocks. F20A (Agriculture) governs production and its separately labeled assumptions. F23 faction rules do not activate proposed F23A helpers. F25 anomalies require agreement on tone and boundaries. Resolve has no Core pool. Its proposed numbers, including Team Resolve, require explicit Custom playtest agreement. Forgiving does not activate it.
 
 Guided core means teach the existing required procedure; Core means retain all applicable approved requirements. Approved detail means only explicitly authorized optional procedures at the relevant level; where no such assignment exists, retain Core and flag the assignment unresolved rather than infer it. If relevant means scenario/era applicability, not permission to waive consequences. Independent means separate Session Zero selection, not a complexity-derived risk change. Custom preserves mandatory core and checks F27/F28 dependencies. Proposed procedures are excluded from every official preset until separately approved. Existing six-row detail selections continue to apply where relevant, subject to owning-rule approval boundaries.
 
@@ -129,7 +129,7 @@ Guided core means teach the existing required procedure; Core means retain all a
 | Anomalies | F25 | Opt-in | Opt-in | Opt-in | Opt-in | Opt-in | Opt-in |
 | Adventure, campaign, era continuity | F02/F26 | Guided if relevant | Core if relevant | Core if relevant | Core + approved detail if relevant | Core + approved detail if relevant | Compatible options if relevant |
 | Homebrew and configuration | F27/F28 | Guided if relevant | Core if relevant | Core if relevant | Core + approved detail if relevant | Core + approved detail if relevant | Compatible options if relevant |
-| Resolve | F28A | Off | Off | Off | Off | Off | Resolve concept only. Proposed numbers require explicit Custom playtest agreement. |
+| Resolve | F28A | Off | Off | Off | Off | Off | Disabled in every preset. Provisional playtest values (D5); explicit Custom agreement required. |
 | Tone and lethality | F28B | Independent | Independent | Independent | Independent | Independent | Independent |
 
 ### Remaining configuration closure
@@ -308,7 +308,7 @@ Source review: F19/F19A/F19C/F19D/F20 in Rules/World-Systems; F19B/F20A (Disease
 | F20 quality, expiry and spoilage | Guided if relevant | Compact | Usability | Quality and expiry | Detailed lot records | Core plus compatible detail |
 | F20 production, replenishment and loss | Guided if relevant | Compact | Declared inputs/output | Seasonal capacity | Optional detailed yields/labor | Core plus compatible detail |
 | F20A twelve fictional disease profiles | Retained catalogue | Same | Same | Same | Same | Subject to table boundaries |
-| F20A granular disease parameters and epidemic clocks | Proposed | Proposed | Proposed | Proposed | Proposed | Explicit playtest only |
+| F20A granular disease parameters and epidemic clocks | Optional, provisional | Optional, provisional | Optional, provisional | Optional, provisional | Optional, provisional | Table opt-in (D6) |
 | F20A illness-related stress recovery | F14 unchanged | Same | Same | Same | Same | Mandatory F14 when rest qualifies |
 
 ### Invariants, dependencies and records
@@ -321,7 +321,7 @@ Source review: F19/F19A/F19C/F19D/F20 in Rules/World-Systems; F19B/F20A (Disease
 - F19D approved scope does not ratify working applications: exploration activities, research, negotiations, shared assistance, regional exploration, competitions and gatherings reuse existing authorities R01–R06/F11/F15/F16/F19/F20/F23/F26. No new action economy, skill, meter, mandatory check frequency or guaranteed resource. Preserve essential clue access, actual consent, meaningful uncertainty, feasible time and independent individual hazards. Existing R02 assistance remains available under its own approval, not newly approved by this mapping.
 - F20 physical stock is F17's sole ledger; resource flows reference actual lots. One abstract food and water ration unit each per eligible character-day, with altered demand declared before review. Current [Survival](Survival.md) (historical §7.3) and F20 deprivation reference supersede the old flat five-stamina shortcut: the Standard whole-day lookup of [Survival](Survival.md) (historical §7.3) (half a ration or more counts as supplied; four consecutive fully supplied days remove one counted day; water 2/3/5 days and food 4/7/21 days; flat 5 stamina per unmet category per day). Advanced/Simulation retain fractional accounting. Guided/compact use the same Standard reference, not a new deprivation rule. Preserve protected recovery accounting, no automatic HP loss or mortality timetable. No four-slot limit adopted in F20.
 - F20 actual consumption once per distinct event; no duplicate daily ration charge as travel cost. No future untraveled segment charges. Reservations are not consumption; release restores availability only. Validate unit, quality, expiry, capacity, inputs, labor and elapsed time before crediting production; F21/F22 own projects/facilities. No universal spoilage rate, infinite renewable supply or invented physical conversion. Shelter/sanitation/energy failures are contextual feasibility constraints, not automatic daily damage.
-- F20A retention of D-01–D-12 approved; granular infection, incubation, interval, recovery progress, effects, treatment and epidemic-clock parameters remain proposed. No default activation by complexity. Respect Session Zero boundaries and optional omission/abstraction, especially D-05/D-09. Existing F13 illness/exposure and F14 recovery remain authoritative; eligible rest restores stress normally (20 adequate eight-hour sleep, 5 eligible quiet hour or qualifying support under existing limits), no illness-specific stress rate. Do not stack injury penalties for the same affected task.
+- F20A retention of D-01–D-12 approved; granular infection, incubation, interval, recovery progress, effects, treatment and epidemic-clock parameters are optional provisional material (D6). No default activation.
 
 **Migration:** preserve actual campaign time, completed distance, remaining route, character knowledge, hazard/exposure IDs and next reviews, cumulative exertion and prior charges, stamina and protected shortage loss, daily review IDs, fractional shortage history, consecutive full-day recovery progress, stock/lot quantities and units, reservations, expiry, actual consumption, production commitments, illness history and applicable ongoing effects. Archive finer records when simplifying; do not reset deprivation, round away historical fractions, refill supplies, repeat charges or cure conditions through preset change. Any conversion between fractional and tick accounting must preserve underlying history and use owner-approved adjudication where no conversion rule exists. Unknown data stays unknown. No new numerical mechanics or approval of draft parameters. Production atomicity, partial-day/party-size scheduling, mixed-mode travel, quality adjudication, calibration and F36 human playtesting remain open.
 
@@ -477,7 +477,7 @@ Source review: Rules/World-Systems/F25-Anomalies-and-Optional-Horror.md, F26-Adv
 | F12C force clashes | Optional; numerical items 4–6 retained for provisional tabletop use; balance validation outstanding | Optional provisional abstraction with bounded approval | Independent GM opt-in; never an automatic Simulation requirement | Does not replace player-character scenes or authorize expansion into strategic/mass-combat rules. Future strategic-play supplement remains separate. |
 | F13A lingering injuries | Proposed, optional, playtest required | Proposed optional module | Off in all official presets; Custom cannot activate as approved canon | F13 remains authoritative for harm/recovery. Gentle death or F28B lethality choices do not ratify F13A. |
 | F14A fear and pressure examples | Proposed, playtest required | Proposed GM reference aid, not a separate pressure mechanic | Reference-only; no preset activates new checks or modifiers | F14 owns stress, intensity, checks and recovery. No extra check, permanent loss or compulsory behavior. |
-| F28A Resolve concept | Optional module concept approved 2026-11-30; numerical procedure remains proposed | Approved optional-module decision; proposed procedure | Off by default in every preset; explicit Session Zero opt-in only | R02 push, R04 circumstances and F14 stress remain distinct. Proposed pool, refresh, earning and spending numbers are not official mechanics. The Forgiving dial does not activate Resolve. Until F28A is completed and approved, Resolve is available only as explicit Custom playtest content with table agreement. |
+| F28A Resolve | Optional module approved 2026-11-30; numerical values accepted as provisional playtest standards 2026-12-13 (D5) | Approved optional module; provisional values | Disabled in every preset; explicit Session Zero opt-in only | R02 push, R04 circumstances and F14 stress remain distinct. The Forgiving dial does not activate Resolve. |
 | F28B tone and lethality dials | Approved 2026-11-30 as drafted; balance numbers require playtest | Independent campaign-agreement configuration, not complexity | Selected independently of all six complexity presets | Dials may select existing approved rules and the specified bounded changes; they do not ratify F13A or F28A numerical proposals and do not alter D100/R03/harm/training arithmetic. |
 
 ### First-block reconciliation findings
@@ -600,8 +600,8 @@ Source review: Rules/World-Systems/F25-Anomalies-and-Optional-Horror.md, F26-Adv
 | F20 Advanced/Simulation resource ledger | Mode guidance and advanced reference suite | Optional detail module | Advanced tracks quantities, quality, expiry and seasonal needs; Simulation may track yields, labor and supply balances; Custom may select | Reservations are not consumption; release does not manufacture stock; no negative quantities; stable daily review/event IDs. Sequential fixtures do not certify concurrent writers or durable atomicity. |
 | F20 production, spoilage, contamination and renewable capacity | Canonical resource procedure; granular physical values and yields remain production/calibration work | Detail procedure, not a preset toggle for real-world quantities | All presets require declared inputs/time/capacity before output; Advanced/Simulation may track detailed yields and lots | F21/F22 own projects/facilities; credit output only on completion; spoilage/loss once; no universal spoilage rate or infinite replenishment. |
 | F20 daily deprivation thresholds and protected recovery | Current reference supersedes earlier provisional summary; playtest required | Current canonical reference; not an independently selectable module | Same governing deprivation rules wherever survival accounting is used; complexity changes record precision, not consequences | Standard uses the whole-day lookup of [Survival](Survival.md) (historical §7.3) (half a ration or more counts as supplied; four consecutive fully supplied days remove one counted day; water 2/3/5 days, food 4/7/21 days; flat 5 stamina per unmet category per day). Advanced/Simulation use fractional accounting. [Survival](Survival.md) is the authority (historical §7.3; GM-09 is a cited aid). |
-| F20A twelve fictional disease profiles | Retention of twelve profiles owner-approved (Block 4, decision 13); granular parameters proposed, playtest required | Approved catalogue inclusion with proposed granular procedure | Entries may be omitted/abstracted by table agreement; no preset automatically imposes exposure or disease | F13 exposure/resistance/harm and recovery, F20 supplies, F14 stress, F15/F23 outbreak context. No real-world medical claims or instructions. |
-| F20A epidemic clock and illness parameters | Proposed; playtest required | Proposed optional detail | Off as authoritative numerical procedure until ratified; scenario-level fictional outbreaks remain GM-controlled | F23 settlement clocks, F22 services, F20 supplies. No automatic disease imposition; table safety and warning boundaries remain. |
+| F20A twelve fictional disease profiles | Retention of twelve profiles owner-approved (Block 4, decision 13); granular parameters optional and provisional, playtest required | Approved catalogue inclusion with proposed granular procedure | Entries may be omitted/abstracted by table agreement; no preset automatically imposes exposure or disease | F13 exposure/resistance/harm and recovery, F20 supplies, F14 stress, F15/F23 outbreak context. No real-world medical claims or instructions. |
+| F20A epidemic clock and illness parameters | Provisional; playtest required (D6) | Optional detail | Off unless the table opts in; otherwise scenario-level fictional outbreaks | No invented mandatory penalty. |
 
 ### F28-A.4 reconciliation findings
 
@@ -851,7 +851,7 @@ The first cross-check of the detailed six-preset sections (F28.1–F28.8) agains
 
 | F26 collapse overlays | Independent campaign choice; never a compulsory era transition. |
 | F27 homebrew packages | Only compatible, validated, compatible homebrew materials after preview, GM approval, snapshot and safe activation. |
-| F28A Resolve | Optional concept only; numerical procedure remains proposed and off in every official preset. |
+| F28A Resolve | Optional module with provisional playtest values (D5); disabled in every preset. |
 | F28B tone/lethality dials | Independent campaign agreement; not complexity settings and not approval of proposed F13A or F28A procedures. |
 
 ### Universal invariants across all six presets
@@ -989,7 +989,7 @@ Source: [Rules/Optional-and-Configuration/F28A-Hero-Resource-and-Shared-Resolve.
 
 # F28A — Hero Resource Decision and the Optional Resolve Module
 
-Fictional tabletop reference. Companion to F28 (complexity and optional rules), R02 (retries and pushing), R04 (circumstance D20) and F14. **Status: Decision approved by Jason 2026-11-30: no hero resource in Core, with Resolve as an optional module.** The Resolve numbers in section 5 (pool size, refresh, earning, spends, Team Resolve) remain **Proposed** and need playtest.
+Fictional tabletop reference. Companion to F28 (complexity and optional rules), R02 (retries and pushing), R04 (circumstance D20) and F14. **Status: Decision approved by Jason 2026-11-30: no hero resource in Core, with Resolve as an optional module.** The Resolve numbers in section 5 (pool size, refresh, earning, spends, Team Resolve) are **provisional playtest standards** (author decision D5, 2026-12-13). The module is disabled in every preset.
 
 The benchmark games each carry some way for a player to bend a bad roll or protect a character: luck, fate, inspiration, hero points. Blackbox Protocol has none written. This file records the decision, argues for a default, and specifies the optional module so the ruling is a choice between finished options.
 
@@ -1026,7 +1026,7 @@ Push is already a risk-for-reroll valve. What the game lacks is a way for a *pla
 
 Option C is not recommended: it would move the default probabilities that R06 documents and that the combat balance work is built on.
 
-## 5. The Resolve module (optional, Proposed)
+## 5. The Resolve module (optional; provisional playtest values)
 
 ### 5.1 The pool
 Each player character has **Resolve** (a whole number, 0 to 3). It is a play resource, not an attribute, a derived statistic or a stress track. It never reduces anything else and no event removes it permanently. *(P)*
@@ -1078,7 +1078,7 @@ These close the places where 5.1 to 5.5 left the table to improvise. They change
 
 ## 6. Judgment-call register
 
-1. **The default is "no hero resource" for Core, with Resolve as an optional module. Approved by Jason 2026-11-30.** The remaining numbers are Proposed.
+1. **The default is "no hero resource" for Core, with Resolve as an optional module. Approved by Jason 2026-11-30.** The remaining numbers are provisional playtest values (D5, 2026-12-13).
 2. Resolve range 0 to 3, starting each session at 2.
 3. Earned by accepting a GM-proposed complication, at most 1 per scene.
 4. Edge is +10 declared before the roll; Steady halves one stress gain, rounded down.
@@ -1142,7 +1142,7 @@ Lethality is how close harm brings a character to death and how much it costs af
 | Stabilizing (F13) | Medicine check gets +10 *(P)* | As canon | As canon |
 | Stress | Unchanged (always fully recoverable) | Unchanged | Unchanged |
 
-The controlling F28 rule keeps Resolve proposed and off in every preset (Custom only as an explicit playtest), so choosing Forgiving does not switch Resolve on by itself; the dial then still sets the box count and the stabilization modifier. The approved dial settings identify intended module selections; they do not independently ratify F28A Resolve or F13A lingering-injury procedures, which remain proposed. Use those detailed procedures only as explicitly agreed playtest content or authorized house rules until approved. F07A's approved optional Gentle and No death alternatives govern the outcome at the configured deterioration limit when selected; the dial governs the box count and stabilization modifier.
+The controlling F28 rule keeps Resolve off in every preset (Custom agreement only), so choosing Forgiving does not switch Resolve on by itself; the dial then still sets the box count and the stabilization modifier. The approved dial settings identify intended module selections; they do not independently ratify F28A Resolve or F13A lingering-injury procedures, which remain proposed. Use those detailed procedures only as explicitly agreed playtest content or authorized house rules until approved. F07A's approved optional Gentle and No death alternatives govern the outcome at the configured deterioration limit when selected; the dial governs the box count and stabilization modifier.
 
 Two safeguards hold on every setting.
 
@@ -1155,7 +1155,7 @@ Examples. A medic with Medicine 60 tries to stabilize a fallen character. At **F
 
 1. Boxes 4, 3 and 2 across the lethality settings; canon default is 3.
 2. +10 to stabilize at Forgiving.
-3. Resolve remains off regardless of the lethality dial; explicit Custom playtest selection only. The intended lingering-injury selection at Unforgiving does not approve the proposed F13A procedure.
+3. Resolve remains off regardless of the lethality dial; explicit Custom selection only. The intended lingering-injury selection at Unforgiving does not approve the proposed F13A procedure.
 4. NPC morale at each setting is GM judgment, no new roll.
 5. The tone settings' pressure frequency guidance (no formula).
 

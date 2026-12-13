@@ -90,7 +90,18 @@ G-099 is one competency ID with two separately recorded applications: **written 
 - Overlapping learning earns no duplicate training credit, CDR or PCP.
 - The O-275 grant is written translation. The O-283 grant is spoken interpretation.
 
-**Unresolved implementation dependency:** the advancement framework records levels, hours and CDR per competency ID. It does not say how many hours a second application needs or what counts as overlapping learning, whether completing a level in a second application awards CDR, or what a second application costs in PCP at creation. No new rule is introduced here.
+#### Second application (author decision D1, 2026-12-13; provisional, playtest required)
+
+| Item | Rule |
+|---|---|
+| Hours | Each application uses the complexity 2 table (8 / 16 / 32 / 64 / 128 effective hours). A scoped equivalency assessment may satisfy a level only for what it demonstrates. |
+| Overlap | An hour is credited once, to one application. |
+| CDR | CDR is awarded once per level of G-099, the first time either application reaches that level. |
+| Creation PCP | The second application is not bought at creation. It is acquired through play. |
+| Progression | Each application advances I to V and is assessed separately. A career target applies to the granted application. |
+| Language pair | Record application, language pair and direction. The level covers any pair that meets the minimum ratings. |
+
+A second-application project uses a training slot and the other normal gates.
 
 ### G-100 supporting record
 
@@ -108,9 +119,9 @@ G-100 is professional signed-language interpretation. It is distinct from ordina
 | Level standards and assessment | [R-01.1 to R-01.3](Competency%20Assessment%20Approval.md), applied to signed-language interpretation |
 | Access and instruction | Supporting prerequisites, training modes and CCDD-22 routes as for other competencies |
 
-**Level standards: author-approved as provisional playtest standards (2026-12-13).** The assessment cases beside them remain **Proposed**, are not approved and are not mandatory evidence.
+**Status: provisional playtest standards, author-approved 2026-12-13** (level standards, then assessment cases and the items below under decision D2). Assessment and practice records are abstract tabletop adjudication material.
 
-| Level | Provisional playtest standard (approved) | Assessment case (Proposed) |
+| Level | Provisional playtest standard | Assessment case |
 |---|---|---|
 | I | Explains the role, impartiality, limits, and when to ask for clarification or decline. | The character describes the interpreter's role and when they would decline an assignment. |
 | II | Interprets a short routine exchange both ways, with supervision. | A short routine exchange between a signer and a speaker. |
@@ -118,13 +129,13 @@ G-100 is professional signed-language interpretation. It is distinct from ordina
 | IV | Handles a complex scenario and justifies choices. | Several participants or unfamiliar specialist terms. |
 | V | Performs expertly and repeatably and evaluates alternative renderings. | Performance across different settings, comparing alternative renderings. |
 
-**Proposed, awaiting author approval:**
+**Provisional playtest standards (D2):**
 
-- **Proposed assessment criteria:** meaning conveyed accurately in both directions; impartial conduct; omissions or uncertainty stated openly.
-- **Proposed training requirements:** qualified fictional instructor, observed practice with participants who use each language, and feedback on each session.
-- **Proposed resources:** a qualified signer or interpreter as instructor or assessor, practice partners, a setting with clear sightlines, and scenario materials.
-- **Proposed practice example:** "The character interprets a fictional discussion between a signer and a speaker, conveying each participant's meaning accurately and impartially."
-- **Proposed occupational applicability:** O-275 Linguist and O-283 Interpreter may pursue G-100 as a development project through the normal gates. Neither receives a grant or starting level.
+- **Assessment criteria:** meaning conveyed accurately in both directions; impartial conduct; omissions or uncertainty stated openly.
+- **Training requirements:** qualified fictional instructor, observed practice with participants who use each language, and feedback on each session.
+- **Resources:** a qualified signer or interpreter as instructor or assessor, practice partners, a setting with clear sightlines, and scenario materials.
+- **Practice example:** "The character interprets a fictional discussion between a signer and a speaker, conveying each participant's meaning accurately and impartially."
+- **Occupational applicability:** O-275 Linguist and O-283 Interpreter may pursue G-100 as a development project through the normal gates. Neither receives a grant or starting level.
 
 A project stays pending where mandatory evidence cannot be established.
 

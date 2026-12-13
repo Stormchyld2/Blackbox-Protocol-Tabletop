@@ -667,3 +667,7 @@ Replacement value, cost rent, depreciation schedules, upkeep terms, crew valuati
 Check the function’s declared needs under D3 and D4. Keep sanitation status separate from optional unit accounting. Distinguish an absent required service from a capacity figure that has never been established. Apply the existing zero-capacity rule to the former. Leave unsupported numerical output unresolved for the latter. Record the reason and recheck when service or evidence changes. Do not turn a proposed demand or staffing value into a default by entering it here.
 
 Before posting a charge, match the property, party and period against the lifestyle and transaction records. If the same obligation was already covered, link the entry and do not debit it again. Ownership, occupancy, service availability and a paid bill are separate facts.
+
+## Author ruling D10 (2026-12-13)
+
+The maintenance, utility, productive-value and wage values under review (including RF-32, RF-51, RF-52, RF-55 to RF-61 and RF-63 to RF-68) are accepted as **provisional playtest values**. The GM applies the current rule as written, records the facility or household record it used, and may set a facility's utility output or competency requirement for a scenario before work starts. A recorded ruling is not changed after the roll.

@@ -14,7 +14,7 @@ These govern where older text below differs. Current draft: [Character Sheet Rev
 - Ammunition and medical rows on page 4 are summaries of page 3 entries, not separate inventory ledgers.
 - Ruleset version, creation validation and exceptions belong on a supplementary character creation worksheet.
 - General combat reference material belongs in supplementary quick-reference material; the sheet keeps character-specific abstract game records.
-- The Resolve box stays optional, and its numbers stay Proposed.
+- The Resolve box stays optional. Its numbers are provisional playtest values (D5); the Rev5 page 1 label still reads "Proposed".
 
 **Fields added in Rev5:** character name on pages 3 and 4; attribute generation method; starting age trade; advancement mark per skill; load-band effects; custom-reference rationale; personality traits; motivation and short- and long-term goals; significant places, treasured possessions and moral boundaries; property terms and business interests; continuing psychological conditions.
 
@@ -66,7 +66,7 @@ Approved placements: Resolve, conditions and initiative on page 1; cash, bank ba
 ## Sheet conventions (2026-12-06)
 
 - **Condition Rating (retired 2026-12-06, N-011).** There is no standalone Condition Rating field. Retain the canonical injury and condition record (severity, penalty, minimum rest), deprivation counters and per-item equipment condition (usable, degraded, unusable). N-011 supersedes the earlier unresolved-field instruction.
-- **Resolve** is the optional F28A module (Proposed, 0–3). Its box is on page 1 and labeled optional.
+- **Resolve** is the optional F28A module (provisional, 0–3). Its box is on page 1 and labeled optional.
 - Pregenerated sheet masses use the heaviest catalogue model of each kit item (the catalogue holds several models for some items); this is a sheet convention, stated on the sheet.
 - Pregenerated finances: Core $2,500 total accessible funds (F18); income, lifestyle and debts are GM-set before play.
 - Pregenerated languages and specializations are left blank because the pregenerated character document records neither.

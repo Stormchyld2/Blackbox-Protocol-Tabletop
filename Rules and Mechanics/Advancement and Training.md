@@ -136,6 +136,31 @@ F10 career history and F16 authority are separate from actual skill. Record titl
 
 In Core, an institution may enforce authorization; in Signal Lost verification may be delayed; in Dead Zone a community may accept a documented demonstration or another settlement's endorsement. Do not present fictional examples as actual law.
 
+### Credential procedure (author decision D3, 2026-12-13; provisional, playtest required)
+
+A credential records what an institution or community recognizes. It never adds skill, levels, bonuses or CDR.
+
+**1. Requirements.** Before the character applies, the GM states for this issuer: the scope; the competencies, levels or evidence required; how they are assessed; the time needed; the cost; how long the credential stays valid; and what renewal needs. "None" and "no expiry" are allowed answers. The GM tells the player what the character could know.
+
+**2. Acquisition.**
+- Meet the stated competency and evidence requirements. Training toward them is an ordinary training project; the credential itself uses no training slot and earns no hours.
+- Apply, and pay the stated cost in the current era's money, goods or service. Record the payment once.
+- Let the stated time pass on the campaign calendar. Waiting time is not training time. A required supervised period is served as actual time.
+- The issuer reviews the evidence. The GM records **granted**, **refused** with the missing item, or **pending**. Only a genuinely uncertain review calls for a roll.
+- After a refusal the character may apply again once the missing item is supplied. The GM states whether a new fee applies before the new application.
+
+**3. Recording.** On the character record write: title, issuer, holder, scope, issue date, expiry or "none", restrictions, evidence reference and status (valid, expired, suspended, revoked or unverified).
+
+**4. Validity.** A valid credential is recognized within its scope by its issuer and by anyone who accepts that issuer. Someone who cannot check it may treat it as unverified. It may not be recognized in another place or era.
+
+**5. Renewal.** Apply before expiry with the stated evidence, time and cost. A renewal pending at expiry is valid only if the issuer's stated terms say so; otherwise the status becomes expired until renewal is granted.
+
+**6. Suspension.** The issuer may suspend for a stated, recorded cause (for example a lapsed requirement or a complaint under review). The GM records the cause and what ends the suspension. While suspended, the credential gives no authority. When the condition is met it returns to valid, with the original expiry.
+
+**7. Revocation.** The issuer may revoke for a stated, recorded cause after the holder has had a chance to answer. Record the date and cause. A revoked credential cannot be renewed; a new application is needed if the issuer allows one.
+
+**8. What never changes.** Expiry, suspension or revocation removes recognition only. Learned competence, earned levels and CDR stay.
+
 ## 5. Personal obligations and events (Block 5.5)
 
 Record commitments through F16/F18 with parties, terms, due date, known consequences and status. Use the F11/F24 event queue for a genuine interruption or opportunity. At a downtime boundary the GM may offer a relevant event from existing facts (e.g., a family visit, changed work roster, overdue maintenance, invitation to training, request from a neighbor). The player chooses a response and whether to pursue an opportunity. No mandatory random event every session; the GM may use existing GM-11 inspiration if helpful. A missed commitment changes the world only through justified consequences; no universal punishment, automatic standing loss, or repeated stress rolls for unchanged circumstances.

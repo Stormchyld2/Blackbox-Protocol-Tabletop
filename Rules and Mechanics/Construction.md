@@ -578,3 +578,8 @@ The proposed family-house comparison in §6 is a sensitivity check only. Pinned 
 - **ID** — DZ-LOCAL-151
 - **BVU** — 7
 - **Implied Hours At Level2** — 18.7
+
+## Author rulings D9 (2026-12-13)
+
+- **No qualifying lead:** work that requires a lead or supervising lead cannot start until one is present. Pricing a crew gives no permission.
+- **Missing bill of materials:** the GM sets the quantities from the actual assembly before work starts and records them on the project. Those quantities apply to that project only; they create no standard conversion.

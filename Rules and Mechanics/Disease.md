@@ -74,6 +74,12 @@ For Signal Lost and Dead Zone (and Core in a local emergency), an outbreak in a 
 - **Cases.** Characters directly exposed use the case procedure in section 1 with the entry that matches the outbreak.
 - **Standing.** How the community treats the characters during the outbreak is F16 and F23 standing; leaders who isolate the sick may be resented or thanked.
 
+### Completing the clock (D6, 2026-12-13; optional, provisional)
+
+- Each week is either **unchecked** or **contested**. A week with no meaningful effort advances the outbreak clock. A week with meaningful effort (at least one of isolation, sanitation, supplies or care, judged by the GM and recorded) advances the containment clock instead. Only one clock moves each week.
+- **Crisis.** When the outbreak clock fills, the GM names the services that are suspended and records them. Containment can continue. When the containment clock fills, the outbreak ends and suspended services resume as staff and supplies allow.
+- D-12 takes potency, effects and treatment from the D-01 to D-11 entry the GM selects when the outbreak starts.
+
 ## 5. Treatment details
 
 - **Medicine check.** One check per interval of care (F13), standard difficulty unless the entry says otherwise. A critical failure is a declared setback, not a new illness.

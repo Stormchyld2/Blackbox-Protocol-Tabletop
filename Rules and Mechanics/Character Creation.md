@@ -543,6 +543,8 @@ Source: [Rules/Characters/F07B-Languages.md](https://github.com/Stormchyld2/Blac
 
 ## F07B — Languages
 
+**Calibration status (author decision D4, 2026-12-13):** ratings, ceilings, hours and assessment are mechanically complete. The numbers are provisional and playtest required.
+
 **Status (author decisions, 2026-12-13).** Language capability is a **standard character mechanic**, not an optional module, in Core, Signal Lost and Dead Zone. The design below is approved as direction. The **numerical calibration (ceilings and learning hours) stays provisional and requires playtest.** This section is the tabletop authority. Recovered from [DESIGN-NOTES](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Development/DESIGN-NOTES.md) (commit `c7802a9`, blob `e6530996cc1ce96d8a65fa3802650baa477e73e5`), §3.3 and §5.7; the source marks §3.3 as a delegated working default. The author's four-rating decision supersedes the source's combined spoken and receptive rating. Human characters only; F07 creation and the F10 shared learning ledger remain in force.
 
 ### Record what you can communicate

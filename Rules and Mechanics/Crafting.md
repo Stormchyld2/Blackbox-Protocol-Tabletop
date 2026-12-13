@@ -729,6 +729,8 @@ For CR-BP-038 write the crop, lot, packets opened, verified usable seed count an
 
 ### Unresolved package references
 
+**Non-transferable hold (author decision D8, 2026-12-13).** No canonical package data was found in the authorized sources. Each package below stays a single carried item. It can be carried, stored, traded or given as that item, but it cannot be opened into counted stock, converted by mass, or posted into a recipe or planting. **Effect on play:** recipes and sowing that need a count from these packages cannot use them; a character needs a separately acquired lot whose count was recorded when it was obtained. The output CO-BP-045 is held the same way: its check may be narrated, but no output is posted and no inputs are consumed.
+
 | Sku | Archetype | Candidate materials | Status | Reason |
 |---|---|---|---|---|
 | SKU-0353 | EQ-089 | MAT-067 · MAT-068 | unresolved | Assorted seed packets: packet count and viable seed count unspecified; no mass-to-seed conversion. |
