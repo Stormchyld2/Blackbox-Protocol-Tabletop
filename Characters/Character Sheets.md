@@ -100,28 +100,28 @@ Carry an unresolved requirement as pending. On resumption check the outcome ID b
 
 | Sheet area | Source |
 |---|---|
-| Identity, origin and campaign era, occupation ID, career ID | Section 5.4, Section 6.1 |
-| Attributes (345 by one F07.2 method + five primary = 350, protected minimum 15 + award, maximum 80, cap 100, monthly advancement) | Approved character foundation, Section 5.6 |
-| Derived statistics and formulas | Section 3.4 |
+| Identity, origin and campaign era, occupation ID, career ID | [Character Creation](../Rules%20and%20Mechanics/Character%20Creation.md); career IDs in [Occupations](../Rules%20and%20Mechanics/Occupations.md) |
+| Attributes (345 by one F07.2 method + five primary = 350, protected minimum 15 + award, maximum 80, cap 100, monthly advancement) | [Attributes](../Rules%20and%20Mechanics/Attributes.md), [Character Creation](../Rules%20and%20Mechanics/Character%20Creation.md) |
+| Derived statistics and formulas | [Character Creation](../Rules%20and%20Mechanics/Character%20Creation.md) (F07.7 and the derived-stat revision) |
 | Health track, 0 HP, deterioration boxes, recovery | F13/F28B/F07A; selected mortality and lethality configuration |
-| Stress and bands | Section 4.4 |
-| Injury severity, penalties, minimum rest | Section 4.3 |
-| Deprivation counters and thresholds | Section 7.3 |
-| Skills and default governing attributes | [Skills](../Rules%20and%20Mechanics/Skills.md) (historical: [Skills](../Rules%20and%20Mechanics/Skills.md) (historical §1.3); MANUAL-CHARTS source table 1) |
+| Stress and bands | [Psychology](../Rules%20and%20Mechanics/Psychology.md) |
+| Injury severity, penalties, minimum rest | [Injuries and Recovery](../Rules%20and%20Mechanics/Injuries%20and%20Recovery.md) |
+| Deprivation counters and thresholds | [Survival](../Rules%20and%20Mechanics/Survival.md) |
+| Skills and default governing attributes | [Skills](../Rules%20and%20Mechanics/Skills.md) |
 | Occupational and personal points, ceilings, advancement marks | F07/F07A/F08/F09/F10; age exception and D20 advancement |
 | Competency bonus by level | CCDD-20 |
 | CDR, personal budget, training slots | F09/F10/F10C; CCDD-12; no global CDR eligibility gate |
-| Languages | F07B in Character Creation (historical source: DESIGN-NOTES §3.3) |
-| Adaptation deficits and milestones | Sections 5.1–5.3 |
-| Equipment fields, condition, harm, armor | Section 7.1, Section 4.2, F17 |
+| Languages | [F07B](../Rules%20and%20Mechanics/Character%20Creation.md#f07b--languages) |
+| Adaptation deficits and milestones | [Advancement and Training](../Rules%20and%20Mechanics/Advancement%20and%20Training.md) |
+| Equipment fields, condition, harm, armor | [Inventory Rules](../Rules%20and%20Mechanics/Inventory%20Rules.md), [Combat](../Rules%20and%20Mechanics/Combat.md) (F17) |
 | Load bands and Athletics capacity | F17/F17A; approved pounds/ounces, Advanced/Simulation load bands |
-| Supply uses | Section 7.3 |
-| Funds or Means | Section 7.2 |
-| Qualifications, advantage, contacts | Sections 2.5–2.6 |
+| Supply uses | [Survival](../Rules%20and%20Mechanics/Survival.md) |
+| Funds or Means | [Economics and Trade](../Rules%20and%20Mechanics/Economics%20and%20Trade.md) |
+| Qualifications, advantage, contacts | [Occupations](../Rules%20and%20Mechanics/Occupations.md), [Character Creation](../Rules%20and%20Mechanics/Character%20Creation.md) |
 | Degrees, difficulty, assistance | R01–R03, Core chapter 2 |
-| Combat round, defense, cover | Section 4.1 |
-| Project ledger fields and states | Section 5.7 |
-| Extended task progress, crafting and construction | R02, Section 7.4 |
+| Combat round, defense, cover | [Combat](../Rules%20and%20Mechanics/Combat.md) |
+| Project ledger fields and states | [Advancement and Training](../Rules%20and%20Mechanics/Advancement%20and%20Training.md) |
+| Extended task progress, crafting and construction | [Resolution](../Rules%20and%20Mechanics/Resolution.md), [Crafting](../Rules%20and%20Mechanics/Crafting.md), [Construction](../Rules%20and%20Mechanics/Construction.md) (R02) |
 
 ## Supplementary records and the primary sheet
 
@@ -158,4 +158,4 @@ The original December 6 Quick Start five-page forms and December 3 table tracker
 - Pregenerated sheets: [Dana Reyes](Printable/pregen-dana-reyes.pdf), [Elena Vasquez](Printable/pregen-elena-vasquez.pdf), [Marcus Oyelaran](Printable/pregen-marcus-oyelaran.pdf), [Priya Nair](Printable/pregen-priya-nair.pdf), [Samuel Okafor](Printable/pregen-samuel-okafor.pdf), [Tomas Whitfield](Printable/pregen-tomas-whitfield.pdf).
 - [Legacy three-page sheet](Printable/legacy/character-sheet.pdf)
 
-Pending: revise and verify the printable fields against the current approved specification, reconcile pregenerated statistics with approved rules, and perform physical print and human paper-play validation. No generator, application code or software infrastructure is part of these printable assets.
+Rev5 printed values were desk-checked against the rules on 2026-12-13 (skills, derived formulas, slot and CDR thresholds, load bands, deprivation thresholds, starting funds, language ceilings) with no discrepancy found. Pending: final author approval of Rev5, revision of the legacy PDFs and trackers, reconcile pregenerated statistics with approved rules, and perform physical print and human paper-play validation. No generator, application code or software infrastructure is part of these printable assets.

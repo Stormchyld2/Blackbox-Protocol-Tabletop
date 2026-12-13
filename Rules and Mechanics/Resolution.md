@@ -8,7 +8,7 @@ Source: [Rules/Foundation/R01-R06-CORE-RESOLUTION.md](https://github.com/Stormch
 
 **Status:** authoritative rule owner for universal resolution, created 2026-12-06 (CICA Block 5). The rule text below derives from the historical DESIGN-NOTES ("Core resolution specification — audit items 2.1–2.6"), where it was approved as delegated working rules subject to playtest. Changes require creator approval; source provenance is retained.
 
-**Mirrors and consumers:** Players Handbook chapter 2 (`Publications/Players-Handbook/Chapters/02-resolution.md`), `Resources/GM-Support/GM-01-DIFFICULTY-AND-CHECKS-REFERENCE.md` and `Resources/Reference/MANUAL-CHARTS.md` state these rules for readers; combat (`Mechanics/Combat-and-Health/`), psychology (`F14`) and project systems reference these rules rather than duplicate them.
+**Mirrors and consumers:** (historical source-repository paths, not in this vault; within the vault this file is the rule owner) Players Handbook chapter 2 (`Publications/Players-Handbook/Chapters/02-resolution.md`), `Resources/GM-Support/GM-01-DIFFICULTY-AND-CHECKS-REFERENCE.md` and `Resources/Reference/MANUAL-CHARTS.md` state these rules for readers; combat (`Mechanics/Combat-and-Health/`), psychology (`F14`) and project systems reference these rules rather than duplicate them.
 
 ## Core resolution specification — audit items 2.1–2.6
 Status: delegated working rules, subject to playtest. Owns universal resolution; combat, psychology and project-specific systems reference these rules rather than duplicate them.

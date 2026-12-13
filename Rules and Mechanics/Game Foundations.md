@@ -330,6 +330,33 @@ One owning book per mechanic. Other books summarize and reference; they never re
 | Homebrew and packages | Homebrew Creator's Guide | F27 |
 | Complexity modes | Core Rulebook | F28 |
 
+### Historical section numbers
+
+Older text cites section numbers from the unmigrated design notes, for example "Section 5.3 table". Find the current rule here. Where a file has its own numbered section with that number, the citation means that section.
+
+| Cited section | Subject | Current tabletop location |
+|---|---|---|
+| 1.7, 5.1–5.3 | Adaptation deficits and transitions | [Advancement and Training](Advancement%20and%20Training.md) |
+| 2.2, 2.5 | Occupation roster, qualifications, advantages | [Occupations](Occupations.md) |
+| 2.3, 5.4, 6.1 | Skill points, identity, origin era, occupation and career IDs | [Character Creation](Character%20Creation.md) |
+| 2.6 | Starting packages and resource tier | [Character Creation](Character%20Creation.md) |
+| 3.2 | Skills | [Skills](Skills.md) |
+| 3.3 | Languages | [Character Creation](Character%20Creation.md) |
+| 3.4 | Derived statistics | [Character Creation](Character%20Creation.md), [Game Foundations](Game%20Foundations.md) |
+| 3.5, 4.3 | Health, injury and recovery | [Injuries and Recovery](Injuries%20and%20Recovery.md) |
+| 4.1, 4.2 | Combat and harm | [Combat](Combat.md) |
+| 4.4 | Stress | [Psychology](Psychology.md) |
+| 5.6 | Attributes and their advancement | [Attributes](Attributes.md) |
+| 5.7 | Shared development ledger | [Advancement and Training](Advancement%20and%20Training.md) |
+| 7.1 | Equipment records and load | [Inventory Rules](Inventory%20Rules.md) |
+| 7.2 | Currency, funds and markets | [Economics and Trade](Economics%20and%20Trade.md) |
+| 7.2a | Dice | [Resolution](Resolution.md) |
+| 7.3 | Supplies and deprivation | [Survival](Survival.md) |
+| 7.4 | Crafting and construction | [Crafting](Crafting.md), [Construction](Construction.md) |
+| 8.3 | Campaign scenarios | [Campaign Management](../Game%20Master/Campaign%20Management.md) |
+| 8.4 | Faction and community projects | [Factions and Followers](Factions%20and%20Followers.md) |
+| 6.5 | Source editorial plan for occupation profiles | No separate tabletop rule |
+
 ## 2026-11-26 rule update
 The former global CDR eligibility matrix is retired. Supporting-prerequisite equivalency is a GM-approved, evidence-backed waiver scoped to one prerequisite and target competency/level; it grants no level, CDR, hours, bonus or license. [Competencies](Competencies.md) and [Advancement and Training](Advancement%20and%20Training.md) are authoritative.
 
