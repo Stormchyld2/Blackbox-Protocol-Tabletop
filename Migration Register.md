@@ -2859,8 +2859,10 @@ Maintained during Phase 2 execution (authorized 2026-12-13). This is the single 
 | P2-002 | 1 | Medium | R03 stated no universal modifier cap without pointing to the approved Standard-preset penalty cap in Combat | Cross-reference the cap from R03 | Resolved | Resolution R03 |
 | P2-003 | 2 | Medium | Secondary background 10/5/5 split did not say how the three skills are chosen; the rule appeared only on the era pregens | State it in the controlling creation rule | Resolved | Character Creation, canonical reconciliation |
 | P2-004 | 2 | Low | Pregen Callum Reid listed G-027 under Survival; the catalogue governs it by Search | Match the catalogue; totals unchanged | Resolved | Pregenerated Characters |
+| P2-005 | 3 | Medium | Competencies introduction said prerequisites, complexity, assessment and mapping remain pending although all are present | State the completed, checked position; keep classifications | Resolved | Competencies introduction |
+| P2-006 | 3 | Low | MC-07 said adaptation mechanics await an audit, contradicting the complete F10 procedure | Remove the stale pending statement | Resolved | Advancement and Training MC-07 |
 
-Progress: open at Phase 2 start 0; new 4; resolved 4; reopened 0; open now 0.
+Progress: open at Phase 2 start 0; new 6; resolved 6; reopened 0; open now 0.
 
 ### Author decisions
 

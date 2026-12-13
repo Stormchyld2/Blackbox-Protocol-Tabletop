@@ -2352,7 +2352,7 @@ Planned → check prior level, prerequisites or scoped equivalency, access, reso
 | First adaptation milestone | 75 | -5 | 70 |
 | Second adaptation milestone | 75 | 0 | 75 |
 
-Adaptation mechanics remain subject to outstanding audit.
+Matches F10 section 4 and source table 1 below; adaptation figures keep their playtest status.
 
 ### MC-08 — Source table 6: CDR and capacity
 
