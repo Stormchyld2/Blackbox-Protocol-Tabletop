@@ -30,7 +30,7 @@ Dana’s O-001 adds INT +1, PER +2, WIL +1 and PRE +1. Her printed INT 60 gives 
 
 Status: **Re-checked against current canon on 2026-12-01 (seven attributes, current derived formulas, occupation profiles, baseline grants, kits and the CDR revision); no statistic changed, then on 2026-12-01 six pregens spent their remaining personal competency points so all ten are complete from the start. Approved by Jason 2026-12-01.** The 2026-11-25 validation text below remains as historical record. All ten use the Blackbox Protocol era creation procedure: attributes 350 (minimum 15 plus primary award, maximum 80), BP primary occupation 100 points (the profile's ordered +30/+25/+20/+15/+10), personal general 100 (max 20 each), underlying skill cap 85, base skill = half the governing attribute’s Base, occupational baseline grants as free competencies, personal competency budget 10 (cost = complexity × [M(L) − M(O)]), supporting prerequisites and assessment eligibility (revised CCDD-19; no global character-CDR gate). Names and short concepts are original and fictional; players can change names, pronouns and details. No party roles are implied. Numeric balance is provisional; **no human playtest has occurred**. Characters use the equipment kit for their occupation from STARTING-INVENTORIES.md (ordinary resource tier).
 
-Not included: the GM-validated starting funds, contact name and access record (2.5 and 2.6 say these come from history and campaign approval); each sheet lists what the player and GM must fill in.
+**Opening ledger for the ten Core characters (D1, F07.1 §7.1.13 and F18).** Enter $2,500 total accessible funds once. The player divides this between cash and deposits. For example, $300 carried leaves $2,200 in the bank. Do not add income, kit value or uncollected fees to that grant. Document any explicit campaign override separately. Confirm obligations, the contact name and authorized access with the GM.
 
 ## Dana Reyes — Private Investigator (Investigator, O-001)
 A former insurance claims examiner turned independent investigator. Patient, curious and persuasive, with a fraying relationship with the old employer.
@@ -59,10 +59,10 @@ Personal competency points spent: **10 of 10**. Character CDR: **4900**.
 **Relationship:** Her younger brother Luis Reyes runs a neighborhood repair shop. He trusts her instincts but resents her habit of turning family gatherings into interviews.
 **Usable contact:** Mara Chen, former claims-office records coordinator. Reachable through a known personal phone number during ordinary hours. Mara can explain common insurance paperwork and point Dana toward public records, but cannot disclose confidential files or risk her employment.
 **Access record:** Dana may enter her own rented office and review documents voluntarily supplied by clients or publicly accessible sources. Former-employer systems, police databases, private property and protected records are **not** accessible without independent authorization.
-**Finances and obligations:** Self-employed, irregular fees, office rent and ordinary living expenses. Starting cash, debts and any outstanding client payment are **GM-set before play**; no free funds or assets granted.
+**Finances and obligations:** Self-employed, irregular fees, office rent and ordinary living expenses. Debts and any outstanding client payment are **GM-set before play**; no extra funds or assets granted.
 **Immediate goal and complication:** Find a willing witness in the buried claim. A prospective client has offered a substantial fee but refuses to reveal how they obtained a key document.
 
-**GM setup required:** Confirm the campaign-specific starting funds, exact obligations, contact availability and authorized access before play. These narrative details do not grant extra equipment, permissions, skills or CDR.
+**GM setup required:** Verify the player’s opening split against D1 or the recorded campaign override, exact obligations, contact availability and authorized access before play. These narrative details do not grant extra equipment, permissions, skills or CDR.
 
 
 ## Marcus Oyelaran — Radio Communications Specialist (Technology Specialist, O-110)
@@ -94,10 +94,10 @@ Personal competency points spent: **10 of 10**. Character CDR: **6000**.
 **Relationship:** His former mentor, retired technician Evelyn Brooks, taught him to repair rather than replace equipment. They disagree over whether he should challenge county administrators publicly.
 **Usable contact:** Owen Bell, regional electronics supplier. Contact by business phone or shop visit. Owen can advise on compatible components and check normal stock; he cannot provide restricted inventory for free, guarantee availability or bypass purchasing rules.
 **Access record:** While employed and on assigned duties, Marcus may access designated county communications work areas and authorized maintenance documentation. Emergency dispatch, private messages, secured systems and equipment removal require separate permission.
-**Finances and obligations:** Regular wage income, shared household expenses and a modest ongoing tool-replacement obligation. Starting funds, outstanding balances and personal tool ownership are **GM-set before play**.
+**Finances and obligations:** Regular wage income, shared household expenses and a modest ongoing tool-replacement obligation. Outstanding balances and personal tool ownership are **GM-set before play**.
 **Immediate goal and complication:** Document an intermittent relay failure before a storm. A supervisor has asked him to keep the fault out of the official maintenance log until after an inspection.
 
-**GM setup required:** Confirm the campaign-specific starting funds, exact obligations, contact availability and authorized access before play. These narrative details do not grant extra equipment, permissions, skills or CDR.
+**GM setup required:** Verify the player’s opening split against D1 or the recorded campaign override, exact obligations, contact availability and authorized access before play. These narrative details do not grant extra equipment, permissions, skills or CDR.
 
 
 ## Elena Vasquez — Firefighter (Emergency Responder, O-229)
@@ -128,10 +128,10 @@ Personal competency points spent: **10 of 10**. Character CDR: **5800**.
 **Relationship:** Her cousin Sofia Vasquez manages a community center used during emergencies. Sofia respects Elena's work but worries that Elena makes promises the center cannot sustain.
 **Usable contact:** Captain Rowan Hale, duty officer from Elena's previous station. Reachable through an ordinary station contact channel when off incident. Hale can provide general professional advice or a reference, but cannot issue orders for Elena, share protected incident records or allocate apparatus.
 **Access record:** Elena may use areas and equipment specifically authorized by her current department and assignment. Incident scenes, medical information, vehicles and command decisions remain subject to dispatch, training and chain of command.
-**Finances and obligations:** Salaried employment, routine housing costs and a family support commitment. Starting funds and liabilities are **GM-set before play**; department equipment is not personal property.
+**Finances and obligations:** Salaried employment, routine housing costs and a family support commitment. Liabilities are **GM-set before play**; department equipment is not personal property.
 **Immediate goal and complication:** Improve evacuation readiness at Sofia's center. An upcoming inspection exposes a dispute between building management and the people relying on the shelter.
 
-**GM setup required:** Confirm the campaign-specific starting funds, exact obligations, contact availability and authorized access before play. These narrative details do not grant extra equipment, permissions, skills or CDR.
+**GM setup required:** Verify the player’s opening split against D1 or the recorded campaign override, exact obligations, contact availability and authorized access before play. These narrative details do not grant extra equipment, permissions, skills or CDR.
 
 
 ## Tomas Whitfield — Chef (Civilian, O-291)
@@ -161,10 +161,10 @@ Personal competency points spent: **10 of 10**. Character CDR: **4900**.
 **Relationship:** His longtime sous-chef Amara Price challenges his tendency to promise more meals than the kitchen can safely produce. Their friendship is strong, but she is considering another job.
 **Usable contact:** Niko Alvarez, local produce distributor. Reachable by business phone or scheduled delivery. Niko can quote availability and suggest substitutions; he cannot provide unlimited supplies, credit or access to other customers' accounts.
 **Access record:** Tomas can use the restaurant kitchen, inventory records and approved purchasing channels only while authorized by management. Commercial stock, vehicles and cash belong to the business, not automatically to Tomas.
-**Finances and obligations:** Regular wages, rent and an informal family repayment obligation. Starting cash, debt and any personally owned culinary tools are **GM-set before play**.
+**Finances and obligations:** Regular wages, rent and an informal family repayment obligation. Debt and any personally owned culinary tools are **GM-set before play**.
 **Immediate goal and complication:** Plan affordable meals for a community fundraiser. A supplier cancellation forces him to choose between disappointing the organizer and risking unsafe shortcuts.
 
-**GM setup required:** Confirm the campaign-specific starting funds, exact obligations, contact availability and authorized access before play. These narrative details do not grant extra equipment, permissions, skills or CDR.
+**GM setup required:** Verify the player’s opening split against D1 or the recorded campaign override, exact obligations, contact availability and authorized access before play. These narrative details do not grant extra equipment, permissions, skills or CDR.
 
 
 ## Priya Nair — Automotive Mechanic (Tradesperson, O-148)
@@ -195,10 +195,10 @@ Personal competency points spent: **10 of 10**. Character CDR: **5600**.
 **Relationship:** Her aunt Meera Nair helped manage the garage during her father's illness and now presses Priya to sell before the business becomes a burden.
 **Usable contact:** Devon Pike, independent parts counter specialist. Reachable during shop hours. Devon can identify compatible components and place ordinary orders; he cannot promise scarce parts, extend unapproved credit or release another customer's order.
 **Access record:** Priya may enter and operate her garage and use tools and customer vehicles within the scope of legitimate repair agreements. Customer property, registration data and shop inventory are not automatically personal assets or freely transferable.
-**Finances and obligations:** Garage overhead, unsettled supplier invoices and personal living expenses. Available cash, business debt and ownership of individual tools or vehicles are **GM-set before play**.
+**Finances and obligations:** Garage overhead, unsettled supplier invoices and personal living expenses. Business debt and ownership of individual tools or vehicles are **GM-set before play**.
 **Immediate goal and complication:** Repair a critical customer vehicle before a delivery deadline. A missing part may be tied to a disputed invoice from her father's last month of business.
 
-**GM setup required:** Confirm the campaign-specific starting funds, exact obligations, contact availability and authorized access before play. These narrative details do not grant extra equipment, permissions, skills or CDR.
+**GM setup required:** Verify the player’s opening split against D1 or the recorded campaign override, exact obligations, contact availability and authorized access before play. These narrative details do not grant extra equipment, permissions, skills or CDR.
 
 
 ## Samuel Okafor — Nurse (Medical, O-057)
@@ -231,10 +231,10 @@ Personal competency points spent: **10 of 10**. Character CDR: **9000**.
 **Relationship:** His older sister Ada Okafor coordinates care for an elderly relative. She values his medical judgment but resents how often his shifts interrupt family responsibilities.
 **Usable contact:** Leah Morgan, senior nurse educator at the hospital. Reachable through approved workplace channels during normal hours. Leah can explain general procedures, point to public clinical guidance or discuss training opportunities; she cannot release patient records, prescribe treatment or grant unauthorized access.
 **Access record:** Samuel may access assigned clinical areas, tools and patient information strictly as required for authorized nursing duties. Medication stores, records, procedures and orders remain governed by employer policy, professional scope and patient confidentiality.
-**Finances and obligations:** Hospital wages, household expenses and a regular contribution toward family caregiving. Starting cash, debts and any personally owned medical gear are **GM-set before play**.
+**Finances and obligations:** Hospital wages, household expenses and a regular contribution toward family caregiving. Debts and any personally owned medical gear are **GM-set before play**.
 **Immediate goal and complication:** Improve night-shift handoff safety. A colleague believes Samuel's proposed reporting change will expose them to unfair discipline.
 
-**GM setup required:** Confirm the campaign-specific starting funds, exact obligations, contact availability and authorized access before play. These narrative details do not grant extra equipment, permissions, skills or CDR.
+**GM setup required:** Verify the player’s opening split against D1 or the recorded campaign override, exact obligations, contact availability and authorized access before play. These narrative details do not grant extra equipment, permissions, skills or CDR.
 
 
 ## Imani Brooks — Police Officer (Law Enforcement, O-018)
@@ -266,10 +266,10 @@ Personal competency points spent: **10 of 10**. Character CDR: **6800**.
 **Relationship:** Her father Desmond Brooks is a retired bus driver who still keeps a police scanner on the kitchen table. He is proud of her and worries every time the scanner goes quiet.
 **Usable contact:** Sergeant Alvaro Pike, her former field training officer, now on the records desk. Reachable through an ordinary station phone during office hours. Pike can explain procedure and warn her about open complaints, but cannot release reports, run checks for her or bend department rules.
 **Access record:** Imani may use her own marked or unmarked access only while on duty under department authority. Off duty or after leaving the force she has **no** records, evidence-room, dispatch or vehicle access. Her radio and vest are department property, issued for duty.
-**Finances and obligations:** Salaried municipal employee with a mortgage, pension contributions and ordinary expenses. Starting cash, debts and any pending disciplinary or overtime matter are **GM-set before play**; no free funds, vehicle or weapon granted.
+**Finances and obligations:** Salaried municipal employee with a mortgage, pension contributions and ordinary expenses. Debts and any pending disciplinary or overtime matter are **GM-set before play**; no extra funds, vehicle or weapon granted.
 **Immediate goal and complication:** Identify who has been tampering with evidence tags in a small case she handled. A trusted colleague has asked her to keep quiet about it until after a review board meets.
 
-**GM setup required:** Confirm the campaign-specific starting funds, exact obligations, contact availability and authorized access before play. These narrative details do not grant extra equipment, permissions, skills or CDR.
+**GM setup required:** Verify the player’s opening split against D1 or the recorded campaign override, exact obligations, contact availability and authorized access before play. These narrative details do not grant extra equipment, permissions, skills or CDR.
 
 
 ## Callum Reid — Wilderness Guide (Outdoorsman, O-180)
@@ -300,10 +300,10 @@ Personal competency points spent: **10 of 10**. Character CDR: **4400**.
 **Relationship:** His sister Fiona Reid runs the trailhead store and booking line. She covers for him with clients and nags him to take the winter work she lines up.
 **Usable contact:** Ranger Delia Moss, district ranger who knows the trail network. Reachable by radio channel or phone in the ranger station hours. Moss can share general trail and weather conditions and rough rescue timelines, but cannot issue permits on the spot or divert patrols.
 **Access record:** Callum may use public trails and the trailhead store storage room by Fiona's leave. Permit-only areas, ranger caches, private land and backcountry huts are **not** accessible without independent authorization.
-**Finances and obligations:** Self-employed and seasonal, with winter income gaps and gear to replace. Starting cash, debts and any booked clients are **GM-set before play**; no free funds, vehicle or specialist rescue equipment granted.
+**Finances and obligations:** Self-employed and seasonal, with winter income gaps and gear to replace. Debts and any booked clients are **GM-set before play**; no extra funds, vehicle or specialist rescue equipment granted.
 **Immediate goal and complication:** Lead a small group over an unmarked pass before the weather turns. One client has not said why they will not take the main trail.
 
-**GM setup required:** Confirm the campaign-specific starting funds, exact obligations, contact availability and authorized access before play. These narrative details do not grant extra equipment, permissions, skills or CDR.
+**GM setup required:** Verify the player’s opening split against D1 or the recorded campaign override, exact obligations, contact availability and authorized access before play. These narrative details do not grant extra equipment, permissions, skills or CDR.
 
 
 ## Hannah Lindqvist — Crop Farmer (Agriculturalist, O-201)
@@ -335,10 +335,10 @@ Personal competency points spent: **10 of 10**. Character CDR: **5900**.
 **Relationship:** Her father Anders Lindqvist is recovering at home and still second-guesses her planting decisions from the porch. They argue about it and neither will stop.
 **Usable contact:** Mrs Ines Okoro, agronomist at the regional growers' co-op. Reachable by phone during co-op hours. Okoro can advise on soil, pests and prices and can introduce buyers, but cannot extend credit, share other members' accounts or guarantee a contract.
 **Access record:** Hannah may use her own fields, sheds and hand tools. Machinery, grain storage and irrigation shared with neighbours, and co-op facilities, are **not** accessible without independent arrangement.
-**Finances and obligations:** Farm income with seasonal swings, an operating loan and equipment payments. Starting cash, debts and the loan terms are **GM-set before play**; no free funds, land, livestock or machinery granted.
+**Finances and obligations:** Farm income with seasonal swings, an operating loan and equipment payments. Debts and the loan terms are **GM-set before play**; no extra funds, land, livestock or machinery granted.
 **Immediate goal and complication:** Get the harvest in before the rain, with a field hand who has just quit. A buyer has offered an advance that looks too generous.
 
-**GM setup required:** Confirm the campaign-specific starting funds, exact obligations, contact availability and authorized access before play. These narrative details do not grant extra equipment, permissions, skills or CDR.
+**GM setup required:** Verify the player’s opening split against D1 or the recorded campaign override, exact obligations, contact availability and authorized access before play. These narrative details do not grant extra equipment, permissions, skills or CDR.
 
 
 ## Rafael Duarte — Smuggler (Criminal, O-251)
@@ -369,10 +369,10 @@ Personal competency points spent: **10 of 10**. Character CDR: **5700**.
 **Relationship:** His cousin Marta Duarte keeps the books for a repair garage and knows more than she admits. She loves him and has threatened twice to stop covering for him.
 **Usable contact:** Teo Marsh, dock dispatcher at a regional freight yard. Reachable through a known phone number outside shift hours. Marsh can tell Rafael which routes are busy and who is on shift, but will not falsify paperwork or risk his job for a stranger.
 **Access record:** Rafael may use his own van or rented space and the freight yard's public areas. Bonded warehouses, customs systems, restricted locks and other people's vehicles are **not** accessible without independent authorization; the lock pick set is availability-restricted and needs the GM's approval.
-**Finances and obligations:** Self-employed with irregular income and old debts. Starting cash, debts and who he owes are **GM-set before play**; no free funds, vehicle, cargo or contraband granted.
+**Finances and obligations:** Self-employed with irregular income and old debts. Debts and who he owes are **GM-set before play**; no extra funds, vehicle, cargo or contraband granted.
 **Immediate goal and complication:** Deliver one last cargo and close his accounts. The recipient has changed the drop point and will not say why.
 
-**GM setup required:** Confirm the campaign-specific starting funds, exact obligations, contact availability and authorized access before play. These narrative details do not grant extra equipment, permissions, skills or CDR.
+**GM setup required:** Verify the player’s opening split against D1 or the recorded campaign override, exact obligations, contact availability and authorized access before play. These narrative details do not grant extra equipment, permissions, skills or CDR.
 
 
 ## Starting equipment ownership, access and carry-location clarifications (2026-11-25)
@@ -436,7 +436,7 @@ The original six have **no trained combat specialist**: none lists Close Combat 
 ## Other checks done
 
 - Carry weights for all ten pregens converted from kilograms to pounds and ounces (STR × 1.10231 lb, to the ounce, rounded down).
-- Pregen sheets omit starting funds, contacts and access records; these are listed fill-ins for the GM (known from the pregen document).
+- On older sheets with blank finances use the opening ledger above. Complete contacts and access with the GM.
 
 
 ---

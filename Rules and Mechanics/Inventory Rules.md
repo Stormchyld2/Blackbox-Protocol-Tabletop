@@ -715,6 +715,21 @@ C Common, R Restricted (needs a licence, credential, contact or seller), Ra Rare
 
 ---
 
+## Looking up a kit when the supporting EQ table has no row
+
+Start with the F07 personal list after shared-access corrections. Add only the extras allowed at the chosen tier. For each physical item use the actual model when established. These retained catalogue links can locate product records without the supporting archetype description.
+
+| Kit reference | Core product rows and Signal Lost overlay keys | Dead Zone legacy rows |
+|---|---|---|
+| EQ-029 | SKU-0113 through SKU-0116 | SKU-0113 through SKU-0116 |
+| EQ-053 | SKU-0209 through SKU-0212 | SKU-0209 through SKU-0212 and SKU-EQ-053 |
+| EQ-094 | SKU-0373 through SKU-0376 | SKU-EQ-094 |
+| EQ-135 | SKU-0535 through SKU-0538 | No matching legacy link |
+
+Read the exact ID in [Core](../Inventory/Core%20Inventory.md), the [Signal Lost overlay](../Inventory/Signal%20Lost%20Inventory.md) or the separate [Dead Zone inventory](../Inventory/Dead%20Zone%20Inventory.md) as applicable. F17D access, GM review, date and local restrictions still govern. A shared ID does not carry current availability or price across eras.
+
+Record the item once with its location and supported mass. A planning total cannot establish a particular model, grant contents or prove a project prerequisite. On a partial lookup identify the missing field beside the item. Leave any dependent exact load, use or valuation unresolved unless supported independently. Preserve documented kit entitlement and shared access. Never charge starting funds for the same grant.
+
 ## EQ-146 — distinct kit versions
 
 Keep these records separate. The older proposal and the DR-17 bundle use the same ID.

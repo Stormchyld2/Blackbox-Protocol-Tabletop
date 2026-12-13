@@ -119,7 +119,7 @@ A character's occupational title alone does not establish competence in every ac
 
 ### 7.1.10 Specialization Selection
 
-Specializations represent focused development within an established skill or competency.
+Specializations describe focused applications within an established skill or competency. Follow F07.6 below. There is no separate purchase or advancement track.
 
 Specializations may only be selected when the character satisfies the associated eligibility requirements.
 
@@ -281,9 +281,9 @@ Acceptance: a valid grant is retained; an unsupported discretionary selection fa
 
 ## F07.6 — Specializations
 
-Use canonical specialization identifiers and parent skill or competency relationships. Apply granted and discretionary specializations through their authorized routes. Validate eligibility, costs, limits and scope. Do not broaden a specialization into a general skill or unrelated competency. Parent changes trigger dependent revalidation. Record each specialization's provenance and resulting value under the governing rules.
+Use the [occupation specialization index](Occupations.md) to distinguish a descriptive tag, a candidate match and an established competency relationship. Record the label and provenance. A tag alone has no point cost or bonus. A suggested match grants nothing. For an established relationship record the actual competency ID, parent skill, validated level and application scope. Apply the ordinary F09 grant or purchase rules once per unique competency. Revalidate dependent entries if the parent changes.
 
-Acceptance: a specialization with a valid parent and eligibility passes; an orphaned or ineligible specialization fails; its benefit is restricted to its defined scope.
+For example, an occupational level II and a personal upgrade to III at complexity 2 cost 2 × (4 − 2) = 4 personal points. A second label for that same competency costs nothing further. Use the single applicable +10 at III within scope. Outside scope the label adds nothing. Leave an unsupported mapping descriptive.
 
 ## F07.7 — Derived Statistics
 
