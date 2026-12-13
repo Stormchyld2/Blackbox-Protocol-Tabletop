@@ -420,3 +420,19 @@ Continue from the current checkpoint; do not restart, roll back, or repeat compl
 3. Verify that the intended transfer arrived and update the single Migration Register with source, destination, and any deferred issues. Do not delay the next recovery batch for paragraph-level publication classification, editorial normalization, or conflict resolution that can safely wait.
 4. Carry the outstanding Step 2 classification and editorial checks forward as explicit deferred items; do not represent deferred work as complete. Continue collecting remaining tabletop subjects without reopening completed work.
 5. After recovery, reconcile conflicts, complete publication-audience review and independently verify paper-play completeness before owner-authorized authority cutover. Existing canon, mechanics, paper-only scope, and source-preservation safeguards remain unchanged.
+
+## Phase Completion and Advancement Governance
+
+Owner directive, 2026-12-13. Applies to all five audit phases. It adds to the restrictions above and removes none of them.
+
+1. Each development and audit phase must be substantively completed before the next phase begins.
+2. Identifying, documenting or registering a deficiency does not constitute remediation.
+3. Successful commits and passing checks do not establish substantive completeness.
+4. Missing specifications, incomplete mechanics, unresolved contradictions and inconsistent canonical records must be resolved within the applicable phase.
+5. Mechanically complete provisional rules may retain their playtest-required classification.
+6. Continue all independent authorized work while other findings await author decisions.
+7. Consolidate related author decisions into coherent decision packages.
+8. Do not stop after individual corrections, work packages or successful commits.
+9. Never bypass repository access restrictions or invent missing canonical authority.
+10. Stop when all assigned work is complete or no further authorized work can proceed.
+11. Formal phase closure and advancement require explicit author approval.
