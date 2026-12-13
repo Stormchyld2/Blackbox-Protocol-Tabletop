@@ -19,7 +19,7 @@ Standard counts relevant items/uses; Advanced mass, compatibility and maintenanc
 The user-approved numbers stated in this file govern (historical source: DESIGN-NOTES, Outstanding work 7.1). Full source parity is not verified; a value stated neither here nor in another tabletop file is unresolved.
 
 ## Combat statistics (approved 2026-11-30, playtest required)
-Per-entry combat numbers (harm profile, range-band modifiers, capacity, reload and rapid-fire tags, armor ratings and coverage) are owned by F12A; vehicle Hull values by F12B. Equipment records here and in the catalogue keep price, mass, availability and condition and point to those files rather than copying the numbers.
+Combat numbers come from the [Combat](Combat.md) class defaults; vehicle Hull values are in F12B within that file. Equipment records here and in the catalogue keep price, mass, availability and condition and point to those files rather than copying the numbers.
 
 **Travel effects:** F19B already owns the approved foot-travel speed and stamina consequences of the F17 load bands. No second burden modifier or new load threshold is added by Block 3.
 
@@ -1071,3 +1071,20 @@ Distinguish ownership, custody, location and authorized access. Employer-issued 
 Equipment is recorded by stable catalogue ID, name, unit, quantity, compatibility, owner/custodian, location, access, condition and maintenance state as required by F17 and Design Notes §7.1. The authoritative item-record mass uses **US customary pounds and ounces per unit**. Use pounds for load calculations, converting ounces to fractional pounds as needed (16 oz = 1 lb). Dimensions use inches and feet, and distances use feet or miles as appropriate. No metric conversion is required. Optional bulk 0–3 is used only in Advanced or Simulation, not automatically in Standard. The contemporary Blackbox Protocol era is the reference for the listed **fictional game-estimate USD price bands**; these are not verified retail quotations. The Signal Lost and Dead Zone eras use the catalogue's availability codes and established campaign economy rather than invented future prices. An item's description is not permission to bypass a skill check or create an unlisted bonus.
 
 **Availability:** C = Common; R = Restricted (requires appropriate game-world access); Ra = Rare; U = Unavailable. A listing is not a guarantee that a merchant has stock. The GM establishes access and actual stock according to the era and scenario.
+
+## Kit items without a catalogue row
+
+Some occupation kits list an item that has no row of its own. The values below are **derived** from the approved kit reference totals in [Character Creation](Character%20Creation.md): each total minus the known items gives the same result in every kit that can be solved this way. They are reference values, not new prices.
+
+| ID | Name | Mass | Reference price | Kits that confirm it |
+|---|---|---:|---:|---:|
+| EQ-029 | Claw hammer | 1 lb 8 oz | $15–$35 | 28 |
+| EQ-050 | Utility knife | 5 oz | $8–$25 | 26 |
+| EQ-052 | Lock pick set (restricted; GM approval) | 4 oz | $20–$60 | 16 |
+| EQ-082 | Name not recorded | 1 lb 8 oz | $50–$200 | 57 |
+
+**EQ-082 (Proposed handling).** Record it as a personal kit item suited to the occupation, agreed with the GM. It grants no bonus, access or special function until a name is recorded.
+
+**EQ-118** is shared equipment available only through GM access. Kit totals give it no carried mass or price; record actual values if a character takes custody of one.
+
+**Player visibility (Proposed).** Where sources disagree about whether a price or sales channel is GM-only, the GM keeps it private until a character learns it in play. This changes no price or availability.

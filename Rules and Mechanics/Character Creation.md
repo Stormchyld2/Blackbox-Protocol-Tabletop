@@ -137,6 +137,8 @@ Contacts, professional relationships, references and institutional associations 
 
 An advantage must not provide an automatic mechanical modifier unless the governing rules explicitly establish one.
 
+At creation a character takes **one primary advantage**; secondary backgrounds add none (historical source: DESIGN-NOTES §2.5). Choose one grounded benefit: a professional contact (a named, willing person with stated access and limits), institutional access (a specific facility or service while the institution exists), a practiced workflow (once per in-world day, halve routine setup time for a familiar task; never training or a hazardous procedure), resource familiarity (identify ordinary supplies of the profession without a roll when obvious) or a mentor relationship (a named instructor; availability and costs apply). No advantage gives guaranteed success, rerolls, combat bonuses, free resources or universal access. The GM may approve an equivalent bounded benefit. Further advantages are earned in play, access can lapse, and a career change grants none automatically.
+
 ### 7.1.12 Derived Statistics
 
 Derived statistics must be calculated using the canonical formulas established within the foundation rules.
@@ -357,6 +359,18 @@ The following clarifications supersede any ambiguous wording above and in F07.1.
 - In all eras write the permanent score including advancement as **Base** and only the net authorized temporary attribute adjustment as **Modifier** (0 if none). Respect stacking restrictions. A situational skill penalty stays on the check unless expressly assigned to the attribute. Effective = Base + Modifier, so 65 with +3 gives 68. Validate the 350-point allocation and compute starting skill bases from underlying scores. See [Attributes](Attributes.md).
 - Derived statistics use effective attributes: health max=max(1,floor((STR+CON)/10)) for living characters; stamina=floor((CON+WIL)/2); resilience=floor((WIL+CON)/2); initiative=floor((DEX+PER)/2) (the Initiative stat; in an encounter each participant rolls a D20 and adds IM=floor((Initiative−50)/10), so the roll sets the turn order, F11 4.1, approved 2026-12-01); movement index=floor((STR+DEX+CON)/3); base carrying reference=STR×1.10231 lb, rounded down to the ounce (F17A owns Athletics adjustment and load bands); recovery index=floor((2×CON+WIL)/3). Stamina and resilience are distinct; resilience is not spendable. Recalculation never restores current pools; clamp to reduced maxima. Stress starts at zero unless agreed history.
 - Native creation uses origin-era budgets. Transitional characters retain history, attributes, skills, competencies, CDR and actual surviving possessions; never receive a second creation budget. Document chronological training, adaptation and advancement with actual in-world time and evidence. Current era determines active slot capacity. No automatic skill loss or free later-era knowledge.
+
+#### Creating a transitional character at the start of play
+
+Historical source: DESIGN-NOTES §5.4.
+
+1. Choose the campaign era, origin era, age, history, transition dates and the in-world time actually lived through.
+2. Create the character **once**, with the origin era's budgets: attributes 350, personal skill points 100, occupational allocation and the personal competency budget (Blackbox Protocol 10, Signal Lost 15, Dead Zone 20). Check grants, prerequisites, CDR and access.
+3. Reconstruct each transition: declared development objectives, available resources, training and actual time.
+4. Credit only adaptation milestones, competency levels and advancement checks that the history supports, under the same gates and hours as in play. The GM may accept a summarized ledger with dates, evidence and totals.
+5. Reconcile equipment, relationships and injuries with that history. There is no second creation budget and no free later-era package.
+
+A replacement character is created the same way.
 - No mandatory alignment, party composition or future occupation skill locks. Player controls identity and goals. Pregens follow the same rules. Printed character creation uses the same canonical rules.
 
 ## Numerical verification fixtures

@@ -1,12 +1,12 @@
 # Combat
 
-Migration draft — partial source reconciliation. This file preserves selected fictional tabletop procedures and their source statuses. Detailed equipment, operational examples and related procedures are not reproduced here; remaining abstract game mechanics require review. No new rule values or approval changes. Source remains intact and authoritative pending reconciliation.
+Tabletop combat rules for this vault. Detailed equipment tables, per-model statistics and operational examples are permanently outside the tabletop scope (author decision, 2026-12-13); where play needs a number that those tables held, this file gives an approved class default or a clearly marked **Proposed** abstract rule. Existing approval states are unchanged.
 
 Source: [Rules/Combat-and-Health/F12-Combat.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Rules/Combat-and-Health/F12-Combat.md) · blob `d083350a4e316d9e64b6fbeda8d585f18229e8a1`.
 
 # F12 — Combat
 
-Fictional tabletop conflict reference. This file is the tabletop authority, with [Resolution](Resolution.md) (R01–R06), F06 and F11 (historical source: DESIGN-NOTES Section 4.1–4.2, not compared line by line; some equipment tables are deliberately excluded). No real-world weapon performance or tactical instruction. No new numeric rules except the F11 section 4 additions: rolled initiative approved 2026-12-01 (conversion values require playtest); surprise, delay/ready and joiner procedures remain provisional.
+Fictional tabletop conflict reference. This file is the tabletop authority, with [Resolution](Resolution.md) (R01–R06), F06 and F11 (historical source: DESIGN-NOTES Section 4.1–4.2, not compared line by line; equipment tables are deliberately excluded). No real-world weapon performance or tactical instruction. No new numeric rules except the F11 section 4 additions: rolled initiative approved 2026-12-01 (conversion values require playtest); surprise, delay/ready and joiner procedures remain provisional.
 
 ## Encounter procedure
 Establish fictional stakes, participants, awareness, positions, feasible actions and consequences. Use F11 six-second rounds, the F11 4.1 initiative roll (D20 + Initiative modifier), one main, movement and reaction; main may convert to movement. No banked actions. Surprised participants lose round 1 actions per F11 4.2; there is no extra surprise round and no automatic hit. End when stakes resolve, disengagement occurs or meaningful opposition ends. Player agency remains; surrender and negotiation are legitimate outcomes.
@@ -18,7 +18,30 @@ One D100 using existing relevant skill, contextual attribute adjustment, highest
 On a successful harmful action, roll **one D20** for base harm: 1–5 = 1, 6–10 = 2, 11–15 = 3, 16–20 = 4. Add harm-profile adjustment **Low +0 / Moderate +1 / High +2 / Extreme +3** and degree bonus **standard +0 / strong +1 / exceptional +2 / critical +3**; subtract applicable armor **0–3 once**. **Stacked armor (approved by Jason 2026-11-30, playtest required):** a character wearing several armor pieces adds their armor ratings, capped at **3** total, and subtracts that single total once per hit; pieces count only where each genuinely protects against the harm type. Penetrating harm before the current-HP clamp = max(0, base harm + profile adjustment + degree bonus − armor), where armor is the capped stacked total. No D4/D6/D8/D10 dice, no minimum penetrating damage, extra harm die or armor roll. Environmental harm uses the same D20 conversion and profile adjustment without a degree bonus unless specified. F13 owns HP clamp, injury classification and care. Feasible genuinely noninjurious effects use stamina rather than HP; declaration alone cannot make harmful acts harmless. Zero stamina blocks strenuous activity, no automatic HP conversion. Advanced fictional functional objective may use existing -20 modifier and temporary condition instead of additional harm; no anatomical tables. Simulation tracks equipment state only on explicit wear events. F17 owns equipment assignments.
 
 ## Companion numbers and conditions (approved 2026-11-30; playtest required)
-Weapon harm profiles by class, range-band modifiers, per-entry firearm statistics (FW-001 to FW-024), ammunition and reload costs, and armor ratings are in **F12A**. Conditions (prone, light and dark, blinded, dazed, burning, unconscious), the single area-effect rule and vehicle combat are in **F12B**. Both are owner-approved (2026-11-30) and playtest-required; they use only D100 checks, the R03 ladder and the D20 harm roll defined here.
+Weapon and armor values used in play are the class defaults below. Conditions and vehicle records are in **F12B**, later in this file.
+
+## Weapon and armor class defaults
+
+Approved class defaults (DESIGN-NOTES §§4.2, 4.2A and 7.1; numbers require playtest). These are game categories, not real-world performance.
+
+| Class | Harm profile | Feasible bands |
+|---|---|---|
+| Unarmed or improvised | Low | Engaged |
+| Light hand weapon | Moderate | Engaged |
+| Heavy hand weapon | High | Engaged |
+| Bow or crossbow | High | Near, no range penalty; far −20 |
+| Handgun | High | See Proposed range rule |
+| Long gun | Extreme | See Proposed range rule |
+
+Armor rating is 0–3 and applies only to the harm types the item covers; worn pieces that both cover the harm type add, capped at 3. The catalogue record gives each item's rating. The GM assigns a catalogue entry without a stated class to one of these rows when it enters play and records it.
+
+**Proposed abstract rules (2026-12-13; playtest required).** These stand in where the excluded tables would otherwise be needed. They do not replace any approved value.
+
+- **Range.** A ranged weapon with no stated modifier acts at near with no range penalty and at far with −20; out of reach is infeasible. A catalogue record that states its own bands governs.
+- **Ammunition.** Standard does not count ammunition. Advanced and Simulation track it as consumable uses on the inventory record (F17). Replenishing during an encounter takes the main action.
+- **Armor listed as a range.** Where a record shows two ratings, record one when the item is acquired, using the lower unless the GM establishes heavier protection.
+- **Area effects.** Before rolling, the GM declares which participants are exposed and the harm profile. An exposed participant who is aware and can reach cover may spend their reaction on a DEX evasion check; success avoids the effect. Each other exposed participant takes one D20 environmental harm roll, with armor once and no degree bonus.
+- **Vehicle collision.** Use the vehicle's speed class as the harm profile. Make one D20 environmental harm roll and apply it to Hull and to each occupant separately, each with its own armor, without a degree bonus.
 
 ## Modes and records
 Standard abstract positions and most consequential condition; Advanced distance and conditions; Simulation equipment and resource records, same checks. Encounter sheet: participant ID, initiative, awareness, position, action usage, declared intent, target, modifiers, roll/category, opposition, abstract harm, protection, pool change, condition reference, elapsed time. GM adjudicates incompatible simultaneous actions. No automatic morale roll; F14/F16 govern pressure and social consequences.
@@ -50,7 +73,7 @@ The four **unarmored means** match the former abstract damage dice; the outcome 
 The D20 conversion has now been exhaustively enumerated for HP 3/8/16/20, all four success-degree bonuses, four harm profiles, and armor ratings 0–3 (5,120 outcome/HP combinations). The separate three-attack opposed-check analysis remains a conditional mathematical model, not human tabletop playtesting. See `Development/Audits/D20-COMBAT-BALANCE-AND-DICE-MIGRATION-2026-11-26.md` for exact probabilities and limitations. No equipment recalibration is implied; F36 still requires live tests of encounter pacing, defensive agency, low-HP vulnerability and nonviolent outcomes. F13 handles injury and mortality, F17 equipment, F14 pressure.
 
 
-Other encounter subsystems remain pending review; this extract does not replace the source.
+Encounters not covered here use the ordinary Resolution and Time and Actions procedures.
 
 ---
 
@@ -64,7 +87,7 @@ Fictional tabletop reference. Companion to F12 (combat procedure and harm formul
 
 **Marking.** *Canon* means it restates an approved rule (historical §§4.1, 4.2, 7.1, and the catalogue's generic EQ-098 to EQ-104 entries). *(P)* marks a judgment call that is not restated canon; Jason approved every (P) as drafted on 2026-11-30 (Section 9). The marker stays so playtests know which values were design choices.
 
-The detailed equipment tables remain pending abstraction review. The existing fictional D100 check, D20 harm profiles, degree bonuses and armor cap remain unchanged.
+Per-entry equipment tables are not part of this vault. Use the class defaults above with the D100 check, D20 harm profiles, degree bonuses and armor cap.
 
 ---
 
@@ -76,7 +99,7 @@ Fictional tabletop reference. Companion to F12, F12A, F13 and F14. **Status: App
 
 **Marking.** *(P)* marks a judgment call; Jason approved every (P) as drafted on 2026-11-30 (Section 5). The marker stays so playtests know which values were design choices.
 
-Conditions, area effects and vehicle Hull rules require separate review before migration. No numerical replacements are authorized.
+Conditions and vehicle records follow later in this file under F12B; area effects and collisions use the Proposed rules above.
 
 ---
 
@@ -98,7 +121,7 @@ A **minor NPC** is an NPC the GM designates as a human NPC whose role in the cur
 Named NPCs, rivals and anyone the story cares about are never minor NPCs. The GM may switch a Minor NPC to a full NPC record whenever their role warrants it.
 
 
-Group and force-clash mechanics remain pending review. The minor NPC rule is retained.
+The minor NPC rule applies in every preset; the group and force procedures below are optional.
 
 ---
 
@@ -124,7 +147,7 @@ The number of hits is capped by the number of minor NPCs who can reach the targe
 
 **Why this is not a bonus.** The NPC Group does not get a numeric bonus to hit. It gets *more chances to land harm when it wins*, in proportion to its size, and a defender's single reaction still opposes it. A single defender facing four minor NPCs faces the same attack check as one minor NPC but a larger expected harm result.
 
-**NPC Group attrition.** When the NPC Group takes harm, each hit that gets through removes **one minor NPC** (one-hit rule). Area effects (F12B) remove any minor NPC inside the area on a hit. Suppress (F12) pins an NPC Group like any group.
+**NPC Group attrition.** When the NPC Group takes harm, each hit that gets through removes **one minor NPC** (one-hit rule). Area effects (see the class-default rules above) remove any minor NPC inside the area on a hit. Suppress (F12) pins an NPC Group like any group.
 
 **Mixed groups.** A mixed group may be divided into NPC Groups by relevant equipment or capabilities. A named NPC leader acts separately.
 

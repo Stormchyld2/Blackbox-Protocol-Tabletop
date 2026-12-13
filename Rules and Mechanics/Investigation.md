@@ -1,6 +1,6 @@
 # Investigation
 
-Migration draft — partial source reconciliation. This file preserves selected fictional tabletop procedures and their source statuses. Detailed equipment, operational examples and related procedures are not reproduced here; remaining abstract game mechanics require review. No new rule values or approval changes. Source remains intact and authoritative pending reconciliation.
+Tabletop investigation, entry and intrusion rules for this vault. Operational examples and technical detail are permanently outside the tabletop scope (author decision, 2026-12-13). The procedures below are complete with existing mechanics; steps marked **Proposed** fill the gap left by untransferred detail and require playtest.
 
 Source: [Rules/World-Systems/F15-Investigation-and-Evidence.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Rules/World-Systems/F15-Investigation-and-Evidence.md) · blob `bdd746123ed1cbc6c59888cff412e2901b4038fa`.
 
@@ -36,7 +36,16 @@ It adds no new die, pool or track. It uses D100 checks, the R03 ladder, R02 exte
 - **Consequences, not punishment.** A failed attempt costs something declared in advance. Characters are never hurt by a failed lock check; harm comes from the situation (a guard, a fall) under F12 and F13.
 - **Law and conscience are separate from mechanics.** Whether a character *may* enter is F16A. This file says whether they *can*.
 
-Use existing D100 and extended-task mechanics; declare fictional stakes and consequences. Detailed security procedures remain pending abstraction review.
+## Resolving a barrier (Proposed, 2026-12-13; playtest required)
+
+The vault does not use the security-grade scale named above; this procedure stands without it.
+
+1. The players state what they want to get past and what success gives them.
+2. The GM states what failure will cost (time, noise, a damaged tool, lost trust or a response from people present) before any roll.
+3. If the outcome is certain or impossible, say so without rolling.
+4. Otherwise roll one D100 check on the relevant existing skill at an R03 difficulty chosen from the fiction, with existing competency modifiers. A barrier that needs sustained work uses an R02 extended task (targets 3, 6 or 10).
+5. Guards and witnesses are handled through F16 and F12. Legal consequences are F16A.
+6. Essential information always has another route (F15).
 
 ---
 
@@ -59,7 +68,9 @@ It adds no die, pool or track beyond one three-step **alert** marker. Everything
 ## Stage 1 owner ruling — alert scope
 Retain Quiet, Noticed and Locked down as the only three alert states. A transition requires a plausible fictional detection or institutional response; a failed check alone does not establish detection where no relevant monitoring, witness or response exists. Resolve one event once, not separate duplicate site and system escalation for the same consequence. Record the actual scope and available response; no new alert pool or universal response timetable. Existing numerical effects and detailed grade/interval proposals remain at their existing review status. P-105 and P-106 remain authorized defensive competencies; F09 governs their use and nonstacking.
 
-Detailed task procedures remain pending abstraction review.
+## Resolving an intrusion (Proposed, 2026-12-13; playtest required)
+
+Use the barrier procedure above with the fitting existing skill (Computing, Electronics or Communications). The alert state starts at Quiet. When the fiction gives a plausible detection or response, move it one step, to Noticed and then Locked down. A failed check alone does not move it. While Locked down, that way in is closed until the situation changes; essential information keeps another route. No numerical alert modifier applies.
 
 ---
 
@@ -79,7 +90,14 @@ Fictional tabletop reference. Companion to F15A (physical security), F15B (techn
 
 **Stage 1 alert clarification:** apply F15B's owner-approved three-state scope and fictional causality. No duplicate escalation for the same event; no automatic detection in the absence of a plausible cause. No new skill or bonus.
 
-Detailed scene procedures remain pending abstraction review.
+## Running an operation (Proposed, optional, 2026-12-13; playtest required)
+
+1. Agree the goal and what happens if the team withdraws.
+2. The players state their plan and preparation.
+3. The GM lists a few beats (approach, entry, objective, exit), each resolved by one lead check or one barrier or intrusion task.
+4. Preparation that really changes circumstances may lower the R03 difficulty of the affected beat. It does not stack and never guarantees success.
+5. A failure adds a complication and leaves another way forward. Alert states follow the intrusion procedure.
+6. Afterwards apply F16A, F23 and F24.
 
 ---
 

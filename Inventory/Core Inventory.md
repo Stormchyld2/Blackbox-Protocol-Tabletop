@@ -5544,8 +5544,8 @@ Confirm local stock and access. Use the product ID to identify the same item acr
 | SKU-EQ-027 | Unbranded fictional reference · EQ-027 | general equipment · EQ-027 | 1 lb 0 oz | simple light, fire risk · Range in cents low = 500 · high = 1500 |
 | SKU-EQ-028 | Unbranded fictional reference · EQ-028 | general equipment · EQ-028 | 0 lb 6 oz | one-use, safe · Range in cents low = 800 · high = 2000 |
 | SKU-EQ-030 | Unbranded fictional reference · EQ-030 | general equipment · EQ-030 | 1 lb 4 oz | — · Range in cents low = 1500 · high = 3500 |
-| SKU-EQ-031 | Unbranded fictional reference · EQ-031 | general equipment · EQ-031 | 2 lb 0 oz | harm D6 · Range in cents low = 2000 · high = 6000 |
-| SKU-EQ-032 | Unbranded fictional reference · EQ-032 | general equipment · EQ-032 | 5 lb 0 oz | harm D8, two-handed · Range in cents low = 3500 · high = 10000 |
+| SKU-EQ-031 | Unbranded fictional reference · EQ-031 | general equipment · EQ-031 | 2 lb 0 oz | harm Moderate · Range in cents low = 2000 · high = 6000 |
+| SKU-EQ-032 | Unbranded fictional reference · EQ-032 | general equipment · EQ-032 | 5 lb 0 oz | harm High, two-handed · Range in cents low = 3500 · high = 10000 |
 | SKU-EQ-033 | Unbranded fictional reference · EQ-033 | general equipment · EQ-033 | 4 lb 0 oz | — · Range in cents low = 2000 · high = 5000 |
 | SKU-EQ-035 | Unbranded fictional reference · EQ-035 | general equipment · EQ-035 | 2 lb 0 oz | — · Range in cents low = 2000 · high = 6000 |
 | SKU-EQ-036 | Unbranded fictional reference · EQ-036 | general equipment · EQ-036 | 8 lb 0 oz | — · Range in cents low = 4000 · high = 15000 |
@@ -5554,7 +5554,7 @@ Confirm local stock and access. Use the product ID to identify the same item acr
 | SKU-EQ-039 | Unbranded fictional reference · EQ-039 | general equipment · EQ-039 | 0 lb 8 oz | needs power · Range in cents low = 1500 · high = 5000 |
 | SKU-EQ-040 | Unbranded fictional reference · EQ-040 | general equipment · EQ-040 | 4 lb 0 oz | needs battery power · Range in cents low = 8000 · high = 20000 |
 | SKU-EQ-041 | Unbranded fictional reference · EQ-041 | general equipment · EQ-041 | 3 lb 0 oz | no power needed · Range in cents low = 3000 · high = 8000 |
-| SKU-EQ-042 | Unbranded fictional reference · EQ-042 | general equipment · EQ-042 | 12 lb 0 oz | harm D8 if misused; needs fuel · Range in cents low = 15000 · high = 35000 |
+| SKU-EQ-042 | Unbranded fictional reference · EQ-042 | general equipment · EQ-042 | 12 lb 0 oz | harm High if misused; needs fuel · Range in cents low = 15000 · high = 35000 |
 | SKU-EQ-043 | Unbranded fictional reference · EQ-043 | general equipment · EQ-043 | 5 lb 0 oz | — · Range in cents low = 2500 · high = 7000 |
 | SKU-EQ-044 | Unbranded fictional reference · EQ-044 | general equipment · EQ-044 | 2 lb 0 oz | — · Range in cents low = 2000 · high = 5000 |
 | SKU-EQ-045 | Unbranded fictional reference · EQ-045 | general equipment · EQ-045 | 2 lb 0 oz | — · Range in cents low = 1500 · high = 4000 |
@@ -5616,7 +5616,7 @@ Confirm local stock and access. Use the product ID to identify the same item acr
 | SKU-EQ-095 | Unbranded fictional reference · EQ-095 | general equipment · EQ-095 | 8 lb 0 oz | armor 2 against the harm types it covers · Range in cents low = 20000 · high = 60000 |
 | SKU-EQ-096 | Unbranded fictional reference · EQ-096 | general equipment · EQ-096 | 3 lb 0 oz | armor 1–2 head protection · Range in cents low = 8000 · high = 25000 |
 | SKU-EQ-097 | Unbranded fictional reference · EQ-097 | general equipment · EQ-097 | 3 lb 0 oz | specialist hazard protection · Range in cents low = 5000 · high = 20000 |
-| SKU-EQ-101 | Unbranded fictional reference · EQ-101 | general equipment · EQ-101 | 3 lb 0 oz | harm D8, near and far at −20 · Range in cents low = 10000 · high = 30000 |
+| SKU-EQ-101 | Unbranded fictional reference · EQ-101 | general equipment · EQ-101 | 3 lb 0 oz | harm High, near no penalty, far −20 · Range in cents low = 10000 · high = 30000 |
 | SKU-EQ-108 | Unbranded fictional reference · EQ-108 | general equipment · EQ-108 · Bicycle | 30 lb 0 oz | — · Range in cents low = 20000 · high = 60000 |
 | SKU-EQ-109 | Unbranded fictional reference · EQ-109 | general equipment · EQ-109 · Electric bicycle | 55 lb 0 oz | needs charging · Range in cents low = 70000 · high = 200000 |
 | SKU-EQ-110 | Unbranded fictional reference · EQ-110 | general equipment · EQ-110 · Motorcycle | 450 lb 0 oz | — · Range in cents low = 300000 · high = 800000 |
