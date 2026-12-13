@@ -2865,8 +2865,10 @@ Maintained during Phase 2 execution (authorized 2026-12-13). This is the single 
 | P2-008 | 4 | Medium | No-movement line cited C although section 4 moves every threshold to the Athletics-adjusted capacity | Cite C prime | Resolved | Inventory Rules F17A section 2 note 2 |
 | P2-009 | 4 | Medium | No procedure for load when a carried item has no listed mass (Dead Zone local goods sold by count or volume) | State how mass is recorded, following the EQ-118 handling; labelled Proposed | Resolved | Inventory Rules F17A section 2 |
 | P2-010 | 5 | Medium | Attacking a vehicle gave difficulty at near and far but none at engaged range | Engaged uses the near value (+10), labelled Proposed | Resolved | Combat F12B section 4 |
+| P2-011 | 6 | Medium | GM-10 scarcity table and checkout addendum still gave x2 to x5 and x5 to x20 Signal Lost ranges, conflicting with the approved five market states (DR-20) | GM sheet shows the F18C states; old ranges marked superseded | Resolved | Economics and Trade GM-10 and addendum |
+| P2-012 | 6 | Low | F18 sent readers to F18B for category limits and merchant rate, which are in F18C; three F18B and F18C links and one F22G link pointed to files that do not exist in the vault | Point to the in-file sections | Resolved | Economics and Trade; Property and Facilities |
 
-Progress: open at Phase 2 start 0; new 10; resolved 10; reopened 0; open now 0.
+Progress: open at Phase 2 start 0; new 12; resolved 12; reopened 0; open now 0.
 
 ### Author decisions
 

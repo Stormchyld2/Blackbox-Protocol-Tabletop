@@ -53,7 +53,7 @@ For characters maintaining ordinary financial obligations, resolve finances **on
 
 GM adjustments for unusually costly locations, other campaign years, shared households, dependents or financial hardship are **guidance, not mandatory calculations**. Advanced/Simulation may optionally track individual bills, interest, taxes and business activity. Do not create a separate hardship mechanic: apply existing survival, health and psychological consequences only when actual circumstances warrant them. In Signal Lost and Dead Zone, use locally accepted currency, market scarcity, barter, labor and surviving assets as infrastructure changes; there is no automatic replacement $2,500 grant. The existing optional Means 0–6 system remains an **alternative** to cash tracking, never simultaneous for the same character.
 
-Reference fixture only: 3 units at 400 cents each cost 1,200 cents; 2,000 cents becomes 800 cents. Existing fictional-product catalogue price tiers are not researched retail prices. Signal Lost scarcity pricing follows the dollar-only market procedure in [F18C](F18C-Signal-Lost-Market-Procedure.md) (Proposed): market states Surplus ×0.75, Normal ×1.00, Limited ×1.25, Shortage ×1.50, Critical ×2.00, Unavailable = no ordinary purchase, set by events and never by the calendar; ×3 and ×10 are exceptional crisis pricing options only. Category purchase and rationing limits and the merchant rate are in F18B. F36 economic calibration remains pending.
+Reference fixture only: 3 units at 400 cents each cost 1,200 cents; 2,000 cents becomes 800 cents. Existing fictional-product catalogue price tiers are not researched retail prices. Signal Lost scarcity pricing follows the dollar-only market procedure in [F18C](#f18c-signal-lost-market-procedure-and-gm-worksheet) (Proposed): market states Surplus ×0.75, Normal ×1.00, Limited ×1.25, Shortage ×1.50, Critical ×2.00, Unavailable = no ordinary purchase, set by events and never by the calendar; ×3 and ×10 are exceptional crisis pricing options only. Category purchase and rationing limits and the merchant rate are in F18C sections 3 and 4. F36 economic calibration remains pending.
 
 ## Approved calibration (2026-11-25)
 The user-approved numbers stated in this file govern (historical source: DESIGN-NOTES, Outstanding work 7.2). Full source parity is not verified; a value stated neither here nor in another tabletop file is unresolved.
@@ -67,7 +67,7 @@ Purchases reserve seller stock, dispatch moves it into transit, delivery grants 
 **Outstanding tabletop acceptance:** verify transactions, cancellation and refunds, seller fees, access, unit conversions and economic calibration in play. Means 0–6 remains an alternative to cash, not an additional wallet.
 
 ## Purchase financing (F18B)
-Cindrix Financial provides cross-retailer purchase financing as a standard Core cash-economy feature. See [F18B](../../Mechanics/Equipment-and-Economy/F18B-Cindrix-Financial-and-Purchase-Financing.md) for eligibility, proposed working numerical defaults, monthly expense procedure and era rules. Existing debt-payment totals include financing exactly once; no separate mandatory character-sheet section. Means remains alternative.
+Cindrix Financial provides cross-retailer purchase financing as a standard Core cash-economy feature. See [F18B](#f18b--cindrix-financial-and-purchase-financing) for eligibility, proposed working numerical defaults, monthly expense procedure and era rules. Existing debt-payment totals include financing exactly once; no separate mandatory character-sheet section. Means remains alternative.
 
 ## Basic banking — Cindrix Financial (owner-approved 2026-12-03)
 Standard Core cash accounting uses existing physical cash and bank balance only. Cindrix Financial represents that bank balance as a current account; no new money pool or starting grant. Existing monthly income already functions as direct deposit under F18A; never credit it twice. Deposits move physical cash to bank; withdrawals move bank funds to physical cash; character-to-character bank transfers debit sender and credit recipient within the same campaign atomically, with sender authorization and GM oversight. Debit purchases use bank funds where accepted; cash purchases use physical cash. Recurring lifestyle, debt and financing expenses use existing monthly accounting. Record each actual movement once in transaction history. Validate positive amount, funds, currency, access, consent and recipient; reject unauthorized, duplicate, cross-campaign or insufficient-funds transactions. No automatic currency conversion or negative balances. No new dice checks, savings accounts, interest on deposits, overdrafts, credit cards, banking fees or investment subsystem. Core requires functioning local services; GM controls surviving services in Signal Lost; conventional banking offline by default in Dead Zone. Preserve ownership when funds become inaccessible. Means remains alternative.
@@ -168,7 +168,7 @@ Net monthly income − lifestyle cost − significant debt payments = **monthly 
 
 ## 4. Other eras and Means
 
-- **Signal Lost and Dead Zone.** There is no automatic grant and no fixed lifestyle cost. For Signal Lost the daily reference wage table of F22G 9a applies in nominal dollars (the GM's recorded wage overrides it), and prices use the market states and price factors in [F18C](../../Rules/World-Systems/F18C-Signal-Lost-Market-Procedure.md) on a local reference (dollars only); run Dead Zone on barter and local accounting with the days-of-food comparison in the restated §7.2 rule. Characters begin with assigned housing or shelter and no routine household expense tracking (Block 2, F22G 16).
+- **Signal Lost and Dead Zone.** There is no automatic grant and no fixed lifestyle cost. For Signal Lost the daily reference wage table of F22G 9a applies in nominal dollars (the GM's recorded wage overrides it), and prices use the market states and price factors in [F18C](#f18c-signal-lost-market-procedure-and-gm-worksheet) on a local reference (dollars only); run Dead Zone on barter and local accounting with the days-of-food comparison in the restated §7.2 rule. Characters begin with assigned housing or shelter and no routine household expense tracking (Block 2, F22G 16).
 - **Means.** A table using Means (0 to 6) does not use the dollar ladder. If it must convert, use the matching column in section 1.
 - **Other places and years.** Multiply the lifestyle costs and the income ladder by one local factor the GM sets once for the campaign. Do not apply it item by item.
 
@@ -1608,14 +1608,16 @@ An override of a state, factor or limit is written in the Note column so it pers
 **Figures:** F18A gives Poverty $1,400, Modest $2,600, Comfortable $4,200, Affluent $7,500 and Wealthy $15,000 per month, with net-income bands. Approved by Jason 2026-11-30; playtest required.
 
 ## Scarcity and access (F18)
-| Market scarcity | Reference price guidance | Availability |
-|---|---|---|
-| Plentiful | ×1 | Available if market has stock and access |
-| Short | ×2–5 | Market-specific |
-| Scarce | ×5–20 | Market-specific |
-| Unavailable | No sale | Cannot buy here |
+| Signal Lost market state | Price factor |
+|---|---|
+| Surplus | ×0.75 |
+| Normal | ×1.00 |
+| Limited | ×1.25 |
+| Shortage | ×1.50 |
+| Critical | ×2.00 |
+| Unavailable | No ordinary purchase |
 
-Multipliers are **GM market guidance**, not a global era-wide price change. Confirm stock, accepted tender, access and agreement before transactions. In Signal Lost, currency works only where accepted. In Dead Zone, barter, labor and local accounting are defaults; no universal exchange rate. Record both sides of barter.
+These are the approved F18C states (DR-20, 2026-12-09) and apply to Signal Lost only; the earlier ×2–5 and ×5–20 ranges are superseded, and ×3 or ×10 are exceptional crisis options (F18C section 2). Core and Dead Zone use explicit local quotes (F18). Confirm stock, accepted tender, access and agreement before transactions. In Signal Lost, currency works only where accepted. In Dead Zone, barter, labor and local accounting are defaults; no universal exchange rate. Record both sides of barter.
 
 ## Optional Means alternative (never combine with cash accounting)
 | Means tier | Label | Reference 2026 USD price tier |
@@ -1631,7 +1633,7 @@ Multipliers are **GM market guidance**, not a global era-wide price change. Conf
 Below Means: routine; at Means: roughly once monthly without strain; above Means: needs arrangement, savings, credit or sale. Means changes with documented events, not minor purchases. Choose **Means or currency**, never both for the same character.
 
 ## Local market card
-Market ____ | Era/date ____ | Accepted tender ____ | Item ____ | Stock ____ | Scarcity ____ | Quote ____ | Access ____ | Counterparty ____ | Trade result ____.
+Market ____ | Era/date ____ | Accepted tender ____ | Item ____ | Stock ____ | Market state ____ | Quote ____ | Access ____ | Counterparty ____ | Trade result ____.
 
 ## Purchase financing quick reference (F18B)
 Cindrix Financial is available across eligible retailers in Core. Proposed working defaults, pending explicit numerical ratification and playtest: 10% minimum down, 25% combined debt-to-net-income cap, 10% flat financed charge; affordability after lifestyle and debts required. Add payment once to monthly expenses; remove at payoff. Paper note: asset / payment / remaining installments. No credit score or additional character-sheet section. Notice at one overdue payment, suspend new financing at two, default at three with GM discretion; no automatic seizure or extra interest. See F18B for terms and era rules.
@@ -1678,7 +1680,7 @@ BP: normal service unless scenario overrides. SL: GM enables only surviving regi
 
 ## Cross-system reconciliation addendum
 
-F17: catalogue ounces convert to kilograms at 0.028349523125 kg/oz for existing STR×0.5 kg reference; packaging is shipping mass only, unless retained and carried. Commercial condition (new/used/salvaged) is separate from functional condition (usable/degraded/unusable). F18: Means and cash are mutually exclusive; Means purchases require GM adjudication and do not debit a cash wallet. Local quotes override reference prices; SL scarcity suggestions plentiful ×1, short ×2–5, scarce ×5–20, unavailable no sale, applied only by GM. DZ barter has no universal USD conversion. Starting occupational kits are not charged to wallets; no duplicate secondary kit. F20: retail package is not a ration/use conversion; require explicit GM or approved resource mapping before consumption, no implicit replenishment. F21: purchase supplies into F17 ledger once; reserve/consume only at declared project stages; no automatic recipe from product name. F22: purchased facility equipment is stock, not installed capacity; require construction, handover, staffing and inputs. No automatic resale at retail price or profitable purchase/resale loop; local quote and consent required. Tax and shipping defaults remain configurable and untested.
+F17: catalogue ounces convert to kilograms at 0.028349523125 kg/oz for existing STR×0.5 kg reference; packaging is shipping mass only, unless retained and carried. Commercial condition (new/used/salvaged) is separate from functional condition (usable/degraded/unusable). F18: Means and cash are mutually exclusive; Means purchases require GM adjudication and do not debit a cash wallet. Local quotes override reference prices; Signal Lost prices use the F18C market states, set by the GM from events. DZ barter has no universal USD conversion. Starting occupational kits are not charged to wallets; no duplicate secondary kit. F20: retail package is not a ration/use conversion; require explicit GM or approved resource mapping before consumption, no implicit replenishment. F21: purchase supplies into F17 ledger once; reserve/consume only at declared project stages; no automatic recipe from product name. F22: purchased facility equipment is stock, not installed capacity; require construction, handover, staffing and inputs. No automatic resale at retail price or profitable purchase/resale loop; local quote and consent required. Tax and shipping defaults remain configurable and untested.
 
 ## Cindrix Financial purchase financing (2026-12-03)
 

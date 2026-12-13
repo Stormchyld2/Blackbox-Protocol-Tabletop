@@ -4,7 +4,7 @@ Continuation record for Phase 2 mechanical validation (authorized 2026-12-13). R
 
 ## Continuation point
 
-WP1 to WP5 are complete. Start WP6 (economy and trade).
+WP1 to WP6 are complete. Start WP7 (crafting, construction, property).
 
 ## Work packages
 
@@ -15,14 +15,14 @@ WP1 to WP5 are complete. Start WP6 (economy and trade).
 | 3 Competencies, advancement, assessment | Complete | see git log |
 | 4 Inventory and load | Complete | see git log |
 | 5 Encounters | Complete | see git log |
-| 6 Economy and trade | Not started | - |
+| 6 Economy and trade | Complete | see git log |
 | 7 Crafting, construction, property | Not started | - |
 | 8 Agriculture, survival, disease, travel | Not started | - |
 | 9 Campaign layers | Not started | - |
 | 10 Optional rules and GM | Not started | - |
 | 11 Cross-era walkthroughs | Not started | - |
 
-Latest commit before this record: `3fd698057087be3d511852a71b4aee013df9456e`.
+Latest commit before this record: `18fe55c5f0a9ff8faefba3bb160089c541773b89`.
 
 ## Verification evidence
 
@@ -61,6 +61,13 @@ Checks were run as desk walkthroughs and arithmetic recomputation. No human play
 - Weapon class profiles, range bands, load costs against capacities, and Press and Suppress tags are consistent. Range and cover modifiers are outside the -30 cap, which lists only injury, stress and condition penalties.
 - GM desk reference examples (elapsed time, finances) recomputed; no conflicting encounter values.
 
+### WP6
+
+- All 198 household affordability and poor-year rows and 39 converted food price rows recomputed; 3 rows are unresolved or not applicable with stated reasons.
+- F18C validation cases, lifestyle and financing examples, transaction fixtures and the cross-era paper reconciliation example recomputed; all match.
+- Zero, exact and insufficient funds, stock limits, held barter, unavailable stock and financing each end in a defined money, stock and ownership state.
+
 ## Carried to later phases
 
 - Phase 3: the supplementary creation worksheet named in Character Creation 7.1.16 is not yet produced.
+- Non-mechanical: History, Worldbuilding and some rules files keep relative links to source-repository documents that were not migrated (mostly History provenance links). They do not supply rules; not changed in Phase 2.
