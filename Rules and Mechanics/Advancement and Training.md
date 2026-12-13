@@ -308,7 +308,7 @@ The same hour targets and credit multipliers apply to independently acquired com
 
 ## Occupational training examples and resource requirements
 
-**Historical wording pending comparison.** The occupation index refers to CDR thresholds. The separate training revision retires global eligibility gates. This appendix preserves both references without changing eligibility.
+**Historical wording.** The occupation index refers to CDR thresholds. The clarification below governs: global eligibility gates are retired and thresholds affect slot capacity only.
 
 > **PP-007 — Approved Rules Clarification**
 >

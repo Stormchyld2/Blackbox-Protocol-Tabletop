@@ -2454,3 +2454,110 @@ The earlier figure of 326 entries counted the two specialization options as erro
 - Of 363 competencies granted by occupations, 53 lack a resource summary.
 - The dependency list in Competency Assessment Approval now has 18 entries (G-063 added).
 - No new material was recovered or drafted. The source holds these records, but the earlier full-file transfer was blocked by content screening, and no further source read is currently authorized. **PP-006 stays open.**
+
+## Phase 1 finding status and author decision package (2026-12-13)
+
+Baseline `ee97a7a` (includes the owner's Anti-Hamster Protocol). This section is the current status of open findings; earlier sections remain as history. Phase 1 is **not** closed. Closure needs explicit author approval. Phase 2 has not begun.
+
+### Progress accounting
+
+Scope of count: identifiers PP-001–029, AR-01–13 and AD-1–6, using the PP entry where a PA, CD or N item repeats it. Baseline is `7a41efb`, where this remediation assignment began.
+
+| Measure | Count | Identifiers |
+|---|---:|---|
+| Open at the start | 30 | PP-006–008, 012–016, 018–022, 024, 026, 028, 029; AR-01–10; AD-1, 2, 6 |
+| Existing findings resolved | 7 | PP-007, AR-01, 02, 03, 04, 06, 07 |
+| New unique findings | 3 | AR-11 (split from AR-02), AR-12 (resolved), AR-13 |
+| Reopened | 0 | None |
+| Open at the end | 25 | Listed below |
+| Net reduction | 5 | |
+
+AD-3, AD-4 and AD-5 are counted through PP-016, PP-022 and PP-018. Closure evidence: PP-007, the mandatory sentence and historical note in [Advancement and Training](Rules%20and%20Mechanics/Advancement%20and%20Training.md) no longer state an eligibility gate; AR-01–04 and 06, the D1–D5 decisions under "Consolidated authority corrections"; AR-07, D6 section; AR-12, P1-A section.
+
+### Open findings
+
+| ID | Source | Required correction | Acceptance criteria | Status |
+|---|---|---|---|---|
+| PP-006 | Competencies; Competency Assessment Approval | 550 assessment records, 240 resource summaries (G-100 Proposed only) | Every ID has both, from permitted authority or approved authorship | Blocked: Q1, D7 |
+| PP-008 | Human Playtest; Injuries and Recovery | A2.2 and GM-02 handoff | Scripted sequence runs from vault text | Blocked: Q1 |
+| PP-012 | Human Playtest timing | Observed session lengths | Timed human play | Playtest pending |
+| PP-013 | Crafting | 45 package references | Quantity or approved hold for each | D8 |
+| PP-014 | Crafting, CO-BP-045 | Output definition | Both outputs defined, or hold approved | D8 |
+| PP-015 | Construction | Crew with no qualifying lead | Explicit ruling | D9 |
+| PP-016 | Construction takeoffs | Missing bills of materials | Approved bill for each affected assembly, or GM-priced by rule | D9 |
+| PP-018 | Property and Facilities | Maintenance threshold calibration | Ruling or recorded playtest result | D10 |
+| PP-019 | Property and Facilities | RF-51, 52, 55 | Utility output and competency mapping decided | D10 |
+| PP-020 | Property and Facilities | RF-56–61, 63, 65–68 review | Each decided or confirmed provisional | D10 |
+| PP-021 | Agriculture, RF-89, RF-92 | None proposed: GM adjudication from campaign facts | Author confirms this is complete | D10 |
+| PP-022 | Agriculture, RF-94 | Activity shares and timing within quarters | Supported area computable for every case | D11 |
+| PP-024 | Disease | Twelve profiles and community clocks are Proposed | Adopted as playtest standard, or out of Phase 1 scope | D6 |
+| PP-026 / AR-10 | World Simulation | 0–6 indicator scale is Proposed | Adopted or rejected | D6 |
+| PP-028 | Character Sheets and publication aids | Deferred publication work | Author confirms outside Phase 1 | D12 |
+| PP-029 | Migration exclusions | Withheld and excluded material | Recovered, re-authored or accepted as permanent exclusions | Blocked: Q1, D7 |
+| AR-05 | Competencies, G-100 | Remaining Proposed items | Each approved or replaced | D2 |
+| AR-08 | Source parity | Line-by-line comparison | Comparison recorded, or author waives it for Phase 1 | Blocked: Q1 |
+| AR-09 | Controlling specifications outside the vault | Recover or replace | Vault is self-sufficient for each rule | Blocked: Q1 |
+| AR-11 | Competencies, G-099 | Second-application rules | Questions D1a–D1f answered and applied | D1 |
+| AR-13 | Occupations family discovery index | 443 pairs, 161 competencies not listed | Author says whether the index must cover grants | D13 |
+| AD-1 | Assessment authority | Who authors missing assessments | Ruling | D7 |
+| AD-2 | Crop and seed conventions, D8 recipe | Supporting data or hold | Ruling | D8 |
+| AD-6 | Legacy revisions, audience fields, holds, market assumptions | Authority ruling | Ruling | D12 |
+
+### Author decision package
+
+Recommendations are **not adopted**. Answering "accept all recommendations" is enough, with any exceptions named.
+
+**D1. G-099 second application (AR-11)**
+
+| Item | Question | Recommendation | Alternative |
+|---|---|---|---|
+| D1a Hours | Hours per level for the second application | The same complexity 2 table (8/16/32/64/128); a scoped equivalency assessment may satisfy a level only for what it demonstrates | Half hours |
+| D1b Overlap | What counts as overlapping learning | An hour is credited once, to one application | GM apportions shared hours |
+| D1c CDR | CDR for the second application | CDR once per level of G-099, at the higher of the two applications | Separate CDR per application |
+| D1d Creation PCP | Buying the second application at creation | Not at creation; acquired through play | Charge c×[M(L)−M(O)] again, with O = 0 |
+| D1e Progression | Level sequence and assessment | Each application advances I–V and is assessed separately; a career target applies to the granted application | One shared level with a second assessment |
+| D1f Language pair | Recording | Record application, pair and direction; the level covers any pair that meets the minimum ratings | Each new pair needs its own assessment |
+
+**D2. G-100 (AR-05).** Recommendation: adopt the Proposed assessment criteria, training requirements, resources and practice example in the [G-100 supporting record](Rules%20and%20Mechanics/Competencies.md#g-100-supporting-record) as provisional playtest standards, with the assessment cases; allow O-275 and O-283 to pursue G-100 with no grant.
+
+**D3. Credentials.** The [professional credential rule](Rules%20and%20Mechanics/Advancement%20and%20Training.md) gives record fields and GM-determined institutional requirements, with no time, cost, renewal or revocation procedure. Recommendation: accept GM determination as the complete rule. Alternative: request a procedure.
+
+**D4. Language calibration.** Ratings, ceilings, hours and assessment are all stated. Recommendation: keep them provisional, playtest required, and treat them as mechanically complete.
+
+**D5. Resolve.** [F28A](Rules%20and%20Mechanics/Optional%20Rules.md) section 5 states pool, refresh, earning, spends and Team Resolve, all Proposed. Recommendation: adopt them as provisional playtest values; the module stays off in every preset.
+
+**D6. Other Proposed material (PP-024, PP-026).** Recommendation: adopt the 0–6 indicator scale as a provisional playtest standard; keep disease profile parameters Proposed and optional, outside Phase 1 completion.
+
+**D7. Missing assessments and resource summaries (PP-006, PP-029, AD-1).** Source recovery under Q1 comes first. For what cannot be recovered, recommendation: authorize new tabletop authorship, labelled Proposed, in a separate assignment. Excluded sensitive material stays excluded and is replaced only by abstract game records.
+
+**D8. Food and crafting packages (PP-013, PP-014, AD-2).** Recommendation: hold unverified seed packets and the CO-BP-045 output as non-transferable, and accept the hold as the rule until supporting data exists.
+
+**D9. Construction (PP-015, PP-016).** Recommendation: no qualifying lead means the affected work cannot start; missing bills are set by the GM from actual quantities and recorded on the project.
+
+**D10. Property and agriculture review flags (PP-018–021).** Recommendation: keep current values as provisional, playtest required, and confirm GM adjudication for RF-89 and RF-92.
+
+**D11. Seasonal timing (PP-022).** Recommendation: the player declares each activity's days per quarter before the quarter starts; the existing four ceilings and D-94A apply; no new penalty.
+
+**D12. Publication and legacy items (PP-028, AD-6).** Recommendation: record publication aids and physical validation as outside Phase 1; keep the restrictive disclosure boundary on disputed fields.
+
+**D13. Career discovery index (AR-13).** Recommendation: state that it is a search aid combined with the occupation reverse index, and leave it unedited.
+
+### Q1. One source authorization request (AR-08, AR-09, PP-006, PP-008, PP-029)
+
+Repository `Stormchyld2/Blackbox-Protocol`, revision `c7802a998b21f92d883dadb69f96e56fb7d1db89`, read only. Purpose: recover controlling tabletop text and compare it with the vault. No source modification. Excluded sensitive material is not transferred.
+
+| Path | Purpose |
+|---|---|
+| `Mechanics/Characters/SKILL-NOTES.md` | Individual assessment records, resource summaries, roster parity |
+| `Mechanics/Characters/OCCUPATION-PACKAGES.md` | Grant and package parity |
+| `Mechanics/Characters/CAREER-INDEX.md` | Family discovery parity (AR-13) |
+| `Mechanics/Characters/TRAINING-PROGRESSION-REVISION-2026-11-26.md` | Hour and level parity |
+| `Development/DESIGN-NOTES.md` | Roster §2.2 and F-note comparison |
+| `Resources/Reference/MANUAL-CHARTS.md` | Table parity |
+| `Rules/Characters/F09B-General-Skill-Examples.md` | PP-029 F09B rows, subject to screening |
+
+Not yet located, so no path is requested: `OPEN-LEARNING-TRAINING-RULES-2026-11-26`, Block completion reviews and the 2026-12-02 to 03 decision log. Authorizing a directory listing of that revision would locate them. An earlier session control blocked a read of `SKILL-NOTES.md`; if it blocks again, the author can add the files to this repository instead.
+
+### Character sheet desk check
+
+Rev5 pages 1–5 were compared with the vault on 2026-12-13: skills and governing attributes, derived formulas, slot bases, CDR thresholds, retraining limits, load bands, Athletics bonus, deprivation thresholds, starting funds and language ceilings. No mechanical discrepancy was found. No sheet image was edited. Print fit and human use were not tested.
