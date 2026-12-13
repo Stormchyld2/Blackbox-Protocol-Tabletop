@@ -96,7 +96,7 @@ Printable single-page aid, for the opening session. **Status: Proposed.** It rep
 
 ## 1. Campaign frame
 - [ ] Era: Blackbox Protocol / Signal Lost / Dead Zone. ______ Start year (default 2026): ______ Place: ______
-- [ ] Complexity preset (F28): Casual / Standard / Advanced / Simulation. Optional modules on: ______
+- [ ] Complexity preset (F28): Quick Start / Casual / Standard / Advanced / Simulation / Custom. Optional modules on: ______
 - [ ] Tone and lethality dials written on the campaign agreement (F28B): Tone ______ Lethality ______
 - [ ] Resource tier: constrained / ordinary / well-supported
 - [ ] Content boundaries and safety tools agreed (F03, Session Zero worksheet): ______

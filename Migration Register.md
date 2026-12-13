@@ -2884,13 +2884,18 @@ Maintained during Phase 2 execution (authorized 2026-12-13). This is the single 
 | P2-027 | 9 | Low | Indicator limits and repeated same-instant triggers had no stated outcome | Proposed clamp and once-per-instant rule | Resolved | World Simulation F24 update cycle |
 | P2-028 | 10 | Medium | No single statement of each optional module's prerequisites, conflicts and fallback when off | Compiled closure table from the owning rules; unstated fallbacks marked Proposed | Resolved | Optional Rules F28.9 |
 | P2-029 | 10 | Low | Resolve option B pointed to section 4 but the module is section 5 | Correct the reference | Resolved | Optional Rules F28A section 3 |
+| P2-030 | 11 | Low | First-session checklist listed four of the six presets | List all six | Resolved | Campaign Management GM-14 section 1 |
+| P2-031 | 11 | Medium | Monthly income ladder gives bands with no way to choose the figure | Proposed: player proposes, GM agrees, recorded | Resolved | Economics and Trade F18A section 0 |
+| P2-032 | 11 | Medium | Listed primary allocation called Suggested while creation treats occupational points as mandatory | Proposed interim reading; author decision D-P2-09 | Resolved | Occupations overview |
 
-Progress: open at Phase 2 start 0; new 29; resolved 29; reopened 0; open now 0.
+Progress: open at Phase 2 start 0; new 32; resolved 32; reopened 0; open now 0.
 
 ### Author decisions
 
 | ID | Question | Interim handling | Affects |
 |---|---|---|---|
+| D-P2-09 | Is the listed primary skill allocation fixed, or may the player respread it? | Listed spread applies unless the GM approves another of the same total | Occupations; WP2, WP11 |
+| D-P2-10 | How is one income figure chosen inside a ladder band? | Player proposes, GM agrees (Proposed) | Economics and Trade; WP11 |
 | D-P2-08 | Confirm the Proposed fallbacks in the optional module closure table, in particular no load penalty when F17A encumbrance is off | Table in place, fallbacks marked Proposed | Optional Rules F28.9; WP10 |
 | D-P2-07 | Confirm the WP9 Proposed clarifications: alert states, heist preparation step, legal clock, helper wage fallback, faction splits, indicator and trigger limits | Proposed text in place | Investigation, Social Interaction, Factions, World Simulation; WP9 |
 | D-P2-03 | Confirm F19B speeds over the older travel table. F19B gives 60 km/h on an intact road; the older table gave 60 mph on a highway. Should motorway travel be faster than 60 km/h? | F19B governs | Travel and Environment; WP8 |

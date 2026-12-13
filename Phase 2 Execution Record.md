@@ -4,7 +4,7 @@ Continuation record for Phase 2 mechanical validation (authorized 2026-12-13). R
 
 ## Continuation point
 
-WP1 to WP10 are complete. Start WP11 (cross-era desk walkthroughs), then final deliverables.
+All eleven work packages are executed and the deliverables are written. Nothing remains to execute. Waiting on the owner: decisions D-P2-01 to D-P2-10 and Phase 2 closure. See [Phase 2 Verification Handoff](Phase%202%20Verification%20Handoff.md).
 
 ## Work packages
 
@@ -20,9 +20,9 @@ WP1 to WP10 are complete. Start WP11 (cross-era desk walkthroughs), then final d
 | 8 Agriculture, survival, disease, travel | Complete | see git log |
 | 9 Campaign layers | Complete | see git log |
 | 10 Optional rules and GM procedures | Complete | see git log |
-| 11 Cross-era walkthroughs | Not started | - |
+| 11 Cross-era desk walkthroughs | Complete | see git log |
 
-Latest commit before this record: `37dfd6ea6a68005f84fceaddfc90fcf0538c520b`.
+Latest commit before this record: `c306283e6bf9adc7850ac19f0eb8982c037a0f43`.
 
 ## Verification evidence
 
@@ -89,6 +89,10 @@ Checks were run as desk walkthroughs and arithmetic recomputation. No human play
 
 - Twelve NPC archetypes: attribute totals, derived values and tier targets recomputed; eleven D20 tables cover 1 to 20; GM-17 bands and joint probability recomputed.
 - Presets, optional modules, layer precedence, incompatible pairs, mid-campaign change and Resolve empty, full and refresh states walked through.
+
+### WP11
+
+- One walkthrough per era and one era transition recorded in Phase 2 Walkthroughs.md; earlier scenario findings PP-003, PP-004, PP-010 and PP-011 regression-checked against Human Playtest.
 
 ## Carried to later phases
 

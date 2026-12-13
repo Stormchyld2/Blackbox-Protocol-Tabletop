@@ -2,6 +2,24 @@
 
 For Codex. Prepared 2026-12-13 from existing evidence; no validation was run to write it. **Execution needs the owner's authorization.** Read the [Phase 2 Handoff](Phase%202%20Handoff.md) first; its precedence rulings and do-not-reopen list apply.
 
+## Execution results (2026-12-13)
+
+Executed by Claude under the owner's Phase 2 authorization. Desk checks only; no human playtest. "Pass" means the package criterion is met with the listed corrections, several of which are Proposed wording awaiting the owner.
+
+| WP | Result | Findings | Open decisions |
+|---|---|---|---|
+| 1 Resolution | Pass | P2-001, 002 | None |
+| 2 Creation | Pass | P2-003, 004 | D-P2-09 |
+| 3 Competencies | Pass | P2-005, 006 | None |
+| 4 Inventory and load | Pass | P2-007 to 009 | D-P2-01 |
+| 5 Encounters | Pass | P2-010 | D-P2-02 |
+| 6 Economy | Pass | P2-011, 012 | None |
+| 7 Crafting and property | Pass (CO-BP-045 and packages stay on the approved D8 hold) | P2-013 to 015 | None |
+| 8 Agriculture to travel | Pass | P2-016 to 021 | D-P2-03 to 06 |
+| 9 Campaign layers | Pass | P2-022 to 027 | D-P2-07 |
+| 10 Optional and GM | Pass | P2-028, 029 | D-P2-08 |
+| 11 Walkthroughs | Pass | P2-030 to 032 | D-P2-10 |
+
 ## Method
 
 - Work packages run in order; inventory now precedes encounters because combat uses item load and armor. Test each rule once, in the package that owns it; later packages test only the handoff between subsystems.
