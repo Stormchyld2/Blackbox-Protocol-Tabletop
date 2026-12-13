@@ -4,28 +4,30 @@ Source baseline: `c7802a998b21f92d883dadb69f96e56fb7d1db89`.
 
 Initial source discovery from `tests/fixtures/canonical-manifest.json` (blob `5fc631d919f2f5483cbef7cf79320f6143e71c01`). This is not a complete repository inventory; History, non-manifest records and pending PRs require separate discovery. All rows below are candidate mappings, not evidence of migration or approval. Each source must be checked for authoritative sections, superseded text, dependencies and disclosure before copying. Final validation must account for every required source and unresolved mechanic. Migration status is recorded below. Source-text verification does not establish final mechanics, dependency closure or disclosure clearance.
 
+**Status update 2026-12-13 (administrative only).** Statuses below reflect evidence recorded in this repository. "Recovered" is not independently verified source parity, approval or paper-play readiness. Migration is not complete. Rows marked Pending remain unverified.
+
 | Source path | Candidate destination | Status |
 |---|---|---|
 | `Mechanics/Characters/CAREER-INDEX.md` | Rules and Mechanics/Occupations.md | Source text verified — final reconciliation pending |
 | `Mechanics/Characters/F07.2-F07.12-Character-Creation-Requirements.md` | Rules and Mechanics/Character Creation.md | Source coverage verified across Character Creation and Attributes; links and duplicate rules pending |
 | `Mechanics/Characters/F08-Occupational-Framework.md` | Rules and Mechanics/Occupations.md | Source text verified — final reconciliation pending |
-| `Mechanics/Characters/F09-Skills-and-Specializations.md` | Rules and Mechanics/Skills.md; Competencies.md (separate at migration) | Partial — framework present, corrections pending |
+| `Mechanics/Characters/F09-Skills-and-Specializations.md` | Rules and Mechanics/Skills.md; Competencies.md (separate at migration) | Partial — framework present; approved prerequisite and CDR decisions restored (016c6bc); residual source comparison open |
 | `Mechanics/Characters/F10B-Advancement-Checkpoints.md` | Rules and Mechanics/Advancement and Training.md | Source text verified — final reconciliation pending |
-| `Mechanics/Characters/F10C-Training-Credit-Reconciliation-2026-12-01.md` | Rules and Mechanics/Advancement and Training.md | Reviewed — sheet requirements must be preserved in Character Sheets |
-| `Mechanics/Characters/OCCUPATION-INDEX.json` | Rules and Mechanics/Occupations.md | Pending — compare structured profile fields with Markdown |
+| `Mechanics/Characters/F10C-Training-Credit-Reconciliation-2026-12-01.md` | Rules and Mechanics/Advancement and Training.md | Reviewed — sheet requirements carried into the Character Sheets text specification; sheet is an outstanding development deliverable (Rev3 intentionally withheld as unfinished; Rev4 under development, not approved for inclusion) |
+| `Mechanics/Characters/OCCUPATION-INDEX.json` | Rules and Mechanics/Occupations.md | Partial — held fields, adaptation and practice records remain excluded; batch commit 46c36a4, 8035a1f, f5fd9ad, b65378d, f2e9758; compare structured profile fields with Markdown |
 | `Mechanics/Characters/OCCUPATION-PACKAGES.md` | Rules and Mechanics/Occupations.md | Source text verified — final reconciliation pending |
 | `Mechanics/Characters/OPEN-LEARNING-TRAINING-RULES-2026-11-26.md` | Rules and Mechanics/Advancement and Training.md | Source text verified — final reconciliation pending |
-| `Mechanics/Characters/SKILL-NOTES.md` | Rules and Mechanics/Skills.md; Competencies.md (separate at migration) | Partial — 550 roster IDs present; full gameplay tables and assessment content pending |
+| `Mechanics/Characters/SKILL-NOTES.md` | Rules and Mechanics/Skills.md; Competencies.md (separate at migration) | Partial — 550 roster IDs and numeric progression recovered (392178b); detailed assessment and resource records blocked |
 | `Mechanics/Characters/TRAINING-PROGRESSION-REVISION-2026-11-26.md` | Rules and Mechanics/Advancement and Training.md | Source text verified — final reconciliation pending |
 | `Mechanics/Combat-and-Health/F12A-Weapons-Ranges-and-Armor.md` | Rules and Mechanics/Combat.md (review disclosure and abstraction) | Partial — abstract tabletop extract verified; remaining game mechanics and source abstraction review pending |
 | `Mechanics/Combat-and-Health/F13-Damage-Injuries-and-Recovery.md` | Rules and Mechanics/Injuries and Recovery.md | Source text verified — final reconciliation pending |
 | `Mechanics/Combat-and-Health/F14-Psychological-Mechanics.md` | Rules and Mechanics/Psychology.md | Source text verified — final reconciliation pending |
-| `Mechanics/Combat-and-Health/FIREARM-COMBAT-STATS.json` | Rules and Mechanics/Combat.md (review disclosure and abstraction) | Pending |
-| `Mechanics/Crafting-and-Construction/CONSTRUCTION-MATERIALS-FAMILIES.proposed.json` | Inventory (era-specific item records); Rules and Mechanics/Construction.md | Pending |
-| `Mechanics/Crafting-and-Construction/CRAFTING-MARKETPLACE-CROSSWALK.json` | Rules and Mechanics/Crafting.md; Inventory (item records only) | Pending |
-| `Mechanics/Crafting-and-Construction/CRAFTING-MATERIALS-AND-DISCIPLINES.json` | Rules and Mechanics/Crafting.md; Inventory (item records only) | Pending |
-| `Mechanics/Crafting-and-Construction/CRAFTING-PURCHASE-REFERENCES.json` | Rules and Mechanics/Crafting.md; Inventory (item records only) | Pending |
-| `Mechanics/Crafting-and-Construction/CRAFTING-RECIPES-CORE.json` | Rules and Mechanics/Crafting.md; Inventory (item records only) | Pending |
+| `Mechanics/Combat-and-Health/FIREARM-COMBAT-STATS.json` | Rules and Mechanics/Combat.md (review disclosure and abstraction) | Excluded — firearm statistics, safety and scope screen |
+| `Mechanics/Crafting-and-Construction/CONSTRUCTION-MATERIALS-FAMILIES.proposed.json` | Inventory (era-specific item records); Rules and Mechanics/Construction.md | Recovered, reconciliation open — field-level parity unverified; batch commit d43af7d |
+| `Mechanics/Crafting-and-Construction/CRAFTING-MARKETPLACE-CROSSWALK.json` | Rules and Mechanics/Crafting.md; Inventory (item records only) | Recovered — batch commit 583538d |
+| `Mechanics/Crafting-and-Construction/CRAFTING-MATERIALS-AND-DISCIPLINES.json` | Rules and Mechanics/Crafting.md; Inventory (item records only) | Recovered — batch commit bf99f3f |
+| `Mechanics/Crafting-and-Construction/CRAFTING-PURCHASE-REFERENCES.json` | Rules and Mechanics/Crafting.md; Inventory (item records only) | Recovered — batch commit 376a349 |
+| `Mechanics/Crafting-and-Construction/CRAFTING-RECIPES-CORE.json` | Rules and Mechanics/Crafting.md; Inventory (item records only) | Recovered — batch commit ff7ddeb |
 | `Mechanics/Crafting-and-Construction/F21-Crafting-and-Manufacturing.md` | Rules and Mechanics/Crafting.md; Inventory (item records only) | Source text verified — final reconciliation pending |
 | `Mechanics/Crafting-and-Construction/F22-Construction-and-Settlements.md` | Rules and Mechanics/Construction.md | Source text verified — final reconciliation pending |
 | `Mechanics/Crafting-and-Construction/F22D-Construction-Scale-Extension-and-Facility-Mapping.md` | Rules and Mechanics/Construction.md | Source text verified — final reconciliation pending |
@@ -36,68 +38,68 @@ Initial source discovery from `tests/fixtures/canonical-manifest.json` (blob `5f
 | `Mechanics/Equipment-and-Economy/F18B-Cindrix-Financial-and-Purchase-Financing.md` | Rules and Mechanics/Economics and Trade.md | Tabletop sections verified; dashboard detail retained in original; final reconciliation pending |
 | `Mechanics/Travel-and-Survival/F19B-Travel-Speed-and-Exertion-Calibration.md` | Rules and Mechanics/Travel and Environment.md | Source text verified — final reconciliation pending |
 | `Mechanics/Travel-and-Survival/F20A-Disease-Catalogue.md` | Rules and Mechanics/Disease.md | Source text verified — final reconciliation pending |
-| `Publications/Anomaly-Compendium/ANOMALY-COMPENDIUM.md` | Publications or Adventures (review; derivative only) | Pending |
-| `Publications/Dead-Zone/DEAD-ZONE.md` | Publications or Adventures (review; derivative only) | Pending |
-| `Publications/Divergent-Futures/DIVERGENT-FUTURES.md` | Publications or Adventures (review; derivative only) | Pending |
-| `Publications/Equipment-Compendium/EQUIPMENT-COMPENDIUM.md` | Publications or Adventures (review; derivative only) | Pending |
-| `Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md` | Publications or Adventures (review; derivative only) | Pending |
-| `Publications/F29-Publication-Structure.md` | Publications or Adventures (review; derivative only) | Pending |
-| `Publications/F30-Licensing-and-Intellectual-Property.md` | Publications or Adventures (review; derivative only) | Pending |
-| `Publications/GM-Handbook/GM-HANDBOOK.md` | Publications or Adventures (review; derivative only) | Pending |
-| `Publications/Homebrew-Creators-Guide/HOMEBREW-CREATORS-GUIDE.md` | Publications or Adventures (review; derivative only) | Pending |
-| `Publications/Investigation-Handbook/INVESTIGATION-HANDBOOK.md` | Publications or Adventures (review; derivative only) | Pending |
-| `Publications/Players-Handbook/00-OUTLINE.md` | Publications or Adventures (review; derivative only) | Pending |
-| `Publications/Players-Handbook/CORE-RULEBOOK.md` | Publications or Adventures (review; derivative only) | Pending |
-| `Publications/Players-Handbook/Chapters/01-what-this-game-is.md` | Publications or Adventures (review; derivative only) | Pending |
-| `Publications/Players-Handbook/Chapters/01.01-welcome-to-blackbox-protocol.md` | Publications or Adventures (review; derivative only) | Pending |
-| `Publications/Players-Handbook/Chapters/01.02-what-is-a-tabletop-roleplaying-game.md` | Publications or Adventures (review; derivative only) | Pending |
-| `Publications/Players-Handbook/Chapters/02-resolution.md` | Publications or Adventures (review; derivative only) | Pending |
-| `Publications/Players-Handbook/Chapters/12-creating-a-character.md` | Publications or Adventures (review; derivative only) | Pending |
-| `Publications/Players-Handbook/Front-Matter/F01-recovered-classified-document.md` | Publications or Adventures (review; derivative only) | Pending |
-| `Publications/Players-Handbook/Front-Matter/F03-credits-copyright-publication.md` | Publications or Adventures (review; derivative only) | Pending |
-| `Publications/Players-Handbook/Front-Matter/F05-creators-foreword.md` | Publications or Adventures (review; derivative only) | Pending |
-| `Publications/Players-Handbook/Front-Matter/F07-how-to-use-this-book.md` |  Publications/Player Handbook (derivative) | Pending — not character creation authority |
-| `Publications/Players-Handbook/Front-Matter/F08-what-you-need-to-play.md` |  Publications/Player Handbook (derivative) | Pending — not occupation authority |
-| `Publications/Players-Handbook/Layout/00-front-matter.md` | Publications or Adventures (review; derivative only) | Pending |
-| `Publications/Players-Handbook/Layout/01-how-to-play.md` | Publications or Adventures (review; derivative only) | Pending |
-| `Publications/Players-Handbook/Layout/02-characters.md` | Publications or Adventures (review; derivative only) | Pending |
-| `Publications/Players-Handbook/Layout/03-playing-the-game.md` | Publications or Adventures (review; derivative only) | Pending |
-| `Publications/Players-Handbook/Layout/04-gear-money-and-travel.md` | Publications or Adventures (review; derivative only) | Pending |
-| `Publications/Players-Handbook/Layout/05-development.md` | Publications or Adventures (review; derivative only) | Pending |
-| `Publications/Players-Handbook/Layout/06-running-the-game.md` | Publications or Adventures (review; derivative only) | Pending |
-| `Publications/Players-Handbook/Layout/07-blackbox-protocol-era.md` | Publications or Adventures (review; derivative only) | Pending |
-| `Publications/Players-Handbook/Layout/08-back-matter.md` | Publications or Adventures (review; derivative only) | Pending |
-| `Publications/Players-Handbook/Layout/README.md` | Publications or Adventures (review; derivative only) | Pending |
-| `Publications/Quick-Start-Rules/Manuscript/THE-LATE-RETURN.md` | Publications or Adventures (review; derivative only) | Pending |
-| `Publications/Quick-Start-Rules/QUICK-START-RULES.md` | Publications or Adventures (review; derivative only) | Pending |
+| `Publications/Anomaly-Compendium/ANOMALY-COMPENDIUM.md` | Publications or Adventures (review; derivative only) | Recovered — batch commit 08963df |
+| `Publications/Dead-Zone/DEAD-ZONE.md` | Publications or Adventures (review; derivative only) | Recovered, reconciliation open — extract; consistency and scope unconfirmed; batch commit 05fed40 |
+| `Publications/Divergent-Futures/DIVERGENT-FUTURES.md` | Publications or Adventures (review; derivative only) | Recovered, reconciliation open — extract; consistency and scope unconfirmed; batch commit 0c714b7 |
+| `Publications/Equipment-Compendium/EQUIPMENT-COMPENDIUM.md` | Publications or Adventures (review; derivative only) | Partial — draft conventions only; weapon-specific material excluded; batch commit 533dc58 |
+| `Publications/Equipment-Compendium/Manuscript/CORE-EQUIPMENT-DRAFT.md` | Publications or Adventures (review; derivative only) | Partial — draft conventions only; weapon-specific material excluded; batch commit 533dc58 |
+| `Publications/F29-Publication-Structure.md` | Publications or Adventures (review; derivative only) | Excluded — publication production structure, not gameplay |
+| `Publications/F30-Licensing-and-Intellectual-Property.md` | Publications or Adventures (review; derivative only) | Excluded — rights administration, not gameplay |
+| `Publications/GM-Handbook/GM-HANDBOOK.md` | Publications or Adventures (review; derivative only) | Recovered, reconciliation open — extract; consistency and scope unconfirmed; batch commit 05fed40 |
+| `Publications/Homebrew-Creators-Guide/HOMEBREW-CREATORS-GUIDE.md` | Publications or Adventures (review; derivative only) | Recovered, reconciliation open — extract; consistency and scope unconfirmed; batch commit 05fed40 |
+| `Publications/Investigation-Handbook/INVESTIGATION-HANDBOOK.md` | Publications or Adventures (review; derivative only) | Recovered, reconciliation open — extract; consistency and scope unconfirmed; batch commit 05fed40 |
+| `Publications/Players-Handbook/00-OUTLINE.md` | Publications or Adventures (review; derivative only) | Deferred — publication planning and layout (author confirmed 2026-12-13) |
+| `Publications/Players-Handbook/CORE-RULEBOOK.md` | Publications or Adventures (review; derivative only) | Recovered, reconciliation open — roleplay box and scope notes transferred; remainder not stated; batch commit 3c7b48e |
+| `Publications/Players-Handbook/Chapters/01-what-this-game-is.md` | Publications or Adventures (review; derivative only) | Recovered, reconciliation open — references and consistency with owning rules unverified; batch commit 9db3732 |
+| `Publications/Players-Handbook/Chapters/01.01-welcome-to-blackbox-protocol.md` | Publications or Adventures (review; derivative only) | Recovered, reconciliation open — references and consistency with owning rules unverified; batch commit 9db3732 |
+| `Publications/Players-Handbook/Chapters/01.02-what-is-a-tabletop-roleplaying-game.md` | Publications or Adventures (review; derivative only) | Recovered, reconciliation open — references and consistency with owning rules unverified; batch commit 9db3732 |
+| `Publications/Players-Handbook/Chapters/02-resolution.md` | Publications or Adventures (review; derivative only) | Recovered, reconciliation open — references and consistency with owning rules unverified; batch commit a21685f |
+| `Publications/Players-Handbook/Chapters/12-creating-a-character.md` | Publications or Adventures (review; derivative only) | Recovered, reconciliation open — references and consistency with owning rules unverified; batch commit a21685f |
+| `Publications/Players-Handbook/Front-Matter/F01-recovered-classified-document.md` | Publications or Adventures (review; derivative only) | Recovered — batch commit 92f58c1 |
+| `Publications/Players-Handbook/Front-Matter/F03-credits-copyright-publication.md` | Publications or Adventures (review; derivative only) | Recovered, reconciliation open — front matter ordering pending; batch commit 6129b2f |
+| `Publications/Players-Handbook/Front-Matter/F05-creators-foreword.md` | Publications or Adventures (review; derivative only) | Recovered, reconciliation open — references and consistency with owning rules unverified; batch commit d45b1a8 |
+| `Publications/Players-Handbook/Front-Matter/F07-how-to-use-this-book.md` |  Publications/Player Handbook (derivative) | Recovered, reconciliation open — references and consistency with owning rules unverified; batch commit d45b1a8; not character creation authority |
+| `Publications/Players-Handbook/Front-Matter/F08-what-you-need-to-play.md` |  Publications/Player Handbook (derivative) | Recovered, reconciliation open — references and consistency with owning rules unverified; batch commit d45b1a8; not occupation authority |
+| `Publications/Players-Handbook/Layout/00-front-matter.md` | Publications or Adventures (review; derivative only) | Deferred — publication planning and layout (author confirmed 2026-12-13) |
+| `Publications/Players-Handbook/Layout/01-how-to-play.md` | Publications or Adventures (review; derivative only) | Deferred — publication planning and layout (author confirmed 2026-12-13) |
+| `Publications/Players-Handbook/Layout/02-characters.md` | Publications or Adventures (review; derivative only) | Deferred — publication planning and layout (author confirmed 2026-12-13) |
+| `Publications/Players-Handbook/Layout/03-playing-the-game.md` | Publications or Adventures (review; derivative only) | Deferred — publication planning and layout (author confirmed 2026-12-13) |
+| `Publications/Players-Handbook/Layout/04-gear-money-and-travel.md` | Publications or Adventures (review; derivative only) | Deferred — publication planning and layout (author confirmed 2026-12-13) |
+| `Publications/Players-Handbook/Layout/05-development.md` | Publications or Adventures (review; derivative only) | Deferred — publication planning and layout (author confirmed 2026-12-13) |
+| `Publications/Players-Handbook/Layout/06-running-the-game.md` | Publications or Adventures (review; derivative only) | Deferred — publication planning and layout (author confirmed 2026-12-13) |
+| `Publications/Players-Handbook/Layout/07-blackbox-protocol-era.md` | Publications or Adventures (review; derivative only) | Deferred — publication planning and layout (author confirmed 2026-12-13) |
+| `Publications/Players-Handbook/Layout/08-back-matter.md` | Publications or Adventures (review; derivative only) | Deferred — publication planning and layout (author confirmed 2026-12-13) |
+| `Publications/Players-Handbook/Layout/README.md` | Publications or Adventures (review; derivative only) | Deferred — publication planning and layout (author confirmed 2026-12-13) |
+| `Publications/Quick-Start-Rules/Manuscript/THE-LATE-RETURN.md` | Publications or Adventures (review; derivative only) | Recovered — batch commit 662b0ae |
+| `Publications/Quick-Start-Rules/QUICK-START-RULES.md` | Publications or Adventures (review; derivative only) | Partial — roster and compatibility decisions only; batch commit 2ba7015 |
 | `Publications/README.md` | Publications or Adventures (review; derivative only) | Pending |
-| `Publications/Signal-Lost/SIGNAL-LOST.md` | Publications or Adventures (review; derivative only) | Pending |
-| `Publications/Survival-Handbook/SURVIVAL-HANDBOOK.md` | Publications or Adventures (review; derivative only) | Pending |
-| `Publications/Transition-Handbook/TRANSITION-HANDBOOK.md` | Publications or Adventures (review; derivative only) | Pending |
-| `Publications/Zero-Day/Manuscript/DEAD-AIR.md` | Publications or Adventures (review; derivative only) | Pending |
-| `Publications/Zero-Day/Manuscript/HANDOUT-PAGES.md` | Publications or Adventures (review; derivative only) | Pending |
-| `Publications/Zero-Day/ZERO-DAY.md` | Publications or Adventures (review; derivative only) | Pending |
+| `Publications/Signal-Lost/SIGNAL-LOST.md` | Publications or Adventures (review; derivative only) | Recovered, reconciliation open — extract; consistency and scope unconfirmed; batch commit 05fed40 |
+| `Publications/Survival-Handbook/SURVIVAL-HANDBOOK.md` | Publications or Adventures (review; derivative only) | Recovered — batch commit 517111b |
+| `Publications/Transition-Handbook/TRANSITION-HANDBOOK.md` | Publications or Adventures (review; derivative only) | Recovered, reconciliation open — extract; consistency and scope unconfirmed; batch commit 05fed40 |
+| `Publications/Zero-Day/Manuscript/DEAD-AIR.md` | Publications or Adventures (review; derivative only) | Recovered — batch commit 99ff2f8 |
+| `Publications/Zero-Day/Manuscript/HANDOUT-PAGES.md` | Publications or Adventures (review; derivative only) | Recovered — batch commit 99ff2f8 |
+| `Publications/Zero-Day/ZERO-DAY.md` | Publications or Adventures (review; derivative only) | Recovered — batch commit 58bc17d |
 | `Rules/CANON-AND-SESSION-ZERO.md` | Rules and Mechanics/Game Foundations.md | Source text verified — final reconciliation pending |
 | `Rules/Characters/F07.1-Character-Creation-Sequence.md` | Rules and Mechanics/Character Creation.md | Source text verified — final reconciliation pending |
 | `Rules/Characters/F07A-Personal-Identity-Age-and-Succession.md` | Rules and Mechanics/Character Creation.md | Source text verified — final reconciliation pending |
 | `Rules/Characters/F07B-Languages.md` | Rules and Mechanics/Character Creation.md | Source text verified — final reconciliation pending |
-| `Rules/Characters/F09B-General-Skill-Examples.md` | Rules and Mechanics/Skills.md; Competencies.md (separate at migration) | Partial — 30 skill names and scopes present; examples pending |
+| `Rules/Characters/F09B-General-Skill-Examples.md` | Rules and Mechanics/Skills.md; Competencies.md (separate at migration) | Blocked — 30 skill names and scopes present; proposed examples and worked checks not migrated |
 | `Rules/Characters/F10-Advancement-and-Career-Evolution.md` | Rules and Mechanics/Advancement and Training.md | Source text verified — final reconciliation pending |
 | `Rules/Characters/F10A-Everyday-Life-and-Personal-Development.md` | Rules and Mechanics/Advancement and Training.md | Source text verified — final reconciliation pending |
 | `Rules/Combat-and-Health/F11-Time-and-Action-Economy.md` | Rules and Mechanics/Time and Actions.md | Source text verified — final reconciliation pending |
 | `Rules/Combat-and-Health/F11A-Standard-Actions.md` | Rules and Mechanics/Time and Actions.md | Source text verified — final reconciliation pending |
 | `Rules/Combat-and-Health/F12-Combat.md` | Rules and Mechanics/Combat.md (review disclosure and abstraction) | Partial — abstract tabletop extract verified; remaining game mechanics and source abstraction review pending |
-| `Rules/Combat-and-Health/F12B-Conditions-Area-Effects-and-Vehicles.md` | Rules and Mechanics/Combat.md (review disclosure and abstraction) | Partial — abstract tabletop extract verified; remaining game mechanics and source abstraction review pending |
-| `Rules/Combat-and-Health/F12C-Minor-NPCs-NPC-Groups-and-Group-Conflict.md` | Rules and Mechanics/Combat.md (review disclosure and abstraction) | Partial — abstract tabletop extract verified; remaining game mechanics and source abstraction review pending |
+| `Rules/Combat-and-Health/F12B-Conditions-Area-Effects-and-Vehicles.md` | Rules and Mechanics/Combat.md (review disclosure and abstraction) | Partial — abstract tabletop extract; condition and vehicle sections added (eb1b21f); remaining sections and source abstraction review pending |
+| `Rules/Combat-and-Health/F12C-Minor-NPCs-NPC-Groups-and-Group-Conflict.md` | Rules and Mechanics/Combat.md (review disclosure and abstraction) | Partial — abstract tabletop extract; optional group and force rating tables added (2882013); omitted examples and source abstraction review pending |
 | `Rules/Combat-and-Health/F13A-Lingering-Injuries.md` | Rules and Mechanics/Injuries and Recovery.md | Source text verified — final reconciliation pending |
 | `Rules/Combat-and-Health/F14A-Fear-and-Pressure-Examples.md` | Rules and Mechanics/Psychology.md | Source text verified — final reconciliation pending |
 | `Rules/Foundation/F01-GAME-IDENTITY.md` | Rules and Mechanics/Game Foundations.md | Source text verified — final reconciliation pending |
 | `Rules/Foundation/F02-SETTING-STRUCTURE.md` | Rules and Mechanics/Game Foundations.md | Source text verified — final reconciliation pending |
 | `Rules/Foundation/FOUNDATION-SUMMARY.md` | Rules and Mechanics/Game Foundations.md | Source text verified — final reconciliation pending |
 | `Rules/Foundation/R01-R06-CORE-RESOLUTION.md` | Rules and Mechanics/Resolution.md | Source text verified — final reconciliation pending |
-| `Rules/GLOSSARY-AND-RULES-INDEX.md` | Rules and Mechanics (subject review pending) | Pending |
-| `Rules/Optional-and-Configuration/F27-Homebrew-and-Extensibility.md` | Rules and Mechanics/Optional Rules.md | Partial — tabletop extract committed and readback verified; mixed-source reconciliation and software cleanup pending |
-| `Rules/Optional-and-Configuration/F28-Complexity-and-Optional-Rules.md` | Rules and Mechanics/Optional Rules.md | Partial — tabletop extract committed and readback verified; mixed-source reconciliation and software cleanup pending |
+| `Rules/GLOSSARY-AND-RULES-INDEX.md` | Rules and Mechanics (subject review pending) | Recovered, reconciliation open — historical rulings and source-relative pointers unreconciled; batch commit e72cc50 |
+| `Rules/Optional-and-Configuration/F27-Homebrew-and-Extensibility.md` | Rules and Mechanics/Optional Rules.md | Partial — tabletop extract; dependency and continuity clauses recovered (75bf943); mixed package rule still flagged; software cleanup pending |
+| `Rules/Optional-and-Configuration/F28-Complexity-and-Optional-Rules.md` | Rules and Mechanics/Optional Rules.md | Partial — tabletop extract; dependency and continuity clauses recovered (75bf943); mixed F27 package rule still flagged; software cleanup pending |
 | `Rules/Optional-and-Configuration/F28A-Hero-Resource-and-Shared-Resolve.md` | Rules and Mechanics/Optional Rules.md | Source text verified — final reconciliation pending |
 | `Rules/Optional-and-Configuration/F28B-Tone-and-Lethality-Dials.md` | Rules and Mechanics/Optional Rules.md | Source text verified — final reconciliation pending |
 | `Rules/README.md` | Rules and Mechanics (subject review pending) | Pending |
@@ -132,51 +134,51 @@ Initial source discovery from `tests/fixtures/canonical-manifest.json` (blob `5f
 | `Rules/World-Systems/F23A-Followers-Allies-and-Hirelings.md` | Rules and Mechanics/Factions and Followers.md | Source text verified — final reconciliation pending |
 | `Rules/World-Systems/F24-Persistent-World-Simulation.md` | Rules and Mechanics/World Simulation.md | Source text verified — final reconciliation pending |
 | `Rules/World-Systems/F25-Anomalies-and-Optional-Horror.md` | Rules and Mechanics/Optional Rules.md | Source text verified — final reconciliation pending |
-| `Rules/World-Systems/F26-Adventures-and-Campaign-Design.md` | Game Master/Campaign Management.md | Pending |
-| `World/Characters/CHARACTER-COMPANION.md` | Characters or Game Master (subject review pending) | Pending |
-| `World/Characters/NPC-ARCHETYPES.md` | Characters or Game Master (subject review pending) | Pending |
-| `World/Characters/PREGENERATED-CHARACTERS.md` |  Characters/Pregenerated Characters.md | Pending — derivative character records |
-| `World/Equipment-and-Commerce/ANIMAL-WATER-REFERENCE.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Pending |
-| `World/Equipment-and-Commerce/CATALOGUE-AUTHORITY-INDEX.md` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Pending |
-| `World/Equipment-and-Commerce/CORE-INVENTORY-CATALOGUE.json` | Inventory/Core Inventory.md; Inventory/Signal Lost Inventory.md | Pending |
-| `World/Equipment-and-Commerce/DZ-FOOD-AFFORDABILITY.proposed.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Pending |
-| `World/Equipment-and-Commerce/DZ-FOOD-ENERGY-BASIS.proposed.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Pending |
-| `World/Equipment-and-Commerce/DZ-FOOD-PRICE-COMPARISON.proposed.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Pending |
-| `World/Equipment-and-Commerce/DZ-LOCAL-CANDIDATE-ASSESSMENT.proposed.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Pending |
-| `World/Equipment-and-Commerce/DZ-WATER-VESSELS.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Pending |
-| `World/Equipment-and-Commerce/EQ-146-VETERINARY-FIELD-KIT.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Pending |
-| `World/Equipment-and-Commerce/EQUIPMENT-CATALOGUE.md` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Pending |
-| `World/Equipment-and-Commerce/MARKET-PRODUCTS.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Pending |
-| `World/Equipment-and-Commerce/MARKET-RECONCILIATION-R7.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Pending |
-| `World/Equipment-and-Commerce/MARKET-RETAIL-ACCESS-R10.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Pending |
-| `World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Pending |
-| `World/Equipment-and-Commerce/MARKET-VEHICLES-R9.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Pending |
-| `World/Equipment-and-Commerce/MARKETPLACE-OPERATIONS.md` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Pending |
-| `World/Equipment-and-Commerce/MARKETPLACE-TOOLS-EXPANSION.md` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Pending |
-| `World/Equipment-and-Commerce/PACKAGED-FOOD-RATIONS.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Pending |
-| `World/Equipment-and-Commerce/RETAIL-EXPANSION-R6.md` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Pending |
-| `World/Equipment-and-Commerce/RETAIL-EXPANSION-R7.md` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Pending |
-| `World/Equipment-and-Commerce/RETAILER-REGISTRY.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Pending |
-| `World/Equipment-and-Commerce/STARTING-INVENTORIES.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Pending |
-| `World/Equipment-and-Commerce/STARTING-INVENTORIES.md` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Pending |
-| `World/Equipment-and-Commerce/VETERINARY-ARCHETYPE.proposed.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Pending |
-| `World/Setting/ANOMALY-CATALOGUE.md` | Worldbuilding (subject review pending) | Pending |
-| `World/Setting/CORE-WORLD-AND-CAMPAIGN-FOUNDATION.md` | Worldbuilding (subject review pending) | Pending |
-| `World/Setting/CORPORATE-AND-RETAIL-GUIDE.md` | Worldbuilding (subject review pending) | Pending |
-| `World/Setting/CRIMINAL-ORGANIZATION-CLASSIFICATION.md` | Worldbuilding (subject review pending) | Pending |
-| `World/Setting/DEAD-ZONE-WORLD-EXPANSION.md` | Worldbuilding (subject review pending) | Pending |
-| `World/Setting/HAZARDS-AND-ANIMALS.md` | Worldbuilding (subject review pending) | Pending |
-| `World/Setting/ORGANIZATIONS.md` | Worldbuilding (subject review pending) | Pending |
-| `World/Setting/REGIONS-AND-SETTLEMENTS.md` | Worldbuilding (subject review pending) | Pending |
-| `data/dead-zone/DEAD-ZONE-CATALOGUE.json` | Inventory/Dead Zone Inventory.md | Pending |
-| `data/dead-zone/commerce-channels.proposed.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Pending |
-| `data/dead-zone/equipment-catalogue.proposed.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Pending |
-| `data/dead-zone/proprietor-identities.proposed.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Pending |
-| `data/dead-zone/settlement-payments.proposed.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Pending |
-| `data/dead-zone/settlement-pricing.proposed.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Pending |
-| `data/dead-zone/supplier-branches.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Pending |
-| `data/dead-zone/supplier-master-inventories.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Pending |
-| `data/dead-zone/supplier-operations.proposed.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Pending |
+| `Rules/World-Systems/F26-Adventures-and-Campaign-Design.md` | Game Master/Campaign Management.md | Recovered — batch commit 09d97d3 |
+| `World/Characters/CHARACTER-COMPANION.md` | Characters or Game Master (subject review pending) | Recovered — batch commit 56b46d6 |
+| `World/Characters/NPC-ARCHETYPES.md` | Characters or Game Master (subject review pending) | Recovered — batch commit a7eac11 |
+| `World/Characters/PREGENERATED-CHARACTERS.md` |  Characters/Pregenerated Characters.md | Recovered — batch commit 71bf981; derivative character records |
+| `World/Equipment-and-Commerce/ANIMAL-WATER-REFERENCE.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Recovered — values already present in Travel and Environment (inventory checkpoint after bde22da); RF-104 remains open |
+| `World/Equipment-and-Commerce/CATALOGUE-AUTHORITY-INDEX.md` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Recovered — batch commit 75093ca |
+| `World/Equipment-and-Commerce/CORE-INVENTORY-CATALOGUE.json` | Inventory/Core Inventory.md; Inventory/Signal Lost Inventory.md | Partial — withheld product and listing IDs remain; batch commit 1799593, c4283d6, b5f1355 |
+| `World/Equipment-and-Commerce/DZ-FOOD-AFFORDABILITY.proposed.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Recovered — batch commit 2408ad0 |
+| `World/Equipment-and-Commerce/DZ-FOOD-ENERGY-BASIS.proposed.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Recovered, reconciliation open — category count overlap unreconciled; batch commit 0e24159 |
+| `World/Equipment-and-Commerce/DZ-FOOD-PRICE-COMPARISON.proposed.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Recovered — batch commit 36bfe53 |
+| `World/Equipment-and-Commerce/DZ-LOCAL-CANDIDATE-ASSESSMENT.proposed.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Recovered — batch commit be2fea7 |
+| `World/Equipment-and-Commerce/DZ-WATER-VESSELS.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Recovered — batch commit b2d89ca |
+| `World/Equipment-and-Commerce/EQ-146-VETERINARY-FIELD-KIT.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Recovered — batch commit 042a3d0 |
+| `World/Equipment-and-Commerce/EQUIPMENT-CATALOGUE.md` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Partial — held or mixed EQ entries remain; batch commit 75093ca |
+| `World/Equipment-and-Commerce/MARKET-PRODUCTS.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Excluded — historical provenance only per Catalogue Authority Index |
+| `World/Equipment-and-Commerce/MARKET-RECONCILIATION-R7.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Excluded — historical provenance only per Catalogue Authority Index |
+| `World/Equipment-and-Commerce/MARKET-RETAIL-ACCESS-R10.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Excluded — historical provenance only per Catalogue Authority Index |
+| `World/Equipment-and-Commerce/MARKET-TOOLS-PRODUCTS.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Excluded — historical provenance only per Catalogue Authority Index |
+| `World/Equipment-and-Commerce/MARKET-VEHICLES-R9.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Recovered — batch commit 7aac449 |
+| `World/Equipment-and-Commerce/MARKETPLACE-OPERATIONS.md` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Recovered, reconciliation open — F18/F18B financing, wallet and Means wording not compared; batch commit 18e3dd4 |
+| `World/Equipment-and-Commerce/MARKETPLACE-TOOLS-EXPANSION.md` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Blocked — not migrated; automatic approval review rejected the write (weapon-related content) |
+| `World/Equipment-and-Commerce/PACKAGED-FOOD-RATIONS.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Recovered, reconciliation open — 1.6 lb versus 756 g unreconciled; batch commit 291c221 |
+| `World/Equipment-and-Commerce/RETAIL-EXPANSION-R6.md` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Excluded — historical provenance only per Catalogue Authority Index |
+| `World/Equipment-and-Commerce/RETAIL-EXPANSION-R7.md` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Excluded — historical provenance only per Catalogue Authority Index |
+| `World/Equipment-and-Commerce/RETAILER-REGISTRY.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Blocked — not migrated; automatic approval review rejected the write (weapon-related content) |
+| `World/Equipment-and-Commerce/STARTING-INVENTORIES.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Recovered — batch commit c337eb6 |
+| `World/Equipment-and-Commerce/STARTING-INVENTORIES.md` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Recovered — batch commit c337eb6 |
+| `World/Equipment-and-Commerce/VETERINARY-ARCHETYPE.proposed.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Recovered — batch commit 042a3d0 |
+| `World/Setting/ANOMALY-CATALOGUE.md` | Worldbuilding (subject review pending) | Recovered — batch commit 08963df |
+| `World/Setting/CORE-WORLD-AND-CAMPAIGN-FOUNDATION.md` | Worldbuilding (subject review pending) | Recovered — batch commit d35e40a |
+| `World/Setting/CORPORATE-AND-RETAIL-GUIDE.md` | Worldbuilding (subject review pending) | Recovered, reconciliation open — name screening and historical contradictions open; batch commit f4c5d0e |
+| `World/Setting/CRIMINAL-ORGANIZATION-CLASSIFICATION.md` | Worldbuilding (subject review pending) | Recovered, reconciliation open — faction and name conflicts open; batch commit 76fada4 |
+| `World/Setting/DEAD-ZONE-WORLD-EXPANSION.md` | Worldbuilding (subject review pending) | Recovered — batch commit c8e9ec0 |
+| `World/Setting/HAZARDS-AND-ANIMALS.md` | Worldbuilding (subject review pending) | Recovered — batch commit 50258d2 |
+| `World/Setting/ORGANIZATIONS.md` | Worldbuilding (subject review pending) | Recovered, reconciliation open — faction and name conflicts open; batch commit 76fada4 |
+| `World/Setting/REGIONS-AND-SETTLEMENTS.md` | Worldbuilding (subject review pending) | Recovered, reconciliation open — relationship to 2051 atlas and Zero Day location unreconciled; batch commit 922ab8d |
+| `data/dead-zone/DEAD-ZONE-CATALOGUE.json` | Inventory/Dead Zone Inventory.md | Partial — legacy IDs and supplier links withheld; batch commit 8405e8d, c8accf8, 38cbd49 |
+| `data/dead-zone/commerce-channels.proposed.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Recovered — batch commit 74d8d5b |
+| `data/dead-zone/equipment-catalogue.proposed.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Recovered, reconciliation open — GM review flag differences open; batch commit 8405e8d |
+| `data/dead-zone/proprietor-identities.proposed.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Recovered — batch commit 6027544 |
+| `data/dead-zone/settlement-payments.proposed.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Recovered — batch commit 9f6a7a2 |
+| `data/dead-zone/settlement-pricing.proposed.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Recovered, reconciliation open — GM review flag differences open (12 equipment, 111 channel); batch commit c8accf8 |
+| `data/dead-zone/supplier-branches.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Recovered — batch commit 226979e |
+| `data/dead-zone/supplier-master-inventories.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Partial — legacy supplier links withheld; batch commit 8405e8d, 38cbd49 |
+| `data/dead-zone/supplier-operations.proposed.json` | Inventory or Rules and Mechanics (authority/status review; legacy records excluded) | Recovered — batch commit 6027544 |
 
 ## Open work at baseline
 
@@ -223,7 +225,7 @@ Two subject files established; committed text verified by readback. F15 investig
 | Source | Destination | Status |
 |---|---|---|
 | `Development/DESIGN-NOTES.md` | Existing subject files only; no standalone duplicate decision register | Pending — source authority and unique tabletop content reconciliation |
-| `Rules/Optional-and-Configuration/F28-module-manifest.v1.json` | Rules and Mechanics/Optional Rules.md | Pending — source authority and unique tabletop content reconciliation |
+| `Rules/Optional-and-Configuration/F28-module-manifest.v1.json` | Rules and Mechanics/Optional Rules.md | Compared — 163 owner and preset rows matched; software rows excluded; one mixed F27 package rule flagged (inventory checkpoint after bde22da) |
 
 ## Rules-folder audit — 2026-12-10
 
@@ -2289,3 +2291,13 @@ Owner authorized remediation following the frozen paper audit. The earlier basel
 ### Remaining approvals and evidence
 
 Retain AD-1 through AD-6 above. No change to PA-02 or PP-029 exclusions. PA-03/07/08 stay resolved. PA-10 and N12 still require chronology, authority and audience review. N09 and N11 keep unapproved finance and optional settings outside defaults. N10 and N13–17 require the exact Rev3 document, independent human trials, later publication work, decisions on broader solo and adventure scope and permitted evidence for held learning references. No physical document replacement, publication work, software, source recovery or authority transfer in this pass.
+
+## Author clarification — character sheet and publication deferral (2026-12-13)
+
+Administrative correction. Earlier entries are kept as written; this entry governs where they differ.
+
+- Character Sheet Rev3 was intentionally withheld from the repository because it was unfinished. Its absence is not an unsuccessful file transfer.
+- Character Sheet Rev4 is under active development and is not yet approved for repository inclusion. It is an outstanding development deliverable.
+- This supersedes the reading of N10 (exact Rev3 document required) and Phase 1 audit finding MIG-09 as a migration gap. Sheet validation, printable reconciliation and physical validation remain outstanding.
+- Publication planning and layout remain deferred.
+- No mechanic, approval classification, gameplay document or other finding changes.
