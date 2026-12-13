@@ -2,6 +2,22 @@
 
 Owner directive, 2026-12-10. These instructions govern all migration and future development.
 
+## Owner directive — repository isolation and scope control (2026-12-13)
+
+Effective immediately, main in Stormchyld2/Blackbox-Protocol-Tabletop is the sole working source for tabletop development and validation. This directive supersedes earlier instructions to continue cross-repository or historical-branch scans. Earlier migration records remain historical evidence; final migration closure and canonical authority cutover remain subject to verification and owner approval.
+
+- Operate exclusively within this repository on the main baseline. Access other repositories, historical branches, or external project sources only with explicit owner authorization.
+- Execute only the explicitly authorized task. Do not expand scope, initiate unrelated remediation, or automatically advance to subsequent phases.
+- Preserve established canonical authority, approval classifications, paper-only scope, and publication audience boundaries.
+- Report missing information, contradictions, and unresolved dependencies as findings. Missing information is not authorization to search elsewhere, import material, invent rules, or make independent design decisions.
+- Do not introduce software dependencies or implementation requirements.
+- Do not create branches, commits, pull requests, or modify files during read-only assignments. For authorized changes, follow the specific assignment and existing governance.
+- Stop upon completion of the assigned task and await owner authorization before proceeding.
+
+Any exception to repository isolation requires explicit owner approval. This directive does not certify migration completeness or resolve outstanding findings.
+
+## Standing instructions
+
 1. Paper tabletop only: printed rules, tables, character sheets and physical dice are sufficient.
 2. One subject, one Markdown file, one authoritative location. Three inventory files together in Inventory; Core and Signal Lost share product identities, Dead Zone is independent. History has Corporate, Core, Signal Lost and Dead Zone files.
 3. Copy, never destroy. Preserve the original repository and pinned source baseline; do not change it as part of migration.
