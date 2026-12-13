@@ -2876,13 +2876,20 @@ Maintained during Phase 2 execution (authorized 2026-12-13). This is the single 
 | P2-019 | 8 | Medium | Seven illness entries gave no result for a successful treatment check | Proposed default: shorten by 1 interval | Resolved | Disease section 5 |
 | P2-020 | 8 | Medium | D-08 contagion was Routine (no check) without saying whether that avoids or causes infection | Proposed: exposure in crowded quarters infects | Resolved | Disease section 5 |
 | P2-021 | 8 | Low | Household production text still listed seller stock and competing claims as open after the D10 rulings | Point to section 17 | Resolved | Agriculture F20D sections 9 and 10 |
+| P2-022 | 9 | Low | Physical security, intrusion and heist text pointed to a security-grade scale and judgment-call sections that do not exist | Remove the stale references | Resolved | Investigation F15A, F15B |
+| P2-023 | 9 | Low | Noticed alert state had no defined effect or end; heist preparation had no stated size | Proposed clarification: Noticed definition, return to Quiet, one difficulty step | Resolved | Investigation F15B, F15C |
+| P2-024 | 9 | Medium | Legal process clock had no advance rule or completion result, and size was not linked to severity | Proposed legal clock procedure | Resolved | Social Interaction F16A section 4 |
+| P2-025 | 9 | Medium | Helper price was undefined for a hirer with no daily earning | Proposed fallback to a comparable recorded wage | Resolved | Factions and Followers F23A section 3 |
+| P2-026 | 9 | Low | Faction split, merger and disputed ownership listed as open with no procedure | Proposed single-owner procedure | Resolved | Factions and Followers F23 |
+| P2-027 | 9 | Low | Indicator limits and repeated same-instant triggers had no stated outcome | Proposed clamp and once-per-instant rule | Resolved | World Simulation F24 update cycle |
 
-Progress: open at Phase 2 start 0; new 21; resolved 21; reopened 0; open now 0.
+Progress: open at Phase 2 start 0; new 27; resolved 27; reopened 0; open now 0.
 
 ### Author decisions
 
 | ID | Question | Interim handling | Affects |
 |---|---|---|---|
+| D-P2-07 | Confirm the WP9 Proposed clarifications: alert states, heist preparation step, legal clock, helper wage fallback, faction splits, indicator and trigger limits | Proposed text in place | Investigation, Social Interaction, Factions, World Simulation; WP9 |
 | D-P2-03 | Confirm F19B speeds over the older travel table. F19B gives 60 km/h on an intact road; the older table gave 60 mph on a highway. Should motorway travel be faster than 60 km/h? | F19B governs | Travel and Environment; WP8 |
 | D-P2-04 | Confirm the D-04 wound infection procedure | Proposed: daily until a successful Medicine check, then two further intervals | Disease section 5; WP8 |
 | D-P2-05 | Confirm the default result of a successful illness treatment where none is stated | Proposed: shortens by 1 interval; D-09 within 3 days prevents onset | Disease section 5; WP8 |

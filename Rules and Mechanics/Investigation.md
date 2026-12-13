@@ -26,9 +26,9 @@ Source: [Rules/World-Systems/F15A-Physical-Security-and-Entry.md](https://github
 
 Fictional tabletop reference. Companion to F15 (investigation and evidence), R02 (extended tasks), R03 (difficulty) and R04 (circumstance D20). **Status: mixed approval. Stage 1 task scope and retention of existing skills and competencies are owner-approved; detailed security grades, intervals, response values and other granular procedures remain proposed, playtest required.** This is the procedure for getting past locks, alarms, guards and walls in the game. It is an abstraction for storytelling. It describes no real lock, alarm or building system, gives no technical method, and implies nothing about real-world security.
 
-It adds no new die, pool or track. It uses D100 checks, the R03 ladder, R02 extended tasks and the optional R04 circumstance die. The one new idea is a short **security grade** scale that tells the GM which difficulty, progress target and response to use.
+It adds no new die, pool or track. It uses D100 checks, the R03 ladder, R02 extended tasks and the optional R04 circumstance die.
 
-**Marking.** *(P)* marks a new number or judgment call. Section 8 lists them.
+**Marking.** *(P)* marks a new number or judgment call.
 
 ## 1. Principles
 
@@ -57,7 +57,7 @@ Fictional tabletop reference. Companion to F15A (physical security), F15 (invest
 
 It adds no die, pool or track beyond one three-step **alert** marker. Everything else is D100 checks, R02 extended tasks, the R03 ladder and the optional R04 die.
 
-**Marking.** *(P)* marks a new number or judgment call. Section 9 lists them.
+**Marking.** *(P)* marks a new number or judgment call.
 
 ## 1. Principles
 
@@ -71,6 +71,8 @@ Retain Quiet, Noticed and Locked down as the only three alert states. A transiti
 ## Resolving an intrusion (Proposed, 2026-12-13; playtest required)
 
 Use the barrier procedure above with the fitting existing skill (Computing, Electronics or Communications). The alert state starts at Quiet. When the fiction gives a plausible detection or response, move it one step, to Noticed and then Locked down. A failed check alone does not move it. While Locked down, that way in is closed until the situation changes; essential information keeps another route. No numerical alert modifier applies.
+
+**Alert states (Proposed 2026-12-13, playtest required).** Noticed means someone able to respond is aware and checking; the way in stays open, and the next plausible detection moves the state to Locked down. The GM returns the state to Quiet only when the fiction removes the cause, and records why.
 
 ---
 
@@ -95,7 +97,7 @@ Fictional tabletop reference. Companion to F15A (physical security), F15B (techn
 1. Agree the goal and what happens if the team withdraws.
 2. The players state their plan and preparation.
 3. The GM lists a few beats (approach, entry, objective, exit), each resolved by one lead check or one barrier or intrusion task.
-4. Preparation that really changes circumstances may lower the R03 difficulty of the affected beat. It does not stack and never guarantees success.
+4. Preparation that really changes circumstances may lower the R03 difficulty of the affected beat by one step (Proposed 2026-12-13). It does not stack and never guarantees success.
 5. A failure adds a complication and leaves another way forward. Alert states follow the intrusion procedure.
 6. Afterwards apply F16A, F23 and F24.
 

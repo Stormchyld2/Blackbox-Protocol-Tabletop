@@ -95,6 +95,8 @@ Each step is an event that changes F16 standing by the usual ±1, ±2 or ±3 onl
 | Serious | 5 (charge or judgment) |
 | Grave | 6 (sanction) |
 
+**Legal clocks (Proposed 2026-12-13, playtest required).** When step 5 opens, the GM declares the clock size from the significance of the case (normally 6 for serious and 8 for grave) and records it. It advances 1 for each recorded milestone, such as a hearing session or new evidence. When it fills, the enforcer delivers judgment once and the clock closes; a settlement or withdrawal closes it early.
+
 ## 5. Defense and resolution
 
 Uncertain steps use existing checks; routine ones need none.

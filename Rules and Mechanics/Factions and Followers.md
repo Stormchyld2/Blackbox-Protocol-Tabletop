@@ -31,6 +31,8 @@ The four-step progress clock is an example only; the actual optional clock targe
 
 **Open gates:** real asset-transfer atomicity and faction succession/split/merger workflows, labor scheduling against F21/F22, cross-faction negotiations and player agency, information visibility, F24 event processing, F36 pacing and human playtests. F23 is under reference verification; no production closure claimed.
 
+**Splits, mergers and disputed assets (Proposed 2026-12-13, playtest required).** List the assets, obligations and projects before the change. Give each to exactly one successor, or mark it disputed. Nobody may use a disputed asset until the GM names the authority that decides it and records the result. Record the event once.
+
 ## Continuity verification and F24 handoff (2026-11-26)
 
 For succession, splits and mergers, preserve identity, single-owner asset provenance, event history, GM-only information boundaries and exclusive worker time. F23 permits overlapping membership where fiction warrants; member removal is not mandatory. Merger leadership must be established by fiction and GM adjudication rather than silently inherited.
@@ -80,6 +82,8 @@ F18A now supplies approved monthly income and lifestyle guidance, not a universa
 | Expert | **2×** | Specialists, advisers, couriers with trusted routes |
 
 Add **Hazard**: dangerous work (an armed guard, a ride through bad territory) costs **+50%** *(P)*. In Signal Lost and Dead Zone settings, pay is usually goods or supply lots (F20) rather than cash, at the scarcity prices in GM-10. Hirelings also need **provisions** (one food and one water ration unit per day, F20), which the hirer supplies.
+
+**No earning to compare (Proposed 2026-12-13, playtest required).** If the hirer has no recorded earning for equivalent work, use the daily wage of a comparable worker in that place (in Core and Signal Lost, the daily reference wage in Property and Facilities; in Dead Zone, the recorded employment wage).
 
 A helper is **never** purchased outright. People are not property, and a follower's cost is the care and risk the character takes on, not a price.
 

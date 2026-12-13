@@ -4,7 +4,7 @@ Continuation record for Phase 2 mechanical validation (authorized 2026-12-13). R
 
 ## Continuation point
 
-WP1 to WP8 are complete. Start WP9 (campaign layers).
+WP1 to WP9 are complete. Start WP10 (optional rules and GM procedures).
 
 ## Work packages
 
@@ -18,11 +18,11 @@ WP1 to WP8 are complete. Start WP9 (campaign layers).
 | 6 Economy and trade | Complete | see git log |
 | 7 Crafting, construction, property | Complete | see git log |
 | 8 Agriculture, survival, disease, travel | Complete | see git log |
-| 9 Campaign layers | Not started | - |
+| 9 Campaign layers | Complete | see git log |
 | 10 Optional rules and GM | Not started | - |
 | 11 Cross-era walkthroughs | Not started | - |
 
-Latest commit before this record: `7e63c25d2b5403f634eef78fd7dd0e451af53df6`.
+Latest commit before this record: `7413f9f5764043cf483f03a50a08cdaa38a509e9`.
 
 ## Verification evidence
 
@@ -79,6 +79,11 @@ Checks were run as desk walkthroughs and arithmetic recomputation. No human play
 - Ration conversions, livestock annual water, reference farm scenarios, poor-year, store and deprivation day counts, the fourteen household cases, indivisible-share carry and labor-budget figures recomputed; consistent within stated rounding.
 - Packaged ration energy figures, animal stamina and load, foot travel day table, fractional exertion lookup, planning example and example journey times recomputed.
 - Zero supplies, competing claims, seller stock, horse water (36 quarts), load-band change while travelling, epidemic clock completion and disease intervals have defined outcomes.
+
+### WP9
+
+- Standing bands cover every integer from -10 to +10; project targets 4/6/8/12 and the untiered 5-step case are defined; command limit and helper figures recomputed; era eligibility counts match the twelve indicators and four essentials.
+- Missed clue, barrier, intrusion, operation, social approach, legal consequence, faction project and world turn walked through; each clock and project now has one advance per cause and a defined end.
 
 ## Carried to later phases
 
