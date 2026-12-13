@@ -501,3 +501,13 @@ A phase cannot advance while unresolved deficiencies within its required scope r
 Mechanically complete rules awaiting scheduled playtesting are not equivalent to incomplete mechanical specifications.
 
 The objective is measurable forward progress toward a complete, executable tabletop roleplaying game, not the production of increasingly detailed audit reports.
+
+## Owner directive — exclusive tabletop completion and handoff (2026-12-13)
+
+The paper tabletop game is the sole active development product. Suspend publication manuscripts, Quick Start production, publication artwork and layout, software, website expansion and parallel framework development. Preserve existing assets and repositories unchanged. Resume each only on explicit owner authorization.
+
+The current agent assignment ends at Phase 5: (1) migration and remediation, (2) mechanical validation, (3) character sheet reconciliation, (4) five-question substantive completeness audit, and (5) final readiness and owner approval of the tabletop baseline. Complete all required tabletop specifications, supporting records, dependencies and executable paper procedures across all three eras. Retain provisional classifications without treating them as missing specifications.
+
+Human playtesting is the owner's separate downstream responsibility, after tabletop development and subsequent Quick Start preparation. Human playtesting, observed session timings and physical print testing are not current agent deliverables, phase gates or outstanding remediation blockers. Preserve historical evidence and playtest-required classifications; distinguish untested but complete mechanics from incomplete mechanics. Do not claim human validation has occurred.
+
+Use Claude and Codex for complementary authorized work, not duplicate broad audits. Continue from verified checkpoints, prioritize known deficiencies, consolidate genuine decisions, and minimize administrative overhead. Existing repository isolation, safety boundaries, canonical approval rules and explicit owner phase-advancement requirements remain in force. No automatic expansion of authority is granted.
