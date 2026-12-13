@@ -5614,7 +5614,7 @@ Confirm local stock and access. Use the product ID to identify the same item acr
 | SKU-EQ-093 | Unbranded fictional reference · EQ-093 | general equipment · EQ-093 | 0 lb 2 oz | — · Range in cents low = 800 · high = 2500 |
 | SKU-EQ-094 | Unbranded fictional reference · EQ-094 | general equipment · EQ-094 | 1 lb 0 oz | protects against covered airborne hazards; filters are supplies · Range in cents low = 3000 · high = 10000 |
 | SKU-EQ-095 | Unbranded fictional reference · EQ-095 | general equipment · EQ-095 | 8 lb 0 oz | armor 2 against the harm types it covers · Range in cents low = 20000 · high = 60000 |
-| SKU-EQ-096 | Unbranded fictional reference · EQ-096 | general equipment · EQ-096 | 3 lb 0 oz | armor 1–2 head protection · Range in cents low = 8000 · high = 25000 |
+| SKU-EQ-096 | Unbranded fictional reference · EQ-096 | general equipment · EQ-096 | 3 lb 0 oz | armor 1 head protection · Range in cents low = 8000 · high = 25000 |
 | SKU-EQ-097 | Unbranded fictional reference · EQ-097 | general equipment · EQ-097 | 3 lb 0 oz | specialist hazard protection · Range in cents low = 5000 · high = 20000 |
 | SKU-EQ-101 | Unbranded fictional reference · EQ-101 | general equipment · EQ-101 | 3 lb 0 oz | harm High, near no penalty, far −20 · Range in cents low = 10000 · high = 30000 |
 | SKU-EQ-108 | Unbranded fictional reference · EQ-108 | general equipment · EQ-108 · Bicycle | 30 lb 0 oz | — · Range in cents low = 20000 · high = 60000 |

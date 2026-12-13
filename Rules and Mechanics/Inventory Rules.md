@@ -19,7 +19,7 @@ Standard counts relevant items/uses; Advanced mass, compatibility and maintenanc
 The user-approved numbers stated in this file govern (historical source: DESIGN-NOTES, Outstanding work 7.1). Full source parity is not verified; a value stated neither here nor in another tabletop file is unresolved.
 
 ## Combat statistics (approved 2026-11-30, playtest required)
-Combat numbers come from the [Combat](Combat.md) class defaults; vehicle Hull values are in F12B within that file. Equipment records here and in the catalogue keep price, mass, availability and condition and point to those files rather than copying the numbers.
+Combat numbers are in F12A within [Combat](Combat.md); vehicle Hull values are in F12B within that file. Equipment records here and in the catalogue keep price, mass, availability and condition and point to those files rather than copying the numbers.
 
 **Travel effects:** F19B already owns the approved foot-travel speed and stamina consequences of the F17 load bands. No second burden modifier or new load threshold is added by Block 3.
 
@@ -983,7 +983,7 @@ Required skill (typical): none. Default availability C/C/R.
 | EQ-092 | Hard hat | armor 1 against falling debris | C/C/R | 14 oz | $15–$50 | Game-reference estimate, 2026-11-25; Industrial hard hat |
 | EQ-093 | Safety glasses | — | C/C/R | 2 oz | $8–$25 | Game-reference estimate, 2026-11-25; Safety eyewear |
 | EQ-095 | Protective vest | armor 2 against the harm types it covers | R/R/Ra | 8 lb | $200–$600 | Game-reference estimate, 2026-11-25; Fictional protective vest |
-| EQ-096 | Rigid helmet | armor 1–2 head protection | R/R/Ra | 3 lb | $80–$250 | Game-reference estimate, 2026-11-25; Fictional rigid protective helmet |
+| EQ-096 | Rigid helmet | armor 1 head protection | R/R/Ra | 3 lb | $80–$250 | Game-reference estimate, 2026-11-25; Fictional rigid protective helmet |
 
 
 
@@ -1081,9 +1081,9 @@ Some occupation kits list an item that has no row of its own. The values below a
 | EQ-029 | Claw hammer | 1 lb 8 oz | $15–$35 | 28 |
 | EQ-050 | Utility knife | 5 oz | $8–$25 | 26 |
 | EQ-052 | Lock pick set (restricted; GM approval) | 4 oz | $20–$60 | 16 |
-| EQ-082 | Name not recorded | 1 lb 8 oz | $50–$200 | 57 |
+| EQ-082 | Binoculars | 1 lb 8 oz | $50–$200 | 57 |
 
-**EQ-082 (Proposed handling).** Record it as a personal kit item suited to the occupation, agreed with the GM. It grants no bonus, access or special function until a name is recorded.
+**EQ-082** is Binoculars: the Criminal and Outdoorsman family packages in [Character Creation](Character%20Creation.md) name it where their kit records list the ID.
 
 **EQ-118** is shared equipment available only through GM access. Kit totals give it no carried mass or price; record actual values if a character takes custody of one.
 

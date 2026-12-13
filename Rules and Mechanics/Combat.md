@@ -1,6 +1,6 @@
 # Combat
 
-Tabletop combat rules for this vault. Detailed equipment tables, per-model statistics and operational examples are permanently outside the tabletop scope (author decision, 2026-12-13); where play needs a number that those tables held, this file gives an approved class default or a clearly marked **Proposed** abstract rule. Existing approval states are unchanged.
+Tabletop combat rules for this vault. Detailed equipment tables, per-model statistics and operational examples are permanently outside the tabletop scope (author decision, 2026-12-13); the approved abstract F12A values are recorded here, and any remaining stand-in is clearly marked **Proposed**. Existing approval states are unchanged.
 
 Source: [Rules/Combat-and-Health/F12-Combat.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Rules/Combat-and-Health/F12-Combat.md) · blob `d083350a4e316d9e64b6fbeda8d585f18229e8a1`.
 
@@ -18,28 +18,12 @@ One D100 using existing relevant skill, contextual attribute adjustment, highest
 On a successful harmful action, roll **one D20** for base harm: 1–5 = 1, 6–10 = 2, 11–15 = 3, 16–20 = 4. Add harm-profile adjustment **Low +0 / Moderate +1 / High +2 / Extreme +3** and degree bonus **standard +0 / strong +1 / exceptional +2 / critical +3**; subtract applicable armor **0–3 once**. **Stacked armor (approved by Jason 2026-11-30, playtest required):** a character wearing several armor pieces adds their armor ratings, capped at **3** total, and subtracts that single total once per hit; pieces count only where each genuinely protects against the harm type. Penetrating harm before the current-HP clamp = max(0, base harm + profile adjustment + degree bonus − armor), where armor is the capped stacked total. No D4/D6/D8/D10 dice, no minimum penetrating damage, extra harm die or armor roll. Environmental harm uses the same D20 conversion and profile adjustment without a degree bonus unless specified. F13 owns HP clamp, injury classification and care. Feasible genuinely noninjurious effects use stamina rather than HP; declaration alone cannot make harmful acts harmless. Zero stamina blocks strenuous activity, no automatic HP conversion. Advanced fictional functional objective may use existing -20 modifier and temporary condition instead of additional harm; no anatomical tables. Simulation tracks equipment state only on explicit wear events. F17 owns equipment assignments.
 
 ## Companion numbers and conditions (approved 2026-11-30; playtest required)
-Weapon and armor values used in play are the class defaults below. Conditions and vehicle records are in **F12B**, later in this file.
+Weapon, range, ammunition and armor values are in **F12A**, later in this file. Conditions and vehicle records are in **F12B**, later in this file.
 
-## Weapon and armor class defaults
+## Area effects and collisions
 
-Approved class defaults (DESIGN-NOTES §§4.2, 4.2A and 7.1; numbers require playtest). These are game categories, not real-world performance.
+**Proposed (2026-12-13; playtest required).** The approved F12B area-effect rule is not in this vault; these stand in until it is reconciled.
 
-| Class | Harm profile | Feasible bands |
-|---|---|---|
-| Unarmed or improvised | Low | Engaged |
-| Light hand weapon | Moderate | Engaged |
-| Heavy hand weapon | High | Engaged |
-| Bow or crossbow | High | Near, no range penalty; far −20 |
-| Handgun | High | See Proposed range rule |
-| Long gun | Extreme | See Proposed range rule |
-
-Armor rating is 0–3 and applies only to the harm types the item covers; worn pieces that both cover the harm type add, capped at 3. The catalogue record gives each item's rating. The GM assigns a catalogue entry without a stated class to one of these rows when it enters play and records it.
-
-**Proposed abstract rules (2026-12-13; playtest required).** These stand in where the excluded tables would otherwise be needed. They do not replace any approved value.
-
-- **Range.** A ranged weapon with no stated modifier acts at near with no range penalty and at far with −20; out of reach is infeasible. A catalogue record that states its own bands governs.
-- **Ammunition.** Standard does not count ammunition. Advanced and Simulation track it as consumable uses on the inventory record (F17). Replenishing during an encounter takes the main action.
-- **Armor listed as a range.** Where a record shows two ratings, record one when the item is acquired, using the lower unless the GM establishes heavier protection.
 - **Area effects.** Before rolling, the GM declares which participants are exposed and the harm profile. An exposed participant who is aware and can reach cover may spend their reaction on a DEX evasion check; success avoids the effect. Each other exposed participant takes one D20 environmental harm roll, with armor once and no degree bonus.
 - **Vehicle collision.** Use the vehicle's speed class as the harm profile. Make one D20 environmental harm roll and apply it to Hull and to each occupant separately, each with its own armor, without a degree bonus.
 
@@ -87,7 +71,111 @@ Fictional tabletop reference. Companion to F12 (combat procedure and harm formul
 
 **Marking.** *Canon* means it restates an approved rule (historical §§4.1, 4.2, 7.1, and the catalogue's generic EQ-098 to EQ-104 entries). *(P)* marks a judgment call that is not restated canon; Jason approved every (P) as drafted on 2026-11-30 (Section 9). The marker stays so playtests know which values were design choices.
 
-Per-entry equipment tables are not part of this vault. Use the class defaults above with the D100 check, D20 harm profiles, degree bonuses and armor cap.
+Approved values recovered 2026-12-13 from [F12A](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Mechanics/Combat-and-Health/F12A-Weapons-Ranges-and-Armor.md) under an author-authorized read. **(P)** marks an approved judgment call. All numbers require playtest.
+
+### Harm profile by class
+
+| Class | Profile |
+|---|---|
+| Unarmed | Low |
+| Improvised object | Low; Moderate if solid, heavy and hard (P) |
+| Light hand weapon | Moderate |
+| Heavy hand weapon | High |
+| Chainsaw used as a weapon (EQ-042) | High, two hands, −10; needs fuel and a start action (P) |
+| Thrown object | Low; Moderate for a knife or hatchet (P) |
+| Bow or crossbow | High |
+| Handgun | High |
+| SMG, PDW, light rifle | High (P) |
+| Rifle, heavy rifle, shotgun, muzzleloader, support | Extreme |
+
+Named entries: improvised EQ-098 and EQ-029 as above; baton or club EQ-099 Moderate; knife, hatchet, hammer, crowbar and utility knife (EQ-029, 031, 034, 050, KN series) Moderate; felling axe EQ-032 High, two hands; machete, heavy hand weapon and brush blade (EQ-049, EQ-100, KN-016) High, EQ-100 two hands; bow EQ-101 and crossbow EQ-102 High, two hands. Hand weapons are one-handed unless stated and grant no reach, parry or disarm rules. No named model adds harm.
+
+### Range-band modifiers
+
+A distinct modifier to the attack target. Out of reach is infeasible for every weapon. Do not add it on top of difficulty already chosen for the same circumstance.
+
+| Class | Engaged | Near | Far |
+|---|---:|---:|---:|
+| Unarmed and hand weapons | +0 | infeasible | infeasible |
+| Thrown | infeasible | −10 | infeasible |
+| Bow | −20 | +0 | −20 |
+| Crossbow | −10 | +0 | −20 |
+| Handgun, SMG | +0 | +0 | −20 |
+| PDW | +0 | +0 | −10 |
+| Rifle | −10 | +0 | +0 |
+| Light rifle, muzzleloader | −10 | +0 | −10 |
+| Shotgun | +0 | +0 | −30 |
+| Heavy rifle, support | −20 | +0 | +0 |
+
+Handguns are one-handed; other ranged weapons need two hands. There is no hit-location or aimed-shot table. A **Heavy** weapon takes its extra modifier unless braced; bracing costs the movement allowance and lasts until the user moves.
+
+### Firearm entries
+
+| ID | Name | Class | Profile | Loads | Feed | Tags |
+|---|---|---|---|---:|---|---|
+| FW-001 | Alder V9 | Handgun | High | 17 | Magazine | Press |
+| FW-002 | Alder C9 | Handgun | High | 12 | Magazine | Press |
+| FW-003 | Hartwell M38 | Handgun | High | 6 | Cylinder | — |
+| FW-004 | Hartwell M357 | Handgun | High | 6 | Cylinder | — |
+| FW-005 | Vesper H45 | Handgun | High | 8 | Magazine | Press |
+| FW-006 | Rook AR-15 | Rifle | Extreme | 20 | Magazine | Press, Suppress |
+| FW-007 | Rook Patrol | Rifle | Extreme | 30 | Magazine | Press, Suppress |
+| FW-008 | Northfield P308 | Rifle | Extreme | 10 | Magazine | Press, Suppress |
+| FW-009 | Northfield Trail | Rifle | Extreme | 5 | Internal | — |
+| FW-010 | Hartwell Timber | Rifle | Extreme | 6 | Tubular | — |
+| FW-011 | Alder Field .22 | Light rifle | High | 10 | Magazine | — |
+| FW-012 | Vesper DMR | Rifle | Extreme | 10 | Magazine | Press, Suppress |
+| FW-013 | Marshland Twelve | Shotgun | Extreme | 5 | Tubular | — |
+| FW-014 | Marshland Sixteen | Shotgun | Extreme | 2 | Break-action | — |
+| FW-015 | Marshland Twenty | Shotgun | Extreme | 4 | Tubular | Press |
+| FW-016 | Rook Breacher | Shotgun | Extreme | 6 | Tubular | — |
+| FW-017 | Vesper K9 | SMG | High | 20 | Magazine | Press, Suppress |
+| FW-018 | Vesper S9 | SMG | High | 30 | Magazine | Press, Suppress |
+| FW-019 | Alder PDW | PDW | High | 20 | Magazine | Press, Suppress |
+| FW-020 | Northfield Summit | Heavy rifle | Extreme | 5 | Magazine | Heavy −10 |
+| FW-021 | Hartwell Wayfarer | Light rifle | High | 1 | Single | — |
+| FW-022 | Hartwell Ember | Muzzleloader | Extreme | 1 | Single charge | — |
+| FW-023 | Rook SAW | Support | Extreme | 100 | Belt box | Press, Suppress, Heavy −20 |
+| FW-024 | Rook GPMG | Support | Extreme | 100 | Belt box | Press, Suppress, Heavy −20 |
+
+### Ammunition and reload
+
+**Standard:** one abstract ammunition use per firing encounter; no reload bookkeeping. **Advanced and Simulation:** track loads.
+
+| Action | Loads spent |
+|---|---:|
+| Ordinary attack | 1 |
+| Press (tagged weapons; the F12 +10 option; spent even on a miss) | 3 |
+| Suppress (tagged weapons) | 6 |
+| Bow or crossbow attack | 1 projectile |
+
+| Feed | Reload cost |
+|---|---|
+| Magazine, ready in reach | Movement allowance |
+| Magazine, loading loose | Main action |
+| Cylinder | Main action; movement allowance with a matching reload accessory |
+| Tubular or internal | Main action, up to capacity |
+| Break-action or single | Movement allowance |
+| Belt box | Main action |
+| Single charge | Two main actions |
+| Crossbow | Main action |
+
+A weapon that cannot spend the loads an action needs cannot take that action, and a reload never exceeds capacity or the loads held. A relevant critical failure may jam or empty the weapon, costing a main action to clear; it is not automatic breakage. A Suppress from a support weapon may cover up to the near band; other weapons cover one engaged band or a doorway, corridor or window.
+
+**Proposed (playtest required):** Suppress takes the main action, with no attack roll or harm; participants in the covered area have the Suppressed condition until the shooter's next turn.
+
+### Armor
+
+Rating 0–3, applied once per hit and only to harm types the piece protects against. Worn pieces add, capped at 3; two pieces on the head count only the higher (P). Armor does not reduce fall or collision harm unless an entry says so.
+
+| Armor | ID | Rating | Covers |
+|---|---|---:|---|
+| Heavy work clothing | EQ-090 | 1 | Abrasion, minor impact, cut and pierce from light blades only |
+| Hard hat | EQ-092 | 1 | Impact from falling and thrown debris |
+| Protective vest | EQ-095 | 2 | Projectile, cut and pierce |
+| Rigid helmet | EQ-096 | 1 | Impact, projectile (P) |
+| Chemical protective suit | EQ-097 | 1 | Chemical and toxic; fire only if the entry says so (P) |
+| Respirator | EQ-094 | 0 | Airborne toxins only, under the F13 exposure rule |
 
 ---
 
@@ -147,7 +235,7 @@ The number of hits is capped by the number of minor NPCs who can reach the targe
 
 **Why this is not a bonus.** The NPC Group does not get a numeric bonus to hit. It gets *more chances to land harm when it wins*, in proportion to its size, and a defender's single reaction still opposes it. A single defender facing four minor NPCs faces the same attack check as one minor NPC but a larger expected harm result.
 
-**NPC Group attrition.** When the NPC Group takes harm, each hit that gets through removes **one minor NPC** (one-hit rule). Area effects (see the class-default rules above) remove any minor NPC inside the area on a hit. Suppress (F12) pins an NPC Group like any group.
+**NPC Group attrition.** When the NPC Group takes harm, each hit that gets through removes **one minor NPC** (one-hit rule). Area effects (see the area-effect rule above) remove any minor NPC inside the area on a hit. Suppress (F12) pins an NPC Group like any group.
 
 **Mixed groups.** A mixed group may be divided into NPC Groups by relevant equipment or capabilities. A named NPC leader acts separately.
 

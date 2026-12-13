@@ -2690,3 +2690,50 @@ MC-08 table 1 and MC-11 section 5 were found already present.
 - Proposed records: 347 practice links, 65 adaptation examples and playtest scene A2.2 have their required fields.
 - Package holds: each held package states its effect on play.
 - Internal links and whitespace checks pass. No human playtest was performed.
+
+## Phase 1 targeted remediation and author dispositions (2026-12-13)
+
+Current finding status. Earlier sections remain as history; where they say the F12A values were not transferred or EQ-082 has no name, this section supersedes them. Phase 1 is **not** closed and needs explicit author approval. Phase 2 has not begun.
+
+The author withheld closure and authorized a read-only review of `Mechanics/Combat-and-Health/F12A-Weapons-Ranges-and-Armor.md` in `Stormchyld2/Blackbox-Protocol` at `c7802a998b21f92d883dadb69f96e56fb7d1db89`. No other source file was read for this remediation, and the source was not modified.
+
+### Progress accounting
+
+| Measure | Count | Identifiers |
+|---|---:|---|
+| Open at the start | 0 | |
+| Reopened | 1 | PP-029: author directive (approved F12A values and the EQ-082 identity) |
+| Resolved | 1 | PP-029 |
+| New unique findings | 1 | AR-16 |
+| Open at the end | 1 | AR-16, awaiting author decision |
+| Net change | +1 | |
+
+### F12A reconciliation
+
+| Earlier Proposed rule | Disposition |
+|---|---|
+| Class harm table | Replaced by the approved table, which also covers thrown, SMG, PDW, light rifle, chainsaw and named entries |
+| Near +0, far −20 for unstated ranged weapons | Replaced by approved range bands by class |
+| Standard does not count ammunition | Replaced: approved rule is one abstract use per firing encounter |
+| Replenishing takes a main action | Replaced by approved loads and reload costs by feed |
+| Lower of two armor ratings | Replaced by approved armor table; EQ-096 is 1 |
+| Area effects and vehicle collision | Retained as Proposed; F12A has no equivalent. See AR-16 |
+
+Also recorded: FW-001 to FW-024 class, profile, loads, feed and tags (checked row by row against the source), range bands, heavy weapons and armor coverage. Source analytical figures, test references and operational wording were not transferred. Suppress resolution (main action, no roll) is Proposed: F12A states its load cost and area only.
+
+**EQ-082:** Binoculars. Verified from the vault: the Criminal family package lists Binoculars as its only extra where the matching kit records list only EQ-082, and the Outdoorsman package lists Binoculars and Tent against EQ-082 and EQ-068.
+
+### Author dispositions
+
+- Seventeen assessment reassignments: accepted as Proposed. Shared assessment patterns accepted where they give meaningful competency-specific fictional criteria.
+- Newly authored Proposed procedures with no approved equivalent: retained where mechanically complete (barrier, intrusion, operation; EQ-082 handling no longer needed).
+- DESIGN-NOTES comparison method: accepted.
+- Rev5 Resolve label correction: accepted.
+
+### Open
+
+| ID | Finding | Decision needed |
+|---|---|---|
+| AR-16 | `F12B-Conditions-Area-Effects-and-Vehicles.md` is recorded as holding an approved area-effect rule, and its omitted sections may cover collisions. It was outside this authorization, so the two Proposed rules above are unreconciled | Authorize a read of F12B at the pinned revision, or accept the two Proposed rules |
+
+Verification covered the changed files only: internal links, whitespace and the weapon table comparison. No human playtest was performed.
