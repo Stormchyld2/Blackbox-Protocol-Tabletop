@@ -80,7 +80,7 @@ Rules that apply to every row:
 | Sweet, oil, bread | honey 0.69 per lb; jam 0.63 per 16 oz jar; hard bread 0.095 each (1.7 oz cracker; about 1,800 kcal for the historical 9 to 10 a day); cod liver oil 3.93 per US quart | |
 | Seasoning | salt 0; vinegar 0.10 per US quart | |
 
-Whole-fish and in-shell yields remain unavailable. Neither gross weight may be substituted for edible weight.
+Use §5c-ii for unidentified whole fish and in-shell mollusks. Record gross weight separately from edible weight and apply yield once.
 
 ## 5c-i. Approval of the verified energy conversions (author-approved 2026-12-10, C5)
 The author approved the energy bases in 5c on condition that each record was verified individually. Each of the 23 conversions was checked for item identity, edible quantity, energy source (USDA FoodData Central SR Legacy, or a second independent mirror where the value was mirror-only), units, package quantity, arithmetic (kilocalories per sale unit = grams x kilocalories per 100 g / 100; ration units = kilocalories / 2,000) and edible versus non-edible treatment, and against the approved interpretations (nine staples, 2,000 kilocalorie basis, jerky default, 16 oz jam jar, 1.7 oz hard bread, shellfish by shucked meat). All passed and are approved in `DZ-FOOD-ENERGY-BASIS.proposed.json` (file name kept; each record carries `status` and `verification`). Salt carries no caloric value. Animal feed and hay give no ration units. A lot of identified contents converts by the identified ingredient's record. Energy equivalence only; prices and BVU valuations are unchanged.
@@ -154,11 +154,11 @@ Livestock are a supplement, not the staple. Reference defaults per animal (the f
 
 | Animal | Forage acres | Care worker-days/yr | Water units/yr | Mortality/yr | Weaned young per female/yr | Usable rations/yr |
 |---|---|---|---|---|---|---|
-| draft animal | 1 | 91 | 2920 | 0.02 | 0.42 | 0 |
-| dairy cow | 2 | 68 | 2920 | 0.03 | 0.85 | 691 |
-| goat | 0.2 | 23 | 365 | 0.05 | 1.20 | 165 |
-| sheep | 0.2 | 11 | 365 | 0.05 | 1.02 | 22 |
-| laying hen | 0 | 2 | 36 | 0.20 | 0.00 | 6 |
+| draft animal | 1 | 91 | 16,060 for draft cattle only (other species use F19A §6a) | 0.02 | 0.42 | 0 |
+| dairy cow | 2 | 68 | 36,500 while milking | 0.03 | 0.85 | 691 |
+| goat | 0.2 | 23 | 2,920 | 0.05 | 1.20 | 165 |
+| sheep | 0.2 | 11 | 2,190 | 0.05 | 1.02 | 22 |
+| laying hen | 0 | 2 | 109.5 | 0.20 | 0.00 | 6 |
 
 - **Feed and water:** forage acres come from the holding; hens need bought or grown grain (60 rations a year each). Water is counted in units per year and is a care obligation (F20 water). The daily water per animal is the shared table in F19A section 6a (draft cattle 44, milking cow 100, goat 8, sheep 6, laying hen 0.3 US quarts a day, author-approved 2026-12-10); the annual figure is that value times 365 at reference conditions, exact and unrounded (draft cattle 16,060, milking cow 36,500, goat 2,920, sheep 2,190, laying hen 109.5), and conditions already counted day by day are not applied again. These are standardized gameplay references.
 - **Seasons:** output and births follow the quarter shares in the tool (dairy and goats peak in spring and summer, sheep lamb in spring, hens lay mostly in spring and summer). Winter needs stored feed; without it treat the animal as underfed.

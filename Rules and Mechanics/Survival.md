@@ -438,7 +438,7 @@ Availability of paid work (RF-76), land access (RF-77), tenant sizing (RF-75), c
 - **Sale Unit Definition** — 1 avoirdupois lb = 453.59237 g of fillet or flesh
 - **Preparation State** — raw flesh
 - **Value Kind** — by identified contents
-- **Notes** — Converts by the species caught; the two references bracket lean and fatty fish. Whole-fish edible yield was not retrieved, so a pound of whole fish is not covered.
+- **Notes** — Use the applicable edible fish reference for edible flesh. For unidentified whole fish use the gross-pound entry in [Agriculture §5c-ii](Agriculture.md). Never apply both to the same lot.
 - **Status** — Approved (author 2026-12-10, C5)
 - **Verification** — Verified 2026-12-10: identity, edible quantity, energy source (USDA FDC SR Legacy or second mirror), units, package quantity, arithmetic (kcal per sale unit = g x kcal/100 g /100; rations = kcal / 2000) and edible/non-edible treatment
 
@@ -684,7 +684,7 @@ Availability of paid work (RF-76), land access (RF-77), tenant sizing (RF-75), c
 - **Sale Unit Definition** — standard catalogue sale unit: one pound of shucked edible shellfish meat (453.59237 g)
 - **Preparation State** — raw shucked meat
 - **Value Kind** — single
-- **Notes** — Clams stand in for shellfish. Shellfish sold in the shell needs a separately established edible-yield conversion; the shucked-meat value must not be applied to gross in-shell weight.
+- **Notes** — For unidentified in-shell mollusks use recorded gross pounds under [Agriculture §5c-ii](Agriculture.md). Use the shucked value only for edible meat. Crustaceans require a separate applicable reference.
 - **Status** — Approved (author 2026-12-10, C5)
 - **Verification** — Verified 2026-12-10: identity, edible quantity, energy source (USDA FDC SR Legacy or second mirror), units, package quantity, arithmetic (kcal per sale unit = g x kcal/100 g /100; rations = kcal / 2000) and edible/non-edible treatment
 - **Approved Interpretation** — the standard sale unit is one pound of shucked edible shellfish meat; shellfish sold in the shell uses the applicable approved gross-weight conversion in [F20A §5c-ii](Agriculture.md#5c-ii-r-02--additional-food-conversions-author-approved-2026-12-12); the shucked value is never applied to gross in-shell weight

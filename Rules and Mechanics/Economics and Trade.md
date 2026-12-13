@@ -1169,7 +1169,7 @@ An override of a state, factor or limit is written in the Note column so it pers
 - **Level 1Sale Units Per Working Day** — 1.142857
 - **Price Basis** — Not documented in the catalogue (conditional reference quote, local trade, no documented price rationale). The factors listed in F20A 5d are permitted explanations, not documented causes of this price.
 - **Source** — Dead Zone food energy reference
-- **Assumptions** — the approved shellfish sale unit is a pound of shucked edible meat; in-shell sale needs a separately established edible-yield conversion
+- **Assumptions** — The approved sale unit is a pound of shucked edible meat. For unidentified in-shell mollusks use actual gross pounds and the approved [Agriculture §5c-ii](Agriculture.md) conversion once. No implied package size or crustacean yield.
 - **Approval Status** — Proposed (unresolved)
 - **BVU Per Ration Equivalent** — —
 - **Level 1Ration Equivalents Per Working Day** — —

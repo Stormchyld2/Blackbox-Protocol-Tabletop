@@ -303,7 +303,7 @@ Source review: F19/F19A/F19C/F19D/F20 in Rules/World-Systems; F19B/F20A (Disease
 | F19D regional map/grid exploration | Proposed optional application | Same | Same | Same | Same | Explicit playtest only |
 | F19D competitions and gatherings applications | Scope approved; applications proposed | Same | Same | Same | Same | Explicit playtest applications |
 | F20 resource identity, stock and allocation | Guided | Compact | Abstract rations | Quantities and lots | Detailed balances | Mandatory ledger integrity |
-| F20 daily food/water demand and shortage | Guided ticks | Compact ticks | Whole-day shortage lookup | Fractional accounting | Fractional accounting | Compatible accounting mode |
+| F20 daily food/water demand and shortage | Guided record of declared conditions or selected F20 accounting | Compact record of declared conditions or selected F20 accounting | Whole-day shortage lookup | Fractional accounting | Fractional accounting | Compatible accounting mode |
 | F20 shelter, sanitation and energy constraints | Guided | Compact | Contextual conditions | Detailed records | Detailed records | Applicable core constraints |
 | F20 quality, expiry and spoilage | Guided if relevant | Compact | Usability | Quality and expiry | Detailed lot records | Core plus compatible detail |
 | F20 production, replenishment and loss | Guided if relevant | Compact | Declared inputs/output | Seasonal capacity | Optional detailed yields/labor | Core plus compatible detail |

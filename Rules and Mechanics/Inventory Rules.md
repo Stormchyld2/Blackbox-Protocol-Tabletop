@@ -82,7 +82,7 @@ Jason asked that capacity be tied to a skill so a character can train to carry m
 | 70 to 84 | +15% |
 | 85 and over | +20% (cap) |
 
-Calculate C′ from the STR-based capacity and applicable Athletics multiplier; round the resulting capacity down to the ounce for the sheet. Use the same recorded total capacity for all load classifications. The bonus is a multiplier on STR-based capacity, so STR stays the base and the largest effect is +20% (STR 50: 55 lb 1 oz becomes at most 66 lb 1 oz).
+Calculate C′ from the STR-based capacity and applicable Athletics multiplier; round the resulting capacity down to the ounce for the sheet. Use the same recorded total capacity for all load classifications. The bonus is a multiplier on STR-based capacity, so STR stays the base and the largest effect is +20%. For STR 50 the sheet shows 55 lb 1 oz before the bonus. At +20%, use the unrounded capacity. Round down 50 × 1.10231 × 16 × 1.20 to 1,058 oz (66 lb 2 oz). That exact load is 100%. At 1,059 oz the load exceeds capacity.
 
 Interaction:
 - C' replaces C everywhere the ratio R = L / C' is used: the four bands in section 2, the F17 burdened (over 100%) and heavily burdened (over 150%) lines, the F19B travel factors (x0.75, x0.5) and the 200% no-movement line. The factors themselves do not change, only where the thresholds fall, so F19B stays untouched and the bonus is not a second burden modifier.
