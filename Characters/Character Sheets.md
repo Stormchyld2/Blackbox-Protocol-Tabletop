@@ -14,6 +14,7 @@ These govern where older text below differs. Current draft: [Character Sheet Rev
 - Ammunition and medical rows on page 4 are summaries of page 3 entries, not separate inventory ledgers.
 - Ruleset version, creation validation and exceptions belong on a supplementary character creation worksheet.
 - General combat reference material belongs in supplementary quick-reference material; the sheet keeps character-specific abstract game records.
+- Record [professional credentials](../Rules%20and%20Mechanics/Advancement%20and%20Training.md#credential-procedure-author-decision-d3-2026-12-13-provisional-playtest-required) with the related competency on page 2, continuing on a supplementary record if needed. The layout is unchanged.
 - The Resolve box stays optional. Its numbers are provisional playtest values (D5); the Rev5 page 1 label still reads "Proposed".
 
 **Fields added in Rev5:** character name on pages 3 and 4; attribute generation method; starting age trade; advancement mark per skill; load-band effects; custom-reference rationale; personality traits; motivation and short- and long-term goals; significant places, treasured possessions and moral boundaries; property terms and business interests; continuing psychological conditions.

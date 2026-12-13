@@ -298,7 +298,7 @@ Open learners must satisfy the same sequential level, supporting prerequisites (
 The hour formula and complexity values are in [Base hours](#base-hours) below; the level tables are in [Competencies](Competencies.md) (source file: `TRAINING-PROGRESSION-REVISION-2026-11-26.md`). Historical figures do not establish current playtest acceptance.
 
 ## Integration status
-The tabletop catalogue is [Competencies](Competencies.md): 550 competencies, whose 2,750 level rows follow from the seven shared complexity tables. It was migrated from `SKILL-NOTES.md`; the source's individual competency records are not in this vault. All level rows use the approved effective-hour and cumulative-active-day progression; the retired global minimum-character-CDR column is absent. Occupational and manuscript concordance and observed human playtesting remain outstanding.
+The tabletop catalogue is [Competencies](Competencies.md): 550 competencies, whose 2,750 level rows follow from the seven shared complexity tables. It was migrated from `SKILL-NOTES.md`; the source's assessment and resource records are recorded here and in [Competency Assessment Approval](Competency%20Assessment%20Approval.md#individual-assessment-records). All level rows use the approved effective-hour and cumulative-active-day progression; the retired global minimum-character-CDR column is absent. Occupational and manuscript concordance and observed human playtesting remain outstanding.
 
 
 ---

@@ -2561,3 +2561,77 @@ Not yet located, so no path is requested: `OPEN-LEARNING-TRAINING-RULES-2026-11-
 ### Character sheet desk check
 
 Rev5 pages 1–5 were compared with the vault on 2026-12-13: skills and governing attributes, derived formulas, slot bases, CDR thresholds, retraining limits, load bands, Athletics bonus, deprivation thresholds, starting funds and language ceilings. No mechanical discrepancy was found. No sheet image was edited. Print fit and human use were not tested.
+
+## Phase 1 remediation under author decisions D1–D13 and Q1 (2026-12-13)
+
+Current finding status. Earlier sections remain as history. Phase 1 is **not** closed and needs explicit author approval. Phase 2 has not begun.
+
+### Progress accounting
+
+| Measure | Count | Identifiers |
+|---|---:|---|
+| Open at the start | 25 | PP-006, 008, 012–016, 018–022, 024, 026, 028, 029; AR-05, 08–11, 13; AD-1, 2, 6 |
+| Resolved | 22 | PP-006, 008, 013–016, 018–022, 024, 026, 028; AR-05, 09, 10, 11, 13; AD-1, 2, 6 |
+| New unique findings | 1 | AR-14 |
+| Reopened | 0 | None |
+| Open at the end | 4 | PP-012, PP-029, AR-08, AR-14 |
+| Net reduction | 21 | |
+
+PP-028 is resolved by author disposition (D12): the publication work is deferred, not performed.
+
+### Measured before and after
+
+| Category | Before | After | Status of added material |
+|---|---:|---:|---|
+| Competency resource summaries (of 550) | 310 | 550 | 239 recovered; G-100 accepted under D2 |
+| Individual assessment records (of 550) | 0 | 550 | 549 recovered family-based drafts; G-100 under D2; playtest required |
+| Occupational practice links (of 1,370 grants) | 1,023 | 1,370 | 347 Proposed |
+| Occupational adaptation examples (of 352) | 287 | 352 | 65 Proposed |
+| Missing family discovery associations | 239 | 0 | 161 competencies; no award changed |
+| General skills with example difficulties (of 30) | 0 | 30 | Proposed, with six worked checks |
+| Scripted playtest scene A2.2 | missing | present | Proposed replacement, not run |
+
+### Closure evidence
+
+| ID | Evidence |
+|---|---|
+| PP-006, AD-1 | Resource appendix in Advancement and Training and "Individual assessment records" in Competency Assessment Approval each hold all 550 IDs |
+| PP-008 | Human Playtest A2.2 replacement cites sections present in this vault; GM-02 is not required |
+| PP-013, PP-014, AD-2 | Crafting: non-transferable hold with stated effect on play; 45 package rows and CO-BP-045 (D8). No quantity invented |
+| PP-015, PP-016 | Construction, "Author rulings D9" |
+| PP-018, PP-019, PP-020 | Property and Facilities, "Author ruling D10" |
+| PP-021, PP-022 | Agriculture, section 17: seller stock, competing claims, quarterly declaration (D10, D11) |
+| PP-024 | Disease, "Completing the clock"; parameters stay optional and provisional (D6) |
+| PP-026, AR-10 | World Simulation: 0–6 scale provisional (D6) |
+| PP-028, AD-6 | D12 disposition; no disclosure field changed |
+| AR-05 | Competencies, G-100 supporting record (D2) |
+| AR-09 | Listed specifications read at `c7802a9` under Q1: tabletop rules already present or now recovered; decision log and Block reviews hold status and software decisions |
+| AR-11 | Competencies, G-099 second application (D1) |
+| AR-13 | Occupations career discovery index lists every granting family (D13) |
+
+Also applied: D3 credential procedure (Advancement and Training §4), D4 language status, D5 Resolve status.
+
+### Source parity recorded under Q1
+
+| Compared | Result |
+|---|---|
+| SKILL-NOTES, 550 records | Skill and complexity identical; approved differences in G-100 title and G-063, G-099, G-100 prerequisites; 311 previously present resource rows matched |
+| DESIGN-NOTES §2.2 roster | 352 of 352, no difference |
+| OCCUPATION-PACKAGES, 352 profiles | Family, grants, career targets, CDR and allocation lines identical |
+| CAREER-INDEX, 550 rows | Only the G-100 title differs |
+| Training progression and open-learning files | Text present in Advancement and Training |
+| MANUAL-CHARTS | No table or modifier found missing |
+| DESIGN-NOTES §§7.1–8.4 | Selected values checked and found; not a clause-by-clause comparison |
+
+### Open findings
+
+| ID | Required correction | Acceptance criteria | Status |
+|---|---|---|---|
+| PP-012 | Observed session lengths | Timed human play, or author waiver for Phase 1 | Playtest pending |
+| PP-029 | Remaining exclusions: partial F12, F12A–C and F15A extracts; withheld product and supplier IDs; retailer planning; EQ-146 variants; 12 equipment and 111 channel visibility differences; revision citations | Author accepts them as permanent Phase 1 exclusions, or authorizes named sources | Author decision. Their sources were outside Q1 |
+| AR-08 | Clause-by-clause comparison of DESIGN-NOTES notes outside the structured data | Comparison recorded, or author waives it for Phase 1 | Author decision. Wording differs widely, so automated matching cannot settle it |
+| AR-14 | Rev5 page 1 still labels Resolve "Proposed" | Label reads provisional, or author accepts the difference | Author decision; sheet layout is frozen |
+
+### Character sheet revalidation
+
+Rules changed under D1–D13 were checked against the sheet specification. No attribute, formula, threshold or page layout changed. Credential recording is noted in Character Sheets. The only difference found is AR-14. The sheet image was not edited or print-tested.
