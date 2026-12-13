@@ -2811,3 +2811,36 @@ The previously disclosed, mechanically complete Proposed records are accepted. T
 ### Closure position
 
 No Phase 1 finding is open. No blocker is known. Phase 1 is ready for the author's formal closure and is not closed until the author approves it.
+
+## Phase 1 formal closure (2026-12-13)
+
+**Phase 1 (migration and remediation) is closed** under the author's conditional authorization of 2026-12-13.
+
+### Source precedence determination
+
+| Item | Record |
+|---|---|
+| Controlling authority | F12A, Weapons, Ranges and Armor: Suppress costs 6 loads (judgment call 6) |
+| Superseded provision | F12 Combat: "The earlier automatic free-attack and fixed six-load draft is not adopted", as to the six-load cost only |
+| Not changed | The automatic free attack stays not adopted |
+| Approval history | F12A approved by Jason 2026-11-30 as drafted, including its judgment calls; precedence determination approved by the author 2026-12-13 |
+| Rationale | F12A is the later explicitly approved specification, owns the ammunition numbers and states the Suppress cost expressly |
+| Source repository | Unchanged; read only, at `c7802a998b21f92d883dadb69f96e56fb7d1db89` |
+
+### Closure verification (corrected material only)
+
+| Check | Result |
+|---|---|
+| Active rules stating a Suppress load cost | One: Combat, at 6. No active rule states another value |
+| Dependencies | Suppressed condition (F12B), one main action, ammunition and reload tables, unlisted-action rule (F11A): consistent; unchanged |
+| Status notes made false by completed work | Corrected in README, Skills and Occupations |
+| Open Phase 1 findings | None |
+| Known canonical contradictions | None specific on record. See the note below |
+| Proposed records | Classifications unchanged |
+| Internal links, whitespace, record counts | Pass; 550 assessments, 550 resource rows, 1,370 practice links, 352 adaptations |
+
+Other migration-time file banners ("migration draft", "final reconciliation remains pending", "not compared line by line") are superseded by this closure as to migration status only. They do not change any approval or playtest status.
+
+**Note on older history entries.** Migration notes of 2026-12-12 mention further editorial comparison of history and setting material (overlapping GE03 accounts, name screening, corporate family continuity). They carry no Phase 1 finding ID, name no specific conflicting pair here, and have stated precedence (overlapping accounts are variants; dedicated histories and the GM Secret History have narrative priority). They were not re-audited.
+
+Human playtesting and physical print testing are outside scope and are not closure criteria. Phase 2 has not begun.

@@ -1,6 +1,6 @@
 # Blackbox Protocol — Tabletop Vault
 
-**Status: migration in progress. Not yet the definitive game source.**
+**Status: Phase 1 (migration and remediation) closed 2026-12-13. Later validation phases are outstanding; this is not yet the approved definitive baseline.** Continuation: [Phase 2 Handoff](Phase%202%20Handoff.md).
 
 A paper tabletop roleplaying game reference. Printed rules, tables, character sheets and physical dice are sufficient for play.
 
