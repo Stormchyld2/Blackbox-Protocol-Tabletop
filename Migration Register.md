@@ -2438,3 +2438,19 @@ The earlier figure of 326 entries counted the two specialization options as erro
 | ID | Finding |
 |---|---|
 | AR-13 | Open: 443 granted occupation-competency pairs (161 competencies) have an occupation family that the separate family-level Career discovery index does not list for that competency. That index is a search recommendation from CAREER-INDEX and confers no grant; it was not edited. |
+
+### P1-B: competency supporting records (PP-006)
+
+| Record | Present | Missing | State |
+|---|---:|---:|---|
+| Roster entry and level table (shared by complexity) | 550 | 0 | Complete |
+| Resource summary | 310 | 240 (G-100 has a Proposed row only) | Open |
+| Individual assessment record | 0 | 550 | Open |
+| Practice links for baseline grants | 1,023 | 347 | Open |
+| Adaptation scenarios | 287 recorded retained | 65 recorded excluded | Open; counts carried from the 2026-12-11 check |
+
+- G-063: resource summary and O-149 practice link present; individual assessment record absent. Its prerequisite G-064 has no resource summary.
+- G-064: resource summary, practice links and individual assessment record absent.
+- Of 363 competencies granted by occupations, 53 lack a resource summary.
+- The dependency list in Competency Assessment Approval now has 18 entries (G-063 added).
+- No new material was recovered or drafted. The source holds these records, but the earlier full-file transfer was blocked by content screening, and no further source read is currently authorized. **PP-006 stays open.**

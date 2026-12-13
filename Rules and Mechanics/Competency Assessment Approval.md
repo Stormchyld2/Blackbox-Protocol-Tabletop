@@ -42,7 +42,7 @@ Computing (INT) governs G-081–089, P-018, P-045 and P-101–110, including P-1
 
 ### Resource exceptions at d277dc5
 
-These suffixes lack an individual resource summary. Combine each with the prefix in its row. Check actual prerequisites and existing documented equivalents before stopping any particular project. This index records gaps, without adding requirements or granting exemptions.
+These suffixes lack an individual resource summary. Combine each with the prefix in its row. Check actual prerequisites and existing documented equivalents before stopping any particular project. This index records gaps, without adding requirements or granting exemptions. Rechecked 2026-12-13 after the G-063 prerequisite correction. G-100 has a Proposed reference row only, so it remains listed.
 
 | ID prefix | Missing resource summaries |
 |---|---|
@@ -53,7 +53,7 @@ These suffixes lack an individual resource summary. Combine each with the prefix
 | DZ-G- | 003, 006–007, 010–011, 013, 016, 018–019, 022, 024, 026–031, 033, 038–039, 042–043, 045–046, 048, 050, 053–054, 058, 060–061, 063, 073, 077–078, 082–084, 091–101, 103–104, 110–111, 113, 115–118 |
 | DZ-P- | 002–005, 007–010, 012, 015, 017–023, 025–027, 029–030 |
 
-Also check supporting records for G-005, G-006, G-008, G-053, P-054, P-055, P-061, P-063, P-064, P-093, P-095, P-096, SL-G-012, DZ-G-005, DZ-G-041, DZ-P-006, DZ-P-013. Each has its own summary but a listed prerequisite chain reaches at least one missing summary. Check the relevant prior grant or evidence before treating the gap as a blocker. For all 550 IDs the common rubric is available. The detailed individual assessment set remains unavailable.
+Also check supporting records for G-005, G-006, G-008, G-053, G-063, P-054, P-055, P-061, P-063, P-064, P-093, P-095, P-096, SL-G-012, DZ-G-005, DZ-G-041, DZ-P-006, DZ-P-013. Each has its own summary but a listed prerequisite chain reaches at least one missing summary. Check the relevant prior grant or evidence before treating the gap as a blocker. For all 550 IDs the common rubric is available. The detailed individual assessment set remains unavailable.
 
 ### Supporting evidence lookup for the 17 indirect exceptions
 
