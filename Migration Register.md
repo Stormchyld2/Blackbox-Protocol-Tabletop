@@ -2382,3 +2382,34 @@ Also: the G-063 reverse index entry now identifies O-149, and the duplicate uplo
 | AR-12 | New, open: the Occupations reverse index disagrees with the roster baselines in 326 of 550 entries (245 omit a granting occupation; 163 list an occupation whose baseline does not grant it; some entries do both). Only the G-063 entry was corrected. For example, O-149 grants G-062 but the G-062 entry omits it. |
 
 Also still open: missing controlling specifications; unverified source parity; PP-006 assessment records; missing resource summaries; provisional language calibration and playtesting; provisional Resolve calibration; credential procedures; adaptation transition examples.
+
+## D6 resolution and Phase 1 follow-up (2026-12-13)
+
+Baseline `1880db5`. This section supersedes the D6, AR-05, AR-07 and AR-12 entries in "Consolidated authority corrections". Migration is **not** declared complete.
+
+### G-063 prerequisite (AR-07)
+
+| Item | Record |
+|---|---|
+| Source conflict | `Mechanics/Characters/SKILL-NOTES.md` (commit `c7802a9`, blob `ae0330117c089369f6b0dc60b603da24bf483277`), row at about line 911, requires G-062 Small engine maintenance. CCDD-22 (`Development/DESIGN-NOTES.md`, same commit, blob `e6530996cc1ce96d8a65fa3802650baa477e73e5`) corrects G-063 to require mechanical troubleshooting. |
+| Verification | The SKILL-NOTES row was verified by Atlas and reported by the author. It was not independently re-read during this implementation. The CCDD-22 wording had been read under the earlier authorization. |
+| Author resolution | Adopt the CCDD-22 correction. |
+| Implementation | The Competencies roster requires G-064 (I/I/II/III/IV by target level). G-062 is recommended learning only. |
+| Preserved | ID, name, governing skill, complexity, level progression, earned levels, training credit, CDR, occupational awards (O-149 keeps G-062 I) and the O-149 reverse index entry. |
+| Disposition | **AR-07 closed:** conflict recorded, source verified, author decision applied, roster and dependent references checked. |
+
+### G-100 (AR-05)
+
+The five level descriptions are author-approved as **provisional playtest standards**. Assessment cases and criteria, training requirements, resources, the practice example and occupational access remain Proposed. No occupational grant was added. **AR-05 stays open** for those items.
+
+### Reverse-index integrity (AR-12)
+
+**Substantive data-integrity finding, open.** 326 of 550 entries disagree with the occupational roster baselines. It requires a complete roster-to-index reconciliation; no further entries were corrected.
+
+### G-099 second application (AR-11)
+
+**Open.** Training hours, overlapping credit, CDR and creation PCP need separate mechanical review and author decisions.
+
+### Dependency noted during D6 checks
+
+G-064 has no individual resource summary (already listed under Resource exceptions in [Competency Assessment Approval](Rules%20and%20Mechanics/Competency%20Assessment%20Approval.md)). G-063 now depends on G-064, but that file's list of records whose prerequisite chain reaches a missing summary does not include G-063. The list was not edited. This stays under the open finding for missing resource summaries; a missing summary alone does not invalidate an independently evidenced gate.

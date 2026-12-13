@@ -108,15 +108,17 @@ G-100 is professional signed-language interpretation. It is distinct from ordina
 | Level standards and assessment | [R-01.1 to R-01.3](Competency%20Assessment%20Approval.md), applied to signed-language interpretation |
 | Access and instruction | Supporting prerequisites, training modes and CCDD-22 routes as for other competencies |
 
-**Proposed, awaiting author approval.** The wording below is not approved and is not mandatory evidence.
+**Level standards: author-approved as provisional playtest standards (2026-12-13).** The assessment cases beside them remain **Proposed**, are not approved and are not mandatory evidence.
 
-| Level | Proposed level description and assessment case |
-|---|---|
-| I | Explains the interpreter's role, impartiality and limits, and when to ask for clarification or decline. |
-| II | With supervision, interprets a short routine exchange between a signer and a speaker, in both directions. |
-| III | Independently interprets a representative conversation or meeting, keeps both participants' meaning, and says when something was missed. |
-| IV | Handles a complex scenario, such as several participants or unfamiliar specialist terms, and justifies the choices made. |
-| V | Shows repeatable expert performance across different settings and evaluates alternative renderings. |
+| Level | Provisional playtest standard (approved) | Assessment case (Proposed) |
+|---|---|---|
+| I | Explains the role, impartiality, limits, and when to ask for clarification or decline. | The character describes the interpreter's role and when they would decline an assignment. |
+| II | Interprets a short routine exchange both ways, with supervision. | A short routine exchange between a signer and a speaker. |
+| III | Independently interprets a conversation or meeting and says when something was missed. | A representative conversation or meeting in which both participants' meaning must be kept. |
+| IV | Handles a complex scenario and justifies choices. | Several participants or unfamiliar specialist terms. |
+| V | Performs expertly and repeatably and evaluates alternative renderings. | Performance across different settings, comparing alternative renderings. |
+
+**Proposed, awaiting author approval:**
 
 - **Proposed assessment criteria:** meaning conveyed accurately in both directions; impartial conduct; omissions or uncertainty stated openly.
 - **Proposed training requirements:** qualified fictional instructor, observed practice with participants who use each language, and feedback on each session.
@@ -143,7 +145,7 @@ Record competency ID, target level, route, instructor or assessor and their evid
 
 Examples: a settlement apprentice learns civil engineering from a surviving engineer through supervised local projects; a locally recognized mediator pursues community justice through legal research and conflict resolution without having been an attorney; a trade envoy pursues regional diplomacy through negotiation and cross-cultural communication without a former diplomatic appointment.
 
-**Pending verification:** CCDD-22 says G-063 requires mechanical troubleshooting; the roster lists G-062 Small engine maintenance. On 2026-12-13 the author directed that G-064 replace G-062, subject to checking the original catalogue row. That check has not been performed, so the roster is unchanged.
+**G-063 correction (author decision, 2026-12-13).** CCDD-22 corrects G-063 Diesel engine fundamentals to require G-064 Mechanical troubleshooting, replacing G-062 Small engine maintenance. G-062 remains recommended learning and is not a prerequisite. Earned levels, training credit, CDR and occupational awards are unchanged; re-check queued or paused G-063 projects against the corrected prerequisite.
 
 ## Competency roster
 
@@ -211,7 +213,7 @@ Examples: a settlement apprentice learns civil engineering from a surviving engi
 | G-060 | Workshop safety | Crafting (DEX) | 2 | none proposed |
 | G-061 | Automotive maintenance | Mechanics (INT) | 3 | none proposed |
 | G-062 | Small engine maintenance | Mechanics (INT) | 3 | none proposed |
-| G-063 | Diesel engine fundamentals | Mechanics (INT) | 4 | G-062 Small engine maintenance (I/I/II/III/IV by target level) |
+| G-063 | Diesel engine fundamentals | Mechanics (INT) | 4 | G-064 Mechanical troubleshooting (I/I/II/III/IV by target level) |
 | G-064 | Mechanical troubleshooting | Mechanics (INT) | 4 | none proposed |
 | G-065 | Hydraulics fundamentals | Mechanics (INT) | 3 | none proposed |
 | G-066 | Pneumatics fundamentals | Mechanics (INT) | 3 | none proposed |
