@@ -1,12 +1,12 @@
 # Disease
 
-Migration draft. Original approval and playtest statuses retained. All numerical values are fictional tabletop references. Approved later rulings govern earlier working defaults. Historical analysis and unresolved findings are not new rules. Cross-subject references and final mechanical reconciliation remain pending.
+Original approval and playtest statuses retained. All numerical values are fictional tabletop references. Approved later rulings govern earlier working defaults. Historical analysis and unresolved findings are not new rules. Cross-subject references and final mechanical reconciliation remain pending.
 
 Source: [Mechanics/Travel-and-Survival/F20A-Disease-Catalogue.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Mechanics/Travel-and-Survival/F20A-Disease-Catalogue.md) · blob `71b28ab65e88374c81bc7a7bdc3b0e0d2bf732df`.
 
 # F20A — Disease Catalogue
 
-Fictional game mechanics, not clinical descriptions and not medical advice. Companion to F13 (poison, toxins and illness), F20 (survival and resources), F25 and `World/Setting/HAZARDS-AND-ANIMALS.md` (H-07, H-20, H-21, AN-11). **Status: retention of the twelve fictional disease profiles owner-approved (Block 4, decision 13); granular unreviewed parameters remain proposed, playtest required. Normal F14 stress recovery whenever rest qualifies is separately approved.** Hazard H-21 says disease exposure is a condition per scenario, not a die. This file supplies the scenarios: twelve generic fictional illnesses written as game classes with a route, a potency, an incubation, a length and a treatment. Names are generic descriptions, not real diseases, and no entry implies real-world prevalence, symptoms, treatment or prevention.
+Fictional game mechanics, not clinical descriptions and not medical advice. Companion to F13 (poison, toxins and illness), F20 (survival and resources), F25 and [Hazards and Animals](../Worldbuilding/Hazards%20and%20Animals.md) (H-07, H-20, H-21, AN-11). **Status: retention of the twelve fictional disease profiles owner-approved (Block 4, decision 13); granular unreviewed parameters remain proposed, playtest required. Normal F14 stress recovery whenever rest qualifies is separately approved.** Hazard H-21 says disease exposure is a condition per scenario, not a die. This file supplies the scenarios: twelve generic fictional illnesses written as game classes with a route, a potency, an incubation, a length and a treatment. Names are generic descriptions, not real diseases, and no entry implies real-world prevalence, symptoms, treatment or prevention.
 
 It uses only the F13 exposure and resistance procedure (one D100 CON check per interval, D20 environmental harm with no degree bonus), the F13 injury-penalty sizes and the F20 supply lots. It adds no die, track or pool.
 

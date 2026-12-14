@@ -1,6 +1,6 @@
 # Property and Facilities
 
-Migration draft. Original approval and playtest statuses retained. All values are fictional tabletop references. Later approved rulings govern earlier working defaults. Historical analysis does not establish gameplay completeness. Facility, wage, rental and maintenance figures retain their source approval or proposal status; outstanding findings remain open.
+Original approval and playtest statuses retained. All values are fictional tabletop references. Later approved rulings govern earlier working defaults. Historical analysis does not establish gameplay completeness. Facility, wage, rental and maintenance figures retain their source approval or proposal status; outstanding findings remain open.
 
 Source: [Rules/World-Systems/F22A-Property-and-Headquarters.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Rules/World-Systems/F22A-Property-and-Headquarters.md) · blob `278edf846921d068e27be29efeb3ec2b8e4e69c9`.
 

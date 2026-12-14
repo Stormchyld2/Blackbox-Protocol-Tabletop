@@ -78,7 +78,7 @@ Source: [Rules/Foundation/F02-SETTING-STRUCTURE.md](https://github.com/Stormchyl
 - Approved Option D: real-world foundation with flexible fictional canon. Default starting year 2026, recognizable real geography, maps, infrastructure, technology and historical context. GM may change the year, including earlier playable prequels or Session Zero. Fictional campaign events and organizations need not bind other campaigns.
 - Confirmed separate native-start and transitional character experiences, with mechanics appropriate to the character's timeline entry and adaptation; detailed mechanics pending. User agrees to additional publications including a transition guide.
 - Proposed distinction between Session Zero, playable prequel and opening adventure; prequel outcomes may carry forward into campaign history. Detailed procedures pending.
-- Fifteen canon principles from F02.02, subsequently approved 2026-11-25 (see CANON-AND-SESSION-ZERO.md): flexible starting year; real history as context; distinguish fiction from fact; no mandatory ideology, political outcome or global conspiracy; GM selects official events; divergent campaign timelines; regional/national/global collapse; recurring fictional organizations that may evolve or disappear; optional fictional CindrixOps; optional supernatural explanations; original alternate histories; supplements do not invalidate campaigns; campaign history is authoritative for that campaign.
+- Fifteen canon principles from F02.02, subsequently approved 2026-11-25 (see [Session Zero](#f0202-canon-principles-and-session-zero)): flexible starting year; real history as context; distinguish fiction from fact; no mandatory ideology, political outcome or global conspiracy; GM selects official events; divergent campaign timelines; regional/national/global collapse; recurring fictional organizations that may evolve or disappear; optional fictional CindrixOps; optional supernatural explanations; original alternate histories; supplements do not invalidate campaigns; campaign history is authoritative for that campaign.
 
 ### F02.03 — Geographic scope
 - Approved Option D: global framework with phased regional development; US baseline for initial core book and research, worldwide play using local geography, institutions, laws and infrastructure. International events affect domestic campaigns; international operations, intelligence and security contractor arcs, one-offs and regional supplements supported.
@@ -164,7 +164,7 @@ Session Zero is a conversation, held before play, where the group agrees how the
 | Player expectations | Investigation, survival, politics, combat, trade or a mix; how much combat | F01, CCDD-15 |
 | Character relationships | How the characters know each other and why they work together; no mandatory party roles | F07 |
 | Content boundaries | Topics to avoid or handle off-screen; safety tools the group uses; consent | F03 |
-| Optional horror and anomalies | Whether anomalies are in play and which readings (grounded, ambiguous, supernatural) | F25, ANOMALY-CATALOGUE |
+| Optional horror and anomalies | Whether anomalies are in play and which readings (grounded, ambiguous, supernatural) | F25, [Anomaly catalogue](Optional%20Rules.md#anomaly-catalogue--twelve-original-anomalies-approved-direction-2026-11-25) |
 | Campaign objectives | Short case, long campaign, sandbox; whether the group wants a transition between eras | F26, F02.05 |
 | Character continuity | New characters or persistent ones; how deaths, retirement and successors are handled; carrying records between eras | F10, Section 5 |
 | Table logistics | Dice, paper materials and schedule | Game Foundations |
@@ -325,7 +325,7 @@ One owning book per mechanic. Other books summarize and reference; they never re
 | Crisis-era setting treatment | Signal Lost | F02, 8.3 |
 | Dead Zone timeframe | Dead Zone | 8.2 |
 | Investigation and evidence | Investigation Handbook | F15 |
-| Anomalies | Anomaly Compendium | F25, ANOMALY-CATALOGUE |
+| Anomalies | Anomaly Compendium | F25, [Anomaly catalogue](Optional%20Rules.md#anomaly-catalogue--twelve-original-anomalies-approved-direction-2026-11-25) |
 | Starter adventure | Zero Day | F26, ZERO-DAY-BRIEF |
 | Homebrew and packages | Homebrew Creator's Guide | F27 |
 | Complexity modes | Core Rulebook | F28 |
@@ -356,6 +356,46 @@ Older text cites section numbers from the unmigrated design notes, for example "
 | 8.3 | Campaign scenarios | [Campaign Management](../Game%20Master/Campaign%20Management.md) |
 | 8.4 | Faction and community projects | [Factions and Followers](Factions%20and%20Followers.md) |
 | 6.5 | Source editorial plan for occupation profiles | No separate tabletop rule |
+
+### Where each rule code lives
+
+Rules are cited by code. Look the code up here.
+
+| Code | Tabletop file |
+|---|---|
+| R01–R06 | [Resolution](Resolution.md) |
+| F01, F02 | [Game Foundations]() |
+| F03 (agency and GM authority) | [Game Foundations]() (F03 line of the foundation authorization) |
+| F04–F06 (early character defaults) | [Character Creation](Character%20Creation.md); encounter movement is owned by [Time and Actions](Time%20and%20Actions.md) |
+| F07, F07A, F07B | [Character Creation](Character%20Creation.md); attribute allocation in [Attributes](Attributes.md) |
+| F08 | [Occupations](Occupations.md) |
+| F09, F09B | [Skills](Skills.md), [Competencies](Competencies.md) |
+| F10, F10A–F10C | [Advancement and Training](Advancement%20and%20Training.md) |
+| F11, F11A | [Time and Actions](Time%20and%20Actions.md) |
+| F12, F12A–F12C | [Combat](Combat.md) |
+| F13, F13A | [Injuries and Recovery](Injuries%20and%20Recovery.md) |
+| F14, F14A | [Psychology](Psychology.md) |
+| F15, F15A–F15C | [Investigation](Investigation.md) |
+| F16, F16A | [Social Interaction](Social%20Interaction.md) |
+| F17, F17A–F17D | [Inventory Rules](Inventory%20Rules.md) |
+| F18, F18A–F18C | [Economics and Trade](Economics%20and%20Trade.md) |
+| F19, F19A–F19D | [Travel and Environment](Travel%20and%20Environment.md) |
+| F20, F20B, F20C | [Survival](Survival.md) |
+| F20A (agriculture), F20D | [Agriculture](Agriculture.md) |
+| F20A (disease) | [Disease](Disease.md) |
+| F21 | [Crafting](Crafting.md) |
+| F22, F22D, F22H | [Construction](Construction.md) |
+| F22A–F22C, F22E–F22G | [Property and Facilities](Property%20and%20Facilities.md) |
+| F23, F23A | [Factions and Followers](Factions%20and%20Followers.md) |
+| F24 | [World Simulation](World%20Simulation.md) |
+| F25, F27, F28, F28A, F28B | [Optional Rules](Optional%20Rules.md) |
+| F26 | [Campaign Management](../Game%20Master/Campaign%20Management.md), [Zero Day](../Adventures/Zero%20Day.md) |
+| F29, F30, F37 (publication and governance) | No play rule; see the foundation authorization in this file |
+| F33, F35, F36 (playtest and service labels) | No separate tabletop rule; F36 is human playtesting |
+| GM-01 | [Resolution](Resolution.md) |
+| GM-03, GM-04, GM-06 to GM-12, GM-14, GM-16 to GM-18 | Headed sections carrying that code, in the subject files and the Game Master folder |
+| GM-05 | [NPCs](../Game%20Master/NPCs.md) |
+| GM-13 | [Zero Day](../Adventures/Zero%20Day.md) |
 
 ## 2026-11-26 rule update
 The former global CDR eligibility matrix is retired. Supporting-prerequisite equivalency is a GM-approved, evidence-backed waiver scoped to one prerequisite and target competency/level; it grants no level, CDR, hours, bonus or license. [Competencies](Competencies.md) and [Advancement and Training](Advancement%20and%20Training.md) are authoritative.
@@ -405,9 +445,9 @@ Source definitions, not new mechanics. (P) denotes Proposed source rules; approv
 | Contact / Ally / Hireling / Follower (P) | Helper relationships and obligations | F23A |
 | Resolve / Team Resolve (P) | Optional resource only; no Core hero pool | F28A |
 | Tone / Lethality dial | Approved campaign settings, playtest required | F28B |
-| Preparation checklist / Desk reference (P) | First-session and resolution aids | GM-14, GM-15 |
-| Encounter danger (P) | Qualitative warning, not challenge rating | GM-02 |
-| Session Zero | Optional planning conversation | CANON-AND-SESSION-ZERO, GM-16 |
+| Preparation checklist / Desk reference (P) | First-session and resolution aids | GM-14, GM-01 |
+| Encounter danger (P) | Qualitative warning, not challenge rating | Not yet in this edition (decision D-P4-01) |
+| Session Zero | Optional planning conversation | [Session Zero](#f0202-canon-principles-and-session-zero), GM-16 |
 | Random table / Reward size (P) | GM inspiration and reward guidance | GM-11, GM-12 |
 | Handout / Clue route | Player-facing evidence and independent discovery routes | GM-13, F15 |
 
@@ -432,16 +472,16 @@ Each line has one owning book. These subdivide the broad index entries, not relo
 | Legal consequences | GM Handbook | F16A |
 | Lifestyle and income | Core Rulebook | F18A |
 | Core hazard procedure | Core Rulebook | F19C |
-| Hazard and animal catalogue | Survival Handbook | HAZARDS-AND-ANIMALS, F19A |
+| Hazard and animal catalogue | Survival Handbook | [Hazards and Animals](../Worldbuilding/Hazards%20and%20Animals.md), F19A |
 | Disease catalogue | Survival Handbook | F20A (Disease) |
 | Helpers | GM Handbook | F23A |
 | Optional Resolve | Core Rulebook | F28A |
 | Tone and lethality | Core Rulebook | F28B |
-| NPC templates and encounter danger | GM Handbook | GM-05, GM-02 |
+| NPC templates | GM Handbook | GM-05 |
 | Session Zero full procedure and worksheet | GM Handbook | GM-16 |
 | Random tables and rewards | GM Handbook | GM-11, GM-12 |
 | Handout creation procedure | GM Handbook | GM-13 |
-| First-session checklist and desk reference | GM Handbook | GM-14, GM-15 |
+| First-session checklist and desk reference | GM Handbook | GM-14, GM-01 |
 | Dead Air scenario and specific handouts | Zero Day | F26, GM-13 kit, docs/manuscripts/zero-day/ |
 
 F20A (Disease) Sleepless remains Proposed, requiring owner review; F14 remains authoritative. Dead Zone history deferred by Jason.
@@ -449,7 +489,7 @@ F20A (Disease) Sleepless remains Proposed, requiring owner review; F14 remains a
 **Judgment-call register:** (P) Glossary wording and ownership subdivisions only, no numerical changes. Not playtested; F36 must test lookup usability.
 
 ## Handbook rule references (2026-12-03)
-Inventory, lots, custody, unique SKU and shared stock: F17. Carry capacity and encumbrance: F17A. Availability codes and era access: F17D (numbered F17A before 2026-12-09). Retail, resale, negotiation, barter, job compensation, banking: F18; lifestyle F18A; financing and repossession F18B; checkout working defaults: MARKETPLACE-OPERATIONS.md. Missions and employment: F26 and MISSION-BOARDS.md; time/split party F11/GM-18. Communications and fictional service restrictions: F33/F35. Condition Rating is a **retired term** (creator decision 2026-12-06, N-011): there is no standalone Condition Rating mechanic; injury, stress, exposure, deprivation, deterioration, stabilization, recovery, incapacitation and era effects are owned by the rules in `Development/Audits/CONDITION-FUNCTIONAL-COVERAGE-2026-12-06.md`. Do not create a separate Condition Rating track.
+Inventory, lots, custody, unique SKU and shared stock: F17. Carry capacity and encumbrance: F17A. Availability codes and era access: F17D (numbered F17A before 2026-12-09). Retail, resale, negotiation, barter, job compensation, banking: F18; lifestyle F18A; financing and repossession F18B; checkout working defaults: [Fictional marketplace operations](Economics%20and%20Trade.md#fictional-marketplace-operations). Missions and employment: F26 and F18; time/split party F11/GM-18. Communications and fictional service restrictions: F33/F35. Condition Rating is a **retired term** (creator decision 2026-12-06, N-011): there is no standalone Condition Rating mechanic; injury, stress, exposure, deprivation, deterioration, stabilization, recovery, incapacitation and era effects are owned by the rules listed under [N-011](Resolution.md#n-011--condition-rating-retirement-approved-2026-12-06). Do not create a separate Condition Rating track.
 
 ## Proposed rule references (2026-12-07; none approved unless stated)
 Identifiers are unique. **F18B** is purchase financing (Mechanics/Equipment-and-Economy). The Signal Lost market procedure was renumbered **F18C** on 2026-12-07 to remove a duplicate F18B. The F22 family is stored in two folders (a path is part of the reference; files were not moved so existing links stay valid):

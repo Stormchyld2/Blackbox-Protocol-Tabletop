@@ -1,6 +1,6 @@
 # Social Interaction
 
-Migration draft. Source approval and playtest status retained. Fictional game procedures only.
+Source approval and playtest status retained. Fictional game procedures only.
 
 Source: [Rules/World-Systems/F16-Social-Interaction-and-Reputation.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Rules/World-Systems/F16-Social-Interaction-and-Reputation.md) · blob `457fbb0f561cc7b1d5283361cc56644e0433ce46`.
 

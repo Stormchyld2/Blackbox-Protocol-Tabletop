@@ -2,7 +2,7 @@
 
 **F20A lookup.** For food, household work and livestock use [Agriculture](Agriculture.md). For the D-01–D-12 illness profiles use [Disease](Disease.md).
 
-Migration draft. Original approval and playtest statuses retained. All numerical values are fictional tabletop references. Approved later rulings govern earlier working defaults. Historical analysis and unresolved findings are not new rules. Cross-subject references and final mechanical reconciliation remain pending.
+Original approval and playtest statuses retained. All numerical values are fictional tabletop references. Approved later rulings govern earlier working defaults. Historical analysis and unresolved findings are not new rules. Cross-subject references and final mechanical reconciliation remain pending.
 
 Source: [Rules/World-Systems/F20-Survival-and-Resources.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Rules/World-Systems/F20-Survival-and-Resources.md) · blob `7fce02c0808e4b7cb5b484c8358f66b2d2feabf3`.
 

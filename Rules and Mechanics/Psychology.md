@@ -1,6 +1,6 @@
 # Psychology
 
-Migration draft. Original approval and playtest status retained. Fictional game mechanics, not clinical guidance.
+Original approval and playtest status retained. Fictional game mechanics, not clinical guidance.
 
 Source: [Mechanics/Combat-and-Health/F14-Psychological-Mechanics.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Mechanics/Combat-and-Health/F14-Psychological-Mechanics.md) · blob `0982ada8fa1825a50d507b9c10383e754cca96b5`.
 

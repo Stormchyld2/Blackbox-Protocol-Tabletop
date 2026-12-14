@@ -1,6 +1,6 @@
 # Construction
 
-Migration draft. Original approval and playtest statuses retained. All values are fictional tabletop references. Later approved rulings govern earlier working defaults. Historical analysis does not establish gameplay completeness. The 17 material forms, four existing conversions, six equipment records and their pricing dependencies remain pending structured-data reconciliation with the three era inventories.
+Original approval and playtest statuses retained. All values are fictional tabletop references. Later approved rulings govern earlier working defaults. Historical analysis does not establish gameplay completeness. The 17 material forms, four existing conversions, six equipment records and their pricing dependencies remain pending structured-data reconciliation with the three era inventories.
 
 Source: [Mechanics/Crafting-and-Construction/F22-Construction-and-Settlements.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Mechanics/Crafting-and-Construction/F22-Construction-and-Settlements.md) · blob `37ac516f202282d4e9e65955cac39a3eb9680fc1`.
 

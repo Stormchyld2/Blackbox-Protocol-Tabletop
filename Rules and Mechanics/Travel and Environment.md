@@ -1,6 +1,6 @@
 # Travel and Environment
 
-Migration draft. Source approval and playtest statuses retained. All figures are fictional tabletop abstractions. Later approved rulings take precedence over older working defaults. Cross-subject references and final mechanical reconciliation remain pending.
+Source approval and playtest statuses retained. All figures are fictional tabletop abstractions. Later approved rulings take precedence over older working defaults. Cross-subject references and final mechanical reconciliation remain pending.
 
 Source: [Rules/World-Systems/F19-Travel-and-Environment.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Rules/World-Systems/F19-Travel-and-Environment.md) · blob `1301f2377c922418c3774ee882886cc61b0bf6a1`.
 
@@ -35,7 +35,7 @@ Source: [Rules/World-Systems/F19A-Mounts-and-Animal-Travel.md](https://github.co
 
 # F19A — Mounts and Animal Travel
 
-Fictional tabletop reference. Companion to F19 (travel and environment), F20 (supplies), F17 (load) and the animal records (`World/Setting/HAZARDS-AND-ANIMALS.md`, AN-01 to AN-12). **Status: horses-only riding-animal restriction owner-approved; detailed mounted and animal travel mechanics remain proposed, playtest required.** F19B now supplies approved fictional foot-speed calibration. The proposed mounted and animal travel rules express speeds as **ratios to the foot speed for the segment**; they do not replace the F19B baseline. Animal numbers are fictional gameplay statistics, not zoological data.
+Fictional tabletop reference. Companion to F19 (travel and environment), F20 (supplies), F17 (load) and the animal records ([Hazards and Animals](../Worldbuilding/Hazards%20and%20Animals.md), AN-01 to AN-12). **Status: horses-only riding-animal restriction owner-approved; detailed mounted and animal travel mechanics remain proposed, playtest required.** F19B now supplies approved fictional foot-speed calibration. The proposed mounted and animal travel rules express speeds as **ratios to the foot speed for the segment**; they do not replace the F19B baseline. Animal numbers are fictional gameplay statistics, not zoological data.
 
 It adds no die and no new pool except the animal's own **stamina**, which reuses the F13 stamina arithmetic. **Marking.** *(P)* marks a new number or judgment call; section 7 lists them.
 

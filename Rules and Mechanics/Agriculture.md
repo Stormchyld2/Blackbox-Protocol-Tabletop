@@ -1,6 +1,6 @@
 # Agriculture
 
-Migration draft. Original approval and playtest statuses retained. All numerical values are fictional tabletop references. Approved later rulings govern earlier working defaults. Historical analysis and unresolved findings are not new rules. Cross-subject references and final mechanical reconciliation remain pending.
+Original approval and playtest statuses retained. All numerical values are fictional tabletop references. Approved later rulings govern earlier working defaults. Historical analysis and unresolved findings are not new rules. Cross-subject references and final mechanical reconciliation remain pending.
 
 Source: [Rules/World-Systems/F20A-Agricultural-Production-Procedure.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Rules/World-Systems/F20A-Agricultural-Production-Procedure.md) · blob `19074376d9702107058725535cad8eaf343232d1`.
 

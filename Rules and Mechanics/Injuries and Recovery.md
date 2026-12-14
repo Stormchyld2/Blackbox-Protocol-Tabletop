@@ -1,6 +1,6 @@
 # Injuries and Recovery
 
-Migration draft. Source approval and playtest statuses retained. All values are fictional game abstractions, not medical or real-world harm guidance.
+Source approval and playtest statuses retained. All values are fictional game abstractions, not medical or real-world harm guidance.
 
 Source: [Mechanics/Combat-and-Health/F13-Damage-Injuries-and-Recovery.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Mechanics/Combat-and-Health/F13-Damage-Injuries-and-Recovery.md) · blob `bc8f7469b9c1989a9c5407c5eabfa77c3252359d`.
 
@@ -171,7 +171,7 @@ Classify by **penetrating harm before the current-HP clamp**, not raw damage or 
 | Zero HP following severe/critical harm or established life-threatening cause | Unstable; start with the configured deterioration limit (three boxes by default; F28B: Forgiving four, Unforgiving two) |
 | End of each **subsequent** round while unstable | Mark one box; **do not tick in the initial depletion round** |
 | Configured box limit reached | Death under Standard mortality; apply selected F07A Gentle or No death alternative where enabled |
-| Stabilization attempt, success, failure, critical failure | One procedure: F13 "Saving a fallen teammate" (summary in GM-02); one trauma kit EQ-056 consumed per attempt, success or failure |
+| Stabilization attempt, success, failure, critical failure | One procedure: F13 "Saving a fallen teammate"; one trauma kit EQ-056 consumed per attempt, success or failure |
 | Stable at zero | Still incapacitated until eligible HP recovery; consciousness is separate |
 | New harm | May reopen instability; no reset of old boxes until definitive care resolves episode |
 

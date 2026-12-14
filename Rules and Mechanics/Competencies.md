@@ -1,6 +1,6 @@
 # Competencies
 
-Migration in progress. All 550 named game records, governing skill, complexity and supporting prerequisites are listed. Level tables are shared by complexity (below). Resource summaries for all 550 entries are in [Advancement and Training](Advancement%20and%20Training.md), and individual assessment records for all 550 are in [Competency Assessment Approval](Competency%20Assessment%20Approval.md#individual-assessment-records). Those records are recovered working drafts (G-100 accepted under D2) and need playtest.
+All 550 named game records, governing skill, complexity and supporting prerequisites are listed. Level tables are shared by complexity (below). Resource summaries for all 550 entries are in [Advancement and Training](Advancement%20and%20Training.md), and individual assessment records for all 550 are in [Competency Assessment Approval](Competency%20Assessment%20Approval.md#individual-assessment-records). Those records are recovered working drafts (G-100 accepted under D2) and need playtest.
 
 Source: [Mechanics/Characters/SKILL-NOTES.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Mechanics/Characters/SKILL-NOTES.md) · blob `ae0330117c089369f6b0dc60b603da24bf483277`.
 

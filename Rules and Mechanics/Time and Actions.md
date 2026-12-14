@@ -1,6 +1,6 @@
 # Time and Actions
 
-Migration draft. Original approval and playtest status retained. These are fictional tabletop action costs and dice rules; no real-world procedures are established.
+Original approval and playtest status retained. These are fictional tabletop action costs and dice rules; no real-world procedures are established.
 
 Source: [Rules/Combat-and-Health/F11-Time-and-Action-Economy.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Rules/Combat-and-Health/F11-Time-and-Action-Economy.md) · blob `b12eb3150e9e80031eb6ca217b39954eb3b595f3`.
 
@@ -110,7 +110,7 @@ Spend a **main action** steadying a ranged weapon on one target. The aimer's **n
 Spend a **main action** to materially assist one ally who is within reach of the task (engaged range for physical help, otherwise whatever the fiction allows). The ally's **next check before the helper's next turn** gets **+5**. This is the R02 helper bonus: up to two helpers may contribute and the total from all helpers never exceeds +10. The helper shares any consequences R02 gives to helpers. Help cannot be used where space, knowledge or circumstances prevent contribution (R02). It cannot raise a reaction that the ally has already declared.
 
 ### 3.3 Hide *(P)*
-Spend a **main action** to break line of sight and stay unseen. Hiding needs something to hide behind or in: cover, darkness, a crowd. With none, it is infeasible. Resolve an opposed D100: the hider's **Stealth** against each observer's **Search** or applicable perception skill, as F11 4.2 sets for uncertain awareness. An observer who does not lose loses track of the hider, who is treated as **unseen** to that observer. Attacking, speaking at normal volume or entering light ends it. An observer who is within engaged range, or who was already looking at the hider, can only be hidden from if the fiction allows. A hidden attacker's first attack is an ordinary check (no automatic hit, no bonus; F11 4.2 and F12 still apply).
+Spend a **main action** to break line of sight and stay unseen. Hiding needs something to hide behind or in: cover, darkness, a crowd. With none, it is infeasible. Resolve an opposed D100: the hider's **Stealth** against each observer's **Search** or applicable perception skill, as F11 4.2 sets for uncertain awareness. An observer who does not win loses track of the hider (as in F11 4.2), who is treated as **unseen** to that observer. Attacking, speaking at normal volume or entering light ends it. An observer who is within engaged range, or who was already looking at the hider, can only be hidden from if the fiction allows. A hidden attacker's first attack is an ordinary check (no automatic hit, no bonus; F11 4.2 and F12 still apply).
 
 ### 3.4 Take cover *(P)*
 Spend **movement** to reach a position that grants partial or substantial cover (F12: −10 or −20 to attacks against the character). If the character is already beside the cover, getting behind it is incidental. **Hunker down** is a **main action**: the character makes no attacks and ranged attacks against them treat partial cover as substantial (−20). Hunker down never gives more than −20 and cannot be combined with a second cover modifier. Cover that does not actually block a line of fire gives nothing.

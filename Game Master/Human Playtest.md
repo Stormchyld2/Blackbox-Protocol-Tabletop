@@ -1,5 +1,7 @@
 # Human playtest package
 
+**Edition note (2026-12-14).** This kit cites GM-15 (a desk reference) in places. GM-15 is not part of this edition and states no rules of its own; use [GM-01 — Difficulty and Checks Quick Reference](../Rules%20and%20Mechanics/Resolution.md#gm-01--difficulty-and-checks-quick-reference) instead.
+
 **Print with the legacy trackers.** Include the [tracker corrections and continuation fields](../Characters/Character%20Sheets.md) with pages 1, 2 and 4. For Standard check half supply and just below half separately. The first counts as supplied and the second incurs one shortage day and the applicable 5 stamina loss. Record any participant who instead follows the older footer. Test whether a second GM can resume the same development project without repeating its award.
 
 **Sheet check in every era.** Record permanent Base and net temporary Modifier after stacking limits. With Base 65 and an authorized +3, expect effective 68 and underlying skill base 32. A situational skill penalty leaves both fields unchanged unless its rule explicitly adjusts the attribute. Remove +3 and confirm the effective score returns to 65. Refresh derived statistics without restoring spent pools.

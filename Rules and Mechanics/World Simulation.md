@@ -1,6 +1,6 @@
 # World Simulation
 
-Migration draft. Source approval and playtest status retained. Hidden campaign records remain GM-controlled; no actual confidential setting dossiers included. Final tabletop reconciliation remains pending.
+Source approval and playtest status retained. Hidden campaign records remain GM-controlled; no actual confidential setting dossiers included. Final tabletop reconciliation remains pending.
 
 Source: [Rules/World-Systems/F24-Persistent-World-Simulation.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Rules/World-Systems/F24-Persistent-World-Simulation.md) · blob `156fba08aebee9a31ab755ccdbd997e30a6cb48b`.
 

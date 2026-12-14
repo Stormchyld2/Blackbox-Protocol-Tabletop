@@ -194,7 +194,7 @@ Fictional tabletop reference. Companion to F12, F12A, F12B and F23. **Status: Op
 
 ## 1. Minor NPCs *(P)*
 
-A **minor NPC** is an NPC the GM designates as a human NPC whose role in the current encounter warrants simplified resolution: an unnamed guard, a hired opponent or a frightened person caught up in the conflict. A minor NPC is built like any NPC (Novice tier, NPC-ARCHETYPES). Only two things differ:
+A **minor NPC** is an NPC the GM designates as a human NPC whose role in the current encounter warrants simplified resolution: an unnamed guard, a hired opponent or a frightened person caught up in the conflict. A minor NPC is built like any NPC (Novice tier, [NPC archetypes](../Game%20Master/NPCs.md#gm-05--npc-quick-build-and-archetype-reference)). Only two things differ:
 
 - **One-hit rule.** The first time a minor NPC takes harm after armor (1 or more), it is **out of the fight**. It is not necessarily dead: it falls, flees, surrenders, or is incapacitated. Roll no HP. The GM decides which, from the fiction and the harm profile.
 - **No heroics.** Simplified resolution concerns the immediate encounter, not the person's motives or agency: if half or more of their group are down, remaining minor NPCs may flee or surrender (GM's call, not a roll).

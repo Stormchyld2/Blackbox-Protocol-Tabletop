@@ -1,6 +1,6 @@
 # Character Creation
 
-Migration in progress. Source statuses retained; cross-subject links pending final reconciliation.
+Source statuses retained.
 
 Source: [Rules/Characters/F07.1-Character-Creation-Sequence.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Rules/Characters/F07.1-Character-Creation-Sequence.md) · blob `b031223881d2c4802ebe98b45549faaa6eb3318f`.
 
@@ -39,6 +39,19 @@ All character creation mechanics must conform to the established foundation rule
 | 14 | 7.1.16 | Character finalization | Playable character sheet |
 
 **Numbering note.** Stages 01–14 are the fourteen creation steps; sections 7.1.3–7.1.16 describe them (stages 10 and 11 are both described in 7.1.11). Sections 7.1.1, 7.1.2, 7.1.15 (dependency management) and 7.1.17 (acceptance criteria) are not stages. Always cite a stage as "stage NN" and a section as "7.1.N"; for example, validation is stage 13 and section 7.1.14.
+
+#### Creation budgets at a glance
+
+A summary of the values set out under [Canonical reconciliation](#canonical-reconciliation--controlling-rules-references), which controls.
+
+| Allocation | Blackbox Protocol | Signal Lost | Dead Zone |
+|---|---|---|---|
+| Attributes (stage 04) | 345, then the five-point primary award, total 350 | same | same |
+| Occupational skill points (stage 06), 100 total | Primary 100 (30/25/20/15/10) | Primary 80 (25/20/15/10/10), one secondary 20 (10/5/5) | Primary 60 (20/15/10/10/5), two secondaries 20 each (10/5/5) |
+| Personal skill points (stage 07) | 100 | 100 | 100 |
+| Personal competency points (stage 08) | 10 | 15 | 20 |
+
+Combined occupational points: at most 30 per skill. Personal points: at most 20 per skill (25 in one skill at age 50 or over). Skill ceiling at creation: 85.
 
 ### 7.1.3 Campaign Configuration
 
@@ -397,7 +410,7 @@ Source: [Rules/Characters/F07A-Personal-Identity-Age-and-Succession.md](https://
 
 ## F07A — Personal Identity, Age and Succession
 
-Fictional tabletop reference. Companion to F07.1 (creation sequence), F10 (advancement), F13 (death) and the Session Zero worksheet (`Rules/CANON-AND-SESSION-ZERO.md`). **Status: Proposed, playtest required, except section 2.4 (starting age bands, approved as standard) and the Gentle and No death variants (approved optional rules), all approved by Jason on 2026-12-01.** It covers three things the game had no written answer for: prompts for who a character is, what age does and does not do, and what happens after a character dies or retires.
+Fictional tabletop reference. Companion to F07.1 (creation sequence), F10 (advancement), F13 (death) and the Session Zero worksheet ([Session Zero](Game%20Foundations.md#f0202-canon-principles-and-session-zero)). **Status: Proposed, playtest required, except section 2.4 (starting age bands, approved as standard) and the Gentle and No death variants (approved optional rules), all approved by Jason on 2026-12-01.** It covers three things the game had no written answer for: prompts for who a character is, what age does and does not do, and what happens after a character dies or retires.
 
 Canon kept: Blackbox Protocol is human-only, creation uses a fixed total across three methods, advancement is competency-based, and stress is fully recoverable. **Marking.** *(P)* marks a new number or judgment call; section 5 lists them.
 

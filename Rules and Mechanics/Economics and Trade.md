@@ -1,6 +1,6 @@
 # Economics and Trade
 
-Migration draft. Original approval and playtest statuses retained. Core, Signal Lost and Dead Zone retain their distinct economic procedures. The later dated rulings control conflicting earlier working defaults. All values are fictional game references. Historical validation notes are provenance, not a claim of completeness. Final cross-subject reconciliation remains pending.
+Original approval and playtest statuses retained. Core, Signal Lost and Dead Zone retain their distinct economic procedures. The later dated rulings control conflicting earlier working defaults. All values are fictional game references. Historical validation notes are provenance, not a claim of completeness. Final cross-subject reconciliation remains pending.
 
 ### Catalogue lookup across eras
 

@@ -1,6 +1,6 @@
 # Factions and Followers
 
-Migration draft. Source approval and playtest status retained. Hidden campaign records remain GM-controlled; no actual confidential setting dossiers included. Final tabletop reconciliation remains pending.
+Source approval and playtest status retained. Hidden campaign records remain GM-controlled; no actual confidential setting dossiers included. Final tabletop reconciliation remains pending.
 
 Source: [Rules/World-Systems/F23-Factions-and-Organizations.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Rules/World-Systems/F23-Factions-and-Organizations.md) · blob `19a35f0a61727c46dbb1bafd6bad66faef5e7440`.
 
@@ -48,7 +48,7 @@ Source: [Rules/World-Systems/F23A-Followers-Allies-and-Hirelings.md](https://git
 
 # F23A — Followers, Allies and Hirelings
 
-Fictional tabletop reference. Companion to F23 (factions), F16 (standing and obligations), F18 (economics), F11 (action economy) and the NPC archetypes (`World/Characters/NPC-ARCHETYPES.md`). **Status: Proposed, playtest required.** It covers the non-player characters who work with a party: who they are, what they do in a scene, what they cost, and how their loyalty is recorded. It adds no new die or track; loyalty is F16 standing.
+Fictional tabletop reference. Companion to F23 (factions), F16 (standing and obligations), F18 (economics), F11 (action economy) and the NPC archetypes ([NPC archetypes](../Game%20Master/NPCs.md#gm-05--npc-quick-build-and-archetype-reference)). **Status: Proposed, playtest required.** It covers the non-player characters who work with a party: who they are, what they do in a scene, what they cost, and how their loyalty is recorded. It adds no new die or track; loyalty is F16 standing.
 
 **Marking.** *(P)* marks a new number or judgment call; section 7 lists them.
 

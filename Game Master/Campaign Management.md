@@ -35,7 +35,7 @@ The creator-approved Collapse Scenario Overlay Framework supplies campaign-speci
 
 # GM-16 — Session Zero procedure and printable worksheet
 
-**Status: Proposed, playtest required.** The approved questions and campaign agreement are owned by Rules/CANON-AND-SESSION-ZERO.md; this paper worksheet covers the table agreement. F03 owns agency, F28 and F28B own modes and dials.
+**Status: Proposed, playtest required.** The approved questions and campaign agreement are owned by [Session Zero](../Rules%20and%20Mechanics/Game%20Foundations.md#f0202-canon-principles-and-session-zero); this paper worksheet covers the table agreement. F03 owns agency, F28 and F28B own modes and dials.
 
 ## GM Handbook procedure (P)
 
@@ -108,7 +108,7 @@ Check against canonical creation (F07); do not rebuild the sheet here.
 - [ ] Establish primary and secondary backgrounds first. Check the [primary row](../Rules%20and%20Mechanics/Occupational%20Attribute%20Development.md) once inside 350 (345 by one F07.2 method + five primary), each score at least 15 plus its award and at most 80 before and after the starting age trade. Record net temporary Modifiers separately. Use Base + Modifier for derived numbers (Section 3.4).
 - [ ] After checking derived statistics, confirm general skills show base (half the permanent attribute, rounded down) plus allocated points, none above 85.
 - [ ] Competencies and training slots recorded (F09, CCDD).
-- [ ] Starting equipment: occupational kit and starting inventory (F17, STARTING-INVENTORIES) with no free cash conversion.
+- [ ] Starting equipment: occupational kit and starting inventory (F17, [starting inventory packages](../Rules%20and%20Mechanics/Character%20Creation.md#starting-inventory-packages)) with no free cash conversion.
 - [ ] Starting funds $2,500 split between cash and bank (F18) or a Means rating, never both. Lifestyle chosen (F18A): ______
 - [ ] Personal prompts answered if wanted (F07A). Languages recorded.
 - [ ] Reasons for the characters to work together: ______________________

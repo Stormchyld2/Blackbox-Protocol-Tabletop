@@ -1,6 +1,6 @@
 # Advancement and Training
 
-Migration draft. Original approval and proposal statuses are retained. Later approved decisions take precedence over earlier working references.
+Original approval and proposal statuses are retained. Later approved decisions take precedence over earlier working references.
 
 Source: [Rules/Characters/F10-Advancement-and-Career-Evolution.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Rules/Characters/F10-Advancement-and-Career-Evolution.md) · blob `0bfa678c9699749e324423d05df35201b1f4e2d5`.
 
