@@ -1,0 +1,78 @@
+# Mechanical Rules Freeze Record
+
+**Status: prepared for owner approval. NOT ACTIVE.** Prepared 2026-12-14. Readiness evidence: [Phase 5 Final Readiness Record](Phase%205%20Final%20Readiness%20Record.md).
+
+## Baseline
+
+| Item | Value |
+|---|---|
+| Repository and branch | `Stormchyld2/Blackbox-Protocol-Tabletop`, `main` |
+| Mechanical baseline commit | `7efc1c6beded99cfc6f4fddab1dee8983cfe7104` (later commits to this point change records only) |
+| Rules revision date | 2026-12-14, as stated in [Character Creation 7.1.16](Rules%20and%20Mechanics/Character%20Creation.md) |
+| Baseline character sheet | [Character Sheet Rev5](Characters/Printable/Blackbox_Character_Sheet_Rev5_Template.docx) (five pages; file blob `e5d024e2589de5b121d120e52a6798f67510493c`) |
+
+If D-P5-01 option A is approved, the wording change moves the baseline commit; record the new commit at activation. Option A changes no mechanic, so the revision date can stay.
+
+## Controlling mechanical documents
+
+- **Rules and Mechanics:** [Advancement and Training](Rules%20and%20Mechanics/Advancement%20and%20Training.md), [Agriculture](Rules%20and%20Mechanics/Agriculture.md), [Attributes](Rules%20and%20Mechanics/Attributes.md), [Character Creation](Rules%20and%20Mechanics/Character%20Creation.md), [Combat](Rules%20and%20Mechanics/Combat.md), [Competencies](Rules%20and%20Mechanics/Competencies.md), [Competency Assessment Approval](Rules%20and%20Mechanics/Competency%20Assessment%20Approval.md), [Construction](Rules%20and%20Mechanics/Construction.md), [Crafting](Rules%20and%20Mechanics/Crafting.md), [Disease](Rules%20and%20Mechanics/Disease.md), [Economics and Trade](Rules%20and%20Mechanics/Economics%20and%20Trade.md), [Factions and Followers](Rules%20and%20Mechanics/Factions%20and%20Followers.md), [Game Foundations](Rules%20and%20Mechanics/Game%20Foundations.md), [Injuries and Recovery](Rules%20and%20Mechanics/Injuries%20and%20Recovery.md), [Inventory Rules](Rules%20and%20Mechanics/Inventory%20Rules.md), [Investigation](Rules%20and%20Mechanics/Investigation.md), [Occupational Attribute Development](Rules%20and%20Mechanics/Occupational%20Attribute%20Development.md), [Occupations](Rules%20and%20Mechanics/Occupations.md), [Optional Rules](Rules%20and%20Mechanics/Optional%20Rules.md), [Property and Facilities](Rules%20and%20Mechanics/Property%20and%20Facilities.md), [Psychology](Rules%20and%20Mechanics/Psychology.md), [Resolution](Rules%20and%20Mechanics/Resolution.md), [Skills](Rules%20and%20Mechanics/Skills.md), [Social Interaction](Rules%20and%20Mechanics/Social%20Interaction.md), [Survival](Rules%20and%20Mechanics/Survival.md), [Time and Actions](Rules%20and%20Mechanics/Time%20and%20Actions.md), [Travel and Environment](Rules%20and%20Mechanics/Travel%20and%20Environment.md), [World Simulation](Rules%20and%20Mechanics/World%20Simulation.md).
+- **Attribute allocation data:** [occupation allocation CSV](Rules%20and%20Mechanics/Occupational_Attribute_Allocations_Rebalanced_Proposed.csv). Its filename keeps the supplied label; [Occupational Attribute Development](Rules%20and%20Mechanics/Occupational%20Attribute%20Development.md) approves it as the exclusive source.
+- **Game Master:** [Game Master Rules](Game%20Master/Game%20Master%20Rules.md), [Campaign Management](Game%20Master/Campaign%20Management.md), [NPCs](Game%20Master/NPCs.md).
+- **Inventory:** [Core Inventory](Inventory/Core%20Inventory.md), [Signal Lost Inventory](Inventory/Signal%20Lost%20Inventory.md), [Dead Zone Inventory](Inventory/Dead%20Zone%20Inventory.md).
+- **Cited setting records:** [Hazards and Animals](Worldbuilding/Hazards%20and%20Animals.md) (hazard and animal statistics), and settlement data where a rule cites it.
+
+## Supporting records
+
+[Character Creation Worksheet](Characters/Character%20Creation%20Worksheet.md), [Character Sheets](Characters/Character%20Sheets.md), [Pregenerated Characters](Characters/Pregenerated%20Characters.md), [Human Playtest (aid)](Game%20Master/Human%20Playtest.md), the [Migration Register](Migration%20Register.md) and [AGENTS.md](AGENTS.md).
+
+Adventures and Publications are derived content, not rules authorities. History and Worldbuilding are setting canon; apart from the cited records above they are outside this mechanical freeze.
+
+**Precedence.** Later dated, approved decisions govern earlier working text. Each file's controlling and superseding statements apply. Historical source citations are provenance, not rules.
+
+## Approval classifications
+
+The existing classifications apply unchanged: Approved; Proposed, marked (P) or PROPOSED; provisional or playtest required; held; historical or superseded. Freezing a Proposed or provisional rule fixes its text. It does not approve it or claim it is balanced.
+
+## Complete provisional mechanics retained
+
+By area; the status on each record governs.
+
+| Area | Existing status | Where |
+|---|---|---|
+| Universal resolution working rules | Delegated working rules, playtest required | [Resolution](Rules%20and%20Mechanics/Resolution.md) |
+| Creation age trade, language calibration | Playtest required | [Character Creation](Rules%20and%20Mechanics/Character%20Creation.md) |
+| Competency level standards, second application, credential procedure | Provisional playtest standards; the common rubric is approved | [Competencies](Rules%20and%20Mechanics/Competencies.md), [Advancement and Training](Rules%20and%20Mechanics/Advancement%20and%20Training.md) |
+| Combat (P) values, injury calibration, disease completing clock | Provisional or Proposed | [Combat](Rules%20and%20Mechanics/Combat.md), [Injuries and Recovery](Rules%20and%20Mechanics/Injuries%20and%20Recovery.md), [Disease](Rules%20and%20Mechanics/Disease.md) |
+| Load bands | Approved; numbers need playtest | [Inventory Rules](Rules%20and%20Mechanics/Inventory%20Rules.md) |
+| Dead Zone local candidates and 2051 commerce entries | Proposed | [Inventory Rules](Rules%20and%20Mechanics/Inventory%20Rules.md), inventory files |
+| Financing defaults, market limits and thresholds, price comparisons | Proposed | [Economics and Trade](Rules%20and%20Mechanics/Economics%20and%20Trade.md) |
+| Sale units, livestock biology, household production | Proposed | [Agriculture](Rules%20and%20Mechanics/Agriculture.md) |
+| Dead Zone supplemental subsistence B1 and B2 | Proposed, not approved for play; adds no executable rule | [Survival](Rules%20and%20Mechanics/Survival.md) |
+| Crafting recipes, packages and numerical detail | Working proposals | [Crafting](Rules%20and%20Mechanics/Crafting.md) |
+| Construction scale, crew valuation, materials and equipment | Proposed | [Construction](Rules%20and%20Mechanics/Construction.md) |
+| Property acquisition, small residences, facility capacity, rent and wage references | Proposed or provisional, not economically validated | [Property and Facilities](Rules%20and%20Mechanics/Property%20and%20Facilities.md) |
+| Investigation barrier, intrusion and operation procedures | Proposed, 2026-12-13 | [Investigation](Rules%20and%20Mechanics/Investigation.md) |
+| Travel applications and vehicle figures | Proposed or accepted as provisional | [Travel and Environment](Rules%20and%20Mechanics/Travel%20and%20Environment.md) |
+| Factions, followers, legal-value detail | Proposed where marked | [Factions and Followers](Rules%20and%20Mechanics/Factions%20and%20Followers.md), [Social Interaction](Rules%20and%20Mechanics/Social%20Interaction.md) |
+| Regional 0-6 indicator scale | Provisional; eligibility thresholds are approved | [World Simulation](Rules%20and%20Mechanics/World%20Simulation.md) |
+| Resolve, anomaly and preset coverage modules | Optional; provisional or draft where marked | [Optional Rules](Rules%20and%20Mechanics/Optional%20Rules.md) |
+| GM-02, GM-11, GM preparation aids, NPC numbers | Proposed or provisional | Game Master files |
+
+## Exclusions and deferred work
+
+- **Established exclusions:** the D8 hold on CO-BP-045 and its packages; held construction prices; real-property financing, which has no approved category; historical production dates for Dead Zone local items; excluded sensitive operational material, represented only by abstract game mechanics.
+- **Balance observations:** RF-21, RF-23, RF-24, RF-25, RF-28, RF-29, RF-78, RF-83 and the DR-11 to DR-13 observations await playtesting (RF-29 wording is subject to D-P5-01).
+- **Deferred:** the worldbuilding completeness audit; manuscripts, Quick Starts, adventures, artwork and layout; software; website; universal foundation extraction.
+- **Owner-managed:** human playtesting and physical print testing.
+
+## Change control once active
+
+A change to any controlling document, the allocation data or Rev5 needs explicit owner authorization, a Migration Register entry, verification of the affected dependencies and, when mechanics change, a new rules revision date. No rules are copied elsewhere and the repository is not reorganized.
+
+## Activation
+
+Activation needs the owner's explicit approval of all of the following, then a recording commit:
+
+1. D-P5-01.
+2. Formal Phase 5 closure and this freeze.
+3. **Authority cutover.** AGENTS.md rule 12 still says the original repository stays authoritative until the owner authorizes transfer, and README defers the switch. Approval should name this repository's `main` as the authoritative source for the paper game. Those statements would then be updated; the original repository is not changed.

@@ -3102,3 +3102,19 @@ Five-question completeness audit, authorized 2026-12-14. Baseline `be37fd31d92c8
 | Independent verification corrections P4-IV-001 to 003 | All three passed |
 
 Proposed and provisional classifications are unchanged. Phase 4 is not to be reopened or re-verified. The owner authorized Phase 5, Final Readiness and Rules Freeze, immediately after this closure.
+
+## Phase 5 findings and decision register
+
+Phase 5 authorized 2026-12-14. Records: [readiness](Phase%205%20Final%20Readiness%20Record.md), [freeze](Mechanical%20Rules%20Freeze%20Record.md). Phase 5 is not closed and the freeze is not active.
+
+| ID | Finding | Correction and acceptance | Status |
+|---|---|---|---|
+| P5-001 | Agriculture sections 9 and 11 presented settled household-production and RF-86 dependencies as open | Mark as first-recorded and name the superseding sections; no value changes | Resolved |
+| P5-002 | Pregenerated Characters context note said selection awaited approval | State the 2026-12-06 approval | Resolved |
+| P5-003 | Property and Facilities calls property maintenance not complete for publication readiness (RF-29) | Owner ruling D-P5-01, then wording matches it | Needs author decision |
+
+| ID | Question | Recommendation | Disposition |
+|---|---|---|---|
+| D-P5-01 | How should RF-29 stand at the freeze? | A: complete provisional rule, playtest required; replace the incompleteness wording; keep the threshold | Awaiting owner |
+
+**Phase 5 progress accounting (2026-12-14).** Outstanding at start: 0. New: 3. Resolved: 2. Reopened: 0. Outstanding at end: 1 (P5-003).
