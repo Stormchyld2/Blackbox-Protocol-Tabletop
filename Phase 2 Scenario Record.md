@@ -1,6 +1,6 @@
 # Phase 2 Scenario Record
 
-One result for each scenario named in the [Validation Matrix](Phase%202%20Validation%20Matrix.md). Desk checks from vault text on 2026-12-13; numbers are chosen inputs. Pass means each step has an input, a rule and an outcome. It does not mean balanced or playtested. "Proposed" marks a pass that depends on wording added in Phase 2 and awaiting the owner.
+One result for each scenario named in the [Validation Matrix](Phase%202%20Validation%20Matrix.md). Desk checks from vault text on 2026-12-13; numbers are chosen inputs. Pass means each step has an input, a rule and an outcome. It does not mean balanced or playtested. "Proposed" marks a pass that depends on wording added in Phase 2 and retained as Proposed. Rows affected by D-P2-01 to D-P2-11 were rechecked the same day.
 
 | WP | Scenario | Rule location | Input and outcome | Result |
 |---|---|---|---|---|
@@ -9,7 +9,7 @@ One result for each scenario named in the [Validation Matrix](Phase%202%20Valida
 | 1 | Group or assisted check | Resolution R02 | Skill 55, two helpers, difficult: 55 + 10 - 20 = 45 | Pass |
 | 1 | Skill base after permanent and temporary change | Attributes; Skills | Base 68 gives skill base 34; effective 68 over Base 65 keeps skill base 32 | Pass |
 | 1 | Untrained and trained general skill | Skills | Half Base alone, or half Base plus points | Pass |
-| 2 | Native creation in each era | Character Creation 7.1 | 17 native pregens recomputed; budgets 100/10, 100/15, 100/20 | Pass |
+| 2 | Native creation in each era | Character Creation 7.1; Occupations | 17 native pregens recomputed; budgets 100/10, 100/15, 100/20; primary allocation fixed (D-P2-09) | Pass |
 | 2 | Secondary background | Occupations | +10/+5/+5, 30 cap per skill, no attribute points | Pass |
 | 2 | Transitional or replacement character | Character Creation, transitional | Origin-era budgets once, then dated adaptation; no second grant | Pass |
 | 2 | Random generation | Attributes | Dice 12+16 gives 58 and 42; three pairs plus 45 = 345 | Pass |
@@ -22,7 +22,8 @@ One result for each scenario named in the [Validation Matrix](Phase%202%20Valida
 | 3 | Languages, G-099, G-100 | Competencies; Advancement | Hours and second application resolve | Pass |
 | 4 | Occupational kit totals | Inventory Rules; inventories | 704 totals recomputed | Pass |
 | 4 | Carry, drop, pack | Inventory Rules | Band recomputed at once on dropping or stowing | Pass |
-| 4 | Vehicle load | Travel and Environment, vehicle record | No approved cargo values: GM declares and records capacity | Pass (Proposed, D-P2-11) |
+| 4 | Vehicle load | Travel and Environment, vehicle cargo capacity | Pickup 1,500 lb: 1,490 lb loaded, a further 20 lb is refused; removed goods return to the carrier; unknown mass needs a recorded figure | Pass |
+| 4 | Unusual vehicle; encumbrance off | Same; Optional Rules | GM records figure and reason; with F17A off the table is a guide | Pass |
 | 4 | Restricted access | Economics and Trade; inventories | Code R needs the controlling authority before sale | Pass |
 | 4 | Kit item without a catalogue row | Inventory Rules | Handled by its own section; unlisted mass recorded when taken | Pass |
 | 5 | Initiative | Time and Actions 4.1 | D20 + IM; ties by score, Initiative, PER | Pass |
@@ -33,6 +34,7 @@ One result for each scenario named in the [Validation Matrix](Phase%202%20Valida
 | 5 | Reload | Combat, ammunition | 2 loads held, capacity 20: magazine holds no more than 2 | Pass |
 | 5 | Area effect | Combat F12B | 16 expected values recomputed | Pass |
 | 5 | Vehicle collision | Combat F12B | Road speed, D20 13: High, 5; Hull armor 1: 4 Hull; enclosed occupants Moderate: 4 | Pass |
+| 5 | Attack on a vehicle at engaged range | Combat F12B | Skill 55: 55 + 10 = 65, applied once | Pass (Proposed) |
 | 5 | NPC group and force conflict | Combat F12B, F12C | One minor NPC per hit; clash modifiers bounded | Pass (force clashes optional) |
 | 5 | Grappling | Combat, grappling | Hold on a winning success; tie keeps the hold; restraint is a further opposed check | Pass |
 | 5 | Chase | Combat, chases | Winner moves one band; tie or both fail: none; out of reach escapes | Pass |
@@ -44,15 +46,21 @@ One result for each scenario named in the [Validation Matrix](Phase%202%20Valida
 | 7 | Maintain, deteriorate, restore, value | Property and Facilities | Backlog, restoration and rent tables recomputed | Pass |
 | 8 | Production year with quarterly declaration | Agriculture | Four ceilings of 39.78; late work earns no credit | Pass |
 | 8 | Journey with a horse | Travel and Environment F19A | 36 quarts a day, 144 over four days; load band reapplied per leg | Pass (mounted numbers Proposed) |
+| 8 | Vehicle journey | F19B | 180 km highway 2 h; same distance in bad weather moves to ordinary road, 3 h; 60 km damaged road 2 h | Pass |
 | 8 | Food and water shortage | Survival | Whole-day lookup at water 2/3/5 and food 4/7/21 | Pass |
 | 8 | Exposure and illness clock | Disease | Six-segment clocks; one moves each week; ends when containment fills | Pass (values provisional) |
-| 9 | Social approach and legal consequence | Social Interaction | Ladder step, standing change, legal clock | Pass (clock Proposed) |
+| 8 | Infection check in crowded quarters | Disease | D-08 exposure: one Standard check; success avoids; staying put adds no second check | Pass |
+| 8 | Wound infection | Disease D-04 | Two failed treatments: daily intervals continue; third succeeds: two intervals, then ends; progress in them ends it at once | Pass |
+| 8 | Treatment limits | Disease | One interval left and success: ends at zero, never below; second success changes nothing; D-03 halves harm only | Pass |
+| 9 | Social approach and legal consequence | Social Interaction | Serious case: 6-segment clock, one judgment when full; settlement at 3 closes it | Pass (clock Proposed) |
 | 9 | Missed clue; barrier, intrusion, operation | Investigation | Second route available; alert moves only on plausible detection | Pass (Proposed) |
 | 9 | Faction project and standing | Factions and Followers | Tiers 4/6/8/12; 5-step gives no automatic tier | Pass |
+| 9 | Split with a disputed asset; unpaid-work wage | Same | Asset unusable until named authority decides; recorded wage first, then level table | Pass (Proposed) |
 | 9 | Persistent-world turn and era transition | World Simulation | Indicators clamp 0 to 6; an event resolves once per instant; eligibility does not force transition | Pass (limits Proposed) |
-| 10 | Each preset and module alone | Optional Rules F28.9 | Needs, conflicts and fallback listed for each | Pass (some fallbacks Proposed) |
+| 10 | Each preset and module alone | Optional Rules F28.9 | 27 rows, each with needs, limits and fallback | Pass (some fallbacks Proposed) |
+| 10 | Clocks off at legal step 5 | Same | GM declares milestone count, records each, applies the judgment when reached | Pass (Proposed) |
 | 10 | Dependent and incompatible pairs, mid-campaign change | Optional Rules | Means excludes cash and F18B; individual excludes Team Resolve; change at a boundary keeps history | Pass |
 | 10 | Resolve points | Optional Rules F28A | Empty cannot spend; capped at 3; refresh raises to 2 | Pass (module Proposed) |
-| 11 | Walkthrough per era; era transition | [Walkthroughs](Phase%202%20Walkthroughs.md) | All complete | Pass |
+| 11 | Walkthrough per era; era transition | [Walkthroughs](Phase%202%20Walkthroughs.md) | All complete; no walkthrough uses a changed vehicle speed or EQ-146 | Pass |
 
 No scenario is recorded as failed or blocked.

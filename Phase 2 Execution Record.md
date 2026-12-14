@@ -4,7 +4,7 @@ Continuation record for Phase 2 mechanical validation (authorized 2026-12-13). R
 
 ## Continuation point
 
-All eleven work packages are executed and the deliverables are written. Nothing remains to execute. Waiting on the owner: decisions D-P2-01 to D-P2-11 and Phase 2 closure. See [Phase 2 Verification Handoff](Phase%202%20Verification%20Handoff.md).
+Author decisions D-P2-01 to D-P2-11 are implemented and verified (rule commit `97e26c7`). Nothing remains to execute. Phase 2 stays open pending independent Codex verification, which the owner will call for later, and formal owner approval. See [Phase 2 Verification Handoff](Phase%202%20Verification%20Handoff.md).
 
 ## Work packages
 
@@ -22,7 +22,7 @@ All eleven work packages are executed and the deliverables are written. Nothing 
 | 10 Optional rules and GM procedures | Complete | see git log |
 | 11 Cross-era desk walkthroughs | Complete | see git log |
 
-Latest commit before this record: `15e98bb5c6a79b540f99555e81d42ca7aad1f80b`.
+Latest commit before this record: `97e26c7fe832721d38894dbd3fb7cac6e7126dca`.
 
 ## Verification evidence
 
@@ -51,7 +51,7 @@ Checks were run as desk walkthroughs and arithmetic recomputation. No human play
 ### WP4
 
 - Band boundaries: exactly 50, 75 and 100 percent stay in the lower band; capacity examples for STR 30, 50 and 80 and the 1,058 oz boundary recomputed.
-- All 352 occupations, ordinary and well-supported totals (mass in ounces and kilograms, price range) recomputed from catalogue items; 704 totals match. EQ-146 remains unpriced in O-080 as recorded.
+- All 352 occupations, ordinary and well-supported totals (mass in ounces and kilograms, price range) recomputed from catalogue items; 704 totals match. EQ-146 was unpriced at that check; D-P2-01 priced it later (see Author decisions).
 - Seven era pregen kit masses recomputed from the heaviest catalogue model.
 
 ### WP5
@@ -93,6 +93,15 @@ Checks were run as desk walkthroughs and arithmetic recomputation. No human play
 ### WP11
 
 - One walkthrough per era and one era transition recorded in Phase 2 Walkthroughs.md; earlier scenario findings PP-003, PP-004, PP-010 and PP-011 regression-checked against Human Playtest.
+
+### Author decisions (2026-12-13, commit 97e26c7fe832721d38894dbd3fb7cac6e7126dca)
+
+- D-P2-01: (6000, 18000) cents for 96 oz scaled to 60 oz = 3750 to 11250, rounded to 4000 to 12000; midpoint 8000. O-080 totals 16500–49000 and 24500–72000 plus the kit give $205–$610 and $285–$840. Shared product and listing counts 2,060 and 2,146.
+- D-P2-03: 15 quick-reference journey rows recomputed as distance / speed.
+- D-P2-06: no automatic-infection wording remains; D-08 contagion reads Standard (0).
+- D-P2-09: 346 fixed profiles carry the fixed label; six status-only profiles choose once. The existing documented, GM-approved listed alternative skill is kept.
+- D-P2-11: every vehicle in the F12B Hull table has a cargo row; EQ-117 trailer added.
+- Delegated choices: highway 90 km/h; farm tractor 20/10 km/h; off-road 5 km/h; cargo figures; default treatment once per illness; one exposure per continuous condition.
 
 ## Carried to later phases
 

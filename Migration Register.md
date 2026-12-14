@@ -2888,21 +2888,25 @@ Maintained during Phase 2 execution (authorized 2026-12-13). This is the single 
 | P2-031 | 11 | Medium | Monthly income ladder gives bands with no way to choose the figure | Proposed: player proposes, GM agrees, recorded | Resolved | Economics and Trade F18A section 0 |
 | P2-032 | 11 | Medium | Listed primary allocation called Suggested while creation treats occupational points as mandatory | Proposed interim reading; author decision D-P2-09 | Resolved | Occupations overview |
 | P2-033 | 4 | Medium | Vehicle cargo had a record field but no value and no procedure for loading | Proposed: GM declares and records capacity | Resolved | Travel and Environment, vehicle record format |
+| P2-034 | 10 | Medium | Optional module closure table left a named clock procedure (legal step 5, outbreak) undefined with F23 off, and omitted F11 delay/ready, F13A, minor NPC groups and F15C | Fallbacks completed and four rows added under D-P2-08 | Resolved | Optional Rules closure table; 97e26c7 |
+| P2-035 | 9 | Low | Phase 2 legal clock wording omitted the 4-segment minor size and gave no basis for judgment | Sizes 4/6/8 as in the step 5 row; judgment rests on recorded evidence and hearing results | Resolved | Social Interaction, Legal clocks; 97e26c7 |
 
-Progress: open at Phase 2 start 0; new 33; resolved 33; reopened 0; open now 0.
+Progress: open at Phase 2 start 0; new 35; resolved 35; reopened 0; open now 0.
 
 ### Author decisions
 
-| ID | Question | Interim handling | Affects |
+Answered by the author on 2026-12-13.
+
+| ID | Question | Disposition | Affects |
 |---|---|---|---|
-| D-P2-01 | EQ-146 Veterinary field kit has no dollar price (deliberately unset). Set a Core and Signal Lost price? | Issued with O-080 as a kit item; no dollar price is invented; Dead Zone uses its recorded 5.62 BVU | Inventory Rules DR-17; O-080 kit; WP4, WP6 |
-| D-P2-02 | Confirm or change the difficulty for attacking a vehicle at engaged range (no approved value existed). | Proposed: +10, the same as near | Combat F12B section 4; WP5 |
-| D-P2-03 | Confirm F19B speeds over the older travel table. F19B gives 60 km/h on an intact road; the older table gave 60 mph on a highway. Should motorway travel be faster than 60 km/h? | F19B governs | Travel and Environment; WP8 |
-| D-P2-04 | Confirm the D-04 wound infection procedure | Proposed: daily until a successful Medicine check, then two further intervals | Disease section 5; WP8 |
-| D-P2-05 | Confirm the default result of a successful illness treatment where none is stated | Proposed: shortens by 1 interval; D-09 within 3 days prevents onset | Disease section 5; WP8 |
-| D-P2-06 | Confirm how D-08 infection works in crowded quarters | Proposed: no roll, exposure infects; standard check elsewhere | Disease section 5; WP8 |
-| D-P2-07 | Confirm the WP9 Proposed clarifications: alert states, heist preparation step, legal clock, helper wage fallback, faction splits, indicator and trigger limits | Proposed text in place | Investigation, Social Interaction, Factions, World Simulation; WP9 |
-| D-P2-08 | Confirm the Proposed fallbacks in the optional module closure table, in particular no load penalty when F17A encumbrance is off | Table in place, fallbacks marked Proposed | Optional Rules F28.9; WP10 |
-| D-P2-09 | Is the listed primary skill allocation fixed, or may the player respread it? | Listed spread applies unless the GM approves another of the same total | Occupations; WP2, WP11 |
-| D-P2-10 | How is one income figure chosen inside a ladder band? | Player proposes, GM agrees (Proposed) | Economics and Trade; WP11 |
-| D-P2-11 | Set vehicle cargo values, or keep GM-declared capacity? | GM declares and records (Proposed) | Travel and Environment; WP4 |
+| D-P2-01 | EQ-146 dollar price | Implemented: $40–$120, reference 8000 cents, Core and Signal Lost; DZ 5.62 BVU unchanged; O-080 totals updated | Inventory Rules; inventories; Character Creation |
+| D-P2-02 | Attack on a vehicle at engaged range | Retained: +10, still Proposed. Consistent with R03: one difficulty step applied once, target clamped 1–99 | Combat F12B section 4 (no change) |
+| D-P2-03 | Travel speeds | Implemented: F19B controls; highway 90, ordinary road 60, damaged 30, open rough 10 km/h; older mph tables removed or converted | Travel and Environment |
+| D-P2-04 | Wound infection | Accepted and completed: one check a day until success, then two intervals; no natural end while untreated | Disease section 5 |
+| D-P2-05 | Default illness treatment | Accepted: removes one interval once per illness; specific treatments take precedence; no negative count | Disease section 5 |
+| D-P2-06 | Skin infestation in crowded quarters | Implemented: automatic infection removed; Standard (0) CON infection check | Disease catalogue and section 5 |
+| D-P2-07 | Campaign procedures | Reviewed and retained as Proposed; legal clock (P2-035), wage fallback, splits/mergers and blocked events completed | Investigation; Social Interaction; Factions and Followers; World Simulation |
+| D-P2-08 | Optional module fallbacks | Accepted; table reviewed and completed (P2-034) | Optional Rules F28.9 |
+| D-P2-09 | Starting skill points | Implemented: primary allocation fixed; 346 profiles reworded | Occupations; Character Creation; Pregenerated Characters; Human Playtest |
+| D-P2-10 | Income | Implemented: player proposes, GM approves within the band, amount recorded | Economics and Trade |
+| D-P2-11 | Vehicle cargo | Implemented: abstract capacity by category, recorded GM exceptions, inventory accounting | Travel and Environment; Combat |

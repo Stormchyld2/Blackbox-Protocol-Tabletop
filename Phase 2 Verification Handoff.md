@@ -1,26 +1,124 @@
 # Phase 2 Verification Handoff (for Codex)
 
-Phase 2 was executed on 2026-12-13 under the owner's authorization. **It is not closed. Phase 3 has not begun.**
+Updated 2026-12-13 after the author's decisions. **Phase 2 is open. Phase 3 has not begun.** The owner will call for Codex verification later; nothing here requires it now.
+
+- Baseline: `610bedd0e4ea2c28ea7cf1d838fe2cf4007fac08`
+- Decision remediation: `97e26c7fe832721d38894dbd3fb7cac6e7126dca`
+- Earlier Phase 2 work: commits `387f5e1` to `610bedd` (`git log --grep "Phase 2"`)
 
 ## Read in this order
-1. [Validation Matrix](Phase%202%20Validation%20Matrix.md): criteria and results by work package.
-2. [Scenario Record](Phase%202%20Scenario%20Record.md): one result per matrix scenario.
-3. [Migration Register](Migration%20Register.md), "Phase 2 findings and decision register": 33 findings, 11 decisions.
+1. [Validation Matrix](Phase%202%20Validation%20Matrix.md): criteria and results.
+2. [Scenario Record](Phase%202%20Scenario%20Record.md): one result per scenario.
+3. [Migration Register](Migration%20Register.md), "Phase 2 findings and decision register".
 4. [Walkthroughs](Phase%202%20Walkthroughs.md) and [Execution Record](Phase%202%20Execution%20Record.md): evidence.
 
-## What independent verification should test
-- Reproduce a sample of the arithmetic in the Execution Record. The check scripts were not committed, so recompute from the text.
-- Read each correction against its source. Work packages were committed separately on `main`; `git log --grep "Phase 2"` lists them.
-- Challenge every "Pass (Proposed)" line: confirm the new wording adds no more than the gap needed and is labelled.
-- The Scenario Record entries are desk readings by the same agent that made the corrections. Treat them as claims to test, especially WP5 grappling, chase, surprise and collision.
-- Confirm no approval status was raised and no Phase 1 item was reopened.
+## Author decisions: final disposition
+
+| ID | Question | Disposition | Affects |
+|---|---|---|---|
+| D-P2-01 | EQ-146 dollar price | Implemented: $40–$120, reference 8000 cents, Core and Signal Lost; DZ 5.62 BVU unchanged; O-080 totals updated | Inventory Rules; inventories; Character Creation |
+| D-P2-02 | Attack on a vehicle at engaged range | Retained: +10, still Proposed. Consistent with R03: one difficulty step applied once, target clamped 1–99 | Combat F12B section 4 (no change) |
+| D-P2-03 | Travel speeds | Implemented: F19B controls; highway 90, ordinary road 60, damaged 30, open rough 10 km/h; older mph tables removed or converted | Travel and Environment |
+| D-P2-04 | Wound infection | Accepted and completed: one check a day until success, then two intervals; no natural end while untreated | Disease section 5 |
+| D-P2-05 | Default illness treatment | Accepted: removes one interval once per illness; specific treatments take precedence; no negative count | Disease section 5 |
+| D-P2-06 | Skin infestation in crowded quarters | Implemented: automatic infection removed; Standard (0) CON infection check | Disease catalogue and section 5 |
+| D-P2-07 | Campaign procedures | Reviewed and retained as Proposed; legal clock (P2-035), wage fallback, splits/mergers and blocked events completed | Investigation; Social Interaction; Factions and Followers; World Simulation |
+| D-P2-08 | Optional module fallbacks | Accepted; table reviewed and completed (P2-034) | Optional Rules F28.9 |
+| D-P2-09 | Starting skill points | Implemented: primary allocation fixed; 346 profiles reworded | Occupations; Character Creation; Pregenerated Characters; Human Playtest |
+| D-P2-10 | Income | Implemented: player proposes, GM approves within the band, amount recorded | Economics and Trade |
+| D-P2-11 | Vehicle cargo | Implemented: abstract capacity by category, recorded GM exceptions, inventory accounting | Travel and Environment; Combat |
+
+## Findings
+
+33 original findings (P2-001 to P2-033) and two added during decision remediation (P2-034, P2-035). All 35 are resolved; none reopened. Full deficiency and evidence text is in the Migration Register. Where an original correction was interim wording, the decision above now governs.
+
+| ID | WP | Verified resolution |
+|---|---|---|
+| P2-001 | 1 | Point to the owning files; no pending pointer remains |
+| P2-002 | 1 | Cross-reference the cap from R03 |
+| P2-003 | 2 | State it in the controlling creation rule |
+| P2-004 | 2 | Match the catalogue; totals unchanged |
+| P2-005 | 3 | State the completed, checked position; keep classifications |
+| P2-006 | 3 | Remove the stale pending statement |
+| P2-007 | 4 | 63 lb 6 oz, 94.8 percent |
+| P2-008 | 4 | Cite C prime |
+| P2-009 | 4 | State how mass is recorded, following the EQ-118 handling; labelled Proposed |
+| P2-010 | 5 | Engaged uses the near value (+10), labelled Proposed |
+| P2-011 | 6 | GM sheet shows the F18C states; old ranges marked superseded |
+| P2-012 | 6 | Point to the in-file sections |
+| P2-013 | 7 | Show ladder crews 4, 8 and 12 to 20 |
+| P2-014 | 7 | State 35 percent for a residence and about 11 percent for the barn |
+| P2-015 | 7 | 22.5 |
+| P2-016 | 8 | F19B governs where it gives a speed, as F19D and the later approval state; older table kept for other modes |
+| P2-017 | 8 | Add the cell |
+| P2-018 | 8 | Proposed procedure reconciling both |
+| P2-019 | 8 | Proposed default: shorten by 1 interval |
+| P2-020 | 8 | Proposed: exposure in crowded quarters infects |
+| P2-021 | 8 | Point to section 17 |
+| P2-022 | 9 | Remove the stale references |
+| P2-023 | 9 | Proposed clarification: Noticed definition, return to Quiet, one difficulty step |
+| P2-024 | 9 | Proposed legal clock procedure |
+| P2-025 | 9 | Proposed fallback to a comparable recorded wage |
+| P2-026 | 9 | Proposed single-owner procedure |
+| P2-027 | 9 | Proposed clamp and once-per-instant rule |
+| P2-028 | 10 | Compiled closure table from the owning rules; unstated fallbacks marked Proposed |
+| P2-029 | 10 | Correct the reference |
+| P2-030 | 11 | List all six |
+| P2-031 | 11 | Proposed: player proposes, GM agrees, recorded |
+| P2-032 | 11 | Proposed interim reading; author decision D-P2-09 |
+| P2-033 | 4 | Proposed: GM declares and records capacity |
+| P2-034 | 10 | Fallbacks completed and four rows added under D-P2-08 |
+| P2-035 | 9 | Sizes 4/6/8 as in the step 5 row; judgment rests on recorded evidence and hearing results |
+
+## Files changed by the decision remediation (`97e26c7`)
+
+- Characters/Pregenerated Characters.md
+- Game Master/Human Playtest.md
+- Inventory/Core Inventory.md
+- Inventory/Signal Lost Inventory.md
+- Rules and Mechanics/Character Creation.md
+- Rules and Mechanics/Combat.md
+- Rules and Mechanics/Disease.md
+- Rules and Mechanics/Economics and Trade.md
+- Rules and Mechanics/Factions and Followers.md
+- Rules and Mechanics/Inventory Rules.md
+- Rules and Mechanics/Investigation.md
+- Rules and Mechanics/Occupations.md
+- Rules and Mechanics/Optional Rules.md
+- Rules and Mechanics/Social Interaction.md
+- Rules and Mechanics/Travel and Environment.md
+- Rules and Mechanics/World Simulation.md
+
+The record files (this handoff, the matrix, scenario record, execution record and register) are in the commit that follows it.
+
+## Scenarios needing independent verification
+
+- Vehicle load at, under and over capacity; trailer; GM exception; encumbrance off.
+- Highway, ordinary and damaged road journeys, including the one-row weather shift; no speed stacking.
+- D-04 untreated, failed then successful treatment, and both ending paths.
+- Default treatment: once only, never below zero, specific treatments first.
+- D-08 exposure, repeated exposure and the single infection check.
+- Legal clock at each severity; each closure table row against its owning rule, especially clocks, F20A and F17A off.
+- Creation with a secondary background that exceeds the 30 cap, and a status-only profile.
+- O-080 kit totals and the 2,060 / 2,146 counts.
+
+## Delegated choices to challenge
+
+Highway 90 km/h; farm tractor 20 and 10 km/h; off-road difficult terrain 5 km/h; all cargo and passenger figures; default treatment once per illness; one exposure per continuous condition; the GM-approved listed alternative skill kept alongside fixed allocations; EQ-146 price of $40–$120.
+
+## Evidence that can be reused
+
+Everything in the Execution Record not touched by these decisions: resolution bands, pregenerated characters, competency graph, kit totals other than O-080, combat tables, economy, recipes, agriculture, survival and NPC tables. Do not repeat the full validation.
 
 ## Known limits, not counted as findings
-- No human playtest, print test or balance judgment.
-- Source files still list software gates (atomic transactions, concurrent writers) and publication gates. They are outside a paper rules check.
-- Balance questions recorded in Property and Facilities (RF-69 to RF-74, farming returns against wages) remain for publication review.
-- Historical links to documents that were not migrated remain, mostly in History.
-- The supplementary creation worksheet named in Character Creation 7.1.16 belongs to Phase 3.
 
-## Closure recommendation
-**Recommend approval of Phase 2 closure after (1) independent verification and (2) the owner's answers to D-P2-01 to D-P2-11.** Every finding has a correction in the text and no scenario is failed or blocked. Several corrections are Proposed wording, so closing before the decisions would leave them as playtest defaults. That is allowed by the governance only if the owner says so.
+- No human playtest, print test or balance judgment.
+- The check scripts were not committed; recompute from the text. Scenario entries are desk readings by the agent that made the corrections.
+- Software and publication gates listed in source files are outside a paper rules check.
+- Balance questions RF-69 to RF-74 and farming returns remain for publication review.
+- Historical links to documents not migrated remain, mostly in History.
+- The supplementary creation worksheet in Character Creation 7.1.16 belongs to Phase 3.
+
+## Remaining blockers
+
+None. Closure needs independent verification and the owner's formal approval.
