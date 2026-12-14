@@ -21,7 +21,7 @@ GM selects plausible objective, verifies resources/access, declares action, time
 **Project reference (the restated §8.4 rule, F16 and Optional Rules).** The named targets are 4 steps for a minor project, 6 significant, 8 major and 12 regional. A regional project uses the major standing tier. For another positive target, such as five, the step count alone supplies no standing tier. Use F16 judgment on the evidenced benefit or harm to each audience. Record the event once on the shared F24 timeline. Do not count a check, project completion and an era change as separate awards for the same effect. Retain the existing record through a transition.
 
 ## Change and continuity
-Cooperation, disputes, succession, split, merger, dissolution and rebuilding record provenance and asset transfers atomically; no duplicated membership/stock. Membership may overlap when fiction permits, but labor hours cannot. Standard goals/attitudes; Advanced projects/resources/clocks; Simulation internal divisions and regional competition. Example two communities negotiate shared service capacity without compulsory conflict. Faction sheet, relationship map and event tracker. F36 tests agency, pacing and bookkeeping.
+Cooperation, disputes, succession, split, merger, dissolution and rebuilding record provenance and complete each asset transfer in one step; no duplicated membership/stock. Membership may overlap when fiction permits, but labor hours cannot. Standard goals/attitudes; Advanced projects/resources/clocks; Simulation internal divisions and regional competition. Example two communities negotiate shared service capacity without compulsory conflict. Faction sheet, relationship map and event tracker.
 
 ## Factions and other rules
 

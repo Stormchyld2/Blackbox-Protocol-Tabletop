@@ -60,8 +60,8 @@ Exact probability propagation from skill50 with independent eligible marks:
 
 Diminishing gains near cap are intentional. At40 hours per downtime mark, 100 marks represent4000 active hours if all earned through downtime, not calendar time. Scenario marks have no fixed hour conversion. Attribute expected gain at80 is0.20 per eligible monthly checkpoint; no guaranteed increase. Adaptation10 normally needs two distinct milestones and at least16 active hours, subject to equivalent field evidence. No numerical tuning justified by arithmetic alone; F36 must observe pacing, participation, time competition, career access and incentives. No human sessions performed.
 
-## 9. Acceptance and dependencies
-F10 mechanical reference reconciles F07–F09; F11 time economy, F13 recovery, F16 reputation, F23 factions and F24 persistent world supply related rules. No duplicate mechanics or source catalogue edits. Semantic acceptance held for F08/F09; human playtesting remains outstanding.
+## 9. Related rules
+F10 mechanical reference reconciles F07–F09; F11 time economy, F13 recovery, F16 reputation, F23 factions and F24 persistent world supply related rules. No duplicate mechanics or source catalogue edits.
 
 ## 10. Validation addendum
 Deficit bands 0/5/10/15/20/25; apply only largest relevant deficit, never stack overlapping contexts. Five distinct milestones can clear25; no four-milestone cap or surplus credit. Successor relationships may carry forward only where independently credible and accepted, not inherited trust automatically. Retirement/status changes require player agreement where applicable.
@@ -274,8 +274,6 @@ Corrections follow F10 "Post-play corrections". A missing roll leaves the entry 
 
 Pace figures in section 3 stay Proposed observations for F36.
 
-**Acceptance.** Not playtested; F36 must test pace and record keeping. No human sessions performed.
-
 
 ---
 
@@ -327,12 +325,8 @@ Log actual available time after sleep, work, survival obligations, travel safety
 ## Certification and safeguards
 Hours make a character **eligible for assessment**, not automatically proficient. Sequential target levels, supporting prerequisites or approved target-specific equivalency, tools, resources, supervision, demonstrations and assessments still apply. No clinical, engineering, legal or professional authorization is inferred from game training. Mandatory non-discountable supervised or credential durations remain actual elapsed requirements and are not multiplied. Failed assessments retain eligible credited hours and require corrective practice. CDR awards, competency task bonuses, slot thresholds and removal of global CDR eligibility gates are unchanged. Occupational starting grants are unchanged. Project capacity and pause/resume rules remain unchanged.
 
-## Acceptance and tests
-Verify base and multiplier boundaries, no double counting, mission/downtime cases, cap at 2.0, retained hours on pause/failure, supervised-duration exception, occupational grants, CDR parity and six pregens. Review 1–3 month, 6–12 month and multi-year calendars with resource availability and compare c6/c7 attainment. Cross-source checks and human playtests are not claimed complete.
-
-
 ## Open-learning parity
-The same hour targets and credit multipliers apply to independently acquired competencies. Independent study earns 1.00×; documented qualifying independent field application may earn 1.50×. The 1.75× and 2.00× modes require the specified mentorship or intensive structure. See `Mechanics/Characters/OPEN-LEARNING-TRAINING-RULES-2026-11-26.md`.
+The same hour targets and credit multipliers apply to independently acquired competencies. Independent study earns 1.00×; documented qualifying independent field application may earn 1.50×. The 1.75× and 2.00× modes require the specified mentorship or intensive structure.
 
 
 ---
