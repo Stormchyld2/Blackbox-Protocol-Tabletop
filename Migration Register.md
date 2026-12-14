@@ -3046,13 +3046,13 @@ Five-question completeness audit, authorized 2026-12-14. Baseline `be37fd31d92c8
 | P4-005 | Twenty subject files still carried "Migration draft / in progress" headers after Phase 1 closure | Status words removed; approval and playtest statements kept | Resolved |
 | P4-006 | Creation point budgets appeared only at the end of Character Creation, not in the creation sequence | Added a summary table at the start of the sequence; values unchanged | Resolved |
 | P4-007 | References to GM-15 (desk reference), absent from this edition | Pointed to GM-01; edition note added to Human Playtest | Resolved |
-| P4-008 | GM-02 (encounter danger guidance) was cited but never transferred. Dead pointers removed; the GM guidance itself is still missing | Needs author decision D-P4-01 | Open |
+| P4-008 | GM-02 (encounter danger guidance) was cited but never transferred. Dead pointers removed; the GM guidance itself is still missing | Needs author decision D-P4-01 | Resolved: GM-02 written as Proposed guidance (D-P4-01) |
 | P4-009 | Play rule files carried software and audit apparatus: dated verification and handoff notes, open-gate lists about concurrent writers and rollback, and about 14,000 words of module inventories and publication audit inside Optional Rules (AGENTS rule 15) | Notes rewritten as short play rules in eight files; the audit blocks moved verbatim to `F28 Reconciliation Record.md` | Resolved |
 | P4-010 | Blank lines split tables in Optional Rules and Hazards and Animals, so later rows did not print as table rows | Rows rejoined | Resolved |
 | P4-011 | Hazards and Animals repeated the severity word forty times ("high High profile") | Duplicate words removed | Resolved |
 | P4-012 | Seven rule files still said final reconciliation was pending after Phases 1 to 3 closed it | Sentences removed | Resolved |
 | P4-013 | Agriculture still called the seasonal allocation rule missing although D11 supplies it; the Survival subsistence analysis still called RF-75 to RF-77 open although F20D closed them | Both now point to the governing later rule | Resolved |
-| P4-014 | Core resale: item-for-item counteroffer scope, listing visibility, other characters' participation and listing reservations are stated as unresolved | Needs author decision D-P4-02 | Open |
+| P4-014 | Core resale: item-for-item counteroffer scope, listing visibility, other characters' participation and listing reservations are stated as unresolved | Needs author decision D-P4-02 | Resolved: Core listing procedure added to F18 (D-P4-02) |
 | P4-015 | The character sheet record list showed the combat quick reference as not yet produced (carried from Phase 3) | Added a summary of existing rules to Combat and linked it | Resolved |
 | P4-016 | Play rules named data files absent from the vault as their authority or record: inventory catalogues, water vessels and animal water, food energy and price records, crafting plan and data, starting packages. Crafting also still carried review and acceptance lists | Pointed to the tabletop tables and the three inventory files; crafting notes rewritten as rules | Resolved |
 | P4-017 | Software test and acceptance wording remained in Optional Rules, Advancement, World Simulation and Factions | Rewritten as table rules (preset-change continuity kept) or removed | Resolved |
@@ -3060,15 +3060,32 @@ Five-question completeness audit, authorized 2026-12-14. Baseline `be37fd31d92c8
 | P4-019 | Four history files opened by calling themselves unfinished migrations pending reconciliation | Replaced with a status and use statement; entry statuses unchanged | Resolved |
 | P4-020 | Rules still pointed to old-repository folders as sources of detail, and README barred GM material that AGENTS rule 13 permits | Pointers removed or replaced with tabletop files; README aligned with AGENTS | Resolved |
 | P4-021 | Creation, occupation and competency rules still announced pending examples, reconciliation, review and assessment material that exists or has no mechanical effect | Reworded to state what applies | Resolved |
-| P4-022 | The README destination plan names subject files and two adventures that do not exist (Encounters, Factions, Countries and Regions, Notable People, Technology and Culture, Fractured Authority, Dead Air) | Awaiting D-P4-04; not written, since the plan is marked unfrozen and empty placeholders are barred | Open |
+| P4-022 | The README destination plan names subject files and two adventures that do not exist (Encounters, Factions, Countries and Regions, Notable People, Technology and Culture, Fractured Authority, Dead Air) | Awaiting D-P4-04; not written, since the plan is marked unfrozen and empty placeholders are barred | Resolved: roadmap and item-by-item disposition in README (D-P4-04) |
+| P4-023 | Play text relied on a calculation tool: livestock seasonal shares, and notes on floor-area shares and a reference run | Tool references removed; livestock figures stated as annual with the existing seasonal peaks as GM guidance | Resolved |
+| P4-024 | Player-facing history carried editorial notes naming GM-only matters (firewall register for named people; a project name in a corporate safeguard; a hint at one person's earlier career) | Notes placed inside GM-only markers or trimmed; no canon changed | Resolved |
 
 ### Phase 4 author decisions
 
 | ID | Question | Options | Recommendation |
 |---|---|---|---|
 | D-P4-01 | How should the GM judge encounter danger, given that GM-02 is absent? | A: draft a short abstract qualitative warning guide, marked Proposed. B: authorize a read of the source GM-02. C: accept the omission | A: stays inside the abstract game and needs no other repository |
-| D-P4-02 | How are Core resale listings handled (who sees them, who may answer, reservations, item counteroffers)? | A: the GM decides each at the time of listing, stated in one paragraph. B: draft a full listing procedure, marked Proposed. C: remove the resale listing feature | A: needs no new mechanic |
-| D-P4-03 | Does the wage-only household shortfall (RF-22) stand as intended Dead Zone hardship? | A: yes, recorded as intended setting pressure. B: recalibrate wages or food values | A: matches your approved subsistence intent (DR-26 Option A) and changes no value |
-| D-P4-04 | The README destination plan lists files that do not exist: Encounters, Factions, Countries and Regions, Notable People, Technology and Culture, the adventures Fractured Authority and Dead Air, and four Publications | A: treat them as outside tabletop completeness (recommended; the plan is marked an unfrozen working plan) / B: require named ones to be written | Open |
 
-**Phase 4 progress accounting (2026-12-14).** Opening findings 0; discovered 22 (P4-001 to P4-022); resolved 19; reopened 1 (the P4-001 repair, corrected as P4-018); remaining 3 (P4-008, P4-014, P4-022). Decisions awaiting the author: D-P4-01 to D-P4-04. D-P4-03 reuses RF-22. Phase 3 dispositions recorded and not reopened.
+D-P4-01: approved 2026-12-14 (A); implemented.
+
+| D-P4-02 | How are Core resale listings handled (who sees them, who may answer, reservations, item counteroffers)? | A: the GM decides each at the time of listing, stated in one paragraph. B: draft a full listing procedure, marked Proposed. C: remove the resale listing feature | A: needs no new mechanic |
+
+D-P4-02: approved 2026-12-14 (A, with a default procedure); implemented.
+
+| D-P4-03 | Does the wage-only household shortfall (RF-22) stand as intended Dead Zone hardship? | A: yes, recorded as intended setting pressure. B: recalibrate wages or food values | A: matches your approved subsistence intent (DR-26 Option A) and changes no value |
+
+D-P4-03: approved 2026-12-14 (A; RF-22 closed); implemented.
+
+| D-P4-04 | The README destination plan lists files that do not exist: Encounters, Factions, Countries and Regions, Notable People, Technology and Culture, the adventures Fractured Authority and Dead Air, and four Publications | A: treat them as outside tabletop completeness (recommended; the plan is marked an unfrozen working plan) / B: require named ones to be written | Approved 2026-12-14 (A, with item-by-item review); implemented |
+
+**Phase 4 progress accounting (2026-12-14, after author decisions).** Carried in: 1 (RF-22). Discovered in Phase 4: 24 (P4-001 to P4-024). Resolved: 25. Reopened: 1 (the P4-001 repair, corrected as P4-018). Remaining: 0. D-P4-01 to D-P4-04 are approved and implemented. Independent verification is outstanding and Phase 4 is not formally closed.
+
+### Carried outside Phase 4
+
+**Earlier economic observations.** RF-21, RF-23, RF-24, RF-25, RF-28, RF-78, RF-83 and the DR-11 to DR-13 observations keep the status recorded in the rules. They concern balance and need playtesting; they are not counted as Phase 4 findings. RF-78 now has a note in Survival that crew cost figures are wages only.
+
+**Worldbuilding completeness audit (author-approved, after Phase 5).** Not performed. In scope then: end-to-end reading of history and setting for continuity; Factions, Countries and Regions, Notable People, and Technology and Culture coverage; details marked as remaining to be developed; Meridian Accords instruments and signatories; completeness of the GM Secret History; overlapping organization accounts and name screening.

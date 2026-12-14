@@ -216,7 +216,7 @@ A state moves only when a factor changes by a recorded fact: a founded settlemen
 ## 5. The GM's authority
 The GM keeps authority over the campaign **within canon**. Where the records are silent the GM may decide a factor, but the decision is written on the settlement record with its source (a rule, the settlement's anchor, a chronology entry or a stated campaign choice), and it must not contradict the approved settlement history or economic anchor. The GM cannot mark an item Active with no evidence on factors 1, 2, 4, 5 and 6, and cannot place an item in a settlement before its founding year.
 
-## 6. Reference run (settlement-item pairs, from the tool)
+## 6. Reference count (settlement-item pairs; illustrative, not needed for play)
 78 settlements times 173 candidates:
 
 | Year | Active candidate | Latent | Not shown | Unresolved | Excluded |

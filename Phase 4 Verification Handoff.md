@@ -1,6 +1,6 @@
 # Phase 4 Verification Handoff
 
-For Codex. Verification is read-only unless the owner authorizes otherwise. Baseline: `be37fd31d92c8ba8d45205a37ccc1bccf5eff703`. Verify the head of `main` as reported by Claude.
+For Codex. Verification is read-only unless the owner authorizes otherwise. Baseline: `be37fd31d92c8ba8d45205a37ccc1bccf5eff703`. Verify the head of `main` as reported by Claude. The author decisions were applied after `0231666144f203cc3fea335659f11a57e6241a2e`.
 
 ## Read first
 
@@ -18,7 +18,12 @@ For Codex. Verification is read-only unless the owner authorizes otherwise. Base
 | 6 | All 352 occupation profiles | Allocations total 100/80/60 or use the status-only weights |
 | 7 | Relative links and anchors | None broken |
 | 8 | History and setting continuity (weakest area) | Report any specific contradicting pair with file and section |
-| 9 | Disclosure | No GM-only fact stated in player-facing text |
+| 9 | Disclosure, including the P4-024 markers | No GM-only fact stated in player-facing text |
+| 10 | GM-02 (D-P4-01) | Proposed; no new number, rating system or real-world tactic |
+| 11 | Core resale listings (D-P4-02) | Covers visibility, responders, answer, reservation, counteroffer, completion, cancellation and record; no new price or rate |
+| 12 | Household economics (D-P4-03) | RF-22 closed; no wage, price or requirement changed |
+| 13 | README roadmap (D-P4-04) | No required rule or dependency listed as future work |
+| 14 | P4-023 | No play step needs software |
 
 ## Not for verification
 

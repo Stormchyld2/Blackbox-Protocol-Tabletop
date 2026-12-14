@@ -1,6 +1,6 @@
 # Blackbox Protocol — Tabletop Vault
 
-**Status: Phase 1 (migration and remediation) closed 2026-12-13. Phase 2 (mechanical validation) closed 2026-12-14. Phase 3 (character sheet reconciliation) closed 2026-12-14; Phase 4 (completeness audit) executed 2026-12-14 and awaiting four author decisions; this is not yet the approved definitive baseline.** Continuation: [Migration Register](Migration%20Register.md), latest sections.
+**Status: Phase 1 (migration and remediation) closed 2026-12-13. Phase 2 (mechanical validation) closed 2026-12-14. Phase 3 (character sheet reconciliation) closed 2026-12-14; Phase 4 (completeness audit) executed 2026-12-14 with author decisions applied, awaiting verification and owner closure; this is not yet the approved definitive baseline.** Continuation: [Migration Register](Migration%20Register.md), latest sections.
 
 A paper tabletop roleplaying game reference. Printed rules, tables, character sheets and physical dice are sufficient for play.
 

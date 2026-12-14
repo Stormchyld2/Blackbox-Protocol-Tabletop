@@ -4,7 +4,7 @@ Five-question completeness audit. Authorized 2026-12-14. Baseline `be37fd31d92c8
 
 ## Continuation point
 
-Execution of authorized work is complete. Continuation point: apply the author decisions D-P4-01 to D-P4-04, recheck only the affected rows of the validation matrix, then ask the owner about Phase 4 closure. Phase 5 is not started.
+Author decisions applied and verified. Continuation point: independent verification, then the owner decides on Phase 4 closure. Phase 5 is not started.
 
 ## Work packages
 
@@ -21,3 +21,5 @@ Execution of authorized work is complete. Continuation point: apply the author d
 - **WP11 occupations:** scripted check of all 352 profiles. 346 fixed allocations total the era budget (100, 80 or 60), none exceeds 30 or breaks a five-point step, no skill repeats in a profile and no unknown competency ID appears; 6 status-only profiles use the defined setting weights. P4-021.
 - **WP12 closeout:** validation matrix and verification handoff written. P4-022 recorded for D-P4-04. Previously recorded history concerns reviewed: the older-history note in the register names no conflicting pair and states precedence; the competing veterinary kit records were settled by D-P2-01.
 - **Removed open note:** an Optional Rules line mentioned unspecified F23A attribute discrepancies. F23A gives helpers the same seven attributes and statistics as any NPC and names no conflict; its helper mechanics stay Proposed.
+- **WP13 author decisions:** D-P4-01 (GM-02, Proposed), D-P4-02 (Core listing procedure), D-P4-03 (RF-22 closed; crew-provision note for RF-78), D-P4-04 (README roadmap). Dependencies updated in Game Foundations, Campaign Management, Optional Rules, Survival, Agriculture and Property. P4-008, P4-014 and P4-022 closed.
+- **WP14 targeted verification:** disclosure searched by content (P4-024); outside links and absent-source pointers checked for table use (P4-023).

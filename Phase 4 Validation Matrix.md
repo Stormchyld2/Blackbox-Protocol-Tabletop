@@ -1,6 +1,6 @@
 # Phase 4 Validation Matrix
 
-Five-question completeness audit, 2026-12-14. Desk review by Claude; not yet independently verified and not formally closed.
+Five-question completeness audit, 2026-12-14. Desk review by Claude, updated after author decisions D-P4-01 to D-P4-04; not yet independently verified and not formally closed.
 
 **Questions.** E existence, C completeness, Cn consistency, X executability at the table, I integration. **Y** means no open deficiency was found on the stated basis. **Open** names a recorded finding. Covers Core, Signal Lost and Dead Zone. "P2 WPn" reuses the [Phase 2 Validation Matrix](Phase%202%20Validation%20Matrix.md) with its scenario records, without repeating them.
 
@@ -13,7 +13,7 @@ Five-question completeness audit, 2026-12-14. Desk review by Claude; not yet ind
 | Combat and condition resolution | Y | Y | Y | Y | Y | P2 WP5; procedure reread | P4-015 |
 | Health, disease, recovery, psychology | Y | Y | Y | Y | Y | P2 WP5, WP8; injury and stress procedures reread | P4-011 |
 | Equipment, inventory, resource accounting | Y | Y | Y | Y | Y | P2 WP4; pointer checks | P4-016 |
-| Economy, purchasing, trade, barter | Y | Open | Open | Y | Y | P2 WP6 | P4-014 (D-P4-02); RF-22 (D-P4-03) |
+| Economy, purchasing, trade, barter | Y | Y | Y | Y | Y | P2 WP6; listing procedure and household economics checked against F18, F20 and household production | P4-014, RF-22 (resolved) |
 | Crafting and construction | Y | Y | Y | Y | Y | P2 WP7; D8 hold is an approved exclusion | P4-016, P4-020 |
 | Property, agriculture, settlements | Y | Y | Y | Y | Y | P2 WP7, WP8 | P4-012, P4-016 |
 | Travel, environment, survival | Y | Y | Y | Y | Y | P2 WP8 | P4-016 |
@@ -22,20 +22,20 @@ Five-question completeness audit, 2026-12-14. Desk review by Claude; not yet ind
 | Optional modules and complexity | Y | Y | Y | Y | Y | P2 WP10 | P4-010, P4-017 |
 | Era transitions | Y | Y | Y | Y | Y | P2 WP9, WP11; thresholds agree between World Simulation and GM rules | — |
 | Character sheets and records | Y | Y | Y | Y | Y | Phase 3 matrix; not repeated | P4-015 |
-| GM procedures and campaign management | Y | Open | Y | Y | Y | P2 WP10 | P4-007; P4-008 (D-P4-01) |
-| History, worldbuilding, continuity | Open | Y | Y | Y | Y | Targeted checks only (see limits) | P4-019; P4-022 (D-P4-04) |
+| GM procedures and campaign management | Y | Y | Y | Y | Y | P2 WP10; GM-02 (Proposed) added and linked | P4-007, P4-008 |
+| History, worldbuilding, continuity | Y | Y | Y | Y | Y | Mechanically relevant and disclosure items only; full audit deferred | P4-019, P4-022, P4-024 |
 | Corporations, organizations, factions (setting) | Y | Y | Y | Y | Y | Targeted checks only (see limits) | P4-001 |
-| Player and GM disclosure boundaries | Y | Y | Y | Y | Y | Scripted marker balance; rule GM blocks inspected | — |
-| Cross-system dependencies and references | Y | Y | Y | Y | Y | P2 WP11; link and anchor sweep, 0 broken | P4-001, P4-003, P4-004, P4-018, P4-020 |
+| Player and GM disclosure boundaries | Y | Y | Y | Y | Y | Marker balance; searches for GM-only names, facts and restricted labels in player-facing files | P4-024 |
+| Cross-system dependencies and references | Y | Y | Y | Y | Y | P2 WP11; link and anchor sweep, 0 broken; no rule needs an outside link or software | P4-001, P4-003, P4-004, P4-018, P4-020, P4-023 |
 
 ## Limits of this evidence
 
-- History and setting prose was not reread end to end. Checks covered links, file status lines, disclosure markers, recorded concerns and selected dates. "No known contradiction" is not proof that none exists.
-- Disclosure was checked for marker structure and the rule-file GM blocks, not sentence by sentence for leaked secrets.
-- External links were not checked.
+- History and setting prose was not reread end to end. Ratings for it cover items that affect mechanics or disclosure only. The comprehensive worldbuilding audit is approved for after Phase 5 and has not been performed.
+- Disclosure was checked by searching for GM-only names, facts and labels, not by a sentence-by-sentence read. A leak worded without them could remain.
+- The 244 outside links are provenance, historical citations and product references. No rule needs one to be run; they were not fetched.
 - Executability is a paper reading. No human playtest or print test was performed, and neither is a Phase 4 criterion.
-- Proposed and provisional rules remain Proposed.
+- Proposed and provisional rules remain Proposed. GM-02 is Proposed.
 
 ## Open items
 
-See the [Migration Register](Migration%20Register.md#phase-4-findings-and-decision-register): D-P4-01 to D-P4-04.
+No Phase 4 finding is open. See the [Migration Register](Migration%20Register.md#phase-4-findings-and-decision-register) for earlier economic observations and the deferred worldbuilding scope.
