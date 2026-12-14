@@ -98,7 +98,7 @@ Source: [Rules/World-Systems/F22C-Property-Maintenance-and-Deterioration.md](htt
 
 # F22C — Property maintenance, deterioration, damage and renovation
 
-Status: **PROPOSED (P) in part. Annual interval approved (2026-12-07); backlog model (section 4) approved 2026-12-08 (DR-05, Option B) with three gaps recorded in section 4a that stay unresolved for publication readiness; section 5 (household maintenance for residences) remains PROPOSED (P). Restoration labor (section 4b, A1) and unusable-property consequences (section 4c, B1) were approved by the author on 2026-12-10, closing RF-30 and RF-31; RF-29 remains open and the subsystem is not complete for publication readiness.**
+Status: **PROPOSED (P) in part. Annual interval approved (2026-12-07); backlog model (section 4) approved 2026-12-08 (DR-05, Option B) with the calibration note in section 4a; section 5 (household maintenance for residences) remains PROPOSED (P). Restoration labor (section 4b, A1) and unusable-property consequences (section 4c, B1) were approved by the author on 2026-12-10, closing RF-30 and RF-31. The 50% completion threshold is mechanically complete and Provisional (author decision D-P5-01, 2026-12-14), which closes RF-29 as a completeness finding; its balance calibration awaits owner-managed playtesting.**
 Approved by the author: annual routine maintenance equal to 10% of construction labor hours for applicable facilities; labor only, never a share of material value or purchase price; seasonal distribution and annual assessment; routine maintenance, consumables, deterioration, event damage and major renovation kept distinct; the three deterioration thresholds in section 3; simplified handling for ordinary small residences.
 Proposed and awaiting approval: the backlog and recovery procedure (section 4), the one-step-a-year cap, and the household-maintenance rule for residences (section 5). The conflicting monthly text in DESIGN-NOTES 8.4 is reconciled in a separate verified step. No second economy and no new prices.
 
@@ -135,10 +135,9 @@ The facility record carries one number, **backlog**: outstanding routine hours n
 6. **No erasure.** Backlog belongs to the facility, not the holder or the year. A major renovation restarts the maintenance year but leaves backlog unchanged; a transfer, lease, claim or change of custodian carries it over; re-recording the facility does not reset it.
 Worked results for R = 100 hours: steady 60 gives steps in years 3 and 5 (backlog 40, 80, 20, 60, 0); steady 50 gives a step every second year; steady 45 gives a step every year; 60, 60, 160, 100 gives no step and leaves 20 outstanding.
 
-## 4a. Recorded gaps (nonblocking for the model approval; unresolved for publication readiness)
-Update 2026-12-10: RF-30 and RF-31 are closed by author decisions A1 and B1 (sections 4b and 4c); RF-29 remains open.
-The author approved section 4 unchanged, with the 50% threshold preserved. No number, threshold, smoothing rule or assumption is added here. One procedural gap remains recorded and the property maintenance subsystem is **not complete** for publication readiness while it remains.
-1. **50% completion cliff (RF-29).** At 50% completion the shortfall is carried as backlog; below 50% a deterioration step is taken at once. The consequence changes abruptly at the threshold (the worked cases above show a step about every second year at steady 50 and every year at steady 45). This is a potential balancing issue that requires human playtesting before it is judged.
+## 4a. Calibration note and closed gaps
+The 50% completion threshold is **mechanically complete and Provisional** (author decision D-P5-01, 2026-12-14). The author kept section 4 unchanged; no number, threshold, smoothing rule or assumption is added here.
+1. **50% completion threshold (RF-29): resolved as a completeness finding.** At 50% completion the shortfall is carried as backlog; below 50% a deterioration step is taken at once. The consequence changes abruptly at the threshold (the worked cases above show a step about every second year at steady 50 and every year at steady 45). Whether that is well balanced remains for owner-managed playtesting.
 2. **Restoration labor (RF-30): resolved** by section 4b (author decision A1, 2026-12-10).
 3. **Unusable property (RF-31): resolved** by section 4c (author decision B1, 2026-12-10).
 

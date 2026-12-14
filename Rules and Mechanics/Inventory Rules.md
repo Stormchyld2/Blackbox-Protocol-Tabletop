@@ -1,6 +1,6 @@
 # Inventory Rules
 
-Source approval and playtest status retained. Item records belong in the three era inventory files, not here. Item-specific restricted-equipment examples remain in the pinned source. Original catalogue authority remains unchanged.
+Source approval and playtest status retained. Item records belong in the three era inventory files, not here. Item-specific restricted-equipment examples were not transferred and are not part of these rules. The inventory files and rules in this vault are authoritative; earlier catalogues are provenance only.
 
 Source: [Rules/World-Systems/F17-Equipment-and-Inventory.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Rules/World-Systems/F17-Equipment-and-Inventory.md) · blob `5d6a2f62d1e4197e9d1c53dcd7e872a06c223471`.
 
@@ -268,7 +268,7 @@ C Common, R Restricted (needs a licence, credential, contact or seller), Ra Rare
 | **Signal Lost** | Uneven commerce, disrupted transport, surviving authorities and faction-controlled distribution | Existing authorizations may remain meaningful where institutions function; elsewhere access follows actual controlling organization and stock | Currency may still circulate; shortages, barter and allocation vary by location, with no blanket scarcity multiplier |
 | **Dead Zone** | Settlement/faction stores, salvage, trade networks and limited production | No universal 2026 credential requirement; permission is controlled by settlement rules, faction relationships and custody; R and Ra remain meaningful as controlled/rare supply | Barter, obligations, local scrip or currency according to settlement; listed USD is reference value, **not** an automatic barter exchange rate |
 
-**Tabletop restricted goods:** Apply the item's fictional access code, the GM's campaign authorization, and actual local stock. Ownership, access, and availability are distinct; a refused transaction does not transfer funds or goods. Item-specific restricted-equipment transaction examples remain in the pinned source, not in this general tabletop reference.
+**Tabletop restricted goods:** Apply the item's fictional access code, the GM's campaign authorization, and actual local stock. Ownership, access, and availability are distinct; a refused transaction does not transfer funds or goods. Item-specific restricted-equipment transaction examples were not transferred and are not part of this tabletop reference.
 
 **Era-transition continuity:** At BP→SL→DZ transitions preserve the character's **owned** equipment, ammunition counts, physical condition, location, and acquisition history. Recompute only current **local access, available sellers, repairability and supply** under the new era and location. No magical confiscation, automatic restock, retroactive license, or conversion of a 2026 USD price to barter. Settlement/party shared stores retain a single authoritative stock count; withdrawals and transfers cannot duplicate inventory.
 

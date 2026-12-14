@@ -1,10 +1,14 @@
 # Tabletop vault — standing development instructions
 
-Owner directive, 2026-12-10. These instructions govern all migration and future development.
+Owner directive, 2026-12-10. These instructions govern all development. Migration closed with Phase 1; sections about it are retained as history where marked.
+
+## Source authority — owner approval, 2026-12-14
+
+`main` of `Stormchyld2/Blackbox-Protocol-Tabletop` is the authoritative source for Blackbox Protocol tabletop mechanics and supporting mechanical records. Historical repositories, branches and pinned baselines are provenance sources only; they do not override this baseline, and nothing in them is a rule unless it is in this vault. Reading them, or bringing anything from them into the vault, requires explicit owner authorization. Do not modify any other repository.
 
 ## Owner directive — repository isolation and scope control (2026-12-13)
 
-Effective immediately, main in Stormchyld2/Blackbox-Protocol-Tabletop is the sole working source for tabletop development and validation. This directive supersedes earlier instructions to continue cross-repository or historical-branch scans. Earlier migration records remain historical evidence; final migration closure and canonical authority cutover remain subject to verification and owner approval.
+Effective immediately, main in Stormchyld2/Blackbox-Protocol-Tabletop is the sole working and authoritative source for tabletop development and validation. This directive supersedes earlier instructions to continue cross-repository or historical-branch scans. Earlier migration records remain historical evidence.
 
 - Operate exclusively within this repository on the main baseline. Access other repositories, historical branches, or external project sources only with explicit owner authorization.
 - Execute only the explicitly authorized task. Do not expand scope, initiate unrelated remediation, or automatically advance to subsequent phases.
@@ -23,24 +27,24 @@ Any exception to repository isolation requires explicit owner approval. This dir
 3. Copy, never destroy. Preserve the original repository and pinned source baseline; do not change it as part of migration.
 4. Preserve complete gameplay content, tables, identifiers, numerical values, era applicability, dependencies and source provenance. No abbreviated migration presented as complete.
 5. No unauthorized changes to mechanics, prices, canon, scope or balance. Separate migration from redesign.
-6. Verify every migrated subject against its source; record omissions and unresolved contradictions explicitly. Source-text parity is not proof of tabletop completeness.
+6. Verify any owner-authorized material recovered from a historical source before it enters the vault; record omissions and unresolved contradictions explicitly. Source-text parity is not proof of tabletop completeness.
 7. Preserve approval and playtest status. Proposed material stays Proposed.
 8. Keep software architecture, implementation and build artifacts outside the game vault.
 9. Keep infrastructure and branches minimal; use validation tools only when they materially help.
 10. Finish the game, not a framework for developing the game. No scope expansion without owner approval.
 11. Do not declare completion based on green tests or file counts. Verify playable procedures, tables, cross-subject consistency and disclosure boundaries.
-12. The original repository remains authoritative until migration is verified and the owner authorizes transfer.
+12. This vault is authoritative (see Source authority above). The original repository is a preserved provenance source.
 13. Owner directive, 2026-12-11: public repository visibility is not a blocker to migrating fictional GM-exclusive setting material. Maintain one subject file containing both player-facing and GM-only material, rather than separate duplicate subject files. Mark GM-only passages explicitly with paired Markdown-visible boundaries `**GM ONLY — BEGIN**` and `**GM ONLY — END**` at the appropriate section or passage level; retain existing source audience labels. Player Handbook publication may use only player-facing material outside GM-only boundaries; GM Handbook publication may use both player-facing and GM-only material. Ambiguous audience content must be reviewed before inclusion in the Player Handbook. These labels govern publication audience, not repository visibility or canon approval. Preserve GM-only audience labels and player/GM publication boundaries. This does not authorize publishing credentials, personal data, or non-fictional confidential information. Copy rather than remove original sources.
 14. Before starting a new subject, verify the preceding migration and update the single Migration Register. Keep missing content visible; do not create competing registers or empty subject placeholders.
 
 15. No software implementation or interface documentation belongs in this tabletop vault. Exclude application screens, dashboards, UI/UX specifications, APIs, synchronization, networking, notifications, automation requirements, application architecture, build instructions and software test specifications. If a source contains both gameplay rules and software requirements, preserve the complete gameplay rules, values, tables and approval status while leaving implementation details in the original repository. This restriction applies retroactively to all migrated files. Do not mention optional digital play or companion products in gameplay documents. Paper play must be independently complete. Record any exclusions and verify that no gameplay requirement was lost.
 
-Source baseline: Stormchyld2/Blackbox-Protocol at c7802a998b21f92d883dadb69f96e56fb7d1db89. Open source PRs #42, #185 and #186 are outside that baseline and require separate reconciliation.
+Source baseline: Stormchyld2/Blackbox-Protocol at c7802a998b21f92d883dadb69f96e56fb7d1db89. It is provenance only. Source PRs #42, #185 and #186 are outside it and are not part of the tabletop baseline.
 
 
-## Source scan exclusions (owner direction 2026-12-10)
+## Source scan exclusions (historical record, owner direction 2026-12-10)
 
-16. Maintain this ignore list as a scan checkpoint. Ignore excluded repositories entirely and ignore verified historical branches as independent migration sources, not their incorporated content on main. Do not delete branches. Reopen an exclusion if its head changes, new owner authority is discovered, or a specific unresolved conflict requires historical evidence. Squash-merged branches may compare as diverged: merged PR metadata and unchanged branch tip are required to establish this exclusion; do not treat divergence alone as unmerged content. Continue scanning remaining Blackbox repositories and branches; no software implementation migrates.
+16. The list and checkpoints below record the closed migration scan. Entries marked pending, remaining or unreviewed are not open work and do not override this vault. No further scanning without explicit owner authorization; do not delete branches.
 
 **Excluded repositories:** `Stormchyld2/Catalyst` and `Stormchyld2/Catalyst-Character-Builder` (different software line, owner directive). `Stormchyld2/Blackbox-Character-Creator` and `Stormchyld2/Cindrix-ttrpg-foundation` (zero-size, no branches at time of check; reconsider only if populated).
 
@@ -391,35 +395,22 @@ Canonical main supplier-branches.json read and parsed: 15 chains, 78 settlements
 
 ### Paper tabletop presentation standard — owner direction 2026-12-10
 
-Use traditional Dungeons & Dragons and Call of Cthulhu publication organization as presentation benchmarks only; retain Blackbox Protocol's own mechanics, canon, D100 resolution and approved publication lineup. Organize authoritative subject material for player rules, GM guidance, setting, equipment, adventures and printable references. Each applicable subsystem should explain its purpose, prerequisites, paper-play procedure, dice resolution, outcomes, reference tables, examples and era differences. Preserve existing content and approval status; do not invent missing mechanics during migration. Paper, pencils and dice must suffice. Software source inspection is permitted only to identify unique tabletop decisions; never migrate implementation, interface, engine, API, software tests or publishing infrastructure. Apply this scope retroactively. Keep confidential GM content out of the public destination pending disclosure review. Do not reorganize existing subjects or change publication scope without owner approval.
+Use traditional Dungeons & Dragons and Call of Cthulhu publication organization as presentation benchmarks only; retain Blackbox Protocol's own mechanics, canon, D100 resolution and approved publication lineup. Organize authoritative subject material for player rules, GM guidance, setting, equipment, adventures and printable references. Each applicable subsystem should explain its purpose, prerequisites, paper-play procedure, dice resolution, outcomes, reference tables, examples and era differences. Preserve existing content and approval status; do not invent missing mechanics during migration. Paper, pencils and dice must suffice. Do not inspect software sources without explicit owner authorization; never migrate implementation, interface, engine, API, software tests or publishing infrastructure. Apply this scope retroactively. Mark GM-only content under rule 13. Do not reorganize existing subjects or change publication scope without owner approval.
 
 
 ## Owner clarification — paper-only scope
 
 No companion-product references, digital play modes, technical implementation history or technical testing instructions in gameplay documents. Preserve fictional occupations and in-world technology as game content. Retain source provenance and migration exclusions in governance records only. Do not remove or redesign approved mechanics during editorial cleanup.
 
-## Owner directive — subject-first completeness audit (2026-12-11)
+## Standing rules carried from the migration directives
 
-The tabletop vault is the intended sole authoritative source for the complete paper TTRPG after verified migration and owner-authorized cutover. This directive refines the workflow without narrowing scope or invalidating completed work.
+The subject-first audit and recovery-first migration directives of 2026-12-11 are closed; their migration sequencing and cutover conditions are superseded by the source authority approval above. These rules from them still apply:
 
-- Audit by subject across all relevant repositories, branches, pinned baselines, later approved changes and accessible owner decisions. Preserve existing verified exclusions and reopen them under rule 16; recheck previously empty repositories before final certification.
-- Before copying, inventory source passages, tables, identifiers, dependencies and approval status; compare substantive content against the destination. Account for each unique tabletop requirement and record its source revision and disposition in the existing Migration Register. A matching filename, citation, commit or test is not content parity.
-- Consolidate into the authoritative subject location without deleting unique material. Separate lore from rules and mechanics; use cross-references instead of competing rules. Preserve provisional and conflicting decisions with explicit status and provenance; do not silently resolve ambiguity or promote proposals.
-- Classify publication audience during reconciliation at passage level. Rule 13 supersedes earlier public-repository disclosure wording for fictional GM-only lore. Review mixed or ambiguous passages before Player Handbook use; GM-only tags are not access controls. Preserve non-fictional confidentiality and other applicable safety boundaries.
-- Verify destination content against source after migration, including paper-play completeness, cross-subject references and audience boundaries. Record any omissions, exclusions or deferred items explicitly; do not certify a subject with unexplained gaps. Keep original sources unchanged.
-- Finish the open corporate reconciliation first, recording owner-approved fictional incident names, years and broad historical outcomes as GM-only canon, and explicitly account for any deferred material. Then apply the subject-first workflow to remaining subjects and revisit earlier migrations for parity and classification.
-- Before authority cutover, perform a separate completeness pass from the source inventory rather than relying on prior migration claims. Resolve or explicitly disclose every remaining gap and obtain owner authorization. No software implementation, new mechanics or scope expansion is authorized.
+- Keep one authoritative location per subject. Separate lore from rules and mechanics, and use cross-references instead of competing rules.
+- Preserve provisional and conflicting decisions with explicit status and provenance. Do not silently resolve ambiguity or promote proposals.
+- Classify publication audience at passage level under rule 13. Review mixed or ambiguous passages before Player Handbook use; GM-only tags are not access controls. Preserve non-fictional confidentiality and other applicable safety boundaries.
+- Do not transfer software implementation or sensitive operational details. Keep original sources unchanged.
 
-
-## Owner directive — recovery-first migration (2026-12-11)
-
-Continue from the current checkpoint; do not restart, roll back, or repeat completed audits. This directive supersedes earlier sequencing requirements, including rule 14 and the subject-first directive, where they require editorial reconciliation before advancing.
-
-1. Find outstanding tabletop sources in the existing repository and branch inventory; retain verified exclusions and original sources unchanged.
-2. Recover in practical batches into the existing subject folders. Preserve approval status, source references, existing audience labels, and unique tabletop content within scope. Keep unresolved competing versions clearly identified, not silently overwritten. Do not transfer software implementation or sensitive operational details; account for excluded material through source references and appropriate non-operational narrative context.
-3. Verify that the intended transfer arrived and update the single Migration Register with source, destination, and any deferred issues. Do not delay the next recovery batch for paragraph-level publication classification, editorial normalization, or conflict resolution that can safely wait.
-4. Carry the outstanding Step 2 classification and editorial checks forward as explicit deferred items; do not represent deferred work as complete. Continue collecting remaining tabletop subjects without reopening completed work.
-5. After recovery, reconcile conflicts, complete publication-audience review and independently verify paper-play completeness before owner-authorized authority cutover. Existing canon, mechanics, paper-only scope, and source-preservation safeguards remain unchanged.
 
 ## Phase Completion and Advancement Governance
 

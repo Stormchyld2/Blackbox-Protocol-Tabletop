@@ -1,6 +1,6 @@
 # Blackbox Protocol — Tabletop Vault
 
-**Status: Phase 1 (migration and remediation) closed 2026-12-13. Phase 2 (mechanical validation) closed 2026-12-14. Phase 3 (character sheet reconciliation) closed 2026-12-14; Phase 4 (completeness audit) closed 2026-12-14. Phase 5 (final readiness and rules freeze) prepared, awaiting owner approval, with the [rules freeze](Mechanical%20Rules%20Freeze%20Record.md) not active; this is not yet the approved definitive baseline.** Continuation: [Migration Register](Migration%20Register.md), latest sections.
+**Status: Phase 1 (migration and remediation) closed 2026-12-13. Phase 2 (mechanical validation) closed 2026-12-14. Phase 3 (character sheet reconciliation) closed 2026-12-14; Phase 4 (completeness audit) closed 2026-12-14. Phase 5 (final readiness and rules freeze) prepared, awaiting independent verification and owner confirmation, with the [rules freeze](Mechanical%20Rules%20Freeze%20Record.md) not active; this is not yet the approved definitive baseline.** Continuation: [Migration Register](Migration%20Register.md), latest sections.
 
 A paper tabletop roleplaying game reference. Printed rules, tables, character sheets and physical dice are sufficient for play.
 
@@ -33,13 +33,13 @@ None of these is needed to run the tabletop rules.
 
 Publications are derived reader-facing presentations, not alternative rules authorities. The structure is an initial working plan; creator approval is required before treating it as frozen. Do not create empty subject placeholders merely to populate folders.
 
-## Migration guardrails
+## Source authority
 
-- Copy from Stormchyld2/Blackbox-Protocol, baseline commit c7802a998b21f92d883dadb69f96e56fb7d1db89. Preserve the original.
+`main` of this repository is the authoritative source for Blackbox Protocol tabletop mechanics and supporting mechanical records (owner approval, 2026-12-14). Migration from Stormchyld2/Blackbox-Protocol (baseline commit c7802a998b21f92d883dadb69f96e56fb7d1db89) is closed; that repository is preserved as provenance only and does not override this vault.
+
 - Inventory: Core is the modern master, Signal Lost is its copy with existing crisis prices and supply/service rules, Dead Zone is independent. Keep all three Markdown files in Inventory. No fourth master catalogue.
 - Preserve source identifiers, approved rules, tables, era applicability, status and disclosure boundaries. Keep unresolved content explicitly unresolved. Do not simplify rules during transcription.
 - Never promote proposals silently. Do not import superseded drafts as rules.
 - The repository is public. Under AGENTS rule 13, GM-only material may be kept here and must be marked.
 - Keep application code, machine data, CI, historical audits and publication build systems outside this vault.
-- No canonical switch until source-to-destination coverage and tabletop completeness are verified.
-- Track the migration in the [Migration Register](Migration Register.md). No source changes or merges to the old repository are implied by this migration.
+- Record changes and findings in the [Migration Register](Migration%20Register.md). Nothing here changes or merges into the old repository.
