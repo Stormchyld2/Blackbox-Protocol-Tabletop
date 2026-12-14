@@ -1,10 +1,10 @@
 # Phase 5 Final Readiness Record
 
-Final readiness and rules freeze, authorized 2026-12-14. Phase 4 closure commit `9b05fbc027c4ad3b07e6d188eb5b413e042a3413`. Mechanical baseline proposed for freeze: `7efc1c6beded99cfc6f4fddab1dee8983cfe7104`. See the [Mechanical Rules Freeze Record](Mechanical%20Rules%20Freeze%20Record.md).
+Final readiness and rules freeze, authorized 2026-12-14. Phase 4 closure commit `9b05fbc027c4ad3b07e6d188eb5b413e042a3413`. Mechanical baseline proposed for freeze: `ead27806fd16330286ff2873b35c57b7009b7075`. See the [Mechanical Rules Freeze Record](Mechanical%20Rules%20Freeze%20Record.md).
 
 ## Determination
 
-**Mechanically ready, with one owner decision (D-P5-01) to settle before the freeze is activated.** Every required procedure is defined and can be run on paper. One controlling rule still describes property maintenance as not complete for publication readiness. Its behavior is fully defined, but only the owner can retire that statement. **Phase 5 is not closed and the freeze is not active.**
+**Mechanically ready.** 0 findings open, 0 author decisions outstanding. Every required procedure is defined and can be run on paper. **Phase 5 is not closed and the freeze is not active:** both await independent verification and the owner's final confirmation.
 
 ## Readiness points
 
@@ -13,16 +13,16 @@ This reuses Phase 1 to 4 evidence. No calculation, catalogue count, migration co
 | Point | Result | Evidence |
 |---|---|---|
 | Preceding phases formally closed | Yes | Migration Register: Phase 1 (2026-12-13), Phase 2, Phase 3 and Phase 4 formal closures (2026-12-14) |
-| Required subsystems exist and are executable | Yes; see D-P5-01 for one status statement | [Phase 4 matrix](Phase%204%20Validation%20Matrix.md), columns E and X |
+| Required subsystems exist and are executable | Yes | [Phase 4 matrix](Phase%204%20Validation%20Matrix.md), columns E and X |
 | Supporting records and dependencies present | Yes | Phase 4 matrix, column I; internal links and anchors rechecked for this record |
-| Approved author decisions incorporated | Yes, after P5-002 | Decision tables and dispositions for Phases 1 to 4 |
-| No known unresolved mechanical contradiction | Yes, after P5-001 and P5-002 | Phase 4 matrix and Codex's final report as accepted by the owner |
-| No unresolved finding prevents readiness | Yes | P5-003 concerns a status statement, not a missing procedure |
+| Approved author decisions incorporated | Yes, including D-P5-01 and the authority approval | Decision tables and dispositions for Phases 1 to 4 |
+| No known unresolved mechanical contradiction | Yes, after P5-001 to P5-003 | Phase 4 matrix and Codex's final report as accepted by the owner |
+| No unresolved finding prevents readiness | Yes | No finding is open |
 | Rev5 is the baseline character sheet | Yes | D-P3-03; [Character Sheets](Characters/Character%20Sheets.md) |
 | All three eras supported | Yes | Phase 2 cross-era walkthroughs; Phase 4 matrix |
 | Paper-only executability | Established by desk reading | Phase 4 matrix; P4-023. No human playtest or print test |
 | Player and GM disclosure requirements documented | Yes | AGENTS.md rule 13; paired GM ONLY markers; P4-024 |
-| Controlling rules and source authority identified | Yes, subject to the authority cutover | [Freeze record](Mechanical%20Rules%20Freeze%20Record.md) |
+| Controlling rules and source authority identified | Yes; this vault is authoritative | [Freeze record](Mechanical%20Rules%20Freeze%20Record.md) |
 
 ## Findings
 
@@ -30,25 +30,21 @@ This reuses Phase 1 to 4 evidence. No calculation, catalogue count, migration co
 |---|---|---|
 | P5-001 | Agriculture sections 9 and 11 still said household production was not complete and RF-86 was blocking, although later sections of the same file settled both | Marked as first-recorded status, with the superseding sections named. No value or procedure changed. Resolved |
 | P5-002 | A Quick Start context note said the six pregenerated characters awaited creator approval; the selection was approved 2026-12-06 | Corrected. Resolved |
-| P5-003 | [Property and Facilities](Rules%20and%20Mechanics/Property%20and%20Facilities.md) sections F22C and 4a say property maintenance is not complete for publication readiness while RF-29 (the 50% completion cliff) is open | Open, needs D-P5-01 |
+| P5-003 | [Property and Facilities](Rules%20and%20Mechanics/Property%20and%20Facilities.md) sections F22C and 4a said property maintenance was not complete for publication readiness while RF-29 was open | Statements removed under D-P5-01; threshold mechanically complete and Provisional; calibration retained for playtesting. Resolved |
 
-**Accounting.** Outstanding at the start: 0. New: 3. Resolved: 2. Reopened: 0. Outstanding at the end: 1. These passages predate Phase 4, whose audit did not catch them. Phases 1 to 4 are not reopened.
+**Accounting.** Phase 5 total: 3 new, 3 resolved, 0 reopened, 0 open. This assignment started with 1 open (P5-003) and resolved it. These passages predate Phase 4, whose audit did not catch them. Phases 1 to 4 are not reopened.
 
 ## Author decision D-P5-01
 
-How should RF-29 stand at the freeze? At 50% or more of the year's maintenance, the shortfall carries as backlog; below 50%, a deterioration step happens at once. The rule runs as written. Author ruling D10 (2026-12-13) accepted the maintenance values under review as provisional, and the Phase 1 register lists the threshold item (PP-018) under it. D10 does not name RF-29, however, and the rule text was not updated.
+**Approved 2026-12-14, option A.** The 50% maintenance completion threshold is unchanged, classified mechanically complete and Provisional. RF-29 is resolved as a completeness finding; balance calibration stays with owner-managed playtesting. Section 4 keeps its earlier DR-05 approval history; section 5 stays Proposed.
 
-| Option | Effect |
-|---|---|
-| **A (recommended)** | Accept the rule as complete and provisional, playtest required. Replace the "not complete for publication readiness" wording. The threshold is unchanged |
-| B | Keep the wording and freeze property maintenance as a recorded exception that is not publication-ready |
-| C | Change the threshold behavior. This is new mechanical work and delays the freeze |
+## Authority transfer
 
-A follows AGENTS.md, which lets mechanically complete provisional rules keep their playtest-required status.
+Approved by the owner 2026-12-14. Updated: AGENTS.md, README, [Character Creation](Rules%20and%20Mechanics/Character%20Creation.md) (one sentence) and [Inventory Rules](Rules%20and%20Mechanics/Inventory%20Rules.md) (two passages). Superseded statements were replaced or removed, not contradicted by additions. Migration checkpoints in AGENTS.md are marked as history. Source citations elsewhere remain as provenance. See the [freeze record](Mechanical%20Rules%20Freeze%20Record.md#source-authority) for the source-inventory pass that was not performed.
 
 ## Approval and classification
 
-Approved, Proposed, provisional, historical and superseded material remain marked where they occur. Nothing was promoted and no new classification was introduced. The status on each record governs; the list of retained provisional areas is in the freeze record. Mechanical readiness means a rule can be run as written. It does not mean the numbers are balanced.
+Approved, Proposed, provisional, historical and superseded material remain marked where they occur. Nothing was promoted and no new classification was introduced. The maintenance threshold carries the Provisional classification the owner gave it. The status on each record governs; the list of retained provisional areas is in the freeze record. Mechanical readiness means a rule can be run as written. It does not mean the numbers are balanced.
 
 ## Limits
 
@@ -59,14 +55,17 @@ Approved, Proposed, provisional, historical and superseded material remain marke
 
 ## Verification handoff for Codex
 
-Read-only unless the owner authorizes otherwise. Verify the head of `main` as reported by Claude. Do not repeat Phase 1 to 4 verification.
+Read-only unless the owner authorizes otherwise. Verify the head of `main` as reported by Claude. Targeted only: do not repeat earlier audits or calculations. This replaces the earlier handoff at `d7b6e085c462192173eb1de5e805e6e155e4b481`, and covers its Phase 5 items.
+
+Changes to verify: `git diff d7b6e085c462192173eb1de5e805e6e155e4b481..ead27806fd16330286ff2873b35c57b7009b7075` (rules and governance); later commits are records.
 
 | Check | Pass when |
 |---|---|
-| 1. Phase 4 closure entry | Matches the owner's six recorded items and commit `60e592581c077a2d9ec04828acc24a7c65237c82` |
-| 2. P5-001 and P5-002 | Diff `9b05fbc027c4ad3b07e6d188eb5b413e042a3413..7efc1c6beded99cfc6f4fddab1dee8983cfe7104` changes status wording only, in two files |
-| 3. D-P5-01 | The passages and the threshold behavior are described accurately; no rule was edited for it |
-| 4. Freeze record | Listed documents exist; baseline commit and sheet blob match; exclusions match the cited records |
-| 5. Classification | No Proposed or provisional item was promoted |
-| 6. Missed statements | No other controlling rule describes a required subsystem as incomplete without a later superseding rule. Targeted search only |
-| 7. Scope | No mechanic, value or canon changed; freeze not marked active; worldbuilding audit not started |
+| 1. D-P5-01 | Threshold behavior unchanged; marked mechanically complete and Provisional; calibration retained |
+| 2. P5-003 | No controlling rule calls property maintenance incomplete or blocking |
+| 3. Authority transfer | AGENTS.md, README, Character Creation and Inventory Rules name this vault as authoritative; no superseded statement still defers to another repository |
+| 4. Governance kept | Audience classification, preservation of provisional status, exclusions and source preservation still stated in AGENTS.md |
+| 5. Values | No mechanical value, price or formula changed in the diff |
+| 6. Phase 5 earlier items | P5-001 and P5-002 (diff `9b05fbc..7efc1c6`) change status wording only; Phase 4 closure entry matches commit `60e592581c077a2d9ec04828acc24a7c65237c82` |
+| 7. Records | Readiness and freeze records are accurate; baseline commit and Rev5 blob match; listed documents exist |
+| 8. Scope | Freeze not marked active, Phase 5 not closed, worldbuilding audit and publication work not started |

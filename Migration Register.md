@@ -3111,10 +3111,14 @@ Phase 5 authorized 2026-12-14. Records: [readiness](Phase%205%20Final%20Readines
 |---|---|---|---|
 | P5-001 | Agriculture sections 9 and 11 presented settled household-production and RF-86 dependencies as open | Mark as first-recorded and name the superseding sections; no value changes | Resolved |
 | P5-002 | Pregenerated Characters context note said selection awaited approval | State the 2026-12-06 approval | Resolved |
-| P5-003 | Property and Facilities calls property maintenance not complete for publication readiness (RF-29) | Owner ruling D-P5-01, then wording matches it | Needs author decision |
+| P5-003 | Property and Facilities calls property maintenance not complete for publication readiness (RF-29) | Owner ruling D-P5-01, then wording matches it | Resolved: statements removed; threshold mechanically complete and Provisional |
 
 | ID | Question | Recommendation | Disposition |
 |---|---|---|---|
-| D-P5-01 | How should RF-29 stand at the freeze? | A: complete provisional rule, playtest required; replace the incompleteness wording; keep the threshold | Awaiting owner |
+| D-P5-01 | How should RF-29 stand at the freeze? | A: complete provisional rule, playtest required; replace the incompleteness wording; keep the threshold | Approved 2026-12-14 (A); implemented |
 
-**Phase 5 progress accounting (2026-12-14).** Outstanding at start: 0. New: 3. Resolved: 2. Reopened: 0. Outstanding at end: 1 (P5-003).
+**Phase 5 progress accounting (2026-12-14, first report).** Outstanding at start: 0. New: 3. Resolved: 2. Reopened: 0. Outstanding at end: 1 (P5-003).
+
+**Owner approval, source authority (2026-12-14).** `main` of this repository is the authoritative source for tabletop mechanics and supporting mechanical records; historical repositories are provenance only. Implemented in AGENTS.md, README, Character Creation and Inventory Rules. This ends the authority position recorded in earlier sections ("no transfer of authority"), which remain as history.
+
+**Phase 5 progress accounting (2026-12-14, after D-P5-01).** Open at start of assignment: 1. Resolved: 1 (P5-003). New: 0. Reopened: 0. Open at end: 0. Outstanding author decisions: 0. Mechanical baseline: `ead27806fd16330286ff2873b35c57b7009b7075`. Phase 5 closure and freeze activation await independent verification and owner confirmation.

@@ -1,17 +1,21 @@
 # Mechanical Rules Freeze Record
 
-**Status: prepared for owner approval. NOT ACTIVE.** Prepared 2026-12-14. Readiness evidence: [Phase 5 Final Readiness Record](Phase%205%20Final%20Readiness%20Record.md).
+**Status: prepared, awaiting independent verification and final owner confirmation. NOT ACTIVE.** Prepared 2026-12-14; updated the same day for D-P5-01 and the authority approval. Readiness evidence: [Phase 5 Final Readiness Record](Phase%205%20Final%20Readiness%20Record.md).
 
 ## Baseline
 
 | Item | Value |
 |---|---|
 | Repository and branch | `Stormchyld2/Blackbox-Protocol-Tabletop`, `main` |
-| Mechanical baseline commit | `7efc1c6beded99cfc6f4fddab1dee8983cfe7104` (later commits to this point change records only) |
+| Mechanical baseline commit | `ead27806fd16330286ff2873b35c57b7009b7075` (later commits to this point change records only) |
 | Rules revision date | 2026-12-14, as stated in [Character Creation 7.1.16](Rules%20and%20Mechanics/Character%20Creation.md) |
 | Baseline character sheet | [Character Sheet Rev5](Characters/Printable/Blackbox_Character_Sheet_Rev5_Template.docx) (five pages; file blob `e5d024e2589de5b121d120e52a6798f67510493c`) |
 
-If D-P5-01 option A is approved, the wording change moves the baseline commit; record the new commit at activation. Option A changes no mechanic, so the revision date can stay.
+## Source authority
+
+`main` of this repository is the authoritative source for Blackbox Protocol tabletop mechanics and supporting mechanical records (owner approval, 2026-12-14; recorded in [AGENTS.md](AGENTS.md)). This applies now and does not wait for the freeze. Historical repositories are provenance only and do not override this baseline. No other repository was modified.
+
+The earlier migration directive called for a separate completeness pass from the source inventory before cutover. No such pass is recorded as performed. Historical branches and sources listed as unreviewed in AGENTS.md remain uncompared, and are not part of the baseline.
 
 ## Controlling mechanical documents
 
@@ -56,12 +60,13 @@ By area; the status on each record governs.
 | Factions, followers, legal-value detail | Proposed where marked | [Factions and Followers](Rules%20and%20Mechanics/Factions%20and%20Followers.md), [Social Interaction](Rules%20and%20Mechanics/Social%20Interaction.md) |
 | Regional 0-6 indicator scale | Provisional; eligibility thresholds are approved | [World Simulation](Rules%20and%20Mechanics/World%20Simulation.md) |
 | Resolve, anomaly and preset coverage modules | Optional; provisional or draft where marked | [Optional Rules](Rules%20and%20Mechanics/Optional%20Rules.md) |
+| Property maintenance 50% completion threshold | Mechanically complete, Provisional (D-P5-01) | [Property and Facilities](Rules%20and%20Mechanics/Property%20and%20Facilities.md) section 4a |
 | GM-02, GM-11, GM preparation aids, NPC numbers | Proposed or provisional | Game Master files |
 
 ## Exclusions and deferred work
 
 - **Established exclusions:** the D8 hold on CO-BP-045 and its packages; held construction prices; real-property financing, which has no approved category; historical production dates for Dead Zone local items; excluded sensitive operational material, represented only by abstract game mechanics.
-- **Balance observations:** RF-21, RF-23, RF-24, RF-25, RF-28, RF-29, RF-78, RF-83 and the DR-11 to DR-13 observations await playtesting (RF-29 wording is subject to D-P5-01).
+- **Balance observations:** RF-21, RF-23, RF-24, RF-25, RF-28, RF-78, RF-83 and the DR-11 to DR-13 observations await playtesting, as does calibration of the RF-29 threshold (closed as a completeness finding by D-P5-01).
 - **Deferred:** the worldbuilding completeness audit; manuscripts, Quick Starts, adventures, artwork and layout; software; website; universal foundation extraction.
 - **Owner-managed:** human playtesting and physical print testing.
 
@@ -71,8 +76,9 @@ A change to any controlling document, the allocation data or Rev5 needs explicit
 
 ## Activation
 
-Activation needs the owner's explicit approval of all of the following, then a recording commit:
+D-P5-01 and the authority approval are done. After independent verification, activation needs the owner's final confirmation of both:
 
-1. D-P5-01.
-2. Formal Phase 5 closure and this freeze.
-3. **Authority cutover.** AGENTS.md rule 12 still says the original repository stays authoritative until the owner authorizes transfer, and README defers the switch. Approval should name this repository's `main` as the authoritative source for the paper game. Those statements would then be updated; the original repository is not changed.
+1. Formal Phase 5 closure.
+2. Activation of this mechanical rules freeze.
+
+A recording commit then marks this record active. It changes records only, so the baseline commit and revision date above stand.
