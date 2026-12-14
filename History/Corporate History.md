@@ -1642,7 +1642,13 @@ Creator-approved principal succession participants are Sébastien Desjardins, Mi
 | Harvest & Homestead | Agriculture and self-reliance retailer | Rural supply and producer relationships |
 | CircuitPoint | Electronics and computing retailer | Components, diagnostics and specialist knowledge |
 
-**Cindrix Market remains the separate general marketplace**; its established 1998 launch and the 1984 parent-company history belong to the completed Halden/Cindrix dossier. These seven organizations are not automatically owned by Cindrix, secretly connected to Looking Glass or implicated in the Blackbox Initiative. Routine supplier, financing and distribution agreements are not evidence of conspiracy.
+**Cindrix Market remains the separate general marketplace**; its established 1998 launch and the 1984 parent-company history belong to the completed Halden/Cindrix dossier. These seven organizations are not automatically owned by Cindrix or secretly connected to it. Routine supplier, financing and distribution agreements are not evidence of conspiracy.
+
+**GM ONLY — BEGIN**
+
+None of the seven is secretly connected to Looking Glass or implicated in the Blackbox Initiative by these agreements.
+
+**GM ONLY — END**
 
 **Editorial safeguards:** Keep the approved store names, dates, ownership, house brands and product categories unchanged. The corporate guide's occasional references to “Sentinel Tactical” or “CircuitPoint Electronics” are not grounds to rename the established storefronts; the canonical retail headings used here are **Sentinel Supply Co.** and **CircuitPoint**. The founders, executive names, headquarters, board arrangements and Veydran/Vantrell founding years in this document are the adopted **working 2026 canon**. Vantrell's publicly traded holding-company model is established here; other previously established ownership classifications remain unchanged. Era outcomes are scenario options, not fixed history. Equipment rules and catalogues remain governed by their existing source documents.
 

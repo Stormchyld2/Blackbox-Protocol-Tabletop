@@ -19,6 +19,18 @@ The following is the initial destination plan. Each subject has one file; relate
 | Characters | Pregenerated Characters.md; Character Sheets.md |
 | Publications | Player Handbook.md; Game Master Handbook.md; Player Quick Start.md; Game Master Quick Start.md |
 
+### Roadmap: planned, not yet written (author decision D-P4-04, 2026-12-14)
+
+None of these is needed to run the tabletop rules.
+
+| Planned item | Where its subject is covered now | When |
+|---|---|---|
+| Adventures: Fractured Authority, Dead Air | Not needed for any rule; Zero Day and Solo Adventures are playable. A proposed Dead Air brief and handouts are kept in Zero Day | Future adventure work |
+| Player and Game Master Quick Starts; further manuscripts and publication material | Rules in this vault | Future publication work |
+| Game Master: Encounters | Encounter procedure in Combat and Time and Actions; group rules in Combat; NPC archetypes; GM-02 | Future adventure work |
+| Worldbuilding: Factions | Faction mechanics in Factions and Followers; setting groups in Organizations and Corporations | Worldbuilding completeness audit, after Phase 5 |
+| Worldbuilding: Countries and Regions, Notable People, Technology and Culture | Partly in the History files; equipment by era in the Inventory files | Worldbuilding completeness audit, after Phase 5 |
+
 Publications are derived reader-facing presentations, not alternative rules authorities. The structure is an initial working plan; creator approval is required before treating it as frozen. Do not create empty subject placeholders merely to populate folders.
 
 ## Migration guardrails

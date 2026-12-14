@@ -2683,7 +2683,7 @@ These are the people most associated in the public mind with the Blackbox legacy
 
 **What people say.** Respected by auditors, archivists and reform-minded officials. Little known outside those circles. Some people who know her career say she does not like to talk about the early part of it, and that has led to speculation.
 
-**What the record shows.** Her consulting reports, conference papers and model retention schedules are public and widely used. She has never publicly discussed specific classified programs. (GM: see the GM Secret History for her earlier career.)
+**What the record shows.** Her consulting reports, conference papers and model retention schedules are public and widely used. She has never publicly discussed specific classified programs. (GM: see the GM Secret History.)
 
 **Not to be confused with** Dana Okafor, oversight counsel in the Core world foundation, or Samuel Okafor, the pregenerated nurse. No family relationship is established (proposed: none).
 
@@ -2877,6 +2877,8 @@ The Core world and campaign foundation notes propose several other recurring fig
 
 ---
 
+**GM ONLY — BEGIN**
+
 ## Reconciliation register for this draft
 
 **Used as established:** all names, roles and public descriptions from `02` and the Core manuscript; Mercer birth years, 2008 founding, 135-acre parcel, 2024 forum positions and 2025 controversy; real figures in real roles only.
@@ -2884,6 +2886,8 @@ The Core world and campaign foundation notes propose several other recurring fig
 **New and proposed:** birth years for all fictional non-Mercer figures; home regions; Serrano's post-2016 consulting and audit-practice guide; Ward's Port Meridian and Greybridge coverage, correction count and Orion box; Kessler's age and forum history; Okafor's family background and model retention schedule; Rusk's crane-operator background and Greybridge testimony; Mercado's Tacloban background and Haiyan coverage; Tanabe's Tōhoku and Cascadia work and Calder County training; Ward mentoring Nia Park; all hooks.
 
 **Firewall checks:** No GM-only facts about Kessler's or Okafor's earlier careers, Serrano's knowledge of program origins, or Mercer private motives appear. No Signal Lost or Dead Zone outcomes appear. Real figures carry no invented biography.
+
+**GM ONLY — END**
 
 
 ---

@@ -49,9 +49,13 @@ Source: [Rules/World-Systems/F20B-Dead-Zone-Subsistence-Economy-Intent.md](https
 
 # F20B Dead Zone Subsistence Economy: Design Intent and Affordability Reconciliation
 
-Status: **Approved setting and design intent (2026-12-09, DR-26 Option A); no value changed.** The intent is the approved setting. The calculations below are an analysis of the existing reference values; they are **not** proof that those values are balanced, and findings RF-21 to RF-24 and RF-75 to RF-78 stay open (RF-70 is closed as an accepted design decision, below). Era: Dead Zone only; Core and Signal Lost wages are in dollars and are not covered.
+Status: **Approved setting and design intent (2026-12-09, DR-26 Option A); no value changed.** The intent is the approved setting. The calculations below are an analysis of the existing reference values; they are **not** proof that those values are balanced, and findings RF-21, RF-23, RF-24 and RF-78 remain recorded observations (RF-22 is closed by D-P4-03 below; RF-75 to RF-77 by the household procedure; RF-70 is closed as an accepted design decision, below). Era: Dead Zone only; Core and Signal Lost wages are in dollars and are not covered.
 
-**Later ruling.** The analysis below predates the [household food production procedure](Agriculture.md#f20d-dead-zone-household-food-production-procedure), which closed RF-75 (tenant sizing), RF-76 (availability of paid work) and RF-77 (land access). Where the analysis calls those open, that procedure governs. RF-78 and the affordability findings, including RF-22, remain as recorded.
+**Crew provisions (RF-78).** Construction crew cost figures count wages only. Where a table uses the Proposed [helper rules](Factions%20and%20Followers.md#3-cost-p) for crew members, their food and water are a separate stock cost the hirer supplies, not part of the wage figure. No value changes.
+
+**Later ruling.** The analysis below predates the [household food production procedure](Agriculture.md#f20d-dead-zone-household-food-production-procedure), which closed RF-75 (tenant sizing), RF-76 (availability of paid work) and RF-77 (land access). Where the analysis calls those open, that procedure governs. The other affordability findings remain as recorded.
+
+**Author decision D-P4-03 (2026-12-14): household wages alone are not guaranteed to cover household expenses.** This is intentional setting hardship and resolves RF-22. No wage, price, rent or requirement changes to remove the gap. Households make it up, where the fiction and existing rules allow, through [household food production](Agriculture.md#f20d-dead-zone-household-food-production-procedure), further working members, [trade and barter](Economics%20and%20Trade.md), scavenging and agreed help. None is guaranteed, and an unmet need remains a shortage under the existing survival rules.
 
 ## 1. Economic design intent (approved setting)
 The Dead Zone economy is primarily a **subsistence and mixed-production economy**.
@@ -85,7 +89,7 @@ Units: 1 BVU = one ration (anchor); grain 1.3333 BVU a ration at catalogue price
 | Scenario | Result from existing data | Executable | Gaps recorded |
 |---|---|---|---|
 | 1. Landless level 1 worker | full employment (159.6 paid days) earns 319.20 BVU against 486.67 of grain (residual -167.47); half employment earns 159.60 (residual -327.07) | partly | no rule for how many paid days can be found; no shelter or non-food cost rule |
-| 2. Landless household of four, one earner | needs 1946.67 BVU of grain a year, 6.10 times the level 1 earnings of 319.20; level 3 covers 41.0%, level 4 covers 65.6% | arithmetic only | no rule for dependants' labor, a second earner, gleaning or shared meals; wage-only household subsistence unresolved |
+| 2. Landless household of four, one earner | needs 1946.67 BVU of grain a year, 6.10 times the level 1 earnings of 319.20; level 3 covers 41.0%, level 4 covers 65.6% | arithmetic only | no rule for dependants' labor, a second earner, gleaning or shared meals; wage-only shortfall is intended hardship (D-P4-03) |
 | 3. Farming household with land | 2 workers, household of four, 3.11 cultivated acres: production 1752 against need 1460, spare days 224 (F20A section 8); on leased land at the 25% share the household keeps 1314 and is short 146 until it works about 4.15 acres | yes for an owner or custodian | tenant sizing undefined (RF-75); land access is not guaranteed (RF-77) |
 | 4. Agriculture plus paid work | spare 224 days at level 1 earns 448 BVU and at level 2 672 BVU (F20A spare days; same basis as RF-24) | partly | availability, season and continuity of paid work undefined (RF-76) |
 | 5. Food-production interruption | poor year: 1051 produced against 1,460 needed, unmet 409 rations (a shortage, not a debt); buying it costs 545.33 BVU at 1.3333 per ration against 448 BVU of level 1 spare-day wages; one normal year rebuilds a store of 263 | yes | no relief or credit procedure; no Dead Zone seasonal price rule (RF-28) |
@@ -94,7 +98,7 @@ Units: 1 BVU = one ration (anchor); grain 1.3333 BVU a ration at catalogue price
 Agriculture, wages, food prices, property, construction and survival were checked for consistency (see `consistency` in the tool output): the units and the 266 and 365 day bases agree. The new inconsistencies are the tenant sizing (F20A assumes the household keeps the harvest, F22G takes 25%), and F23A's hirer provisions against F22D crew costs that count wages only.
 
 ## 6. Findings
-Existing and unchanged: **RF-70 is closed as an accepted design decision (2026-12-09, Option A)**; RF-21 to RF-24 (affordability), RF-25 and RF-28 stand; DR-11 (RF-56 to RF-61), DR-12 (RF-62 to RF-68) and DR-13 (RF-69 to RF-74) findings stand. **Wage-only household subsistence remains unresolved.** New in DR-26: RF-75 tenant sizing (F20A against F22G); RF-76 no rule for the availability and continuity of paid work (blocking for economic-system validation); RF-77 no rule for land or plot access for landless households; RF-78 F23A hirer provisions not reflected in F22D crew costs. Nothing is closed or downgraded because the design intent is now confirmed.
+Existing and unchanged: **RF-70 is closed as an accepted design decision (2026-12-09, Option A)**; RF-21 to RF-24 (affordability), RF-25 and RF-28 stand; DR-11 (RF-56 to RF-61), DR-12 (RF-62 to RF-68) and DR-13 (RF-69 to RF-74) findings stand. Wage-only household shortfall was settled as intended hardship (D-P4-03). New in DR-26: RF-75 tenant sizing (F20A against F22G); RF-76 no rule for the availability and continuity of paid work (blocking for economic-system validation); RF-77 no rule for land or plot access for landless households; RF-78 F23A hirer provisions not reflected in F22D crew costs. Nothing is closed or downgraded because the design intent is now confirmed.
 
 ## 7. Supplemental mechanisms
 Two unapproved mechanisms are compared in F20C. Neither is authorized.
@@ -147,7 +151,7 @@ Wage employment alone does not support a household at the reference values (F20B
 | Main risk | cost ripple through construction and rents | no land for the people who most need it |
 
 ## 5. Gaps both proposals leave
-Availability of paid work (RF-76), land access (RF-77), tenant sizing (RF-75), crew provisions (RF-78), and the wage-only household problem itself (RF-22) are not resolved by either. Neither proposal is approved; the author decides.
+Availability of paid work (RF-76), land access (RF-77), tenant sizing (RF-75), crew provisions (RF-78), and the wage-only household problem itself (RF-22) were not resolved by either proposal, and neither was approved. Later: RF-75 to RF-77 closed by the household procedure, RF-22 by D-P4-03.
 
 ## 6. Decision DR-26B (2026-12-09)
 **B2 household production is approved as the preferred supplemental subsistence direction; B1 in-kind compensation is deferred** and kept as a possible future employment-contract mechanic. Do not add daily rations to wages, change crew costs or change rental calculations. The B2 procedure is written as provisional documentation in F20D. Neither proposal's numbers are authorized.

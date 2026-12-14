@@ -393,6 +393,7 @@ Rules are cited by code. Look the code up here.
 | F29, F30, F37 (publication and governance) | No play rule; see the foundation authorization in this file |
 | F33, F35, F36 (playtest and service labels) | No separate tabletop rule; F36 is human playtesting |
 | GM-01 | [Resolution](Resolution.md) |
+| GM-02 (Proposed) | [Encounter danger](../Game%20Master/Game%20Master%20Rules.md#gm-02--encounter-danger-proposed) |
 | GM-03, GM-04, GM-06 to GM-12, GM-14, GM-16 to GM-18 | Headed sections carrying that code, in the subject files and the Game Master folder |
 | GM-05 | [NPCs](../Game%20Master/NPCs.md) |
 | GM-13 | [Zero Day](../Adventures/Zero%20Day.md) |

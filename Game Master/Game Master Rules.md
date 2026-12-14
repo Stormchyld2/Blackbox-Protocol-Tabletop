@@ -241,6 +241,48 @@ Reuse GM-09 resource ledger, GM-17 property/project/organization records and eve
 
 ---
 
+# GM-02 — Encounter danger (Proposed)
+
+Status: **Proposed, playtest required** (drafted under author decision D-P4-01, 2026-12-14). Fictional tabletop guidance. It adds no number, roll, rating or balance formula, and it is not required: use it to think about a scene before and during play.
+
+## Six questions
+
+| Question | Look at | Signs of higher danger |
+|---|---|---|
+| What can the characters do? | Relevant skill targets and competencies, current HP, stamina, stress band, injuries and conditions | Low targets for what the scene demands; penalties already applying; no one able to treat injuries |
+| What do they have? | Healing and stabilization supplies, food and water, light, time, protective gear, help, a way out | A needed item is missing or nearly spent; no time to recover; no way to leave or call for help |
+| What surrounds them? | Visibility, footing, cover, weather, exposure, hazards, distance to safety | Conditions that hurt the characters more than the opposition; a hazard that keeps acting each interval |
+| What is the opposition or hazard? | Number of actions per side, [archetype tier](NPCs.md#gm-05--npc-quick-build-and-archetype-reference), harm profile, armor, intent | More actions than the party; a higher tier; an opponent that will not stop, bargain or withdraw |
+| What is uncertain? | What you have not decided and what the players cannot know | The outcome turns on a fact nobody can discover before committing |
+| What can happen? | The worst plausible result under [Harm and protection](../Rules%20and%20Mechanics/Combat.md#f12--combat) and [Health and injury](../Rules%20and%20Mechanics/Injuries%20and%20Recovery.md#health-and-injury) | One hit or one exposure could take a character to zero HP; loss that cannot be repaired in this session |
+
+One useful check uses existing values: base harm (up to 4), plus the harm profile and degree bonus, minus armor, set against a character's current HP.
+
+## Three descriptions
+
+| Description | Use when |
+|---|---|
+| **Manageable** | A failure costs time, resources or a light injury, and the characters can recover or leave |
+| **Serious** | A failure could injure badly or lose something important, or two or more questions above point to higher danger |
+| **Grave** | A character could plausibly fall or be permanently lost, or there is no practical way out or no way to treat the fallen |
+
+The words are a GM note, not a label on opponents. A scene can change description as resources are spent or preparation pays off.
+
+## Telling the players
+
+Before characters commit to a Serious or Grave course, tell them what their characters can perceive or reasonably know:
+
+- what they can see of numbers, readiness, ground and weather;
+- what failure could cost, in plain terms ("someone could be badly hurt");
+- whether another route, a delay or a withdrawal appears possible;
+- what they cannot tell. Say so; do not imply safety.
+
+Do not reveal GM-only facts to give a warning. For a Grave course, confirm that the players understand and still choose it. Respect the table's safety boundaries, and apply the death and lethality options the table already selected (F07A, F28B).
+
+## If the danger proves greater than intended
+
+Do not change dice results or rules in secret. Offer what the fiction supports: a parley, a withdrawal, a changed opposing goal, arriving help or a cost short of loss. Record what happened in the campaign event ledger.
+
 # GM-11 — Random Tables and Generators
 
 **Status: Proposed GM aid; no new mechanics.** Original tables for the GM, using one D20 each (the same die the game already uses for harm and initiative). Rolls are inspiration: the GM decides what is true. Tables never override a clue route (F15), a standing (F16) or a player's choice.
