@@ -105,7 +105,7 @@ Personal skill selections represent education, hobbies, secondary experience and
 
 All selections must satisfy applicable prerequisites, starting proficiency limits and allocation costs.
 
-**Alternative skills.** At creation, a GM-approved, occupation-relevant alternative general skill may replace exactly one ordered occupational skill at that slot's original point value. This is a one-for-one substitution, not an additional grant: the replaced skill receives no points from that slot and the alternative receives exactly the slot's points. Totals, distinct-skill requirements, the per-skill combined occupational cap of 30 and the creation ceiling of 85 still apply. Record the original slot, the replacement skill, the rationale and the GM's approval. Alternatives listed in an occupation profile are suggestions, not automatic permission; an unlisted alternative needs the same approval and the same occupational relevance. This rule is the tabletop authority (historical source: DESIGN-NOTES 2.3, approved 2026-11-25).
+**Alternative skills (D-P2-09 and the author's disposition, 2026-12-13).** Primary occupational allocations are fixed. At creation, one alternative skill **listed in the occupation's profile** may replace exactly one ordered primary occupational skill, with documented occupational relevance and GM approval. The alternative receives exactly that slot's points and the replaced skill receives none from that slot. An unlisted skill cannot be used this way, a profile that lists no alternative allows no substitution, and a character makes at most one substitution. A listing is not automatic permission. No points are added. Totals, distinct skills, the combined occupational cap of 30 and the creation ceiling of 85 still apply. Secondary backgrounds, personal points and the custom-occupation and status-only procedures are unchanged. Record the original slot, the replacement skill, the rationale and the GM's approval. This rule is the tabletop authority; it replaces the unlisted-alternative allowance of 2026-11-25 (historical source: DESIGN-NOTES 2.3).
 
 ### 7.1.9 Competency Development
 
@@ -275,7 +275,7 @@ Acceptance: repeated application does not duplicate grants; a disallowed occupat
 
 Separate occupational grants, occupational alternatives and discretionary allocations in the character ledger. Use canonical skill identifiers, starting proficiency limits and expenditure rules. Apply an alternative as a one-for-one substitution (F07.1 7.1.8): GM-approved, occupation-relevant, replacing exactly one ordered skill at that slot's points, with the original slot, replacement, rationale and approval recorded. Apply canonical stacking and duplicate handling; never assume duplicated points become spendable. Record each expenditure and resulting proficiency. Validate the remaining budget and prerequisite relationships.
 
-Acceptance: a GM-approved, occupation-relevant one-for-one alternative passes (listed in the profile or not); an alternative without GM approval or without occupational relevance, or one that adds points instead of replacing a slot, fails; an overspent allocation fails; identical inputs yield identical proficiency.
+Acceptance: one listed alternative replacing one primary slot, with documented relevance and GM approval, passes; an unlisted alternative (even if approved), a second substitution, an alternative without GM approval or relevance, or one that adds points fails; an overspent allocation fails; identical inputs yield identical proficiency.
 
 ## F07.5 — Competency Selection
 

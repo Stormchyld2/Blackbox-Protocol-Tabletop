@@ -143,7 +143,9 @@ The GM sets v for a segment in three steps and then uses F19's formula (duration
 
 1. **Base speed** is **4 km/h** *(P)* for an ordinary healthy traveler on a good road at a steady pace.
 2. **Terrain** multiplies it (table 1).
-3. **Burden** multiplies it again if the F17 load band says so: burdened ×0.75, heavily burdened ×0.5 (F19, unchanged). Apply the load band once.
+3. **Burden** multiplies it again only when burden is in use: burdened ×0.75, heavily burdened ×0.5 (F19, unchanged). Apply the load band once.
+
+**When burden is in use (D-P2-08).** It is in use when F17A load classes are on (Advanced, Simulation, or a Custom table that selects them), or when a Standard or Custom table declares a burden for the journey before departure (the F28 "declared burden"). Otherwise encumbrance is off: there is no load class, no burden speed reduction and no burden stamina multiplier. In every mode the GM still judges whether the load is feasible at all. Quick Start and Casual use feasibility only. Terrain, weather, pace, rounding and recovery are unaffected.
 
 | Table 1 — Terrain | Multiplier *(P)* | Examples |
 |---|---:|---|
@@ -185,7 +187,14 @@ A **travel day** is **8 hours of movement** *(P)*, with the rest of the day for 
 
 A traveler with S = 50 finishes a Steady road day with 34 and refills overnight (adequate sleep restores the remainder, F13). A heavily burdened traveler with S = 50 spends 48 and arrives nearly empty: that is the rule working as meant, loads matter.
 
-**Standard planning example (approximate whole-hour blocks, not exact segment rounding).** Four travelers, all burdened, cross 20 km of trail and then 6 km of open rough ground at Steady pace. Trail v = 4 × 0.75 × 0.75 = 2.25 km/h, so 20 / 2.25 ≈ 8.89 h, planned as a declared 9 h block. Exact F19 accounting gives 32,000 seconds (8 h 53 min 20 s); do not round the actual clock to whole hours. Rough ground v = 4 × 0.5 × 0.75 = 1.5 km/h, 6 / 1.5 = 4 h. Total approximately 13 h in these declared planning blocks, so two travel days (8 and 5 h), plus stops. Stamina for each traveler is 2 per hour, doubled for the burden: 32 on day one (8 h) and 20 on day two (5 h). A traveler with S = 50 ends day one with 18 and refills overnight; the burden made the day cost twice as much, which is the signal to drop gear if the schedule is tight.
+**Same route, both ways.** 9 km of trail at Steady pace, no weather modifier.
+
+| Configuration | Speed | Time | Stamina each |
+|---|---:|---:|---:|
+| Standard, encumbrance off | 3 km/h | 3 h | 6 |
+| Burden in use, burdened | 2.25 km/h | 4 h | 16 |
+
+**Planning example with burden in use (approximate whole-hour blocks, not exact segment rounding).** Four travelers, all burdened, cross 20 km of trail and then 6 km of open rough ground at Steady pace. Trail v = 4 × 0.75 × 0.75 = 2.25 km/h, so 20 / 2.25 ≈ 8.89 h, planned as a declared 9 h block. Exact F19 accounting gives 32,000 seconds (8 h 53 min 20 s); do not round the actual clock to whole hours. Rough ground v = 4 × 0.5 × 0.75 = 1.5 km/h, 6 / 1.5 = 4 h. Total approximately 13 h in these declared planning blocks, so two travel days (8 and 5 h), plus stops. Stamina for each traveler is 2 per hour, doubled for the burden: 32 on day one (8 h) and 20 on day two (5 h). A traveler with S = 50 ends day one with 18 and refills overnight; the burden made the day cost twice as much, which is the signal to drop gear if the schedule is tight. With encumbrance off the same 26 km takes 9 h 40 min and 20 stamina (16 on the first 8 hours, 4 on the second day).
 
 ## 4. Other modes (speeds as multiples of v, or fixed)
 
@@ -234,7 +243,7 @@ Vehicle speeds are **travel speeds**, not combat movement (F12B owns that). A ro
 
 Standard play uses the preprinted day table in section 3 and does no live multiplication (historical §7.2a arithmetic limit); Advanced may compute v segment by segment.
 
-Quick table for the GM: foot Steady road 4 km/h, 32 km/day. Trail 24. Rough 16. Difficult 8. Add 2 stamina per hour per traveler; double if burdened.
+Quick table for the GM: foot Steady road 4 km/h, 32 km/day. Trail 24. Rough 16. Difficult 8. Add 2 stamina per hour per traveler; double if burden is in use and the traveler is burdened.
 
 ## 6. Judgment-call register
 

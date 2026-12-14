@@ -886,7 +886,7 @@ This table gathers what the owning rules already say. It approves and activates 
 | F14 persistent conditions | Player and GM agreement | No automatic diagnosis | F14 stress bands only |
 | F16 standing modifier | A Supportive or Hostile band | Single modifier, never stacked | Standing is a cue only |
 | GM-18 starting rank table | An eligible appointment | Never rerolls an appointment | GM assigns rank |
-| F17A encumbrance | Item masses; effective STR | Apply a load class once | No load class, and no burden speed or stamina multiplier for people or animals (F19, F19A, F19B). Vehicle capacity is a guide. The GM judges what is feasible |
+| F17A encumbrance | Item masses; effective STR | Apply a load class once | No calculated load class. Unless a Standard or Custom table declares a burden (F19B, When burden is in use), no burden speed or stamina multiplier for people or animals (F19, F19A, F19B). Vehicle capacity is a guide. The GM judges what is feasible |
 | F18 Means 0–6 | Campaign-level choice | Excludes cash accounting and so F18B | Cash accounting |
 | F18B financing defaults | Cash accounting; seller access | Excludes Means; defaults are proposed | Terms are agreed and recorded for each offer |
 | F19A mounted numbers | A horse; F19 route | Horses only for riding | GM declares mounted speed, care and any wagon or pack capacity before travel |
