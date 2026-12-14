@@ -3057,6 +3057,7 @@ Five-question completeness audit, authorized 2026-12-14. Baseline `be37fd31d92c8
 | P4-016 | Play rules named data files absent from the vault as their authority or record: inventory catalogues, water vessels and animal water, food energy and price records, crafting plan and data, starting packages. Crafting also still carried review and acceptance lists | Pointed to the tabletop tables and the three inventory files; crafting notes rewritten as rules | Resolved |
 | P4-017 | Software test and acceptance wording remained in Optional Rules, Advancement, World Simulation and Factions | Rewritten as table rules (preset-change continuity kept) or removed | Resolved |
 | P4-018 | My P4-001 link repair labelled rules present in the vault as historical source files not included, in the Game Foundations current-state summary | Rows now name and link the tabletop files; stale roadmap references removed | Resolved |
+| P4-019 | Four history files opened by calling themselves unfinished migrations pending reconciliation | Replaced with a status and use statement; entry statuses unchanged | Resolved |
 
 ### Phase 4 author decisions
 

@@ -1,6 +1,6 @@
 # Signal Lost History
 
-Migration in progress. Initial historical baseline. Expanded public history and continuity records remain to be reconciled; retain scenario-dependent and proposed status.
+Signal Lost historical baseline. Entries stay scenario-dependent or proposed where marked. Details the history does not state are open for the GM.
 
 ---
 

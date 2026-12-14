@@ -1,6 +1,6 @@
 # Core History
 
-Migration in progress. Initial published public setting overview from the pinned website-history snapshot. Earlier alternate-history manuscripts and subsequent disclosure rulings require comparison before inclusion. No new canon.
+Core-era public history, with GM-only sections marked. Each entry keeps its own status (approved, proposed or scenario-dependent). Details the history does not state are open for the GM.
 
 ---
 

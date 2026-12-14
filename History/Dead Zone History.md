@@ -1,6 +1,6 @@
 # Dead Zone History
 
-Migration in progress. Initial historical baseline plus approved regional and settlement formation histories. Preserve individual source statuses; later infrastructure and continuity references remain to be reconciled.
+Dead Zone historical baseline and regional and settlement formation histories. Each entry keeps its own status. Details the history does not state are open for the GM.
 
 ---
 

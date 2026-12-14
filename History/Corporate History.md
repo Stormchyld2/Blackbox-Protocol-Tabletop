@@ -1,6 +1,6 @@
 # Corporate History
 
-Migration in progress. Initial corporate historical overview; expanded corporate sources and later public biographies remain to be reconciled. Preserve existing statuses; no new canon.
+Corporate history. Each entry keeps its own status. Details the history does not state are open for the GM.
 
 ---
 
