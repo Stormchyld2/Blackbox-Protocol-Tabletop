@@ -2910,3 +2910,14 @@ Answered by the author on 2026-12-13.
 | D-P2-09 | Starting skill points | Implemented: primary allocation fixed; 346 profiles reworded | Occupations; Character Creation; Pregenerated Characters; Human Playtest |
 | D-P2-10 | Income | Implemented: player proposes, GM approves within the band, amount recorded | Economics and Trade |
 | D-P2-11 | Vehicle cargo | Implemented: abstract capacity by category, recorded GM exceptions, inventory accounting | Travel and Environment; Combat |
+
+### Author dispositions on delegated choices
+
+| Item | Author disposition (2026-12-13) |
+|---|---|
+| Delegated implementation judgment calls | Accepted. Existing approval classifications unchanged |
+| Alternative occupational skill | Retain the GM-approved substitution of one listed alternative skill. A controlled exception; it does not authorize redistributing fixed occupational allocations |
+| Travel values (highway 90, farm tractor 20 and 10, off-road difficult terrain 5 km/h) | Accepted as provisional values |
+| Vehicle cargo and passenger figures | Accepted as provisional values |
+| Default illness treatment once per illness | Accepted |
+| EQ-146 price $40–$120, reference 8000 cents | Accepted subject to consistency with catalogue conventions. Checked 2026-12-13: reference price is the range midpoint and masses agree, as for all 127 shared items with both rows; Signal Lost row present; price table row present. Dead Zone inventory carries only a subset of shared items, so no row was added; 5.62 BVU stays in Inventory Rules |

@@ -4,7 +4,7 @@ Continuation record for Phase 2 mechanical validation (authorized 2026-12-13). R
 
 ## Continuation point
 
-Author decisions D-P2-01 to D-P2-11 are implemented and verified (rule commit `97e26c7`). Nothing remains to execute. Phase 2 stays open pending independent Codex verification, which the owner will call for later, and formal owner approval. See [Phase 2 Verification Handoff](Phase%202%20Verification%20Handoff.md).
+Author decisions D-P2-01 to D-P2-11 are implemented (rule commit `97e26c7`) and the author has accepted the delegated choices. Nothing remains to execute. Phase 2 stays open pending the owner's closure decision; Codex verification is temporarily deferred. Do not begin Phase 3 without authorization. See [Phase 2 Verification Handoff](Phase%202%20Verification%20Handoff.md).
 
 ## Work packages
 
@@ -22,7 +22,7 @@ Author decisions D-P2-01 to D-P2-11 are implemented and verified (rule commit `9
 | 10 Optional rules and GM procedures | Complete | see git log |
 | 11 Cross-era desk walkthroughs | Complete | see git log |
 
-Latest commit before this record: `97e26c7fe832721d38894dbd3fb7cac6e7126dca`.
+Latest commit before this record: `8a187dfd91900f768f95997f28c5d8019784e0cc`.
 
 ## Verification evidence
 

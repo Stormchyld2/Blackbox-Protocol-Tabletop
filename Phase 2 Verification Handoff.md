@@ -1,6 +1,6 @@
 # Phase 2 Verification Handoff (for Codex)
 
-Updated 2026-12-13 after the author's decisions. **Phase 2 is open. Phase 3 has not begun.** The owner will call for Codex verification later; nothing here requires it now.
+Updated 2026-12-13 after the author's decisions and dispositions. **Phase 2 remains open pending the owner's closure decision. Codex verification is temporarily deferred. Phase 3 has not begun and needs authorization.**
 
 - Baseline: `610bedd0e4ea2c28ea7cf1d838fe2cf4007fac08`
 - Decision remediation: `97e26c7fe832721d38894dbd3fb7cac6e7126dca`
@@ -102,9 +102,18 @@ The record files (this handoff, the matrix, scenario record, execution record an
 - Creation with a secondary background that exceeds the 30 cap, and a status-only profile.
 - O-080 kit totals and the 2,060 / 2,146 counts.
 
-## Delegated choices to challenge
+## Author dispositions on delegated choices
 
-Highway 90 km/h; farm tractor 20 and 10 km/h; off-road difficult terrain 5 km/h; all cargo and passenger figures; default treatment once per illness; one exposure per continuous condition; the GM-approved listed alternative skill kept alongside fixed allocations; EQ-146 price of $40–$120.
+These are settled. Verification should test that the text matches them, not reopen them.
+
+| Item | Author disposition (2026-12-13) |
+|---|---|
+| Delegated implementation judgment calls | Accepted. Existing approval classifications unchanged |
+| Alternative occupational skill | Retain the GM-approved substitution of one listed alternative skill. A controlled exception; it does not authorize redistributing fixed occupational allocations |
+| Travel values (highway 90, farm tractor 20 and 10, off-road difficult terrain 5 km/h) | Accepted as provisional values |
+| Vehicle cargo and passenger figures | Accepted as provisional values |
+| Default illness treatment once per illness | Accepted |
+| EQ-146 price $40–$120, reference 8000 cents | Accepted subject to consistency with catalogue conventions. Checked 2026-12-13: reference price is the range midpoint and masses agree, as for all 127 shared items with both rows; Signal Lost row present; price table row present. Dead Zone inventory carries only a subset of shared items, so no row was added; 5.62 BVU stays in Inventory Rules |
 
 ## Evidence that can be reused
 
@@ -121,4 +130,4 @@ Everything in the Execution Record not touched by these decisions: resolution ba
 
 ## Remaining blockers
 
-None. Closure needs independent verification and the owner's formal approval.
+None found. Closure is the owner's decision.
