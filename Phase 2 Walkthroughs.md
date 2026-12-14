@@ -13,7 +13,7 @@ Paper walkthroughs from vault text, one per era, with a pregenerated character. 
 | Month line | $3,800 - $2,600 - $300 | F18A section 0 | +$900; funds $3,363.01 |
 | Travel | 8 km road, steady | F19B: 2 hours, 2 stamina an hour | Stamina 50 to 46; one quiet hour restores to 50 |
 | Advancement | Search 55; D100 72, D20 13 | F10B: strictly above, +3 | Search 58 |
-| Next physical check | Endurance 35, severe injury still active | 35 - 20 | Target 15 |
+| Next physical check | Endurance 35 (CON 50: 25 + personal 10), severe injury still active | 35 - 20 | Target 15; 35 once the injury clears |
 
 Carried to the next session: HP 9, stamina 50, $3,363.01, Search 58. **Injury:** severe, -20 on physical tasks, 5 of 7 eligible days (2 outstanding). Travel days above are not counted as eligible rest.
 
@@ -27,7 +27,7 @@ Carried to the next session: HP 9, stamina 50, $3,363.01, Search 58. **Injury:**
 | Shopping | $1,500; EQ-077 at Shortage, rice at Shortage | 2,500 x 1.5 = 3,750; 649 x 1.5 = 973.5, half up 974 | $1,452.76; one sale each |
 | Travel | Food 4, water 3; two days, then a one-day detour | One daily step | 2 and 1, then 1 and 0; no shortage that day |
 | Advancement | Medicine 57; D100 40 | Not above 57 | Mark spent; Medicine stays 57 |
-| Next physical check | Endurance 40, severe injury active | 40 - 20 | Target 20 |
+| Next physical check | Endurance 50 (CON 50: 25 + occupation 10 + personal 15), severe injury active | 50 - 20 | Target 30; 50 once the injury clears |
 
 Carried: HP 5, $1,452.76, food 1 day, water 0 (a shortage is counted on the next unsupplied day). **Injury:** severe, -20 on physical tasks, 0 of 7 eligible days, 4 HP to recover. The travel days are not counted as eligible rest.
 
@@ -42,7 +42,7 @@ Carried: HP 5, $1,452.76, food 1 day, water 0 (a shortage is counted on the next
 | Shopping | 100 BVU; 6 quarts water at 0.5, 6 food rations at 1 BVU | Quarter-BVU accounting | 91.0 BVU |
 | Travel | 20 km trail, then days of supply over 4 days | F19B: 3 km/h, 24,000 seconds, ceil(13.33) = 14 stamina | Stamina 60 to 46; food 2, water 2 |
 | Advancement | Survival 52; D100 88, D20 4 | Above, +1 | Survival 53 |
-| Next physical check | Athletics 37, severe injury still active | 37 - 20 | Target 17 |
+| Next physical check | Athletics 32 (STR 55: 27 + occupation 5, before secondary backgrounds, none assigned to Athletics here), severe injury still active | 32 - 20 | Target 12; 32 once the injury clears |
 
 Carried: HP 12, 91.0 BVU, food 2 days, water 2 days, Survival 53. **Injury:** severe, -20 on physical tasks, 2 of 7 eligible days (5 outstanding). The travel days are not counted as eligible rest.
 
@@ -56,7 +56,7 @@ An injury penalty ends only when HP is back to maximum **and** the minimum eligi
 |---|---|---|
 | Full HP first | Dana, 5 eligible days, HP 9 | Active; Endurance 15. B-2 at day 4 (HP 9, 4 of 7) and C-1 at day 2 are also still active |
 | Time first | B-2 takes 1 further harm (minor) on eligible day 7: HP 8 of 9 | 7 days passed but HP is not full: severe penalty stays until HP 9 |
-| Both met | Dana, B-2 or C-1 at day 7 with full HP | Severe penalty ends; Dana Endurance 35, B-2 40, C-1 Athletics 37 |
+| Both met | Dana, B-2 or C-1 at day 7 with full HP | Severe penalty ends; Dana Endurance 35, B-2 Endurance 50, C-1 Athletics 32 |
 | Interrupted | C-1: 2 eligible days, 3 travel days, 5 more eligible days | 10 calendar days, 7 eligible: ends then, not on calendar day 7 |
 | Session resume | Another GM reads Dana's carried record | 2 eligible days outstanding; penalty still applies |
 | Separate condition | Reassessment finds a persistent condition unresolved | The severe penalty can end; the condition keeps its own effect |
