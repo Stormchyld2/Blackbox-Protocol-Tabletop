@@ -156,7 +156,7 @@ Source: [Rules/World-Systems/F17C-Dead-Zone-Local-Candidates.md](https://github.
 
 # F17C — Dead Zone local candidates: assessment and activation (PROPOSED)
 
-Status: **Proposed (P), not canonical.** Developed under the author's decision of 2026-12-07 on the 173 Dead Zone local catalogue candidates. Data: [DZ-LOCAL-CANDIDATE-ASSESSMENT.proposed.json](../../World/Equipment-and-Commerce/DZ-LOCAL-CANDIDATE-ASSESSMENT.proposed.json). It replaces the unrestricted wording "production and actual availability remain GM-established" in the catalogue and the commerce channel file with a reference to this procedure. It sets **no price, no stock and no date**. F17D codes and F17B date filtering are unchanged.
+Status: **Proposed (P), not canonical.** Developed under the author's decision of 2026-12-07 on the 173 Dead Zone local catalogue candidates. Data: Dz Local Candidate Assessment.Proposed (historical source file, not included in this edition). It replaces the unrestricted wording "production and actual availability remain GM-established" in the catalogue and the commerce channel file with a reference to this procedure. It sets **no price, no stock and no date**. F17D codes and F17B date filtering are unchanged.
 
 ## 1. A distinct class, no R11 defaults
 The 173 items stay a **local-candidate** class. The Core and Signal Lost R11 availability defaults are **not** applied to them: those defaults describe goods in a market, while these are goods a settlement may or may not produce. Classification and availability are separate:

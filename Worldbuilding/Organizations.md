@@ -200,11 +200,11 @@ Creator-approved classification and development direction, not yet named or hist
 
 | Candidate | Primary activity | Secondary activity |
 |---|---|---|
-| [Braća Vuković — The Vuković Brothers](../../History/Core/Organizations/BRACA-VUKOVIC.md) (approved) | Arms trafficking | Drug trafficking |
-| [Orlov Capital](../../History/Core/Organizations/ORLOV-CAPITAL.md) (approved) | Financial crime | Political corruption, industrial espionage |
-| [Volchya Bratva — The Wolf Brotherhood](../../History/Core/Organizations/VOLCHYA-BRATVA.md) (approved) | Racketeering | Extortion, contract killing, organized theft |
-| [Lung Sing Society](../../History/Core/Organizations/LUNG-SING-SOCIETY.md) (approved) | Racketeering | Illegal gambling, financial crime |
-| [Black-Wire Union](../../History/Core/Organizations/BLACK-WIRE-UNION.md) (approved) | Organized cybercrime | Financial crime, industrial espionage, digital extortion |
+| [Braća Vuković — The Vuković Brothers](../History/Core%20History.md#braća-vuković--the-vuković-brothers) (approved) | Arms trafficking | Drug trafficking |
+| [Orlov Capital](../History/Core%20History.md#orlov-capital--орлов-капитал) (approved) | Financial crime | Political corruption, industrial espionage |
+| [Volchya Bratva — The Wolf Brotherhood](../History/Core%20History.md#volchya-bratva--the-wolf-brotherhood-волчья-братва) (approved) | Racketeering | Extortion, contract killing, organized theft |
+| [Lung Sing Society](../History/Core%20History.md#lung-sing-society--龍昇會) (approved) | Racketeering | Illegal gambling, financial crime |
+| [Black-Wire Union](../History/Core%20History.md#black-wire-union--core-public-history) (approved) | Organized cybercrime | Financial crime, industrial espionage, digital extortion |
 | Independent trafficking network | Human trafficking | Human smuggling, document fraud |
 | Fictional terrorist organization | Terrorism | Illicit financing |
 

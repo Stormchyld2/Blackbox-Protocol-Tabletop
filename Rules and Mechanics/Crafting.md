@@ -25,7 +25,7 @@ User-approved direction 2026-11-25: specialist-oriented small Core crafting syst
 
 ## Amendment history (moved)
 
-The superseded roll-high calibration model (2026-11-25) and the canonical D100 reconciliation audit (2026-11-25) were moved verbatim to [F21-CRAFTING-AMENDMENT-HISTORY-2026-11-25.md](../../Development/Archives/F21-CRAFTING-AMENDMENT-HISTORY-2026-11-25.md). They are historical record only; the roll-under sections below govern.
+The superseded roll-high calibration model (2026-11-25) and the canonical D100 reconciliation audit (2026-11-25) were moved verbatim to F21 Crafting Amendment History 2026 11 25 (historical source file, not included in this edition). They are historical record only; the roll-under sections below govern.
 
 ## User decision — canonical roll-under quality resolution (2026-11-25)
 

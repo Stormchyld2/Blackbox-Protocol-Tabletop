@@ -3028,3 +3028,15 @@ All decided 2026-12-14.
 ## Phase 3 formal closure
 
 **Phase 3 closed 2026-12-14** under the owner's conditional authorization of the same date ("Phase 3 closure is conditionally authorized once all outstanding verification tasks are completed..."). Conditions met: matrix complete, nine findings resolved, no open author decision, no blocker. Rev5 is the baseline character sheet (D-P3-03). The verification was performed by the remediating agent and was not independently retested. Phase 4 is not authorized.
+
+## Phase 3 author dispositions on judgment calls (2026-12-14)
+
+Recorded without reopening Phase 3: the ruleset revision date of 2026-12-14 is accepted, and the intentional player-selected secondary backgrounds and personal competency allocations in the Signal Lost and Dead Zone pregenerated characters are preserved.
+
+## Phase 4 findings and decision register
+
+Five-question completeness audit, authorized 2026-12-14. Baseline `be37fd31d92c8ba8d45205a37ccc1bccf5eff703`. Matrix: `Phase 4 Validation Matrix.md`. Continuation: `Phase 4 Execution Record.md`.
+
+| ID | Finding | Resolution | Status |
+|---|---|---|---|
+| P4-001 | 339 relative links in History, Worldbuilding and Rules pointed to the old repository layout and resolved to nothing | 292 retargeted to the migrated section; 47 pointing to files outside this edition turned into plain text naming the historical source. Link and anchor check: none broken | Resolved |
