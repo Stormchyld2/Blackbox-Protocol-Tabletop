@@ -3054,6 +3054,7 @@ Five-question completeness audit, authorized 2026-12-14. Baseline `be37fd31d92c8
 | P4-013 | Agriculture still called the seasonal allocation rule missing although D11 supplies it; the Survival subsistence analysis still called RF-75 to RF-77 open although F20D closed them | Both now point to the governing later rule | Resolved |
 | P4-014 | Core resale: item-for-item counteroffer scope, listing visibility, other characters' participation and listing reservations are stated as unresolved | Needs author decision D-P4-02 | Open |
 | P4-015 | The character sheet record list showed the combat quick reference as not yet produced (carried from Phase 3) | Added a summary of existing rules to Combat and linked it | Resolved |
+| P4-016 | Play rules named data files absent from the vault as their authority or record: inventory catalogues, water vessels and animal water, food energy and price records, crafting plan and data, starting packages. Crafting also still carried review and acceptance lists | Pointed to the tabletop tables and the three inventory files; crafting notes rewritten as rules | Resolved |
 
 ### Phase 4 author decisions
 

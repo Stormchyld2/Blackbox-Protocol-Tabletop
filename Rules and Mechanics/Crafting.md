@@ -21,7 +21,7 @@ Standard recipe card and completion block; Advanced components, substitutions an
 The user-approved numbers stated in this file govern (historical source: DESIGN-NOTES, Outstanding work 7.4). Full source parity is not verified; a value stated neither here nor in another tabletop file is unresolved.
 
 ## Progressive crafting expansion
-User-approved direction 2026-11-25: specialist-oriented small Core crafting system and corporate supplier opportunities, expanded Signal Lost crafting, comprehensive post-collapse Dead Zone crafting. See `Mechanics/Crafting-and-Construction/PROGRESSIVE-CRAFTING-PLAN.md` for discipline mapping, cumulative recipe targets and implementation dependencies. Existing F21 project contract remains authoritative; proposed ratings and recipe allocations are not final mechanics.
+User-approved direction 2026-11-25: specialist-oriented small Core crafting system and corporate supplier opportunities, expanded Signal Lost crafting, comprehensive post-collapse Dead Zone crafting. Discipline mapping and projects are in the sections below. Existing F21 project contract remains authoritative; proposed ratings and recipe allocations are not final mechanics.
 
 ## Amendment history (moved)
 
@@ -46,24 +46,12 @@ On a failed check, use recipe-declared rework/material consequences. Natural 100
 
 **Known design caveat:** At very low T, natural 01 and the fixed Exceptional low-roll band make a large share of rare successes Exceptional; the absolute chance still cannot exceed min(T,E)%. At high T the absolute Exceptional rates remain 6/11/16%, rather than growing with skill. The 35% and 15% margin boundaries were owner-approved on 2026-11-30 and require playtesting. Canonical R03 difficulty shifts T, not the roll or the Exceptional cutoffs. Do not present this as fully validated.
 
-## Reference review (2026-11-26)
+## Crafting and other rules
 
-Review prerequisite and stock gates, credited labor and minimum elapsed time, worker capacity, one-time input and output accounting, abandonment and workmanship boundaries. Human playtesting remains outstanding.
+Use the canonical R01–R03 roll-under method. Workmanship does not replace target computation or critical effects. A worker's time is exclusive, materials are consumed by stage, and cancellation returns only unconsumed reserved inputs; spent materials are not restored. A repair keeps the item's identity and creates nothing new. Substitutions must be approved in the recipe, and example stages or repairs are not universal recipes or free condition upgrades. F11 governs time, F17 and F20 materials, F22 facility capacity and F18 quality-sensitive value.
 
-**Review limitations:** verify exclusive worker schedules, F11 calendar arithmetic, partial-stage material consumption, repair versus new output, recipe substitutions, canonical D100 modifiers, F17/F20 stock accounting, F22 facility constraints, F18 quality-sensitive valuation and F36 balance. Cancellation returns only unconsumed reserved inputs, not spent materials. Do not elevate proposed difficulty modifiers to approved rules.
-
-## Canonical-resolution correction (2026-11-26)
-
-Use the canonical R01–R03 roll-under method, not the superseded roll-high table. Workmanship thresholds were approved 2026-11-30, subject to playtest. Natural 01 and 100 and tier caps remain governed by current resolution rules. Workmanship does not replace canonical skill-target computation, critical-effect adjudication or unresolved R03/CCDD-20 calibration.
-
-## Advanced reference acceptance (2026-11-26)
-
-Review exclusive worker time, staged consumption, cancellation without restoration of spent materials, retry, repair identity, unique manufacturing output and recipe-approved substitutions. Material stages and repair examples are not universal recipes or free condition upgrades.
-
-**Unresolved acceptance:** integrate actual F11 calendars, F17/F20 authoritative lots and staged transactions, F22 facility capacity, prerequisite competency IDs, recipe-declared repair material/time requirements, critical effects, canonical R03/CCDD-20 adjusted target computation and validation of the approved workmanship thresholds, quality-sensitive F18 quotes, and F36 human playtests. The historical roll-high quality table is superseded; only canonical roll-under resolution may be used. Do not claim full F21 closure until these boundaries have been tested in their actual implementation.
-
-## Proposed crafting data recovered from Stage 1 (2026-12-03)
-See `Mechanics/Crafting-and-Construction/CRAFTING-MATERIALS-AND-DISCIPLINES.json`, `Mechanics/Crafting-and-Construction/CRAFTING-MARKETPLACE-CROSSWALK.json`, `Mechanics/Crafting-and-Construction/CRAFTING-PURCHASE-REFERENCES.json`, `Mechanics/Crafting-and-Construction/CRAFTING-RECIPES-CORE.json` and `Development/Audits/CRAFTING-BLOCK-3A-MAPPING-AUDIT.md`. These are proposed content, not new rules or approved SKU additions. Crosswalk was based on the historical 945-product catalogue; current R8–R10 seller/stock and released catalogue data prevail. Revalidate individual package quantities and seller offers before use. F17 owns actual stock; F18 actual quotes; F09 qualification. Do not import or grant stock automatically from these records.
+## Proposed crafting data
+The material packages, tool quotes, container crosswalk and projects later in this file are proposed content, not new rules or approved catalogue items.
 
 ## Block 4: ordinary crafting at the table (author direction 2026-12-09)
 This is the standard procedure; it changes no approved value and the sections above are the detail behind it. Competencies, materials, quality, specialized equipment and the consequences of failure are unchanged.
@@ -86,7 +74,7 @@ Source: [Mechanics/Crafting-and-Construction/PROGRESSIVE-CRAFTING-PLAN.md](https
 Status: user-approved direction 2026-11-25; detailed numerical mechanics and recipe content are working proposals. Extends F21, not a new engine. F11, F17–F22, CCDD and existing resolution remain authoritative.
 
 ## Discipline map
-Occupation IDs below verified against STARTING-INVENTORIES.json occupation names and lead skills; these are candidate occupational routes, not competency IDs or automatic qualifications. Generalist and adjacent occupations require specific competency verification. Agriculture and husbandry remain F20 production; construction remains F22; F21 handles applicable processing and projects without duplicating ledgers.
+Occupation IDs below verified against the starting inventory packages for occupation names and lead skills; these are candidate occupational routes, not competency IDs or automatic qualifications. Generalist and adjacent occupations require specific competency verification. Agriculture and husbandry remain F20 production; construction remains F22; F21 handles applicable processing and projects without duplicating ledgers.
 
 | Discipline ID | Discipline | Candidate governing skills | Occupation references | Product scope | Potential buyer | Cumulative recipe allocation BP / SL / DZ |
 |---|---|---|---|---|---|---|

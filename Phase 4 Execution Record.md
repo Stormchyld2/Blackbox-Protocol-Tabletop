@@ -13,3 +13,4 @@ In progress. Done: WP1 to WP4 (P4-001 to P4-013). Open: D-P4-01 to D-P4-03. Next
 - **WP3 status language and apparatus:** P4-009 to P4-011.
 - **WP4 economy, crafting, construction, property, agriculture, survival:** open-status language reviewed against later decisions (D8 to D11 confirmed present in the rules). P4-012 and P4-013 fixed; P4-014 open (D-P4-02); D-P4-03 raised.
 - **WP5 encounters:** Combat procedure and injury, recovery, fall and poison rules read for inputs, outcomes, failure and termination. P4-015 fixed.
+- **WP6 equipment, food and crafting pointers:** P4-016 fixed.
