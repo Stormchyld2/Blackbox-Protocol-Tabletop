@@ -49,7 +49,7 @@ G01 consult existing rules; G02 no duplicate systems; G03 identify dependencies;
 
 ### Current rules reconciliation — 2026-11-27
 
-- **Authority:** F01 defines intent, not mechanics. Use [character rules](../Characters/), core rules (historical source file, not included in this edition), world systems (historical source file, not included in this edition), and publication/tool rules (historical source file, not included in this edition) for current procedures. Roadmap (historical source file, not included in this edition) tracks unfinished verification. Do not revive superseded numerical proposals from foundation prose.
+- **Authority:** F01 defines intent, not mechanics. The current procedure is in the file listed for its code in [Where each rule code lives](#where-each-rule-code-lives). Do not revive superseded numerical proposals from foundation prose.
 - **Dice:** Blackbox tabletop checks and opposed actions use D100; harm uses D20 under F12/F13, and encounter initiative is D20 plus a modifier under F11 section 4.1. The standalone multi-system dice tray may support other dice without changing Blackbox rules.
 - **Characters:** Occupations remain backgrounds, not classes (F08); thirty shared skills and bounded competencies follow F09; advancement, retraining and context-specific adaptation follow F10. The original F01 ideals remain unchanged.
 - **Psychology:** F14's pressure/stress and recovery rules preserve agency; no mandatory sanity or involuntary personality control.
@@ -109,11 +109,11 @@ Persistent native/transitional character paths, transferable learning, competenc
 - **Character creation:** The original “rounding, allocation and caps pending” and “fourteen occupations unresolved” statements are historical. Current character creation is governed by [F07](Character%20Creation.md#f07--character-creation), [F08](Occupations.md#f08--occupational-framework-and-structural-audit) and [F09](Skills.md#f09--skills-and-specializations-framework-and-catalogue-arithmetic-audit). F08 records fourteen occupation *families* and 352 catalogue profiles across settings; these are not fourteen individual occupations. F09 sets thirty shared skills, a governing-attribute/2 base floor, creation cap 85, advancement cap 99, and competency progression. Do not infer additional starting grants from this document.
 - **Adaptation and advancement:** [F10](Advancement%20and%20Training.md#f10--advancement-and-career-evolution) defines context-specific adaptation milestones and retraining; transition preserves history and does **not** award a fresh creation budget or automatically remove underlying skills. F09/F10 no longer impose a global cumulative CDR training gate. Resource/qualification requirements still apply.
 - **Conflict and harm:** [F12](Combat.md#f12--combat) uses D100 checks/opposed actions and D20 harm; [F13](Injuries%20and%20Recovery.md#f13--damage-injuries-and-recovery) owns injury, environmental harm, illness and recovery. The historical “D20 secondary circumstance system” refers to optional R04 consequences. The separately approved [GM chance roll](Resolution.md#gm-chance-roll) covers only circumstances outside character ability and existing procedures. [F14](Psychology.md#f14--psychological-mechanics) owns psychological pressure.
-- **World and publications:** F19–F26 own travel, resources, settlements, factions and world simulation. F29 (historical source file, not included in this edition) retains the original twelve publication scopes, including Transition Handbook, plus the expressly approved free thirteenth promotional supplement; their outlines are not completed manuscripts.
-- **Still open:** Detailed transition threshold calibration, selected world-state procedures, publication worked examples, integrated verification and human playtesting remain subject to their owning rules and roadmap (historical source file, not included in this edition). Historical proposals below are retained for traceability, not reapproved.
+- **World and publications:** F19–F26 own travel, resources, settlements, factions and world simulation. F29 retains the original twelve publication scopes, including Transition Handbook, plus the expressly approved free thirteenth promotional supplement; their outlines are not completed manuscripts and are outside this edition.
+- **Still open:** transition threshold calibration and human playtesting. Historical proposals below are retained for traceability, not reapproved.
 
 ### Campaign overlay concordance — 2026-12-03
-The Collapse Scenario Overlay Framework (historical source file, not included in this edition) records the approved modular campaign direction and proposed preparation templates. This file records the default dated chronology (historical §8.2): Core 2026–2030, Signal Lost 2031–2045, Dead Zone begins in 2046. Alternate dates may be expressly chosen by the GM; no date or indicator score automatically changes the campaign era. Established campaign outcomes are not official setting canon. F24 owns event resolution and F10 character continuity.
+This file records the default dated chronology (historical §8.2): Core 2026–2030, Signal Lost 2031–2045, Dead Zone begins in 2046. Alternate dates may be expressly chosen by the GM; no date or indicator score automatically changes the campaign era. Established campaign outcomes are not official setting canon. F24 owns event resolution and F10 character continuity.
 
 
 ---
@@ -227,15 +227,15 @@ Exact procedures, numerical balance, research and publication manuscripts remain
 | Area | Current authority and state |
 |---|---|
 | Identity and eras | [F01](#f01--game-identity-and-design-philosophy), [F02](#f02--setting-structure-and-timeline-continuity): approved philosophy, optional forward-only BP → SL → DZ continuity; numeric transition thresholds still proposals |
-| Creation, occupation, skills | [F07–F10](../Characters/): working creation/occupation/competency/advancement rules; fourteen occupation families, 352 profiles, thirty shared skills; no automatic new starting budget on transition |
-| Dice and action | F11–F12 (historical source file, not included in this edition): D100 checks and opposed actions; D20 harm; no obsolete smaller harm dice in active Blackbox rules |
-| Injury and psychology | F13–F14 (historical source file, not included in this edition): injury, recovery, environmental harm, illness and stress procedures; preserve player agency |
-| World systems | F15–F26 (historical source file, not included in this edition): working subject references; calibration, examples and integration are not uniformly complete |
-| Publication | F29 (historical source file, not included in this edition): twelve initial publication scopes locked; outlines and draft chapters do not equal finished books |
+| Creation, occupation, skills | [F07–F10](#where-each-rule-code-lives): creation, occupation, competency and advancement rules; fourteen occupation families, 352 profiles, thirty shared skills; no automatic new starting budget on transition |
+| Dice and action | [F11](Time%20and%20Actions.md), [F12](Combat.md#f12--combat): D100 checks and opposed actions; D20 harm; no obsolete smaller harm dice |
+| Injury and psychology | [F13](Injuries%20and%20Recovery.md#f13--damage-injuries-and-recovery), [F14](Psychology.md#f14--psychological-mechanics): injury, recovery, environmental harm, illness and stress; preserve player agency |
+| World systems | [F15–F26](#where-each-rule-code-lives): investigation, social, inventory, economy, travel, survival, crafting, construction, factions, world events, modules |
+| Publication | F29: twelve publication scopes locked; books are outside this edition |
 | Governance | F27–F37: applicable tabletop design references and audits; no blanket claim of full certification |
-| Verification | Current roadmap (historical source file, not included in this edition): targeted mathematical tests and earlier simulations exist; cross-rule checks and human tabletop playtesting are not certified |
+| Verification | Desk and mathematical checks only; human tabletop playtesting has not been performed |
 
-**Interpretation:** Earlier statements below such as “numerical mechanics pending,” “fourteen occupations,” “CDR gate pending,” or “exact procedures unfinished” describe their historical drafting moment, not blanket current status. The relevant current F-rule and its latest approved addenda take precedence. Do not reinterpret the F01/F02 approvals as new numerical rules. The handbook is the next major editorial deliverable; full human playtesting follows a usable manuscript.
+**Interpretation:** Earlier statements below such as “numerical mechanics pending,” “fourteen occupations,” “CDR gate pending,” or “exact procedures unfinished” describe their historical drafting moment, not blanket current status. The relevant current F-rule and its latest approved addenda take precedence. Do not reinterpret the F01/F02 approvals as new numerical rules.
 
 
 ---

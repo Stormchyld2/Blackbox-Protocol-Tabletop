@@ -15,3 +15,4 @@ In progress. Done: WP1 to WP4 (P4-001 to P4-013). Open: D-P4-01 to D-P4-03. Next
 - **WP5 encounters:** Combat procedure and injury, recovery, fall and poison rules read for inputs, outcomes, failure and termination. P4-015 fixed.
 - **WP6 equipment, food and crafting pointers:** P4-016 fixed.
 - **WP7 optional, faction and world rules:** procedures read; P4-017 fixed. GM-only markers balance in all History, Worldbuilding, GM and Adventure files.
+- **WP8:** P4-018 (error introduced by WP1) corrected.
