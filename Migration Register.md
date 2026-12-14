@@ -3066,21 +3066,12 @@ Five-question completeness audit, authorized 2026-12-14. Baseline `be37fd31d92c8
 
 ### Phase 4 author decisions
 
-| ID | Question | Options | Recommendation |
-|---|---|---|---|
-| D-P4-01 | How should the GM judge encounter danger, given that GM-02 is absent? | A: draft a short abstract qualitative warning guide, marked Proposed. B: authorize a read of the source GM-02. C: accept the omission | A: stays inside the abstract game and needs no other repository |
-
-D-P4-01: approved 2026-12-14 (A); implemented.
-
-| D-P4-02 | How are Core resale listings handled (who sees them, who may answer, reservations, item counteroffers)? | A: the GM decides each at the time of listing, stated in one paragraph. B: draft a full listing procedure, marked Proposed. C: remove the resale listing feature | A: needs no new mechanic |
-
-D-P4-02: approved 2026-12-14 (A, with a default procedure); implemented.
-
-| D-P4-03 | Does the wage-only household shortfall (RF-22) stand as intended Dead Zone hardship? | A: yes, recorded as intended setting pressure. B: recalibrate wages or food values | A: matches your approved subsistence intent (DR-26 Option A) and changes no value |
-
-D-P4-03: approved 2026-12-14 (A; RF-22 closed); implemented.
-
-| D-P4-04 | The README destination plan lists files that do not exist: Encounters, Factions, Countries and Regions, Notable People, Technology and Culture, the adventures Fractured Authority and Dead Air, and four Publications | A: treat them as outside tabletop completeness (recommended; the plan is marked an unfrozen working plan) / B: require named ones to be written | Approved 2026-12-14 (A, with item-by-item review); implemented |
+| ID | Question | Options | Recommendation | Disposition |
+|---|---|---|---|---|
+| D-P4-01 | How should the GM judge encounter danger, given that GM-02 is absent? | A: draft a short abstract qualitative warning guide, marked Proposed. B: authorize a read of the source GM-02. C: accept the omission | A: stays inside the abstract game and needs no other repository | Approved 2026-12-14 (A); implemented |
+| D-P4-02 | How are Core resale listings handled (who sees them, who may answer, reservations, item counteroffers)? | A: the GM decides each at the time of listing, stated in one paragraph. B: draft a full listing procedure, marked Proposed. C: remove the resale listing feature | A: needs no new mechanic | Approved 2026-12-14 (A, with a default procedure); implemented |
+| D-P4-03 | Does the wage-only household shortfall (RF-22) stand as intended Dead Zone hardship? | A: yes, recorded as intended setting pressure. B: recalibrate wages or food values | A: matches your approved subsistence intent (DR-26 Option A) and changes no value | Approved 2026-12-14 (A; RF-22 closed); implemented |
+| D-P4-04 | The README destination plan lists files that do not exist: Encounters, Factions, Countries and Regions, Notable People, Technology and Culture, the adventures Fractured Authority and Dead Air, and four Publications | A: treat them as outside tabletop completeness (recommended; the plan is marked an unfrozen working plan) / B: require named ones to be written | A (recommended) | Approved 2026-12-14 (A, with item-by-item review); implemented |
 
 **Phase 4 progress accounting (2026-12-14, after author decisions).** Carried in: 1 (RF-22). Discovered in Phase 4: 24 (P4-001 to P4-024). Resolved: 25. Reopened: 1 (the P4-001 repair, corrected as P4-018). Remaining: 0. D-P4-01 to D-P4-04 are approved and implemented. Independent verification is outstanding and Phase 4 is not formally closed.
 
