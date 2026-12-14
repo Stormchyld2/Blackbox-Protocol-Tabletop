@@ -3060,6 +3060,7 @@ Five-question completeness audit, authorized 2026-12-14. Baseline `be37fd31d92c8
 | P4-019 | Four history files opened by calling themselves unfinished migrations pending reconciliation | Replaced with a status and use statement; entry statuses unchanged | Resolved |
 | P4-020 | Rules still pointed to old-repository folders as sources of detail, and README barred GM material that AGENTS rule 13 permits | Pointers removed or replaced with tabletop files; README aligned with AGENTS | Resolved |
 | P4-021 | Creation, occupation and competency rules still announced pending examples, reconciliation, review and assessment material that exists or has no mechanical effect | Reworded to state what applies | Resolved |
+| P4-022 | The README destination plan names subject files and two adventures that do not exist (Encounters, Factions, Countries and Regions, Notable People, Technology and Culture, Fractured Authority, Dead Air) | Awaiting D-P4-04; not written, since the plan is marked unfrozen and empty placeholders are barred | Open |
 
 ### Phase 4 author decisions
 
@@ -3069,3 +3070,5 @@ Five-question completeness audit, authorized 2026-12-14. Baseline `be37fd31d92c8
 | D-P4-02 | How are Core resale listings handled (who sees them, who may answer, reservations, item counteroffers)? | A: the GM decides each at the time of listing, stated in one paragraph. B: draft a full listing procedure, marked Proposed. C: remove the resale listing feature | A: needs no new mechanic |
 | D-P4-03 | Does the wage-only household shortfall (RF-22) stand as intended Dead Zone hardship? | A: yes, recorded as intended setting pressure. B: recalibrate wages or food values | A: matches your approved subsistence intent (DR-26 Option A) and changes no value |
 | D-P4-04 | The README destination plan lists files that do not exist: Encounters, Factions, Countries and Regions, Notable People, Technology and Culture, the adventures Fractured Authority and Dead Air, and four Publications | A: treat them as outside tabletop completeness (recommended; the plan is marked an unfrozen working plan) / B: require named ones to be written | Open |
+
+**Phase 4 progress accounting (2026-12-14).** Opening findings 0; discovered 22 (P4-001 to P4-022); resolved 19; reopened 1 (the P4-001 repair, corrected as P4-018); remaining 3 (P4-008, P4-014, P4-022). Decisions awaiting the author: D-P4-01 to D-P4-04. D-P4-03 reuses RF-22. Phase 3 dispositions recorded and not reopened.
