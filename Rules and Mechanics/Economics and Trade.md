@@ -6,7 +6,7 @@ Migration draft. Original approval and playtest statuses retained. Core, Signal 
 
 | Lookup | How to read the retained inventory |
 |---|---|
-| Core and Signal Lost | Match the product ID before consulting a listing. The shared retained set has 2,059 products and 2,145 listings. A second listing or an era-specific market reference does not create a second product. Apply the current era’s access and supply tests separately. |
+| Core and Signal Lost | Match the product ID before consulting a listing. The shared retained set has 2,060 products and 2,146 listings (EQ-146 added 2026-12-13, D-P2-01). A second listing or an era-specific market reference does not create a second product. Apply the current era’s access and supply tests separately. |
 | Dead Zone legacy | Match the inherited ID in [Dead Zone Inventory](../Inventory/Dead%20Zone%20Inventory.md) before consulting the supplier link. Apply the campaign date and local availability. The 450 records and 2,417 links do not establish a seller’s stock or a BVU conversion. |
 | Dead Zone local | Of 176 provisional local identities, 173 have separate price entries. DZ-LOCAL-030, DZ-LOCAL-112 and DZ-LOCAL-147 are aliases. Follow the referenced identity without adding another price or counting stock twice. The 265 local links are separate from legacy links. |
 
@@ -113,7 +113,7 @@ Fictional tabletop reference. Companion to F18 (economics and trade), the restat
 ## 0. Simple monthly model (Block 1 simplification, author direction 2026-12-09)
 This section is the default Core procedure and overrides any reading below that asks for itemized or recurring bookkeeping. It adds no number: every figure is in sections 1 and 2.
 
-1. **Income.** The character's monthly income is the net figure for their occupation and experience from the ladder in section 2 (or a documented source, section 2 last paragraph). Existing values only. Where the ladder gives a band, the player proposes one figure inside it, the GM agrees it and it is recorded (Proposed 2026-12-13).
+1. **Income.** The character's monthly income is the net figure for their occupation and experience from the ladder in section 2 (or a documented source, section 2 last paragraph). Existing values only. Where the ladder gives a band, the player proposes one figure inside it, the GM approves it and the agreed amount is recorded (author decision D-P2-10, 2026-12-13). The figure stays inside the band for the character's occupation, experience and era; occupation, era and economic restrictions apply unchanged.
 2. **One flat expense.** The **player chooses an affordable lifestyle** from section 1 (one whose reference cost does not exceed the character's monthly income), guided by the occupation, the background and the starting location; the GM may veto a choice the background contradicts. Nothing is chosen automatically. The chosen lifestyle's reference cost is the flat monthly expense. It covers housing, utilities, food, insurance, basic transport and routine necessities; none of these is itemized or charged again.
 3. **One subtraction.** **Monthly discretionary income = monthly income − flat monthly expense** (− any scheduled debt payment the character carries, counted once, F18B). Work it out **once at creation** and **again only when the occupation, income, lifestyle or a scheduled debt materially changes**. Write the one number on the sheet.
 4. **Each month.** Add the discretionary income to available funds. Unspent money accumulates. Nothing else is deducted for routine living; no bills, rent, utility or food tracking.

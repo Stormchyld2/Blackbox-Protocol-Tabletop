@@ -376,6 +376,8 @@ Called shots do not exist. The Advanced functional objective option (F12, −20)
 
 Vehicles reuse the chase subsystem (F12), the collision hazard H-12 and the ordinary action economy. Vehicle Operation is the skill for driving; passengers use their own skills. Animals and riders use the animal's Health ([Hazards and Animals](../Worldbuilding/Hazards%20and%20Animals.md)) and the same rules where applicable.
 
+Cargo and passenger capacity is in the [vehicle cargo table](Travel%20and%20Environment.md#vehicle-cargo-capacity).
+
 **Vehicle record.** A vehicle has a **Hull** pool (integer, like HP), a **Hull armor** 0–3 (against Projectile and Impact only), a **speed class** (Slow = Low, Urban = Moderate, Road = High, Highway = Extreme, used for collision harm), and whether it is **enclosed** or **open**.
 
 | Vehicle | Catalogue | Hull | Hull armor | Top speed class | Cover |

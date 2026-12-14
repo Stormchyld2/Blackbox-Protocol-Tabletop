@@ -59,7 +59,7 @@ An illness penalty counts as the character's **one** injury penalty for those ta
 | D-05 | **Wound-borne spasm illness** | Extreme | A deep wound with soil or rust | Difficult (−20) if not vaccinated; routine if vaccinated | 3 days to 3 weeks | 1 day × 6 | Harm; Ill | Medicine difficult (−20) with specialist supplies; unstable at zero HP is possible | Vaccination (F18 prices), wound care |
 | D-06 | **Vector-borne fever** | Moderate | Biting insects or ticks | Standard (0) in infested areas | 3 to 10 days | 2 days × 4 | Harm (half); Unwell; Weakened | Medicine standard with supplies | Repellent, covering, nets, avoiding standing water |
 | D-07 | **Waterborne parasite** | Low | Untreated water | Challenging (−10) | 3 to 14 days | 3 days × 5 | Weakened; Unwell | Medicine standard with supplies | Filter and treat water (H-07) |
-| D-08 | **Skin infestation** | none | Shared bedding or close contact | Routine in crowded quarters | 2 to 7 days | 1 day × 7 | Sleepless; −5 to PRE tasks where appearance matters | Medicine routine with hygiene supplies; or clean bedding and a wash | Hygiene, clean bedding |
+| D-08 | **Skin infestation** | none | Shared bedding or close contact | Standard (0) | 2 to 7 days | 1 day × 7 | Sleepless; −5 to PRE tasks where appearance matters | Medicine routine with hygiene supplies; or clean bedding and a wash | Hygiene, clean bedding |
 | D-09 | **Bite-borne neural illness** | Extreme | A bite or scratch from an infected animal | Difficult (−20) if untreated | 1 to 8 weeks | 1 day × 5 | Harm; Ill | Medicine standard with specialist supplies **within 3 days of exposure**; after onset, Medicine difficult | Vaccination, avoiding wild animals, care for bites; use sparingly and by table agreement |
 | D-10 | **Foodborne toxin illness** | Moderate | Spoiled or mishandled food (H-20) | Challenging (−10) | 1 to 6 hours | 6 hours × 3 | Harm; Ill briefly | Fluids and rest; Medicine standard shortens by 1 interval | Preserve and inspect food |
 | D-11 | **Pest-borne illness** | Moderate | Pest-contaminated food, water or surfaces (AN-11) | Standard (0) | 2 to 6 days | 1 day × 4 | Harm; Unwell | Medicine standard with supplies | Pest control, clean storage |
@@ -87,10 +87,20 @@ For Signal Lost and Dead Zone (and Core in a local emergency), an outbreak in a 
 - **Prevention.** Vaccination, repellents, filters and hygiene are equipment and routine tasks (F17, F20, F22). The GM treats them as reductions of contagion difficulty by one or two steps, or as making exposure not happen.
 - **Recovery after.** Once an illness ends the character recovers per F13 (rest and care) and F14 (stress). A severe illness can leave a lingering effect (F13A) if the table uses that file.
 
-**Clarifications (Proposed 2026-12-13, playtest required).**
-- **Unstated treatment result.** Where an entry does not say what a successful Medicine check does, it shortens the illness by 1 interval, as D-01 and D-10 do. For D-09, success within 3 days of exposure prevents onset.
-- **D-04 count.** While untreated, one interval is resolved each day. Treatment is a successful Medicine check: two further daily intervals are then resolved and the illness ends, with none beyond those two. One recovery progress in that period ends it sooner.
-- **D-08 contagion.** In crowded quarters no CON check is rolled: an established exposure infects. Elsewhere use a standard (0) check.
+**Exposure, infection and repeated checks (author decisions D-P2-04 to D-P2-06, 2026-12-13; playtest required).**
+- **Exposure** is established by the fiction and never infects by itself. Where a contagion entry calls for a check, roll **one** CON infection check for each established exposure. Where it is Routine (D-04 cleaned within hours, D-05 vaccinated), there is no check and no infection.
+- **One exposure.** Staying in the same conditions is one exposure. A new one needs the conditions to end and arise again. A character already incubating or ill with that illness makes no new infection check for it.
+- **Infection checks** decide whether the illness starts. **Resistance checks** at each interval decide harm and recovery progress. Neither replaces the other.
+- **D-08** uses a Standard (0) infection check, in crowded quarters as elsewhere. Crowding can establish the exposure; it does not infect.
+
+**Treatment and ending (same decisions).**
+- A disease-specific treatment (D-01, D-03, D-04, D-09, D-10) takes precedence over the default.
+- **Default.** Where an entry states no result, successful treatment removes **one** remaining interval, **once per illness**. Where the entry's treatment is Routine or needs no check, providing it counts as success.
+- D-03 success halves harm for the remaining intervals and removes none. After D-09 onset the default applies.
+- Remaining intervals never fall below zero. Treatment never undoes resolved intervals, lost HP or recovery progress, and has no effect after the illness ends.
+- **The illness ends** at the first of: recovery progress reaching half the entry's full interval count, rounded up (treatment does not change this figure); no intervals remaining; or an entry's own ending. It does not restart without a new exposure. Zero HP and death follow F13.
+- **D-04.** While untreated, resolve one interval each day with no fixed count; recovery progress gained then does not end it. One Medicine check may be tried each day. On the first success, two further daily intervals are resolved and the illness ends; one recovery progress from either of them ends it at once.
+- **D-09.** Success within 3 days of exposure prevents onset, and the illness is over.
 
 ## 6. Table safety
 

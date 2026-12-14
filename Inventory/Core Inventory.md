@@ -2669,6 +2669,7 @@ Confirm local stock and access. Use the product ID to identify the same item acr
 | SKU-EQ-084 | Rain jacket | 9500 | 12 | Packable rain shell | C/C/R | 3 | 51 |
 | SKU-EQ-115 | All-terrain vehicle | 550000 | 10400 | General utility ATV | C/R/Ra | 1 | 63 |
 | SKU-EQ-145 | Fuel (small lot) | 450 | 104 | One gallon of fuel with lightweight container allowance | C/R/Ra | 3 | 56 |
+| SKU-EQ-146 | Veterinary field kit | 8000 | 60 | Bundled animal-handling and dosing kit (DR-17) | C/C/C | 3 | 53 |
 
 
 ## Sentinel Supply Co.
@@ -5659,6 +5660,7 @@ Confirm local stock and access. Use the product ID to identify the same item acr
 | SKU-EQ-143 | Unbranded fictional reference · EQ-143 | general equipment · EQ-143 | 5 lb 0 oz | repair supplies · Range in cents low = 2000 · high = 10000 |
 | SKU-EQ-144 | Unbranded fictional reference · EQ-144 | general equipment · EQ-144 | 1 lb 0 oz | trade good · Range in cents low = 3000 · high = 10000 |
 | SKU-EQ-145 | Unbranded fictional reference · EQ-145 | general equipment · EQ-145 | 6 lb 8 oz | trade good · Range in cents low = 300 · high = 600 |
+| SKU-EQ-146 | Unbranded fictional reference · EQ-146 | general equipment · EQ-146 | 3 lb 12 oz | animal care only; no medication · Range in cents low = 4000 · high = 12000 |
 | EXP-0001 | Clearwatch | Medical supplies | 0 lb 3 oz | Digital thermometer; fictional reference listing. |
 | EXP-0002 | Fieldhaven | Medical supplies | 1 lb 0 oz | Manual blood pressure cuff; fictional reference listing. |
 | EXP-0003 | Clearwatch | Medical supplies | 1 lb 0 oz | Examination gloves, box of 100; fictional reference listing. |

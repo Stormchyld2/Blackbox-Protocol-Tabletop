@@ -426,7 +426,7 @@ No blocker stops the session once this kit is used. The table records what an un
 | F-A1-3 | F18A §2 and PREGENERATED-CHARACTERS (Dana, Finances) | Choose Dana's income | One figure | Income is a band (range); Dana's cash and obligations are "GM-set" | Low | Kit fixes funds at $2,500 and income at $3,800 as a scenario assumption; canonical clarification (who picks inside a band) is a proposal for the author, not applied |
 | F-A1-4 | F07.1 7.1.2 versus 7.1.14 | Compare stage 13 "Character validation" with section 7.1.14 | One numbering | Stages 01 to 14 and sections 7.1.1 to 7.1.17 do not coincide | Low | Note only; kit names both |
 | F-A1-5 | GM-14 §1 | Read the preset line | Six presets | Lists four | Low | Note only; proposal for author |
-| F-A1-6 | OCCUPATION-PACKAGES "Suggested primary general allocation" versus F07.1 7.1.7 | Create an investigator | One reading | "Suggested" may read as optional | Low | Kit tells creators to use the listed allocation exactly; clarification is a proposal for author |
+| F-A1-6 | OCCUPATION-PACKAGES "Suggested primary general allocation" versus F07.1 7.1.7 | Create an investigator | One reading | "Suggested" may read as optional | Low | Resolved 2026-12-13 (D-P2-09): the allocation is fixed and Occupations now says so |
 
 The water rulings for RF-103 and RF-104 do not affect A1; RF-105 stays closed. **Human validation required for:** creation time and error rate, whether novices find the data, parallel pregen check, route finding, difficulty selection time, attitude versus check, monthly-line comprehension.
 

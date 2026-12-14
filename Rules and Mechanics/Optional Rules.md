@@ -880,27 +880,31 @@ This table gathers what the owning rules already say. It approves and activates 
 |---|---|---|---|
 | R02 push | A failed, non-critical check | Once per check | The result stands |
 | R04 circumstance D20 | An independent uncertainty declared before the D100 | Not on every check | No circumstance roll |
-| F07A Gentle death or No death | Agreement recorded before play; F13 | One of the two, not both | Standard mortality (F13) |
+| F07A Gentle death or No death | Agreement recorded before play; F13; F28B lethality | One of the two, not both | Standard mortality (F13) |
 | F10 disuse review | Advanced, Simulation or Custom; F10 records | None stated | No disuse review |
 | F12C force clashes | GM choice; F12 | Player characters are never abstracted | Resolve with F12, using NPC groups where useful |
 | F14 persistent conditions | Player and GM agreement | No automatic diagnosis | F14 stress bands only |
 | F16 standing modifier | A Supportive or Hostile band | Single modifier, never stacked | Standing is a cue only |
 | GM-18 starting rank table | An eligible appointment | Never rerolls an appointment | GM assigns rank |
-| F17A encumbrance | Item masses; effective STR | Apply a load class once | No load class or speed factor; GM judges what is feasible |
+| F17A encumbrance | Item masses; effective STR | Apply a load class once | No load class, and no burden speed or stamina multiplier for people or animals (F19, F19A, F19B). Vehicle capacity is a guide. The GM judges what is feasible |
 | F18 Means 0–6 | Campaign-level choice | Excludes cash accounting and so F18B | Cash accounting |
 | F18B financing defaults | Cash accounting; seller access | Excludes Means; defaults are proposed | Terms are agreed and recorded for each offer |
-| F19A mounted numbers | A horse; F19 route | Horses only for riding | GM declares mounted speed and care under F19 |
-| F19C hazard procedure | F12, F13, F14 | No duplicate harm for one event | GM declares harm and checks under F12 and F13 |
+| F19A mounted numbers | A horse; F19 route | Horses only for riding | GM declares mounted speed, care and any wagon or pack capacity before travel |
+| F19C hazard procedure | F12, F13, F14 | No duplicate harm for one event | GM declares the harm profile and check before the roll, under F12 and F13 |
 | F19D exploration applications | R01–R06, F19 | No new action economy | Ordinary checks |
-| F20A illness parameters and epidemic clock | An established exposure; table boundaries | Values are provisional (D6) | GM adjudicates illness with F13 resistance; outbreaks are F24 events |
+| F20A illness parameters and epidemic clock | An established exposure; table boundaries | Values are provisional (D6) | One CON infection check per exposure; before it, the GM declares harm profile, interval, number of intervals and treatment; resolve with F13 resistance checks. Outbreaks are F24 events the GM schedules and ends |
 | F22A business demand roll | An operating business record | No passive or duplicate income | Only recorded transactions pay |
-| F23 progress clocks | A declared positive-integer target | A clock never replaces prerequisites | Record milestones only |
-| F23A helpers | Custom playtest agreement; F16 standing | Proposed; no preset activates it | Helpers are ordinary GM-run NPCs, with no command limit or price ratios |
+| F23 progress clocks | A declared positive-integer target | A clock never replaces prerequisites | Record milestones only. Where a procedure names a clock (legal step 5, outbreak and containment), the GM declares the number of milestones needed, records each, and applies that procedure's result when the number is reached |
+| F23A helpers | Custom playtest agreement; F16 standing | Proposed; no preset activates it | Helpers are ordinary GM-run NPCs with no command limit or price ratios; assistance uses R02, and any pay is agreed and recorded per offer |
 | F25 anomalies | Session Zero consent and boundaries | Off by default in every preset | Grounded play, complete without them |
 | F26 collapse overlays | Campaign choice | No forced era transition | The era is unchanged |
 | F27 homebrew | Validated package, preview, GM approval | Competing same-layer overrides block activation | Official layer only |
-| F28A Resolve | Custom playtest agreement at Session Zero | Individual or Team, never both; no preset activates it | Push and assistance only |
+| F28A Resolve | Custom playtest agreement at Session Zero | Individual or Team, never both; no preset activates it | Assistance, and R02 push if that is on |
 | F28B dials | Campaign agreement | Forgiving does not switch on Resolve | Tense tone and Standard lethality |
+| F11 delay and ready | Authorized playtest (provisional) | Off in most presets | Act on your turn with the standard F11 actions; nothing is held |
+| F13A lingering injuries | Authorized playtest | Proposed; off by default | Recovery follows F13 only; no lingering effect |
+| Minor NPCs and NPC groups | GM choice; F12 | Player characters are never grouped | Run each NPC individually from its normal record |
+| F15C heist procedure | F15, F15A, F15B | Optional, playtest required | Resolve each obstacle as an ordinary check or intrusion task; no preparation list or beat reduction |
 
 Turning any module off follows the event continuity rule in F28.12.
 

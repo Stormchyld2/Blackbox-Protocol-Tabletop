@@ -193,11 +193,37 @@ A traveler with S = 50 finishes a Steady road day with 34 and refills overnight 
 |---|---|---|---|
 | Mounted | F19A multiples of v | Animal pays (F19A); rider costs 1 per hour at a trot | The rider is on the load |
 | Bicycle | 15 km/h on road, 7 on trail, 3 over open rough ground; cannot do difficult terrain | 2 stamina per hour at Steady | Load as foot bands, speed only |
-| Motor vehicle | 60 km/h on intact road, 30 on trail or damaged road, 10 on open rough ground | None for the driver beyond F19 fatigue notes | Fuel is F20 resource accounting; chases and vehicles are F12B |
+| Motor vehicle (car, pickup, van, motorcycle, all-terrain) | 90 km/h on intact highway, 60 on intact ordinary road, 30 on trail or damaged road, 10 on open rough ground; difficult terrain only with off-road suitability, at 5 | None for the driver beyond F19 fatigue notes | Fuel is F20 resource accounting; chases and vehicles are F12B |
 | Boat, rowed | 4 km/h on calm water | 3 per hour | Current adds or subtracts the GM's declared amount |
 | Boat, engine | 15 km/h on calm water | None | Fuel as above |
+| Farm tractor | 20 km/h on any road, 10 on trail, damaged road or open rough ground | None | Fuel as above |
 
 Vehicle speeds are **travel speeds**, not combat movement (F12B owns that). A road that is blocked, burned out or collapsed uses the terrain row the GM declares, so a car on a ruined road is slower than a person on a clear one.
+
+**Highway and ordinary road (author decision D-P2-03, 2026-12-13; playtest required).** These are fictional journey averages. An **intact highway** is a maintained, limited-access or trunk route. An **intact ordinary road** is any other sound paved or graded road, including streets; add traffic as delay, not as another speed. A damaged highway is a damaged road. Where weather moves a segment down one row, highway becomes ordinary road, ordinary road becomes damaged road, and damaged road becomes open rough, once. Highways do not change foot, mount or bicycle speed: they use the road figure. The highway figure is 1.5 times the ordinary figure. Electric bicycles use the bicycle row. The F17 burden multiplier applies to travelers on foot, mounts and bicycles, not to a motor vehicle loaded within its cargo capacity. The collision speed classes of F12B (Slow to Highway) are a separate scale.
+
+### Vehicle cargo capacity
+
+**Author decision D-P2-11, 2026-12-13; the figures are fictional game values, playtest required.** Capacity is the mass of goods carried in addition to the listed people and what they wear and carry.
+
+| Category | Catalogue | People | Cargo (lb) |
+|---|---|---:|---:|
+| Bicycle, electric bicycle | EQ-108, EQ-109 | 1 | 50 |
+| Motorcycle | EQ-110 | 2 | 100 |
+| All-terrain vehicle | EQ-115 | 2 | 200 |
+| Passenger car | EQ-111 | 5 | 800 |
+| Pickup truck | EQ-112 | 3 | 1,500 |
+| Cargo van | EQ-113 | 3 | 2,500 |
+| Farm tractor | EQ-114 | 1 | 500 |
+| Rowboat or canoe | EQ-116 | 2 | 300 |
+| Utility trailer (towed by a car, pickup, van, tractor or all-terrain vehicle) | EQ-117 | 0 | 1,000 |
+
+- Pack animals, riding animals and wagons use F19A section 3 instead.
+- Record each item once, with the vehicle as its location. It counts against capacity, not against anyone's carried load. Taking it out returns it to the carrier's load. A trailer's goods count against the trailer.
+- Total the item masses (16 oz = 1 lb). An item of unknown mass needs a GM-assigned mass, recorded, before it is loaded.
+- Goods beyond capacity are not carried.
+- **Exceptions.** The GM may approve a different figure for an unusual fictional vehicle, or one not listed, and records the vehicle, the figure and the reason on its record.
+- If encumbrance (F17A) is off, the GM judges what is feasible; the table is a guide and no speed or load penalty applies.
 
 ## 5. Using it
 
@@ -334,53 +360,38 @@ Standard: declare intent, meaningful stakes, owner, duration and cost; use no ro
 ---
 
 # Core Travel and Transportation — Approved Working Rules
-**Precedence (reconciled 2026-12-13).** [F19 and F19B](#f19b--travel-speed-and-exertion-calibration) are the travel-time and exertion authorities (F19D). Where F19B gives a speed (foot, bicycle, motor vehicle, rowed or engine boat), use F19B (approved 2026-11-30) and not the 2026-11-25 figure below. The tables below remain the planning reference for modes F19B does not cover, such as rail, air and ship.
+**Precedence.** [F19 and F19B](#f19b--travel-speed-and-exertion-calibration) are the travel-time and exertion authorities (F19D; author decision D-P2-03, 2026-12-13). The table below covers only the modes F19B does not, such as rail, air and ship.
 Status: Owner-approved 2026-11-25. Speeds are planning defaults, not maximum speeds or verified specifications for a particular vehicle. Expanded transport speeds remain subject to calibration against representative real-world vehicles. Applies to Blackbox Protocol (2026), Signal Lost, and Dead Zone; availability changes by era, not the underlying travel calculation.
 
 ## Scope and calculation
 Travel time in motion = route distance ÷ applicable average speed. Total journey time also includes access, loading/boarding, stops, transfers, delays, rest, and required preparations. These values describe strategic/overland movement, **not tactical combat movement**. GM adjusts for terrain, weather, visibility, encumbrance, fatigue, road/track/waterway/airspace conditions, infrastructure, vehicle condition, traffic, fuel/power, and crew/operator qualifications. Never treat listed speeds as permission to ignore laws, hazards, route access, or equipment limits.
 
-## Foot, bicycle, and road — approved baseline
-| Mode / condition | Planning average |
-|---|---:|
-| Walking, normal | 3 mph |
-| Walking, cautious | 2 mph |
-| Hiking with heavy equipment | 2 mph |
-| Sustained running | 6 mph |
-| Bicycle, ordinary road | 10 mph |
-| Motor vehicle, city streets | 25 mph |
-| Motor vehicle, rural roads | 45 mph |
-| Motor vehicle, highway | 60 mph |
-| Motor vehicle, rough unpaved road | 15 mph |
-| Motor vehicle, difficult off-road | 5 mph |
+## Foot, bicycle, and road
+Use F19B for foot, mounted (F19A), bicycle, motor vehicle, tractor and boat speeds, including highway and ordinary road. It is the only table for those modes.
 
-## Expanded transportation — approved provisional planning averages
+## Other transportation — planning averages
 | Mode | Planning average |
 |---|---:|
-| Motorcycle | 45 mph |
-| Bus / coach | 50 mph |
-| Passenger train | 60 mph |
-| High-speed train | 150 mph |
-| Freight train | 35 mph |
-| Helicopter | 120 mph |
-| Small propeller aircraft | 130 mph |
-| Commercial passenger jet | 500 mph |
-| Cargo aircraft | 400 mph |
-| Small motorboat | 20 mph |
-| Sailboat | 5 knots |
-| Cargo ship | 18 knots |
-| Passenger cruise ship | 20 knots |
-| Ferry | 12 knots |
-| River barge | 6 knots |
-| Canoe / kayak | 3 knots |
+| Passenger train | 100 km/h |
+| High-speed train | 240 km/h |
+| Freight train | 55 km/h |
+| Helicopter | 190 km/h |
+| Small propeller aircraft | 210 km/h |
+| Commercial passenger jet | 800 km/h |
+| Cargo aircraft | 640 km/h |
+| Sailboat | 9 km/h |
+| Cargo ship | 33 km/h |
+| Passenger cruise ship | 37 km/h |
+| Ferry | 22 km/h |
+| River barge | 11 km/h |
 
-**Units:** 1 knot = approximately 1.15078 mph. Aircraft values are representative cruise estimates, not door-to-door averages. Watercraft values are speeds through water; currents, tides, wind, and sea state alter speed over ground. Modes have broad real-world performance ranges; these are simplifying tabletop defaults.
+A bus or coach uses the F19B motor vehicle row. **Units:** kilometres and km/h throughout; 1 mile = about 1.6 km. These were converted from the earlier mile-per-hour planning figures and rounded (D-P2-03, 2026-12-13). Values are simplifying tabletop defaults; current, wind and sea state alter speed over ground.
 
 ## Using the table
 1. Establish the route and whether transport and infrastructure are actually available.
-2. Select a default mode and applicable route/terrain condition; do not stack the generic road speed and a vehicle-specific speed as separate bonuses.
+2. Select one mode and one terrain condition; do not stack speeds.
 3. GM determines a reasonable adjusted average when conditions differ materially; note any assumption.
-4. Compute moving time, then add stops, access, loading, boarding, transfers, rest, and delays. A 12-mile normal walk is 4 hours moving time before breaks.
+4. Compute moving time, then add stops, access, loading, boarding, transfers, rest, and delays. A 20 km walk at 4 km/h is 5 hours moving time before breaks.
 5. For multi-leg trips, calculate each leg separately. A vehicle cannot traverse impassable infrastructure simply because it has a speed rating.
 
 ## Era application
@@ -392,41 +403,30 @@ Travel time in motion = route distance ÷ applicable average speed. Total journe
 Transport records should reference mode, representative vehicle class, route, condition, operating infrastructure, fuel/power, crew/operator requirements, maintenance, cargo capacity, and loading/access time. Fuel consumption, cargo, and maintenance must be specified in their respective systems rather than inferred from speed alone. Later calibration should compare representative real vehicles and terrain, then test total journey time and extreme cases. No untested numerical weather/terrain/fatigue modifiers are established by this document.
 
 ## Example
-12 miles on foot at normal 3 mph = 4 hours of movement, plus rest. A 120-mile rural-road drive at 45 mph = 2 hours 40 minutes of movement, plus stops and delays. Neither result guarantees route access.
+20 km on foot at 4 km/h is 5 hours of movement, plus rest. A 120 km drive on an intact ordinary road at 60 km/h is 2 hours; 180 km of intact highway at 90 km/h is also 2 hours; 60 km of damaged road at 30 km/h is 2 hours. None of these guarantees route access.
 
-## Quick-reference example journey times (approved illustrative game-time guidance)
-These examples use a **representative distance for each mode**, not the same distance for every mode. They show **movement time only**, rounded to the nearest five minutes for table use. Add rests, stops, loading, boarding, transfers, congestion, delays, and route access separately. These are examples, not fixed travel durations or guaranteed schedules. `nmi` means nautical miles; knot-based speeds use nautical miles per hour.
+## Quick-reference example journey times
+Representative distances, movement time only, rounded to the nearest five minutes. Add rests, stops, loading, delays and route access separately.
 
 | Mode | Example distance | Moving time |
 |---|---:|---:|
-| Walking, normal | 6 mi | 2 hr |
-| Walking, cautious | 6 mi | 3 hr |
-| Hiking, heavy gear | 6 mi | 3 hr |
-| Sustained running | 6 mi | 1 hr |
-| Bicycle | 20 mi | 2 hr |
-| City vehicle | 25 mi | 1 hr |
-| Rural-road vehicle | 90 mi | 2 hr |
-| Highway vehicle | 120 mi | 2 hr |
-| Rough-road vehicle | 30 mi | 2 hr |
-| Difficult off-road vehicle | 10 mi | 2 hr |
-| Motorcycle | 90 mi | 2 hr |
-| Bus / coach | 100 mi | 2 hr |
-| Passenger train | 120 mi | 2 hr |
-| High-speed train | 300 mi | 2 hr |
-| Freight train | 70 mi | 2 hr |
-| Helicopter | 120 mi | 1 hr |
-| Small propeller aircraft | 260 mi | 2 hr |
-| Commercial jet | 1000 mi | 2 hr |
-| Cargo aircraft | 800 mi | 2 hr |
-| Small motorboat | 40 mi | 2 hr |
-| Sailboat | 20 nmi | 4 hr |
-| Cargo ship | 180 nmi | 10 hr |
-| Cruise ship | 200 nmi | 10 hr |
-| Ferry | 24 nmi | 2 hr |
-| River barge | 24 nmi | 4 hr |
-| Canoe / kayak | 6 nmi | 2 hr |
+| Foot, Steady, road | 16 km | 4 hr |
+| Bicycle, road | 30 km | 2 hr |
+| Motor vehicle, intact highway | 180 km | 2 hr |
+| Motor vehicle, intact ordinary road | 120 km | 2 hr |
+| Motor vehicle, trail or damaged road | 60 km | 2 hr |
+| Motor vehicle, open rough ground | 20 km | 2 hr |
+| Farm tractor, road | 40 km | 2 hr |
+| Boat, engine, calm water | 30 km | 2 hr |
+| Boat, rowed, calm water | 8 km | 2 hr |
+| Passenger train | 200 km | 2 hr |
+| High-speed train | 480 km | 2 hr |
+| Commercial jet | 1,600 km | 2 hr |
+| Sailboat | 36 km | 4 hr |
+| Ferry | 44 km | 2 hr |
+| River barge | 44 km | 4 hr |
 
-For a different distance, divide by the relevant speed and round to a convenient five-minute increment. Long-distance walking, running, cycling, and paddling **cannot** be sustained indefinitely; schedule breaks and fatigue using the applicable endurance rules. For aircraft, boats, and scheduled services, cruise or underway time can substantially understate door-to-door travel time. For example, a 1,000-mile jet flight at 500 mph has about 2 hours of cruise-equivalent movement, **not** a guaranteed two-hour total trip.
+For a different distance, divide by the speed. Walking, cycling and rowing follow F19B pace and stamina limits. For aircraft, boats and scheduled services, underway time can understate door-to-door time.
 
 
 ---
@@ -492,8 +492,8 @@ Unburdened cumulative costs, not additive per row. Apply existing modifiers befo
 ## Vehicle record format
 Vehicles are equipment (A1) with extra fields. Mass, price and capacity values come from the research layer in the equipment catalogue (still TBR); the gameplay layer below is fictional.
 - Fields: ID, name, category, passengers, cargo mass, **speed band** (slow, ordinary, fast), terrain suitability (road, rough, off-road, water), fuel or power use (units per day of travel, tracked as uses, F20), required skill (Vehicle Operation, or Animal Husbandry for animals), repair scale (B2 project scale), harm profile for collisions (Section 4.2 environmental, D20 harm profile by speed band: slow Low, ordinary Moderate, fast High to Extreme), armor, condition (usable, degraded, unusable).
-- **Cargo without an approved value (Proposed 2026-12-13, playtest required).** The GM declares what the vehicle can carry before loading and records it. Goods beyond it are not carried.
-- Travel uses F19 as written: the GM declares segment speed before departure. No default speeds are approved yet, so none are given here, and no new travel rules are introduced.
+- **Cargo and people.** Use the [vehicle cargo capacity table](#vehicle-cargo-capacity); record the figure in cargo mass, and record any GM exception with its reason (D-P2-11).
+- Travel uses F19 as written, with F19B default speeds; the GM declares the segment terrain before departure.
 - Initial vehicles are the EQ-001+ transport entries (bicycle through riding horse).
 
 

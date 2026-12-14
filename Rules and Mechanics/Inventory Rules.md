@@ -748,8 +748,9 @@ Keep these records separate. The older proposal and the DR-17 bundle use the sam
 - **Weight Status** — provisional assumption (sum of the documented component assumptions); not a measurement
 - **Labor Hours** — 9
 - **Labor Hours Status** — provisional assumption (sum of the documented component assumptions); not a measurement
-- **Dollar Price** — —
-- **Dollar Price Status** — unset; no price range invented and no existing catalogue value changed
+- **Dollar Price** — $40–$120 (catalogue reference 8000 cents)
+- **Dollar Price Status** — game-reference estimate, set under author decision D-P2-01 (2026-12-13)
+- **Dollar Price Rationale** — the earlier proposal's recorded range ($60–$180 for 96 oz) scaled to the bundle's 60 oz gives $37.50–$112.50, rounded to $40–$120. It sits between the first aid kit ($25–$75) and the trauma kit ($60–$180), with the same one-to-three spread. The reference price is the midpoint. Applies to Core and Signal Lost; Signal Lost market states apply as for other goods. Dead Zone stays 5.62 BVU
 - **Availability** — C/C/C
 - **Availability Basis** — approved R11 category rule for ordinary durable goods (C/C for Core and Signal Lost) and the same third code C that the durable animal-husbandry goods EQ-120 to EQ-125 carry; Dead Zone date eligibility is not established (F17B)
 - **DZ BVU** — 5.62
@@ -1050,6 +1051,7 @@ Required skill (typical): Resource Management. Default availability C/C/C.
 | EQ-143 | Spare parts bundle (generic) | repair supplies | C/C/C | 5 lb | $20–$100 | Game-reference estimate, 2026-11-25; Assorted general repair supplies |
 | EQ-144 | Medicine bundle (assorted) | trade good | C/R/Ra | 1 lb | $30–$100 | Game-reference estimate, 2026-11-25; Abstract assorted medical trade supplies |
 | EQ-145 | Fuel (small lot) | trade good | C/R/Ra | 6 lb 8 oz | $3–$6 | Game-reference estimate, 2026-11-25; One gallon of fuel with lightweight container allowance |
+| EQ-146 | Veterinary field kit | animal care only; no medication | C/C/C | 3 lb 12 oz | $40–$120 | Game-reference estimate, 2026-12-13 (D-P2-01); DR-17 bundle, provisional components |
 
 
 
@@ -1060,7 +1062,7 @@ Required skill (typical): Resource Management. Default availability C/C/C.
 
 **Status:** Approved publication concept; **working 145-item game-reference catalogue and Core equipment draft exist**, but the Equipment Compendium is not a finished, playtest-certified manuscript.
 
-The draft count is historical. See the separate EQ-146 classification.
+The draft count is historical. EQ-146 was added to the price table and Core and Signal Lost inventories on 2026-12-13 (D-P2-01); see its classification above.
 
 
 Record each item by stable EQ ID, unit and quantity, mass in pounds/ounces, relevant compatibility, availability by era, condition and maintenance needs. The F17 carrying-load *reference* is derived in kilograms and converted to pounds when comparing against item masses; it is not a second item-unit system. The three-era availability codes are gameplay abstractions, not predictions of real-world stock or future prices.

@@ -470,7 +470,7 @@ All six named presets exist. Standard/Advanced/Simulation illustrative rows addr
 
 **Carry and kit mass.** The printed carry value is base capacity C. Kit examples use the heaviest model for each item. Count only the actual items carried. Standard counts items. For Advanced or Simulation, after allocating backgrounds, use the final underlying Athletics rating and F17A §4. Calculate C′ from STR × 1.10231 lb × (1 + Athletics bonus) and round down to ounces only at the end.
 
-1. Combine the printed primary allocation with the secondary allocations. The total must be 100 occupational points. Cap the occupational contribution at +30 per skill and redistribute excess among relevant skills in five-point steps.
+1. Combine the printed primary allocation with the secondary allocations. The total must be 100 occupational points. Cap the occupational contribution at +30 per skill and redistribute only the excess secondary points among relevant skills in five-point steps. The primary allocation stays as printed.
 2. Recalculate affected skills from half the governing attribute’s Base rounded down, plus the combined occupational allocation, plus the printed personal general allocation. The 100 personal general points are already included in the displayed values. Do not add them twice. Include newly raised skills, reallocate any excess above 85 before finalizing and update dependent values.
 3. Spend personal competency points separately using the F07 cost and prerequisite rules. Record final levels and CDR. Unspent competency points expire.
 

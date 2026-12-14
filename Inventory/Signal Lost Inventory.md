@@ -442,6 +442,7 @@ Use the shared Core product ID for package, reference price, weight, terms and p
 | SKU-EQ-084 | C/C/R | C | 3 |
 | SKU-EQ-115 | C/R/Ra | R | 1 |
 | SKU-EQ-145 | C/R/Ra | R | 3 |
+| SKU-EQ-146 | C/C/C | C | 3 |
 
 
 ### Sentinel Supply Co.
