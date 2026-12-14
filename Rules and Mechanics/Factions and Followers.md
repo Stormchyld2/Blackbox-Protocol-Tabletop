@@ -1,6 +1,6 @@
 # Factions and Followers
 
-Source approval and playtest status retained. Hidden campaign records remain GM-controlled; no actual confidential setting dossiers included. Final tabletop reconciliation remains pending.
+Source approval and playtest status retained. Hidden campaign records remain GM-controlled; no actual confidential setting dossiers included.
 
 Source: [Rules/World-Systems/F23-Factions-and-Organizations.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Rules/World-Systems/F23-Factions-and-Organizations.md) · blob `19a35f0a61727c46dbb1bafd6bad66faef5e7440`.
 

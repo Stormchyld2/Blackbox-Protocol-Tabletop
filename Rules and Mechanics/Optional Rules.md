@@ -1,6 +1,6 @@
 # Optional Rules
 
-All approval and proposal statuses retained. The large F28 matrix is a working reference, not additional approval. Source comparison and final reconciliation remain pending. No confidential anomaly dossiers included.
+All approval and proposal statuses retained. The large F28 matrix is a working reference, not additional approval. No confidential anomaly dossiers included.
 
 Source: [Rules/World-Systems/F25-Anomalies-and-Optional-Horror.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Rules/World-Systems/F25-Anomalies-and-Optional-Horror.md) · blob `7dbdbf24561cd8d25e7eec322ec1f073917cea46`.
 

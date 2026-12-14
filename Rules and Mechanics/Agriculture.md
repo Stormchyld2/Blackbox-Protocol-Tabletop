@@ -1,6 +1,6 @@
 # Agriculture
 
-Original approval and playtest statuses retained. All numerical values are fictional tabletop references. Approved later rulings govern earlier working defaults. Historical analysis and unresolved findings are not new rules. Cross-subject references and final mechanical reconciliation remain pending.
+Original approval and playtest statuses retained. All numerical values are fictional tabletop references. Approved later rulings govern earlier working defaults. Historical analysis and unresolved findings are not new rules.
 
 Source: [Rules/World-Systems/F20A-Agricultural-Production-Procedure.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Rules/World-Systems/F20A-Agricultural-Production-Procedure.md) · blob `19074376d9702107058725535cad8eaf343232d1`.
 
@@ -353,7 +353,7 @@ Reading the rows: 1 and 2 are paid-only (maintenance comes out of the same 159.6
 
 **Seasonal requirements established by F20A.** Winter has no field work; spring plants and tends, summer tends and harvests grain, autumn harvests potatoes and beans (F20A 1); about 40 (39.8) field-days a member in each growing quarter; field days by crop (F20A 2) and the plant, tend and harvest shares. These give four **requirement windows**: planting (second quarter), tending (second and third quarters together; F20A states no split between them), grain harvest (third quarter), potato and bean harvest (fourth quarter). For 2.59 acres they are 8.80, 7.67, 5.61 and 7.24 field-days (29.3 in all). Winter has no window.
 
-**Not defined (stated, not invented).** S1 deadlines inside a window and any penalty for missing one; S2 the effect of a missed window on the crop beyond the supported-area rule; S3 crop planting and harvest dates within a quarter; S4 how paid, maintenance and other days spread over quarters; S5 the difference between four quarters of 39.78 (159.12) and 159.6, shown as the 0.48 residual; S7 the seasonal allocation of tending between spring and summer (F20A gives no split, none is introduced); S6 whether unused days carry (the ledger allows no carry). None of these was assigned a value.
+**Not defined (stated, not invented).** S1 deadlines inside a window and any penalty for missing one; S2 the effect of a missed window on the crop beyond the supported-area rule; S3 crop planting and harvest dates within a quarter; S4 how paid, maintenance and other days spread over quarters; S5 the difference between four quarters of 39.78 (159.12) and 159.6, shown as the 0.48 residual; S7 the seasonal allocation of tending between spring and summer (F20A gives no split, none is introduced); S6 whether unused days carry (the ledger allows no carry). None of these was assigned a value. **Later ruling:** for play, the [quarter declaration under D11](#seasonal-labor-timing-rf-94-d11) supplies the allocation (S4 and S7); no fixed split exists.
 
 ## 16. Seasonal labor decisions (D-94A, D-94B, D-94C; 2026-12-09)
 **D-94A (approved with qualifications).** Field labor counts in the quarter in which it is performed. Labor completed in a later quarter does not satisfy an earlier requirement. Supported area is the least completion across the **established** windows above (a window needs a requirement F20A fixes; quarters with no requirement never reduce it), limited by the peak-quarter field capacity (RF-87). The RF-87 rule is preserved: supported acres limit production, yield per supported acre is unchanged, and no yield penalty is added for acreage the fraction excludes. No equal quarterly requirement, crop calendar, seasonal multiplier or new labor requirement was created. The ledger records field days by quarter and by activity (planting, tending, harvest). Each ledger row is credited only to a window of its own activity whose quarters include the quarter performed; days beyond a window's requirement or outside its quarters credit nothing. A household that gives only annual field-day totals cannot show timely completion; the ledger is the procedure that supplies the credited days to the ten-step cycle (the cycle's annual-only input is retained as the earlier approximation and is not changed here).
@@ -368,11 +368,11 @@ Reading the rows: 1 and 2 are paid-only (maintenance comes out of the same 159.6
 
 The annual rule never gives less than the window rule. Where they differ, the difference is the late credit, which D-94A removes.
 
-**D-94B (not approved, 2026-12-09).** F20A does not establish an equal spring and summer split of tending, and none, 50/50 or any other percentage, is introduced. The missing seasonal allocation rule stays an unresolved RF-94 dependency (S7). D-94A does not depend on it, because tending is one two-quarter window. Report actual days in each quarter. A peak example based on an assumed equal split cannot settle a disputed peak requirement.
+**D-94B (not approved, 2026-12-09).** F20A does not establish an equal spring and summer split of tending, and none, 50/50 or any other percentage, is introduced. No fixed split was added; the player's quarterly declaration under D11 supplies the allocation (S7). D-94A does not depend on it, because tending is one two-quarter window. Report actual days in each quarter. A peak example based on an assumed equal split cannot settle a disputed peak requirement.
 
 **D-94C (not approved as a convention, 2026-12-09).** Kept as established: 159.6 annual productive days, about 40 (39.78, shown 39.8) field-days in a growing quarter, no carry of unused days. 39.9 days a quarter is not canonical and is removed; no rounding convention is created. A quarter holds at most 39.78 days, the 0.48 residual is displayed and reconciled as its own line, and quarterly allocations never exceed a worker's annual 159.6.
 
-**RF-94 stays open and nonblocking** until S1 to S7 are resolved.
+**RF-94 is closed for play** by the [D11 quarter declaration](#seasonal-labor-timing-rf-94-d11). S1, S2, S3, S5 and S6 add no rule: there are no sub-quarter deadlines, no extra penalty, no crop calendar and no carried days.
 
 ### 16a. Seasonal worksheet for the ten-step household cycle
 

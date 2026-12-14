@@ -3050,9 +3050,14 @@ Five-question completeness audit, authorized 2026-12-14. Baseline `be37fd31d92c8
 | P4-009 | Play rule files carried software and audit apparatus: dated verification and handoff notes, open-gate lists about concurrent writers and rollback, and about 14,000 words of module inventories and publication audit inside Optional Rules (AGENTS rule 15) | Notes rewritten as short play rules in eight files; the audit blocks moved verbatim to `F28 Reconciliation Record.md` | Resolved |
 | P4-010 | Blank lines split tables in Optional Rules and Hazards and Animals, so later rows did not print as table rows | Rows rejoined | Resolved |
 | P4-011 | Hazards and Animals repeated the severity word forty times ("high High profile") | Duplicate words removed | Resolved |
+| P4-012 | Seven rule files still said final reconciliation was pending after Phases 1 to 3 closed it | Sentences removed | Resolved |
+| P4-013 | Agriculture still called the seasonal allocation rule missing although D11 supplies it; the Survival subsistence analysis still called RF-75 to RF-77 open although F20D closed them | Both now point to the governing later rule | Resolved |
+| P4-014 | Core resale: item-for-item counteroffer scope, listing visibility, other characters' participation and listing reservations are stated as unresolved | Needs author decision D-P4-02 | Open |
 
 ### Phase 4 author decisions
 
 | ID | Question | Options | Recommendation |
 |---|---|---|---|
 | D-P4-01 | How should the GM judge encounter danger, given that GM-02 is absent? | A: draft a short abstract qualitative warning guide, marked Proposed. B: authorize a read of the source GM-02. C: accept the omission | A: stays inside the abstract game and needs no other repository |
+| D-P4-02 | How are Core resale listings handled (who sees them, who may answer, reservations, item counteroffers)? | A: the GM decides each at the time of listing, stated in one paragraph. B: draft a full listing procedure, marked Proposed. C: remove the resale listing feature | A: needs no new mechanic |
+| D-P4-03 | Does the wage-only household shortfall (RF-22) stand as intended Dead Zone hardship? | A: yes, recorded as intended setting pressure. B: recalibrate wages or food values | A: matches your approved subsistence intent (DR-26 Option A) and changes no value |

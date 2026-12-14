@@ -51,6 +51,8 @@ Source: [Rules/World-Systems/F20B-Dead-Zone-Subsistence-Economy-Intent.md](https
 
 Status: **Approved setting and design intent (2026-12-09, DR-26 Option A); no value changed.** The intent is the approved setting. The calculations below are an analysis of the existing reference values; they are **not** proof that those values are balanced, and findings RF-21 to RF-24 and RF-75 to RF-78 stay open (RF-70 is closed as an accepted design decision, below). Era: Dead Zone only; Core and Signal Lost wages are in dollars and are not covered.
 
+**Later ruling.** The analysis below predates the [household food production procedure](Agriculture.md#f20d-dead-zone-household-food-production-procedure), which closed RF-75 (tenant sizing), RF-76 (availability of paid work) and RF-77 (land access). Where the analysis calls those open, that procedure governs. RF-78 and the affordability findings, including RF-22, remain as recorded.
+
 ## 1. Economic design intent (approved setting)
 The Dead Zone economy is primarily a **subsistence and mixed-production economy**.
 - Many households produce some or most of their own food; farming, household labor, trade and barter are important sources of livelihood.
