@@ -137,7 +137,7 @@ The primary sheet holds a character's current values. Supplementary records hold
 | Extended task and project tracker | trackers.pdf | Longer activities; post results to the sheet once |
 | Pregenerated sheets and earlier blank forms | PDFs listed below | Earlier provisional assets; not updated to Rev5 |
 | Character creation worksheet | [Character Creation Worksheet](Character%20Creation%20Worksheet.md) | How the character was built and checked: attributes, allocations, resources, ruleset text, validation and exceptions |
-| Combat quick reference | **Not yet produced** | General combat reference; not repeated on the sheet |
+| Combat quick reference | [Combat quick reference](../Rules%20and%20Mechanics/Combat.md#combat-quick-reference) | General combat reference; not repeated on the sheet |
 
 The tracker pack was not changed or reissued. Its footer still cites DESIGN-NOTES, which is not in this repository.
 

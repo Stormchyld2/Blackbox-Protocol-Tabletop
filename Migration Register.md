@@ -3053,6 +3053,7 @@ Five-question completeness audit, authorized 2026-12-14. Baseline `be37fd31d92c8
 | P4-012 | Seven rule files still said final reconciliation was pending after Phases 1 to 3 closed it | Sentences removed | Resolved |
 | P4-013 | Agriculture still called the seasonal allocation rule missing although D11 supplies it; the Survival subsistence analysis still called RF-75 to RF-77 open although F20D closed them | Both now point to the governing later rule | Resolved |
 | P4-014 | Core resale: item-for-item counteroffer scope, listing visibility, other characters' participation and listing reservations are stated as unresolved | Needs author decision D-P4-02 | Open |
+| P4-015 | The character sheet record list showed the combat quick reference as not yet produced (carried from Phase 3) | Added a summary of existing rules to Combat and linked it | Resolved |
 
 ### Phase 4 author decisions
 

@@ -23,6 +23,24 @@ Weapon, range, ammunition and armor values are in **F12A**, later in this file. 
 ## Modes and records
 Standard abstract positions and most consequential condition; Advanced distance and conditions; Simulation equipment and resource records, same checks. Encounter sheet: participant ID, initiative, awareness, position, action usage, declared intent, target, modifiers, roll/category, opposition, abstract harm, protection, pool change, condition reference, elapsed time. GM adjudicates incompatible simultaneous actions. No automatic morale roll; F14/F16 govern pressure and social consequences.
 
+## Combat quick reference
+
+A one-page summary of existing rules. It adds nothing; the linked rule governs.
+
+| Step | What to do | Rule |
+|---|---|---|
+| 1. Set the scene | Stakes, participants, awareness, positions (engaged, near, far, out of reach), consequences | Encounter procedure, above |
+| 2. Initiative | Each participant rolls one D20 and adds IM = floor((Initiative − 50) / 10), once per encounter | [Time and Actions 4.1](Time%20and%20Actions.md#41-initiative-roll-d20) |
+| 3. Surprise | A surprised participant loses main action, movement and reaction in round 1 only | [4.2](Time%20and%20Actions.md#42-surprise-round) |
+| 4. On your turn | One main action, one movement allowance, one reaction per six-second round; main may become a second movement | [Standard actions](Time%20and%20Actions.md#f11a--standard-actions) |
+| 5. Attack | D100 against skill plus competency, difficulty and distinct modifiers; partial cover −10, substantial −20 | Resolution, above |
+| 6. Defend | An aware defender with a reaction declares DEX evasion or Close Combat before dice; the attacker must succeed and strictly win | Resolution, above |
+| 7. Harm | One D20: 1–5 = 1, 6–10 = 2, 11–15 = 3, 16–20 = 4; add Low 0, Moderate +1, High +2, Extreme +3; add strong +1, exceptional +2, critical +3; subtract armor (0–3, once) | Harm and protection, above |
+| 8. Injury | 0 none; 1 minor; 2–3 moderate (−10); 4–6 severe (−20); 7 or more critical (−30 or infeasible) | [Health and injury](Injuries%20and%20Recovery.md#health-and-injury) |
+| 9. Zero HP | Incapacitated. If unstable, mark one deterioration box at the end of each later unstable round (three by default) | [Zero HP](Injuries%20and%20Recovery.md#zero-hp-and-deterioration) |
+| 10. Stabilize | Main action, Medicine check with supplies; a trauma kit is used up either way | [Saving a fallen teammate](Injuries%20and%20Recovery.md#saving-a-fallen-teammate-existing-stabilization-rules) |
+| 11. End | Stakes resolved, disengagement, surrender or no meaningful opposition. Advance the clock once | Encounter procedure; [Time and Actions 4](Time%20and%20Actions.md#4-encounter-action-economy) |
+
 ## Analytical balance
 Exact independent D100 pairs, attacker wins strictly with successful category:
 | Attack target | Defense target | Hit probability % |
