@@ -2989,3 +2989,31 @@ Answered by the author on 2026-12-13.
 **Phase 2 closed 2026-12-14** by owner authorization ("Close and go to 3"), on verified baseline `3692f83c090a16e56a7711fce7bf585e3002f880`. All 36 findings resolved; provisional and Proposed classifications are unchanged. The owner authorized Phase 3, character sheet reconciliation, in the same instruction. Phases 4 and 5 are not authorized.
 
 The P2-036 final skill values were checked by the correcting agent and were not independently retested before closure.
+
+## Phase 3 findings and decision register
+
+Character sheet reconciliation, authorized 2026-12-14. Baseline: Phase 2 closure commit. Method: rendered the Rev5 Word draft and reviewed its five pages against the governing rules and the changes made to them since its 2026-12-13 desk check; recalculated the 17 pregenerated sheets (attributes, derived statistics, base carry, skills, occupational and personal totals; competency costs, bonuses and CDR for the ten Core characters).
+
+| ID | Finding | Resolution | Status |
+|---|---|---|---|
+| P3-001 | The creation worksheet required by Character Creation 7.1.16 did not exist | Added [Character Creation Worksheet](Characters/Character%20Creation%20Worksheet.md) | Resolved |
+| P3-002 | Illness records from the Phase 2 rules had no stated place on the sheet | Recording convention added to Character Sheets; no layout change | Resolved |
+| P3-003 | Transition development plan had no stated place among the paper records | Recording convention added to Character Sheets | Resolved |
+| P3-004 | Blank, pregenerated and legacy PDFs predate Rev5 but were listed without saying which to use | Marked historical; Rev5 named as the sheet for play. PDFs unchanged | Resolved |
+| P3-005 | No printable Rev5 copies of the pregenerated characters | Needs author decision D-P3-02 | Open |
+
+Results with no finding: Rev5 showed no incorrect value or obsolete field, so the Word file is unchanged. All 17 pregenerated sheets recalculated without discrepancy. Era pregens still leave secondary backgrounds and personal competency choices to the table, as designed.
+
+Noted for Phase 4, not a sheet defect: the combat quick reference listed in Character Sheets is still not produced.
+
+Progress: 0 outstanding at start, 5 new, 4 resolved, 0 reopened, 1 outstanding.
+
+### Author decisions
+
+| ID | Question | Recommendation |
+|---|---|---|
+| D-P3-01 | What identifies a ruleset version on the worksheet? | Record the date of the rules text; no numbering scheme |
+| D-P3-02 | Produce Rev5 pregenerated sheets now, or leave to publication? PDF production is currently deferred | Leave deferred; Pregenerated Characters is sufficient to copy from |
+| D-P3-03 | Approve Rev5 as the tabletop baseline sheet? | Approve; print testing stays separate |
+
+Phase 3 is not closed. Phase 4 is not authorized.

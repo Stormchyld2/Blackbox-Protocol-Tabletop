@@ -136,10 +136,17 @@ The primary sheet holds a character's current values. Supplementary records hold
 | Survival and supply tracker | trackers.pdf, with the Standard correction above | Daily intake and shortage streaks; page 1 keeps the counters, F17 keeps the stock |
 | Extended task and project tracker | trackers.pdf | Longer activities; post results to the sheet once |
 | Pregenerated sheets and earlier blank forms | PDFs listed below | Earlier provisional assets; not updated to Rev5 |
-| Character creation worksheet | **Not yet produced** | Point spend, array check-off, random dice, ruleset version, validation and exceptions |
+| Character creation worksheet | [Character Creation Worksheet](Character%20Creation%20Worksheet.md) | How the character was built and checked: attributes, allocations, resources, ruleset text, validation and exceptions |
 | Combat quick reference | **Not yet produced** | General combat reference; not repeated on the sheet |
 
 The tracker pack was not changed or reissued. Its footer still cites DESIGN-NOTES, which is not in this repository.
+
+### Recording illness and transition plans
+
+These use existing space and add no fields or rules.
+
+- **Illness** ([Disease](../Rules%20and%20Mechanics/Disease.md)): one row under Injuries and Conditions on page 1. Name the illness ID, and in Care / Status note the onset date, intervals remaining, recovery progress and whether the once-per-illness treatment reduction is used. Continue on a supplementary line if needed.
+- **Character Development Plan** at a setting transition ([Advancement and Training](../Rules%20and%20Mechanics/Advancement%20and%20Training.md#character-development-plan-at-transitions)): keep it with the development ledger. Page 2 records the resulting deficits, projects and advancement. A character who starts after their origin era also uses section 6 of the creation worksheet.
 
 ## Related procedures and production limits
 
@@ -150,6 +157,8 @@ The tracker pack was not changed or reissued. Its footer still cites DESIGN-NOTE
 
 ## Printable assets
 
+**Use Rev5 for play.** The PDFs listed below predate it. They show Effective and Notes attribute fields that the current sheet replaced with Base and Modifier, and they are kept as historical copies, not current forms. The pregenerated characters' current statistics are in [Pregenerated Characters](Pregenerated%20Characters.md). The trackers remain usable with the corrections above.
+
 The original December 6 Quick Start five-page forms and December 3 table trackers are preserved as provisional paper-play assets. The original three-page form is retained separately as a legacy reference. The corrected field specification above governs subsequent revisions; the recovered PDFs are unchanged source copies and are not yet certified against it.
 
 - [Character Sheet Rev5, Word draft](Printable/Blackbox_Character_Sheet_Rev5_Template.docx) (current development draft)
@@ -159,4 +168,4 @@ The original December 6 Quick Start five-page forms and December 3 table tracker
 - Pregenerated sheets: [Dana Reyes](Printable/pregen-dana-reyes.pdf), [Elena Vasquez](Printable/pregen-elena-vasquez.pdf), [Marcus Oyelaran](Printable/pregen-marcus-oyelaran.pdf), [Priya Nair](Printable/pregen-priya-nair.pdf), [Samuel Okafor](Printable/pregen-samuel-okafor.pdf), [Tomas Whitfield](Printable/pregen-tomas-whitfield.pdf).
 - [Legacy three-page sheet](Printable/legacy/character-sheet.pdf)
 
-Rev5 printed values were desk-checked against the rules on 2026-12-13 (skills, derived formulas, slot and CDR thresholds, load bands, deprivation thresholds, starting funds, language ceilings) with no discrepancy found. Pending: final author approval of Rev5, revision of the legacy PDFs and trackers, reconcile pregenerated statistics with approved rules, and perform physical print and human paper-play validation. No generator, application code or software infrastructure is part of these printable assets.
+Rev5 printed values were desk-checked against the rules on 2026-12-13 (skills, derived formulas, slot and CDR thresholds, load bands, deprivation thresholds, starting funds, language ceilings) with no discrepancy found. Phase 3 (2026-12-14) recalculated all 17 pregenerated sheets with no arithmetic discrepancy. Pending: final author approval of Rev5, and later physical print and human paper-play validation. No generator, application code or software infrastructure is part of these printable assets.
