@@ -1,6 +1,6 @@
 # Phase 2 Verification Handoff (for Codex)
 
-Updated 2026-12-13 after the targeted remediation. **Independent verification (`9aef566`) upheld 32 resolutions and raised four findings; all four are corrected at `58a9dfe`. Those corrections have not been independently re-verified. Phase 2 remains open pending the owner's closure authorization. Phase 3 has not begun.**
+Updated 2026-12-14. **Independent verification upheld 32 resolutions; a second check, as reported by the owner, passed P2-018, P2-028 and P2-032. The remaining P2-036 skill values are corrected at `3b27e2e` and have not been re-verified independently. No finding is open. Phase 2 remains open pending the owner's closure authorization. Phase 3 has not begun.**
 
 - Baseline: `610bedd0e4ea2c28ea7cf1d838fe2cf4007fac08`
 - Decision remediation: `97e26c7fe832721d38894dbd3fb7cac6e7126dca`
@@ -92,14 +92,11 @@ Updated 2026-12-13 after the targeted remediation. **Independent verification (`
 
 The record files (this handoff, the matrix, scenario record, execution record and register) are in the commit that follows it.
 
-## If the four corrections are retested
+## P2-036 final calculations
 
-- **P2-018:** Untreated; failed; successful; progress on the first later interval; no progress; second treatment.
-- **P2-028:** 9 km Steady trail both ways; 26 km example both ways; six presets.
-- **P2-032:** O-001 (lists Surveillance, Streetwise), O-009 Signal Lost, O-013 Dead Zone.
-- **P2-036:** Full HP first; time first; both; interrupted; calendar against eligible days; session resume; separate condition.
+Dana Endurance 25 + 0 + 10 = 35, injured 15; B-2 Endurance 25 + 10 + 15 = 50, injured 30; C-1 Athletics 27 + 5 + 0 = 32, injured 12 (half governing Base + primary occupation + personal general). Each returns to 35, 50 and 32 when the injury clears. Recovery records: Dana 5 eligible days (2 outstanding), B-2 0 (7), C-1 2 (5).
 
-One reading to check: Standard's "declared burden" (F28 preset row) is treated as putting burden in use for that journey.
+The author confirmed on 2026-12-14 that Standard's declared burden is distinct from detailed F17A encumbrance.
 
 ## Author dispositions on delegated choices
 
@@ -129,4 +126,4 @@ Everything in the Execution Record not touched by these decisions: resolution ba
 
 ## Remaining blockers and recommendation
 
-No open findings and no author decision required. **Recommend that the owner consider Phase 2 ready for closure authorization.** A retest of the four corrections before closing is the owner's choice.
+No open findings and no author decision required. **Recommend Phase 2 for formal owner closure authorization.**

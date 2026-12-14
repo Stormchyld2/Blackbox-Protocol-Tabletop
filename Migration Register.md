@@ -2936,11 +2936,23 @@ Corrections for the four findings raised against `6a29c47` (verification commit 
 - **Authority:** F13; author decision A-7.
 - **Correction:** All three walkthroughs keep severity, penalty, eligible days and HP; next-check rows and resume cases added.
 - **Scenarios:** Full HP first; time first; both; interrupted; calendar against eligible days; session resume; separate condition.
-- **Results:** Dana 2 and C-1 5 eligible days outstanding at full HP; B-2 at 5 HP with 0 of 7. Targets while active: Dana Endurance 15, B-2 Endurance 20, C-1 Athletics 17. Penalty ends only with full HP and 7 eligible days; interruption adds calendar time only.
+- **Results:** Dana 2 and C-1 5 eligible days outstanding at full HP; B-2 at 5 HP with 0 of 7. Targets while active: Dana Endurance 15, B-2 Endurance 30, C-1 Athletics 12 (values corrected below; the first record gave 20 and 17). Penalty ends only with full HP and 7 eligible days; interruption adds calendar time only.
 - **Commit:** `58a9dfe0c2ec4d52f4a2656c55305a09f37a365e`.
 - **Disposition:** Resolved.
 
 **Progress for this assignment.** Outstanding at start 4; resolved 4; new 0; reopened 0; outstanding now 0; net reduction 4.
+
+#### P2-036 final correction (2026-12-14)
+
+- **Second check, as reported by the owner:** Codex passed P2-018, P2-028 and P2-032 and found P2-036 partly resolved.
+- **Remaining deficiency:** the walkthroughs used Endurance 40 for B-2 and Athletics 37 for C-1. Those are the Core source characters' values, not the era pregenerated characters'.
+- **Authority:** Pregenerated Characters (B-2, C-1, Dana Reyes); Skills; F13 and decision A-7.
+- **Correction:** walkthrough next-check rows and the recovery release row. No character statistic or mechanic changed.
+- **Results:** Dana Endurance 25 + 0 + 10 = 35, injured 15; B-2 Endurance 25 + 10 + 15 = 50, injured 30; C-1 Athletics 27 + 5 + 0 = 32, injured 12 (half governing Base + primary occupation + personal general). Each returns to 35, 50 and 32 when the injury clears. No secondary background points are assigned to the three checked skills. Recovery records unchanged: Dana 5 eligible days with 2 outstanding, B-2 0 with 7, C-1 2 with 5. No other dependent outcome uses these two values.
+- **Commit:** `3b27e2eb4e5619cf302999aa2d53c99433622b62`.
+- **Disposition:** Resolved.
+
+**Progress.** Outstanding at start 1; resolved 1; new 0; outstanding now 0; net reduction 1.
 
 ### Author decisions
 
@@ -2970,3 +2982,4 @@ Answered by the author on 2026-12-13.
 | Vehicle cargo and passenger figures | Accepted as provisional values |
 | Default illness treatment once per illness | Accepted |
 | EQ-146 price $40–$120, reference 8000 cents | Accepted subject to consistency with catalogue conventions. Checked 2026-12-13: reference price is the range midpoint and masses agree, as for all 127 shared items with both rows; Signal Lost row present; price table row present. Dead Zone inventory carries only a subset of shared items, so no row was added; 5.62 BVU stays in Inventory Rules |
+| Standard-mode declared burden (2026-12-14) | Confirmed: declared burden is distinct from detailed F17A encumbrance. No mechanical change |

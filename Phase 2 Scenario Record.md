@@ -67,6 +67,6 @@ One result for each scenario named in the [Validation Matrix](Phase%202%20Valida
 | 10 | Dependent and incompatible pairs, mid-campaign change | Optional Rules | Means excludes cash and F18B; individual excludes Team Resolve; change at a boundary keeps history | Pass |
 | 10 | Resolve points | Optional Rules F28A | Empty cannot spend; capped at 3; refresh raises to 2 | Pass (module Proposed) |
 | 11 | Walkthrough per era; era transition | [Walkthroughs](Phase%202%20Walkthroughs.md) | All complete with injury records carried | Pass |
-| 11 | Injury release and session resume | Injuries F13 A-7; Walkthroughs | Needs full HP and 7 eligible days; interrupted days do not count; Dana 2 and C-1 5 outstanding, B-2 0 of 7 | Pass |
+| 11 | Injury release and session resume | Injuries F13 A-7; Walkthroughs | Needs full HP and 7 eligible days; interrupted days do not count; Dana 2 and C-1 5 outstanding, B-2 0 of 7; injured targets 15, 30, 12 return to 35, 50, 32 | Pass |
 
 No scenario is recorded as failed or blocked.

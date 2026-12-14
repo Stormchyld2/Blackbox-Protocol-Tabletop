@@ -4,7 +4,7 @@ Continuation record for Phase 2 mechanical validation (authorized 2026-12-13). R
 
 ## Continuation point
 
-The four findings from the independent verification (P2-018, P2-028, P2-032, P2-036) are corrected in `58a9dfe`; see the Migration Register resolution section. Nothing remains to execute. Phase 2 stays open pending the owner's closure authorization. Do not begin Phase 3 without it. The verification section below is preserved as written and describes the state before these corrections.
+P2-036 is corrected in `3b27e2e`; no finding is open. Nothing remains to execute. Phase 2 stays open pending the owner's closure authorization. Do not begin Phase 3 without it. The sections below that describe open findings are history.
 
 ## Work packages
 
@@ -161,3 +161,7 @@ In each row the three-digit numbers are P2 finding suffixes. Every listed resolu
 ## Targeted remediation • 2026-12-13
 
 Corrections `58a9dfe0c2ec4d52f4a2656c55305a09f37a365e`. Started with 4 outstanding; resolved 4; none new or reopened; 0 outstanding. Only the four corrections and their immediate dependencies were checked: the D-04 catalogue and procedure; F19B, the F28.9 row and preset rows; F07 and Occupations substitution text; F13 A-7 against all three walkthroughs. Character sheets already record severity, penalty and minimum rest; elapsed eligible days go in the condition record, with no layout change. Other evidence is reused.
+
+## P2-036 final correction • 2026-12-14
+
+Correction `3b27e2eb4e5619cf302999aa2d53c99433622b62`. Dana Endurance 25 + 0 + 10 = 35, injured 15; B-2 Endurance 25 + 10 + 15 = 50, injured 30; C-1 Athletics 27 + 5 + 0 = 32, injured 12 (half governing Base + primary occupation + personal general). Each returns to 35, 50 and 32 when the injury clears. Recalculated from the pregenerated sheets. Full HP before time, time before full HP, both met, interrupted and resumed cases rechecked in the walkthrough table. Only four walkthrough lines changed; statistics, advancement, competencies, inventory, finances and resources are untouched.

@@ -22,7 +22,7 @@ Executed by Claude under the owner's Phase 2 authorization. Per-scenario results
 
 Decision remediation verified 2026-12-13 at `97e26c7`; only changed scenarios were rechecked.
 
-Independent verification (`9aef566`) then held WP2, 8, 10 and 11 on four findings. They were corrected at `58a9dfe` and those packages rechecked for the affected criteria only; this recheck was not independent.
+Independent verification (`9aef566`) then held WP2, 8, 10 and 11 on four findings. They were corrected at `58a9dfe` and those packages rechecked for the affected criteria only; this recheck was not independent. A later check passed P2-018, P2-028 and P2-032; the two skill values left in P2-036 were corrected at `3b27e2e`.
 
 ## Method
 
