@@ -3059,6 +3059,7 @@ Five-question completeness audit, authorized 2026-12-14. Baseline `be37fd31d92c8
 | P4-018 | My P4-001 link repair labelled rules present in the vault as historical source files not included, in the Game Foundations current-state summary | Rows now name and link the tabletop files; stale roadmap references removed | Resolved |
 | P4-019 | Four history files opened by calling themselves unfinished migrations pending reconciliation | Replaced with a status and use statement; entry statuses unchanged | Resolved |
 | P4-020 | Rules still pointed to old-repository folders as sources of detail, and README barred GM material that AGENTS rule 13 permits | Pointers removed or replaced with tabletop files; README aligned with AGENTS | Resolved |
+| P4-021 | Creation, occupation and competency rules still announced pending examples, reconciliation, review and assessment material that exists or has no mechanical effect | Reworded to state what applies | Resolved |
 
 ### Phase 4 author decisions
 

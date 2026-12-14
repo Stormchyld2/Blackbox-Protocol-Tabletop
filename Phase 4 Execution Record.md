@@ -18,3 +18,4 @@ In progress. Done: WP1 to WP4 (P4-001 to P4-013). Open: D-P4-01 to D-P4-03. Next
 - **WP8:** P4-018 (error introduced by WP1) corrected.
 - **WP9 history:** P4-019. Meridian Accords year (2004) agrees across references. Statements that setting details remain to be developed are open canon for the GM, not missing rules.
 - **WP10:** P4-020.
+- **WP11 occupations:** scripted check of all 352 profiles. 346 fixed allocations total the era budget (100, 80 or 60), none exceeds 30 or breaks a five-point step, no skill repeats in a profile and no unknown competency ID appears; 6 status-only profiles use the defined setting weights. P4-021.

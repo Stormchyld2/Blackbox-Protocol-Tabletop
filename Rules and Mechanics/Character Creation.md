@@ -272,7 +272,7 @@ Source: [Mechanics/Characters/F07.2-F07.12-Character-Creation-Requirements.md](h
 
 ## F07 — Character Creation: Remaining Requirements
 
-Status: F07.1 approved by Jason 2026-12-01; these subsections implement it and carry the canonical numbers. Catalogue-level examples and playtest acceptance (F36) are still pending.
+Status: F07.1 approved by Jason 2026-12-01; these subsections implement it and carry the canonical numbers. Human playtesting (F36) has not been performed.
 Companion: F07.1-Character-Creation-Sequence.md.
 These subsection numbers are stable references. Follow the stage order in 7.1.2. They do not supersede existing foundation mechanics.
 
@@ -330,7 +330,7 @@ Acceptance: invalid identifiers, duplicate unauthorized grants, missing prerequi
 
 ## F07.11 — Worked Examples
 
-The following are procedural examples, not numerically validated character sheets. Replace symbolic values with canonical values after reconciliation.
+The following are procedural illustrations, not complete character sheets. Take numbers from the tables in this file; complete worked characters are in [Pregenerated Characters](../Characters/Pregenerated%20Characters.md).
 
 ### Example A — Agricultural worker
 
@@ -400,7 +400,7 @@ C. BP-origin character entering DZ retains original BP budget10, earned levels a
 
 ## Validation disposition
 
-Canonical reconciliation and arithmetic fixtures address the identified draft conflicts. Phase 2 (2026-12-13) recomputed the 17 native pregenerated sheets against these rules; see [Pregenerated Characters](../Characters/Pregenerated%20Characters.md). Catalogue-level character examples, cross-rule verification, balance/playtesting and final publication acceptance remain open. Do not represent these fixtures as complete playable character sheets .
+Canonical reconciliation and arithmetic fixtures address the identified draft conflicts. Phase 2 (2026-12-13) recomputed the 17 native pregenerated sheets against these rules; see [Pregenerated Characters](../Characters/Pregenerated%20Characters.md). The examples in this section are partial fixtures; use the pregenerated characters for complete sheets.
 
 ## Language capability
 Language capability is a standard character mechanic (author decision 2026-12-13); record it as specified in F07B below. No additional creation budget or automatic literacy. Jason's ruling of 2026-12-01 placed languages, Resolve, the identity prompts and the cash/bank split on the printed character sheet. Its provision for separate Signal Lost and Dead Zone sheets is **superseded** (2026-12-13): one universal five-page sheet serves Core, Signal Lost and Dead Zone.
