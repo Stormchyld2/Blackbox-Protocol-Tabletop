@@ -3047,6 +3047,9 @@ Five-question completeness audit, authorized 2026-12-14. Baseline `be37fd31d92c8
 | P4-006 | Creation point budgets appeared only at the end of Character Creation, not in the creation sequence | Added a summary table at the start of the sequence; values unchanged | Resolved |
 | P4-007 | References to GM-15 (desk reference), absent from this edition | Pointed to GM-01; edition note added to Human Playtest | Resolved |
 | P4-008 | GM-02 (encounter danger guidance) was cited but never transferred. Dead pointers removed; the GM guidance itself is still missing | Needs author decision D-P4-01 | Open |
+| P4-009 | Play rule files carried software and audit apparatus: dated verification and handoff notes, open-gate lists about concurrent writers and rollback, and about 14,000 words of module inventories and publication audit inside Optional Rules (AGENTS rule 15) | Notes rewritten as short play rules in eight files; the audit blocks moved verbatim to `F28 Reconciliation Record.md` | Resolved |
+| P4-010 | Blank lines split tables in Optional Rules and Hazards and Animals, so later rows did not print as table rows | Rows rejoined | Resolved |
+| P4-011 | Hazards and Animals repeated the severity word forty times ("high High profile") | Duplicate words removed | Resolved |
 
 ### Phase 4 author decisions
 

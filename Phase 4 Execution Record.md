@@ -10,3 +10,4 @@ In progress. Done: WP1 (P4-001) and WP2 (P4-002 to P4-007). Open: D-P4-01. Next:
 
 - **WP1 reference integrity:** all Markdown relative links and anchors checked by script; P4-001 fixed.
 - **WP2 fundamentals and creation:** Resolution, Attributes, Skills, Time and Actions and Character Creation read for procedure; opposed-probability table re-computed by enumeration (all six rows match); the three attribute-method derived-value rows re-checked. P4-002 to P4-007 fixed; P4-008 open on D-P4-01.
+- **WP3 status language and apparatus:** P4-009 to P4-011.

@@ -5,31 +5,30 @@
 Status: **Approved by Jason 2026-11-25 (about twenty grounded hazards; representative real-world animal profiles); content drafted as the working basis, provisional until playtested.** Owning books: Core Rulebook (hazard rules) and Survival Handbook (catalogue); animals shared with Dead Zone. Supernatural creatures and unexplained phenomena are out of scope here and live only in the Anomaly Compendium (ANOMALY-CATALOGUE.md).
 
 ## Hazards
-Hazards use existing rules only. Harm is an D20 base harm plus severity profile from [Combat](../Rules%20and%20Mechanics/Combat.md) (historical §4.2) (low Low profile, moderate Moderate profile, high High profile, extreme Extreme profile), without a degree bonus for environmental harm, then armor if it applies, then injury severity under 4.3. Risk is signalled in advance by a **warning clue** (Search, PER or the named skill) so players can avoid it; a failed check costs time or resources and never removes the path (F15). Mitigation changes the difficulty, using only the R03 ladder. Stress follows 4.4 pressure events when the situation is truly frightening. This is gameplay abstraction, not safety guidance.
+Hazards use existing rules only. Harm is a D20 base harm plus severity profile from [Combat](../Rules%20and%20Mechanics/Combat.md) (historical §4.2) (Low profile, Moderate profile, High profile, Extreme profile), without a degree bonus for environmental harm, then armor if it applies, then injury severity under 4.3. Risk is signalled in advance by a **warning clue** (Search, PER or the named skill) so players can avoid it; a failed check costs time or resources and never removes the path (F15). Mitigation changes the difficulty, using only the R03 ladder. Stress follows 4.4 pressure events when the situation is truly frightening. This is gameplay abstraction, not safety guidance.
 
 | # | Hazard | Harm profile | Signs | Check and skills | Mitigation |
 |---|---|---|---|---|---|
-
-| H-01 | Structure fire | high High profile (extreme Extreme profile if trapped) | smoke smell, warm doors, alarms | Search or PER to notice; Athletics or Endurance to escape; evacuate early | Fire extinguisher, escape plan, closed doors |
-| H-02 | Flooding | moderate Moderate profile; high High profile in fast water | rising water, heavy rain, closed roads | Navigation, Survival or Athletics | Higher ground, avoid crossing |
-| H-03 | Structural collapse | high High profile to extreme Extreme profile | cracks, sagging, creaking | Construction or Search to read the warning | Shoring, avoid entry, expert assessment |
-| H-04 | Severe storm or high wind | low Low profile to moderate Moderate profile | forecast, sky, debris | Survival or Search | Shelter, secure items |
-| H-05 | Extreme heat | moderate Moderate profile over time; stamina loss | high temperature, thirst | Endurance or Survival; water need ×2 (7.3) | Shade, water, rest |
-| H-06 | Extreme cold | moderate Moderate profile over time; stamina loss | low temperature, wet clothing | Survival or Endurance; food need ×2 without shelter (7.3) | Insulation, shelter, dry clothing |
-| H-07 | Contaminated water | low Low profile to moderate Moderate profile as illness, plus condition | odor, color, source | Science or Survival to assess | Filter or treat water supplies |
-| H-08 | Toxic fumes or gas | moderate Moderate profile to high High profile | smell, headaches, symptoms | Search or Science to notice | Ventilate, respirator, leave |
-| H-09 | Electrical hazard | moderate Moderate profile to high High profile | exposed wiring, wet conditions | Electronics to identify | Power off, insulating tools |
-| H-10 | Fallen power line | high High profile | downed cable, sparks | Search to notice | Keep clear, report |
-| H-11 | Fuel fire or explosion risk | high High profile to extreme Extreme profile | fuel smell, heat, vapour | Mechanics or Science | Ventilate, no ignition sources |
-| H-12 | Vehicle collision | moderate Moderate profile to extreme Extreme profile by speed | traffic, slick roads, fatigue | Vehicle Operation | Slow down, maintain vehicle |
-| H-13 | Crowd panic or crush | moderate Moderate profile | dense crowd, blocked exits | Athletics, Leadership | Crowd control, clear exits |
-| H-14 | Landslide or avalanche | high High profile to extreme Extreme profile | steep slopes, recent rain or snow | Survival or Search | Avoid slope, probe, rescue |
-| H-15 | Wildfire | high High profile; smoke moderate Moderate profile | smoke, dry wind | Survival, Navigation | Evacuate early, firebreaks |
-| H-16 | Ice or slippery surface | low Low profile to moderate Moderate profile | frost, snow, wet leaves | Athletics | Footwear, caution |
-| H-17 | Fall from height | moderate Moderate profile to extreme Extreme profile by height | edges, loose footing | Athletics | Fall protection, rope |
-| H-18 | Drowning or water crossing | moderate Moderate profile to high High profile | current, cold water | Athletics, Survival | Life jacket, rope line |
-| H-19 | Machinery failure | moderate Moderate profile to high High profile | noise change, vibration | Mechanics | Maintenance, guarding |
-| H-20 | Unsafe food | low Low profile to moderate Moderate profile as illness | spoilage signs, source | Survival or Science | Preserve and inspect |
+| H-01 | Structure fire | High profile (Extreme profile if trapped) | smoke smell, warm doors, alarms | Search or PER to notice; Athletics or Endurance to escape; evacuate early | Fire extinguisher, escape plan, closed doors |
+| H-02 | Flooding | Moderate profile; High profile in fast water | rising water, heavy rain, closed roads | Navigation, Survival or Athletics | Higher ground, avoid crossing |
+| H-03 | Structural collapse | High profile to Extreme profile | cracks, sagging, creaking | Construction or Search to read the warning | Shoring, avoid entry, expert assessment |
+| H-04 | Severe storm or high wind | Low profile to Moderate profile | forecast, sky, debris | Survival or Search | Shelter, secure items |
+| H-05 | Extreme heat | Moderate profile over time; stamina loss | high temperature, thirst | Endurance or Survival; water need ×2 (7.3) | Shade, water, rest |
+| H-06 | Extreme cold | Moderate profile over time; stamina loss | low temperature, wet clothing | Survival or Endurance; food need ×2 without shelter (7.3) | Insulation, shelter, dry clothing |
+| H-07 | Contaminated water | Low profile to Moderate profile as illness, plus condition | odor, color, source | Science or Survival to assess | Filter or treat water supplies |
+| H-08 | Toxic fumes or gas | Moderate profile to High profile | smell, headaches, symptoms | Search or Science to notice | Ventilate, respirator, leave |
+| H-09 | Electrical hazard | Moderate profile to High profile | exposed wiring, wet conditions | Electronics to identify | Power off, insulating tools |
+| H-10 | Fallen power line | High profile | downed cable, sparks | Search to notice | Keep clear, report |
+| H-11 | Fuel fire or explosion risk | High profile to Extreme profile | fuel smell, heat, vapour | Mechanics or Science | Ventilate, no ignition sources |
+| H-12 | Vehicle collision | Moderate profile to Extreme profile by speed | traffic, slick roads, fatigue | Vehicle Operation | Slow down, maintain vehicle |
+| H-13 | Crowd panic or crush | Moderate profile | dense crowd, blocked exits | Athletics, Leadership | Crowd control, clear exits |
+| H-14 | Landslide or avalanche | High profile to Extreme profile | steep slopes, recent rain or snow | Survival or Search | Avoid slope, probe, rescue |
+| H-15 | Wildfire | High profile; smoke Moderate profile | smoke, dry wind | Survival, Navigation | Evacuate early, firebreaks |
+| H-16 | Ice or slippery surface | Low profile to Moderate profile | frost, snow, wet leaves | Athletics | Footwear, caution |
+| H-17 | Fall from height | Moderate profile to Extreme profile by height | edges, loose footing | Athletics | Fall protection, rope |
+| H-18 | Drowning or water crossing | Moderate profile to High profile | current, cold water | Athletics, Survival | Life jacket, rope line |
+| H-19 | Machinery failure | Moderate profile to High profile | noise change, vibration | Mechanics | Maintenance, guarding |
+| H-20 | Unsafe food | Low profile to Moderate profile as illness | spoilage signs, source | Survival or Science | Preserve and inspect |
 | H-21 | Disease exposure | condition per scenario (not a die by default) | sick contacts, poor sanitation | Medicine or Science | Sanitation, isolation |
 | H-22 | Darkness and blackout | −10 to −20 to sight-based tasks (R03) | loss of power | Search | Light sources, batteries |
 
