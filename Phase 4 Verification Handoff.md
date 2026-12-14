@@ -1,5 +1,7 @@
 # Phase 4 Verification Handoff
 
+**Complete.** Phase 4 closed 2026-12-14 on verified commit `60e592581c077a2d9ec04828acc24a7c65237c82`; all three corrections passed. Kept as history; do not repeat.
+
 For Codex. Verification is read-only unless the owner authorizes otherwise. Baseline: `be37fd31d92c8ba8d45205a37ccc1bccf5eff703`. Verify the head of `main` as reported by Claude. The author decisions were applied after `0231666144f203cc3fea335659f11a57e6241a2e`.
 
 ## Read first

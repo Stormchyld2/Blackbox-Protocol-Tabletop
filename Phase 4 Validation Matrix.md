@@ -1,6 +1,6 @@
 # Phase 4 Validation Matrix
 
-Five-question completeness audit, 2026-12-14. Desk review by Claude, updated after author decisions D-P4-01 to D-P4-04 and the corrections from Codex's independent verification (P4-IV-001 to 003); not formally closed.
+Five-question completeness audit, 2026-12-14. Desk review by Claude, updated after author decisions D-P4-01 to D-P4-04 and the corrections from Codex's independent verification (P4-IV-001 to 003). **Phase 4 closed 2026-12-14** by the owner on verified commit `60e592581c077a2d9ec04828acc24a7c65237c82`.
 
 **Questions.** E existence, C completeness, Cn consistency, X executability at the table, I integration. **Y** means no open deficiency was found on the stated basis. **Open** names a recorded finding. Covers Core, Signal Lost and Dead Zone. "P2 WPn" reuses the [Phase 2 Validation Matrix](Phase%202%20Validation%20Matrix.md) with its scenario records, without repeating them.
 

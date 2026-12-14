@@ -4,7 +4,7 @@ Five-question completeness audit. Authorized 2026-12-14. Baseline `be37fd31d92c8
 
 ## Continuation point
 
-Independent verification completed and its three findings corrected. Continuation point: the owner decides on Phase 4 closure. Phase 5 is not started.
+**Phase 4 closed 2026-12-14** by owner authorization, on independently verified commit `60e592581c077a2d9ec04828acc24a7c65237c82`. Nothing remains in Phase 4. See the [Migration Register](Migration%20Register.md#phase-4-formal-closure).
 
 ## Work packages
 

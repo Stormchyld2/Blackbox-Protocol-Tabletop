@@ -3081,10 +3081,24 @@ Five-question completeness audit, authorized 2026-12-14. Baseline `be37fd31d92c8
 | P4-IV-002 | P4-018 (reopened) | Game Foundations, and two references to it, described transition authority inconsistently | Scale stated as provisional, thresholds as approved, transitions as GM-controlled with no automatic transition or reversal. No value changed. Resolved |
 | P4-IV-003 | P4-018 (reopened) | A Game Foundations index row still said encounter-danger guidance was not in this edition | Row now links GM-02 and keeps its Proposed mark. Resolved |
 
-**Phase 4 progress accounting (2026-12-14, after independent verification).** Carried in: 1 (RF-22). Discovered in Phase 4: 24 (P4-001 to P4-024); the verification findings add no new identifier. Reopenings to date: 3 (the P4-001 repair, corrected as P4-018; then P4-008 and P4-018 under verification), all resolved again. Resolved: 25 of 25. Remaining: 0. Phase 4 is not formally closed.
+**Phase 4 progress accounting (2026-12-14, after independent verification).** Carried in: 1 (RF-22). Discovered in Phase 4: 24 (P4-001 to P4-024); the verification findings add no new identifier. Reopenings to date: 3 (the P4-001 repair, corrected as P4-018; then P4-008 and P4-018 under verification), all resolved again. Resolved: 25 of 25. Remaining: 0. (Position before closure; see "Phase 4 formal closure".)
 
 ### Carried outside Phase 4
 
 **Earlier economic observations.** RF-21, RF-23, RF-24, RF-25, RF-28, RF-78, RF-83 and the DR-11 to DR-13 observations keep the status recorded in the rules. They concern balance and need playtesting; they are not counted as Phase 4 findings. RF-78 now has a note in Survival that crew cost figures are wages only.
 
 **Worldbuilding completeness audit (author-approved, after Phase 5).** Not performed. In scope then: end-to-end reading of history and setting for continuity; Factions, Countries and Regions, Notable People, and Technology and Culture coverage; details marked as remaining to be developed; Meridian Accords instruments and signatories; completeness of the GM Secret History; overlapping organization accounts and name screening.
+
+## Phase 4 formal closure
+
+**Phase 4 closed 2026-12-14** by owner authorization ("Phase 4 Closure and Phase 5 Authorization"), on independently verified commit `60e592581c077a2d9ec04828acc24a7c65237c82`. The owner accepted Codex's final independent verification report.
+
+| Closure item | Position |
+|---|---|
+| Registered findings | 25 of 25 resolved (RF-22 and P4-001 to P4-024) |
+| Outstanding findings | 0 |
+| Outstanding author decisions | 0 |
+| Substantive blockers | 0 |
+| Independent verification corrections P4-IV-001 to 003 | All three passed |
+
+Proposed and provisional classifications are unchanged. Phase 4 is not to be reopened or re-verified. The owner authorized Phase 5, Final Readiness and Rules Freeze, immediately after this closure.
