@@ -22,7 +22,7 @@ Anomalies are optional and never block grounded play. F15 governs evidence and i
 **Reading the entries.** A-02's nightly low-pressure wording is a new event only for a distinct night; a repeated, unchanged event gives no extra pressure. Harm from A-04's machinery and A-06's stings needs contact or exposure, not mere discovery. A-10's high pressure applies only where its stated person-related condition holds. A-02 never halves otherwise eligible stress recovery. A-05 restricts physical recovery only; psychological recovery follows F14. Leaving prevents exposure while a character is absent; it does not by itself cure an effect or prevent return.
 
 ## Owner-approved recovery reconciliation (Block 3)
-A-02 Shared Sleep and A-05 The Quiet Bloom use normal F14 stress recovery whenever rest qualifies. A-02 applies pressure only for a genuinely distinct event; it does not halve eligible recovery. A-05's exposure restriction applies to physical recovery only. The earlier open recovery discrepancy is resolved by Jason's written ruling; F14 remains authoritative. Publication treatment is in `Publications/Anomaly-Compendium/ANOMALY-COMPENDIUM.md`. Existing reference results remain historical, not human playtests.
+A-02 Shared Sleep and A-05 The Quiet Bloom use normal F14 stress recovery whenever rest qualifies. A-02 applies pressure only for a genuinely distinct event; it does not halve eligible recovery. A-05's exposure restriction applies to physical recovery only. The earlier open recovery discrepancy is resolved by Jason's written ruling; F14 remains authoritative. Existing reference results remain historical, not human playtests.
 
 
 **Owner-approved Block 3 ruling (2026-12-06):** A-02 applies pressure only for a genuinely distinct troubling night and does not reduce eligible F14 stress recovery. A-05 may block physical recovery while exposure continues but does not alter F14 psychological recovery. These are separate effects; no new recovery mechanic is introduced.
@@ -114,7 +114,7 @@ Guided core means teach the existing required procedure; Core means retain all a
 An option with no preset assignment stays off unless the table agrees to it under Custom. Nothing activates automatically.
 
 ## F28.1 — Character systems reconciliation (2026-12-06)
-Source review: F07.1, F07.2–12, F07A/B, F08, F09/B, F10/A/B/C on main. This detailed mapping supersedes the generic character-family rows above. Guided means presentation only; all applicable approved rules and records remain intact. P means proposed and not activated by any official preset. Optional means a documented choice, not automatic activation.
+This detailed mapping supersedes the generic character-family rows above. Guided means presentation only; all applicable approved rules and records remain intact. P means proposed and not activated by any official preset. Optional means a documented choice, not automatic activation.
 
 | Procedure / owner | Quick Start | Casual | Standard | Advanced | Simulation | Custom |
 |---|---|---|---|---|---|---|
@@ -189,7 +189,7 @@ Source authority: [R01–R06](Resolution.md), F11/F11A, F12–F12C, F13/F13A and
 
 ## F28.3 — Investigation, security, social interaction and law (2026-12-06)
 
-Source review: F15, F15A–C, F16 and F16A in Rules/World-Systems on the publication branch. This mapping supersedes the corresponding broad coverage rows without ratifying new procedures. Guided and compact presentation preserve applicable core outcomes and visibility. P denotes proposed detail, excluded from official defaults; Custom does not confer approval.
+This mapping supersedes the corresponding broad coverage rows without ratifying new procedures. Guided and compact presentation preserve applicable core outcomes and visibility. P denotes proposed detail, excluded from official defaults; Custom does not confer approval.
 
 | Procedure / owner | Quick Start | Casual | Standard | Advanced | Simulation | Custom |
 |---|---|---|---|---|---|---|
@@ -223,7 +223,7 @@ Source review: F15, F15A–C, F16 and F16A in Rules/World-Systems on the publica
 
 ## F28.4 — Equipment, inventory and economic systems (2026-12-06)
 
-Source review: F17/F18 in Rules/World-Systems and F17A/F18A/F18B in Mechanics/Equipment-and-Economy on the publication branch. This mapping supersedes the corresponding broad coverage rows. Guided and compact reduce presentation, not transaction integrity. Optional detail is not automatic activation; proposed working defaults retain their review status.
+This mapping supersedes the corresponding broad coverage rows. Guided and compact reduce presentation, not transaction integrity. Optional detail is not automatic activation; proposed working defaults retain their review status.
 
 | Procedure / owner | Quick Start | Casual | Standard | Advanced | Simulation | Custom |
 |---|---|---|---|---|---|---|
@@ -258,7 +258,7 @@ Source review: F17/F18 in Rules/World-Systems and F17A/F18A/F18B in Mechanics/Eq
 
 ## F28.5 — Travel, survival and environmental systems (2026-12-06)
 
-Source review: F19/F19A/F19C/F19D/F20 in Rules/World-Systems; F19B/F20A (Disease) in Mechanics/Travel-and-Survival. This mapping supersedes corresponding broad coverage rows. Guided/compact presentation does not waive applicable core effects. Proposed applications and numerical parameters are not official preset defaults.
+This mapping supersedes corresponding broad coverage rows. Guided/compact presentation does not waive applicable core effects. Proposed applications and numerical parameters are not official preset defaults.
 
 | Procedure / owner | Quick Start | Casual | Standard | Advanced | Simulation | Custom |
 |---|---|---|---|---|---|---|
@@ -301,7 +301,7 @@ Source review: F19/F19A/F19C/F19D/F20 in Rules/World-Systems; F19B/F20A (Disease
 
 ## F28.6 — Crafting, manufacturing, construction and property (2026-12-06)
 
-Source review: Mechanics/Crafting-and-Construction/F21-Crafting-and-Manufacturing.md, F22-Construction-and-Settlements.md; Rules/World-Systems/F22A-Property-and-Headquarters.md; [Construction](Construction.md) and [Property and Facilities](Property%20and%20Facilities.md) (historical §§7.4, 8.4). This mapping supersedes broad coverage rows, not owning mechanics. Era eligibility is independent of complexity: specialist Core, expanded Signal Lost, comprehensive Dead Zone, subject to actual catalogue, access and prerequisites.
+This mapping supersedes broad coverage rows, not owning mechanics. Era eligibility is independent of complexity: specialist Core, expanded Signal Lost, comprehensive Dead Zone, subject to actual catalogue, access and prerequisites.
 
 | Procedure / owner | Quick Start | Casual | Standard | Advanced | Simulation | Custom |
 |---|---|---|---|---|---|---|
@@ -344,7 +344,7 @@ Source review: Mechanics/Crafting-and-Construction/F21-Crafting-and-Manufacturin
 
 ## F28.7 — Factions, organizations and persistent world systems (2026-12-06)
 
-Source review: Rules/World-Systems/F23-Factions-and-Organizations.md, F23A-Followers-Allies-and-Hirelings.md, F24-Persistent-World-Simulation.md; historical §§8.1–8.4. Configuration maps existing authority and detail, not new mechanics.
+Configuration maps existing authority and detail, not new mechanics.
 
 | Procedure / owner | Quick Start | Casual | Standard | Advanced | Simulation | Custom |
 |---|---|---|---|---|---|---|
@@ -384,7 +384,7 @@ Source review: Rules/World-Systems/F23-Factions-and-Organizations.md, F23A-Follo
 
 ## F28.8 — Anomalies, campaign design and extensibility (2026-12-06)
 
-Source review: Rules/World-Systems/F25-Anomalies-and-Optional-Horror.md, F26-Adventures-and-Campaign-Design.md, Rules/Optional-and-Configuration/F27-Homebrew-and-Extensibility.md. Complexity selects detail, not tone, canon, mandatory content or approval status.
+Complexity selects detail, not tone, canon, mandatory content or approval status.
 
 | Procedure / owner | Quick Start | Casual | Standard | Advanced | Simulation | Custom |
 |---|---|---|---|---|---|---|

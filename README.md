@@ -27,7 +27,7 @@ Publications are derived reader-facing presentations, not alternative rules auth
 - Inventory: Core is the modern master, Signal Lost is its copy with existing crisis prices and supply/service rules, Dead Zone is independent. Keep all three Markdown files in Inventory. No fourth master catalogue.
 - Preserve source identifiers, approved rules, tables, era applicability, status and disclosure boundaries. Keep unresolved content explicitly unresolved. Do not simplify rules during transcription.
 - Never promote proposals silently. Do not import superseded drafts as rules.
-- This repository is currently public. Do not import GM-confidential or restricted material until the owner has resolved the visibility boundary.
+- The repository is public. Under AGENTS rule 13, GM-only material may be kept here and must be marked.
 - Keep application code, machine data, CI, historical audits and publication build systems outside this vault.
 - No canonical switch until source-to-destination coverage and tabletop completeness are verified.
 - Track the migration in the [Migration Register](Migration Register.md). No source changes or merges to the old repository are implied by this migration.

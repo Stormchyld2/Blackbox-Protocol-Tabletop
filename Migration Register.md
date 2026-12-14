@@ -3058,6 +3058,7 @@ Five-question completeness audit, authorized 2026-12-14. Baseline `be37fd31d92c8
 | P4-017 | Software test and acceptance wording remained in Optional Rules, Advancement, World Simulation and Factions | Rewritten as table rules (preset-change continuity kept) or removed | Resolved |
 | P4-018 | My P4-001 link repair labelled rules present in the vault as historical source files not included, in the Game Foundations current-state summary | Rows now name and link the tabletop files; stale roadmap references removed | Resolved |
 | P4-019 | Four history files opened by calling themselves unfinished migrations pending reconciliation | Replaced with a status and use statement; entry statuses unchanged | Resolved |
+| P4-020 | Rules still pointed to old-repository folders as sources of detail, and README barred GM material that AGENTS rule 13 permits | Pointers removed or replaced with tabletop files; README aligned with AGENTS | Resolved |
 
 ### Phase 4 author decisions
 
@@ -3066,3 +3067,4 @@ Five-question completeness audit, authorized 2026-12-14. Baseline `be37fd31d92c8
 | D-P4-01 | How should the GM judge encounter danger, given that GM-02 is absent? | A: draft a short abstract qualitative warning guide, marked Proposed. B: authorize a read of the source GM-02. C: accept the omission | A: stays inside the abstract game and needs no other repository |
 | D-P4-02 | How are Core resale listings handled (who sees them, who may answer, reservations, item counteroffers)? | A: the GM decides each at the time of listing, stated in one paragraph. B: draft a full listing procedure, marked Proposed. C: remove the resale listing feature | A: needs no new mechanic |
 | D-P4-03 | Does the wage-only household shortfall (RF-22) stand as intended Dead Zone hardship? | A: yes, recorded as intended setting pressure. B: recalibrate wages or food values | A: matches your approved subsistence intent (DR-26 Option A) and changes no value |
+| D-P4-04 | The README destination plan lists files that do not exist: Encounters, Factions, Countries and Regions, Notable People, Technology and Culture, the adventures Fractured Authority and Dead Air, and four Publications | A: treat them as outside tabletop completeness (recommended; the plan is marked an unfrozen working plan) / B: require named ones to be written | Open |

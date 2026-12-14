@@ -17,3 +17,4 @@ In progress. Done: WP1 to WP4 (P4-001 to P4-013). Open: D-P4-01 to D-P4-03. Next
 - **WP7 optional, faction and world rules:** procedures read; P4-017 fixed. GM-only markers balance in all History, Worldbuilding, GM and Adventure files.
 - **WP8:** P4-018 (error introduced by WP1) corrected.
 - **WP9 history:** P4-019. Meridian Accords year (2004) agrees across references. Statements that setting details remain to be developed are open canon for the GM, not missing rules.
+- **WP10:** P4-020.

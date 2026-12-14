@@ -85,7 +85,7 @@ Source: [Rules/Foundation/F02-SETTING-STRUCTURE.md](https://github.com/Stormchyl
 - Approved five map types: strategic, regional/county, community, location, settlement. Printable maps, annotations and overlays.
 - Approved twenty geographic principles: worldwide rules; US initial research; real or fictional locations; 2026 baseline; historical adjustments; geographic continuity; evolving infrastructure; climate/terrain effects; regional agriculture; uneven resources; uneven collapse; functional local communities; regional travel differences; evolving boundaries/authority; fictional regions; multiple map scales; adventure geographic requirements; public/private/GM-only information; printable maps/trackers; offline mapping.
 - Firefights and armed conflict are supported across settings, particularly Signal Lost and Dead Zone; no mandatory combat-centric campaign. Lawlessness may vary regionally.
-- User authorized Markdown files for approved publications. Twelve initial publication outlines created in docs/publications/ (including Zero Day and provisional Transition Handbook). These are not completed rulebooks.
+- User authorized Markdown files for approved publications. Twelve initial publication outlines created (including Zero Day and provisional Transition Handbook). These are not completed rulebooks.
 
 ### F02.04 — Collapse causes and initiating events
 - Approved Option D: modular collapse framework, with official scenarios and GM-created or combined initiating events.
@@ -482,7 +482,7 @@ Each line has one owning book. These subdivide the broad index entries, not relo
 | Random tables and rewards | GM Handbook | GM-11, GM-12 |
 | Handout creation procedure | GM Handbook | GM-13 |
 | First-session checklist and desk reference | GM Handbook | GM-14, GM-01 |
-| Dead Air scenario and specific handouts | Zero Day | F26, GM-13 kit, docs/manuscripts/zero-day/ |
+| Dead Air scenario and specific handouts | Zero Day | F26, GM-13 kit |
 
 F20A (Disease) Sleepless remains Proposed, requiring owner review; F14 remains authoritative. Dead Zone history deferred by Jason.
 
@@ -492,22 +492,22 @@ F20A (Disease) Sleepless remains Proposed, requiring owner review; F14 remains a
 Inventory, lots, custody, unique SKU and shared stock: F17. Carry capacity and encumbrance: F17A. Availability codes and era access: F17D (numbered F17A before 2026-12-09). Retail, resale, negotiation, barter, job compensation, banking: F18; lifestyle F18A; financing and repossession F18B; checkout working defaults: [Fictional marketplace operations](Economics%20and%20Trade.md#fictional-marketplace-operations). Missions and employment: F26 and F18; time/split party F11/GM-18. Communications and fictional service restrictions: F33/F35. Condition Rating is a **retired term** (creator decision 2026-12-06, N-011): there is no standalone Condition Rating mechanic; injury, stress, exposure, deprivation, deterioration, stabilization, recovery, incapacitation and era effects are owned by the rules listed under [N-011](Resolution.md#n-011--condition-rating-retirement-approved-2026-12-06). Do not create a separate Condition Rating track.
 
 ## Proposed rule references (2026-12-07; none approved unless stated)
-Identifiers are unique. **F18B** is purchase financing (Mechanics/Equipment-and-Economy). The Signal Lost market procedure was renumbered **F18C** on 2026-12-07 to remove a duplicate F18B. The F22 family is stored in two folders (a path is part of the reference; files were not moved so existing links stay valid):
+Identifiers are unique. **F18B** is purchase financing ([Economics and Trade](Economics%20and%20Trade.md)). The Signal Lost market procedure was renumbered **F18C** on 2026-12-07 to remove a duplicate F18B.
 
-| Id | Subject | Status | Path |
+| Id | Subject | Status | Tabletop file |
 |---|---|---|---|
-| F17B | Dead Zone campaign-date applicability | Proposed | Rules/World-Systems/F17B-Dead-Zone-Campaign-Date-Applicability.md |
-| F17C | Dead Zone local candidates: assessment and activation | Proposed | Rules/World-Systems/F17C-Dead-Zone-Local-Candidates.md |
-| F18C | Signal Lost market procedure (dollars only) | Proposed | Rules/World-Systems/F18C-Signal-Lost-Market-Procedure.md |
+| F17B | Dead Zone campaign-date applicability | Proposed | [Inventory Rules](Inventory%20Rules.md) |
+| F17C | Dead Zone local candidates: assessment and activation | Proposed | [Inventory Rules](Inventory%20Rules.md) |
+| F18C | Signal Lost market procedure (dollars only) | Proposed | [Economics and Trade](Economics%20and%20Trade.md) |
 | F20A (Agriculture) | [Agricultural production](Agriculture.md) | Reference parameters, conversion method, shortage handling and livestock structure approved. Food values in §§5a/5c and biological figures in §6 remain proposed except where separately approved. | Rules/World-Systems/F20A-Agricultural-Production-Procedure.md |
-| F20A (Disease) | [Disease catalogue](Disease.md) | Retention of D-01–D-12 approved. Granular procedures and epidemic clocks proposed. F13 and F14 govern existing effects and recovery. | Mechanics/Travel-and-Survival/F20A-Disease-Catalogue.md |
-| F22 | Construction and settlements | Approved | Mechanics/Crafting-and-Construction/F22-Construction-and-Settlements.md |
-| F22A | Property and headquarters | Approved scope | Rules/World-Systems/F22A-Property-and-Headquarters.md |
-| F22B | Property acquisition and operating costs (lease formula withdrawn) | Proposed | Rules/World-Systems/F22B-Property-Acquisition-and-Operating-Costs.md |
-| F22C | Maintenance and deterioration (annual interval approved) | Proposed backlog procedure | Rules/World-Systems/F22C-Property-Maintenance-and-Deterioration.md |
+| F20A (Disease) | [Disease catalogue](Disease.md) | Retention of D-01–D-12 approved. Granular procedures and epidemic clocks proposed. F13 and F14 govern existing effects and recovery. | [Disease](Disease.md) |
+| F22 | Construction and settlements | Approved | [Construction](Construction.md) |
+| F22A | Property and headquarters | Approved scope | [Property and Facilities](Property%20and%20Facilities.md) |
+| F22B | Property acquisition and operating costs (lease formula withdrawn) | Proposed | [Property and Facilities](Property%20and%20Facilities.md) |
+| F22C | Maintenance and deterioration (annual interval approved) | Proposed backlog procedure | [Property and Facilities](Property%20and%20Facilities.md) |
 | F22D | Construction scale extension, crew, era, infrastructure (scales approved) | Proposed section 6 | [Construction](Construction.md) |
-| F22E | Ownership and claims (bases approved) | Proposed ladder details | Rules/World-Systems/F22E-Ownership-and-Claims.md |
-| F22F | Facility service capacity | Proposed | Rules/World-Systems/F22F-Facility-Service-Capacity.md |
-| F22G | Property valuation and rental reference | Proposed | Rules/World-Systems/F22G-Property-Valuation-and-Rental-Reference.md |
-| F22H | Construction materials, trade units, equipment | Proposed | Mechanics/Crafting-and-Construction/F22H-Construction-Materials-and-Equipment.md |
+| F22E | Ownership and claims (bases approved) | Proposed ladder details | [Property and Facilities](Property%20and%20Facilities.md) |
+| F22F | Facility service capacity | Proposed | [Property and Facilities](Property%20and%20Facilities.md) |
+| F22G | Property valuation and rental reference | Proposed | [Property and Facilities](Property%20and%20Facilities.md) |
+| F22H | Construction materials, trade units, equipment | Proposed | [Construction](Construction.md) |
 
