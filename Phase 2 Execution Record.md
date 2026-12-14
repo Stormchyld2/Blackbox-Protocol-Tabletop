@@ -4,7 +4,7 @@ Continuation record for Phase 2 mechanical validation (authorized 2026-12-13). R
 
 ## Continuation point
 
-P2-036 is corrected in `3b27e2e`; no finding is open. Nothing remains to execute. Phase 2 stays open pending the owner's closure authorization. Do not begin Phase 3 without it. The sections below that describe open findings are history.
+**Phase 2 closed 2026-12-14** by owner authorization ("Close and go to 3"), on verified baseline `3692f83c090a16e56a7711fce7bf585e3002f880`. All 36 findings resolved; provisional and Proposed classifications are unchanged. The owner authorized Phase 3, character sheet reconciliation, in the same instruction. Phases 4 and 5 are not authorized. Nothing remains in Phase 2. Sections below are history.
 
 ## Work packages
 

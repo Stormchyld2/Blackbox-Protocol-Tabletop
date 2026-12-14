@@ -1,6 +1,6 @@
 # Phase 2 Verification Handoff (for Codex)
 
-Updated 2026-12-14. **Independent verification upheld 32 resolutions; a second check, as reported by the owner, passed P2-018, P2-028 and P2-032. The remaining P2-036 skill values are corrected at `3b27e2e` and have not been re-verified independently. No finding is open. Phase 2 remains open pending the owner's closure authorization. Phase 3 has not begun.**
+**Phase 2 closed 2026-12-14** by owner authorization ("Close and go to 3"), on verified baseline `3692f83c090a16e56a7711fce7bf585e3002f880`. All 36 findings resolved; provisional and Proposed classifications are unchanged. The owner authorized Phase 3, character sheet reconciliation, in the same instruction. Phases 4 and 5 are not authorized. This handoff is kept as history.
 
 - Baseline: `610bedd0e4ea2c28ea7cf1d838fe2cf4007fac08`
 - Decision remediation: `97e26c7fe832721d38894dbd3fb7cac6e7126dca`
@@ -126,4 +126,4 @@ Everything in the Execution Record not touched by these decisions: resolution ba
 
 ## Remaining blockers and recommendation
 
-No open findings and no author decision required. **Recommend Phase 2 for formal owner closure authorization.**
+None. Phase 2 is closed.

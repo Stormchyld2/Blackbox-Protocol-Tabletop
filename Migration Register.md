@@ -2983,3 +2983,9 @@ Answered by the author on 2026-12-13.
 | Default illness treatment once per illness | Accepted |
 | EQ-146 price $40–$120, reference 8000 cents | Accepted subject to consistency with catalogue conventions. Checked 2026-12-13: reference price is the range midpoint and masses agree, as for all 127 shared items with both rows; Signal Lost row present; price table row present. Dead Zone inventory carries only a subset of shared items, so no row was added; 5.62 BVU stays in Inventory Rules |
 | Standard-mode declared burden (2026-12-14) | Confirmed: declared burden is distinct from detailed F17A encumbrance. No mechanical change |
+
+## Phase 2 formal closure
+
+**Phase 2 closed 2026-12-14** by owner authorization ("Close and go to 3"), on verified baseline `3692f83c090a16e56a7711fce7bf585e3002f880`. All 36 findings resolved; provisional and Proposed classifications are unchanged. The owner authorized Phase 3, character sheet reconciliation, in the same instruction. Phases 4 and 5 are not authorized.
+
+The P2-036 final skill values were checked by the correcting agent and were not independently retested before closure.
