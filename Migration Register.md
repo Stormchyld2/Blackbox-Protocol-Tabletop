@@ -2872,7 +2872,7 @@ Maintained during Phase 2 execution (authorized 2026-12-13). This is the single 
 | P2-015 | 7 | Low | Shelter hut annual upkeep shown as 22 hours against the 10 percent rule on 225 hours | 22.5 | Resolved | Construction F22D section 2 |
 | P2-016 | 8 | High | Two approved travel speed sets conflicted (25 November miles-per-hour table and F19B); foot, bicycle, road vehicle and boat journeys had two different times | F19B governs where it gives a speed, as F19D and the later approval state; older table kept for other modes | Resolved | Travel and Environment, Core Travel precedence note |
 | P2-017 | 8 | Low | Wagon row in the animal table was missing its ID cell, shifting every column | Add the cell | Resolved | Travel and Environment F19A section 5 |
-| P2-018 | 8 | Medium | D-04 had no defined interval count, and its two texts disagreed on what treatment does Independent verification — Disease catalogue D-04 line 58 says treatment stops further intervals while §5 line 102 requires up to two further days. | Align both catalogue cells with D-P2-04. Failed attempts continue daily. After success test progress on the first subsequent interval and no progress through both. Neither path stops immediately. | Reopened | Disease section 5  WP8 independent replay at 6a29c47 |
+| P2-018 | 8 | Medium | D-04 had no defined interval count, and its two texts disagreed on what treatment does Independent verification — Disease catalogue D-04 line 58 says treatment stops further intervals while §5 line 102 requires up to two further days. | Align both catalogue cells with D-P2-04. Failed attempts continue daily. After success test progress on the first subsequent interval and no progress through both. Neither path stops immediately. | Resolved | Disease section 5  WP8 independent replay at 6a29c47; corrected 58a9dfe |
 | P2-019 | 8 | Medium | Seven illness entries gave no result for a successful treatment check | Proposed default: shorten by 1 interval | Resolved | Disease section 5 |
 | P2-020 | 8 | Medium | D-08 contagion was Routine (no check) without saying whether that avoids or causes infection | Proposed: exposure in crowded quarters infects | Resolved | Disease section 5 |
 | P2-021 | 8 | Low | Household production text still listed seller stock and competing claims as open after the D10 rulings | Point to section 17 | Resolved | Agriculture F20D sections 9 and 10 |
@@ -2882,19 +2882,65 @@ Maintained during Phase 2 execution (authorized 2026-12-13). This is the single 
 | P2-025 | 9 | Medium | Helper price was undefined for a hirer with no daily earning | Proposed fallback to a comparable recorded wage | Resolved | Factions and Followers F23A section 3 |
 | P2-026 | 9 | Low | Faction split, merger and disputed ownership listed as open with no procedure | Proposed single-owner procedure | Resolved | Factions and Followers F23 |
 | P2-027 | 9 | Low | Indicator limits and repeated same-instant triggers had no stated outcome | Proposed clamp and once-per-instant rule | Resolved | World Simulation F24 update cycle |
-| P2-028 | 10 | Medium | No single statement of each optional module's prerequisites, conflicts and fallback when off Independent verification — F28.9 line 889 disables burden multipliers with F17A off. Travel and Environment F19B line 188 labels its burdened example Standard and applies both speed and stamina penalties. | Mark the worked burden case as load-enabled or give separate Standard results. On a feasible 9 km Steady trail without load detail expect 3 hours and 6 stamina. Enabled burden gives 4 hours and 16 stamina. | Reopened | Optional Rules F28.9  WP10 F28 preset row 257 and F19B §§1–3 and lines 252–253. Keep P2-034 fallback additions. |
+| P2-028 | 10 | Medium | No single statement of each optional module's prerequisites, conflicts and fallback when off Independent verification — F28.9 line 889 disables burden multipliers with F17A off. Travel and Environment F19B line 188 labels its burdened example Standard and applies both speed and stamina penalties. | Mark the worked burden case as load-enabled or give separate Standard results. On a feasible 9 km Steady trail without load detail expect 3 hours and 6 stamina. Enabled burden gives 4 hours and 16 stamina. | Resolved | Optional Rules F28.9  WP10 F28 preset row 257 and F19B §§1–3 and lines 252–253. Keep P2-034 fallback additions.; corrected 58a9dfe |
 | P2-029 | 10 | Low | Resolve option B pointed to section 4 but the module is section 5 | Correct the reference | Resolved | Optional Rules F28A section 3 |
 | P2-030 | 11 | Low | First-session checklist listed four of the six presets | List all six | Resolved | Campaign Management GM-14 section 1 |
 | P2-031 | 11 | Medium | Monthly income ladder gives bands with no way to choose the figure | Proposed: player proposes, GM agrees, recorded | Resolved | Economics and Trade F18A section 0 |
-| P2-032 | 11 | Medium | Listed primary allocation called Suggested while creation treats occupational points as mandatory Independent verification — Fixed points pass. Character Creation lines 108 and 278 explicitly allow unlisted alternatives. Occupations lines 19 and 5673 and the final disposition limit the substitution to one listed alternative. | Conform F07 and its acceptance test to D-P2-09 and the later disposition. O-001 listed Surveillance may replace one slot with history and approval. An unlisted skill cannot. Keep the slot weight and all caps. | Reopened | Occupations overview  WP2/11 independent substitution test at 6a29c47 |
+| P2-032 | 11 | Medium | Listed primary allocation called Suggested while creation treats occupational points as mandatory Independent verification — Fixed points pass. Character Creation lines 108 and 278 explicitly allow unlisted alternatives. Occupations lines 19 and 5673 and the final disposition limit the substitution to one listed alternative. | Conform F07 and its acceptance test to D-P2-09 and the later disposition. O-001 listed Surveillance may replace one slot with history and approval. An unlisted skill cannot. Keep the slot weight and all caps. | Resolved | Occupations overview  WP2/11 independent substitution test at 6a29c47; corrected 58a9dfe |
 | P2-033 | 4 | Medium | Vehicle cargo had a record field but no value and no procedure for loading | Proposed: GM declares and records capacity | Resolved | Travel and Environment, vehicle record format |
 | P2-034 | 10 | Medium | Optional module closure table left a named clock procedure (legal step 5, outbreak) undefined with F23 off, and omitted F11 delay/ready, F13A, minor NPC groups and F15C | Fallbacks completed and four rows added under D-P2-08 | Resolved | Optional Rules closure table; 97e26c7 |
 | P2-035 | 9 | Low | Phase 2 legal clock wording omitted the 4-segment minor size and gave no basis for judgment | Sizes 4/6/8 as in the step 5 row; judgment rests on recorded evidence and hearing results | Resolved | Social Interaction, Legal clocks; 97e26c7 |
-| P2-036 | 11 | Medium | Phase 2 Walkthroughs lines 10–17, 25–30 and 38–43 omit severe injury and eligible rest from carry records. F13 A-7 (Injuries and Recovery line 55) requires both full HP and seven eligible days. | Carry severity, remaining effects and actual eligible days into the next session. At full HP on days 5 and 2 Dana and C-1 still have 2 and 5 eligible days left respectively. Test day 7 with and without full HP and leave B-2 active until both gates pass. | Open | Independent resume test, Phase 2 Execution Record, 6a29c47 |
+| P2-036 | 11 | Medium | Phase 2 Walkthroughs lines 10–17, 25–30 and 38–43 omit severe injury and eligible rest from carry records. F13 A-7 (Injuries and Recovery line 55) requires both full HP and seven eligible days. | Carry severity, remaining effects and actual eligible days into the next session. At full HP on days 5 and 2 Dana and C-1 still have 2 and 5 eligible days left respectively. Test day 7 with and without full HP and leave B-2 active until both gates pass. | Resolved | Independent resume test, Phase 2 Execution Record, 6a29c47; corrected 58a9dfe |
 
 Earlier progress before independent verification — 35 findings reported resolved.
 
 **2026-12-14 independent verification of 6a29c47.** Started with 0 open. No corrections made. 32 upheld, 3 reopened, 1 new, 4 open at end (net reduction −4). See [Execution Record](Phase%202%20Execution%20Record.md). Retest these four exceptions and their immediate dependencies only. Existing author decisions stand. Phase 2 remains open.
+
+### Resolution of independent verification findings (2026-12-13)
+
+Corrections for the four findings raised against `6a29c47` (verification commit `9aef566`). The findings above keep the verifier's text. These are desk checks by the correcting agent, not a second independent verification.
+
+#### P2-018
+
+- **Original deficiency:** D-04 catalogue said treatment stops further intervals; section 5 required up to two more days.
+- **Authority:** D-P2-04; F20A section 5.
+- **Correction:** Catalogue treatment cell conformed; section 5 states that success never stops the illness at once and later checks change nothing.
+- **Scenarios:** Untreated; failed; successful; progress on the first later interval; no progress; second treatment.
+- **Results:** Untreated: one interval a day with no natural end. Failure: continues, retry next day. Success: two further days. Progress on the first ends it; with none, it ends after the second. A later success changes nothing.
+- **Commit:** `58a9dfe0c2ec4d52f4a2656c55305a09f37a365e`.
+- **Disposition:** Resolved.
+
+#### P2-028
+
+- **Original deficiency:** The Standard example applied burden penalties although F28.9 turns them off with F17A off.
+- **Authority:** D-P2-08; F28 preset rows for F17A and F19B burden; F19B.
+- **Correction:** F19B states when burden is in use; same-route comparison added; long example labelled burden-in-use; F28.9 row and GM quick line agree.
+- **Scenarios:** 9 km Steady trail both ways; 26 km example both ways; six presets.
+- **Results:** Off: 3 h, stamina 6. In use: 4 h, 16. 26 km: 9 h 40 min and 20 against about 13 h and 52 in planning blocks. Quick Start and Casual: feasibility only. Standard: off unless a burden is declared. Advanced and Simulation: F17A bands. Custom: its selected mode.
+- **Commit:** `58a9dfe0c2ec4d52f4a2656c55305a09f37a365e`.
+- **Disposition:** Resolved.
+
+#### P2-032
+
+- **Original deficiency:** F07 allowed unlisted alternative skills; Occupations and D-P2-09 allowed one listed alternative.
+- **Authority:** D-P2-09; author disposition of 2026-12-13; F07 assignment.
+- **Correction:** F07 rule and acceptance test conformed; Occupations overview and variation rule say one listed substitution.
+- **Scenarios:** O-001 (lists Surveillance, Streetwise), O-009 Signal Lost, O-013 Dead Zone.
+- **Results:** O-001 Surveillance for Computing with approval: passes, 30/25/20/15/10. Without approval: fails. Communications (unlisted) with approval: fails. Surveillance and Streetwise together: fails. Totals stay 100, 80, 60. O-009 Surveillance for Research 25 plus secondary 10 caps at 30, excess 5 moves among secondary skills. O-013 Leadership for Persuasion 20 plus two secondary 10s caps at 30, excess 10 moves. An alternative already among the ordered skills fails the distinct-skill rule. A result above 85 at creation is rejected.
+- **Commit:** `58a9dfe0c2ec4d52f4a2656c55305a09f37a365e`.
+- **Disposition:** Resolved.
+
+#### P2-036
+
+- **Original deficiency:** Walkthrough carry records dropped active injuries and eligible rest.
+- **Authority:** F13; author decision A-7.
+- **Correction:** All three walkthroughs keep severity, penalty, eligible days and HP; next-check rows and resume cases added.
+- **Scenarios:** Full HP first; time first; both; interrupted; calendar against eligible days; session resume; separate condition.
+- **Results:** Dana 2 and C-1 5 eligible days outstanding at full HP; B-2 at 5 HP with 0 of 7. Targets while active: Dana Endurance 15, B-2 Endurance 20, C-1 Athletics 17. Penalty ends only with full HP and 7 eligible days; interruption adds calendar time only.
+- **Commit:** `58a9dfe0c2ec4d52f4a2656c55305a09f37a365e`.
+- **Disposition:** Resolved.
+
+**Progress for this assignment.** Outstanding at start 4; resolved 4; new 0; reopened 0; outstanding now 0; net reduction 4.
 
 ### Author decisions
 

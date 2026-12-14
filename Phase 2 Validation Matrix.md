@@ -9,18 +9,20 @@ Executed by Claude under the owner's Phase 2 authorization. Per-scenario results
 | WP | Result | Findings | Open decisions |
 |---|---|---|---|
 | 1 Resolution | Pass | P2-001, 002 | None |
-| 2 Creation | Pass | P2-003, 004 | None (D-P2-09 implemented) |
+| 2 Creation | Pass | P2-003, 004, 032 | None (D-P2-09 implemented) |
 | 3 Competencies | Pass | P2-005, 006 | None |
 | 4 Inventory and load | Pass | P2-007 to 009, 033 | None (D-P2-01, 11 implemented) |
 | 5 Encounters | Pass | P2-010 | None (D-P2-02 retained as Proposed) |
 | 6 Economy | Pass | P2-011, 012 | None (D-P2-10 implemented) |
 | 7 Crafting and property | Pass (CO-BP-045 and packages stay on the approved D8 hold) | P2-013 to 015 | None |
-| 8 Agriculture to travel | Pass | P2-016 to 021 | None (D-P2-03 to 06 implemented) |
+| 8 Agriculture to travel | Pass | P2-016 to 021 (018 corrected) | None (D-P2-03 to 06 implemented) |
 | 9 Campaign layers | Pass | P2-022 to 027, 035 | None (D-P2-07 reviewed) |
-| 10 Optional and GM | Pass | P2-028, 029, 034 | None (D-P2-08 reviewed) |
-| 11 Walkthroughs | Pass | P2-030 to 032 | None |
+| 10 Optional and GM | Pass | P2-028 (corrected), 029, 034 | None (D-P2-08 reviewed) |
+| 11 Walkthroughs | Pass | P2-030 to 032, 036 | None |
 
 Decision remediation verified 2026-12-13 at `97e26c7`; only changed scenarios were rechecked.
+
+Independent verification (`9aef566`) then held WP2, 8, 10 and 11 on four findings. They were corrected at `58a9dfe` and those packages rechecked for the affected criteria only; this recheck was not independent.
 
 ## Method
 

@@ -4,7 +4,7 @@ Continuation record for Phase 2 mechanical validation (authorized 2026-12-13). R
 
 ## Continuation point
 
-Author decisions D-P2-01 to D-P2-11 are implemented (rule commit `97e26c7`) and the author has accepted the delegated choices. Nothing remains to execute. Phase 2 stays open pending the owner's closure decision; Codex verification is temporarily deferred. Do not begin Phase 3 without authorization. See [Phase 2 Verification Handoff](Phase%202%20Verification%20Handoff.md).
+The four findings from the independent verification (P2-018, P2-028, P2-032, P2-036) are corrected in `58a9dfe`; see the Migration Register resolution section. Nothing remains to execute. Phase 2 stays open pending the owner's closure authorization. Do not begin Phase 3 without it. The verification section below is preserved as written and describes the state before these corrections.
 
 ## Work packages
 
@@ -157,3 +157,7 @@ In each row the three-digit numbers are P2 finding suffixes. Every listed resolu
 **Failed carry test.** Resume immediately after each stated HP recovery with no extra eligible rest. F13 A-7 keeps Dana at 5/7 and C-1 at 2/7 toward severe clearance. B-2 is still injured at 5 HP before recovery. Full HP alone cannot remove the applicable penalty. Without the injury and rest entries another GM cannot reconstruct clearance from the closing balances. Record the conditional remaining time separately from elapsed travel. This is a walkthrough evidence failure, not a proposed change to F13.
 
 **Progress.** Began with zero reported open. Independently upheld 32 resolutions, reopened three and found one new exception. No remediation or closures in this verification. Four open, net reduction −4. No additional design choice identified. Use the existing [findings register](Migration%20Register.md) for targeted correction and retest. The earlier handoff’s automatic D-08 shorthand is historical only. The later decision and both operative entries agree. No human or print test is a closure condition.
+
+## Targeted remediation • 2026-12-13
+
+Corrections `58a9dfe0c2ec4d52f4a2656c55305a09f37a365e`. Started with 4 outstanding; resolved 4; none new or reopened; 0 outstanding. Only the four corrections and their immediate dependencies were checked: the D-04 catalogue and procedure; F19B, the F28.9 row and preset rows; F07 and Occupations substitution text; F13 A-7 against all three walkthroughs. Character sheets already record severity, penalty and minimum rest; elapsed eligible days go in the condition record, with no layout change. Other evidence is reused.

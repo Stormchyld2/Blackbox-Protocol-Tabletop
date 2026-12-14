@@ -11,6 +11,9 @@ One result for each scenario named in the [Validation Matrix](Phase%202%20Valida
 | 1 | Untrained and trained general skill | Skills | Half Base alone, or half Base plus points | Pass |
 | 2 | Native creation in each era | Character Creation 7.1; Occupations | 17 native pregens recomputed; budgets 100/10, 100/15, 100/20; primary allocation fixed (D-P2-09) | Pass |
 | 2 | Secondary background | Occupations | +10/+5/+5, 30 cap per skill, no attribute points | Pass |
+| 2 | Listed alternative skill | Character Creation; Occupations | O-001 Surveillance for Computing with approval passes; without approval fails; 30/25/20/15/10 kept | Pass |
+| 2 | Unlisted or second substitution | Same | Unlisted Communications with approval fails; Surveillance plus Streetwise fails | Pass |
+| 2 | Substitution with secondary overflow, three eras | Same | BP total 100; O-009 25 + 10 caps at 30; O-013 20 + 20 caps at 30; excess moves; creation limit 85 holds | Pass |
 | 2 | Transitional or replacement character | Character Creation, transitional | Origin-era budgets once, then dated adaptation; no second grant | Pass |
 | 2 | Random generation | Attributes | Dice 12+16 gives 58 and 42; three pairs plus 45 = 345 | Pass |
 | 2 | Standard array | Attributes | 65+60+55+50+45+40+30 = 345; plus five = 350 | Pass |
@@ -50,7 +53,9 @@ One result for each scenario named in the [Validation Matrix](Phase%202%20Valida
 | 8 | Food and water shortage | Survival | Whole-day lookup at water 2/3/5 and food 4/7/21 | Pass |
 | 8 | Exposure and illness clock | Disease | Six-segment clocks; one moves each week; ends when containment fills | Pass (values provisional) |
 | 8 | Infection check in crowded quarters | Disease | D-08 exposure: one Standard check; success avoids; staying put adds no second check | Pass |
-| 8 | Wound infection | Disease D-04 | Two failed treatments: daily intervals continue; third succeeds: two intervals, then ends; progress in them ends it at once | Pass |
+| 8 | Wound infection | Disease D-04, catalogue and section 5 | Untreated continues with no end; failure retries daily; success gives two days; progress on the first ends it, otherwise after the second; later checks change nothing | Pass (Proposed parameters) |
+| 8 | Travel with encumbrance off and in use | F19B; F28.9 | 9 km trail: 3 h and 6 stamina; burdened in use: 4 h and 16 | Pass |
+| 8 | Burden by preset | Optional Rules F28 rows | Quick Start, Casual: feasibility; Standard: only if declared; Advanced, Simulation: F17A; Custom: selected mode | Pass |
 | 8 | Treatment limits | Disease | One interval left and success: ends at zero, never below; second success changes nothing; D-03 halves harm only | Pass |
 | 9 | Social approach and legal consequence | Social Interaction | Serious case: 6-segment clock, one judgment when full; settlement at 3 closes it | Pass (clock Proposed) |
 | 9 | Missed clue; barrier, intrusion, operation | Investigation | Second route available; alert moves only on plausible detection | Pass (Proposed) |
@@ -61,6 +66,7 @@ One result for each scenario named in the [Validation Matrix](Phase%202%20Valida
 | 10 | Clocks off at legal step 5 | Same | GM declares milestone count, records each, applies the judgment when reached | Pass (Proposed) |
 | 10 | Dependent and incompatible pairs, mid-campaign change | Optional Rules | Means excludes cash and F18B; individual excludes Team Resolve; change at a boundary keeps history | Pass |
 | 10 | Resolve points | Optional Rules F28A | Empty cannot spend; capped at 3; refresh raises to 2 | Pass (module Proposed) |
-| 11 | Walkthrough per era; era transition | [Walkthroughs](Phase%202%20Walkthroughs.md) | All complete; no walkthrough uses a changed vehicle speed or EQ-146 | Pass |
+| 11 | Walkthrough per era; era transition | [Walkthroughs](Phase%202%20Walkthroughs.md) | All complete with injury records carried | Pass |
+| 11 | Injury release and session resume | Injuries F13 A-7; Walkthroughs | Needs full HP and 7 eligible days; interrupted days do not count; Dana 2 and C-1 5 outstanding, B-2 0 of 7 | Pass |
 
 No scenario is recorded as failed or blocked.
