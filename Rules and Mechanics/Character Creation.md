@@ -235,7 +235,9 @@ The finalized character record must contain:
 - Validation results.
 - Applicable ruleset version.
 
-**Where creation checks are recorded (author decision 2026-12-13).** Ruleset version, creation validation results and authorized exceptions belong on a supplementary character creation worksheet, not the primary sheet. That worksheet has not yet been produced.
+**Where creation checks are recorded (author decision 2026-12-13).** Ruleset version, creation validation results and authorized exceptions belong on a supplementary character creation worksheet, not the primary sheet. Use the [Character Creation Worksheet](../Characters/Character%20Creation%20Worksheet.md).
+
+**Ruleset version (author decision D-P3-01, 2026-12-14).** The ruleset version is the authoritative rules revision date in YYYY-MM-DD format. **Current rules revision date: 2026-12-14.** Update this date whenever an approved rules change is made.
 
 Finalization establishes the character's starting mechanical state. Subsequent development must follow the established advancement system.
 

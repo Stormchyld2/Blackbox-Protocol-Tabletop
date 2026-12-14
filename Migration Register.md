@@ -3000,20 +3000,31 @@ Character sheet reconciliation, authorized 2026-12-14. Baseline: Phase 2 closure
 | P3-002 | Illness records from the Phase 2 rules had no stated place on the sheet | Recording convention added to Character Sheets; no layout change | Resolved |
 | P3-003 | Transition development plan had no stated place among the paper records | Recording convention added to Character Sheets | Resolved |
 | P3-004 | Blank, pregenerated and legacy PDFs predate Rev5 but were listed without saying which to use | Marked historical; Rev5 named as the sheet for play. PDFs unchanged | Resolved |
-| P3-005 | No printable Rev5 copies of the pregenerated characters | Needs author decision D-P3-02 | Open |
+| P3-005 | No printable Rev5 copies of the pregenerated characters | Deferred to publication production by D-P3-02; underlying records completed and verified | Resolved |
+| P3-006 | Rev5 showed four deterioration boxes without the default limit of three | Page 1 label now reads "Deterioration (unstable; default 3)"; one label in one page image, no layout change; recording note added | Resolved |
+| P3-007 | Advanced injury fields, shortage streaks, stress events and owned vehicle or animal had no stated recording place | Locations stated in Character Sheets | Resolved |
+| P3-008 | Kit mass, load band and era CDR were not recorded for the pregenerated characters | Load and CDR record added to Pregenerated Characters | Resolved |
+| P3-009 | The worksheet had no per-attribute point allocation ledger, ruleset version format or age 50 skill note | Worksheet completed; version date stated in Character Creation 7.1.16 | Resolved |
+| P3-002 (reopened) | The first illness convention omitted exposure and incubation fields | Now uses the existing one-line illness record | Resolved |
 
-Results with no finding: Rev5 showed no incorrect value or obsolete field, so the Word file is unchanged. All 17 pregenerated sheets recalculated without discrepancy. Era pregens still leave secondary backgrounds and personal competency choices to the table, as designed.
+Results of the first pass (superseded on the Word file by P3-006): All 17 pregenerated sheets recalculated without discrepancy. Era pregens still leave secondary backgrounds and personal competency choices to the table, as designed.
 
 Noted for Phase 4, not a sheet defect: the combat quick reference listed in Character Sheets is still not produced.
 
-Progress: 0 outstanding at start, 5 new, 4 resolved, 0 reopened, 1 outstanding.
+Progress, first pass: 0 outstanding at start, 5 new, 4 resolved, 0 reopened, 1 outstanding.
+
+Progress, final remediation: 1 outstanding at start, 4 new (P3-006 to P3-009), 6 resolved (including the reopened item), 1 reopened (P3-002), 0 outstanding; net reduction 1. Evidence: [validation matrix](Phase%203%20Validation%20Matrix.md) and [execution record](Phase%203%20Execution%20Record.md).
 
 ### Author decisions
 
-| ID | Question | Recommendation |
-|---|---|---|
-| D-P3-01 | What identifies a ruleset version on the worksheet? | Record the date of the rules text; no numbering scheme |
-| D-P3-02 | Produce Rev5 pregenerated sheets now, or leave to publication? PDF production is currently deferred | Leave deferred; Pregenerated Characters is sufficient to copy from |
-| D-P3-03 | Approve Rev5 as the tabletop baseline sheet? | Approve; print testing stays separate |
+All decided 2026-12-14.
 
-Phase 3 is not closed. Phase 4 is not authorized.
+| ID | Decision |
+|---|---|
+| D-P3-01 | Ruleset version is the authoritative rules revision date, YYYY-MM-DD |
+| D-P3-02 | Formatted Rev5 pregenerated sheets deferred to publication production; underlying records completed now |
+| D-P3-03 | Rev5 accepted as the baseline sheet on successful Phase 3 verification |
+
+## Phase 3 formal closure
+
+**Phase 3 closed 2026-12-14** under the owner's conditional authorization of the same date ("Phase 3 closure is conditionally authorized once all outstanding verification tasks are completed..."). Conditions met: matrix complete, nine findings resolved, no open author decision, no blocker. Rev5 is the baseline character sheet (D-P3-03). The verification was performed by the remediating agent and was not independently retested. Phase 4 is not authorized.

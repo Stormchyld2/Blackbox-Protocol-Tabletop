@@ -4,7 +4,7 @@ Status: **Creator-authorized Quick Start structure, 2026-12-06.** The original v
 
 ## Author decisions, 2026-12-13
 
-These govern where older text below differs. Current draft: [Character Sheet Rev5](Printable/Blackbox_Character_Sheet_Rev5_Template.docx), a development draft pending final author approval. [Rev4](Printable/Blackbox_Character_Sheet_Rev4_Template.docx) is retained as the previous draft.
+These govern where older text below differs. Current draft: [Character Sheet Rev5](Printable/Blackbox_Character_Sheet_Rev5_Template.docx), the baseline tabletop character sheet (author decision D-P3-03, 2026-12-14). Physical print testing remains separate. [Rev4](Printable/Blackbox_Character_Sheet_Rev4_Template.docx) is retained as the previous draft.
 
 - One universal five-page sheet for Core, Signal Lost and Dead Zone. Earlier provision for separate primary sheets is superseded. Keep the existing visual template and page organization; add no pages.
 - No optional-module section and no complexity-setting field. Enabled modules may be written in notes. Artwork, PDF production and fillable forms are deferred.
@@ -145,7 +145,13 @@ The tracker pack was not changed or reissued. Its footer still cites DESIGN-NOTE
 
 These use existing space and add no fields or rules.
 
-- **Illness** ([Disease](../Rules%20and%20Mechanics/Disease.md)): one row under Injuries and Conditions on page 1. Name the illness ID, and in Care / Status note the onset date, intervals remaining, recovery progress and whether the once-per-illness treatment reduction is used. Continue on a supplementary line if needed.
+- **Deterioration boxes:** three apply by default, four under Forgiving and two under Unforgiving ([Injuries and Recovery](../Rules%20and%20Mechanics/Injuries%20and%20Recovery.md)). Cross out the boxes your setting does not use.
+- **Advanced injury fields** (source event, penetrating harm, HP lost, stability, care assessment, eligible rest, reassessment): a supplementary line under the same injury ID.
+- **Shortage streaks and unrecovered shortage stamina:** the survival tracker or the one-line record in [Survival](../Rules%20and%20Mechanics/Survival.md).
+- **Advanced stress events:** a supplementary line under the event ID, with the fields in [Psychology](../Rules%20and%20Mechanics/Psychology.md).
+- **Owned vehicle or animal:** one supplementary line each (identity, condition or Hull, cargo, care or upkeep), referenced from page 5.
+
+- **Illness** ([Disease](../Rules%20and%20Mechanics/Disease.md)): one row under Injuries and Conditions on page 1 for the active effect, plus the [one-line illness and exposure record](../Rules%20and%20Mechanics/Injuries%20and%20Recovery.md#illness-and-exposure-record-f20a-disease) for exposure, incubation, intervals and recovery progress. Note there whether the once-per-illness treatment reduction is used.
 - **Character Development Plan** at a setting transition ([Advancement and Training](../Rules%20and%20Mechanics/Advancement%20and%20Training.md#character-development-plan-at-transitions)): keep it with the development ledger. Page 2 records the resulting deficits, projects and advancement. A character who starts after their origin era also uses section 6 of the creation worksheet.
 
 ## Related procedures and production limits
@@ -161,11 +167,11 @@ These use existing space and add no fields or rules.
 
 The original December 6 Quick Start five-page forms and December 3 table trackers are preserved as provisional paper-play assets. The original three-page form is retained separately as a legacy reference. The corrected field specification above governs subsequent revisions; the recovered PDFs are unchanged source copies and are not yet certified against it.
 
-- [Character Sheet Rev5, Word draft](Printable/Blackbox_Character_Sheet_Rev5_Template.docx) (current development draft)
+- [Character Sheet Rev5](Printable/Blackbox_Character_Sheet_Rev5_Template.docx) (baseline sheet)
 - [Character Sheet Rev4, Word draft](Printable/Blackbox_Character_Sheet_Rev4_Template.docx) (previous draft)
 - [Blank five-page character sheet](Printable/blank-character-sheet.pdf)
 - [Table trackers](Printable/trackers.pdf)
 - Pregenerated sheets: [Dana Reyes](Printable/pregen-dana-reyes.pdf), [Elena Vasquez](Printable/pregen-elena-vasquez.pdf), [Marcus Oyelaran](Printable/pregen-marcus-oyelaran.pdf), [Priya Nair](Printable/pregen-priya-nair.pdf), [Samuel Okafor](Printable/pregen-samuel-okafor.pdf), [Tomas Whitfield](Printable/pregen-tomas-whitfield.pdf).
 - [Legacy three-page sheet](Printable/legacy/character-sheet.pdf)
 
-Rev5 printed values were desk-checked against the rules on 2026-12-13 (skills, derived formulas, slot and CDR thresholds, load bands, deprivation thresholds, starting funds, language ceilings) with no discrepancy found. Phase 3 (2026-12-14) recalculated all 17 pregenerated sheets with no arithmetic discrepancy. Pending: final author approval of Rev5, and later physical print and human paper-play validation. No generator, application code or software infrastructure is part of these printable assets.
+Rev5 printed values were desk-checked against the rules on 2026-12-13 (skills, derived formulas, slot and CDR thresholds, load bands, deprivation thresholds, starting funds, language ceilings) with no discrepancy found. Phase 3 (2026-12-14) recalculated all 17 pregenerated sheets with no arithmetic discrepancy. Rev5 is the accepted baseline. Formatted Rev5 pregenerated sheets are deferred to publication production (D-P3-02). Later: physical print and human paper-play validation. No generator, application code or software infrastructure is part of these printable assets.

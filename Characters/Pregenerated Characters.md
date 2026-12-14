@@ -533,3 +533,29 @@ All six named presets exist. Standard/Advanced/Simulation illustrative rows addr
 - **Secondary background 2 (20):** History __________ · +10 __________ · +5 __________ · +5 __________
 - **Baseline competencies (era profile, free):** G-012 Field crop cultivation level 3; DZ-G-002 Crop rotation and intercropping level 2; DZ-G-004 Dryland agriculture level 2; G-013 Soil management level 2. **Personal competency budget:** 20 points, unspent; the player spends them at the table (F07.2).
 - **Starting funds:** 100 BVU, recorded in quarter-BVU steps (F18, F07.1 7.1.13). **Kit (ordinary tier, free, not deducted):** EQ-072 Water bottle or bladder, EQ-026 Oil lamp, EQ-087 Wool blanket, EQ-120 Hand tool set (garden), EQ-048 Work gloves, EQ-089 Seed packet set, EQ-045 Rope 15 m. Kit mass (heaviest catalogue model per item) 270 oz against base carry 1058 oz. Before secondary choices, Athletics adds 5% for an adjusted capacity of 1111 oz. Recheck after allocation.
+
+## Kit load and CDR record (Phase 3, 2026-12-14)
+
+Mass uses the heaviest catalogue model of each kit item. It counts the empty water container and no food or water contents, clothing or later purchases. Capacity includes the Athletics bonus from the printed skill. Bands apply to Advanced and Simulation; Standard counts items. "Personal only" leaves out the items the 2026-11-25 clarifications record as work equipment or stored.
+
+| Character | Full kit | Capacity | Load | Band | Personal only | Baseline or current CDR |
+|---|---|---|---|---|---|---|
+| Dana Reyes | 4 lb 10 oz | 49 lb 9 oz | 9.3% | Unencumbered | same | 4900 |
+| Marcus Oyelaran | 7 lb 13 oz | 44 lb 1 oz | 17.7% | Unencumbered | 2 lb 5 oz | 6000 |
+| Elena Vasquez | 4 lb 11 oz | 69 lb 7 oz | 6.7% | Unencumbered | 2 lb 13 oz | 5800 |
+| Tomas Whitfield | 7 lb 0 oz | 55 lb 1 oz | 12.7% | Unencumbered | same | 4900 |
+| Priya Nair | 16 lb 7 oz | 69 lb 7 oz | 23.6% | Unencumbered | 4 lb 13 oz | 5600 |
+| Samuel Okafor | 5 lb 13 oz | 44 lb 1 oz | 13.1% | Unencumbered | same | 9000 |
+| Imani Brooks | 3 lb 6 oz | 63 lb 10 oz | 5.3% | Unencumbered | 2 lb 6 oz | 6800 |
+| Callum Reid | 10 lb 0.2 oz | 60 lb 10 oz | 16.5% | Unencumbered | same | 4400 |
+| Hannah Lindqvist | 11 lb 14 oz | 69 lb 7 oz | 17.1% | Unencumbered | 1 lb 5 oz | 5900 |
+| Rafael Duarte | 4 lb 7 oz | 44 lb 1 oz | 10.0% | Unencumbered | same | 5700 |
+| B-1 Salvage Mechanic | 16 lb 14 oz | 69 lb 7 oz | 24.3% | Unencumbered | same | 3900 |
+| B-2 Emergency Nurse | 6 lb 14 oz | 44 lb 1 oz | 15.6% | Unencumbered | same | 7200 |
+| B-3 Emergency Communications Technician | 9 lb 10.2 oz | 44 lb 1 oz | 21.8% | Unencumbered | same | 4800 |
+| C-1 Wilderness Guide | 15 lb 0.2 oz | 60 lb 10 oz | 24.7% | Unencumbered | same | 3200 |
+| C-2 Settlement Nurse | 10 lb 13 oz | 44 lb 1 oz | 24.5% | Unencumbered | same | 7200 |
+| C-3 General Mechanic | 21 lb 7 oz | 69 lb 7 oz | 30.8% | Unencumbered | same | 4300 |
+| C-4 Subsistence Farmer | 16 lb 14 oz | 69 lb 7 oz | 24.3% | Unencumbered | same | 4800 |
+
+All 17 full kits are Unencumbered, so any carried part of a kit is too. Era pregens still take their secondary backgrounds and personal competency points at the table; CDR shown for them is the baseline.

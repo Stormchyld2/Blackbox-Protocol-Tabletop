@@ -8,11 +8,11 @@ Supplementary paper record for one character ([Character Creation 7.1.16](../Rul
 |---|---|
 | Character / player | |
 | Campaign and era; origin era if different | |
-| Rules text used (ruleset version) | |
+| Ruleset version (rules revision date, YYYY-MM-DD) | |
 | Optional modules enabled; tracking mode | |
 | Campaign limits and starting-resource entry ([7.1.3](../Rules%20and%20Mechanics/Character%20Creation.md#713-campaign-configuration)) | |
 
-No ruleset numbering scheme is approved yet. Write what identifies the text your table used, such as its date.
+Copy the rules revision date stated in [Character Creation 7.1.16](../Rules%20and%20Mechanics/Character%20Creation.md#7116-character-finalization).
 
 ## 2. Attributes
 
@@ -20,12 +20,15 @@ Method (mark one): ☐ Point allocation ☐ Standard Array ☐ Random generation
 
 | Step | STR | CON | DEX | INT | PER | WIL | PRE | Total |
 |---|---|---|---|---|---|---|---|---|
-| Generated (point allocation: 30 each, less reclaimed, plus discretionary) | | | | | | | | 345 |
+| Point allocation only: start | 30 | 30 | 30 | 30 | 30 | 30 | 30 | 210 |
+| Point allocation only: reclaimed (up to 15 each) | | | | | | | | |
+| Point allocation only: spent | | | | | | | | 135 + reclaimed |
+| Generated score (every method) | | | | | | | | 345 |
 | Primary occupation award | | | | | | | | 5 |
 | Age trade (0–5 points) | | | | | | | | 0 net |
 | Final Base | | | | | | | | 350 |
 
-Point allocation: points reclaimed ______ ; discretionary points spent ______ (135 plus reclaimed).
+For Standard Array and random generation, leave the point allocation rows blank and enter the assigned values as the generated score. No score may drop below 15 when points are reclaimed.
 
 Standard Array, each value used once: ☐ 65 ☐ 60 ☐ 55 ☐ 50 ☐ 45 ☐ 40 ☐ 30
 
@@ -38,7 +41,7 @@ Random generation:
 | Pair 3 | | | | | | |
 | Fixed | — | — | 45 | | — | — |
 
-Starting age ______
+Starting age ______ · ☐ Native primary award applied once
 
 ## 3. Occupation and skills
 
@@ -51,7 +54,7 @@ Starting age ______
 | Secondary points redistributed because of the +30 cap | |
 | Primary advantage (one only) and its verification | |
 
-Point totals: occupational ______ (100 across primary and secondaries) · personal skill ______ (100).
+Point totals: occupational ______ (100 across primary and secondaries) · personal skill ______ (100, at most 20 per skill; age 50 or over may take one skill to 25). Record per-skill points in the Occ. and Pers. columns on page 1.
 
 ## 4. Competencies and specializations
 
