@@ -263,7 +263,7 @@ One useful check uses existing values: base harm (up to 4), plus the harm profil
 | Description | Use when |
 |---|---|
 | **Manageable** | A failure costs time, resources or a light injury, and the characters can recover or leave |
-| **Serious** | A failure could injure badly or lose something important, or two or more questions above point to higher danger |
+| **Serious** | A failure could cause serious injury or significant loss, or the combined circumstances indicate substantial danger. |
 | **Grave** | A character could plausibly fall or be permanently lost, or there is no practical way out or no way to treat the fallen |
 
 The words are a GM note, not a label on opponents. A scene can change description as resources are spent or preparation pays off.

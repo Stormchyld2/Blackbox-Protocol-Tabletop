@@ -1,6 +1,6 @@
 # Phase 4 Validation Matrix
 
-Five-question completeness audit, 2026-12-14. Desk review by Claude, updated after author decisions D-P4-01 to D-P4-04; not yet independently verified and not formally closed.
+Five-question completeness audit, 2026-12-14. Desk review by Claude, updated after author decisions D-P4-01 to D-P4-04 and the corrections from Codex's independent verification (P4-IV-001 to 003); not formally closed.
 
 **Questions.** E existence, C completeness, Cn consistency, X executability at the table, I integration. **Y** means no open deficiency was found on the stated basis. **Open** names a recorded finding. Covers Core, Signal Lost and Dead Zone. "P2 WPn" reuses the [Phase 2 Validation Matrix](Phase%202%20Validation%20Matrix.md) with its scenario records, without repeating them.
 
@@ -20,9 +20,9 @@ Five-question completeness audit, 2026-12-14. Desk review by Claude, updated aft
 | Investigation and social interaction | Y | Y | Y | Y | Y | P2 WP9; procedures reread | — |
 | Factions, followers, world simulation | Y | Y | Y | Y | Y | P2 WP9; helper rules and eligibility thresholds reread | P4-017 |
 | Optional modules and complexity | Y | Y | Y | Y | Y | P2 WP10 | P4-010, P4-017 |
-| Era transitions | Y | Y | Y | Y | Y | P2 WP9, WP11; thresholds agree between World Simulation and GM rules | — |
+| Era transitions | Y | Y | Y | Y | Y | P2 WP9, WP11; thresholds agree between World Simulation and GM rules; authority wording aligned after P4-IV-002 | P4-018 |
 | Character sheets and records | Y | Y | Y | Y | Y | Phase 3 matrix; not repeated | P4-015 |
-| GM procedures and campaign management | Y | Y | Y | Y | Y | P2 WP10; GM-02 (Proposed) added and linked | P4-007, P4-008 |
+| GM procedures and campaign management | Y | Y | Y | Y | Y | P2 WP10; GM-02 (Proposed) added and linked; corrected after P4-IV-001 and 003 | P4-007, P4-008, P4-018 |
 | History, worldbuilding, continuity | Y | Y | Y | Y | Y | Mechanically relevant and disclosure items only; full audit deferred | P4-019, P4-022, P4-024 |
 | Corporations, organizations, factions (setting) | Y | Y | Y | Y | Y | Targeted checks only (see limits) | P4-001 |
 | Player and GM disclosure boundaries | Y | Y | Y | Y | Y | Marker balance; searches for GM-only names, facts and restricted labels in player-facing files | P4-024 |

@@ -64,7 +64,7 @@ Source: [Rules/Foundation/F02-SETTING-STRUCTURE.md](https://github.com/Stormchyl
 
 ## F02 — Setting structure and timeline continuity
 
-**Status (reconciled 2026-11-27):** Approved setting principles. Some historical rules questions below were subsequently resolved in F07–F14 and Design Notes; other setting-transition calibrations remain proposals. Consult the current rules rather than treating every original “pending” note as active.
+**Status (reconciled 2026-11-27):** Approved setting principles. Some historical rules questions below were subsequently resolved in F07–F14 and Design Notes; for era transitions, the 0–6 regional indicator scale is provisional, the regional eligibility thresholds are approved and the GM controls every transition. Consult the current rules rather than treating every original “pending” note as active.
 
 ### Preliminary cross-cutting decisions
 - Approved: three settings form a forward-only campaign timeline (Blackbox Protocol → Signal Lost → Dead Zone); new campaigns may start in any setting; collapse remains optional for contemporary campaigns. Reconstruction does not reverse the timeline.
@@ -96,7 +96,7 @@ Source: [Rules/Foundation/F02-SETTING-STRUCTURE.md](https://github.com/Stormchyl
 ### F02.05 — Setting transition requirements
 - Approved Option D: conditional progression with GM authorization. World conditions inform eligibility; no automatic transitions.
 - All 25 principles approved: GM authorization; world-state eligibility; no mandatory dates; independent infrastructure deterioration; duration distinguishes temporary and sustained collapse; regional variation; localized disasters do not automatically transition campaigns; preserve character records and knowledge; new competencies require learning; no replacement starting gear; wealth/resources may lose value; authority may diminish; relationships and affiliations evolve; introduce mechanics as relevant; native setting creation; dedicated transitional adaptation; reconstruction never reverses timeline; manual tracking; record transitions; GM may postpone; preparation through gameplay; individual/group/community transitions; Transition Handbook worked examples for both transitions.
-- The twelve indicators and 0–6 scale are confirmed, and [World Simulation](World%20Simulation.md) records the owner-approved provisional eligibility calibration (2026-11-25; historical §8.1); playtesting remains required. Detailed procedures and worksheets must follow the current owning rules.
+- The twelve indicators are confirmed. [World Simulation](World%20Simulation.md) owns the provisional 0–6 regional indicator scale (playtest required) and the approved regional transition eligibility thresholds (2026-11-25; historical §8.1). The GM controls era transitions: reaching a threshold does not transition a region, and recovery does not reverse an established era. Detailed procedures and worksheets must follow the current owning rules.
 
 
 ### F02.06–10
@@ -105,12 +105,12 @@ Persistent native/transitional character paths, transferable learning, competenc
 
 ### Current decisions and superseded pending notes — 2026-11-27
 
-- **Continuity:** Blackbox Protocol → Signal Lost → Dead Zone remains a forward-only optional campaign progression. Starting directly in any setting is supported. The twelve indicators, 0–6 scores and regional eligibility guidance are approved as provisional calibration in [World Simulation](World%20Simulation.md) (historical §8.1); they are not automatic transition triggers.
+- **Continuity:** Blackbox Protocol → Signal Lost → Dead Zone remains a forward-only optional campaign progression. Starting directly in any setting is supported. The 0–6 regional indicator scale is provisional and the regional transition eligibility thresholds are approved, both in [World Simulation](World%20Simulation.md) (historical §8.1). The GM controls era transitions; reaching a threshold causes no automatic transition and recovery no automatic reversal.
 - **Character creation:** The original “rounding, allocation and caps pending” and “fourteen occupations unresolved” statements are historical. Current character creation is governed by [F07](Character%20Creation.md#f07--character-creation), [F08](Occupations.md#f08--occupational-framework-and-structural-audit) and [F09](Skills.md#f09--skills-and-specializations-framework-and-catalogue-arithmetic-audit). F08 records fourteen occupation *families* and 352 catalogue profiles across settings; these are not fourteen individual occupations. F09 sets thirty shared skills, a governing-attribute/2 base floor, creation cap 85, advancement cap 99, and competency progression. Do not infer additional starting grants from this document.
 - **Adaptation and advancement:** [F10](Advancement%20and%20Training.md#f10--advancement-and-career-evolution) defines context-specific adaptation milestones and retraining; transition preserves history and does **not** award a fresh creation budget or automatically remove underlying skills. F09/F10 no longer impose a global cumulative CDR training gate. Resource/qualification requirements still apply.
 - **Conflict and harm:** [F12](Combat.md#f12--combat) uses D100 checks/opposed actions and D20 harm; [F13](Injuries%20and%20Recovery.md#f13--damage-injuries-and-recovery) owns injury, environmental harm, illness and recovery. The historical “D20 secondary circumstance system” refers to optional R04 consequences. The separately approved [GM chance roll](Resolution.md#gm-chance-roll) covers only circumstances outside character ability and existing procedures. [F14](Psychology.md#f14--psychological-mechanics) owns psychological pressure.
 - **World and publications:** F19–F26 own travel, resources, settlements, factions and world simulation. F29 retains the original twelve publication scopes, including Transition Handbook, plus the expressly approved free thirteenth promotional supplement; their outlines are not completed manuscripts and are outside this edition.
-- **Still open:** transition threshold calibration and human playtesting. Historical proposals below are retained for traceability, not reapproved.
+- **Still open:** playtesting of the provisional indicator scale and human playtesting generally. Historical proposals below are retained for traceability, not reapproved.
 
 ### Campaign overlay concordance — 2026-12-03
 This file records the default dated chronology (historical §8.2): Core 2026–2030, Signal Lost 2031–2045, Dead Zone begins in 2046. Alternate dates may be expressly chosen by the GM; no date or indicator score automatically changes the campaign era. Established campaign outcomes are not official setting canon. F24 owns event resolution and F10 character continuity.
@@ -226,7 +226,7 @@ Exact procedures, numerical balance, research and publication manuscripts remain
 
 | Area | Current authority and state |
 |---|---|
-| Identity and eras | [F01](#f01--game-identity-and-design-philosophy), [F02](#f02--setting-structure-and-timeline-continuity): approved philosophy, optional forward-only BP → SL → DZ continuity; numeric transition thresholds still proposals |
+| Identity and eras | [F01](#f01--game-identity-and-design-philosophy), [F02](#f02--setting-structure-and-timeline-continuity): approved philosophy, optional forward-only BP → SL → DZ continuity; provisional 0–6 indicator scale, approved regional eligibility thresholds, GM-controlled transitions with no automatic transition or reversal |
 | Creation, occupation, skills | [F07–F10](#where-each-rule-code-lives): creation, occupation, competency and advancement rules; fourteen occupation families, 352 profiles, thirty shared skills; no automatic new starting budget on transition |
 | Dice and action | [F11](Time%20and%20Actions.md), [F12](Combat.md#f12--combat): D100 checks and opposed actions; D20 harm; no obsolete smaller harm dice |
 | Injury and psychology | [F13](Injuries%20and%20Recovery.md#f13--damage-injuries-and-recovery), [F14](Psychology.md#f14--psychological-mechanics): injury, recovery, environmental harm, illness and stress; preserve player agency |
@@ -447,7 +447,7 @@ Source definitions, not new mechanics. (P) denotes Proposed source rules; approv
 | Resolve / Team Resolve (P) | Optional resource only; no Core hero pool | F28A |
 | Tone / Lethality dial | Approved campaign settings, playtest required | F28B |
 | Preparation checklist / Desk reference (P) | First-session and resolution aids | GM-14, GM-01 |
-| Encounter danger (P) | Qualitative warning, not challenge rating | Not yet in this edition (decision D-P4-01) |
+| Encounter danger (P) | Qualitative warning, not challenge rating | [GM-02](../Game%20Master/Game%20Master%20Rules.md#gm-02--encounter-danger-proposed) |
 | Session Zero | Optional planning conversation | [Session Zero](#f0202-canon-principles-and-session-zero), GM-16 |
 | Random table / Reward size (P) | GM inspiration and reward guidance | GM-11, GM-12 |
 | Handout / Clue route | Player-facing evidence and independent discovery routes | GM-13, F15 |

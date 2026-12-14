@@ -4,7 +4,7 @@ Five-question completeness audit. Authorized 2026-12-14. Baseline `be37fd31d92c8
 
 ## Continuation point
 
-Author decisions applied and verified. Continuation point: independent verification, then the owner decides on Phase 4 closure. Phase 5 is not started.
+Independent verification completed and its three findings corrected. Continuation point: the owner decides on Phase 4 closure. Phase 5 is not started.
 
 ## Work packages
 
@@ -23,3 +23,4 @@ Author decisions applied and verified. Continuation point: independent verificat
 - **Removed open note:** an Optional Rules line mentioned unspecified F23A attribute discrepancies. F23A gives helpers the same seven attributes and statistics as any NPC and names no conflict; its helper mechanics stay Proposed.
 - **WP13 author decisions:** D-P4-01 (GM-02, Proposed), D-P4-02 (Core listing procedure), D-P4-03 (RF-22 closed; crew-provision note for RF-78), D-P4-04 (README roadmap). Dependencies updated in Game Foundations, Campaign Management, Optional Rules, Survival, Agriculture and Property. P4-008, P4-014 and P4-022 closed.
 - **WP14 targeted verification:** disclosure searched by content (P4-024); outside links and absent-source pointers checked for table use (P4-023).
+- **WP15 independent verification:** Codex verified `dd7ba1c`; the owner accepted P4-IV-001 to 003. Corrected under P4-008 and P4-018 in Game Master Rules, Game Foundations, Campaign Management and the Game Master Handbook. Targeted checks only; no completed audit repeated.

@@ -25,6 +25,16 @@ For Codex. Verification is read-only unless the owner authorizes otherwise. Base
 | 13 | README roadmap (D-P4-04) | No required rule or dependency listed as future work |
 | 14 | P4-023 | No play step needs software |
 
+## Verification result and corrections
+
+Codex verified `dd7ba1c0a43fdf23613427903dec7af5d614000d` and reported P4-IV-001 to P4-IV-003; the owner accepted all three. Only these need confirmation:
+
+| Check | Pass when |
+|---|---|
+| P4-IV-001: GM-02 "Serious" row | Qualitative wording; no counted threshold; other rows unchanged |
+| P4-IV-002: Game Foundations, Campaign Management, Game Master Handbook | Scale provisional, thresholds approved, GM controls transitions, no automatic transition or reversal; World Simulation unchanged |
+| P4-IV-003: Game Foundations index row | Links GM-02, marked Proposed |
+
 ## Not for verification
 
 Human playtesting, print testing, manuscripts, artwork, software, website. Do not begin Phase 5.

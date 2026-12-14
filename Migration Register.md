@@ -3073,7 +3073,15 @@ Five-question completeness audit, authorized 2026-12-14. Baseline `be37fd31d92c8
 | D-P4-03 | Does the wage-only household shortfall (RF-22) stand as intended Dead Zone hardship? | A: yes, recorded as intended setting pressure. B: recalibrate wages or food values | A: matches your approved subsistence intent (DR-26 Option A) and changes no value | Approved 2026-12-14 (A; RF-22 closed); implemented |
 | D-P4-04 | The README destination plan lists files that do not exist: Encounters, Factions, Countries and Regions, Notable People, Technology and Culture, the adventures Fractured Authority and Dead Air, and four Publications | A: treat them as outside tabletop completeness (recommended; the plan is marked an unfrozen working plan) / B: require named ones to be written | A (recommended) | Approved 2026-12-14 (A, with item-by-item review); implemented |
 
-**Phase 4 progress accounting (2026-12-14, after author decisions).** Carried in: 1 (RF-22). Discovered in Phase 4: 24 (P4-001 to P4-024). Resolved: 25. Reopened: 1 (the P4-001 repair, corrected as P4-018). Remaining: 0. D-P4-01 to D-P4-04 are approved and implemented. Independent verification is outstanding and Phase 4 is not formally closed.
+### Phase 4 independent verification (Codex, baseline dd7ba1c, accepted by the owner 2026-12-14)
+
+| Verification ID | Carried under | Finding | Disposition |
+|---|---|---|---|
+| P4-IV-001 | P4-008 (reopened) | GM-02 gave a counted trigger ("two or more questions") for the Serious description | Replaced with qualitative wording; categories, judgment, warnings and Proposed status kept. Resolved |
+| P4-IV-002 | P4-018 (reopened) | Game Foundations, and two references to it, described transition authority inconsistently | Scale stated as provisional, thresholds as approved, transitions as GM-controlled with no automatic transition or reversal. No value changed. Resolved |
+| P4-IV-003 | P4-018 (reopened) | A Game Foundations index row still said encounter-danger guidance was not in this edition | Row now links GM-02 and keeps its Proposed mark. Resolved |
+
+**Phase 4 progress accounting (2026-12-14, after independent verification).** Carried in: 1 (RF-22). Discovered in Phase 4: 24 (P4-001 to P4-024); the verification findings add no new identifier. Reopenings to date: 3 (the P4-001 repair, corrected as P4-018; then P4-008 and P4-018 under verification), all resolved again. Resolved: 25 of 25. Remaining: 0. Phase 4 is not formally closed.
 
 ### Carried outside Phase 4
 
