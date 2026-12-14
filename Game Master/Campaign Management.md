@@ -92,7 +92,7 @@ When discussing the existing Character continuity question, consult F07A's propo
 
 # GM-14 — First-Session Checklist
 
-Printable single-page aid, for the opening session. **Status: Proposed.** It reproduces no rules and adds no mechanic: each line points to the rule that owns it. Tick the box or fill the blank. Use it after Session Zero (CANON-AND-SESSION-ZERO) and before the first dice.
+Printable single-page aid, for the opening session. **Status: Proposed.** It reproduces no rules and adds no mechanic: each line points to the rule that owns it. Tick the box or fill the blank. Use it after Session Zero ([worksheet](../Rules%20and%20Mechanics/Game%20Foundations.md#f0202-canon-principles-and-session-zero)) and before the first dice.
 
 ## 1. Campaign frame
 - [ ] Era: Blackbox Protocol / Signal Lost / Dead Zone. ______ Start year (default 2026): ______ Place: ______
@@ -124,7 +124,7 @@ Check against canonical creation (F07); do not rebuild the sheet here.
 - [ ] Three NPCs with motive, one capability and one way out: ______________________
 - [ ] Locations that matter and what is in each: ______________________
 - [ ] Likely difficulties chosen from the R03 ladder (0 standard, −10 challenging, −20 difficult): ______________________
-- [ ] Opposition from NPC archetypes (NPC-ARCHETYPES, GM-05): tier ______ no challenge rating needed
+- [ ] Opposition from NPC archetypes ([NPCs](NPCs.md), GM-05): tier ______ no challenge rating needed
 - [ ] If the players go elsewhere: fallback ______________________
 - [ ] Standard actions card and difficulty ladder to hand (F11A, GM-01)
 

@@ -540,7 +540,7 @@ F13 governs instability at zero HP; three deterioration boxes by default, with t
 A player may retire a character at any point for any reason. Record the character's competencies and holdings; they become an NPC contact at the player's choice, with the same F16 and F23 records as any other NPC. A retired character may return only by agreement and re-enters at their recorded state. Era transitions (F10 section 1.7) are not retirement.
 
 ### 3.4 Scheduling
-The Session Zero agreement (CANON-AND-SESSION-ZERO) is where the table chooses a death variant, how successors enter and whether the "taken out" option is used. This file supplies the answers; the table makes the choice.
+The Session Zero agreement ([worksheet](Game%20Foundations.md#f0202-canon-principles-and-session-zero)) is where the table chooses a death variant, how successors enter and whether the "taken out" option is used. This file supplies the answers; the table makes the choice.
 
 ## 4. Quick reference
 

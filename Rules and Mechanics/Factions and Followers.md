@@ -52,7 +52,7 @@ Fictional tabletop reference. Companion to F23 (factions), F16 (standing and obl
 | **Hireling** | Someone paid for a defined job | A contract: scope, pay, duration (F18 obligation) | GM, directed by the hirer within scope |
 | **Follower** | A long-term companion, apprentice or retainer who has tied their path to a character | Loyalty; F16 standing | GM, with the player's direction in scenes |
 
-A helper is always a full NPC: seven attributes, the usual derived statistics, general skills and the same rules for harm, recovery and stress. There is no separate NPC advancement system (NPC-ARCHETYPES). Use the three archetype tiers (Novice, Competent, Expert) to set their skills.
+A helper is always a full NPC: seven attributes, the usual derived statistics, general skills and the same rules for harm, recovery and stress. There is no separate NPC advancement system ([NPCs](../Game%20Master/NPCs.md)). Use the three archetype tiers (Novice, Competent, Expert) to set their skills.
 
 ## 2. In a scene
 

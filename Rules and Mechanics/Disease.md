@@ -104,7 +104,7 @@ For Signal Lost and Dead Zone (and Core in a local emergency), an outbreak in a 
 
 ## 6. Table safety
 
-Illness, contagion and death are sensitive subjects. Session Zero (CANON-AND-SESSION-ZERO) sets the table's boundaries. Any entry can be omitted or abstracted. D-05 and D-09 are the most serious and are included only for tables that want them. No scene needs to describe suffering, and no illness is imposed on a player character without a warning that exposure could occur.
+Illness, contagion and death are sensitive subjects. Session Zero ([worksheet](Game%20Foundations.md#f0202-canon-principles-and-session-zero)) sets the table's boundaries. Any entry can be omitted or abstracted. D-05 and D-09 are the most serious and are included only for tables that want them. No scene needs to describe suffering, and no illness is imposed on a player character without a warning that exposure could occur.
 
 ## 7. Judgment-call register
 

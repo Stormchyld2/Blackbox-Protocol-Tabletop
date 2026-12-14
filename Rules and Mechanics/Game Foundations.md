@@ -326,7 +326,7 @@ One owning book per mechanic. Other books summarize and reference; they never re
 | Dead Zone timeframe | Dead Zone | 8.2 |
 | Investigation and evidence | Investigation Handbook | F15 |
 | Anomalies | Anomaly Compendium | F25, [Anomaly catalogue](Optional%20Rules.md#anomaly-catalogue--twelve-original-anomalies-approved-direction-2026-11-25) |
-| Starter adventure | Zero Day | F26, ZERO-DAY-BRIEF |
+| Starter adventure | Zero Day | F26, [Zero Day](../Adventures/Zero%20Day.md) |
 | Homebrew and packages | Homebrew Creator's Guide | F27 |
 | Complexity modes | Core Rulebook | F28 |
 
@@ -505,7 +505,7 @@ Identifiers are unique. **F18B** is purchase financing (Mechanics/Equipment-and-
 | F22A | Property and headquarters | Approved scope | Rules/World-Systems/F22A-Property-and-Headquarters.md |
 | F22B | Property acquisition and operating costs (lease formula withdrawn) | Proposed | Rules/World-Systems/F22B-Property-Acquisition-and-Operating-Costs.md |
 | F22C | Maintenance and deterioration (annual interval approved) | Proposed backlog procedure | Rules/World-Systems/F22C-Property-Maintenance-and-Deterioration.md |
-| F22D | Construction scale extension, crew, era, infrastructure (scales approved) | Proposed section 6 | Mechanics/Crafting-and-Construction/F22D-Construction-Scale-Extension-and-Facility-Mapping.md |
+| F22D | Construction scale extension, crew, era, infrastructure (scales approved) | Proposed section 6 | [Construction](Construction.md) |
 | F22E | Ownership and claims (bases approved) | Proposed ladder details | Rules/World-Systems/F22E-Ownership-and-Claims.md |
 | F22F | Facility service capacity | Proposed | Rules/World-Systems/F22F-Facility-Service-Capacity.md |
 | F22G | Property valuation and rental reference | Proposed | Rules/World-Systems/F22G-Property-Valuation-and-Rental-Reference.md |

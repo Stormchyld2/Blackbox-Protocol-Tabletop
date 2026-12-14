@@ -122,7 +122,7 @@ A **lawyer, advocate or legal adviser** is an ally or hireling (F23A). They add 
 
 ## 7. Table safety
 
-Questions of justice, punishment and policing can be sensitive. Session Zero (CANON-AND-SESSION-ZERO) asks the table what to avoid. Detention and violence by enforcers can be abstracted or handled off-screen, and no scene needs to depict harm to a captive. Nothing here is legal or real-world advice.
+Questions of justice, punishment and policing can be sensitive. Session Zero ([worksheet](Game%20Foundations.md#f0202-canon-principles-and-session-zero)) asks the table what to avoid. Detention and violence by enforcers can be abstracted or handled off-screen, and no scene needs to depict harm to a captive. Nothing here is legal or real-world advice.
 
 ## 8. Judgment-call register
 
