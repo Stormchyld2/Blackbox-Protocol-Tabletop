@@ -2,7 +2,7 @@
 
 **F20A lookup.** For food, household work and livestock use [Agriculture](Agriculture.md). For the D-01–D-12 illness profiles use [Disease](Disease.md).
 
-Original approval and playtest statuses retained. All numerical values are fictional tabletop references. Approved later rulings govern earlier working defaults. Historical analysis and unresolved findings are not new rules. Cross-subject references and final mechanical reconciliation remain pending.
+Original approval and playtest statuses retained. All numerical values are fictional tabletop references. Approved later rulings govern earlier working defaults. Historical analysis and unresolved findings are not new rules.
 
 Source: [Rules/World-Systems/F20-Survival-and-Resources.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Rules/World-Systems/F20-Survival-and-Resources.md) · blob `7fce02c0808e4b7cb5b484c8358f66b2d2feabf3`.
 
@@ -22,27 +22,9 @@ Standard abstract rations and conditions; Advanced quantities, quality, expiry a
 ## Approved calibration (2026-11-25)
 The user-approved numbers stated in this file govern (historical source: DESIGN-NOTES, Outstanding work 7.3). Full source parity is not verified; a value stated neither here nor in another tabletop file is unresolved.
 
-## Reference verification and integration boundaries (2026-11-26)
+## Supplies, stock and other rules
 
-Review stock conservation, reservations, one-time loss and consumption, completed production, declared capacity, fictional daily demand, duplicate shortage prevention, stamina limits and explicit package-to-ration conversions. Human playtesting remains open.
-
-F17 remains the sole physical stock authority; F20 resource records reference its lots and transactions rather than maintaining an independent duplicate inventory. F18 reservations do not consume stock, and F19 travel costs must not duplicate the same F20 daily ration allocation. F11 owns day boundaries and project time; F13 owns stamina/harm and recovery; F21/F22 own projects and facilities. A finished production event may credit only its declared output after inputs, time, capacity and labor are validated. The fictional one-unit food/water daily demand and current deprivation lookup remain subject to F36 balance testing; no automatic HP damage or mortality clock is introduced.
-
-**Remaining acceptance gates:** stock transfers, competing claims on shared stock, reservation release, quality/expiry, spoilage, production input provenance, partial-day and changing-party demand, shortage/recovery interactions, scenario economy and human playtesting.
-
-## Advanced resource-ledger acceptance (2026-11-26)
-
-Review reservation release, excess release rejection, competing stock claims, matching-unit transfers, expiry, quality, reserved-stock spoilage, changing party demand and retry after failed events.
-
-**Tabletop procedure:** a reservation reduces available stock but does not deduct physical quantity. Releasing a reservation restores availability without manufacturing stock. Physical transfers preserve quantity and require matching units or an explicitly approved conversion. Expiry and quality must be assessed before usable consumption; degraded lots remain subject to GM determination; not all degraded goods are necessarily unusable. Resource and shortage event IDs are committed only after successful validation. A separate daily review ID must be stable for each campaign-day interval; actual calendar ownership remains F11. Do not assume partial-day or travel rations are extra charges without a declared distinct consumption event.
-
-**Still open:** real concurrent-transaction isolation, lot-level provenance and conversion policy, shared party resource allocation, scenario-driven quality adjudication, F13 recovery interactions, F36 calibration and human playtests. No new fixed real-world ration amounts or universal spoilage rates are adopted.
-
-## Cross-foundation closure for F21 handoff (2026-11-26)
-
-**Disposition:** Human playtesting remains open. F11 controls daily intervals, F13 stamina and recovery, F17 physical stock and ownership, F18 stock reservations and sales, F19 elapsed travel time and declared costs, and F21/F22 project inputs, output and capacity. Consume declared project inputs exactly once; do not duplicate the resource ledger or replenish stock before completion. Failed or abandoned work releases only unconsumed reservations; spent inputs remain spent. Record new output only after requirements and completion are met; repair changes an existing item. Evaluate fictional daily shortage once per category per review, without duplicating F19 travel consumption.
-
-**Open gates remain:** actual simultaneous writers and durable atomicity, lot quality adjudication and expiry, partial-day/party-size scheduling, calibrated yields and demand, production provenance, production integration, and F36 human tabletop testing. F21 reference verification may proceed without declaring those completed.
+F17 is the only physical stock record; supply records refer to its lots rather than keeping a second inventory. A reservation (F18) reduces what is available without reducing the physical quantity; releasing it restores availability without creating stock. A transfer keeps the quantity and needs matching units or an approved conversion. Check expiry and quality before consumption; the GM decides whether degraded goods are usable. Consume declared project inputs exactly once; failed or abandoned work releases only unused reservations. Record output only when requirements are met; a repair changes an existing item. Review the fictional daily demand (one food and one water unit) once per category per day, without charging the same ration again as a travel cost (F19). F11 sets day boundaries, F13 governs stamina and harm, and F21 and F22 govern projects and facilities. No automatic damage or mortality clock applies.
 
 ## Current deprivation reference (2026-11-30 balance revision)
 the restated §7.3 rule governs daily deprivation and protected shortage stamina; it supersedes the earlier provisional shortage summary above. Standard uses the approved whole-day lookup in the restated §7.3 rule (and 4.2C): count whole days a category went unsupplied (half a ration or more counts as supplied); every four consecutive fully supplied days remove one counted day; thresholds water 2/3/5 days and food 4/7/21 days; flat 5 stamina per unmet category per day. Advanced/Simulation retain fractional accounting. See GM-09. Playtest required.

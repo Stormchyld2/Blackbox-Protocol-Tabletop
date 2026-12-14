@@ -58,13 +58,9 @@ Reference fixture only: 3 units at 400 cents each cost 1,200 cents; 2,000 cents 
 ## Approved calibration (2026-11-25)
 The user-approved numbers stated in this file govern (historical source: DESIGN-NOTES, Outstanding work 7.2). Full source parity is not verified; a value stated neither here nor in another tabletop file is unresolved.
 
-## Foundation verification status (2026-11-26)
+## Purchases, delivery and consumption
 
-**Reference-level verification: conditionally passed; production integration and human tabletop play remain open.** Historical verification snapshot: schema v4 contained 945 distinct saleable records across seven retailers; the earlier 575/699 counts and this 945-record count are not current catalogue totals. For handbook authoring and commerce, use the latest released canonical `World/Equipment-and-Commerce/MARKET-PRODUCTS.json` and its R8–R10 reconciliation; count unique product IDs separately from retailer offers, and preserve F17 functional-condition annotations. This does not certify the prices as researched retail data or the catalogue as a finished publication.
-
-Purchases reserve seller stock, dispatch moves it into transit, delivery grants personal inventory once, and consumption reduces owned stock once. Packaging does not imply a ration conversion; catalogue entries and occupational kits do not grant free stock.
-
-**Outstanding tabletop acceptance:** verify transactions, cancellation and refunds, seller fees, access, unit conversions and economic calibration in play. Means 0–6 remains an alternative to cash, not an additional wallet.
+A purchase reserves the seller's stock, dispatch moves it into transit, delivery adds it to the buyer's inventory once, and use reduces owned stock once. Packaging does not imply a ration conversion. Catalogue entries and occupational kits grant no free stock. Count an item once however many retailers offer it. Means 0–6 is an alternative to cash, not a second wallet.
 
 ## Purchase financing (F18B)
 Cindrix Financial provides cross-retailer purchase financing as a standard Core cash-economy feature. See [F18B](#f18b--cindrix-financial-and-purchase-financing) for eligibility, proposed working numerical defaults, monthly expense procedure and era rules. Existing debt-payment totals include financing exactly once; no separate mandatory character-sheet section. Means remains alternative.

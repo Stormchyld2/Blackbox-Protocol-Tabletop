@@ -1,6 +1,6 @@
 # Disease
 
-Original approval and playtest statuses retained. All numerical values are fictional tabletop references. Approved later rulings govern earlier working defaults. Historical analysis and unresolved findings are not new rules. Cross-subject references and final mechanical reconciliation remain pending.
+Original approval and playtest statuses retained. All numerical values are fictional tabletop references. Approved later rulings govern earlier working defaults. Historical analysis and unresolved findings are not new rules.
 
 Source: [Mechanics/Travel-and-Survival/F20A-Disease-Catalogue.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Mechanics/Travel-and-Survival/F20A-Disease-Catalogue.md) · blob `71b28ab65e88374c81bc7a7bdc3b0e0d2bf732df`.
 

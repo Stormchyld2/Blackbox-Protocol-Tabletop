@@ -1,6 +1,6 @@
 # Travel and Environment
 
-Source approval and playtest statuses retained. All figures are fictional tabletop abstractions. Later approved rulings take precedence over older working defaults. Cross-subject references and final mechanical reconciliation remain pending.
+Source approval and playtest statuses retained. All figures are fictional tabletop abstractions. Later approved rulings take precedence over older working defaults.
 
 Source: [Rules/World-Systems/F19-Travel-and-Environment.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Rules/World-Systems/F19-Travel-and-Environment.md) · blob `1301f2377c922418c3774ee882886cc61b0bf6a1`.
 
@@ -15,13 +15,9 @@ GM declares segment speed and exertion budget before departure using fictional c
 ## Modes and records
 Standard narrative blocks with declared duration and supply costs; Advanced segment routes, load and weather; Simulation detailed maintenance and schedules. Interrupt at meaningful hazard/deadline, retain completed distance, recalculate remaining route. Example fictional 12 distance units at 4 units/hour takes3h, plus1h detour=4h. Route sheet, map annotation, travel log and hazard IDs. F19B supplies the approved fictional speed and exertion tables; F36 playtesting remains required.
 
-## Cross-foundation reconciliation and verification (2026-11-26)
+## Travel and other rules
 
-**Reference review:** travel time, load, interruptions, exertion, resources and environmental events require scenario balance calibration and human tabletop playtesting.
-
-**Authority boundaries:** F11 advances elapsed campaign time, including stops and detours. F17/F17A determine carried mass, effective carrying capacity and applicable load class; F19B applies its approved foot-travel speed factor once, not to vehicle travel and not twice for the same burden. F20 owns supply lots, units, reservations and actual consumption: a completed travel segment may charge only its declared resource cost, and an interrupted or blocked future segment may not charge its supplies in advance. Abstract daily food/water demand is a separate F20 interval and must not be deducted a second time as a travel expense for the same units. F13 owns stamina and harm; F19 exertion clamps stamina at zero but does not convert to HP damage. Exposure, psychological stress and hazard injury require their applicable governing procedures, not automatic weather-label damage. Record unique segment and hazard IDs to prevent replay; validate hazard effect authority before recording an event as processed.
-
-**Outstanding checks:** GM-declared terrain/weather speed and exertion balance, mixed-mode travel and transfers, route-knowledge versus map-truth scenarios, shortage interruptions, shared supplies and concurrent travellers, F11 calendar boundaries, F20 daily ration overlap, and actual F36 human playtesting. This historical 2026-11-26 reconciliation did not itself approve new rates; the subsequent F19B travel calibration is approved, while F19C's detailed environmental hazard procedure remains proposed. F19 may advance to F20 at the foundation-reference stage while these gates remain explicit.
+F11 advances campaign time, including stops and detours. F17 and F17A determine carried mass, capacity and load class; apply the F19B foot-travel speed factor once, and never to vehicle travel. F20 governs supplies: a completed segment charges only its declared cost, and an interrupted or blocked segment does not charge in advance. Daily food and water demand is not deducted a second time as a travel expense. F19 exertion can reduce stamina to zero but does not become HP damage. Exposure, stress and hazard injury need their own procedures; a weather label causes no damage by itself. Resolve each travel segment and hazard once, and check that a hazard's effect is authorized before applying it. The F19B travel calibration is approved; the detailed F19C hazard procedure is Proposed.
 
 ## Core hazard reference
 F19C supplies the proposed Core environmental hazard procedure; F12/F13 own harm, F12B owns Burning and area effects, F14 owns pressure, F20 owns shortage and F19B owns travel exertion. F19A supports horses only as riding animals (owner ruling); its draft and pack roles remain separate.

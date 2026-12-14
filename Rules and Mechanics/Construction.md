@@ -19,23 +19,9 @@ Leadership/authority F16, factions F23, markets F18, world events F24. Standard 
 ## Approved calibration (2026-11-25)
 The user-approved numbers stated in this file govern (historical source: DESIGN-NOTES, Outstanding work 7.4 (construction)). Full source parity is not verified; a value stated neither here nor in another tabletop file is unresolved.
 
-## Reference verification (2026-11-26)
+## Construction, facilities and other rules
 
-Verify installed, staffing-supported and input-supported capacity, unavailable dependencies, demand shortfall, handover without instant operations, distinct facility and population events, nonnegative population and exclusive worker time. Human tabletop playtesting remains open.
-
-**Authority boundaries:** F21 governs project requirements, labor and construction completion; F22 records the resulting facility and independently assesses operational service. F17/F20 remain authoritative for physical materials and supplies; staffing must not be double-booked against F21 work. F11 controls time, F16 governance, F18 market exchange, F23 factions, F24 events and F13 harm. A service shortfall is recorded, not converted automatically into HP damage, population loss or a faction consequence.
-
-**Open acceptance gates:** facility-specific unit conversions, service input consumption and upkeep, shared workers across projects and facilities, construction prerequisites and inspections, partial capacity during disruptions, settlement population event provenance, F36 calibration and human playtesting. No automatic demographic growth or new damage formula is authorized by these fixtures.
-
-## Advanced reference acceptance and F23 handoff (2026-11-26)
-
-Review completion, inspection, access, retry, activation after handover, supply consumption, upkeep, exclusive worker time, disruption and unavailable dependencies. Avoid duplicate upkeep and reconcile shared stock with F17.
-
-**F22 reference disposition:** conditionally passed for the modeled foundation invariants; not production- or tabletop-playtest-complete. F21 owns project completion and repair, F17/F20 own stock, F11 owns calendar intervals, F13 owns harm, F16 owns authority, F18 owns trade and F23 owns faction consequences. No service deficit automatically generates casualties, morale penalties, population change or political control. A completed facility retains identity during disruption and must be separately configured for operation. F23 may consume explicitly recorded facility-service facts without independently debiting F22 resources.
-
-**Open review gates:** stock transfers and reservation release, competing demands on shared stock, staff assignment across F21/F22, facility service-unit conversions, upkeep and recovery timelines, settlement-specific data, F36 balance and human playtesting.
-
-**Property application:** F22A applies F22 capacity and F21 project records to individual and shared premises, without a second facility or economy system.
+F21 governs project requirements, labor and completion. F22 records the resulting facility and assesses its operating service separately; a completed facility keeps its identity during disruption and is configured separately for operation. F17 and F20 govern materials and supplies. Never book a worker twice across a project and a facility, or charge upkeep twice. F11 governs time, F13 harm, F16 authority, F18 trade and F23 factions. A service shortfall is recorded; it does not by itself cause casualties, damage, population change, morale penalties, faction consequences or political control. F23 may use a recorded facility service without debiting facility resources again. F22A applies these capacity and project records to individual and shared premises.
 
 ## Current calibration pointer (2026-11-30 reconciliation)
 [Property and Facilities](Property%20and%20Facilities.md) contains the owner-approved working service-unit, service-rating, labor, upkeep, morale and review defaults. Use them where applicable rather than assuming generic unit conversion or upkeep is absent. These are fictional abstractions, playtest required; specialized facility inputs, detailed yields and scenario-specific service data remain production work. No changes to the numerical defaults. A service shortfall alone does not automatically create casualties, hostility or population change; apply the recorded review rules and actual fictional events.

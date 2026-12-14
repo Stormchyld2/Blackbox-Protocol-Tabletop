@@ -15,21 +15,11 @@ ID, GM truth/ambiguity, observable signs, triggers, limits, effects, dependencie
 ## Modes and example
 Standard narrative/conditions; Advanced investigation and exposure records; Simulation optional detailed event tracking. Example unexplained signal interference may have mundane or anomalous cause selected by GM; evidence distinguishes observations from interpretations. Dossier, encounter and evidence cards. Respect player agency and consent, allow abstraction or omission. Original anomaly catalogue and scenario content remain production work; F36 tests tone and fairness.
 
-## Initial reference verification (2026-11-26)
+## Anomalies and other rules
 
-Anomaly review covers the twelve approved catalogue identifiers and six categories, dossier structure, two independent F15 discovery routes, counterplay and limits, GM-only disclosure, campaign opt-in, F14 distinct-event pressure (5/10/20), existing condition bands (−10/−20/−30) and F24 event continuity. Actual condition application remains GM-adjudicated under its owning rules.
+Anomalies are optional and never block grounded play. F15 governs evidence and independent discovery routes, F14 pressure and recovery, F12 and F13 effects and harm, and F24 scheduling and event history. The grounded, ambiguous and supernatural readings are GM options and are not revealed to players. There is no compulsory sanity track, automatic pressure farming, guaranteed combat solution or required supernatural explanation.
 
-**Authority:** F25 is optional and must never block grounded play. F15 governs evidence and independent routes; F14 governs psychological pressure and recovery; F12/F13 govern effects and harm; F24 governs scheduling, causal IDs and event history. The three grounded/ambiguous/supernatural readings are GM-facing options, not facts exposed to players. No compulsory sanity track, automatic pressure farming, guaranteed combat solution or mandatory supernatural explanation is introduced.
-
-**Open gates:** detailed validation of all twelve catalogue entries and their numerical effects against F14/F15, cross-system exposure and recovery integration, player consent/tone tests, F24 persistent-event execution, F36 fairness/human tabletop playtests and Anomaly Compendium editorial completion. F25 remains in reference verification.
-
-## Advanced catalogue-effect reference verification and F26 handoff (2026-11-26)
-
-Check all twelve approved entries against F14 pressure amounts, Section 4.3 condition bands, independent discovery routes, avoidance, distinct-event tracking and conditional harm. Full dossier verification remains open.
-
-**Interpretation constraints:** A-02's nightly low-pressure wording is treated as a new event only for an actually distinct night; a repeated unchanged event ID cannot award extra pressure. A-04's machinery harm and A-06's stings require fictional contact/exposure, not automatic damage on discovery. A-10's high pressure applies only where its stated person-related condition holds. The later owner-approved Block 3 recovery ruling supersedes the earlier draft interpretation: A-02 never halves otherwise eligible F14 stress recovery; A-05 restricts physical recovery only, while psychological recovery remains governed by F14. The reference session's `leave` flag prevents exposure while absent; it does **not** establish a universal rule that departure permanently cures effects or prevents re-entry.
-
-**F25 reference disposition:** F26 may use approved anomaly dossiers as optional adventure content but must not require supernatural truth, overwrite GM-only information or impose a compulsory sanity track. Verify F14 recovery interaction, F15 investigation dead ends, player consent and agency, F24 continuity, human playtesting and publication editing.
+**Reading the entries.** A-02's nightly low-pressure wording is a new event only for a distinct night; a repeated, unchanged event gives no extra pressure. Harm from A-04's machinery and A-06's stings needs contact or exposure, not mere discovery. A-10's high pressure applies only where its stated person-related condition holds. A-02 never halves otherwise eligible stress recovery. A-05 restricts physical recovery only; psychological recovery follows F14. Leaving prevents exposure while a character is absent; it does not by itself cure an effect or prevent return.
 
 ## Owner-approved recovery reconciliation (Block 3)
 A-02 Shared Sleep and A-05 The Quiet Bloom use normal F14 stress recovery whenever rest qualifies. A-02 applies pressure only for a genuinely distinct event; it does not halve eligible recovery. A-05's exposure restriction applies to physical recovery only. The earlier open recovery discrepancy is resolved by Jason's written ruling; F14 remains authoritative. Publication treatment is in `Publications/Anomaly-Compendium/ANOMALY-COMPENDIUM.md`. Existing reference results remain historical, not human playtests.
@@ -78,19 +68,9 @@ Quick Start/Casual simplify presentation without changing approved core arithmet
 ## Changes
 GM previews dependency closure and affected records, obtains table agreement where agency/tone changes, snapshots, applies at meaningful boundary, records migration. Preserve HP, stress, skills, CDR, clock, stock and historical conditions; never reset to gain benefits. When detail increases, unknown historical fields stay unknown or GM explicitly establishes baseline; decreasing detail archives rather than deletes. Example disabling detailed spoilage stops future module events but does not restore lost stock. F36 tests workload and accessibility; no automatic numerical changes.
 
-## Initial dedicated reference verification (2026-11-26)
+## Changing complexity settings
 
-The six named presets retain their existing rules. Standard, Advanced and Simulation detail labels are not numerical modifiers. Quick Start, Casual and Custom configuration closure remains to be verified. Preserve HP, stress, skills, CDR, time, stock, condition and history on approved changes.
-
-**Open acceptance gates:** actual optional-rule dependency/incompatibility closure, Custom independent module configuration, preview of affected entities, durable snapshots and atomic rollback, migration at meaningful campaign boundaries, inactive module event suppression, F27 campaign-layer precedence, F36 workload/accessibility and human tabletop testing. F28 remains in dedicated reference verification.
-
-## Advanced dedicated reference verification and F29 handoff (2026-11-26)
-
-Custom selections must satisfy declared dependencies and incompatibilities. Obtain table agreement, change at a meaningful boundary, preserve the prior records and reject invalid changes. Disabled modules cease future effects; historical losses and unknown fields remain unchanged.
-
-**Disposition:** F28 remains subject to full cross-rule verification and human playtesting. Quick Start and Casual remain presentation simplifications with unchanged core arithmetic; Custom permits independent choices subject to declared dependencies and incompatibilities. Historical loss and consequences remain authoritative even when optional tracking is disabled.
-
-**Remaining gates:** verify optional-rule dependencies, existing scheduled events, campaign continuity, preset workload and F36 human playtesting. F29 presentation must not create new gameplay calculations or make optional detail mandatory.
+The named presets keep their rules; detail labels are not numerical modifiers. A Custom selection must satisfy declared dependencies and incompatibilities; reject a change that does not. Get table agreement, change at a meaningful boundary and keep the earlier records. Preserve HP, stress, skills, CDR, time, stock, conditions and history. A disabled module has no further effect, but past losses and consequences stand. Quick Start and Casual simplify presentation and keep the core arithmetic.
 
 ## Quick-Start publishing interpretation (2026-12-06; no mechanical changes)
 The six-row matrix above describes **examples** of increasing detail from Standard to Advanced to Simulation; it is not an exhaustive list of all Blackbox Protocol systems or a complete settings table for Quick Start, Casual or Custom. A publication using Quick Start introduces only the core subsystems needed to play its guided scenarios, using their approved numbers, core D100 arithmetic and existing character records. Simplifying instructions, reference charts or tracking must not silently disable essential rules or overwrite approved injury, stress, evidence, equipment, time or advancement consequences. Optional detail is identified by its authoritative rule ID, not inferred from a matrix cell. F28A Resolve is an optional module with provisional playtest values, not an automatic Quick-Start resource; F28B tone/lethality choices remain separate from the complexity preset and do not authorize unapproved optional mechanics. For the two Quick-Start handbooks, see their shared publication program (not in this vault).

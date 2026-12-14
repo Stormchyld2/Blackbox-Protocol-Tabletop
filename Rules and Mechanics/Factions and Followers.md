@@ -23,24 +23,15 @@ GM selects plausible objective, verifies resources/access, declares action, time
 ## Change and continuity
 Cooperation, disputes, succession, split, merger, dissolution and rebuilding record provenance and asset transfers atomically; no duplicated membership/stock. Membership may overlap when fiction permits, but labor hours cannot. Standard goals/attitudes; Advanced projects/resources/clocks; Simulation internal divisions and regional competition. Example two communities negotiate shared service capacity without compulsory conflict. Faction sheet, relationship map and event tracker. F36 tests agency, pacing and bookkeeping.
 
-## Initial reference verification (2026-11-26)
+## Factions and other rules
 
-The four-step progress clock is an example only; the actual optional clock target is declared per project and is not a universal four-step rule. Human tabletop playtesting remains outstanding.
-
-**Cross-system authority:** F16 owns personal reputation and authority, F17 physical assets and transfers, F22 facilities and service, F24 scheduled world events, F11 elapsed time and F18 trade. F23 tracks faction objectives, relationships and provenance, but does not duplicate stock, assign a global influence score (standing is always per audience) or turn a service deficit into compulsory hostility. Hidden objectives remain GM-only until observable effects are disclosed.
-
-**Open gates:** real asset-transfer atomicity and faction succession/split/merger workflows, labor scheduling against F21/F22, cross-faction negotiations and player agency, information visibility, F24 event processing, F36 pacing and human playtests. F23 is under reference verification; no production closure claimed.
+A four-step progress clock is only an example; declare the target for each project. F16 governs personal reputation and authority, F17 physical assets and transfers, F22 facilities, F24 scheduled world events, F11 time and F18 trade. F23 tracks faction objectives, relationships and their sources; it does not duplicate stock, give a global influence score (standing is always per audience) or turn a service shortfall into automatic hostility. Hidden objectives stay GM-only until their effects can be observed.
 
 **Splits, mergers and disputed assets (Proposed 2026-12-13, retained and completed under D-P2-07; playtest required).** List the assets, obligations and projects before the change. Give each to exactly one successor, or mark it disputed. In a merger the single successor receives everything except items already disputed with an outside party. Nobody may use a disputed asset, a disputed project does not advance and a disputed obligation stays owed, until the GM names the authority that decides it and records the result. Standing changes only through its own recorded F16 events. Record the event once.
 
-## Continuity verification and F24 handoff (2026-11-26)
+## Continuity after succession, splits and mergers
 
-For succession, splits and mergers, preserve identity, single-owner asset provenance, event history, GM-only information boundaries and exclusive worker time. F23 permits overlapping membership where fiction warrants; member removal is not mandatory. Merger leadership must be established by fiction and GM adjudication rather than silently inherited.
-
-**F23 reference disposition:** conditionally passed for currently modeled invariants, not production- or human-playtest-complete. F24 must schedule and resolve independent faction actions using stable IDs, actual prerequisites and a single shared world clock; F23 retains faction purpose, leadership, relationships and knowledge visibility. F16 retains individual reputation, F17 asset authority, F21/F22 labor/facility authority, and F18 trade. F24 must not duplicate faction asset changes or expose GM-only objectives merely because an event was queued.
-
-**Open gates:** split/merger procedures, disputed ownership, cross-faction diplomacy and player agency, faction-specific calendars and action costs, F24 event-resolution consistency and F36 human testing.
-
+Keep the faction's identity, one owner for each asset, its event history, GM-only boundaries and each worker's time. Membership may overlap where the fiction supports it; removing a member is not mandatory. Leadership after a merger is established in the fiction and by the GM, not inherited silently. F24 schedules and resolves independent faction actions on the shared world clock; queuing an event does not reveal a GM-only objective.
 
 ---
 
