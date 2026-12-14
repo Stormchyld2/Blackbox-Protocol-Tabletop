@@ -447,7 +447,7 @@ The original six have **no trained combat specialist**: none lists Close Combat 
 
 - Core contemporary 2026 starting setting; no compulsory transition, classified history or later-era spoilers.
 
-- Six approved pregen concepts (selection proposed in the selection proposal, awaiting creator approval; the other four are preserved), individually validated character sheets, blank character sheet (the five-page sheet remains the intended standard; see the sheet reconciliation note in the Quick Start gap analysis), printable GM worksheets, charts, scenario handouts, README and feedback instructions.
+- Six approved pregen concepts (selection approved by the creator 2026-12-06; the other four are preserved), individually validated character sheets, blank character sheet (the five-page sheet remains the intended standard; see the sheet reconciliation note in the Quick Start gap analysis), printable GM worksheets, charts, scenario handouts, README and feedback instructions.
 
 - **Introductory adventures (creator decision QS-Q1, 2026-12-06, option C):** an optional introductory solo tutorial (The Late Return, subject to substantive verification and reasonable correction using existing approved story canon) and **Zero Day** as the introductory group adventure. The tutorial is never a prerequisite for Zero Day. If the tutorial needs substantial new narrative development or cannot be reconciled, fall back to Zero Day alone. No new standalone adventure is to be created at this time. This replaces the earlier requirement that the introductory adventure be distinct from Zero Day.
 
