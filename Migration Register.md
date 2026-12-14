@@ -3040,3 +3040,16 @@ Five-question completeness audit, authorized 2026-12-14. Baseline `be37fd31d92c8
 | ID | Finding | Resolution | Status |
 |---|---|---|---|
 | P4-001 | 339 relative links in History, Worldbuilding and Rules pointed to the old repository layout and resolved to nothing | 292 retargeted to the migrated section; 47 pointing to files outside this edition turned into plain text naming the historical source. Link and anchor check: none broken | Resolved |
+| P4-002 | Hide action (Time and Actions, F11A 3.3) awarded concealment to an observer who "does not lose", the reverse of F11 4.2 | Now "an observer who does not win loses track of the hider" | Resolved |
+| P4-003 | Rules are cited by code (F13, GM-05) with no table saying which vault file holds each code | Added "Where each rule code lives" to Game Foundations | Resolved |
+| P4-004 | Play text pointed by bare name to old-repository documents (Session Zero, NPC archetypes, starting packages, hazards, marketplace, anomaly catalogue, mission boards, a condition audit) | Retargeted to the tabletop sections | Resolved |
+| P4-005 | Twenty subject files still carried "Migration draft / in progress" headers after Phase 1 closure | Status words removed; approval and playtest statements kept | Resolved |
+| P4-006 | Creation point budgets appeared only at the end of Character Creation, not in the creation sequence | Added a summary table at the start of the sequence; values unchanged | Resolved |
+| P4-007 | References to GM-15 (desk reference), absent from this edition | Pointed to GM-01; edition note added to Human Playtest | Resolved |
+| P4-008 | GM-02 (encounter danger guidance) was cited but never transferred. Dead pointers removed; the GM guidance itself is still missing | Needs author decision D-P4-01 | Open |
+
+### Phase 4 author decisions
+
+| ID | Question | Options | Recommendation |
+|---|---|---|---|
+| D-P4-01 | How should the GM judge encounter danger, given that GM-02 is absent? | A: draft a short abstract qualitative warning guide, marked Proposed. B: authorize a read of the source GM-02. C: accept the omission | A: stays inside the abstract game and needs no other repository |
