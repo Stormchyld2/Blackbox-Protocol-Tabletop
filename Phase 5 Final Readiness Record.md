@@ -4,7 +4,7 @@ Final readiness and rules freeze, authorized 2026-12-14. Phase 4 closure commit 
 
 ## Determination
 
-**Mechanically ready.** 0 findings open, 0 author decisions outstanding. Every required procedure is defined and can be run on paper. **Phase 5 is not closed and the freeze is not active:** both await independent verification and the owner's final confirmation.
+**Mechanically ready.** 0 findings open, 0 author decisions outstanding. Every required procedure is defined and can be run on paper. **Phase 5 closed 2026-12-14 and the freeze is active**, after Codex passed all eight checks on `5a5d7cd6b473d556af1cbdb751525b8e9e7b5600` (reported by the owner).
 
 ## Readiness points
 
@@ -54,6 +54,8 @@ Approved, Proposed, provisional, historical and superseded material remain marke
 - Two publication choices stay with the publication work and affect no rule: core sample NPC inclusion (L11) and final styling of printed aids.
 
 ## Verification handoff for Codex
+
+**Complete:** 8 of 8 passed on `5a5d7cd6b473d556af1cbdb751525b8e9e7b5600`. Kept as history; do not repeat.
 
 Read-only unless the owner authorizes otherwise. Verify the head of `main` as reported by Claude. Targeted only: do not repeat earlier audits or calculations. This replaces the earlier handoff at `d7b6e085c462192173eb1de5e805e6e155e4b481`, and covers its Phase 5 items.
 

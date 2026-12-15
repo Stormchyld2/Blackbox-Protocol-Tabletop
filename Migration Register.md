@@ -3122,3 +3122,17 @@ Phase 5 authorized 2026-12-14. Records: [readiness](Phase%205%20Final%20Readines
 **Owner approval, source authority (2026-12-14).** `main` of this repository is the authoritative source for tabletop mechanics and supporting mechanical records; historical repositories are provenance only. Implemented in AGENTS.md, README, Character Creation and Inventory Rules. This ends the authority position recorded in earlier sections ("no transfer of authority"), which remain as history.
 
 **Phase 5 progress accounting (2026-12-14, after D-P5-01).** Open at start of assignment: 1. Resolved: 1 (P5-003). New: 0. Reopened: 0. Open at end: 0. Outstanding author decisions: 0. Mechanical baseline: `ead27806fd16330286ff2873b35c57b7009b7075`. Phase 5 closure and freeze activation await independent verification and owner confirmation.
+
+## Phase 5 formal closure and Mechanical Rules Freeze activation
+
+**2026-12-14, owner authorization.** Phase 5 closed; the five-phase mechanical development process closed; Mechanical Rules Freeze active.
+
+| Item | Position |
+|---|---|
+| Independently verified commit | `5a5d7cd6b473d556af1cbdb751525b8e9e7b5600` |
+| Mechanical freeze baseline | `ead27806fd16330286ff2873b35c57b7009b7075` |
+| Rules revision date; character sheet | 2026-12-14; Rev5 |
+| Codex result (reported by the owner) | 8 of 8 passed; not waived |
+| Phase 5 findings; author decisions; blockers | 3 of 3 resolved; 0; 0 |
+
+Approval classifications, historical comparison limits, playtesting requirements, disclosure boundaries and controlled revision are unchanged. The owner also authorized an assessment-only worldbuilding completeness audit to follow. Atlas's comparative design packages await a separate directive and are not to be assessed or implemented.

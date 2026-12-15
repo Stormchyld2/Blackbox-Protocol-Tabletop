@@ -1,6 +1,6 @@
 # Mechanical Rules Freeze Record
 
-**Status: prepared, awaiting independent verification and final owner confirmation. NOT ACTIVE.** Prepared 2026-12-14; updated the same day for D-P5-01 and the authority approval. Readiness evidence: [Phase 5 Final Readiness Record](Phase%205%20Final%20Readiness%20Record.md).
+**Status: ACTIVE since 2026-12-14** by owner authorization, after Codex independently verified commit `5a5d7cd6b473d556af1cbdb751525b8e9e7b5600` (8 of 8 checks passed). Mechanical baseline `ead27806fd16330286ff2873b35c57b7009b7075`. Readiness evidence: [Phase 5 Final Readiness Record](Phase%205%20Final%20Readiness%20Record.md).
 
 ## Baseline
 
@@ -76,9 +76,6 @@ A change to any controlling document, the allocation data or Rev5 needs explicit
 
 ## Activation
 
-D-P5-01 and the authority approval are done. After independent verification, activation needs the owner's final confirmation of both:
+**Activated 2026-12-14.** The owner authorized formal Phase 5 closure, closure of the five-phase mechanical development process and activation of this freeze. Codex's result, as reported by the owner: 8 of 8 targeted checks passed on `5a5d7cd6b473d556af1cbdb751525b8e9e7b5600`; independent verification was not waived. Baseline `ead27806fd16330286ff2873b35c57b7009b7075`, rules revision 2026-12-14, character sheet Rev5.
 
-1. Formal Phase 5 closure.
-2. Activation of this mechanical rules freeze.
-
-A recording commit then marks this record active. It changes records only, so the baseline commit and revision date above stand.
+The limits above (historical comparison not performed, playtesting requirements, disclosure boundaries, classifications and controlled revision) remain in force.

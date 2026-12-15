@@ -6,6 +6,10 @@ Owner directive, 2026-12-10. These instructions govern all development. Migratio
 
 `main` of `Stormchyld2/Blackbox-Protocol-Tabletop` is the authoritative source for Blackbox Protocol tabletop mechanics and supporting mechanical records. Historical repositories, branches and pinned baselines are provenance sources only; they do not override this baseline, and nothing in them is a rule unless it is in this vault. Reading them, or bringing anything from them into the vault, requires explicit owner authorization. Do not modify any other repository.
 
+## Mechanical Rules Freeze — ACTIVE (owner authorization, 2026-12-14)
+
+The five-phase mechanical development process is closed. The mechanical baseline is frozen at `ead27806fd16330286ff2873b35c57b7009b7075`, rules revision 2026-12-14, character sheet Rev5. See the [Mechanical Rules Freeze Record](Mechanical%20Rules%20Freeze%20Record.md) for the controlling documents, classifications, limits and exclusions. A mechanical change needs explicit owner authorization, a Migration Register entry, verification of affected dependencies and a new rules revision date. Do not reopen a closed phase without concrete contradictory evidence and owner authorization.
+
 ## Owner directive — repository isolation and scope control (2026-12-13)
 
 Effective immediately, main in Stormchyld2/Blackbox-Protocol-Tabletop is the sole working and authoritative source for tabletop development and validation. This directive supersedes earlier instructions to continue cross-repository or historical-branch scans. Earlier migration records remain historical evidence.
