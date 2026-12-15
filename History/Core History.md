@@ -147,56 +147,13 @@ The world is not defined by a single conflict, organization or individual. It is
 
 ---
 
-Source: [History/Core/06-EVERYDAY-LIFE-AND-CULTURE.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Core/06-EVERYDAY-LIFE-AND-CULTURE.md) · blob `bc46074e1c33dfc495394d04328e2e60dc1eb912`.
-
-# Everyday life, culture and social history
-Player-facing setting supplement: Core baseline 2026.
-
-## Home and family
-The setting is recognizable contemporary Earth. Households differ by region, income, age, religion, disability, and culture. Rent, mortgage payments, caregiving, school schedules, food prices, transport, and employment remain consequential. A continuity contractor's decisions can affect ordinary people without turning their lives into a conspiracy plot.
-
-## Technology and information
-**1960s–1980s:** Television, radio, landlines, paper archives, and industrial control systems coexist with specialized computer networks. Records can be lost through ordinary neglect as easily as deliberate concealment.
-**1990s:** Personal computing and the public web change commerce, employment, and research. Y2K planning produces documentation that later historians can consult.
-**2000s:** Mobile phones, digital logistics, online marketplaces, and networked finance spread unevenly. Cindrix Market's fictional rise begins in 1998.
-**2010s:** Smartphones, social platforms, cloud services, and data-driven advertising create new opportunities for organization and surveillance. Harrowgate makes privacy a public controversy.
-**2020–2026:** Remote work, digital public services, supply-chain concerns, and emerging AI tools coexist with cash businesses, paper records, and people who cannot afford reliable access.
-
-## News, entertainment and public memory
-Major real-world films, literature, music movements, sports traditions, and cultural debates provide a recognizable background. Do not invent false real-world awards or scandals. Fictional public culture can include **The Meridian Ledger** (proposed independent procurement newsletter), **Countyline Radio** (proposed rural regional call-in program), and **Repair Commons** (proposed volunteer-maintenance publication). These are working fictional media names requiring collision checks before final publication.
-
-Historical scandals are remembered differently: a union member may remember lost work, an engineer a technical failure, a journalist an unanswered records request, and a family the practical consequences. Public memory is not a single official chronology.
-
-## Religion and community
-Religious congregations, secular clubs, civic associations, cooperatives, and volunteer networks provide real social support. No religious tradition is inherently a security threat. Heritage Ranch is a **fictional survivalist compound** with its own leadership history; it is not a stand-in for a real denomination or Texas community. Elias's voluntary mutual-aid ideal and his children's later coercive governance must be distinguished.
-
-## Work and trade
-Cattle ranching, trucking, healthcare, teaching, maintenance, retail, farming, technology, public service, and skilled trades sustain the world. Characters can pursue labor disputes, family obligations, professional advancement, or community repair without interacting with classified history.
-
-## Emergency preparedness as ordinary culture
-People store water and food, attend first-aid classes, maintain generators, learn radio procedures, and volunteer after storms. Preparedness practices vary by budget and environment. Some groups emphasize independence, others neighborhood cooperation; most are not political extremists.
-
-**GM ONLY — BEGIN**
-
-## Era transitions as lived experience
-**Signal Lost:** Changes are felt through irregular wages, unavailable replacement parts, rationing arguments, disrupted school routines, and mutual-aid networks, not just dramatic battles.
-**Dead Zone:** Historical knowledge survives in family recipes, trade apprenticeships, schoolbooks, memorials, oral histories, and preserved documents. New social orders differ by region. Do not presume everyone has forgotten modern science or institutions.
-
-**GM ONLY — END**
-
-## Playable cultural artifacts
-A family photograph of the original Heritage Ranch sign; a union newsletter about Port Meridian; a Greybridge hearing transcript; an independent farm ledger; a maintenance manual annotated by three generations; a recorded local radio interview; and a school assignment comparing conflicting historical accounts can all reveal history without requiring a secret conspiracy.
-
-
----
-
 Source: [History/Core/06A-EVERYDAY-LIFE-AND-CULTURE-IN-DEPTH.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Core/06A-EVERYDAY-LIFE-AND-CULTURE-IN-DEPTH.md) · blob `113bdd1e6d805aa995a06d2e9c502e78aff244ce`.
 
 # Blackbox Protocol: How People Live
 ## An in-depth social history of everyday life and culture, Core baseline 1 January 2026
 
 **Setting:** Blackbox Protocol (Core)
-**Status:** Expanded draft. Supplements `06-EVERYDAY-LIFE-AND-CULTURE.md`; does not replace it. Items marked **(proposed)** are new and editable. Fictional media names still need collision checks before publication.
+**Status:** Expanded draft, and the single controlling record for everyday life and culture (owner decision A-02, 2026-12-14). The earlier summary was consolidated into it and removed as a competing version. Items marked **(proposed)** stay proposed. Fictional media names still need collision checks before publication.
 **Audience:** Player-safe.
 **Fiction notice:** Real culture, technology and social trends appear as they are. No false real-world awards, scandals or events are invented. Heritage Ranch is a fictional survivalist compound, not a stand-in for any real denomination, community or Texas county.
 **Rules notice:** Setting history only. Where this document touches skills, wealth, equipment or learning, the rules govern.
@@ -558,6 +515,24 @@ Characters' occupations, skills and backgrounds determine where they fall in thi
 - A Cindrix Market order history that shows a pattern the customer never noticed (proposed).
 
 Each can reveal history without requiring a conspiracy.
+
+### Carried from the earlier summary
+
+These points keep the standing they had in the summary record and govern over **(proposed)** text here.
+
+- No religious tradition is inherently a security threat.
+
+Source: [History/Core/06-EVERYDAY-LIFE-AND-CULTURE.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Core/06-EVERYDAY-LIFE-AND-CULTURE.md) · blob `bc46074e1c33dfc495394d04328e2e60dc1eb912`.
+
+**GM ONLY — BEGIN**
+
+**Heritage, GM note:** Distinguish Elias Mercer's voluntary mutual-aid ideal from the later coercive governance under his children.
+
+## Era transitions as lived experience
+**Signal Lost:** Changes are felt through irregular wages, unavailable replacement parts, rationing arguments, disrupted school routines, and mutual-aid networks, not just dramatic battles.
+**Dead Zone:** Historical knowledge survives in family recipes, trade apprenticeships, schoolbooks, memorials, oral histories, and preserved documents. New social orders differ by region. Do not presume everyone has forgotten modern science or institutions.
+
+**GM ONLY — END**
 
 ---
 
@@ -2081,84 +2056,13 @@ Initial historical source excerpts reviewed 28 November 2026. Full source-text a
 
 ---
 
-Source: [History/Shared/01-GLOBAL-EVENTS.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/main/History/Shared/01-GLOBAL-EVENTS.md) · blob `21c1a96bd9896af0f9ad9d57d097aaab88ed359c`.
-
-# Global historical events and consequences
-Player-safe historical expansion; real events are identified as real and fictional divergences as fictional. Fictional institutions did not cause real catastrophes.
-
-## 1962–1989
-**1962 Cuban Missile Crisis (real).** Nuclear brinkmanship exposes fragile communications and the consequences of mistaken assumptions. Kennedy and Khrushchev remain historical figures, not fictional conspirators. Public emergency-planning research increasingly considers distributed decision-making and preservation of civilian services. Public consequence: civil-defense planning gains legitimacy, though secrecy invites distrust.
-
-**1973 oil shock (real).** Energy prices expose the dependence of transportation, hospitals, and agriculture on fuel. Fictional continuity theorists advocate fuel reserves and multiple supply routes. Labor organizations warn that privately held reserves can give contractors excessive leverage.
-
-**1979 Iranian Revolution and Soviet intervention in Afghanistan (real).** Regional political changes and war reshape alliances, migration, and energy policy. Distinct communities experience these events differently; do not assign them to a Blackbox scheme.
-
-**1986 Chernobyl (real).** Delayed communication and radiological danger illustrate failures of emergency notification. Fictional architects debate independent verification networks, their cost, and the danger of bypassing elected oversight.
-
-**1989 Berlin Wall opens (real).** Changing security assumptions and the reorganization of institutions create both opportunity and uncertainty for public institutions and technical specialists.
-
-## 1990–2000
-**1991 Soviet dissolution (real).** The transition reshapes public institutions and prompts debate over emergency coordination.
-
-**1994 Rwanda genocide (real).** Humanitarian and diplomatic failures remain historical facts, not fictional program operations. Academic and public debate considers when coordination cannot substitute for political will.
-
-**1995 North Atlantic Relay Exercise (fictional).** A technical interoperability demonstration connects civilian and government communications teams. Published accounts praise redundancy but disagree over private ownership of maintenance records.
-
-**1997 Asian financial crisis (real).** Banking and currency shocks reveal cross-border dependencies. Fictional continuity contractors begin offering transaction and critical-service contingency planning.
-
-**1998 Port Meridian Contract Dispute (fictional).** Workers, contractors, officials, and journalists contest procurement access and record preservation. The public dispute continues for years.
-
-## 2001–2010
-**2001–2003 Meridian Records Petition (fictional).** Records-access litigation secures limited releases concerning Port Meridian; unresolved allegations remain distinct from documented findings.
-**2001 September 11 attacks (real).** Public security priorities change. Security and emergency-service contracting expands in the fictional setting; the attacks retain their real historical causes.
-
-**2004 Indian Ocean tsunami (real).** Humanitarian response and damaged infrastructure illustrate the need for local knowledge and coordination. The fictional Meridian Accords are an independent institutional development of the same period.
-
-**2005 Hurricane Katrina (real).** Evacuation, infrastructure, and accountability become central to emergency-management debate. Fictional professional associations call for auditable logistics chains.
-
-**2007–2009 financial crisis (real).** Budget pressure increases outsourcing while intensifying scrutiny of contractors. Displaced workers, homeowners, and small businesses are as important to this history as executives.
-
-**2009–2010 Service Independence Inquiry (fictional).** Separate British and Canadian public reviews examine whether essential services can continue when commercial providers change; some authorities revise procurement practices.
-
-
-
-The fictional Domestic Reservations Debate of 2004–2005 examined the limits of international emergency cooperation and domestic responsibility. The fictional Wren Sound service interruption in winter 2007 affected a British coastal district; local authorities maintained services with temporary outside assistance. Independent records were praised, while subcontractor responsibilities remained a subject of public scrutiny. These events are documented in the Core Meridian Accords public history.
-
-## 2011–2026
-**2011 Arab Spring and Fukushima (real).** Diverse political movements and a major nuclear disaster affect distinct countries; avoid one-size-fits-all narratives. Emergency communications, sovereignty, and transparency remain recurring public issues.
-
-**2012 Cascadia Continuity Review (fictional).** Pacific Northwest planners assess regional preparedness and the legal custody of infrastructure records.
-
-**2016 Harrowgate Affair (fictional).** Reporting exposes unlawful surveillance; court processes and public oversight establish some wrongdoing while leaving other allegations disputed.
-
-**2017 oversight debates (fictional).** Following Harrowgate, public debate continues over accountability and preservation of essential services.
-
-**2020 COVID-19 pandemic (real).** The pandemic affects health, labor, education, and supply chains. The fictional setting preserves the reality of personal loss and uneven institutional responses.
-
-**2022 full-scale Russian invasion of Ukraine (real).** War affects energy, displacement, and diplomacy. Fictional firms may respond commercially or through aid, without being written as the cause.
-
-**2024 Greybridge Hearings (fictional).** Testimony debates emergency-contract oversight and data retention; a public record provides conflicting but researchable accounts.
-
-**2026 Core baseline.** The world remains functioning and politically diverse. Players may discover historical consequences, but no future collapse is predetermined.
-
-## Research threads
-Each event supports archives, witness interviews, policy debates, local memorials, professional disagreements, and conflicting sources. A real disaster is never merely a clue planted by a fictional villain.
-
-
-## Accountability history source
-
-For the public historical accounts of the Meridian Records Petition (2001–2003) and Service Independence Inquiry (2009–2010), see [HW-05 — Accountability Public History](#hw-05--the-right-to-ask). The dedicated history governs the detailed public account; unresolved allegations are not established findings.
-
-
----
-
 Source: [History/Shared/01A-GLOBAL-EVENTS-IN-DEPTH.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/main/History/Shared/01A-GLOBAL-EVENTS-IN-DEPTH.md) · blob `2fbc568a617accaa985be821fa6f62a238581f9a`.
 
 # Blackbox Protocol: The World Before 2026
 ## An in-depth public history of global events and their consequences, 1962–2026
 
 **Setting:** Blackbox Protocol (Core)
-**Status:** Expanded draft. This document builds on `01-GLOBAL-EVENTS.md`, which it supplements and does not replace. It sits beside the full player-safe manuscript, `History/Core/BLACKBOX-PROTOCOL-ALTERNATE-HISTORY.md`, which remains the authoritative Core public history. Where the two differ, the manuscript wins and the difference should be logged. Anything marked **(proposed)** is new in this draft and stays editable until reconciled.
+**Status:** Expanded draft, and the single controlling public world history to 1 January 2026 (owner decision A-02, 2026-12-14). The earlier summary was consolidated into it and removed as a competing version. "A History of the Divergent World" remains Proposed (A-01) and does not override this record or any approved record; unresolved differences are owner decisions. Anything marked **(proposed)** stays proposed.
 **Audience:** Player-safe. Everything here is knowable by an informed resident on **1 January 2026** from reporting, archives, court records, memorials and scholarship. Classified material belongs only in `BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md`.
 **Fiction notice:** Real events are labelled **(real)** and are described as they happened, as context. Invented events are labelled **(fictional)**. Every fictional company, agency, incident and person in this document did not cause, stage, worsen or secretly direct any real catastrophe, war, attack, disease or political event. No real person named here is implicated in any fictional wrongdoing.
 **Rules notice:** Setting history only. No mechanics are added or changed.
@@ -2378,8 +2282,6 @@ From December 2010, mass protests spread across Tunisia, Egypt, Libya, Syria, Ye
 
 Smartphones, social media, cloud services and digital payments become central to daily life. Their benefits are uneven between cities and rural areas and across income groups.
 
-Smartphones, social media, cloud services and digital payments become central to daily life, with uneven access.
-
 ### 2012 — The Cascadia Continuity Review (fictional)
 
 A major earthquake-response exercise in the Pacific Northwest, built around a simulated Cascadia Subduction Zone event, tests public-private emergency planning. Contractor-supported logistics speed medical supplies to some places, but incompatible databases delay help to isolated communities. The public review recommends open interoperability standards and stronger local authority, and several reforms follow. Emergency managers across the setting still cite Cascadia as the clearest lesson of the era: sophisticated central systems help, but resilience depends on local capacity and accountability.
@@ -2462,8 +2364,6 @@ The events in this history are not just background. They live in the present in 
 | Event | Where it surfaces in 2026 |
 |---|---|
 | Cuban Missile Crisis, Cold War civil defence | Old shelters, emergency broadcast tests, family stories, declassified papers |
-| 1962 | Cuban Missile Crisis | Public emergency preparedness |
-| 1963–74 | Hotline, détente, civil defence | Public oversight debates |
 | 1973 and 1979 | Oil shocks | Arguments about fuel reserves; who holds them and on what terms |
 | Chernobyl, Fukushima | Debates over independent monitoring and who to trust in an emergency |
 | Soviet dissolution, contractor economy | Corporate origin stories; retirees with long memories and NDAs |
@@ -2514,10 +2414,9 @@ GMs should keep the fiction firewall intact at the table: real tragedies are hon
 
 | Year | Real event | Fictional divergence |
 |---|---|---|
-
-
+| 1962 | Cuban Missile Crisis | Public emergency preparedness |
+| 1963–74 | Hotline, détente, civil defence | Public oversight debates |
 | 1973 | Oil shock | Reserve and leverage debate |
-
 | 1979 | Iranian Revolution; Soviet intervention in Afghanistan | — |
 | 1986 | Chernobyl | Independent-verification debate |
 | 1987–88 | Tanker War; Operation Earnest Will | Cindrix's first conflict-zone contracting |
@@ -2530,13 +2429,11 @@ GMs should keep the fiction firewall intact at the table: real tragedies are hon
 | 1996–97 | — | Civilian boundary debate |
 | 1997 | Asian financial crisis | Transaction-continuity planning |
 | 1998 | — | Port Meridian Contract Dispute |
-
 | 2001 | September 11 attacks | Pressure to extend continuity systems |
 | 2001–03 | — | Meridian Records Petition |
 | 2002–03 | Security-contracting boom; Iraq War begins 2003 | Inconsistent contractor-access standards; Cindrix contractors in Iraq |
 | 2004 | Indian Ocean tsunami | Meridian Accords |
 | 2005 | Hurricane Katrina | Auditable-logistics movement |
-
 | 2007–09 | Global financial crisis | Consolidation; Vantrell Group expands |
 | 2008 | — | Heritage Ranch founded in Texas |
 | 2009–10 | Cyber incidents | Accountability wave; Service Independence Inquiry |
@@ -2551,6 +2448,19 @@ GMs should keep the fiction firewall intact at the table: real tragedies are hon
 | 2024 | — | Greybridge Hearings |
 | 2025 | — | Orion Data Dispute |
 | **2026** | — | **Core baseline** |
+
+---
+
+## Points carried from the earlier summary
+
+These keep the standing they had in the summary record and govern over **(proposed)** text above.
+
+- **1962:** Kennedy and Khrushchev are historical figures, not fictional conspirators. Public emergency-planning research increasingly considers distributed decision-making and the preservation of civilian services; civil-defence planning gains legitimacy, though secrecy invites distrust.
+- **1973:** Labour organisations warn that privately held reserves can give contractors excessive leverage.
+- **1986:** Fictional architects debate independent verification networks, their cost and the danger of bypassing elected oversight.
+- **2012:** The Cascadia review covers the legal custody of infrastructure records as well as regional preparedness.
+
+Source: [History/Shared/01-GLOBAL-EVENTS.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/main/History/Shared/01-GLOBAL-EVENTS.md) · blob `21c1a96bd9896af0f9ad9d57d097aaab88ed359c`.
 
 ---
 
@@ -2577,7 +2487,7 @@ Source: [History/Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md](https://github.com/Storm
 ## An in-depth public biographical register, Core baseline 1 January 2026
 
 **Setting:** Blackbox Protocol (Core)
-**Status:** Expanded draft. Supplements `02-NOTABLE-PEOPLE.md` and the people sections of `History/Core/BLACKBOX-PROTOCOL-ALTERNATE-HISTORY.md`; replaces neither. The manuscript wins any conflict. Birth years, home regions, relationships and contacts marked **(proposed)** are new in this draft and stay editable.
+**Status:** Expanded draft, and the single controlling public register of people in the Core era (owner decision A-02, 2026-12-14). Approved records govern over it. The Proposed manuscript does not override it. Birth years, home regions, relationships and contacts marked **(proposed)** stay proposed.
 **Audience:** Player-safe. Each entry records only what a well-read resident could learn by January 2026. Where the GM Secret History holds more about a person, this register says only that the public record is incomplete.
 **Fiction notice:** Real historical figures appear only in their real public roles. They are not implicated in any fictional program, scandal or wrongdoing, and no private biography is invented for them. Every other person here is fictional.
 **Rules notice:** Setting history only. Contact entries describe who a character might talk to, not new mechanics.
@@ -2896,54 +2806,13 @@ The Core world and campaign foundation notes propose several other recurring fig
 
 ---
 
-Source: [History/Shared/04-HISTORICAL-LOCATIONS.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/main/History/Shared/04-HISTORICAL-LOCATIONS.md) · blob `45033bab1f95e79f32fb486eade3f6a81bd65a00`.
-
-# Historical locations and geography
-Player-facing gazetteer. Do not invent coordinates or equate fictional regions with real counties.
-
-## Real historical anchors
-**Washington, D.C., United States:** National archives, legislative hearings, courts, and public debate over emergency powers.
-**Brussels, Belgium:** International policy discussions and institutional coordination; invented Blackbox meetings must be distinguished from actual EU or NATO proceedings.
-**Geneva, Switzerland:** Humanitarian and diplomatic institutions; a plausible conference setting, not a claim that real organizations endorsed Blackbox.
-**Berlin, Germany:** Cold War division and reunification create layers of physical infrastructure and archival memory.
-**Manila, Philippines:** Port commerce, disaster response, journalism, and municipal governance support Philippine-led campaigns.
-**Cascadia, United States/Canada:** Broad Pacific Northwest regional context for seismic risk and fictional continuity review.
-**Clarksville, Tennessee, United States, and Fort Campbell, Kentucky, United States:** Real civilian and military geography usable as background without attributing fictional wrongdoing to actual personnel.
-
-## Fictional historical sites
-**Port Meridian:** Historical designation tied to the 1998 contract dispute. Location and jurisdiction must be established in its own dossier before map placement.
-**Harrowgate:** Historical designation for the 2016 surveillance scandal. Not necessarily one town; avoid assigning an unsupported jurisdiction.
-**Greybridge:** Designation associated with the 2024 hearings; its exact institutional venue remains to be established.
-**Briar Hollow, West Virginia:** Approved fictional starter town in an intentionally unnamed county. Distinct from Calder County and Zero Day.
-**Calder County:** Established sample region containing Fenwick and Alder Crossing, with its own emergency infrastructure and Zero Day associations.
-**Aldane Coast:** Established fictional coast with Port Aldane and Kestrel Bay.
-**Ridgeback Highlands:** Established fictional mountain region with Hollis Gap and its hydroelectric infrastructure.
-
-## Heritage Ranch, Texas
-**Placement:** Fictional rural west-central Texas county, broadly between real Abilene and San Angelo, without assigning a real county.
-**Founding parcel:** Existing **135-acre cattle ranch**, acquired by Elias Mercer in 2008 for the express purpose of creating a survivalist compound. Livestock supports food independence and finances construction and operations.
-**Core facilities:** Ranch entrance with timber HERITAGE RANCH sign; cattle pasture and handling facilities; residences; meeting/worship space; maintenance shops; food storage; agricultural work areas; and security/communications infrastructure added as the project develops. Facility footprints and capacities require a separate map.
-**Regional relationships:** Independent farms, local roads, neighboring congregations, county offices, emergency volunteers, and small businesses. Land use must remain physically credible: 135 acres does not support an entire county's population.
-**GM ONLY — BEGIN**
-
-**2029 change:** Under Nathan and Rebecca, a new entrance bears THE HERITAGE SETTLEMENT.
-**Dead Zone:** Original parcel remains the historical capital; broader territorial control extends over additional holdings and subordinate settlements. It is not a 135-acre county.
-
-**GM ONLY — END**
-
-## Gazetteer editorial standard
-For every future site record specify real/fictional status, era, map reference when established, physical features, governance, economic role, named residents, at least two historical incidents, and publicly discoverable sources.
-
-
----
-
 Source: [History/Shared/04A-HISTORICAL-LOCATIONS-IN-DEPTH.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/main/History/Shared/04A-HISTORICAL-LOCATIONS-IN-DEPTH.md) · blob `87486abcb776a422d8c425c1b87ba6ac99fcca3d`.
 
 # Blackbox Protocol: Places of History
 ## An in-depth player-facing gazetteer of the Core world, 1 January 2026
 
 **Setting:** Blackbox Protocol (Core)
-**Status:** Expanded draft. Supplements `04-HISTORICAL-LOCATIONS.md`, the places section of `History/Core/BLACKBOX-PROTOCOL-ALTERNATE-HISTORY.md`, `World/Setting/CORE-WORLD-AND-CAMPAIGN-FOUNDATION.md` and `World/Setting/REGIONS-AND-SETTLEMENTS.md`; replaces none of them. Those sources win any conflict. Points of interest, residents and incidents marked **(proposed)** are new in this draft.
+**Status:** Expanded draft, and the single controlling gazetteer for Core places (owner decision A-02, 2026-12-14). Approved records govern over it, including `World/Setting` records consolidated into the Worldbuilding files. The Proposed manuscript does not override it. Points of interest, residents and incidents marked **(proposed)** stay proposed.
 **Audience:** Player-safe, as of 1 January 2026.
 **Fiction notice:** Real cities, regions and installations are used as geography and public context only. No real institution, agency, military unit, company or community is implied to have taken part in fictional programs or wrongdoing. No coordinates are invented, and no fictional region is identified with a real county.
 **Rules notice:** Setting history only. Service ratings, where mentioned, come from the regions file and are not changed here.
@@ -2952,7 +2821,7 @@ Source: [History/Shared/04A-HISTORICAL-LOCATIONS-IN-DEPTH.md](https://github.com
 
 ## How to use this gazetteer
 
-Each entry follows the gazetteer standard set in `04`:
+Each entry follows this gazetteer standard:
 
 - **Status** (real or fictional) and **era** coverage;
 - **Map reference** where one exists, or a note that none is established;
@@ -2964,6 +2833,10 @@ Each entry follows the gazetteer standard set in `04`:
 - **Publicly discoverable sources** a character can use.
 
 Entries are grouped by how they appear in play: real anchor cities, fictional historical designations, and fictional campaign locations.
+
+Every future site record follows the same list. The standard carries over from the earlier gazetteer summary.
+
+Source: [History/Shared/04-HISTORICAL-LOCATIONS.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/main/History/Shared/04-HISTORICAL-LOCATIONS.md) · blob `45033bab1f95e79f32fb486eade3f6a81bd65a00`.
 
 Core is the era that sets up the other two. Every place here is a functioning place in 2026. The gazetteer notes, without spoilers, what each place depends on, because those dependencies are what later campaigns test. Nothing here predicts what happens to any of them.
 
@@ -3209,6 +3082,13 @@ These names belong to public history, but they are **designations, not settled m
 - 2025 access and membership controversy.
 **Sources:** County filings; local press; forum recordings; Cole's relief logs; cooperative minutes.
 **At the table:** Attend a workshop, report on a zoning hearing, mediate a farm-access dispute, investigate an allegation responsibly or join a relief effort. Players need not oppose the ranch.
+
+**GM ONLY — BEGIN**
+
+**2029 change:** Under Nathan and Rebecca, a new entrance bears THE HERITAGE SETTLEMENT.
+**Dead Zone:** Original parcel remains the historical capital; broader territorial control extends over additional holdings and subordinate settlements. It is not a 135-acre county.
+
+**GM ONLY — END**
 
 ---
 
@@ -3616,7 +3496,7 @@ Recovered from the approved Northreach section of [05E](Corporate%20History.md#o
 
 ## Global historical events and Core foundations (1962–2026)
 
-Sources: [Global events](#global-historical-events-and-consequences) and [In-depth public history](#blackbox-protocol-the-world-before-2026). The latter is an expanded draft; the authoritative Core manuscript (historical source file, not included in this edition) takes precedence. Draft additions remain provisional. Real events and fictional developments are distinct; no fictional causation of real catastrophes is implied. The following chronology reproduces the source's summary, ordered by starting year.
+Sources: [In-depth public history](#blackbox-protocol-the-world-before-2026). The latter is the controlling public history; it is an expanded draft, approved records govern over it, and "A History of the Divergent World" remains Proposed and does not take precedence. Draft additions remain provisional. Real events and fictional developments are distinct; no fictional causation of real catastrophes is implied. The following chronology reproduces the source's summary, ordered by starting year.
 
 | Year | Real event | Fictional divergence |
 |---|---|---|
@@ -3667,7 +3547,7 @@ Sources: [Global events](#global-historical-events-and-consequences) and [In-dep
 
 ## Notable historical people — public biographical chronology
 
-Sources: [Public register](#people-of-note-public-biographical-register), [Expanded draft](#blackbox-protocol-people-of-note). Expanded draft details are not promoted to canon. Real historical figures retain their real roles; see the source register for their biographies. No fictional death dates are supplied by these entries.
+Sources: [People of Note](#blackbox-protocol-people-of-note), [Regional leadership](#regional-leadership-and-biographical-standard). Proposed details are not promoted to canon. Real historical figures retain their real roles; see People of Note for their biographies. No fictional death dates are supplied by these entries.
 
 | Date | Event | Status |
 |---|---|---|
@@ -3755,7 +3635,7 @@ Continuity note: the later approved 08A regional chronology establishes the Coun
 
 ## Historical locations — dated site development
 
-Sources: [Gazetteer](#historical-locations-and-geography), [Expanded gazetteer](#blackbox-protocol-places-of-history). Draft additions retain provisional status. Real places are geographic anchors only; no real institution is implicated in fictional wrongdoing.
+Sources: [Places of History](#blackbox-protocol-places-of-history). Draft additions retain provisional status. Real places are geographic anchors only; no real institution is implicated in fictional wrongdoing.
 
 | Date | Place | Development | Status |
 |---|---|---|---|
@@ -4035,7 +3915,7 @@ The source audit closes the corporate narrative milestone for its current phase,
 
 ## Everyday life and cultural history (Block 7)
 
-Sources: [Everyday life and culture](#everyday-life-culture-and-social-history), [Expanded social history](#blackbox-protocol-how-people-live). The latter is a player-safe expanded draft; new social details and vignettes remain proposed. Broad real-world trends are background, not new fictional divergence events.
+Sources: [How People Live](#blackbox-protocol-how-people-live). It is a player-safe expanded draft; new social details and vignettes remain proposed. Broad real-world trends are background, not new fictional divergence events.
 
 | Period | Social and technological development |
 |---|---|
@@ -4272,13 +4152,13 @@ The Signal Lost and Dead Zone records are held only in their own files:
 
 Repository inventory checked 2026-12-02. All 27 history-expansion source files are indexed below; indexing does not establish exhaustive extraction of every dated statement or resolve canon conflicts.
 
-- [01 Global Events](#global-historical-events-and-consequences)
+- [01 Global Events](#blackbox-protocol-the-world-before-2026)
 - [01A Global Events In Depth](#blackbox-protocol-the-world-before-2026)
-- [02 Notable People](#people-of-note-public-biographical-register)
+- [02 Notable People](#blackbox-protocol-people-of-note)
 - [02A Notable People In Depth](#blackbox-protocol-people-of-note)
 - 03 Conflicts And Incidents (historical source file, not included in this edition)
 - 03A Conflicts And Incidents In Depth (historical source file, not included in this edition)
-- [04 Historical Locations](#historical-locations-and-geography)
+- [04 Historical Locations](#blackbox-protocol-places-of-history)
 - [04A Historical Locations In Depth](#blackbox-protocol-places-of-history)
 - [05 Corporate History](Corporate%20History.md#corporate-and-institutional-history)
 - [05A Corporate History In Depth](Corporate%20History.md#blackbox-protocol-the-companies-that-built-the-present)
@@ -4291,7 +4171,7 @@ Repository inventory checked 2026-12-02. All 27 history-expansion source files a
 - [05H Corporate Organization And Faction Integration](Corporate%20History.md#blackbox-protocol-corporate-organization-and-faction-integration)
 - [05I Corporate And Institutional Organization Records](Corporate%20History.md#corporate-and-institutional-organization-records--2026-and-three-era-continuity)
 - 05J Corporate Continuity Audit (historical source file, not included in this edition)
-- [06 Everyday Life And Culture](#everyday-life-culture-and-social-history)
+- [06 Everyday Life And Culture](#blackbox-protocol-how-people-live)
 - [06A Everyday Life And Culture In Depth](#blackbox-protocol-how-people-live)
 - [07 Signal Lost History](Signal%20Lost%20History.md#signal-lost-historical-development-20312045)
 - [07A Signal Lost History In Depth](Signal%20Lost%20History.md#signal-lost-the-long-unravelling-20312045)
@@ -4355,37 +4235,12 @@ Source: [History/Shared/02-NOTABLE-PEOPLE.md](https://github.com/Stormchyld2/Bla
 
 Recovery copy: cross-era reference, not Core player knowledge. Original source status retained; later approved decisions take precedence, including the December 11 approval of the four historical incident names, dates and broad outcomes. Detailed era placement and publication filtering deferred.
 
-# People of note: public biographical register
-Core sections are player-facing candidates; the 2051 roster is era-restricted. All fictional figures are invented; real historical figures retain their real roles and are not implicated in fictional wrongdoing.
+# Regional leadership and biographical standard
+GM reference. The 2051 roster is era-restricted. All figures listed are fictional.
 
-## Historical figures (real)
-**John F. Kennedy and Nikita Khrushchev:** Political principals during the 1962 missile crisis, which prompted public emergency-planning debates about communication and essential civilian services.
-**Mikhail Gorbachev:** His reforms and the dissolution of the Soviet order form essential background to the 1991 divergence.
-**Nelson Mandela and F. W. de Klerk:** Central figures in South Africa's democratic transition; their political histories must not be appropriated as Blackbox operations.
-**Václav Havel:** Civic opposition and post-communist leadership inform debates about the relationship between state power and civil society.
-**Kofi Annan:** United Nations diplomacy and reform are relevant to international coordination debates.
-**Wangari Maathai:** Environmental organizing and civic activism exemplify forms of resilience outside government and private security structures.
-**Tim Berners-Lee:** The World Wide Web's development anchors the networked society that later continuity systems must serve.
-**Angela Merkel and Barack Obama:** Their actual political eras provide context for public policy disputes; do not assign fictional conspiratorial roles.
+The Core-era entries formerly repeated here are consolidated into [Blackbox Protocol: People of Note](#blackbox-protocol-people-of-note), the single controlling register (owner decision A-02). This section keeps the two parts that record does not hold.
 
-## Blackbox-era fictional figures
-**Nadia Serrano — compliance whistleblower.** Known publicly through the 2016 Harrowgate disclosures. Her professional reputation is divided between praise for accountability and debate over methods of disclosure. GM-only knowledge of confidential records is not reproduced here.
-**Elias Ward — investigative journalist.** Builds a career on patient document verification rather than spectacular allegations. His reporting on Harrowgate is publicly influential; he has also issued corrections when sources proved unreliable.
-**Martin Kessler — former continuity administrator.** Publicly speaks about institutional memory and legal ambiguity. His guarded testimony attracts speculation but should not be treated as a confession.
-**Leena Okafor — compliance analyst.** Advocates clear custodial responsibility, retention schedules, and practical audit trails. Local governments consult her on reform.
-**Daniel Rusk — port labor organizer.** Port Meridian dispute makes him a recognizable figure in procurement transparency and worker protection debates. His disagreements with contractors are political, not evidence that all contractors are corrupt.
-**Dr. Amara Bell — public-health logistics scholar.** Known for comparative studies of emergency distribution and last-mile delivery. She often challenges simplistic assumptions that centralized stockpiles alone guarantee resilience.
-**Rina Mercado — Philippine investigative reporter.** Investigates reconstruction procurement and maritime supply chains, with locally grounded sources and priorities.
-**Adewale Bako — infrastructure engineer.** Promotes repairable systems, locally trained technicians, and transparent maintenance contracts.
-**Yuki Tanabe — disaster-communications instructor.** Produces widely circulated public training materials on interoperable emergency communication.
-**Sofia Valdez — Texas emergency-management specialist.** Cooperates with credible volunteer groups while insisting on inspection, accountability, and lawful boundaries.
-**Pastor Miriam Cole — independent minister.** Supports food relief without conditioning it on adherence to Heritage Ranch leadership.
-**Caleb Voss — agricultural cooperative organizer.** Defends neighboring farms' autonomy and fair access to roads and markets.
-
-## Heritage family
-**Elias Mercer (born 1964):** Former military logistics officer. In 2008 purchases an existing 135-acre cattle ranch to deliberately build Heritage Ranch as a survivalist compound. Cattle provide food self-reliance and revenue to fund the community. Values discipline, faith, voluntary membership, and mutual aid, but fails to build safeguards against concentration of authority.
-**Nathan Mercer (born 1985):** Son and security organizer. By Core 2026 his increasingly restrictive approach is a subject of internal disagreement. Later-era details belong in the three-era faction history.
-**Rebecca Mercer (born 1989):** Daughter and educator/administrator. By Core 2026 she argues for stronger doctrinal and membership obligations; future conduct is not yet public history.
+**Heritage family, GM notes carried over:** Elias Mercer values discipline, faith, voluntary membership and mutual aid, but fails to build safeguards against concentration of authority. Rebecca Mercer by 2026 argues for stronger doctrinal and membership obligations; her future conduct is not yet public history.
 
 
 ## Dead Zone regional leadership — 2051 atlas snapshot
@@ -6404,7 +6259,9 @@ Recovery copy: original approval record and draft/proposed labels preserved. Old
 # Blackbox Protocol — Organizational Histories
 *Development draft 0.1 — Author review required*
 
-Approval record: Jay approved all 16 profiles on 2026-12-09. The original draft wording below is retained verbatim; source reconciliation remains outstanding.
+Approval record: Jay approved all 16 profiles on 2026-12-09. The original draft wording below is retained verbatim; the approval status is unchanged.
+
+Source reconciliation (2026-12-14): no superseded name from the Canon Authority Record occurs in these profiles. Halden's founder and 1960 founding agree with the corporate records, which govern Halden's history. Shared names do not establish a relationship: Daniel Mercer (Boreal Works) and the Heritage Mercers; Dr. Margaret Ellison (Stratum Society) and Graham Ellison; David Fenwick (The Public Witness) and the town of Fenwick; Dra. Helena Nascimento (Instituto Ribeirinho) and the 2051 River Basin Exchange president of the same name.
 
 ## Part I — Established institutions and regional organizations
 
@@ -7829,7 +7686,7 @@ Each original line is assigned exactly one primary reconciliation destination be
 
 **Audience:** Game Masters and setting developers only  
 **Era:** Core, January 2026 baseline; compatible with Signal Lost and Dead Zone  
-**Status:** Proposed GM-facing canon for review, not a modification of existing game mechanics  
+**Status:** The single controlling GM Secret History (owner decision E-06, 2026-12-14). The foundations in section 20 and the named figures noted in sections 3.1 and 16 are approved. All other passages keep their proposed or working status. The HW histories supply supporting detail and do not override it. Eventual GM publications may summarise it and distribute relevant parts; that presentation does not divide its authority. No game mechanics are modified.
 **Spoilers:** Contains the intended truth behind central historical mysteries.
 
 > **GM principle:** The world is not secretly evil. It is inhabited by people who make consequential choices, including brave, decent, frightened, ambitious, negligent, and criminal people. Blackbox is a historical system, not a universal explanation for everything.
@@ -7881,7 +7738,7 @@ The earliest work is deliberately unglamorous: redundant records, transport prio
 
 **Dr. Tomas Aranda — logistics and public-health specialist, Philippines.** Participates through allied technical exchanges and advocates for local control, community-level redundancy, and respect for national sovereignty. His contributions demonstrate that continuity planning is not solely an American project. He is not a representative of a secret Philippine national program.
 
-These figures are **proposed setting characters**, not people who existed in real history. Their biographies can be expanded later without changing the underlying chronology.
+These figures are **fictional**, not people who existed in real history. The identities, biographies, historical roles and disclosure classification of Vale, Ellison, Saye and Aranda are approved (owner decision, 2026-12-14). Approval does not extend to further biography or new historical relationships, which need their own approval.
 
 ## 3.2 The Blackbox Architecture, 1970–1990
 
@@ -8232,7 +8089,7 @@ For major revelations, offer at least two independent evidentiary paths. Disting
 
 # 16. Named People and What They Know in 2026
 
-These are fictional setting figures for future development. They are not intended to replace any already established repository NPCs; reconcile names before final canon adoption.
+These are fictional setting figures. The people in this table are approved with their documented identities, historical roles and disclosure classification (owner decision, 2026-12-14). Approval does not extend to further biography or new relationships. They do not replace other established NPCs.
 
 | Person | Position or legacy | Knows | Does not know | Dramatic use |
 |---|---|---|---|---|
@@ -8294,21 +8151,25 @@ Before a session or arc, answer these questions privately:
 
 # 20. Canon Register and Outstanding Editorial Decisions
 
-## Fixed foundations proposed for approval
+## Approved fixed foundations
 
-1. Looking Glass begins as continuity research after the 1962 crisis.
-2. The Blackbox Architecture exists as a disputed framework before 1991.
+Owner decision, 2026-12-14 (F-01 to F-13). Approval covers these statements, not every surrounding proposed passage.
+
+1. Looking Glass originates in continuity research following the 1962 crisis.
+2. The Blackbox Architecture exists as a framework before 1991. Its character remains disputed.
 3. The Blackbox Initiative is formally authorized in 1991; this is the principal alternate-history divergence.
-4. Blackbox Protocol becomes the formal procedural designation in 2005–2006.
-5. The Initiative's original purpose is legitimate; the design carries real accountability risks.
-6. Port Meridian in 1998 is the first major established abuse and concealment precedent.
-7. The Meridian Accords are limited agreements, not a supranational constitution.
-8. Harrowgate in 2016 involves genuine unlawful monitoring and real accountability.
-9. The 2017 Fragmentation Audit correctly finds no complete system inventory.
-10. Continuity Zero was a real last-resort design concept, not a universal takeover switch.
+4. Blackbox Protocol enters formal procedural designation during 2005–2006, within its gradual institutional emergence between 2001 and 2015.
+5. The Initiative has a legitimate original purpose and carries genuine accountability risks.
+6. Port Meridian in 1998 is the first major abuse and concealment precedent.
+7. The Meridian Accords remain limited agreements, not a supranational constitution.
+8. Harrowgate in 2016 involves genuine unlawful monitoring and accountability.
+9. The 2017 Fragmentation Audit establishes that no complete system inventory exists.
+10. Continuity Zero is a genuine last-resort design concept, not a universal takeover mechanism. Specific successor installations are unresolved.
 11. No single actor controls all Blackbox descendants in 2026.
-12. The setting contains ethical and unethical actors in every major institution.
-13. Core's future is open; the later eras are not predetermined outcomes.
+12. Institutional moral complexity is a controlling design principle: ethical and unethical actors exist in every major institution.
+13. Core's future remains open; the later eras are not predetermined outcomes.
+
+No single definitive cause of global collapse is established. The open questions below stay open.
 
 ## Flexible campaign variables
 
@@ -8318,14 +8179,16 @@ Before a session or arc, answer these questions privately:
 - Whether individual unresolved procurement irregularities are innocent errors or crimes.
 - The outcome of political, corporate, and military events **after** the campaign begins.
 
-## Editorial items to reconcile against the repository
+## Editorial items
 
-- Existing canon for the precise trigger, sequence, and scope of Signal Lost and Dead Zone.
-- Existing names and organizational charts for Cindrix, Veydran, Vantrell Group, and any other established factions.
-- Existing NPCs and location lore before adopting proposed figures in this draft.
-- Existing equipment, occupation, legal, combat, and competency mechanics; this document adds none.
-- Regional history research and sensitivity review before public-facing national supplements.
-- Whether the GM Handbook will present the complete secret history in one chapter or distribute revelations among setting, faction, and campaign chapters.
+| Item | State (owner decision, 2026-12-14) |
+|---|---|
+| Trigger and scope of Signal Lost and Dead Zone | Closed: the multi-causal doctrine governs; no single cause |
+| Names and charts for Cindrix, Veydran, Vantrell and other factions | Closed: the authoritative corporate records govern |
+| Existing NPCs and location lore | Open until the replacement names are approved and applied |
+| Mechanics | Closed: this document adds none |
+| Regional history research and sensitivity review | Open: a prepublication requirement, not yet done |
+| One chapter or distributed | Closed: one authoritative Secret History here; publications may summarise and distribute it |
 
 ---
 
@@ -8591,7 +8454,7 @@ Develop compromised individuals and overlapping informal networks at multiple le
 **Setting reference — historical foundation, draft 1**  
 **Primary era:** Core (2026)  
 **Continuity:** Core / Signal Lost / Dead Zone  
-**Status:** Proposed setting canon for editorial approval; not yet a replacement for existing repository canon.
+**Status:** Proposed setting canon for editorial approval; not yet a replacement for existing repository canon. Reviewed under owner decision A-01 (2026-12-14): it does not override approved records or "The World Before 2026"; its remaining questions are listed in the Stage A Owner Review.
 
 > *The world did not change in a single night. It changed through contracts, emergencies, quiet compromises, and decisions that seemed reasonable to the people making them.*
 
@@ -8677,8 +8540,6 @@ The transition is largely successful. Supporters see evidence that coordinated r
 
 ## 2001: A World Reorients
 
-Demand increased for emergency response, secure communications and interagency coordination. Public debate concerned the legal limits of monitoring and contractor access.
-
 The September 11 attacks retain their real historical causes and consequences.
 
 
@@ -8735,9 +8596,7 @@ The world enters the next decade with a contradiction: **the systems people dist
 
 ## 2011: Networked Public Life
 
-Smartphones, social media, cloud services, and digital payment systems become central to everyday life. The effects are uneven: urban centers may gain sophisticated services while rural and lower-income communities face connectivity and infrastructure gaps.
-
-Smartphones, social media, cloud services and digital payments increasingly shape daily life. Access and benefits vary between urban and rural communities and across income groups. Specialist contractors contribute to particular commercial services and interoperability standards.
+Smartphones, social media, cloud services, and digital payment systems become central to everyday life. The effects are uneven: urban centers may gain sophisticated services while rural and lower-income communities face connectivity and infrastructure gaps. Specialist contractors contribute to particular commercial services and interoperability standards.
 
 ## 2012: The Cascadia Continuity Review
 
@@ -8764,8 +8623,6 @@ The same company may be regarded as a reliable employer in one country and a tro
 A whistleblower provides journalists and investigators with evidence that a contractor operating a specialist system improperly monitored civilians beyond its lawful authorization. The fictional scandal becomes known as the **Harrowgate Affair**.
 
 Public hearings, court proceedings, independent reporting, and official investigations follow. Some officials resign. Several people face criminal prosecution. Some accusations are dismissed after review; others are substantiated. Reforms restrict access, require better audit trails, and establish new independent reporting obligations.
-
-Public proceedings establish the contractor's unlawful monitoring and the resulting accountability measures.
 
 Public debate intensifies: reformers demand stronger oversight, while service administrators warn against dismantling essential lawful capabilities.
 
@@ -8951,9 +8808,9 @@ Characters can investigate public records, interview witnesses and examine compe
 | 1963–1969 | Civil-defense research | Emergency coordination and accountability debates begin |
 | 1970–1974 | Civilian oversight debates | Public scrutiny of emergency authority |
 | 1975–1983 | Infrastructure resilience | Public research and technical development |
+| 1984–1990 | Cold War transition planning | Cross-border public-private continuity proposal prepared |
 | 1991 | Soviet dissolution | International institutions and markets change |
 
-| 1984–1990 | Cold War transition planning | Cross-border public-private continuity proposal prepared |
 
 | 1992 | First continuity contracts | Shared technical standards and contractor dependencies begin |
 | 1993–1994 | Contractor economy expands | Cindrix, Veydran, and Vantrell Group begin their divergent rise |
@@ -9011,6 +8868,8 @@ For most people, history is something they learn in school or hear about in the 
 ---
 
 # Appendix A — Public Historical Atlas: Events, People, Conflicts, and Places
+
+Sections B and C summarise people and places. [People of Note](#blackbox-protocol-people-of-note) and [Places of History](#blackbox-protocol-places-of-history) control where they differ.
 
 **Editorial status:** Player-facing historical expansion approved in direction November 2026. Real-world events and people below are historical reference points; invented Blackbox-world people, institutions, and incidents are explicitly identified as fictional. This atlas supplements, and does not supersede, the detailed chronology above. All entries through 2025 are public background for the January 2026 Core baseline. Subsequent outcomes belong in separate era histories.
 

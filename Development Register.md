@@ -26,7 +26,7 @@ The single register for the Integrated Development Plan authorized 2026-12-14. F
 
 ## Candidate status
 
-Descriptions are in `Comparative Design Candidate Reference.md`. They are design objectives, not deficiencies, approvals or verified claims about other games. Candidates are assessed in their assigned package when that stage is authorized.
+Descriptions are in [Comparative Design Candidate Reference](Comparative%20Design%20Candidate%20Reference.md). They are design objectives, not deficiencies, approvals or verified claims about other games. Candidates are assessed in their assigned package when that stage is authorized.
 
 ## Stage A candidate assessments
 
@@ -44,22 +44,22 @@ Descriptions are in `Comparative Design Candidate Reference.md`. They are design
 
 | Stage | Package | ID | Status |
 |---|---|---|---|
-| A | IDP-01 | WB-003 | Awaiting owner: F, N and E items |
-| A | IDP-01 | WB-004 | **Partly resolved**: controlling sources recorded, redundant era copies removed; parallel versions not merged (A-01, A-02) |
-| A | IDP-01 | WB-016 | Awaiting owner: W items |
-| A | IDP-01 | WB-017 | **Partly resolved**: retired title, retired name and in-vault source notes corrected; framework sets await owner (A-03). A targeted search found no recorded earlier Northreach or Axiom name, so no further rename correction was made |
-| A | IDP-01 | CWB-030 | **Partially supported** (see assessments) |
-| A | IDP-01 | OD-1 | Approved; review package prepared |
-| A | IDP-01 | OD-2 | Approved; in progress |
-| A | IDP-01 | OD-10 | Approved; review done, awaiting owner: C items |
+| A | IDP-01 | WB-003 | Foundations, figures and E-01, E-02, E-06 implemented; E-03 open on names; E-05 open (prepublication). Pending verification |
+| A | IDP-01 | WB-004 | **Partly resolved**: summary and expanded pairs consolidated; manuscript awaits A-01 (Owner Review 1.3) |
+| A | IDP-01 | WB-016 | Awaiting owner: replacement names and freeze exception (Owner Review 1.1, 1.2) |
+| A | IDP-01 | WB-017 | **Partly resolved**: corporate rename scan complete; framework merge is a later-stage dependency (A-03, IDP-13) |
+| A | IDP-01 | CWB-030 | **Partially supported**: field standard recorded, not yet applied across entries |
+| A | IDP-01 | OD-1 | Implemented for approved items; pending verification |
+| A | IDP-01 | OD-2 | In progress: dossiers reconciled; manuscript (A-01) and names open |
+| A | IDP-01 | OD-10 | C-03 and C-04 implemented; C-05 to C-07 conditional on names (C-07 also on IDP-13) |
 | A | IDP-02 | WB-001 | **Resolved 2026-12-14**, pending Codex verification |
 | A | IDP-02 | CWB-003 | **Partially supported** (see assessments) |
 | A | IDP-02 | CWB-011 | **Partially supported** (see assessments) |
 | A | IDP-02 | CWB-012 | **Already supported** (see assessments) |
-| A | IDP-02 | CWB-016 | **Partially supported** (see assessments) |
+| A | IDP-02 | CWB-016 | **Partially supported**: layers recorded; pending verification |
 | A | IDP-02 | CWB-019 | **Already supported** (see assessments) |
-| A | IDP-02 | CWB-049 | **Partially supported** (see assessments) |
-| A | IDP-02 | OD-7 | Approved; disclosure fixes and boundaries done, pending verification |
+| A | IDP-02 | CWB-049 | **Partially supported**: statement kinds recorded; pending verification |
+| A | IDP-02 | OD-7 | Implemented; pending verification |
 | B | IDP-03 | WB-005 | Open; not started |
 | B | IDP-03 | WB-012 | Open; not started |
 | B | IDP-03 | CWB-001 | Not assessed: stage not authorized |
@@ -204,17 +204,47 @@ WB-001 was also incomplete: the same kind of later-era disclosure existed in `Co
 
 The repository is public. GM markers do not control access.
 
+## Stage A owner decisions and freeze exception, 2026-12-14
+
+Decisions F-01 to F-13, N-01 to N-06, E-01 to E-06, A-01 to A-03, W-01 to W-05 and C-01 to C-10 are recorded in [Stage A Owner Review](Stage%20A%20Owner%20Review.md), section 2.
+
+**Conditional approvals.** C-05 and C-06 take effect after the replacement names are approved and applied. C-07 also needs the framework consolidation. **Later-stage direction.** A-03: one framework library, distinct premises, IDP-13. C-08: fold into IDP-03, IDP-04, IDP-07 and IDP-15.
+
+**Limited freeze exception (owner authorization), file `Game Master/Campaign Management.md`:**
+
+| Section | Change | Decision |
+|---|---|---|
+| Mission boards, status line | Dead Zone board: nonmechanical setting content approved; pay and mechanics unchanged | C-03 |
+| Core mission resolution notes | One status line added: narrative approved; mechanics unchanged | C-04 |
+| Signal Lost mission resolution notes | The same status line added | C-04 |
+
+No other line of a frozen document changed. The Mechanical Rules Freeze remains active.
+
+## Stage A accounting (16 items)
+
+| Category | Items |
+|---|---|
+| Fully resolved and independently verified | None |
+| Implemented or already supported, awaiting independent verification | WB-001, CWB-012, CWB-019, OD-1, OD-7 |
+| Outstanding on owner decisions | WB-004 (A-01), WB-016 (names), OD-2 (A-01, names), OD-10 (names) |
+| Outstanding work within the item | WB-003 (E-03), CWB-030 (field standard not yet applied), CWB-016 and CWB-049 (verification of the added rules) |
+| Depends on a later stage | WB-017 (IDP-13), CWB-003 (IDP-04, 06, 08), CWB-011 (IDP-03) |
+| Prepublication requirement | E-05, within WB-003 and CWB-011 |
+| Intentionally unresolved mysteries | Listed in the Owner Review; not items |
+
+The later-stage dependencies are not closures. Each item stays open until its acceptance is met.
+
 ## Progress accounting
 
-| Measure (WB findings) | Count |
+| Measure (WB findings) | This pass |
 |---|---|
-| Open at start of Stage A | 18 |
-| Resolved | 1 (WB-001) |
+| Open at start | 17 |
+| Resolved | 0 |
 | New | 0 |
 | Reopened | 0 |
-| Open at end of this pass | 17 |
-| Net change | -1 |
+| Open at end | 17 |
+| Net change | 0 |
 
-Candidates assessed: 7 of 100 (2 already supported, 5 partially supported, 0 missing). Owner decisions approved: 10 of 10. Stage A is not complete.
+Candidates assessed: 7 of 100 (2 already supported, 5 partially supported, 0 missing). Stage A is not complete.
 
 **GM ONLY — END**

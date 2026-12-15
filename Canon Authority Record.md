@@ -17,14 +17,14 @@ Established 2026-12-14 under IDP-01 and IDP-02 (owner decisions OD-1, OD-2, OD-5
 | Subject | Controlling source | Supporting sources |
 |---|---|---|
 | Core approved decisions, identity, firewall | `History/Core History.md`, "Core setting canon — approved decisions" | Moderate Divergence; Historical Continuity and Global Stress Doctrine |
-| World history to 1 January 2026 (public) | `Core History.md`, "The World Before 2026" and the public country dossiers | Global historical events; HW-02 to HW-07 public companions |
-| The GM's underlying truth | Approved Core decisions above; all else in the GM Secret History stays proposed until OD-1 packet review | HW-02 to HW-07 GM histories (working canon) |
+| World history to 1 January 2026 (public) | `Core History.md`, "The World Before 2026" and the public country dossiers | HW-02 to HW-07 public companions |
+| The GM's underlying truth | Approved Core decisions above, then the GM Secret History in `Core History.md` (the single controlling Secret History; only its section 20 foundations and named figures are approved) | HW-02 to HW-07 GM histories (working canon) |
 | Countries and regions | `Core History.md` G01 to G03 dossiers (Americas); regional lenses elsewhere | Campaign Management, "World regions and agency" (proposed) |
-| People | `Core History.md`, "People of Note" | Short biographical register (index) |
-| Places | `Core History.md`, "Places of History" | "Historical locations and geography"; Gazetteer |
-| Everyday life | `Core History.md`, "How People Live" | "Everyday life, culture and social history" |
+| People | `Core History.md`, "People of Note" | "Regional leadership and biographical standard" |
+| Places | `Core History.md`, "Places of History" | Gazetteer |
+| Everyday life | `Core History.md`, "How People Live" | None |
 | Corporations | `Corporate History.md`, approved starter canon and corporate GM dossiers | `Worldbuilding/Corporations.md` |
-| Organizations and factions | `Worldbuilding/Organizations.md`; approved criminal dossiers in `Core History.md` | 16 organizational histories (profiles approved 2026-12-09; reconciliation outstanding) |
+| Organizations and factions | `Worldbuilding/Organizations.md`; approved criminal dossiers in `Core History.md` | 16 organizational histories (profiles approved 2026-12-09; reconciled 2026-12-14) |
 | Signal Lost history | `Signal Lost History.md` | Its approved dates and direction govern over "(proposed)" text |
 | Dead Zone regions and settlements | `Dead Zone History.md` regional and settlement formation histories (approved 2026-12-02) | Infrastructure register; `Worldbuilding/Settlements.md` sample detail |
 | Campaign material | `Game Master/Campaign Management.md`, per the status on each section | Adventures |
@@ -34,9 +34,9 @@ Established 2026-12-14 under IDP-01 and IDP-02 (owner decisions OD-1, OD-2, OD-5
 | Group | Status as declared | Role |
 |---|---|---|
 | Public country dossiers, public companions | Mixed approved fiction and verified context | Controlling |
-| "In depth" histories (World Before 2026, People of Note, Places, How People Live) | Expanded drafts; each supplements and does not replace its short form | Controlling for detail; short form retained |
-| "A History of the Divergent World" (inside `Core History.md`) | Proposed for editorial approval | Proposed. One expanded draft calls it authoritative; that claim is open (packet A-1) |
-| GM Secret History | Proposed GM-facing canon for review | Proposed, except points covered by approved decisions |
+| "In depth" histories (World Before 2026, People of Note, Places, How People Live) | Expanded drafts; earlier summaries consolidated into them (A-02) | Controlling for their subjects; approved records govern over them |
+| "A History of the Divergent World" (inside `Core History.md`) | Proposed for editorial approval | Proposed; does not override approved records or the controlling histories (A-01) |
+| GM Secret History | Controlling Secret History (E-06); foundations and named figures approved 2026-12-14 | Approved where stated; otherwise proposed |
 | HW-02 to HW-07 GM histories | Working canon under delegated development | Supporting |
 | HW-10 | Planning notes | Not canon |
 | Master historical timeline | Index; open verification exceptions | Index only |

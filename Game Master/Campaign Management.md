@@ -378,7 +378,7 @@ Not playtested; F36 must test whether the sizes feel right against F18A's approv
 
 # Mission boards — 10 sample missions per era
 
-Status: **Core and Signal Lost mission boards approved by project owner 2026-11-25; Dead Zone board remains proposed pending approval.** A mission board presents choices with stakes and deadlines, never forced quests (F26). Players may decline, negotiate or pursue something else, and the world moves on without them (F24). Missions use only existing rules and the records in the sample settlements (settlements R1–R3) and the organization records (ORG-01 contractor, ORG-02 security and logistics, ORG-03 volunteer network). **Rewards are described in kind, not as prices:** in the Blackbox Protocol era the GM sets a fee in local currency from the catalogue (A2); in Signal Lost and Dead Zone the GM sets goods, labor or favors from local conditions (A3). No fixed amounts are approved. Every mission offers at least two approaches, and no essential information is gated behind one roll (F15, R02).
+Status: **Core and Signal Lost mission boards approved by project owner 2026-11-25; Dead Zone board nonmechanical setting content approved by project owner 2026-12-14; its pay values and other mechanical content keep their existing classifications.** A mission board presents choices with stakes and deadlines, never forced quests (F26). Players may decline, negotiate or pursue something else, and the world moves on without them (F24). Missions use only existing rules and the records in the sample settlements (settlements R1–R3) and the organization records (ORG-01 contractor, ORG-02 security and logistics, ORG-03 volunteer network). **Rewards are described in kind, not as prices:** in the Blackbox Protocol era the GM sets a fee in local currency from the catalogue (A2); in Signal Lost and Dead Zone the GM sets goods, labor or favors from local conditions (A3). No fixed amounts are approved. Every mission offers at least two approaches, and no essential information is gated behind one roll (F15, R02).
 
 Columns: **Where**, **Client**, **The job**, **Stakes and deadline**, **Approaches**, **Pay in kind**.
 
@@ -415,6 +415,8 @@ These suggestions apply to the Core examples only; the Signal Lost and Dead Zone
 | B-10 | Hollis Gap | Mill owner | Find why dam output dips at night | Mill contracts at risk | Instrument the dam, interview crew, review logs | Fee, tools |
 
 ## Core mission resolution notes (GM-facing draft, 2026-11-25)
+Status: **Nonmechanical narrative content approved by project owner 2026-12-14. Mechanical resolution requirements and procedures keep their existing classifications.**
+
 These are **optional, illustrative world-state outcomes**, not predetermined solutions. No new skill checks, reward amounts, permissions or mandatory quests are introduced. On refusal, advance the relevant deadline and faction/settlement situation using the established world-update procedure (F24). A partial success should preserve something important while leaving a credible unresolved cost. Players may use any occupation and alternative approaches.
 
 | Mission | Success | Partial success | Failure | Declined / ignored | Access, hazard and noncombat guidance |
@@ -447,6 +449,8 @@ These are **optional, illustrative world-state outcomes**, not predetermined sol
 | S-10 | Hollis Gap | Mountain rescue | Reach a stranded vehicle on the pass | Cold night coming | Climb, tow, send a radio team | Goodwill, supplies |
 
 ## Signal Lost mission resolution notes (GM-facing draft, 2026-11-25)
+Status: **Nonmechanical narrative content approved by project owner 2026-12-14. Mechanical resolution requirements and procedures keep their existing classifications.**
+
 These are optional consequences under the existing F24 world-update rules, not fixed plot outcomes. Any occupation may participate; suggested skills are examples, not gates. Rewards depend on real local stock and negotiated obligations; **no automatic access, authority or new currency values** are granted.
 
 | Mission | Useful skills (examples only) | Success | Partial success | Failure | Ignored / declined | Access and noncombat guidance |
