@@ -34,7 +34,7 @@ Descriptions are in [Comparative Design Candidate Reference](Comparative%20Desig
 |---|---|---|---|
 | CWB-003 | Partially supported | Dead Zone regional formation and settlement origins carry history forward; Signal Lost records the world Dead Zone inherits. Corporate, supplier and settlement consequences are still open | Residual sits with WB-018 (IDP-04), WB-011 (IDP-06), WB-008 and WB-009 (IDP-08) |
 | CWB-011 | Partially supported | The Americas dossiers and the expanded public history give ordinary social and institutional context; other regions are thin. Real-world accuracy has not been independently checked | Coverage sits with WB-005 (IDP-03); accuracy review is E-05 |
-| CWB-012 | Already supported | All 290 public dossier entries found by ID carry a REAL, FICTIONAL or MIXED label, and all 40 dated headings of the expanded history are labeled | No change. Entry-by-entry accuracy was not checked |
+| CWB-012 | Already supported | 294 entries carry a REAL, FICTIONAL or MIXED label: 290 territorial dossier entries and four regional entries (CBREG-R01, CBREG-R02, CAREG-R01, CAREG-R02); 40 principal dated headings are labeled | Accounting corrected 2026-12-15 after independent verification. Labels are not evidence of factual accuracy; accuracy was not checked |
 | CWB-016 | Partially supported | Public, GM-only and discoverable layers already appear (Corporate History site-information and public record passages) but were not stated as one setting rule | Layers added to Canon Authority Record section 5; pending verification |
 | CWB-019 | Already supported | Historical Continuity and Global Stress Doctrine; approved decisions state no single definitive cause; Signal Lost presents differing survivor accounts | No change |
 | CWB-030 | Partially supported | Field standard (Canon Authority Record section 9, now with supporting references and dependencies) applied to the records reconciled in Stage A in `Core History.md` | Stage A portion complete, pending verification. Records of later packages receive it when developed |
@@ -44,7 +44,7 @@ Descriptions are in [Comparative Design Candidate Reference](Comparative%20Desig
 
 | Stage | Package | ID | Status |
 |---|---|---|---|
-| A | IDP-01 | WB-003 | Stage A obligations complete: foundations, figures, E-01, E-02, E-03, E-06 applied; pending verification. E-05 open (prepublication) |
+| A | IDP-01 | WB-003 | Stage A obligations complete: foundations, figures, E-01, E-02, E-03, E-06 applied; guardrail authority G-01 to G-09 recorded 2026-12-15 (SA-IV-002); pending verification. E-05 open (prepublication) |
 | A | IDP-01 | WB-004 | Stage A obligations complete: record pairs and the manuscript reconciled; pending verification |
 | A | IDP-01 | WB-016 | Approved names applied; pending verification. External name screening is a prepublication requirement, not done |
 | A | IDP-01 | WB-017 | **Partly resolved**: corporate rename scan complete; framework merge depends on IDP-13 |
@@ -52,14 +52,14 @@ Descriptions are in [Comparative Design Candidate Reference](Comparative%20Desig
 | A | IDP-01 | OD-1 | Implemented for approved items; pending verification |
 | A | IDP-01 | OD-2 | Implemented: dossiers, record pairs, manuscript and names reconciled; pending verification |
 | A | IDP-01 | OD-10 | C-03 to C-06 implemented, pending verification; C-07 depends on IDP-13; other items keep their Owner Review dispositions |
-| A | IDP-02 | WB-001 | **Resolved 2026-12-14**, pending Codex verification |
+| A | IDP-02 | WB-001 | Reported resolved 2026-12-14; independent verification found one remaining disclosure (SA-IV-001). **Remediated 2026-12-15 — pending independent targeted reverification** |
 | A | IDP-02 | CWB-003 | **Partially supported** (see assessments) |
 | A | IDP-02 | CWB-011 | **Partially supported** (see assessments) |
 | A | IDP-02 | CWB-012 | **Already supported** (see assessments) |
-| A | IDP-02 | CWB-016 | **Partially supported**: layers recorded; pending verification |
+| A | IDP-02 | CWB-016 | **Partially supported**: layers recorded; retrospective-voice rule added with SA-IV-001. **Remediated 2026-12-15 — pending independent targeted reverification** |
 | A | IDP-02 | CWB-019 | **Already supported** (see assessments) |
 | A | IDP-02 | CWB-049 | **Partially supported**: statement kinds recorded; pending verification |
-| A | IDP-02 | OD-7 | Implemented; pending verification |
+| A | IDP-02 | OD-7 | Implemented; verification found one remaining disclosure (SA-IV-001). **Remediated 2026-12-15 — pending independent targeted reverification** |
 | B | IDP-03 | WB-005 | Open; not started |
 | B | IDP-03 | WB-012 | Open; not started |
 | B | IDP-03 | CWB-001 | Not assessed: stage not authorized |
@@ -202,6 +202,8 @@ WB-004 and OD-2 described the 16 organizational dossiers as awaiting author revi
 
 WB-001 was also incomplete: the same kind of later-era disclosure existed in `Corporate History.md` and `Signal Lost History.md`. All instances found were corrected.
 
+That statement was too strong. Independent verification on 2026-12-15 found a further disclosure in `Signal Lost History.md` (SA-IV-001). It is recorded below as a deficiency found in verification and as remediated pending targeted reverification. The original verification finding is kept as evidence.
+
 ## Separate concern
 
 The repository is public. GM markers do not control access.
@@ -234,14 +236,36 @@ No statistic, occupation, relationship, history, procedure, value, outcome, paym
 
 Name substitutions outside frozen documents: `Adventures/Solo Adventures.md` (Ruth Harless), `History/Core History.md`, `History/Corporate History.md` (Institute officer: Judith Ambler). "No relation" notes that existed only because of the old surnames were removed or reworded.
 
-**Judith determination.** Two people. The councilor is a Pittsburgh municipal figure (Campaign Management, starting locations). The officer is the Halden Institute chief operating officer who leads Institutional Continuity, born 1962. No record links them. No record states outright that they are different people, so this rests on their roles and places.
+**Judith determination (2026-12-14 implementation judgment; owner-confirmed 2026-12-15).** Two people. The councilor is a Pittsburgh municipal figure (Campaign Management, starting locations). The officer is the Halden Institute chief operating officer who leads Institutional Continuity, born 1962. No record links them. No record states outright that they are different people, so this rests on their roles and places.
+
+## Independent verification and targeted remediation, 2026-12-15
+
+Codex verified the principal Stage A implementation and found two substantive deficiencies. Neither counts as resolved until Codex reverifies.
+
+| ID | Finding | Status |
+|---|---|---|
+| SA-IV-001 | Future-era disclosure in `Signal Lost History.md` (line 161 and four related passages) | **Remediated 2026-12-15 — pending independent targeted reverification** |
+| SA-IV-002 | Contradictory approval declarations for the nine editorial guardrails | **Remediated 2026-12-15 — pending independent targeted reverification** |
+
+| ID | Administrative update | Status |
+|---|---|---|
+| SA-ADM-001 | Judith identity: owner confirmation 2026-12-15 recorded; my earlier judgment kept as history | Done |
+| SA-ADM-002 | Guardrail authority for all nine; G-07 approved 2026-12-15 | Done through SA-IV-002 |
+| SA-ADM-003 | CWB-012 accounting: 290 + 4 = 294 labeled entries | Done |
+| SA-ADM-004 | Earlier "all disclosures corrected" statements corrected; WB-001, OD-7, CWB-016 updated | Done |
+| SA-ADM-005 | Dependencies preserved, no closure declared | Done |
+
+Owner decisions of 2026-12-15: G-07 approved with its complete wording; W-01 confirmed. Both are in [Stage A Owner Review](Stage%20A%20Owner%20Review.md).
+
+**Historical preservation limitation.** Codex could not reproduce my population of 51 non-verbatim Core History lines and examined a broader set of 242 lines instead. It found no consequential content loss in the lines examined. This is not a verified 51-of-51 reconciliation and not exhaustive proof of semantic equivalence.
 
 ## Stage A accounting (16 items)
 
 | Category | Items |
 |---|---|
 | Fully resolved and independently verified | None |
-| Stage A obligations complete or already supported, awaiting verification | WB-001, WB-003, WB-004, WB-016, CWB-012, CWB-016, CWB-019, CWB-049, OD-1, OD-2, OD-7 |
+| Remediated, pending independent targeted reverification | WB-001, OD-7, CWB-016 (SA-IV-001); WB-003, WB-004 (SA-IV-002) |
+| Stage A obligations complete or already supported, awaiting verification | WB-016, CWB-012, CWB-019, CWB-049, OD-1, OD-2 |
 | Stage A portion complete, remainder in later packages | WB-017, CWB-003, CWB-011, CWB-030, OD-10 |
 | Outstanding on owner decisions | None |
 | Intentionally unresolved mysteries | Listed in the Owner Review; not items |

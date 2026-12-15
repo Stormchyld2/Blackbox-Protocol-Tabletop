@@ -2,11 +2,13 @@
 
 **GM ONLY — BEGIN**
 
-Updated 2026-12-14 after your final reconciliation directive.
+Updated 2026-12-15 after independent verification and your targeted remediation directive.
 
 ## 1. Open decisions
 
-None for Stage A. Your final reconciliation directive answered the four questions asked here. Please check one determination: the two "Judith Vale" records were treated as two people, Judith Amsel (Pittsburgh councilor) and Judith Ambler (Halden officer). No record links them or states that they differ.
+None for Stage A. On 2026-12-15 you resolved the last two questions from independent verification: G-07 is approved, and Judith Amsel and Judith Ambler are confirmed as separate canonical characters.
+
+**W-01 history.** On 2026-12-14 I treated the two "Judith Vale" records as two people, from their roles and places, and asked you to check. That was my implementation judgment. Your 2026-12-15 confirmation is the approval. Codex verified the implementation.
 
 | ID | Old | New |
 |---|---|---|
@@ -17,6 +19,15 @@ None for Stage A. Your final reconciliation directive answered the four question
 | W-04 | Dana Okafor | Dana Holloway |
 
 External name screening has not been done.
+
+### Decisions added 2026-12-15
+
+| Item | Decision |
+|---|---|
+| G-07 | Approved in its complete wording ("where possible" kept); E-05 remains in effect |
+| W-01 | Judith Amsel (Pittsburgh municipal councilor) and Judith Ambler (Halden Institute chief operating officer) confirmed as separate characters |
+| G-01 to G-09 | Individual authority recorded in `Core History.md`, "Editorial guardrails"; the earlier blanket attribution of all nine to A-01 was inaccurate |
+| G-06 | The 2026 timeline statement applies to the Core baseline only |
 
 ## 2. Decisions recorded 2026-12-14
 
@@ -29,7 +40,7 @@ External name screening has not been done.
 | E-04 | Close after verification | Verified: no mechanics added |
 | E-05 | Regional research and sensitivity review | Open prepublication requirement; not done |
 | E-06 | One authoritative GM Secret History | Applied: Core History, GM Secret History |
-| A-01 | Approved disposition of the manuscript | Stage A portion complete; later-stage obligations: IDP-03, IDP-04, IDP-15 |
+| A-01 | Approved disposition of the manuscript | Stage A portion complete; later-stage obligations: IDP-03, IDP-04, IDP-15. It covers the guardrails G-03 and G-06 only; the other seven rest on their own authority |
 | A-02 | Consolidate overlapping records | Done for Stage A, including the manuscript lists |
 | A-03 | One library of frameworks, distinct premises | Direction recorded for IDP-13 (Stage C) |
 | W-01 to W-04 | Rename | Applied |

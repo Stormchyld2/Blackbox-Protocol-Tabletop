@@ -18,7 +18,7 @@ Established 2026-12-14 under IDP-01 and IDP-02 (owner decisions OD-1, OD-2, OD-5
 |---|---|---|
 | Core approved decisions, identity, firewall | `History/Core History.md`, "Core setting canon — approved decisions" | Moderate Divergence; Historical Continuity and Global Stress Doctrine |
 | World history to 1 January 2026 (public) | `Core History.md`, "The World Before 2026" and the public country dossiers | HW-02 to HW-07 public companions |
-| The GM's underlying truth | Approved Core decisions above, then the GM Secret History in `Core History.md` (the single controlling Secret History; only its section 20 foundations and named figures are approved) | HW-02 to HW-07 GM histories (working canon) |
+| The GM's underlying truth | Approved Core decisions above, then the GM Secret History in `Core History.md` (the single controlling Secret History; only its section 20 foundations, named figures and the nine editorial guardrails are approved, the guardrails each on its own authority) | HW-02 to HW-07 GM histories (working canon) |
 | Countries and regions | `Core History.md` G01 to G03 dossiers (Americas); regional lenses elsewhere | Campaign Management, "World regions and agency" (proposed) |
 | People | `Core History.md`, "People of Note" | "Regional leadership and biographical standard" |
 | Heritage Ranch public history | `Core History.md`, "Places of History" | People of Note |
@@ -37,7 +37,7 @@ Established 2026-12-14 under IDP-01 and IDP-02 (owner decisions OD-1, OD-2, OD-5
 | Public country dossiers, public companions | Mixed approved fiction and verified context | Controlling |
 | "In depth" histories (World Before 2026, People of Note, Places, How People Live) | Expanded drafts; earlier summaries consolidated into them (A-02) | Controlling for their subjects; approved records govern over them |
 | "A History of the Divergent World" (inside `Core History.md`) | Proposed for editorial approval | Remainder is Proposed; approved portions moved to controlling records (A-01) |
-| GM Secret History | Controlling Secret History (E-06); foundations and named figures approved 2026-12-14 | Approved where stated; otherwise proposed |
+| GM Secret History | Controlling Secret History (E-06); foundations and named figures approved 2026-12-14; nine editorial guardrails approved on individually recorded authority (G-07 on 2026-12-15) | Approved where stated; otherwise proposed |
 | HW-02 to HW-07 GM histories | Working canon under delegated development | Supporting |
 | HW-10 | Planning notes | Not canon |
 | Master historical timeline | Index; open verification exceptions | Index only |
@@ -82,6 +82,8 @@ Era names and the existence of three eras are public product information. Events
 
 `Signal Lost History.md` and `Dead Zone History.md` hold history across many dates. Their public passages are public in the world at their own dates. They are not handouts: a player edition must be filtered by date.
 
+These histories are written in a retrospective historian's voice. A passage that reports how records or accounts turn out after the date it describes (for example that a document survives into a later era) is later-era knowledge. The date-appropriate fact stays public; the later-era statement goes in a GM note.
+
 ### Kinds of information
 
 | Kind | Meaning | How to mark |
@@ -107,6 +109,10 @@ Existing detail: `Corporate History.md` on layers of site information and on pub
 An institution's position, a witness's testimony, a public interpretation, an allegation, internal correspondence and a rumor are evidence inside the world. Attribute each one. None changes the authoritative fact, which comes from the controlling source in section 2.
 
 GM markers label audience. They do not restrict access: this repository is public. That is recorded as a separate confidentiality concern for the owner.
+
+### Editorial guardrail authority
+
+The nine guardrails in the GM Secret History (`Core History.md`, "Editorial guardrails") each rest on their own authority, recorded there: six on existing approved authority, two on the A-01 authorization (G-03, G-06) and one (G-07, regional specificity) on the owner's approval of 2026-12-15. The statement in G-06 that the timeline ends at the start of 2026 applies to the Core baseline only.
 
 ## 6. Chronology (OD-5)
 

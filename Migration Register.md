@@ -3143,3 +3143,6 @@ Approval classifications, historical comparison limits, playtesting requirements
 
 
 **Stage A final reconciliation (2026-12-14).** Second owner-authorized limited freeze exception: approved character name substitutions in `Game Master/Campaign Management.md` (Judith Amsel, Dana Holloway, Sheriff Helen Stallard, Ruth Harless). Under the existing status exception, approval status lines for C-05, C-06 and the expanded C-03. No mechanics, values or procedures changed, so the rules revision date is unchanged. Detail in [Development Register](Development%20Register.md).
+
+
+**Stage A targeted remediation (2026-12-15).** Disclosure corrections in `History/Signal Lost History.md`, guardrail authority and status declarations, and register updates, after independent verification. No frozen mechanical document changed; the rules revision date is unchanged. Detail in [Development Register](Development%20Register.md).

@@ -158,7 +158,13 @@ In west-central Texas, the community still called **Heritage Ranch** by many nei
 
 When the strain arrives, the Settlement is unusually well placed. The original 135-acre cattle ranch, bought by Elias Mercer in 2008 expressly to build a survivalist compound, has a working herd, gardens, food storage, workshops, fuel reserves, trained members and a disciplined internal structure. In 2031 and 2032, Nathan Mercer's transport crews deliver food and water to neighbours during outages, and Rebecca Mercer's family programmes run emergency childcare and schooling. Many neighbours are grateful, and the gratitude is genuine.
 
-The record also shows the beginning of what the historian calls **protected dependency**. Help is offered freely the first time. The second time, it comes with a request: a few hours of labour, a share of a harvest, permission for Settlement vehicles to cross a property. By 2033, some agreements require recognition of Settlement adjudication in disputes. A neighbour who declines is rarely threatened; they simply stop receiving help. Nathan and Rebecca present every restriction as necessary protection in an emergency. Elias, now in his late sixties and no longer in practical control, objects in private letters that survive into the Dead Zone era.
+The record also shows the beginning of what the historian calls **protected dependency**. Help is offered freely the first time. The second time, it comes with a request: a few hours of labour, a share of a harvest, permission for Settlement vehicles to cross a property. By 2033, some agreements require recognition of Settlement adjudication in disputes. A neighbour who declines is rarely threatened; they simply stop receiving help. Nathan and Rebecca present every restriction as necessary protection in an emergency. Elias, now in his late sixties and no longer in practical control, objects in private letters.
+
+**GM ONLY — BEGIN**
+
+**Later-era note (disclosure boundary):** Elias's private letters survive into the Dead Zone era.
+
+**GM ONLY — END**
 
 **The South Granary Dispute (proposed, 2033).** In the autumn of 2033, a quarrel inside the Settlement council over whether grain reserved for members may be distributed to unaffiliated families becomes public. A relief convoy leaves the South Granary bound for displaced families on the county road. What happened to it is disputed: the official account says it was turned back for its own safety after reports of raiders; two drivers later said they were ordered to return because the recipients had refused membership terms; a third account says part of the load was delivered and part was diverted. Jonah Price's quartermaster ledger for that month, if it can be found, would settle at least the quantities. It is the first of many Heritage incidents whose truth depends on which records survive.
 
@@ -195,7 +201,13 @@ The Calder County records are among the best preserved of the era, because the c
 
 Elias Mercer dies in 2034, at about seventy (working date; 2033–2035 permitted if the era chronology requires). His death is a public event in the county, and the way it is remembered is one of the era's sharpest historical disputes.
 
-Rebecca's memorial addresses present her father as the visionary author of a disciplined new order and quote his sermons on work, faith and preparation. They omit his insistence on voluntary membership. Nathan invokes his father's logistical competence and his duty to defend the community. A minority of original members, among them former school administrator **Mara Ellis**, preserve a different account: that Elias spent his last years objecting to the direction of the Settlement, and that his letters say so. The original **HERITAGE RANCH** sign, by later oral accounts, was kept in private storage. Its whereabouts are disputed.
+Rebecca's memorial addresses present her father as the visionary author of a disciplined new order and quote his sermons on work, faith and preparation. They omit his insistence on voluntary membership. Nathan invokes his father's logistical competence and his duty to defend the community. A minority of original members, among them former school administrator **Mara Ellis**, preserve a different account: that Elias spent his last years objecting to the direction of the Settlement, and that his letters say so.
+
+**GM ONLY — BEGIN**
+
+**Later-era note (disclosure boundary):** The original **HERITAGE RANCH** sign, by later oral accounts, was kept in private storage. Its whereabouts are disputed.
+
+**GM ONLY — END**
 
 ### Everyday life in the patchwork
 
@@ -395,7 +407,13 @@ The era is experienced very differently by age.
 
 - **People who were adults in the Core era** carry the memory of a world that worked. Many of them spend the era trying to restore it; some spend it mourning; some reinvent themselves entirely. Their skills from before are real but often mismatched to what the era demands.
 - **People who were children in the Core era** come of age during the Unravelling. They are often the most adaptable, learning both the old world's knowledge from their parents and the new world's skills from necessity.
-- **Children born during Signal Lost** know nothing else. By 2046 the oldest of them are fifteen. They are the first native generation of the Dead Zone era.
+- **Children born during Signal Lost** know nothing else.
+
+**GM ONLY — BEGIN**
+
+**Later-era note (disclosure boundary):** By 2046 the oldest children born during Signal Lost are fifteen. They are the first native generation of the Dead Zone era.
+
+**GM ONLY — END**
 
 ### Knowledge and learning
 
@@ -407,7 +425,13 @@ People argue about what the era means. Some see judgment, some see a test, some 
 
 ### Hope
 
-The historian's last observation about the era is the one most often forgotten in Dead Zone: Signal Lost is also a history of people keeping each other alive. Mutual aid is the most common response to disaster in the record, not violence. Councils that publish their ledgers, clinics that treat everyone, crews that keep the water running without pay, villages that share their catch and teachers who hold class in a basement by lamplight are as much a part of this history as checkpoints and raids. Reconstruction is possible. The era's ending is not written in stone, and the Dead Zone that follows has room for recovery as well as for regimes.
+The historian's last observation about the era is that Signal Lost is also a history of people keeping each other alive. Mutual aid is the most common response to disaster in the record, not violence. Councils that publish their ledgers, clinics that treat everyone, crews that keep the water running without pay, villages that share their catch and teachers who hold class in a basement by lamplight are as much a part of this history as checkpoints and raids. Reconstruction is possible. The era's ending is not written in stone.
+
+**GM ONLY — BEGIN**
+
+**Later-era note (disclosure boundary):** This observation is the one most often forgotten in Dead Zone, and the Dead Zone that follows has room for recovery as well as for regimes.
+
+**GM ONLY — END**
 
 ---
 
@@ -423,7 +447,7 @@ A Signal Lost or Dead Zone campaign can use the era's surviving records as evide
 | Ration agreements and the Settlement Compact | Terms that different parties remember differently. |
 | School exercise books and curricula | What children were taught, and how that changed. Mara Ellis's records document Heritage's changes. |
 | Elias Mercer's letters and sermons | His objections to the Settlement's direction, contradicting official histories. |
-| The original HERITAGE RANCH sign | Physical evidence that the institution once understood itself differently. Whereabouts disputed. |
+| The original HERITAGE RANCH sign | Physical evidence that the institution once understood itself differently. |
 | Road permits and convoy tickets | Who could travel where, and under whose authority. |
 | Maintenance notebooks | How a grid, dam or water plant was kept running, and by whom. |
 | Personal diaries and oral testimony | Everyday life, and accounts that official records omit. |

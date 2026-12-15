@@ -7866,15 +7866,15 @@ Each original line is assigned exactly one primary reconciliation destination be
 
 **Audience:** Game Masters and setting developers only  
 **Era:** Core, January 2026 baseline; compatible with Signal Lost and Dead Zone  
-**Status:** The single controlling GM Secret History (owner decision E-06, 2026-12-14). The foundations in section 20 and the named figures noted in sections 3.1 and 16 are approved. All other passages keep their proposed or working status. The HW histories supply supporting detail and do not override it. Eventual GM publications may summarise it and distribute relevant parts; that presentation does not divide its authority. No game mechanics are modified.
+**Status:** The single controlling GM Secret History (owner decision E-06, 2026-12-14). The foundations in section 20, the named figures noted in sections 3.1 and 16 and the nine editorial guardrails are approved, the guardrails each on the separate authority recorded under "Editorial guardrails". All other passages keep their proposed or working status. The HW histories supply supporting detail and do not override it. Eventual GM publications may summarise it and distribute relevant parts; that presentation does not divide its authority. No game mechanics are modified.
 **Spoilers:** Contains the intended truth behind central historical mysteries.
 
 **Reference record**
 
 | Field | Content |
 |---|---|
-| ID | F-01 to F-13; N-01 to N-06 |
-| Status | Controlling GM Secret History; foundations, named figures and editorial guardrails approved; other passages proposed or working |
+| ID | F-01 to F-13; N-01 to N-06; G-01 to G-09 |
+| Status | Controlling GM Secret History; foundations, named figures and the nine editorial guardrails approved, each on its own recorded authority; other passages proposed or working |
 | Era and date applicability | Core baseline 1 January 2026, with history from 1962 |
 | Provenance | FICTIONAL setting history set against REAL events |
 | Audience | Restricted GM |
@@ -8315,7 +8315,25 @@ These are fictional setting figures. The people in this table are approved with 
 
 ## Editorial guardrails
 
-Approved by the owner, 2026-12-14 (A-01).
+The nine guardrails below keep their original wording. They are not all approved by one decision. Each rests on the authority in this table (authority record corrected 2026-12-15 after independent verification).
+
+| ID | Guardrail | Controlling authority | Basis |
+|---|---|---|---|
+| G-01 | Keep the real world recognizable | Approved Moderate Divergence Standard | Existing approved authority |
+| G-02 | Make alternate-history consequences traceable | Approved Moderate Divergence implementation requirements | Existing approved authority |
+| G-03 | Do not assign collective moral alignment | F-12 and the specific A-01 authorization | Prior owner authorization |
+| G-04 | Distinguish established facts from allegations | Creator direction dated 2026-11-28 and established evidence classifications | Existing approved authority |
+| G-05 | Do not make Blackbox omnipotent | F-11 and creator direction prohibiting a universal hidden controller | Existing approved authority |
+| G-06 | Protect player agency | F-13 and approved open-world longevity; the specific A-01 authorization | Prior owner authorization |
+| G-07 | Respect regional specificity | Explicit owner approval dated 2026-12-15, supported by E-05 | Explicit approval, 2026-12-15 |
+| G-08 | Preserve era independence | Approved open-world longevity, the historical continuity doctrine and existing campaign initialization provisions | Existing approved authority |
+| G-09 | Avoid unapproved mechanics | AGENTS.md, the Mechanical Rules Freeze and existing setting-development restrictions | Existing approved authority |
+
+Six rest on existing approved authority (G-01, G-02, G-04, G-05, G-08, G-09), two on the earlier A-01 authorization (G-03, G-06) and one on the 2026-12-15 approval (G-07). The assignment of G-06 to the second group is my reading of the verification table.
+
+**G-06 scope.** "The timeline ends at the start of 2026" describes the Core historical baseline. It does not invalidate, supersede or remove the approved Signal Lost and Dead Zone historical records.
+
+**G-07.** Approved on 2026-12-15 in its complete wording below. "Where possible" stays: review by people familiar with the cultures depicted is a standing quality objective, not a condition that blocks development. The E-05 regional research and sensitivity review requirement remains in effect.
 
 1. **Keep the real world recognizable.** Geography, national identities, languages, cultures, and most major historical events remain intact unless a specific divergence is documented.
 2. **Make alternate-history consequences traceable.** Significant changes should follow from decisions, institutions, economic incentives, technological limits, and earlier events.
@@ -8675,7 +8693,7 @@ Develop compromised individuals and overlapping informal networks at multiple le
 |---|---|
 | Historical conventions; 1960 and 1992 material; contractor-economy detail; research entry points | [The World Before 2026](#blackbox-protocol-the-world-before-2026) |
 | Heritage Ranch public history | [Places of History](#blackbox-protocol-places-of-history) |
-| Editorial guardrails | GM Secret History |
+| Editorial guardrails | GM Secret History (each on its own authority) |
 | People and places lists | [People of Note](#blackbox-protocol-people-of-note) and [Places of History](#blackbox-protocol-places-of-history) |
 
 **Reference record**
