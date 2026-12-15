@@ -8410,7 +8410,7 @@ No single definitive cause of global collapse is established. The open questions
 |---|---|
 | Trigger and scope of Signal Lost and Dead Zone | Closed: the multi-causal doctrine governs; no single cause |
 | Names and charts for Cindrix, Veydran, Vantrell and other factions | Closed: the authoritative corporate records govern |
-| Existing NPCs and location lore | Closed 2026-12-14: approved replacement names applied; pending verification |
+| Existing NPCs and location lore | Closed 2026-12-14: approved replacement names applied; independently verified 2026-12-15 |
 | Mechanics | Closed: this document adds none |
 | Regional history research and sensitivity review | Open: a prepublication requirement, not yet done |
 | One chapter or distributed | Closed: one authoritative Secret History here; publications may summarise and distribute it |

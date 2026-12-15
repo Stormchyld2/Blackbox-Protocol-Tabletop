@@ -3146,3 +3146,5 @@ Approval classifications, historical comparison limits, playtesting requirements
 
 
 **Stage A targeted remediation (2026-12-15).** Disclosure corrections in `History/Signal Lost History.md`, guardrail authority and status declarations, and register updates, after independent verification. No frozen mechanical document changed; the rules revision date is unchanged. Detail in [Development Register](Development%20Register.md).
+
+**Stage A formal closure (2026-12-15).** Owner-approved closure of Stage A, IDP-01 and IDP-02 after independent Codex verification (PASS). Administrative only. No mechanical document changed; the Mechanical Rules Freeze remains active and the rules revision date is unchanged. Stage B is not authorized or started. Detail in [Development Register](Development%20Register.md).

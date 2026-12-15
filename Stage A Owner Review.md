@@ -2,7 +2,7 @@
 
 **GM ONLY — BEGIN**
 
-Updated 2026-12-15 after independent verification and your targeted remediation directive.
+Updated 2026-12-15. Stage A formally closed with your approval of 2026-12-15 (IDP-01 and IDP-02 closed). Stage B has not started and needs separate authorization.
 
 ## 1. Open decisions
 

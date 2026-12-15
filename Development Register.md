@@ -6,7 +6,7 @@ The single register for the Integrated Development Plan authorized 2026-12-14. F
 
 - **Mechanical baseline:** `738be8485fd271fb879d111704902dc27a101525`. Mechanical Rules Freeze active.
 - **Assessment record:** `acc44d5e2bb07fca2e58edac2e603fe396134551`.
-- **Current stage:** A. No later stage is authorized to start until the owner approves Stage A closure.
+- **Current stage:** Stage A formally closed with owner approval dated 2026-12-15 (IDP-01 and IDP-02 closed). Stage B awaits separate owner authorization and has not started. Mechanical Rules Freeze active. Closure covers the Stage A obligations; findings with later-package dependencies stay open as listed below.
 - **IDP-16:** scheduled after Stage C and independent verification, before Stage D. Needs separate execution authorization. Destination `Cindrix-TTRPG-Foundation`. Blackbox stays the authoritative source. Not started.
 
 ## Approved owner decisions
@@ -35,10 +35,10 @@ Descriptions are in [Comparative Design Candidate Reference](Comparative%20Desig
 | CWB-003 | Partially supported | Dead Zone regional formation and settlement origins carry history forward; Signal Lost records the world Dead Zone inherits. Corporate, supplier and settlement consequences are still open | Residual sits with WB-018 (IDP-04), WB-011 (IDP-06), WB-008 and WB-009 (IDP-08) |
 | CWB-011 | Partially supported | The Americas dossiers and the expanded public history give ordinary social and institutional context; other regions are thin. Real-world accuracy has not been independently checked | Coverage sits with WB-005 (IDP-03); accuracy review is E-05 |
 | CWB-012 | Already supported | 294 entries carry a REAL, FICTIONAL or MIXED label: 290 territorial dossier entries and four regional entries (CBREG-R01, CBREG-R02, CAREG-R01, CAREG-R02); 40 principal dated headings are labeled | Accounting corrected 2026-12-15 after independent verification. Labels are not evidence of factual accuracy; accuracy was not checked |
-| CWB-016 | Partially supported | Public, GM-only and discoverable layers already appear (Corporate History site-information and public record passages) but were not stated as one setting rule | Layers added to Canon Authority Record section 5; pending verification |
+| CWB-016 | Partially supported | Public, GM-only and discoverable layers already appear (Corporate History site-information and public record passages) but were not stated as one setting rule | Layers added to Canon Authority Record section 5; Stage A disclosure obligations independently verified by Codex, 2026-12-15. Overall disposition stays partially supported |
 | CWB-019 | Already supported | Historical Continuity and Global Stress Doctrine; approved decisions state no single definitive cause; Signal Lost presents differing survivor accounts | No change |
-| CWB-030 | Partially supported | Field standard (Canon Authority Record section 9, now with supporting references and dependencies) applied to the records reconciled in Stage A in `Core History.md` | Stage A portion complete, pending verification. Records of later packages receive it when developed |
-| CWB-049 | Partially supported | Corporate History already separates allegations, correspondence, testimony and confirmed GM facts; Signal Lost has an era-knowledge table | Kinds of statement extended in Canon Authority Record section 5; pending verification |
+| CWB-030 | Partially supported | Field standard (Canon Authority Record section 9, now with supporting references and dependencies) applied to the records reconciled in Stage A in `Core History.md` | Stage A portion complete and independently verified (Codex, 2026-12-15). Records of later packages receive it when developed |
+| CWB-049 | Partially supported | Corporate History already separates allegations, correspondence, testimony and confirmed GM facts; Signal Lost has an era-knowledge table | Kinds of statement extended in Canon Authority Record section 5; Stage A obligations independently verified (Codex, 2026-12-15) |
 
 ## Items
 
@@ -52,14 +52,14 @@ Descriptions are in [Comparative Design Candidate Reference](Comparative%20Desig
 | A | IDP-01 | OD-1 | Implemented for approved items; independently verified by Codex, 2026-12-15 |
 | A | IDP-01 | OD-2 | Implemented: dossiers, record pairs, manuscript and names reconciled; independently verified by Codex, 2026-12-15 |
 | A | IDP-01 | OD-10 | C-03 to C-06 implemented, independently verified by Codex, 2026-12-15; C-07 depends on IDP-13; other items keep their Owner Review dispositions |
-| A | IDP-02 | WB-001 | Reported resolved 2026-12-14; verification found disclosures (SA-IV-001): the five original passages are independently verified; a residual Jonah Price passage was found and **remediated 2026-12-15 — pending final targeted independent verification** |
+| A | IDP-02 | WB-001 | Reported resolved 2026-12-14; verification found disclosures (SA-IV-001), later remediated. **Resolved and independently verified by Codex, 2026-12-15** |
 | A | IDP-02 | CWB-003 | **Partially supported** (see assessments) |
 | A | IDP-02 | CWB-011 | **Partially supported** (see assessments) |
-| A | IDP-02 | CWB-012 | **Already supported** (see assessments) |
-| A | IDP-02 | CWB-016 | **Partially supported**: layers recorded; retrospective-voice rule added with SA-IV-001; the affected portion is **pending final targeted independent verification** of the residual Jonah Price disclosure |
-| A | IDP-02 | CWB-019 | **Already supported** (see assessments) |
-| A | IDP-02 | CWB-049 | **Partially supported**: statement kinds recorded; pending verification |
-| A | IDP-02 | OD-7 | Implemented; the five original SA-IV-001 passages are independently verified; the residual Jonah Price disclosure was **remediated 2026-12-15 — pending final targeted independent verification** |
+| A | IDP-02 | CWB-012 | **Already supported** (see assessments); independently verified by Codex, 2026-12-15 |
+| A | IDP-02 | CWB-016 | **Partially supported**: layers recorded; retrospective-voice rule added with SA-IV-001. Stage A disclosure obligations independently verified by Codex, 2026-12-15 |
+| A | IDP-02 | CWB-019 | **Already supported** (see assessments); independently verified by Codex, 2026-12-15 |
+| A | IDP-02 | CWB-049 | **Partially supported**: statement kinds recorded; Stage A obligations independently verified by Codex, 2026-12-15 |
+| A | IDP-02 | OD-7 | Stage A implementation independently verified by Codex, 2026-12-15 (SA-IV-001 resolved) |
 | B | IDP-03 | WB-005 | Open; not started |
 | B | IDP-03 | WB-012 | Open; not started |
 | B | IDP-03 | CWB-001 | Not assessed: stage not authorized |
@@ -198,11 +198,11 @@ Descriptions are in [Comparative Design Candidate Reference](Comparative%20Desig
 
 WB-004 and OD-2 described the 16 organizational dossiers as awaiting author review. That was wrong: `History/Core History.md` records that all 16 profiles were approved on 2026-12-09. The retained original draft wording caused the error. At the time of that correction their source reconciliation had not been done.
 
-**Current status (2026-12-14):** all 16 dossiers are approved and their source reconciliation was completed and reported during Stage A, pending independent verification. The two sentences above are the historical finding. The committed assessment is left unchanged as a record.
+**Current status (2026-12-14):** all 16 dossiers are approved and their source reconciliation was completed and reported during Stage A, and independently verified by Codex on 2026-12-15 (the dossier approvals and reconciliation). The two sentences above are the historical finding. The committed assessment is left unchanged as a record.
 
 WB-001 was also incomplete: the same kind of later-era disclosure existed in `Corporate History.md` and `Signal Lost History.md`. All instances found were corrected.
 
-That statement was too strong. Independent verification on 2026-12-15 found a further disclosure in `Signal Lost History.md` (SA-IV-001). It is recorded below as a deficiency found in verification and as remediated pending targeted reverification. The original verification finding is kept as evidence.
+That statement was too strong. Independent verification on 2026-12-15 found a further disclosure in `Signal Lost History.md` (SA-IV-001). It is recorded below as a deficiency found in verification, remediated and then independently verified and resolved. The original verification finding is kept as evidence.
 
 ## Separate concern
 
@@ -242,11 +242,11 @@ Name substitutions outside frozen documents: `Adventures/Solo Adventures.md` (Ru
 
 Second verification (2026-12-15) passed the five original passages, SA-IV-002, the nine guardrails and SA-ADM-001 to 005, and found one residual SA-IV-001 instance (Jonah Price ledgers), remediated the same day. Verification of a Stage A obligation is not closure of a finding that has later-package work.
 
-Codex verified the principal Stage A implementation and found two substantive deficiencies. Neither counts as resolved until Codex reverifies.
+Codex verified the principal Stage A implementation and found two substantive deficiencies. Both were remediated and independently verified. Final verification returned PASS on 2026-12-15.
 
 | ID | Finding | Status |
 |---|---|---|
-| SA-IV-001 | Future-era disclosure in `Signal Lost History.md` (line 161 and four related passages) | The five original passages are independently verified. A residual instance (Jonah Price ledgers, two passages) was identified and **remediated 2026-12-15 — pending final targeted independent verification** |
+| SA-IV-001 | Future-era disclosure in `Signal Lost History.md` (line 161 and four related passages; residual Jonah Price ledger passages found in the second verification) | **Independently verified and resolved** (Codex, 2026-12-15). Original findings kept as evidence |
 | SA-IV-002 | Contradictory approval declarations for the nine editorial guardrails | **Independently verified and resolved** (Codex, 2026-12-15) |
 
 | ID | Administrative update | Status |
@@ -261,14 +261,17 @@ Owner decisions of 2026-12-15: G-07 approved with its complete wording; W-01 con
 
 **Historical preservation limitation.** Codex could not reproduce my population of 51 non-verbatim Core History lines and examined a broader set of 242 lines instead. It found no consequential content loss in the lines examined. This is not a verified 51-of-51 reconciliation and not exhaustive proof of semantic equivalence.
 
+## Formal closure, 2026-12-15
+
+The owner approved formal closure of Stage A after Codex returned PASS. IDP-01: closed. IDP-02: closed. Stage B: awaiting separate owner authorization; not started. Mechanical Rules Freeze: active. Completion of Stage A obligations is not complete resolution of findings with later-package dependencies; those dependencies below are unchanged. Prepublication obligations remain: external fictional-name screening, regional research, cultural sensitivity review and independent historical accuracy review. Repository confidentiality remains a separate owner decision. The 51-line comparison population was not independently reproduced; Codex examined 242 earlier non-verbatim lines and established no consequential loss; exhaustive semantic equivalence was not established. That is an evidence limitation, not a deficiency.
+
 ## Stage A accounting (16 items)
 
 | Category | Items |
 |---|---|
-| Fully resolved and independently verified | None |
-| Pending final targeted verification of the residual Jonah Price disclosure | WB-001, OD-7, CWB-016 (affected portion) |
-| Stage A obligations independently verified (items with later-stage remainders stay open) | WB-003, WB-004, WB-016, OD-1, OD-2 |
-| Complete or already supported, awaiting verification | CWB-012, CWB-019, CWB-049 |
+| Resolved and independently verified | WB-001 |
+| Stage A obligations independently verified; closed for Stage A | OD-7, WB-003, WB-004, WB-016, OD-1, OD-2, CWB-012, CWB-019 |
+| Stage A obligations independently verified; overall candidate partially supported | CWB-016, CWB-049 |
 | Stage A portion complete, remainder in later packages | WB-017, CWB-003, CWB-011, CWB-030, OD-10 |
 | Outstanding on owner decisions | None |
 | Intentionally unresolved mysteries | Listed in the Owner Review; not items |
@@ -293,15 +296,17 @@ E-05 regional research and sensitivity review; external screening of the replace
 
 ## Progress accounting
 
-| Measure (WB findings) | This pass |
+| Measure (WB findings) | Stage A |
 |---|---|
 | Open at start | 17 |
-| Resolved | 0 |
+| Resolved | 1 (WB-001) |
 | New | 0 |
 | Reopened | 0 |
-| Open at end | 17 |
-| Net change | 0 |
+| Open at end | 16 |
+| Net change | -1 |
 
-Candidates assessed: 7 of 100 (2 already supported, 5 partially supported, 0 missing). Stage A is not complete.
+The other findings with Stage A work stay open for later-package or prepublication obligations (WB-003: E-05; WB-016: name screening; WB-017: IDP-13). Verification findings SA-IV-001 and SA-IV-002 were resolved within Stage A and are not counted as separate worldbuilding findings.
+
+Candidates assessed: 7 of 100 (2 already supported, 5 partially supported, 0 missing). Stage A is formally closed (owner approval 2026-12-15); the other 93 candidates belong to later stages and were not assessed.
 
 **GM ONLY — END**
