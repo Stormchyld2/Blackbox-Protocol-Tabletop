@@ -5838,7 +5838,7 @@ The institute has a **Board of Trustees**, an **Executive Director**, a **Resear
 
 **Dr. Elias Renn — director of Strategic Futures; Intervention School leader (proposed; born 1965).** Renn is a gifted scenario analyst who has helped avert legitimate infrastructure failures. He believes conventional decision-makers repeatedly ignore credible warnings. He advocates carefully bounded anticipatory interventions, but has sometimes endorsed off-books analysis or manipulated what decision-makers were told. He has opponents inside his own school who refuse unlawful methods.
 
-**Judith Vale — chief operating officer; Institutional Continuity School leader (proposed; born 1962).** Vale protects archives, staff, endowment stability and the continuity of research programs. She has kept important historical records from being destroyed. She has also used access controls to delay uncomfortable investigations. Her argument is that an institute dismantled in the name of reform cannot help anyone.
+**Judith Ambler — chief operating officer; Institutional Continuity School leader (proposed; born 1962).** Ambler protects archives, staff, endowment stability and the continuity of research programs. She has kept important historical records from being destroyed. She has also used access controls to delay uncomfortable investigations. Her argument is that an institute dismantled in the name of reform cannot help anyone.
 
 **Dr. Anika Shah — research council chair; cross-faction mediator (proposed; born 1974).** A public-health and infrastructure-systems specialist, Shah is respected for methodical analysis. She has worked with Renn on useful emergency models and Calder on ethical safeguards. She resists the idea that institutional factions must become permanent political parties.
 
@@ -5850,7 +5850,7 @@ The institute has a **Board of Trustees**, an **Executive Director**, a **Resear
 
 **Intervention:** Faster action when credible systemic threats are detected, discretion for experts, and preservation of specialized restricted capabilities. Its blind spot is treating uncertainty as permission to override accountability. **Leadership:** Renn, whose own staff includes conscientious dissenters.
 
-**Institutional Continuity:** Protect people, archives, endowment and technical continuity from politically motivated dismantling. Its blind spot is confusing preservation of public-serving capability with preservation of the institute's prestige and authority. **Leadership:** Vale, who sometimes cooperates with Calder to preserve evidence and sometimes with Renn to maintain restricted access.
+**Institutional Continuity:** Protect people, archives, endowment and technical continuity from politically motivated dismantling. Its blind spot is confusing preservation of public-serving capability with preservation of the institute's prestige and authority. **Leadership:** Ambler, who sometimes cooperates with Calder to preserve evidence and sometimes with Renn to maintain restricted access.
 
 **Unaffiliated and cross-aligned personnel:** Shah and many researchers choose positions issue by issue. A trustee may vote for independent audit while supporting narrow classified research. No school commands all its members.
 
@@ -5866,7 +5866,7 @@ Malcolm's death exposed unresolved questions about family authority, institution
 
 ### 2016–2017 — Harrowgate and the Fragmentation Audit
 
-Harrowgate involved a contractor and conduct already established in GM canon; **it is not rewritten as a Cindrix crime**. Institute researchers reacted to the scandal differently. Calder and Margaret saw a case for independent controls; Renn argued that technical systems still required restricted expert operation; Vale feared that careless disclosure would expose legitimate defensive capabilities. The 2017 Fragmentation Audit provided real grounds for inventory reform. No single faction had a complete map of all descendant systems.
+Harrowgate involved a contractor and conduct already established in GM canon; **it is not rewritten as a Cindrix crime**. Institute researchers reacted to the scandal differently. Calder and Margaret saw a case for independent controls; Renn argued that technical systems still required restricted expert operation; Ambler feared that careless disclosure would expose legitimate defensive capabilities. The 2017 Fragmentation Audit provided real grounds for inventory reform. No single faction had a complete map of all descendant systems.
 
 ### January 2026 — The three-file problem
 
@@ -5893,7 +5893,7 @@ This structure gives player characters choices beyond choosing a good or bad sid
 | Halden Holdings LLC, family voting trust, 38% equity and 56% voting power | **New working proposal** | Legal/corporate canon decision; do not present as previously approved |
 | Nine-member Cindrix board and CEO Adrian Renshaw | **Adopted working canon** | Name reconciled in Block 9B |
 | Malcolm, Voss, Ward and Calder leadership succession | **New working proposal** | Institute history |
-| Renn, Vale, Shah, Larkin and current faction leadership | **New working proposal** | Institute cast register |
+| Renn, Ambler, Shah, Larkin and current faction leadership | **New working proposal** | Institute cast register |
 | Port Meridian warning subplot and three-file investigation | **Optional GM hooks** | Must not alter fixed incident responsibility |
 | 1991 Initiative principal private contractor relationship | Established GM direction | 05B / GM Secret History |
 
@@ -5945,7 +5945,7 @@ The 2002 voting trust aggregates the Halden family block's voting instructions a
 
 **Dr. Elias Renn:** A persuasive strategic analyst who believes experts sometimes must act before public institutions recognize danger. **Wants:** Faster prevention of cascading failures. **Fears:** Bureaucratic paralysis. **Leverage:** Specialized models and trusted researchers. **Constraint:** No lawful independent coercive authority. **GM uncertainty:** Whether he withheld dissenting findings or merely limited distribution under valid security rules.
 
-**Judith Vale:** A formidable operations administrator who has preserved records others would have destroyed. **Wants:** Institutional survival and custody of sensitive knowledge. **Fears:** Political retaliation and uncontrolled disclosure. **Leverage:** Archival access, budgets, continuity planning. **Constraint:** Board oversight, audit trails and employment law. **GM uncertainty:** Which restrictions were protective and which concealed wrongdoing.
+**Judith Ambler:** A formidable operations administrator who has preserved records others would have destroyed. **Wants:** Institutional survival and custody of sensitive knowledge. **Fears:** Political retaliation and uncontrolled disclosure. **Leverage:** Archival access, budgets, continuity planning. **Constraint:** Board oversight, audit trails and employment law. **GM uncertainty:** Which restrictions were protective and which concealed wrongdoing.
 
 **Dr. Anika Shah:** A technically rigorous mediator who refuses factional certainty. **Wants:** Replicable evidence and functioning public systems. **Fears:** Scientific work reduced to political allegiance. **Leverage:** Research council review and cross-faction credibility. **Constraint:** Cannot order disclosure of protected records. **GM uncertainty:** Whether a dataset she trusts was selectively curated.
 
@@ -5959,12 +5959,12 @@ These are **schools of thought**, not paramilitary chains of command. Members ma
 |---|---|---|---|---|
 | **Stewardship** (Calder; Margaret sympathetic) | Civilian resilience researchers, ethics staff, some trustees | Audit proposals, grant partnerships, open research, staff credibility | Commission a genuinely independent legacy-contract review | Full transparency vs staged lawful disclosure |
 | **Intervention** (Renn) | Strategic futures analysts, restricted-project veterans, select technical advisers | Modeling expertise, specialized archival interpretations, external technical contacts | Retain a rapid-response research capability with defined authorization | Emergency exceptions vs strict preapproval |
-| **Institutional Continuity** (Vale) | Archivists, operations managers, long-tenured administrators, some donors | Records custody, operational budgets, personnel knowledge | Protect archives and institute solvency through a controlled transition | Preservation of evidence vs excessive secrecy |
+| **Institutional Continuity** (Ambler) | Archivists, operations managers, long-tenured administrators, some donors | Records custody, operational budgets, personnel knowledge | Protect archives and institute solvency through a controlled transition | Preservation of evidence vs excessive secrecy |
 | **Cross-aligned / unaffiliated** (Shah; Larkin institutionally independent) | Scientific reviewers, counsel, junior staff, external collaborators | Replication, ethics opinions, professional networks | Keep scientific and legal standards independent of internal camps | How much trust to place in any faction's leadership |
 
 **Escalation procedure:** A disputed project goes from principal investigator to Research Council; legal/ethics questions go to counsel and committee; spending and mission disputes reach Calder and the trustees; related-party matters require disinterested review. Government-classified records require authorization from their lawful custodians. An officer who bypasses this chain creates an actionable breach, not a magical faction ability.
 
-**Three active 2026 disputes:** (1) A review of Cindrix-linked research procurement, where Thomas wants employee protections and Margaret wants an independent record; (2) access to a 1960s Looking Glass technical memorandum, where Vale cites preservation, Renn cites operational necessity and Calder cites lawful review; (3) whether a continuity model can be shared with municipal emergency planners without exposing restricted architecture. Each dispute can resolve through cooperation, litigation, oversight or failure rather than requiring an evil-faction reveal.
+**Three active 2026 disputes:** (1) A review of Cindrix-linked research procurement, where Thomas wants employee protections and Margaret wants an independent record; (2) access to a 1960s Looking Glass technical memorandum, where Ambler cites preservation, Renn cites operational necessity and Calder cites lawful review; (3) whether a continuity model can be shared with municipal emergency planners without exposing restricted architecture. Each dispute can resolve through cooperation, litigation, oversight or failure rather than requiring an evil-faction reveal.
 
 ## XI. Knowledge boundaries and information access
 
@@ -5976,7 +5976,7 @@ These are **schools of thought**, not paramilitary chains of command. Members ma
 | Daniel | Yes | Public hypotheses, no verified classified access | No established knowledge | No established proof |
 | Calder | Yes | Authorized institutional fragments | Knows there is a restricted lineage, not the entire Initiative | Sees current audit exceptions, incomplete legacy files |
 | Renn | Yes | Technical fragments within his authorized research | Some compartmented technical knowledge | May know of process deviations, not every crime |
-| Vale | Yes | Custody metadata and some restricted files | Archival index, not universal operational clearance | May recognize gaps in the record |
+| Ambler | Yes | Custody metadata and some restricted files | Archival index, not universal operational clearance | May recognize gaps in the record |
 | Shah | Yes | Only research shared with her | No assumed Initiative clearance | Can challenge data provenance |
 | Larkin | Yes | Legal summaries as authorized | Specific legal questions, not blanket access | Formal objections, not full operational files |
 

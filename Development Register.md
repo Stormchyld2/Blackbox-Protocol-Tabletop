@@ -37,21 +37,21 @@ Descriptions are in [Comparative Design Candidate Reference](Comparative%20Desig
 | CWB-012 | Already supported | All 290 public dossier entries found by ID carry a REAL, FICTIONAL or MIXED label, and all 40 dated headings of the expanded history are labeled | No change. Entry-by-entry accuracy was not checked |
 | CWB-016 | Partially supported | Public, GM-only and discoverable layers already appear (Corporate History site-information and public record passages) but were not stated as one setting rule | Layers added to Canon Authority Record section 5; pending verification |
 | CWB-019 | Already supported | Historical Continuity and Global Stress Doctrine; approved decisions state no single definitive cause; Signal Lost presents differing survivor accounts | No change |
-| CWB-030 | Partially supported | Status, audience and controlling sources are recorded; entries have no common field set | Field standard added to Canon Authority Record section 9, applied as records are revised; pending verification |
+| CWB-030 | Partially supported | Field standard (Canon Authority Record section 9, now with supporting references and dependencies) applied to the records reconciled in Stage A in `Core History.md` | Stage A portion complete, pending verification. Records of later packages receive it when developed |
 | CWB-049 | Partially supported | Corporate History already separates allegations, correspondence, testimony and confirmed GM facts; Signal Lost has an era-knowledge table | Kinds of statement extended in Canon Authority Record section 5; pending verification |
 
 ## Items
 
 | Stage | Package | ID | Status |
 |---|---|---|---|
-| A | IDP-01 | WB-003 | Foundations, figures and E-01, E-02, E-06 implemented; E-03 open on names; E-05 open (prepublication). Pending verification |
-| A | IDP-01 | WB-004 | **Partly resolved**: summary and expanded pairs consolidated; manuscript awaits A-01 (Owner Review 1.3) |
-| A | IDP-01 | WB-016 | Awaiting owner: replacement names and freeze exception (Owner Review 1.1, 1.2) |
-| A | IDP-01 | WB-017 | **Partly resolved**: corporate rename scan complete; framework merge is a later-stage dependency (A-03, IDP-13) |
-| A | IDP-01 | CWB-030 | **Partially supported**: field standard recorded, not yet applied across entries |
+| A | IDP-01 | WB-003 | Stage A obligations complete: foundations, figures, E-01, E-02, E-03, E-06 applied; pending verification. E-05 open (prepublication) |
+| A | IDP-01 | WB-004 | Stage A obligations complete: record pairs and the manuscript reconciled; pending verification |
+| A | IDP-01 | WB-016 | Approved names applied; pending verification. External name screening is a prepublication requirement, not done |
+| A | IDP-01 | WB-017 | **Partly resolved**: corporate rename scan complete; framework merge depends on IDP-13 |
+| A | IDP-01 | CWB-030 | **Partially supported**: Stage A records done; later-package records outstanding |
 | A | IDP-01 | OD-1 | Implemented for approved items; pending verification |
-| A | IDP-01 | OD-2 | In progress: dossiers reconciled; manuscript (A-01) and names open |
-| A | IDP-01 | OD-10 | C-03 and C-04 implemented; C-05 to C-07 conditional on names (C-07 also on IDP-13) |
+| A | IDP-01 | OD-2 | Implemented: dossiers, record pairs, manuscript and names reconciled; pending verification |
+| A | IDP-01 | OD-10 | C-03 to C-06 implemented, pending verification; C-07 depends on IDP-13; other items keep their Owner Review dispositions |
 | A | IDP-02 | WB-001 | **Resolved 2026-12-14**, pending Codex verification |
 | A | IDP-02 | CWB-003 | **Partially supported** (see assessments) |
 | A | IDP-02 | CWB-011 | **Partially supported** (see assessments) |
@@ -196,7 +196,9 @@ Descriptions are in [Comparative Design Candidate Reference](Comparative%20Desig
 
 ## Correction to the worldbuilding assessment
 
-WB-004 and OD-2 described the 16 organizational dossiers as awaiting author review. That was wrong: `History/Core History.md` records that all 16 profiles were approved on 2026-12-09. The retained original draft wording caused the error. Their source reconciliation is still outstanding. The committed assessment is left unchanged as a record.
+WB-004 and OD-2 described the 16 organizational dossiers as awaiting author review. That was wrong: `History/Core History.md` records that all 16 profiles were approved on 2026-12-09. The retained original draft wording caused the error. At the time of that correction their source reconciliation had not been done.
+
+**Current status (2026-12-14):** all 16 dossiers are approved and their source reconciliation was completed and reported during Stage A, pending independent verification. The two sentences above are the historical finding. The committed assessment is left unchanged as a record.
 
 WB-001 was also incomplete: the same kind of later-era disclosure existed in `Corporate History.md` and `Signal Lost History.md`. All instances found were corrected.
 
@@ -208,31 +210,59 @@ The repository is public. GM markers do not control access.
 
 Decisions F-01 to F-13, N-01 to N-06, E-01 to E-06, A-01 to A-03, W-01 to W-05 and C-01 to C-10 are recorded in [Stage A Owner Review](Stage%20A%20Owner%20Review.md), section 2.
 
-**Conditional approvals.** C-05 and C-06 take effect after the replacement names are approved and applied. C-07 also needs the framework consolidation. **Later-stage direction.** A-03: one framework library, distinct premises, IDP-13. C-08: fold into IDP-03, IDP-04, IDP-07 and IDP-15.
+**Later-stage direction.** A-03: one framework library, distinct premises, IDP-13. C-08: fold into IDP-03, IDP-04, IDP-07 and IDP-15.
 
-**Limited freeze exception (owner authorization), file `Game Master/Campaign Management.md`:**
+**Final reconciliation directive, five further decisions (2026-12-14):** replacement names approved; a second limited freeze exception for those substitutions; A-01 disposition approved; C-03 extended to the survival-economy notes, outcomes and community postings; register and field-standard corrections ordered.
+
+**First limited freeze exception (status lines), file `Game Master/Campaign Management.md`:**
 
 | Section | Change | Decision |
 |---|---|---|
 | Mission boards, status line | Dead Zone board: nonmechanical setting content approved; pay and mechanics unchanged | C-03 |
 | Core mission resolution notes | One status line added: narrative approved; mechanics unchanged | C-04 |
 | Signal Lost mission resolution notes | The same status line added | C-04 |
+| Six starting locations; Recurring cast; Mystery architecture | One status line each: nonmechanical content approved | C-05, C-06 |
+| Dead Zone survival-economy notes; outcomes and livelihood links; community postings | One status line each; the postings editorial-status sentence updated | Expanded C-03 |
 
-No other line of a frozen document changed. The Mechanical Rules Freeze remains active.
+**Second limited freeze exception (approved name substitutions):**
+
+| File | Exact change |
+|---|---|
+| `Game Master/Campaign Management.md` | Councilor Judith Vale to Judith Amsel (1); Dana Okafor to Dana Holloway (2); Sheriff Helen Mercer to Sheriff Helen Stallard (1); Ruth Calder to Ruth Harless (2) |
+
+No statistic, occupation, relationship, history, procedure, value, outcome, payment or advancement line changed. The Mechanical Rules Freeze remains active.
+
+Name substitutions outside frozen documents: `Adventures/Solo Adventures.md` (Ruth Harless), `History/Core History.md`, `History/Corporate History.md` (Institute officer: Judith Ambler). "No relation" notes that existed only because of the old surnames were removed or reworded.
+
+**Judith determination.** Two people. The councilor is a Pittsburgh municipal figure (Campaign Management, starting locations). The officer is the Halden Institute chief operating officer who leads Institutional Continuity, born 1962. No record links them. No record states outright that they are different people, so this rests on their roles and places.
 
 ## Stage A accounting (16 items)
 
 | Category | Items |
 |---|---|
 | Fully resolved and independently verified | None |
-| Implemented or already supported, awaiting independent verification | WB-001, CWB-012, CWB-019, OD-1, OD-7 |
-| Outstanding on owner decisions | WB-004 (A-01), WB-016 (names), OD-2 (A-01, names), OD-10 (names) |
-| Outstanding work within the item | WB-003 (E-03), CWB-030 (field standard not yet applied), CWB-016 and CWB-049 (verification of the added rules) |
-| Depends on a later stage | WB-017 (IDP-13), CWB-003 (IDP-04, 06, 08), CWB-011 (IDP-03) |
-| Prepublication requirement | E-05, within WB-003 and CWB-011 |
+| Stage A obligations complete or already supported, awaiting verification | WB-001, WB-003, WB-004, WB-016, CWB-012, CWB-016, CWB-019, CWB-049, OD-1, OD-2, OD-7 |
+| Stage A portion complete, remainder in later packages | WB-017, CWB-003, CWB-011, CWB-030, OD-10 |
+| Outstanding on owner decisions | None |
 | Intentionally unresolved mysteries | Listed in the Owner Review; not items |
 
-The later-stage dependencies are not closures. Each item stays open until its acceptance is met.
+## Later-stage dependencies and acceptance conditions
+
+The item keeps its primary assignment; the package named here is a cross-reference.
+
+| Item | Depends on | Accepted when |
+|---|---|---|
+| WB-017 and A-03 | IDP-13 | One framework library exists; overlapping frameworks are merged or given distinct premises; no superseded name remains in it |
+| CWB-003 | IDP-04, IDP-06, IDP-08 | Corporate, supplier and settlement consequences of era history are recorded in those packages' controlling records |
+| CWB-011 | IDP-03; accuracy review before publication | Regional social and institutional context exists for the regions IDP-03 covers, and real-world statements have been independently checked |
+| CWB-030 | Each later package | Records developed or revised by the package carry the section 9 fields |
+| OD-10 (C-07) | IDP-13 | Frameworks consolidated, then C-07 applied with approved names |
+| C-08 (within OD-10) | IDP-03, 04, 07, 15 | Each part is folded into that package's record or recorded as declined |
+| E-05 (within WB-003, CWB-011) | Before publication | Regional research and sensitivity review completed and recorded |
+
+## Prepublication requirements
+
+E-05 regional research and sensitivity review; external screening of the replacement and other fictional names; real-world accuracy review. None has been done.
 
 ## Progress accounting
 

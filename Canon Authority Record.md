@@ -21,6 +21,7 @@ Established 2026-12-14 under IDP-01 and IDP-02 (owner decisions OD-1, OD-2, OD-5
 | The GM's underlying truth | Approved Core decisions above, then the GM Secret History in `Core History.md` (the single controlling Secret History; only its section 20 foundations and named figures are approved) | HW-02 to HW-07 GM histories (working canon) |
 | Countries and regions | `Core History.md` G01 to G03 dossiers (Americas); regional lenses elsewhere | Campaign Management, "World regions and agency" (proposed) |
 | People | `Core History.md`, "People of Note" | "Regional leadership and biographical standard" |
+| Heritage Ranch public history | `Core History.md`, "Places of History" | People of Note |
 | Places | `Core History.md`, "Places of History" | Gazetteer |
 | Everyday life | `Core History.md`, "How People Live" | None |
 | Corporations | `Corporate History.md`, approved starter canon and corporate GM dossiers | `Worldbuilding/Corporations.md` |
@@ -35,7 +36,7 @@ Established 2026-12-14 under IDP-01 and IDP-02 (owner decisions OD-1, OD-2, OD-5
 |---|---|---|
 | Public country dossiers, public companions | Mixed approved fiction and verified context | Controlling |
 | "In depth" histories (World Before 2026, People of Note, Places, How People Live) | Expanded drafts; earlier summaries consolidated into them (A-02) | Controlling for their subjects; approved records govern over them |
-| "A History of the Divergent World" (inside `Core History.md`) | Proposed for editorial approval | Proposed; does not override approved records or the controlling histories (A-01) |
+| "A History of the Divergent World" (inside `Core History.md`) | Proposed for editorial approval | Remainder is Proposed; approved portions moved to controlling records (A-01) |
 | GM Secret History | Controlling Secret History (E-06); foundations and named figures approved 2026-12-14 | Approved where stated; otherwise proposed |
 | HW-02 to HW-07 GM histories | Working canon under delegated development | Supporting |
 | HW-10 | Planning notes | Not canon |
@@ -52,6 +53,11 @@ The Signal Lost and Dead Zone copies formerly held inside `Core History.md` were
 | The Quiet Town / The Quiet County | Briar Hollow, West Virginia | Approved Core decisions |
 | Cindrix CEO Adrian Mercer | Adrian Renshaw | Block 9B naming correction |
 | Continuity planner Adrian Mercer | Graham Ellison | HW-03 and Secret History correction. A Block 9B note kept the old name; the live texts use Ellison |
+| Judith Vale (Pittsburgh councilor) | Judith Amsel | Owner decision 2026-12-14, W-01 |
+| Judith Vale (Halden institutional officer) | Judith Ambler | Same decision; a separate person |
+| Sheriff Helen Mercer | Sheriff Helen Stallard | W-02 |
+| Ruth Calder | Ruth Harless | W-03 |
+| Dana Okafor | Dana Holloway | W-04 |
 | Veydran co-founder Dr. Martin Kessler | Dr. Martin Havelock | Block 9B. The official Martin Kessler keeps his name |
 | English working names of regional organizations | OF02 regional names | 2026-12-05 naming reconciliation |
 | "Anomaly Compendium", "ANOMALY-CATALOGUE.md" | `Rules and Mechanics/Optional Rules.md`, F25 and the anomaly catalogue | Same content, one location |
@@ -130,5 +136,9 @@ For setting records written or revised from now on. It creates no second copy of
 | Provenance | REAL, FICTIONAL or MIXED |
 | Audience | Layer from section 5 |
 | Controlling source | Section 2; other places link to it |
+| Supporting references | Records that add detail without overriding |
+| Outstanding decisions or dependencies | Open items, with the package that holds them |
+
+The last two fields were added under the owner's Stage A directive of 2026-12-14. Stage A applies these fields to the records it reconciled in `Core History.md`. Records assigned to later packages receive them when those packages develop them. Sections of frozen documents are not retrofitted.
 
 **GM ONLY — END**

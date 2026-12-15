@@ -483,6 +483,8 @@ These are optional consequences under the existing F24 world-update rules, not f
 | D-10 | Kestrel Bay | Fisher families | Mediate with a raider band offering "protection" | They return in 10 days | Talk, bribe, organize watch | Safety, boats |
 
 ## Dead Zone board as a survival economy (editorial implementation, 2026-11-25)
+Status: **Nonmechanical narrative approved by project owner 2026-12-14. Economic procedures, payment values and mechanical resolution keep their existing classifications.**
+
 The Dead Zone board is not merely a sequence of ten adventures. It is a **continuing source of livelihood, essential services, barter opportunities, labor exchanges and settlement obligations**. Any occupation can take any job; occupations and competencies shape how work is done, not who may accept it. The ten missions below are illustrative major postings, **not a limit on the number of available jobs**.
 
 A GM can present postings in four practical streams: **immediate survival** (food, water, shelter, heat, care), **maintenance and production** (repairs, farming, fishing, tools), **trade and transport** (caravans, salvage, routes, delivery), and **community stability** (mediation, education, watch, mutual aid). Smaller recurring jobs can arise naturally from the same settlements and their existing needs. Record who requests work, what tangible goods or services they can actually offer, how urgent it is, and what changes if nobody responds. Never assume every settlement can pay, or that accepting work guarantees survival.
@@ -490,6 +492,8 @@ A GM can present postings in four practical streams: **immediate survival** (foo
 **Posting lifecycle:** available → accepted, negotiated, declined or expired → resolved or carried forward. Use existing F24 world updates and faction clocks where applicable; this is an editorial tracking pattern, **not a new mechanical subsystem**. An unclaimed job may worsen, be attempted by another group, or disappear when its resources are lost. A completed job can create follow-on work without imposing a quest chain. Compensation can be food, safe lodging, medicine access where lawful, repairs, labor, passage, materials, information, trust or a negotiated share, subject to actual availability. Keep obligations and payment terms explicit; distinguish a promised reward from goods actually delivered.
 
 ### Dead Zone mission outcomes and livelihood links
+Status: **Illustrative narrative outcomes approved as optional content by project owner 2026-12-14; they are not predetermined events. Payment, economic and mechanical provisions keep their existing classifications.**
+
 | Mission | Useful competencies (illustrative, never mandatory) | Success | Partial success | Failure | Declined / ignored | Livelihood and permission notes |
 |---|---|---|---|---|---|---|
 | D-01 Turbine bearing | Mechanics, Crafting, Electronics, Resource Management | Safe repair restores agreed power service | Temporary repair gives limited power with further work needed | Turbine remains offline and dependent workshops lose power | Keepers ration remaining power as the three-week deadline passes | Follow-on maintenance, fabrication and fuel work; only authorized keepers permit turbine access |
@@ -506,6 +510,8 @@ A GM can present postings in four practical streams: **immediate survival** (foo
 **GM update:** After each job, record settlement stock and service changes, time elapsed, obligations fulfilled or broken, and new opportunities created. Make both short-term subsistence jobs and long-term rebuilding work visible; the board should support a living world even when the players pursue their own plans. Do not assign invented fixed reward quantities, modifiers or guaranteed access.
 
 ### Dead Zone community exchange and work postings (proposed GM examples)
+Status: **Nonmechanical content approved by project owner 2026-12-14. Economic procedures, payment values and mechanical resolution keep their existing classifications; "proposed" in the heading now applies only to those.**
+
 A settlement board should connect people who **need something**, people who **have something**, and people willing to **work for compensation**. The ten D-series entries are substantial missions, not the whole board. Ordinary work, requests, offers and high-risk expeditions can appear side by side. Posting does not mean a buyer, seller, employer or reward is guaranteed.
 
 | Posting type | Example notice | Plausible exchange | What the GM tracks |
@@ -526,7 +532,7 @@ A settlement board should connect people who **need something**, people who **ha
 
 **Realism checks:** Food and medicine can spoil or expire; repair work consumes parts and time; transport requires capacity and viable routes; skills and credentials still matter for regulated or hazardous tasks; security work has consequences and should not become an automatic source of loot. Repeat postings should reflect season, harvest, infrastructure wear, labor availability and settlement inventories. Keep combat-oriented missions possible but **not the default way to earn a living**. Offer negotiation, reconnaissance, recovery, escort and avoidance routes when they make sense.
 
-**Editorial status:** These are illustrative board formats and sample postings pending owner approval, not an approved universal economy or a new gameplay subsystem.
+**Editorial status:** The narrative content of these illustrative board formats and sample postings was approved by the project owner on 2026-12-14. It is not an approved universal economy or a new gameplay subsystem; economic provisions keep their existing classifications.
 
 ### Party-based jobs and cooperative play (design clarification, 2026-11-25)
 The normal unit of play is a **group of player characters**, not a lone contractor. Dead Zone postings are offered to the party, or to individuals whose commitments may affect the party. The board is a shared community interface, not a separate solo job queue for each player. A group can negotiate one contract, divide responsibilities, pool tools and transport, and agree how compensation is shared. Individual members may also trade, work or maintain contacts independently without excluding the rest of the table.
@@ -598,13 +604,15 @@ Use the established Corporate and Retail Guide for corporate identities; this ch
 **Criminal actors:** Criminal enterprises have specific motives, resources and victims; avoid assigning collective guilt to ethnicities, migrants or protest movements.
 
 ## 5. Six starting locations
+Status: **Nonmechanical setting content approved by project owner 2026-12-14. Mechanical classifications are unchanged.**
+
 Each location supports at least one ordinary, one investigative and one high-stakes campaign.
 
 ### 5.1 Pittsburgh, Pennsylvania — The River Exchange
 **Public face:** A working metropolitan region with advanced manufacturing, universities, hospitals and river commerce.
 **Local tension:** An infrastructure modernization contract has stalled amid competing technical assessments.
 **Explore:** A public riverfront exhibition, a machine shop, a municipal records room, a contractor's training center, a historic tunnel with no secret significance unless the GM chooses.
-**People:** Mara Bell, municipal engineer who insists on transparent testing; Eli Navarro, contractor compliance officer under pressure to sign incomplete reports; Councilor Judith Vale, sincere redevelopment advocate facing political backlash.
+**People:** Mara Bell, municipal engineer who insists on transparent testing; Eli Navarro, contractor compliance officer under pressure to sign incomplete reports; Councilor Judith Amsel, sincere redevelopment advocate facing political backlash.
 **Adventure paths:** Help validate a bridge sensor failure; trace fraudulent invoices; escort a safety team to a damaged site. The faulty equipment and the fraud need not share a culprit.
 **Consequences:** Publishing accurate findings may delay construction but prevent injury; suppressing them preserves schedules at a cost.
 
@@ -612,7 +620,7 @@ Each location supports at least one ordinary, one investigative and one high-sta
 **Public face:** Institutions, museums, public records, advocacy groups, contracting offices and journalists.
 **Local tension:** An oversight committee receives conflicting testimony about an old continuity-related contract.
 **Explore:** Hearings, archives, public-interest offices, research libraries, neighborhoods beyond federal buildings.
-**People:** Dana Okafor, principled committee counsel; Victor Hale, retired procurement specialist who rationalizes a past omission; Nia Park, reporter who verifies evidence before publication.
+**People:** Dana Holloway, principled committee counsel; Victor Hale, retired procurement specialist who rationalizes a past omission; Nia Park, reporter who verifies evidence before publication.
 **Adventure paths:** Authenticate a document, protect a lawful whistleblower, identify a forged leak, represent an accused official. Different outcomes can vindicate or implicate different actors.
 
 ### 5.3 Manila, Philippines — The Harbor Ledger
@@ -642,24 +650,28 @@ Each location supports at least one ordinary, one investigative and one high-sta
 **Public face:** A fictional small town in West Virginia, surrounded by forest roads, local businesses, volunteer responders and former industrial sites. The town's county is intentionally unnamed; countywide authorities and records may appear when needed.
 **Local tension:** A land transfer, a road closure and a historic utility easement become the subject of contradictory rumors.
 **Explore:** County courthouse, volunteer fire hall, ridge overlook, old rail spur, family-owned diner.
-**People:** Sheriff Helen Mercer, accountable to the community; Owen Pike, surveyor whose records conflict with an online map; Ruth Calder, local historian who resists sensational claims.
+**People:** Sheriff Helen Stallard, accountable to the community; Owen Pike, surveyor whose records conflict with an online map; Ruth Harless, local historian who resists sensational claims.
 **Adventure paths:** Locate missing survey records, resolve a property dispute, investigate vandalism, assist a search-and-rescue operation.
 **GM truth:** At least one apparent conspiracy is a mundane clerical error. A separate procurement irregularity may be real. Keep them independent.
 
 ## 6. Recurring cast: relationships over alignment
+Status: **Nonmechanical setting content approved by project owner 2026-12-14. Mechanical classifications are unchanged.**
+
 The following characters can cross campaigns but are not mandatory quest-givers.
 - **Mara Bell** — municipal engineer; strength: technical integrity; blind spot: distrust of politics; can become ally or adversary over disclosure timing.
-- **Dana Okafor** — oversight counsel; strength: procedural fairness; blind spot: assumes institutions can always correct themselves.
+- **Dana Holloway** — oversight counsel; strength: procedural fairness; blind spot: assumes institutions can always correct themselves.
 - **Dr. Isabel Reyes** — communications researcher; strength: local technical expertise; blind spot: protective of her team.
 - **Wanjiku Mwangi** — founder and engineer; strength: practical ingenuity; blind spot: accepts personal risks to keep a project alive.
 - **Eli Navarro** — compliance officer; strength: knows contracting systems; compromise: concealed a report under pressure; capable of restitution.
 - **Victor Hale** — retired procurement specialist; strength: institutional memory; compromise: concealed a damaging decision he once believed necessary.
 - **Nia Park** — journalist; strength: source verification; vulnerability: public deadline pressures.
-- **Ruth Calder** — historian; strength: distinguishes evidence from legend; vulnerability: limited access to classified archives.
+- **Ruth Harless** — historian; strength: distinguishes evidence from legend; vulnerability: limited access to classified archives.
 
 Characters have goals and limits; none is guaranteed to be correct. Introduce recurring relationships through earned trust and concrete decisions.
 
 ## 7. Mystery architecture: clues, not rails
+Status: **Nonmechanical setting content approved by project owner 2026-12-14. Mechanical classifications are unchanged.**
+
 **The Harrowgate remainder:** Public scandal files contain an unexplained contract number. Possible truths: a lawful successor contract; an improperly retained data store; a forged reference. GM selects the truth before play and plants multiple independent clues.
 
 **The Meridian account:** Vantrell-linked financing appears beside an old infrastructure consortium. Possible truths: ordinary refinancing; conflicts of interest; embezzlement by two managers. The corporation's entire leadership is not presumed involved.

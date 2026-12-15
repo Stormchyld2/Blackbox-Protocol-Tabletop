@@ -155,6 +155,24 @@ Source: [History/Core/06A-EVERYDAY-LIFE-AND-CULTURE-IN-DEPTH.md](https://github.
 **Setting:** Blackbox Protocol (Core)
 **Status:** Expanded draft, and the single controlling record for everyday life and culture (owner decision A-02, 2026-12-14). The earlier summary was consolidated into it and removed as a competing version. Items marked **(proposed)** stay proposed. Fictional media names still need collision checks before publication.
 **Audience:** Player-safe.
+
+**GM ONLY — BEGIN**
+
+**Reference record**
+
+| Field | Content |
+|---|---|
+| ID | None |
+| Status | Expanded draft, controlling; (proposed) items stay proposed |
+| Era and date applicability | Core; 1 January 2026 |
+| Provenance | MIXED. Source files 06 and 06A |
+| Audience | Public |
+| Controlling source | This record |
+| Supporting references | Places of History; People of Note |
+| Outstanding decisions or dependencies | Proposed items; media-name collision checks; development under IDP-05 |
+
+**GM ONLY — END**
+
 **Fiction notice:** Real culture, technology and social trends appear as they are. No false real-world awards, scandals or events are invented. Heritage Ranch is a fictional survivalist compound, not a stand-in for any real denomination, community or Texas county.
 **Rules notice:** Setting history only. Where this document touches skills, wealth, equipment or learning, the rules govern.
 
@@ -382,7 +400,7 @@ Some places are one road away from being cut off. **Hollis Gap** depends on a si
 
 ### Police, courts and emergency services
 
-Most people's encounters with the law are traffic stops, paperwork and the occasional court date. Rural counties rely on sheriffs' departments with large territories and few deputies; **Sheriff Helen Mercer** in Briar Hollow is a typical example, accountable to voters who know her personally. Volunteer fire companies and rescue squads cover much of rural America and are struggling to recruit. Courts are backlogged. Trust in institutions varies widely by community and experience.
+Most people's encounters with the law are traffic stops, paperwork and the occasional court date. Rural counties rely on sheriffs' departments with large territories and few deputies; **Sheriff Helen Stallard** in Briar Hollow is a typical example, accountable to voters who know her personally. Volunteer fire companies and rescue squads cover much of rural America and are struggling to recruit. Courts are backlogged. Trust in institutions varies widely by community and experience.
 
 ### Private security
 
@@ -447,7 +465,7 @@ These short sketches show the texture of 2026. They are illustrations, not estab
 
 **A reporter in Manila.** She spends the morning at the port authority chasing a cargo discrepancy, the afternoon interviewing fishermen who still talk about the night Strait Lantern cut their navigation, and the evening fact-checking a viral post that claims to be from the Orion files. It is not.
 
-**A teenager in Briar Hollow.** School, a shift at the family diner, a group chat buzzing about the road closure. Her great-aunt **Ruth Calder** keeps telling her the closure has something to do with an old easement. She thinks that is boring until she sees the map.
+**A teenager in Briar Hollow.** School, a shift at the family diner, a group chat buzzing about the road closure. Her great-aunt **Ruth Harless** keeps telling her the closure has something to do with an old easement. She thinks that is boring until she sees the map.
 
 ---
 
@@ -455,7 +473,7 @@ These short sketches show the texture of 2026. They are illustrations, not estab
 
 ### Briar Hollow, West Virginia
 
-A small Appalachian town with forest roads, a volunteer fire hall, a county courthouse and a family-owned diner. People here remember mine closures and the opioid crisis, and they know their neighbours. **Sheriff Helen Mercer** (no relation to the Texas Mercers) is accountable to the community; **Ruth Calder** keeps the local history. Gossip moves faster than the weekly paper.
+A small Appalachian town with forest roads, a volunteer fire hall, a county courthouse and a family-owned diner. People here remember mine closures and the opioid crisis, and they know their neighbours. **Sheriff Helen Stallard** is accountable to the community; **Ruth Harless** keeps the local history. Gossip moves faster than the weekly paper.
 
 ### Calder County
 
@@ -540,7 +558,7 @@ Source: [History/Core/06-EVERYDAY-LIFE-AND-CULTURE.md](https://github.com/Stormc
 
 **Used as established:** everything in `06`; Cindrix brands and retailer identities; regions and settlements; Briar Hollow and its residents; Heritage Ranch Core-era facts.
 
-**New and proposed:** the wealth and practical-asset distribution note; Repair Commons' audience; the Meridian Ledger's origin with Port Meridian union researchers; the documentary and podcast genre about scandals; life-stage descriptions; regional vignettes; the "what 2026 carries forward" table; three new artefacts; Parts VI-A to VI-H (education, health, food, transport, law and civic life, yearly calendar, language and attitudes, day-in-the-life vignettes); Heritage Ranch open days; "Harrowgate" and "a Port Meridian" as slang; the Briar Hollow teenager as Ruth Calder's great-niece (illustrative, not a fixed NPC).
+**New and proposed:** the wealth and practical-asset distribution note; Repair Commons' audience; the Meridian Ledger's origin with Port Meridian union researchers; the documentary and podcast genre about scandals; life-stage descriptions; regional vignettes; the "what 2026 carries forward" table; three new artefacts; Parts VI-A to VI-H (education, health, food, transport, law and civic life, yearly calendar, language and attitudes, day-in-the-life vignettes); Heritage Ranch open days; "Harrowgate" and "a Port Meridian" as slang; the Briar Hollow teenager as Ruth Harless's great-niece (illustrative, not a fixed NPC).
 
 **Moved, not deleted:** `06`'s short Signal Lost and Dead Zone notes are left out of this Core document; they remain in `06`, `07` and `08`.
 
@@ -2064,6 +2082,24 @@ Source: [History/Shared/01A-GLOBAL-EVENTS-IN-DEPTH.md](https://github.com/Stormc
 **Setting:** Blackbox Protocol (Core)
 **Status:** Expanded draft, and the single controlling public world history to 1 January 2026 (owner decision A-02, 2026-12-14). The earlier summary was consolidated into it and removed as a competing version. "A History of the Divergent World" remains Proposed (A-01) and does not override this record or any approved record; unresolved differences are owner decisions. Anything marked **(proposed)** stays proposed.
 **Audience:** Player-safe. Everything here is knowable by an informed resident on **1 January 2026** from reporting, archives, court records, memorials and scholarship. Classified material belongs only in `BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md`.
+
+**GM ONLY — BEGIN**
+
+**Reference record**
+
+| Field | Content |
+|---|---|
+| ID | None |
+| Status | Expanded draft, controlling; approved points and A-01 transfers keep their approval; (proposed) items stay proposed |
+| Era and date applicability | Core; 1960 to 1 January 2026 |
+| Provenance | MIXED, marked per entry. Source files 01 and 01A; A-01 transfers from the alternate-history manuscript |
+| Audience | Public |
+| Controlling source | This record (Canon Authority Record, section 2) |
+| Supporting references | Public country dossiers; HW-02 to HW-07 public companions; corporate records |
+| Outstanding decisions or dependencies | Proposed items; regional depth (IDP-03); accuracy review before publication (E-05) |
+
+**GM ONLY — END**
+
 **Fiction notice:** Real events are labelled **(real)** and are described as they happened, as context. Invented events are labelled **(fictional)**. Every fictional company, agency, incident and person in this document did not cause, stage, worsen or secretly direct any real catastrophe, war, attack, disease or political event. No real person named here is implicated in any fictional wrongdoing.
 **Rules notice:** Setting history only. No mechanics are added or changed.
 
@@ -2090,7 +2126,21 @@ Read end to end, this history is one long argument between two reasonable positi
 
 Public knowledge in 2026 includes documented contractor misconduct, hearings, published agreements and oversight debates. Rumour is not evidence.
 
+### Historical conventions
+
+
+- **Shared history:** Events that broadly parallel real-world history, sometimes with fictional differences in consequences.
+- **Divergent history:** Events invented for this setting, including fictional corporations, agreements, incidents, and individuals.
+- **Public record:** What an informed resident of the setting could reasonably learn from reporting, archives, court records, and historical scholarship.
+- **Contested record:** Events whose causes or interpretation remain debated in-world. A disputed allegation is not automatically true.
+
+Dates below describe the setting's historical sequence. Fictional names are used for invented institutions and incidents; real countries and cities retain their identities.
+
 ---
+
+## Before 1962: the Halden Institute (fictional)
+
+The Halden Institute is founded in 1960 and takes part in the wider scientific environment through its public research. The [corporate records](Corporate%20History.md#blackbox-protocol-the-halden-legacy) govern its history.
 
 ## Part I — The Shadow of the Bomb, 1962–1990
 
@@ -2173,9 +2223,15 @@ Three companies that dominate the 2026 economy begin their rise in these years, 
 - **Veydran (fictional)** expands into biotechnology, advanced materials and medical systems. Its research partnerships produce real medical advances.
 - **Vantrell Group (fictional)** builds a financing and acquisitions network. Some regulators scrutinise its methods from the start.
 
-None of the three is intrinsically good or evil. Each is a reliable employer in one place and a troubling influence in another.
+None of the three is intrinsically good or evil. Each is a reliable employer in one place and a troubling influence in another. They have distinct commercial origins and no single agenda; their growth reflects acquisitions, contracts and personal decisions.
 
 **Ordinary life.** Characters whose parents worked in defence or aerospace may remember lay-offs, relocations and the scramble for new careers. Many people of that generation ended up working for one of the new contractors without ever knowing what classified work, if any, their employer did.
+
+#### 1992 — The First Continuity Contracts
+
+A series of procurement agreements creates common technical standards for secure communications, archival redundancy, transport coordination, and emergency supply chains. Oversight is conducted through national channels, but the cross-border nature of the work makes responsibility difficult to trace.
+
+Some contractors deliver extraordinary results. Others win contracts through political relationships or exaggerated capabilities. Early auditors warn that the division of responsibility between governments and private operators is becoming too complex for conventional review.
 
 ### 1994 — The Rwandan genocide (real)
 
@@ -2249,7 +2305,6 @@ In August 2005, Hurricane Katrina struck the US Gulf Coast. Levee failures flood
 ### 2006–2007 — Pacific Service Compatibility Declaration (fictional)
 
 Selected Japanese and Philippine service organizations develop compatibility practices independently of national policy.
-
 
 
 The fictional Domestic Reservations Debate of 2004–2005 examined the limits of international emergency cooperation and domestic responsibility. The fictional Wren Sound service interruption in winter 2007 affected a British coastal district; local authorities maintained services with temporary outside assistance. Independent records were praised, while subcontractor responsibilities remained a subject of public scrutiny. These events are documented in the Core Meridian Accords public history.
@@ -2408,12 +2463,21 @@ Every event in this history supports investigation. A good Core-era research thr
 
 GMs should keep the fiction firewall intact at the table: real tragedies are honoured as real, fictional scandals stay fictional, and no real person is accused of fictional crimes.
 
+### Research sources and Core-era entry points
+
+**Audience:** Player-safe, Core era.
+
+Characters can encounter this history through ordinary channels: public libraries, archived newspapers, university lectures, company filings, legislative testimony, union records, court dockets, interviews, professional conferences, family stories, and visits to actual communities. Public sources can contradict one another without any source being part of a conspiracy.
+
+Possible Core-era investigations include tracing a disputed Port Meridian subcontract; interviewing workers affected by a continuity procurement change; documenting the local effects of Greybridge-era reforms; investigating a false rumor about the Harrowgate case; covering a Heritage Ranch preparedness fair; mediating a boundary disagreement between ranch residents and neighboring farmers; and helping independent communities design disaster assistance that does not require joining any particular organization.
+
 ---
 
 ## Chronology at a glance
 
 | Year | Real event | Fictional divergence |
 |---|---|---|
+| 1960 | — | Halden Institute founded |
 | 1962 | Cuban Missile Crisis | Public emergency preparedness |
 | 1963–74 | Hotline, détente, civil defence | Public oversight debates |
 | 1973 | Oil shock | Reserve and leverage debate |
@@ -2472,8 +2536,6 @@ Public events remain subject to the current creator-approved disclosure boundary
 **New in this draft (proposed):** the framing of the setting's history as one "recurring argument" between continuity and accountability; the Port Meridian terminals still operating in 2026; North Atlantic Relay engineers as living witnesses; the specific "local echo" placements of Heritage events beside global ones; Strait Lantern as a live political memory for Filipino characters; the 2026 "where the past surfaces" table.
 
 
-
-
 ## Accountability history source
 
 For the public historical accounts of the Meridian Records Petition (2001–2003) and Service Independence Inquiry (2009–2010), see [HW-05 — Accountability Public History](#hw-05--the-right-to-ask). The dedicated history governs the detailed public account; unresolved allegations are not established findings.
@@ -2492,6 +2554,24 @@ Source: [History/Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md](https://github.com/Storm
 **Fiction notice:** Real historical figures appear only in their real public roles. They are not implicated in any fictional program, scandal or wrongdoing, and no private biography is invented for them. Every other person here is fictional.
 **Rules notice:** Setting history only. Contact entries describe who a character might talk to, not new mechanics.
 
+**GM ONLY — BEGIN**
+
+**Reference record**
+
+| Field | Content |
+|---|---|
+| ID | None |
+| Status | Expanded draft, controlling; figures approved by owner decision keep that approval; (proposed) details stay proposed |
+| Era and date applicability | Core; 1 January 2026 |
+| Provenance | MIXED: real figures in real roles only; all others FICTIONAL. Source files 02 and 02A; atlas list (A-01) |
+| Audience | Public |
+| Controlling source | This record |
+| Supporting references | Regional leadership and biographical standard; GM Secret History |
+| Outstanding decisions or dependencies | Proposed biographical details; external name screening before publication |
+
+**GM ONLY — END**
+
+
 ---
 
 ## How to use this register
@@ -2503,6 +2583,8 @@ Every fictional figure here is written to the editorial biographical standard in
 - **At the table**, how characters might meet or use them.
 
 None of these people is a secret villain by default. Several have done things they regret, some have been accused of things they did not do, and all of them have reasons for what they say in public.
+
+Regional figures can appear in newspapers, interviews, court records and local oral history. They are not secretly established villains.
 
 ---
 
@@ -2599,7 +2681,7 @@ These are the people most associated in the public mind with the Blackbox legacy
 
 **What the record shows.** Her consulting reports, conference papers and model retention schedules are public and widely used. She has never publicly discussed specific classified programs. (GM: see the GM Secret History.)
 
-**Not to be confused with** Dana Okafor, oversight counsel in the Core world foundation, or Samuel Okafor, the pregenerated nurse. No family relationship is established (proposed: none).
+**Not to be confused with** Samuel Okafor, the pregenerated nurse. No family relationship is established (proposed: none).
 
 **Relationships.** Professional ally of **Nadia Serrano** and **Adewale Bako**. Has testified before committees at which **Martin Kessler** also appeared; neither has ever publicly referred to the other.
 
@@ -2765,7 +2847,7 @@ Valdez is a county-level emergency-management specialist and regular regional co
 
 ## Part IV — Figures from the Core world foundation
 
-The Core world and campaign foundation notes propose several other recurring figures, including **Dana Okafor** (principled oversight counsel), **Victor Hale** (retired procurement specialist who rationalises a past omission) and **Nia Park** (reporter who verifies evidence before publication). Those notes remain the source for them; this register records only that they exist in the same public world as the figures above, and that **Nia Park** has trained under **Elias Ward** (proposed).
+The Core world and campaign foundation notes propose several other recurring figures, including **Dana Holloway** (principled oversight counsel), **Victor Hale** (retired procurement specialist who rationalises a past omission) and **Nia Park** (reporter who verifies evidence before publication). Those notes remain the source for them; this register records only that they exist in the same public world as the figures above, and that **Nia Park** has trained under **Elias Ward** (proposed).
 
 ---
 
@@ -2817,6 +2899,24 @@ Source: [History/Shared/04A-HISTORICAL-LOCATIONS-IN-DEPTH.md](https://github.com
 **Fiction notice:** Real cities, regions and installations are used as geography and public context only. No real institution, agency, military unit, company or community is implied to have taken part in fictional programs or wrongdoing. No coordinates are invented, and no fictional region is identified with a real county.
 **Rules notice:** Setting history only. Service ratings, where mentioned, come from the regions file and are not changed here.
 
+**GM ONLY — BEGIN**
+
+**Reference record**
+
+| Field | Content |
+|---|---|
+| ID | Regions R1 to R3 where stated |
+| Status | Expanded draft, controlling; Heritage public history carried from the atlas; (proposed) items stay proposed |
+| Era and date applicability | Core; 1 January 2026; later-era notes are GM only |
+| Provenance | MIXED: real geography, fictional sites and incidents. Source files 04 and 04A; atlas (A-01) |
+| Audience | Public, with marked GM notes |
+| Controlling source | This record |
+| Supporting references | `Worldbuilding/Settlements.md`; Campaign Management |
+| Outstanding decisions or dependencies | Location dossiers for Port Meridian, Harrowgate, Greybridge and Heritage county; regions (IDP-03), settlements (IDP-08) |
+
+**GM ONLY — END**
+
+
 ---
 
 ## How to use this gazetteer
@@ -2852,7 +2952,7 @@ These places exist. Characters can walk their real streets, visit their real arc
 **Physical features:** The federal core, museums, research libraries and the neighbourhoods beyond them, where most residents actually live.
 **Governance:** Federal government; District government.
 **Economic role:** Government, contracting, advocacy, law, journalism, research.
-**Named residents (fictional):** **Dana Okafor**, principled committee counsel; **Victor Hale**, retired procurement specialist who rationalises a past omission; **Nia Park**, reporter who verifies before publishing (all from the Core world foundation); **Nadia Serrano**, who lives in the region (proposed).
+**Named residents (fictional):** **Dana Holloway**, principled committee counsel; **Victor Hale**, retired procurement specialist who rationalises a past omission; **Nia Park**, reporter who verifies before publishing (all from the Core world foundation); **Nadia Serrano**, who lives in the region (proposed).
 **Historical incidents (fictional):**
 - Committee hearings during the 1996–1997 Civilian Boundary Debate.
 - Harrowgate hearings and prosecutions, 2016–2018.
@@ -2999,18 +3099,18 @@ These names belong to public history, but they are **designations, not settled m
 
 ### Briar Hollow, West Virginia
 
-**Status:** Fictional town in a real state; county intentionally unnamed. **Era:** Core starting town (approved).
+**Status:** Fictional town in a real state; county intentionally unnamed. **Era:** Core starting town (approved). It is separate from Calder County, Port Meridian and the Heritage Ranch community.
 **Map reference:** None established. Appalachian West Virginia.
 **Physical features:** Forest roads, a ridge overlook, an old rail spur, former industrial sites, a small town centre.
 **Governance:** Town government; countywide authorities, courts and records appear when needed. The county is never named.
 **Economic role:** Local businesses, public services, remnants of industry, commuting.
-**Named residents (fictional, Core world foundation):** **Sheriff Helen Mercer**, accountable to the community (no relation to the Texas Mercers); **Owen Pike**, surveyor whose records conflict with an online map; **Ruth Calder**, local historian who resists sensational claims (no relation to Calder County).
+**Named residents (fictional, Core world foundation):** **Sheriff Helen Stallard**, accountable to the community; **Owen Pike**, surveyor whose records conflict with an online map; **Ruth Harless**, local historian who resists sensational claims.
 **Points of interest:** County courthouse; volunteer fire hall; ridge overlook; old rail spur; family-owned diner.
 **Historical incidents:**
 - A historic utility easement recorded decades ago, now disputed (Core world foundation).
 - A land transfer and road closure that generate contradictory rumours (2025–2026).
 - A faded reference to an old federal continuity contract in county records, an optional thread (Core world foundation).
-**Sources:** County property records; Ruth Calder's local history files; the closure notice; old maps.
+**Sources:** County property records; Ruth Harless's local history files; the closure notice; old maps.
 **Dependencies:** one main access road, a county utility network and volunteer responders.
 **Distinct from:** Calder County, Port Meridian, Heritage Ranch and Zero Day.
 
@@ -3082,6 +3182,58 @@ These names belong to public history, but they are **designations, not settled m
 - 2025 access and membership controversy.
 **Sources:** County filings; local press; forum recordings; Cole's relief logs; cooperative minutes.
 **At the table:** Attend a workshop, report on a zoning hearing, mediate a farm-access dispute, investigate an allegation responsibly or join a relief effort. Players need not oppose the ranch.
+
+#### Heritage Ranch: public history, 2008–2026
+
+Carried from the public historical atlas under owner decision A-01; public background for the January 2026 baseline. Unproven accusations are not findings.
+
+##### 2008–2011 — Founding and early settlement
+
+Elias Mercer, a former military logistics officer, acquires an **existing 135-acre working cattle ranch** in rural Texas in 2008 and establishes **Heritage Ranch** as a community there. The property was a cattle operation before Mercer's arrival, but **Mercer purchased it expressly to build a survivalist compound**. From the outset he plans residences, preparedness facilities, food and supply storage, workshops, and community infrastructure. Cattle raising remains central both to **food self-reliance** and to **funding the compound** through ranch income. His stated goal is to build a **survivalist compound** where families can practice their faith, raise food, maintain useful trades, prepare for emergencies, and reduce dependence on distant supply chains. The existing cattle operation supplies food and generates revenue to finance construction, equipment, and ongoing operations. Early members include farmers, veterans, tradespeople, families, and individuals attracted by the prospect of stable communal life.
+
+The ranch's entrance is marked by a simple wooden **HERITAGE RANCH** sign. Its name is deliberately ordinary: Mercer describes the property as a working ranch and community, not a separate state or a religious government. Members retain personal lives, and participation is presented as voluntary. Not all residents share the same degree of religious commitment.
+
+##### 2012–2015 — Expansion and reputation
+
+The community adds livestock operations, gardens and fields, storage buildings, a chapel or meeting hall, workshops, and residences. Heritage Ranch becomes known in regional preparedness networks for practical demonstrations and self-sufficiency instruction. Its leaders emphasize first aid, food production, mechanical repair, emergency communications, and cooperative labor.
+
+Regional opinion is mixed. Some neighbors value the ranch's storm assistance and local purchases. Others object to its privacy, insular social culture, and increasing influence over members' lives. Both attitudes can coexist in the same family or town.
+
+##### 2016–2019 — A second generation becomes visible
+
+Nathan Mercer takes on more responsibility for access control, drills, property security, and transport. Rebecca Mercer organizes teaching, worship, family programs, and recruitment. Their leadership styles are more formal than their father's. At public events, Elias continues to speak of neighborliness and mutual aid; Nathan stresses preparedness against disorder, while Rebecca increasingly speaks of shared duty and preserving the community's values.
+
+A dispute with nearby independent landholders over traffic, boundaries, or access procedures becomes a subject of local meetings. The details are mundane enough to be believable, but the disagreement reveals an emerging philosophical divide: where does private preparedness end and coercive control begin?
+
+##### 2020–2022 — Pandemic, shortages, and public attention
+
+During the pandemic and subsequent supply disruptions, the ranch's food stores, workshops, and established routines attract new inquiries. The community participates in some regional assistance efforts while maintaining restrictive access rules. Positive accounts of practical help appear alongside criticism that the leadership is using public anxiety to recruit.
+
+Nathan argues for stronger control of visitors and supplies. Rebecca develops more formal instruction for incoming families. Elias continues to insist that people should be free to leave and that assistance should not require conversion or submission.
+
+##### 2023–2025 — A contested direction
+
+Heritage Ranch has grown into a substantial compound with residences, agricultural acreage, meeting facilities, maintenance shops, and internal administrative arrangements. It remains subject to applicable law. Public debate centers on property rights, emergency preparedness, schooling arrangements, employment conditions, and whether internal discipline is becoming excessive.
+
+A **2024 regional preparedness forum** brings Elias, Nathan, and Rebecca into the same public conversation. Elias praises neighboring communities and voluntary mutual aid. Nathan calls for stronger perimeter and supply-chain control. Rebecca argues that membership entails obligations extending beyond ordinary club or church participation. Local coverage notes their differences without predicting an inevitable outcome.
+
+A **2025 access-and-membership controversy** emerges after several former participants criticize restrictions and internal disciplinary practices. Ranch representatives dispute important aspects of their accounts.
+
+##### January 2026 — The Core baseline
+
+Heritage Ranch is a real, functioning place within the fictional setting: neither a harmless caricature nor an openly sovereign fortress. Elias Mercer, approximately sixty-one or sixty-two, remains its recognized founder. Nathan, approximately forty, oversees much of its security and logistical organization. Rebecca, approximately thirty-six, is influential in teaching, community administration, and public messaging. Their exact ages depend on birthdays not yet established.
+
+A visitor might find productive farms, generous hospitality, capable volunteers, anxious families, rigid expectations, and genuine disagreements. Players may work with, investigate, join, oppose, or ignore the ranch. The historical record offers reasons for curiosity but does not dictate a campaign outcome.
+
+A location dossier should still define the fictional county, road network, neighbouring towns and landholdings.
+
+**GM ONLY — BEGIN**
+
+**GM notes held back from the public history:** These differences are publicly visible as disagreements in emphasis, not yet a documented leadership coup. The future **Heritage Settlement** name has **not** been adopted at this point. No public summary should treat every accusation as proven; actual legal findings, if any, must be developed in a future local dossier.
+
+**Player-facing continuity boundary:** This chapter records only what is publicly knowable at the beginning of 2026. It does not reveal future succession outcomes, the private motivations of the Mercer family, or GM-only Blackbox secrets. The separate later-era faction history records the approved long-term Heritage trajectory without making that future an unavoidable outcome of every Core campaign.
+
+**GM ONLY — END**
 
 **GM ONLY — BEGIN**
 
@@ -3937,7 +4089,7 @@ Sources: [How People Live](#blackbox-protocol-how-people-live). It is a player-s
 
 Established themes: household obligations, employment and skilled trades, regional cultural diversity, religious and secular community support, ordinary preparedness and contested public memory. Expanded draft covers education, healthcare and accessibility, care work, foodways, transport, law and civic life, seasonal routines, language, humor and illustrative daily-life vignettes. No new NPC identity or facility is established by a vignette.
 
-Proposed media names: The Meridian Ledger, Countyline Radio and Repair Commons; collision checks remain outstanding. Proposed scandal slang, Heritage open days and documentary genre have no fixed founding dates. Heritage's voluntary founding ideal must remain distinct from later coercive governance. Sheriff Helen Mercer is explicitly unrelated to the Texas Mercer family.
+Proposed media names: The Meridian Ledger, Countyline Radio and Repair Commons; collision checks remain outstanding. Proposed scandal slang, Heritage open days and documentary genre have no fixed founding dates. Heritage's voluntary founding ideal must remain distinct from later coercive governance. Sheriff Helen Stallard is unrelated to the Texas Mercer family.
 
 ### 2026 dependencies carried into later eras (proposed descriptive table)
 
@@ -4237,6 +4389,20 @@ Recovery copy: cross-era reference, not Core player knowledge. Original source s
 
 # Regional leadership and biographical standard
 GM reference. The 2051 roster is era-restricted. All figures listed are fictional.
+
+**Reference record**
+
+| Field | Content |
+|---|---|
+| ID | DZ-R01 to DZ-R21 (region references) |
+| Status | Approved officeholders; biographical standard is editorial |
+| Era and date applicability | Dead Zone; true as of 2051 only |
+| Provenance | FICTIONAL. Atlas snapshot |
+| Audience | Restricted GM until the campaign date reaches 2051 |
+| Controlling source | This record for the 2051 roster |
+| Supporting references | [Dead Zone History](Dead%20Zone%20History.md#dead-zone-regional-formation-histories) |
+| Outstanding decisions or dependencies | Unspecified biographies; 2046 snapshot (IDP-07) |
+
 
 The Core-era entries formerly repeated here are consolidated into [Blackbox Protocol: People of Note](#blackbox-protocol-people-of-note), the single controlling register (owner decision A-02). This section keeps the two parts that record does not hold.
 
@@ -5117,9 +5283,9 @@ Calder and the Stewardship-aligned researchers favor independently reviewable au
 
 Elias Renn and Intervention-aligned researchers believe that conventional institutions routinely underestimate foreseeable systemic dangers. Renn's expertise has contributed to useful prevention work; his willingness to accept exceptional arrangements also raises genuine ethical questions. His colleagues are not obliged to share his judgment on every case. Some may agree about the seriousness of a threat and refuse the proposed intervention.
 
-Judith Vale and Institutional Continuity personnel defend the research workforce, archives and financial stability. Without such work, a reforming director might inherit an empty office rather than an institution capable of serving the public. Vale's tendency to delay uncomfortable disclosures becomes dangerous precisely because she can plausibly describe some delays as necessary safeguards. She has also preserved records that other people might prefer to lose.
+Judith Ambler and Institutional Continuity personnel defend the research workforce, archives and financial stability. Without such work, a reforming director might inherit an empty office rather than an institution capable of serving the public. Vale's tendency to delay uncomfortable disclosures becomes dangerous precisely because she can plausibly describe some delays as necessary safeguards. She has also preserved records that other people might prefer to lose.
 
-Anika Shah's cross-faction work and Peter Larkin's legal role demonstrate why the Institute cannot be reduced to three opposing camps. A public-health finding may bring Calder and Renn into agreement; an archival dispute may bring Calder and Vale together. Larkin may support restricted research while insisting that its authorization be documented. These relationships shift with the substance of the question.
+Anika Shah's cross-faction work and Peter Larkin's legal role demonstrate why the Institute cannot be reduced to three opposing camps. A public-health finding may bring Calder and Renn into agreement; an archival dispute may bring Calder and Ambler together. Larkin may support restricted research while insisting that its authorization be documented. These relationships shift with the substance of the question.
 
 The Institute's greatest weakness in 2026 is not that every member believes they should govern civilization. It is that enough influential people have begun to regard their own institution as the indispensable judge of when ordinary governance is inadequate. The organization still does work worth protecting. That makes reform more difficult, and more important.
 
@@ -5155,7 +5321,7 @@ A successful intervention could also provide misleading reassurance about the ne
 - New working development: institutional incentives, successive interpretations of independence, expertise and founder legacy, and the causal explanation of growing hubris above. These are additions, not revisions of fixed events.
 - Illustrative campaign material: early review form and possible archival comparisons; exact document custody and availability are GM choices.
 - Still provisional: historical director tenures and biographies beyond adopted 2026 appointments, precise legal formation dates, named school origins and optional 1998 Institute warning incident. No new named personnel, facilities, shareholdings or crimes introduced.
-- HW-03 dependency: early Looking Glass planner Adrian Mercer shares a name with the proposed 1969-born Cindrix executive in 05D. They cannot be the same person. Resolve duplicate naming in the relevant dossiers before expanding that planner's biography; do not infer family ties. Eleanor Vale and Judith Vale likewise have no established kinship.
+- HW-03 dependency: early Looking Glass planner Adrian Mercer shares a name with the proposed 1969-born Cindrix executive in 05D. They cannot be the same person. Resolve duplicate naming in the relevant dossiers before expanding that planner's biography; do not infer family ties. Eleanor Vale and the Institute officer now named Judith Ambler have no established kinship.
 - Sources: 05C, 05D, 05B, Core GM Secret History §§2–11, Core Alternate History Parts I–V, F01/F02, Core canon decisions and HW-01. AGENTS editorial standard applied. No external historical research or full corpus verification claimed.
 
 **GM ONLY — END**
@@ -5194,7 +5360,7 @@ The following biographical sketches expand the four foundational figures already
 
 Vale did not oppose coordination. She opposed systems whose usefulness depended on a single coordinating institution remaining intact. Her research favored locally maintainable services, redundant records and a clear division between technical verification and legal authorization. An instruction could be genuine without being lawful; a message could be correctly transmitted without being appropriate to its recipient's circumstances.
 
-Her later objections to exceptional authority were grounded in this practical outlook. She did not believe that a central office necessarily knew more about conditions at a hospital than the people working in the hospital. Her disagreements with intervention-minded colleagues were often severe, but some of her most useful technical findings depended on their cooperation. Her memoranda survive in dispersed archives; no relationship to the contemporary Institute officer Judith Vale is established.
+Her later objections to exceptional authority were grounded in this practical outlook. She did not believe that a central office necessarily knew more about conditions at a hospital than the people working in the hospital. Her disagreements with intervention-minded colleagues were often severe, but some of her most useful technical findings depended on their cooperation. Her memoranda survive in dispersed archives; no relationship to the contemporary Institute officer Judith Ambler is established.
 
 **Graham Ellison (1918–1989), United States.** Previously provisionally named Adrian Mercer, Ellison is the deceased continuity planner of the original GM history, not the later Cindrix executive. He entered the study group with experience in public administration and emergency logistics. His work emphasized decisions for which delay itself could produce serious harm. Ellison had little patience for recommendations that assumed a responsible official would always be reachable merely because an organizational chart identified that official.
 
@@ -6172,7 +6338,7 @@ Independent investigators include journalists, auditors, scholars, civic organiz
 
 These tendencies cross government, corporate and professional boundaries. They do not reproduce the three Halden Institute schools as a larger command structure. An Institute researcher may be both Stewardship-aligned and a continuity advocate. A corporate lawyer may defend a useful institution while insisting on independent investigation of a particular executive.
 
-The existing named Institute leadership remains as established in 05D. Calder, Renn and Vale have different objectives; Shah and Larkin can occupy issue-specific positions. No one of them possesses a complete view of the wider lineage.
+The existing named Institute leadership remains as established in 05D. Calder, Renn and Ambler have different objectives; Shah and Larkin can occupy issue-specific positions. No one of them possesses a complete view of the wider lineage.
 
 ### IX. The legitimacy debate and the public health emergency, 2018–2021
 
@@ -6262,6 +6428,20 @@ Recovery copy: original approval record and draft/proposed labels preserved. Old
 Approval record: Jay approved all 16 profiles on 2026-12-09. The original draft wording below is retained verbatim; the approval status is unchanged.
 
 Source reconciliation (2026-12-14): no superseded name from the Canon Authority Record occurs in these profiles. Halden's founder and 1960 founding agree with the corporate records, which govern Halden's history. Shared names do not establish a relationship: Daniel Mercer (Boreal Works) and the Heritage Mercers; Dr. Margaret Ellison (Stratum Society) and Graham Ellison; David Fenwick (The Public Witness) and the town of Fenwick; Dra. Helena Nascimento (Instituto Ribeirinho) and the 2051 River Basin Exchange president of the same name.
+
+**Reference record**
+
+| Field | Content |
+|---|---|
+| ID | Profiles 01 to 16 |
+| Status | All 16 profiles approved 2026-12-09; original draft wording and its (proposed) labels retained |
+| Era and date applicability | Core to Dead Zone as stated in each profile; cross-era passages are GM only |
+| Provenance | FICTIONAL. Recovered from `Approved-Organization-Histories.md` |
+| Audience | Restricted GM pending publication review |
+| Controlling source | This record for the profiles; corporate records for Halden |
+| Supporting references | Corporate History; `Worldbuilding/Organizations.md` |
+| Outstanding decisions or dependencies | Development under IDP-04; publication filtering |
+
 
 ## Part I — Established institutions and regional organizations
 
@@ -7689,6 +7869,20 @@ Each original line is assigned exactly one primary reconciliation destination be
 **Status:** The single controlling GM Secret History (owner decision E-06, 2026-12-14). The foundations in section 20 and the named figures noted in sections 3.1 and 16 are approved. All other passages keep their proposed or working status. The HW histories supply supporting detail and do not override it. Eventual GM publications may summarise it and distribute relevant parts; that presentation does not divide its authority. No game mechanics are modified.
 **Spoilers:** Contains the intended truth behind central historical mysteries.
 
+**Reference record**
+
+| Field | Content |
+|---|---|
+| ID | F-01 to F-13; N-01 to N-06 |
+| Status | Controlling GM Secret History; foundations, named figures and editorial guardrails approved; other passages proposed or working |
+| Era and date applicability | Core baseline 1 January 2026, with history from 1962 |
+| Provenance | FICTIONAL setting history set against REAL events |
+| Audience | Restricted GM |
+| Controlling source | This record |
+| Supporting references | HW-02 to HW-07 GM histories; [Canon Authority Record](../Canon%20Authority%20Record.md) |
+| Outstanding decisions or dependencies | Regional sensitivity review (E-05); frameworks (A-03, IDP-13) |
+
+
 > **GM principle:** The world is not secretly evil. It is inhabited by people who make consequential choices, including brave, decent, frightened, ambitious, negligent, and criminal people. Blackbox is a historical system, not a universal explanation for everything.
 
 ---
@@ -7837,7 +8031,6 @@ These are broad setting roles, not declarations of alignment. Preserve establish
 ## Cindrix
 
 **Halden lineage (approved 2026-11-26):** The Halden Institute was founded around 1960 by Malcolm Halden, the American-born son of comfortable Norwegian immigrants, following a career in electrical engineering, communications reliability and multidisciplinary systems research. Its original mission was humanitarian continuity planning. Institute research contributed to the early Project Looking Glass intellectual framework, but Looking Glass remained a government-led effort. Disagreement within the institute over accountability, secrecy and preemptive intervention gradually enabled corruption. The Halden family and institute network originated Cindrix Corporation in 1984 as a legitimate wholesale communications and electrical components supplier. The family retains ownership and influence in both institutions; the institute quietly continues in 2026. Cindrix's later conflict-zone contracting and its role as the **principal private contractor to the 1991 Blackbox Initiative** grew from genuine technical and commercial capacity. Neither the institute nor the corporation possesses universal Blackbox authority. Full account: `History/GM-Classified/05C-HALDEN-INSTITUTE-AND-CINDRIX-ORIGINS-GM.md`.
-
 
 
 A major technology, communications, and infrastructure enterprise. Cindrix has supported genuine emergency restoration and valuable commercial services. Certain divisions hold long-term contracts derived from Blackbox-era standards.
@@ -8120,6 +8313,20 @@ These are fictional setting figures. The people in this table are approved with 
 
 **Do not rewrite established mechanics in the name of setting realism.** If an adventure requires a capability not represented by the existing rules, handle it through the established adjudication framework and flag any proposed new mechanic for separate design review.
 
+## Editorial guardrails
+
+Approved by the owner, 2026-12-14 (A-01).
+
+1. **Keep the real world recognizable.** Geography, national identities, languages, cultures, and most major historical events remain intact unless a specific divergence is documented.
+2. **Make alternate-history consequences traceable.** Significant changes should follow from decisions, institutions, economic incentives, technological limits, and earlier events.
+3. **Do not assign collective moral alignment.** Governments, corporations, militaries, communities, and regions contain people with differing motives and ethics.
+4. **Distinguish established facts from allegations.** False-flag operations, corruption, and covert actions require specific fictional evidence and responsible actors; they are not blanket assumptions.
+5. **Do not make Blackbox omnipotent.** No single institution controls the world.
+6. **Protect player agency.** The timeline ends at the start of 2026. Campaigns may change the course of subsequent events.
+7. **Respect regional specificity.** Global play requires authentic local perspectives, not generic geopolitical stereotypes. Future regional guides should be researched and, where possible, reviewed by people familiar with the cultures depicted.
+8. **Preserve era independence.** Core, Signal Lost, and Dead Zone share a historical foundation but must each support complete campaigns without requiring the others.
+9. **Avoid unapproved mechanics.** This document establishes setting history only; it does not alter skills, combat, economics, equipment, or other rules systems.
+
 # 18. Continuity with Signal Lost and Dead Zone
 
 Blackbox-era records and infrastructure can be meaningful in the later eras, but the link must remain conditional.
@@ -8185,7 +8392,7 @@ No single definitive cause of global collapse is established. The open questions
 |---|---|
 | Trigger and scope of Signal Lost and Dead Zone | Closed: the multi-causal doctrine governs; no single cause |
 | Names and charts for Cindrix, Veydran, Vantrell and other factions | Closed: the authoritative corporate records govern |
-| Existing NPCs and location lore | Open until the replacement names are approved and applied |
+| Existing NPCs and location lore | Closed 2026-12-14: approved replacement names applied; pending verification |
 | Mechanics | Closed: this document adds none |
 | Regional history research and sensitivity review | Open: a prepublication requirement, not yet done |
 | One chapter or distributed | Closed: one authoritative Secret History here; publications may summarise and distribute it |
@@ -8454,7 +8661,35 @@ Develop compromised individuals and overlapping informal networks at multiple le
 **Setting reference — historical foundation, draft 1**  
 **Primary era:** Core (2026)  
 **Continuity:** Core / Signal Lost / Dead Zone  
-**Status:** Proposed setting canon for editorial approval; not yet a replacement for existing repository canon. Reviewed under owner decision A-01 (2026-12-14): it does not override approved records or "The World Before 2026"; its remaining questions are listed in the Stage A Owner Review.
+**Status:** Proposed setting canon for editorial approval. Portions the owner approved on 2026-12-14 (A-01) have moved to their controlling records. What remains here is Proposed, except that Appendix A keeps its own earlier status. It does not override approved records or "The World Before 2026".
+
+| Remaining part | Disposition | Handled by |
+|---|---|---|
+| Preface and Parts I to V | Proposed narrative; overlaps the controlling history | "The World Before 2026" controls |
+| Part VI, regional sections | Proposed | IDP-03 |
+| Part VII, institutions | Proposed; corporate records keep authority | IDP-04 |
+| Parts VIII to X, publication boundary and closing | Proposed; not covered by an approval | IDP-15 |
+| Appendix A, events and public conflicts | Earlier status kept (approved in direction, November 2026) | IDP-02 record; publication under IDP-15 |
+
+| Moved | Now in |
+|---|---|
+| Historical conventions; 1960 and 1992 material; contractor-economy detail; research entry points | [The World Before 2026](#blackbox-protocol-the-world-before-2026) |
+| Heritage Ranch public history | [Places of History](#blackbox-protocol-places-of-history) |
+| Editorial guardrails | GM Secret History |
+| People and places lists | [People of Note](#blackbox-protocol-people-of-note) and [Places of History](#blackbox-protocol-places-of-history) |
+
+**Reference record**
+
+| Field | Content |
+|---|---|
+| ID | None |
+| Status | Proposed; Appendix A keeps its earlier status |
+| Era and date applicability | Core; 1962 to 1 January 2026 |
+| Provenance | MIXED. Source `BLACKBOX-PROTOCOL-ALTERNATE-HISTORY.md` |
+| Audience | Public draft held inside GM markers until reviewed for publication |
+| Controlling source | "The World Before 2026" and the registers, not this source |
+| Supporting references | The table above |
+| Outstanding decisions or dependencies | IDP-03, IDP-04, IDP-15 |
 
 > *The world did not change in a single night. It changed through contracts, emergencies, quiet compromises, and decisions that seemed reasonable to the people making them.*
 
@@ -8468,15 +8703,6 @@ The resulting setting is neither a dystopia nor a utopia. Courts sometimes stop 
 
 This history describes **the shared world as of January 1, 2026**, before individual campaigns alter it. Events after that point are not predetermined. The later eras, *Signal Lost* and *Dead Zone*, share this past but are not presented here as inevitable outcomes.
 
-### Historical conventions
-
-- **Shared history:** Events that broadly parallel real-world history, sometimes with fictional differences in consequences.
-- **Divergent history:** Events invented for this setting, including fictional corporations, agreements, incidents, and individuals.
-- **Public record:** What an informed resident of the setting could reasonably learn from reporting, archives, court records, and historical scholarship.
-- **Contested record:** Events whose causes or interpretation remain debated in-world. A disputed allegation is not automatically true.
-
-Dates below describe the setting's historical sequence. Fictional names are used for invented institutions and incidents; real countries and cities retain their identities.
-
 ---
 
 # Part I — The Foundations, 1962–1990
@@ -8489,7 +8715,7 @@ The Cuban Missile Crisis exposed the importance of reliable communication and re
 
 Advocates of emergency preparedness argued that delays in restoring hospitals, transport, power and food distribution could cost lives. Civil-liberties advocates emphasized documented authority, civilian oversight and expiry of emergency powers. Both positions reflect legitimate public policy concerns.
 
-Civil-defense research, independent scientific institutions and technological development expanded the possibilities for emergency preparedness. Public debates concerned civilian oversight, continuity of essential services, energy security and the responsibilities of commercial suppliers. The Halden Institute, founded in 1960, participated in the broader scientific environment through its public research.
+Civil-defense research, independent scientific institutions and technological development expanded the possibilities for emergency preparedness. Public debates concerned civilian oversight, continuity of essential services, energy security and the responsibilities of commercial suppliers.
 
 Personal computing, satellite communications and global financial networks changed the practical requirements of coordination. The closing years of the Cold War brought uncertainty about supply routes, employment and institutional responsibilities.
 
@@ -8498,20 +8724,6 @@ Personal computing, satellite communications and global financial networks chang
 ## 1991: The Soviet dissolution
 
 The Soviet Union's dissolution reshaped international relations and public institutions. Governments and commercial specialists reconsidered emergency coordination, infrastructure and technical cooperation. National governments retained their own authority.
-
-## 1992: The First Continuity Contracts
-
-A series of procurement agreements creates common technical standards for secure communications, archival redundancy, transport coordination, and emergency supply chains. Oversight is conducted through national channels, but the cross-border nature of the work makes responsibility difficult to trace.
-
-Some contractors deliver extraordinary results. Others win contracts through political relationships or exaggerated capabilities. Early auditors warn that the division of responsibility between governments and private operators is becoming too complex for conventional review.
-
-## 1993–1994: A New Contractor Economy
-
-The end of the Cold War releases experienced engineers, analysts, logistics officers, and security professionals into civilian markets. New companies emerge; established firms acquire specialist divisions; venture capital moves into dual-use technologies.
-
-**Cindrix** begins its ascent through communications, systems integration, and infrastructure services. **Veydran** expands research in biotechnology, advanced materials, and medical systems. **Vantrell Group** develops a growing network of financing, investment, and strategic acquisitions. These corporations have distinct commercial origins and do not share a single agenda. Their growth reflects acquisitions, contracts and personal decisions.
-
-Vantrell Group's financing activities draw scrutiny from some regulators. Cindrix wins praise for restoring communications during regional emergencies. Veydran's research partnerships produce valuable medical applications. The reputations of all three remain mixed and contested.
 
 ## 1995: The North Atlantic Relay Exercise
 
@@ -8567,7 +8779,6 @@ Opposition is substantial. Several democratic governments decline participation 
 ## 2005–2006: Emergency management and accountability
 
 Hurricane Katrina in 2005 prompted public debate about evacuation, infrastructure, logistics and local authority. Professional discussions emphasized independently retained records and auditable supply arrangements. The fictional Pacific Service Compatibility Declaration of 2006–2007 developed independently among selected Japanese and Philippine service organizations.
-
 
 
 The fictional Domestic Reservations Debate of 2004–2005 examined the limits of international emergency cooperation and domestic responsibility. The fictional Wren Sound service interruption in winter 2007 affected a British coastal district; local authorities maintained services with temporary outside assistance. Independent records were praised, while subcontractor responsibilities remained a subject of public scrutiny. These events are documented in the Core Meridian Accords public history.
@@ -8838,19 +9049,6 @@ Characters can investigate public records, interview witnesses and examine compe
 
 ---
 
-# Part XI — Continuity and Editorial Guardrails
-
-1. **Keep the real world recognizable.** Geography, national identities, languages, cultures, and most major historical events remain intact unless a specific divergence is documented.
-2. **Make alternate-history consequences traceable.** Significant changes should follow from decisions, institutions, economic incentives, technological limits, and earlier events.
-3. **Do not assign collective moral alignment.** Governments, corporations, militaries, communities, and regions contain people with differing motives and ethics.
-4. **Distinguish established facts from allegations.** False-flag operations, corruption, and covert actions require specific fictional evidence and responsible actors; they are not blanket assumptions.
-5. **Do not make Blackbox omnipotent.** No single institution controls the world.
-6. **Protect player agency.** The timeline ends at the start of 2026. Campaigns may change the course of subsequent events.
-7. **Respect regional specificity.** Global play requires authentic local perspectives, not generic geopolitical stereotypes. Future regional guides should be researched and, where possible, reviewed by people familiar with the cultures depicted.
-8. **Preserve era independence.** Core, Signal Lost, and Dead Zone share a historical foundation but must each support complete campaigns without requiring the others.
-9. **Avoid unapproved mechanics.** This document establishes setting history only; it does not alter skills, combat, economics, equipment, or other rules systems.
-
-
 ## Publication boundary
 
 This account is limited to public historical knowledge as of January 2026.
@@ -8868,8 +9066,6 @@ For most people, history is something they learn in school or hear about in the 
 ---
 
 # Appendix A — Public Historical Atlas: Events, People, Conflicts, and Places
-
-Sections B and C summarise people and places. [People of Note](#blackbox-protocol-people-of-note) and [Places of History](#blackbox-protocol-places-of-history) control where they differ.
 
 **Editorial status:** Player-facing historical expansion approved in direction November 2026. Real-world events and people below are historical reference points; invented Blackbox-world people, institutions, and incidents are explicitly identified as fictional. This atlas supplements, and does not supersede, the detailed chronology above. All entries through 2025 are public background for the January 2026 Core baseline. Subsequent outcomes belong in separate era histories.
 
@@ -8934,103 +9130,6 @@ Sections B and C summarise people and places. [People of Note](#blackbox-protoco
 - **2024 — Greybridge Hearings (fictional).** Public testimony revisits procurement transparency and data-custody safeguards. Witnesses disagree about whether reforms go far enough.
 - **2025 — An uncertain peace.** The world is interconnected and contested but functioning. No credible public historian can assert that a global collapse is predetermined.
 
-## B. People of note: public figures and fictional contemporaries
-
-**Historical public figures (real):** John F. Kennedy and Nikita Khrushchev belong to the 1962 crisis; Mikhail Gorbachev is central to the late Soviet period; Nelson Mandela and F. W. de Klerk are important to South Africa's transition from apartheid; Václav Havel symbolizes civic opposition and post-communist leadership; Kofi Annan is associated with international diplomacy and United Nations reform; Angela Merkel, Barack Obama, and other elected leaders shape the political environment of the early twenty-first century. These figures retain their real historical roles. **No real individual listed here is secretly implicated in fictional Blackbox wrongdoing.** Their inclusion provides recognizable world history, not an invented biographical claim.
-
-**Nadia Serrano (fictional)** — A compliance professional whose role in the Harrowgate disclosures becomes the subject of reporting and professional debate. Some regard her as a courageous whistleblower; others contest how the disclosures were handled. The public knows only what investigations and publications establish.
-
-**Elias Ward (fictional)** — An investigative journalist associated with sustained reporting on Harrowgate and the difficulty of verifying claims about classified procurement. His bylines and source disputes provide research leads for journalists, attorneys, and historians.
-
-**Martin Kessler (fictional)** — A former senior continuity official who appears in retrospective policy discussions. His public comments are careful and sometimes evasive; speculation about what he knows exceeds what is documented.
-
-**Leena Okafor (fictional)** — A former compliance analyst whose public work focuses on record custody, audit trails, and the practical consequences of ambiguous oversight. She is a potential source for characters studying institutional reform.
-
-**Elias Mercer (fictional, born 1964)** — Founder of **Heritage Ranch**, a religiously influenced agricultural and self-reliance community in rural west-central Texas. A former military logistics officer, he emphasizes faith, work, practical skills, local charity, and voluntary participation. Admirers see him as a serious community builder; critics question the social isolation and concentration of authority at the ranch. Neither description establishes that the ranch is a criminal enterprise in 2026.
-
-**Nathan Mercer (fictional, born 1985)** — Elias's son. By 2026 he is a prominent organizer of ranch security, emergency drills, transport, and access procedures. His public statements favor discipline and strong boundaries. Some longtime members worry that his conception of security is more coercive than his father's.
-
-**Rebecca Mercer (fictional, born 1989)** — Elias's daughter. By 2026 she is influential in the ranch's teaching, worship, recruitment, and internal administration. Supporters credit her with making the community more organized; critics argue that dissent is becoming less welcome. Claims about her private intentions remain unproven in the Core public record.
-
-### Regional and semi-famous figures for campaign use
-
-The following fictional people are **proposed additions to the public setting**, not secretly established villains. Their work can be referenced in newspapers, interviews, court records, and local oral history.
-
-- **Dr. Amara Bell (fictional)** — Public-health logistics researcher whose 2005–2023 studies compare emergency supply chains across multiple disasters. She is known in professional circles rather than celebrity media.
-- **Daniel Rusk (fictional)** — Port-union representative who emerged as a public advocate during the aftermath of the 1998 Port Meridian dispute. He argues that emergency contracting must protect workers and preserve transparent chains of custody.
-- **Sofia Valdez (fictional)** — Texas county-level emergency-management specialist and recurring regional conference speaker. She publicly praises useful volunteer capacity while questioning organizations that resist external safety inspection.
-- **Pastor Miriam Cole (fictional)** — Independent rural minister who cooperated with Heritage Ranch on food and storm-relief drives but disagrees with attempts to make religious conformity a condition of receiving help.
-- **Caleb Voss (fictional)** — Ranching cooperative organizer who advocates mutual aid between independent farms. His public disagreement with Nathan Mercer over access restrictions provides a grounded local conflict rather than a universal conspiracy.
-- **Rina Mercado (fictional)** — Philippine investigative reporter whose work examines public-private disaster contracts and coastal reconstruction. Her stories offer international campaign entry points independent of American institutions.
-- **Adewale Bako (fictional)** — Civil-infrastructure engineer and conference speaker known for advocating local maintenance capacity over opaque dependency on proprietary continuity systems.
-- **Yuki Tanabe (fictional)** — Disaster-communications specialist whose publicly available training material is widely used by volunteer teams and municipal responders.
-
-## C. Places of historical and campaign importance
-
-**Washington, D.C. (real):** Congressional oversight, national archives, federal contracting, litigation, and competing public interpretations of modern policy. A campaign may focus on hearings or records without depicting a single all-powerful agency.
-
-**Brussels and Geneva (real):** Plausible venues for alliance policy, international humanitarian discussions, professional conferences, and jurisdictional disputes. Invented meetings should be identified as such.
-
-**Berlin (real):** The end of Cold War division, inherited infrastructure, and changing security assumptions provide rich historical background.
-
-**Manila and the wider Philippines (real):** Storm response, maritime commerce, local government, investigative journalism, and regional politics support locally led stories. Filipino institutions and characters have their own goals; they are not merely scenery for foreign operations.
-
-**Port Meridian (fictional historical site):** The site associated with the 1998 contract dispute. Its surviving procurement files, union records, and disputed testimony make it important to public history, but its precise physical placement must be reconciled with the existing location atlas before a map coordinate is assigned.
-
-**Harrowgate (fictional historical designation):** A name attached to the 2016 surveillance scandal and subsequent legal proceedings. It need not imply that every event occurred in one town; exact site and jurisdiction should be resolved in a location dossier.
-
-**Greybridge (fictional hearing designation):** Associated with 2024 public testimony about oversight and custody. The name identifies the hearing series; do not invent a city or national jurisdiction without a location record.
-
-**Cascadia / the Pacific Northwest (real region):** Earthquake risk, ports, hydroelectric systems, and regional cooperation provide the backdrop to the fictional 2012 review.
-
-**Clarksville, Tennessee, and Fort Campbell, Kentucky (real):** Real geography that can anchor fictional civilian, veteran, family, and logistics stories. Fictional characters and incidents do not imply real military misconduct or endorsement.
-
-**Briar Hollow, West Virginia (fictional):** A separate approved Core starter town in an intentionally unnamed county. It is not Calder County, Port Meridian, or the Heritage Ranch community.
-
-**Calder County, Aldane Coast, and Ridgeback Highlands (fictional):** Distinct pre-existing sample regions, with Fenwick, Alder Crossing, Port Aldane, Kestrel Bay, and Hollis Gap as established settlements. Their detailed records remain authoritative in the regions-and-settlements reference.
-
-**Heritage Ranch, rural west-central Texas (fictional):** An original **135-acre cattle ranch** gradually developed into a private agricultural and residential compound in a fictional county in the broad region between Abilene and San Angelo. This is a **regional placement**, not an assertion that a real Texas county or community contains the ranch. A separate location dossier should define the fictional county, road network, neighboring towns, and landholdings.
-
-## D. Heritage Ranch: a public history, 2008–2026
-
-### 2008–2011 — Founding and early settlement
-
-Elias Mercer, a former military logistics officer, acquires an **existing 135-acre working cattle ranch** in rural Texas in 2008 and establishes **Heritage Ranch** as a community there. The property was a cattle operation before Mercer's arrival, but **Mercer purchased it expressly to build a survivalist compound**. From the outset he plans residences, preparedness facilities, food and supply storage, workshops, and community infrastructure. Cattle raising remains central both to **food self-reliance** and to **funding the compound** through ranch income. His stated goal is to build a **survivalist compound** where families can practice their faith, raise food, maintain useful trades, prepare for emergencies, and reduce dependence on distant supply chains. The existing cattle operation supplies food and generates revenue to finance construction, equipment, and ongoing operations. Early members include farmers, veterans, tradespeople, families, and individuals attracted by the prospect of stable communal life.
-
-The ranch's entrance is marked by a simple wooden **HERITAGE RANCH** sign. Its name is deliberately ordinary: Mercer describes the property as a working ranch and community, not a separate state or a religious government. Members retain personal lives, and participation is presented as voluntary. Not all residents share the same degree of religious commitment.
-
-### 2012–2015 — Expansion and reputation
-
-The community adds livestock operations, gardens and fields, storage buildings, a chapel or meeting hall, workshops, and residences. Heritage Ranch becomes known in regional preparedness networks for practical demonstrations and self-sufficiency instruction. Its leaders emphasize first aid, food production, mechanical repair, emergency communications, and cooperative labor.
-
-Regional opinion is mixed. Some neighbors value the ranch's storm assistance and local purchases. Others object to its privacy, insular social culture, and increasing influence over members' lives. Both attitudes can coexist in the same family or town.
-
-### 2016–2019 — A second generation becomes visible
-
-Nathan Mercer takes on more responsibility for access control, drills, property security, and transport. Rebecca Mercer organizes teaching, worship, family programs, and recruitment. Their leadership styles are more formal than their father's. At public events, Elias continues to speak of neighborliness and mutual aid; Nathan stresses preparedness against disorder, while Rebecca increasingly speaks of shared duty and preserving the community's values.
-
-A dispute with nearby independent landholders over traffic, boundaries, or access procedures becomes a subject of local meetings. The details are mundane enough to be believable, but the disagreement reveals an emerging philosophical divide: where does private preparedness end and coercive control begin?
-
-### 2020–2022 — Pandemic, shortages, and public attention
-
-During the pandemic and subsequent supply disruptions, the ranch's food stores, workshops, and established routines attract new inquiries. The community participates in some regional assistance efforts while maintaining restrictive access rules. Positive accounts of practical help appear alongside criticism that the leadership is using public anxiety to recruit.
-
-Nathan argues for stronger control of visitors and supplies. Rebecca develops more formal instruction for incoming families. Elias continues to insist that people should be free to leave and that assistance should not require conversion or submission. These differences are publicly visible as disagreements in emphasis, not yet a documented leadership coup.
-
-### 2023–2025 — A contested direction
-
-Heritage Ranch has grown into a substantial compound with residences, agricultural acreage, meeting facilities, maintenance shops, and internal administrative arrangements. It remains subject to applicable law. Public debate centers on property rights, emergency preparedness, schooling arrangements, employment conditions, and whether internal discipline is becoming excessive.
-
-A **2024 regional preparedness forum** brings Elias, Nathan, and Rebecca into the same public conversation. Elias praises neighboring communities and voluntary mutual aid. Nathan calls for stronger perimeter and supply-chain control. Rebecca argues that membership entails obligations extending beyond ordinary club or church participation. Local coverage notes their differences without predicting an inevitable outcome.
-
-A **2025 access-and-membership controversy** emerges after several former participants criticize restrictions and internal disciplinary practices. Ranch representatives dispute important aspects of their accounts. No public summary should treat every accusation as proven; actual legal findings, if any, must be developed in a future local dossier.
-
-### January 2026 — The Core baseline
-
-Heritage Ranch is a real, functioning place within the fictional setting: neither a harmless caricature nor an openly sovereign fortress. Elias Mercer, approximately sixty-one or sixty-two, remains its recognized founder. Nathan, approximately forty, oversees much of its security and logistical organization. Rebecca, approximately thirty-six, is influential in teaching, community administration, and public messaging. Their exact ages depend on birthdays not yet established.
-
-A visitor might find productive farms, generous hospitality, capable volunteers, anxious families, rigid expectations, and genuine disagreements. The future **Heritage Settlement** name has **not** been adopted at this point. Players may work with, investigate, join, oppose, or ignore the ranch. The historical record offers reasons for curiosity but does not dictate a campaign outcome.
-
 ## E. Public conflicts and historical fault lines
 
 **Contractor authority versus public accountability.** From Port Meridian through Greybridge, disputes concern whether private organizations can perform emergency functions without escaping public scrutiny. Lawyers, engineers, workers, and elected officials may disagree in good faith.
@@ -9044,14 +9143,6 @@ A visitor might find productive farms, generous hospitality, capable volunteers,
 **Mutual aid versus territorial control.** Local food stores, armed security, and emergency training can save lives. They can also become instruments of pressure if leaders demand obedience in exchange for access. In 2026 this is a political and ethical question, not a settled prediction about Heritage Ranch's future.
 
 **National interests versus cross-border coordination.** States, ports, cities, and aid organizations cooperate in emergencies while contesting legal authority, data access, labor standards, and responsibility for failure.
-
-## F. Player research sources and practical campaign entry points
-
-Characters can encounter this history through ordinary channels: public libraries, archived newspapers, university lectures, company filings, legislative testimony, union records, court dockets, interviews, professional conferences, family stories, and visits to actual communities. Public sources can contradict one another without any source being part of a conspiracy.
-
-Possible Core-era investigations include tracing a disputed Port Meridian subcontract; interviewing workers affected by a continuity procurement change; documenting the local effects of Greybridge-era reforms; investigating a false rumor about the Harrowgate case; covering a Heritage Ranch preparedness fair; mediating a boundary disagreement between ranch residents and neighboring farmers; and helping independent communities design disaster assistance that does not require joining any particular organization.
-
-**Player-facing continuity boundary:** This chapter records only what is publicly knowable at the beginning of 2026. It does not reveal future succession outcomes, the private motivations of the Mercer family, or GM-only Blackbox secrets. The separate later-era faction history records the approved long-term Heritage trajectory without making that future an unavoidable outcome of every Core campaign.
 
 
 ## Accountability history source

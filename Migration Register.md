@@ -3140,3 +3140,6 @@ Approval classifications, historical comparison limits, playtesting requirements
 **Integrated development, Stage A, first pass (2026-12-14).** Disclosure and editorial corrections under IDP-01 and IDP-02; no controlling mechanical document changed. Item status is kept only in [Development Register](Development%20Register.md); source authority in [Canon Authority Record](Canon%20Authority%20Record.md); open owner choices in [Stage A Owner Review](Stage%20A%20Owner%20Review.md).
 
 **Stage A owner decisions (2026-12-14).** Owner-authorized limited freeze exception: status lines only in `Game Master/Campaign Management.md` (Dead Zone board; Core and Signal Lost mission resolution notes). No mechanics, values or procedures changed, so the rules revision date is unchanged. Detail in [Development Register](Development%20Register.md).
+
+
+**Stage A final reconciliation (2026-12-14).** Second owner-authorized limited freeze exception: approved character name substitutions in `Game Master/Campaign Management.md` (Judith Amsel, Dana Holloway, Sheriff Helen Stallard, Ruth Harless). Under the existing status exception, approval status lines for C-05, C-06 and the expanded C-03. No mechanics, values or procedures changed, so the rules revision date is unchanged. Detail in [Development Register](Development%20Register.md).

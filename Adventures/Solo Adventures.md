@@ -55,7 +55,7 @@ You can look at the association's records (go to 3) or speak to an association v
 
 ## 3. The records
 
-The association's public meeting minutes mention a photograph collection put together by a local resident, Ruth Calder. A note says the librarian holds an updated contact list and can reach Ruth for you. You know who owns the photographs. No roll is needed for that.
+The association's public meeting minutes mention a photograph collection put together by a local resident, Ruth Harless. A note says the librarian holds an updated contact list and can reach Ruth for you. You know who owns the photographs. No roll is needed for that.
 
 You may roll **Research** (target 55) to find out something extra: why Ruth assembled the collection.
 
@@ -99,7 +99,7 @@ Nothing in this tutorial changes a campaign character, and it awards no points o
 
 - The one-line rule that the Game Master declares the extra D20 question is adapted here: with no GM, the player declares the question once, before rolling, and never to reverse a result.
 - Mechanics verified against the R01–R06 owner document: critical on 01, floor(target/5) exceptional, floor(target/2) strong, target standard, 100 critical failure; extra D20 bands 1–3, 4–7, 8–17, 18–20.
-- Ruth Calder matches an existing canonical resident (a local historian). No place name is given, so no history is disclosed or implied.
+- Ruth Harless matches an existing canonical resident (a local historian). No place name is given, so no history is disclosed or implied.
 - Open: print layout, artwork and a new-player comprehension test (human playtest).
 
 **GM ONLY — END**
