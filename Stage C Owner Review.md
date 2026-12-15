@@ -124,4 +124,102 @@ D-10-1 and all six IDP-10 candidate dispositions are independently verified (Cod
 
 **Decision recorded 2026-12-15: approved** (Alternative B) with four corrections: (1) minimum campaign records are required and separated from expanded recordkeeping, advanced campaign management and optional world simulation; (2) replacement final sentences for entry routes; (3) replacement final sentences for setting introduction; (4) occupation index as a six-column table with a totals row. The approved text is in Campaign Management (new section before GM-18) and Occupations (Family index); where it differs from the draft above, the implemented text governs. Limited freeze exceptions granted for those two additions only. Rules revision date 2026-12-14 unchanged. Rev5 unchanged. IDP-12 implemented, pending independent verification.
 
+## 6. Consolidated decisions from IDP-13, IDP-14 and the early foundation dependencies (pending)
+
+These decisions are independent. Nothing has been changed in any rules file. Each adds guidance or a blank template only, with no dice, number, clock, resource, statistic or sheet field. Rev5 is not affected. I expect the rules revision date to stay 2026-12-14 for all three.
+
+### D-13-1 — Scenario pacing, history and character-scale guidance (CGD-025, CWB-014, CWB-050; CWB-015 pointer)
+
+**Existing controlling provisions.** F26 adventure contract and preparation; GM-14 §3 (pressure or clock); GM-18 ongoing campaign loop; F24; GM-06; GM-13 handouts; OW-3.
+
+**Confirmed deficiency.** Guidance only. The rules support pacing, history-based opportunities and regional consequences but never say how to use them: when to speed up or slow down, how to turn a documented event into an opportunity, and how to show large developments at the scale of a person or community.
+
+**Consequence.** A GM can run all of this today; a new GM has to infer it.
+
+**Alternatives.** A: no change. B (recommended): one compact section in Campaign Management after "Campaign records". C: put it in the GM Handbook manuscript, which is publication production and out of scope.
+
+**Proposed wording.**
+
+> ## Scenario pacing, history and character-scale storytelling (guidance only)
+>
+> This section adds no rule, roll, clock or tracker. The owning rules govern (F11, F15, F24, F26, GM-06, GM-12, GM-17).
+>
+> **Pacing.** Prepare situations, not sequences. Open with a situation the players can state and at least two plausible approaches. Let time and pressure advance through established clocks and F24 events, not scene counts. Summarize routine travel and work and cut to the next meaningful choice; slow down when stakes, uncertainty or a character's goal is at issue. A scene may end by agreement, and unresolved threads carry forward without being forced to a conclusion.
+>
+> **History as a resource.** Choose a documented event the characters could know at the campaign date. Ask who is affected, what they need now, and what a local record, witness or object would show. Offer the result as an opportunity, not a mission. Later events and GM-only facts stay with the GM.
+>
+> **Character-scale storytelling.** Show large developments through what a person, household, workplace or community experiences (supply, access, rumor, a changed rule or decision), not through characters changing global events. Consequences arrive through F24 events and existing records. Characters may respond, ignore or leave.
+>
+> **In-world documents.** Letters, notices, news items and records are handouts under GM-13: one page, one idea, written by someone with a purpose, marked player-facing or GM-only.
+
+**Affected systems.** None mechanically. **Freeze exception:** limited to `Game Master/Campaign Management.md`, the one new section.
+
+### D-14-1 — Proportional NPC presentation (CGD-037)
+
+**Existing controlling provisions.** NPCs (archetype tiers describe training, not importance); F12C (named NPCs retain full records; minor NPCs and groups are an abstraction); GM-14 §4 (three NPCs with motive, capability and way out); GM-18 step 6.
+
+**Confirmed deficiency.** Guidance only: no single statement of how much detail an NPC needs by narrative importance.
+
+**Alternatives.** A: no change. B (recommended): one short paragraph in the same new Campaign Management section as D-13-1, or immediately after it. C: add NPC statistics tiers, rejected as a new system.
+
+**Proposed wording.**
+
+> **Proportional NPC presentation.** Match detail to narrative importance, and add detail only when play makes an NPC matter. *Background:* a name or role and one line; no record. *Supporting:* motive, one capability and one way out (GM-14 §4); an archetype from the NPC tiers only if a check is needed. *Recurring:* add relationships, standing (F16, F23) and what the NPC wants next. *Major:* a full NPC record with independent objectives (F23, F24). A named NPC who may be harmed in combat has a full record (F12C). Promoting an NPC loses nothing already established.
+
+**Affected systems.** None. **Freeze exception:** `Game Master/Campaign Management.md`, the one paragraph.
+
+### D-EF-1 — Blank reusable templates for ME-01 and ME-02
+
+**Existing controlling provisions.** F24 regional record (F02.07: twelve indicators, 0–6 provisional scale, record fields); Construction settlement record; Economics and Trade market and currency record; GM-17 property and organization record.
+
+**Confirmed deficiency.** The data fields exist but there is no single blank card or sheet to copy. Both templates are built only from existing fields. They contain no Blackbox values.
+
+**Alternatives.** A: no templates. B (recommended): add both blank templates to `Game Master/Game Master Rules.md` after the GM-17 "Property and organization record" worksheet. C: put them in World Simulation or Construction, which splits the template from the GM worksheets.
+
+**Proposed wording.**
+
+> ## Regional starting card (blank template)
+> Copy one card per region. It pre-fills nothing; the GM enters values and their source. It adds no mechanic, threshold or clock (F24). Scale (provisional): 0 nonfunctional, 1 near failure, 2 critical, 3 severely degraded, 4 disrupted, 5 strained, 6 operational.
+>
+> Region: ______ Era and campaign date: ______ Visible to: players / GM only
+>
+> | Indicator | Essential | Value (0–6) | Trend | Last update | Cause | Local exceptions | Dependencies | Recovery projects | Who can see it |
+> |---|---|---|---|---|---|---|---|---|---|
+> | Electricity | Yes | | | | | | | | |
+> | Communications | Yes | | | | | | | | |
+> | Water | Yes | | | | | | | | |
+> | Government | Yes | | | | | | | | |
+> | Food distribution | | | | | | | | | |
+> | Healthcare | | | | | | | | | |
+> | Transportation | | | | | | | | | |
+> | Public order | | | | | | | | | |
+> | Economy | | | | | | | | | |
+> | Industrial production | | | | | | | | | |
+> | Population stability | | | | | | | | | |
+> | Emergency services | | | | | | | | | |
+>
+> ## Settlement sheet (blank template)
+> One page gathering existing records. It adds no rule (property F22, money F18, events F24). Separate installed capacity, operational capacity, demand and actual service.
+>
+> Settlement ID: ______ Name: ______ Location or map: ______ Era and campaign date: ______ Population: ______ Leadership and authority (F16, F23): ______
+>
+> | Function | Installed capacity | Operational capacity | Demand | Actual service | Notes |
+> |---|---|---|---|---|---|
+> | Housing | | | | | |
+> | Water | | | | | |
+> | Sanitation | | | | | served / not served |
+> | Food | | | | | |
+> | Energy | | | | | |
+> | Healthcare | | | | | |
+> | Workshops | | | | | |
+> | Storage | | | | | |
+> | Education | | | | | |
+> | Trade | | | | | |
+>
+> Labor, morale and infrastructure: ______ Currencies and units accepted (F18): ______ Markets and suppliers (market ID, location, access): ______ Property and facility records (F22A): ______ Stock and inventory references (F17, F20): ______ Regional indicators affecting this settlement (card reference): ______ Open projects and due events (F21, F24): ______ Next review date: ______
+
+**Affected systems.** None. **Freeze exception:** `Game Master/Game Master Rules.md`, the two templates only.
+
+**Status: pending owner decision.** I recommend B for all three. No blanket exception is assumed.
+
 **GM ONLY — END**
