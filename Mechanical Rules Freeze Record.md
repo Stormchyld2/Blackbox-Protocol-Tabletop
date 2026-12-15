@@ -97,3 +97,5 @@ The freeze stays active. Each exception is limited to the text named and changes
 **Activated 2026-12-14.** The owner authorized formal Phase 5 closure, closure of the five-phase mechanical development process and activation of this freeze. Codex's result, as reported by the owner: 8 of 8 targeted checks passed on `5a5d7cd6b473d556af1cbdb751525b8e9e7b5600`; independent verification was not waived. Baseline `ead27806fd16330286ff2873b35c57b7009b7075`, rules revision 2026-12-14, character sheet Rev5.
 
 The limits above (historical comparison not performed, playtesting requirements, disclosure boundaries, classifications and controlled revision) remain in force.
+
+| 2026-12-15 | `Rules and Mechanics/Travel and Environment.md` | Owner-approved F19C advance exposure-interval declaration and Moderate/High suffocation and radiation profiles; existing F11/F12/F13 procedures retained, no new formula, automatic death or duplicate harm. Playtest and independent verification remain outstanding; freeze remains ACTIVE | Owner authorization during YZE SRD comparison audit |
