@@ -340,11 +340,11 @@ A condition is a short-lived state with a fixed effect, a cause and an end. Cond
 | **Helpless** | Cannot act or react; attacks against a helpless character at engaged range are **routine** (no attack roll), resolve as a standard success (degree bonus +0) and then roll harm normally. | Condition that caused helplessness ends. |
 | **Unconscious** | Helpless, unaware, cannot perceive events. See below. | See below. |
 
-**Unconscious and incapacitated.** F13 says to record consciousness separately; this is how:
+**Unconscious and incapacitated (owner-approved 2026-12-15; playtest not yet verified).** F13 says to record consciousness separately; this is how:
 
-- A character reduced to zero HP is **unconscious if unstable** (severe or critical injury, or an established life-threatening condition) and **conscious but incapacitated if stable**. Incapacitated characters cannot take ordinary actions but can speak a few words and perceive their surroundings. (P)
-- A character knocked out by a non-injury cause (gas, sedative, strangulation, a concussive effect the source declares) is unconscious for the duration the source sets. (P)
-- An unconscious character regains consciousness when stabilized and at least one hour has passed, or when HP is restored above zero, whichever comes first, and remains incapacitated at zero HP until recovery restores HP. (P)
+- A character reduced to zero HP is **unconscious if unstable** (severe or critical injury, or an established life-threatening condition) and **conscious but incapacitated if stable**. Incapacitated characters cannot take ordinary actions but can speak a few words and perceive their surroundings.
+- A character knocked out by a non-injury cause (gas, sedative, strangulation, a concussive effect the source declares) is unconscious for the duration the source sets.
+- An unconscious character regains consciousness when stabilized and at least one hour has passed, or when HP is restored above zero, whichever comes first, and remains incapacitated at zero HP until recovery restores HP.
 - An adjacent character can use a main action to wake a character put to sleep or stunned by a non-injury cause; this is routine unless a drug or poison is involved, in which case the exposure rules (F13) apply. Waking an unstable unconscious character needs stabilization first.
 - Nonlethal intent still follows F12: noninjurious effects spend stamina, not HP, and "knocked out" by declaration alone is not a harm substitute.
 
