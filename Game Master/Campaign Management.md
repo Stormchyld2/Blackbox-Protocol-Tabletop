@@ -21,6 +21,20 @@ An unsuccessful roll may change time, trust, resources or exposure but cannot ar
 
 The proposed playable Dead Air scenario and separated GM-13 handout pages remain subject to F36 playtesting and final publication acceptance. Custom characters remain valid; pregens are not approved by this work.
 
+## Scenario pacing, history and character-scale storytelling (guidance only)
+
+This section adds no rule, roll, clock or tracker. The suggested approaches are recommendations, not mandatory scenario structures. The owning rules (F11, F15, F24, F26, GM-06, GM-12, GM-17) and the existing procedures for time, consequences and scenario resolution remain controlling.
+
+**Pacing.** Prepare situations, not sequences. Open with a situation the players can state and at least two plausible approaches. Let time and pressure advance through established clocks and F24 events, not scene counts. Summarize routine travel and work and cut to the next meaningful choice; slow down when stakes, uncertainty or a character's goal is at issue. A scene may end by agreement, and unresolved threads carry forward without being forced to a conclusion.
+
+**History as a resource.** Choose a documented historical event relevant to the campaign. Characters may begin with information they could reasonably know at the campaign date or discover additional information through existing investigation and discovery procedures. Ask who is affected, what they need now, and what a local record, witness or object would show. Offer the result as an opportunity, not a mission. Later events and GM-only facts remain restricted until their disclosure is appropriate under the established setting and campaign-date rules.
+
+**Character-scale storytelling.** Show large developments through their effects on people, households, workplaces and communities, for example through supply, access, rumor, a changed rule or a decision. Character actions may influence wider developments when justified by the established fiction and applicable rules. Consequences arrive through F24 events and existing records. Characters may respond, ignore or leave.
+
+**In-world documents.** Letters, notices, news items and records are handouts under GM-13. Prefer concise handouts with a clear purpose and an appropriate level of detail. Longer or more complex documents may be used where the scenario requires them. Each is written by someone with a purpose and marked player-facing or GM-only.
+
+**Proportional NPC presentation (guidelines only).** These categories create no statistics, mechanical tiers or resolution procedures. Match detail to narrative importance, and add detail only when play makes an NPC matter. *Background:* a name or role and one line. No separate detailed record is normally needed unless an existing rule or continuing campaign consequence requires one. *Supporting:* motive, one capability and one way out (GM-14 §4); an archetype from the NPC tiers only if a check is needed. *Recurring:* add relationships, standing (F16, F23) and what the NPC wants next. *Major:* a full NPC record with independent objectives (F23, F24). A named NPC who may be harmed in combat has a full record (F12C). Narrative importance does not override existing NPC record requirements, mechanical classifications or applicable resolution procedures. Expand an NPC's record whenever the governing rules require additional information. Promoting an NPC loses nothing already established.
+
 ## Missions and ordinary employment (2026-12-03 approved product direction)
 Support assigned missions, public contracts, targeted/private assignments, group work, personal objectives, ordinary employment and recurring work. GM establishes eligibility, objectives, duration, deadlines, compensation, participants and outcomes; players may apply, accept, decline or negotiate where permitted. Use F11/GM-18 campaign clock and split-party procedure, F17/F18 compensation and F24 consequences. Personal objectives private unless shared; official outcomes and rewards GM-adjudicated. Individual proposed Dead Zone missions remain unapproved.
 

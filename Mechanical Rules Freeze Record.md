@@ -86,6 +86,8 @@ The freeze stays active. Each exception is limited to the text named and changes
 | 2026-12-15 | `Rules and Mechanics/Advancement and Training.md` | One new optional guidance section at the end of F10A (§7), no existing provision changed | Owner, decision D-11-1. The rules revision date (2026-12-14) is unchanged because no mechanical behavior changed |
 | 2026-12-15 | `Game Master/Campaign Management.md` | One new navigation section before GM-18 (learning sequence, entry routes, group creation, setting introduction); no existing provision changed | Owner, decision D-12-1. Rules revision date (2026-12-14) unchanged |
 | 2026-12-15 | `Rules and Mechanics/Occupations.md` | One new family index table before the structural audit; no profile, allocation or eligibility changed | Owner, decision D-12-1. Rules revision date (2026-12-14) unchanged |
+| 2026-12-15 | `Game Master/Campaign Management.md` | One new guidance section before "Missions and ordinary employment" (scenario pacing, history, character-scale storytelling, in-world documents, proportional NPC presentation); no existing provision changed | Owner, decisions D-13-1 and D-14-1. Rules revision date (2026-12-14) unchanged |
+| 2026-12-15 | `Game Master/Game Master Rules.md` | Two blank templates after the GM-17 property and organization record (regional starting card, settlement sheet); no existing provision changed | Owner, decision D-EF-1. Rules revision date (2026-12-14) unchanged |
 
 ## Activation
 

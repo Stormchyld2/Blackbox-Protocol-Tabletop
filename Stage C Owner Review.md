@@ -126,7 +126,7 @@ D-10-1 and all six IDP-10 candidate dispositions are independently verified (Cod
 
 ## 6. Consolidated decisions from IDP-13, IDP-14 and the early foundation dependencies (pending)
 
-These decisions are independent. Nothing has been changed in any rules file. Each adds guidance or a blank template only, with no dice, number, clock, resource, statistic or sheet field. Rev5 is not affected. I expect the rules revision date to stay 2026-12-14 for all three.
+These decisions are independent. Each adds guidance or a blank template only, with no dice, number, clock, resource, statistic or sheet field. Rev5 is not affected. I expect the rules revision date to stay 2026-12-14 for all three.
 
 ### D-13-1 — Scenario pacing, history and character-scale guidance (CGD-025, CWB-014, CWB-050; CWB-015 pointer)
 
@@ -220,6 +220,6 @@ These decisions are independent. Nothing has been changed in any rules file. Eac
 
 **Affected systems.** None. **Freeze exception:** `Game Master/Game Master Rules.md`, the two templates only.
 
-**Status: pending owner decision.** I recommend B for all three. No blanket exception is assumed.
+**Decision recorded 2026-12-15: approved** (Alternative B for D-13-1, D-14-1 and D-EF-1) with corrections: pacing recommendations are not mandatory structures; history, character-scale and in-world documents wording replaced; NPC categories are presentation guidelines with the replaced background statement and record-requirement sentence; regional card has a source field and Unknown, N/A and established-zero entries and applies only where F24 and the configuration apply; the settlement sheet is a reusable summary of existing records. The implemented text governs where it differs from the drafts above. Limited exceptions granted: `Game Master/Campaign Management.md` (D-13-1, D-14-1) and `Game Master/Game Master Rules.md` (ME-01, ME-02). Rules revision date 2026-12-14 unchanged; Rev5 unchanged. Implemented 2026-12-15; pending consolidated independent verification.
 
 **GM ONLY — END**

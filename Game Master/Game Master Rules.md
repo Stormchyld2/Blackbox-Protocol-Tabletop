@@ -85,6 +85,50 @@ For a helper record use the NPC card plus type, scope, compensation, duration, s
 
 **Publication check:** These are reusable source templates, not final print layouts. No new rules or mandatory records.
 
+## Regional starting card (blank template)
+
+Copy one card per region. It pre-fills nothing; the GM enters each value and its source. Use it only where F24 world simulation and the campaign configuration apply; regional simulation is not mandatory in campaigns that do not use it. It adds no mechanic, threshold, clock or calculation (F24). Provisional scale: 0 nonfunctional, 1 near failure, 2 critical, 3 severely degraded, 4 disrupted, 5 strained, 6 operational.
+
+**Value entries (recordkeeping only).** Write a number from 0 to 6 once established. Write *Unknown* if not yet established. Write *N/A* if the indicator is not applicable under the selected rules configuration. A written 0 means an established value of zero, never unknown or not applicable. These distinctions change no value or calculation.
+
+Region: ______ Era and campaign date: ______ Visible to: players / GM only
+
+| Indicator | Essential | Value (0–6, Unknown, N/A) | Source | Trend | Last update | Cause | Local exceptions | Dependencies | Recovery projects | Who can see it |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Electricity | Yes | | | | | | | | | |
+| Communications | Yes | | | | | | | | | |
+| Water | Yes | | | | | | | | | |
+| Government | Yes | | | | | | | | | |
+| Food distribution | | | | | | | | | | |
+| Healthcare | | | | | | | | | | |
+| Transportation | | | | | | | | | | |
+| Public order | | | | | | | | | | |
+| Economy | | | | | | | | | | |
+| Industrial production | | | | | | | | | | |
+| Population stability | | | | | | | | | | |
+| Emergency services | | | | | | | | | | |
+
+## Settlement sheet (blank template)
+
+A reusable summary of existing settlement records, expandable as required. It adds no rule, does not replace the authoritative detailed records and introduces no competing calculation. Use existing fields and units only. Property: F22. Money and markets: F18. Stock: F17 and F20. Construction and projects: F21. Organizations: F16 and F23. Events: F24. Separate installed capacity, operational capacity, demand and actual service.
+
+Settlement ID: ______ Name: ______ Location or map: ______ Era and campaign date: ______ Population: ______ Leadership and authority (F16, F23): ______
+
+| Function | Installed capacity | Operational capacity | Demand | Actual service | Notes |
+|---|---|---|---|---|---|
+| Housing | | | | | |
+| Water | | | | | |
+| Sanitation | | | | | served / not served |
+| Food | | | | | |
+| Energy | | | | | |
+| Healthcare | | | | | |
+| Workshops | | | | | |
+| Storage | | | | | |
+| Education | | | | | |
+| Trade | | | | | |
+
+Labor, morale and infrastructure: ______ Currencies and units accepted (F18): ______ Markets and suppliers (market ID, location, access): ______ Property and facility records (F22A): ______ Stock and inventory references (F17, F20): ______ Regional indicators affecting this settlement (card reference): ______ Open projects and due events (F21, F24): ______ Next review date: ______
+
 ## Faction extension to the organization record (F23)
 For an active faction add objectives, territory, membership/asset references, and relevant relationships only. Record standing toward a named audience using GM-07; preserve GM-only knowledge. For an optional progress clock declare the target and prerequisites before work begins; record evidenced milestones, cap progress at target, and verify prerequisites before completion. Do not create a global faction score or duplicate assets.
 
