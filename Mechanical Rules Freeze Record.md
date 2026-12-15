@@ -89,6 +89,9 @@ The freeze stays active. Each exception is limited to the text named and changes
 | 2026-12-15 | `Game Master/Campaign Management.md` | One new guidance section before "Missions and ordinary employment" (scenario pacing, history, character-scale storytelling, in-world documents, proportional NPC presentation); no existing provision changed | Owner, decisions D-13-1 and D-14-1. Rules revision date (2026-12-14) unchanged |
 | 2026-12-15 | `Game Master/Game Master Rules.md` | Two blank templates after the GM-17 property and organization record (regional starting card, settlement sheet); no existing provision changed | Owner, decision D-EF-1. Rules revision date (2026-12-14) unchanged |
 
+
+| 2026-12-15 | `Rules and Mechanics/Combat.md`; `Rules and Mechanics/Character Creation.md` | Owner-approved F12B consciousness and incapacitation procedure: remove Proposed markers from three existing rules and record approval; no numerical changes. Rules revision advanced to 2026-12-15. Playtest and independent verification remain outstanding. Freeze remains ACTIVE | Owner authorization during YZE SRD comparison audit |
+
 ## Activation
 
 **Activated 2026-12-14.** The owner authorized formal Phase 5 closure, closure of the five-phase mechanical development process and activation of this freeze. Codex's result, as reported by the owner: 8 of 8 targeted checks passed on `5a5d7cd6b473d556af1cbdb751525b8e9e7b5600`; independent verification was not waived. Baseline `ead27806fd16330286ff2873b35c57b7009b7075`, rules revision 2026-12-14, character sheet Rev5.
