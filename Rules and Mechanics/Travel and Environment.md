@@ -264,19 +264,19 @@ Source: [Rules/World-Systems/F19C-Core-Environmental-Hazards.md](https://github.
 
 # F19C — Core Environmental Hazards
 
-Fictional game mechanics only, not safety or medical advice. **Status: Proposed, playtest required.** Canon kept: D100 checks on R03, D20 environmental harm under F12, injury and recovery under F13, stress fully recoverable under F14. No new die, track, harm adjustment or automatic death.
+Fictional game mechanics only, not safety or medical advice. **Status: Approved by owner 2026-12-15 for the unified exposure procedure and Moderate/High suffocation and radiation profile guidance; playtest required.** Canon kept: D100 checks on R03, D20 environmental harm under F12, injury and recovery under F13, stress fully recoverable under F14. No new die, track, harm adjustment or automatic death.
 
 ## Procedure (P)
 
-Describe a warning, the threatened character, a feasible way to avoid the hazard, its harm profile and the next consequential exposure interval before resolution. Routine avoidance needs no roll. If an uncertain attempt can prevent exposure, resolve the applicable ordinary D100 skill check; failure leaves the character exposed. For ongoing internal exposure use F13's CON resistance procedure instead of a second avoidance check for the same event. For an area effect use F12B, not a separate roll against each source. Record the event and next review on the F11 clock. End the exposure when the character is clear; persistent conditions and recovery follow their owning rules.
+Describe a warning, the threatened character, a feasible way to avoid the hazard, its harm profile and the next consequential exposure interval before resolution. The GM must declare that interval before the exposure is resolved and may not shorten it retroactively after seeing the result. Routine avoidance needs no roll. If an uncertain attempt can prevent exposure, resolve the applicable ordinary D100 skill check; failure leaves the character exposed. For ongoing internal exposure use F13's CON resistance procedure instead of a second avoidance check for the same event. For an area effect use F12B, not a separate roll against each source. Record the event and next review on the F11 clock. End further exposure checks when the character is clear of the hazard; persistent conditions and recovery follow their owning rules. Do not charge the same exposure twice.
 
 | Hazard | Core adjudication |
 |---|---|
 | Fire | Use H-01/H-15's declared profile for contact with the hazard. If the character is Burning, F12B owns its recurring harm and ending condition. Do not count the same burning event twice. |
 | Drowning | Use H-18's Moderate or High profile for a consequential water exposure. Allow Athletics or Survival for feasible avoidance; ongoing inability to breathe uses F13 exposure. |
-| Suffocation | Use F13 exposure with a Moderate or High profile (P), selected and declared from fictional circumstances. Do not charge a separate drowning event for the same inability to breathe. |
+| Suffocation | Use F13 exposure with a Moderate or High profile, selected and declared from fictional circumstances. Do not charge a separate drowning event for the same inability to breathe. |
 | Electricity | Use H-09/H-10's declared profile; use F12B only when the source is an area effect. |
-| Radiation | Use F13's exposure and illness framework with a declared Moderate or High profile (P) for harmful fictional exposure. No real doses, thresholds or universal schedule; delayed effects require an established exposure record. |
+| Radiation | Use F13's exposure and illness framework with a declared Moderate or High profile for harmful fictional exposure. No real doses, thresholds or universal schedule; delayed effects require an established exposure record. |
 | Heat and cold | H-05/H-06 own the Moderate harm profile when actual harmful exposure occurs. Use F20 for changed ration demand and F19B for travel exertion; weather alone never automatically causes HP loss. |
 
 Apply F12 protection only where the gear genuinely covers the harm type. Direct environmental harm has no degree bonus. Apply F13 severity to penetrating harm; no automatic death or stamina-to-HP conversion. Use F14 only for a distinct pressure event, not for every harm roll.
@@ -287,8 +287,8 @@ A character fails an avoidance check for a Moderate environmental hazard. D20 12
 
 ## Judgment-call register
 
-1. (P) Unified declaration and no-double-counting procedure.
-2. (P) Suffocation and radiation profile guidance: Moderate or High; these reuse existing harm bands rather than introducing real-world thresholds.
+1. Approved 2026-12-15: unified advance declaration, fixed-next-interval and no-double-counting procedure; no new timer or resistance mechanic.
+2. Approved 2026-12-15: suffocation and radiation use a Moderate or High profile declared before resolution, reusing existing harm bands without real-world thresholds or automatic death.
 
 ## Acceptance
 
