@@ -85,6 +85,21 @@ Era names and the existence of three eras are public product information. Events
 | Rumor | Circulating and unverified | Label it rumor; the GM decides its truth |
 | Restricted GM information | Facts the characters do not start with | GM ONLY markers |
 
+### Layers of access
+
+| Layer | Who reaches it | Marking |
+|---|---|---|
+| Public | Anyone in the world at that date | Player-facing text |
+| Specialized knowledge | A character whose work or background plausibly gives it | Player-facing text that names who would know |
+| Discoverable | Characters who investigate, request records or earn cooperation | Say how it can be found |
+| Restricted GM | The GM until revealed in play | GM ONLY markers |
+
+Existing detail: `Corporate History.md` on layers of site information and on public corporate history versus GM-only secrets.
+
+### Statements about canon
+
+An institution's position, a witness's testimony, a public interpretation, an allegation, internal correspondence and a rumor are evidence inside the world. Attribute each one. None changes the authoritative fact, which comes from the controlling source in section 2.
+
 GM markers label audience. They do not restrict access: this repository is public. That is recorded as a separate confidentiality concern for the owner.
 
 ## 6. Chronology (OD-5)
@@ -102,5 +117,18 @@ A shared catalogue record does not mean shared ownership, identical stock or cen
 ## 8. Historical provenance
 
 Events carry REAL, FICTIONAL or MIXED provenance. Real events keep their real causes. No fictional actor causes or stages them. No single cause of global collapse is established, including for the GM.
+
+## 9. Reference record fields
+
+For setting records written or revised from now on. It creates no second copy of a record and requires no retrofit on its own.
+
+| Field | Content |
+|---|---|
+| ID | Existing persistent identifier, if any |
+| Status | As the source states it; section 1 |
+| Era and date applicability | Era, and the date from which it is true |
+| Provenance | REAL, FICTIONAL or MIXED |
+| Audience | Layer from section 5 |
+| Controlling source | Section 2; other places link to it |
 
 **GM ONLY — END**

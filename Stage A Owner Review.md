@@ -85,9 +85,9 @@ Reviewed on merits. `Game Master/Campaign Management.md` is inside the mechanica
 | C-09 | Collapse overlay template and illustrative overlays | Direction already approved; details working | Keep as optional tools |
 | C-10 | Adventure seeds | Good range across eras | Keep provisional until IDP-13 |
 
-## 7. Needed from you: candidate descriptions
+## 7. Candidate descriptions
 
-The directive assigns 50 CGD and 50 CWB candidates to packages but does not describe them, and the repository holds no list. Their dispositions cannot be assessed without the text. Stage A needs CWB-003, 011, 012, 016, 019, 030 and 049; later stages need the rest.
+Received 2026-12-14. The seven Stage A assessments are in the Development Register and need no decision from you.
 
 ## 8. Confidentiality
 
