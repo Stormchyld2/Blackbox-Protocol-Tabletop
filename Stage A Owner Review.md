@@ -36,7 +36,7 @@ External name screening has not been done.
 | F-01 to F-13 | Approved, with your wording for F-04, F-09 and F-10 | Applied to GM Secret History section 20 |
 | N-01 to N-06 | Approved; no further biography or relationships | Applied to sections 3.1 and 16 |
 | E-01, E-02 | Closed | Applied |
-| E-03 | Close after NPC reconciliation | Closed: names applied, pending verification |
+| E-03 | Close after NPC reconciliation | Closed: names applied; independently verified 2026-12-15 |
 | E-04 | Close after verification | Verified: no mechanics added |
 | E-05 | Regional research and sensitivity review | Open prepublication requirement; not done |
 | E-06 | One authoritative GM Secret History | Applied: Core History, GM Secret History |

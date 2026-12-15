@@ -8329,7 +8329,7 @@ The nine guardrails below keep their original wording. They are not all approved
 | G-08 | Preserve era independence | Approved open-world longevity, the historical continuity doctrine and existing campaign initialization provisions | Existing approved authority |
 | G-09 | Avoid unapproved mechanics | AGENTS.md, the Mechanical Rules Freeze and existing setting-development restrictions | Existing approved authority |
 
-Six rest on existing approved authority (G-01, G-02, G-04, G-05, G-08, G-09), two on the earlier A-01 authorization (G-03, G-06) and one on the 2026-12-15 approval (G-07). The assignment of G-06 to the second group is my reading of the verification table.
+Six rest on existing approved authority (G-01, G-02, G-04, G-05, G-08, G-09), two on the earlier A-01 authorization (G-03, G-06) and one on the 2026-12-15 approval (G-07).
 
 **G-06 scope.** "The timeline ends at the start of 2026" describes the Core historical baseline. It does not invalidate, supersede or remove the approved Signal Lost and Dead Zone historical records.
 

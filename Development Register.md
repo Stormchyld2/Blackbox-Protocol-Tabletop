@@ -44,22 +44,22 @@ Descriptions are in [Comparative Design Candidate Reference](Comparative%20Desig
 
 | Stage | Package | ID | Status |
 |---|---|---|---|
-| A | IDP-01 | WB-003 | Stage A obligations complete: foundations, figures, E-01, E-02, E-03, E-06 applied; guardrail authority G-01 to G-09 recorded 2026-12-15 (SA-IV-002); pending verification. E-05 open (prepublication) |
-| A | IDP-01 | WB-004 | Stage A obligations complete: record pairs and the manuscript reconciled; pending verification |
-| A | IDP-01 | WB-016 | Approved names applied; pending verification. External name screening is a prepublication requirement, not done |
+| A | IDP-01 | WB-003 | Stage A obligations complete: foundations, figures, E-01, E-02, E-03, E-06 applied; guardrail authority G-01 to G-09 recorded 2026-12-15; independently verified by Codex, 2026-12-15 (SA-IV-002 resolved). E-05 open (prepublication) |
+| A | IDP-01 | WB-004 | Stage A obligations complete: record pairs and the manuscript reconciled; independently verified by Codex, 2026-12-15 (SA-IV-002 resolved) |
+| A | IDP-01 | WB-016 | Approved names applied; independently verified by Codex, 2026-12-15. External name screening is a prepublication requirement, not done |
 | A | IDP-01 | WB-017 | **Partly resolved**: corporate rename scan complete; framework merge depends on IDP-13 |
 | A | IDP-01 | CWB-030 | **Partially supported**: Stage A records done; later-package records outstanding |
-| A | IDP-01 | OD-1 | Implemented for approved items; pending verification |
-| A | IDP-01 | OD-2 | Implemented: dossiers, record pairs, manuscript and names reconciled; pending verification |
-| A | IDP-01 | OD-10 | C-03 to C-06 implemented, pending verification; C-07 depends on IDP-13; other items keep their Owner Review dispositions |
-| A | IDP-02 | WB-001 | Reported resolved 2026-12-14; independent verification found one remaining disclosure (SA-IV-001). **Remediated 2026-12-15 — pending independent targeted reverification** |
+| A | IDP-01 | OD-1 | Implemented for approved items; independently verified by Codex, 2026-12-15 |
+| A | IDP-01 | OD-2 | Implemented: dossiers, record pairs, manuscript and names reconciled; independently verified by Codex, 2026-12-15 |
+| A | IDP-01 | OD-10 | C-03 to C-06 implemented, independently verified by Codex, 2026-12-15; C-07 depends on IDP-13; other items keep their Owner Review dispositions |
+| A | IDP-02 | WB-001 | Reported resolved 2026-12-14; verification found disclosures (SA-IV-001): the five original passages are independently verified; a residual Jonah Price passage was found and **remediated 2026-12-15 — pending final targeted independent verification** |
 | A | IDP-02 | CWB-003 | **Partially supported** (see assessments) |
 | A | IDP-02 | CWB-011 | **Partially supported** (see assessments) |
 | A | IDP-02 | CWB-012 | **Already supported** (see assessments) |
-| A | IDP-02 | CWB-016 | **Partially supported**: layers recorded; retrospective-voice rule added with SA-IV-001. **Remediated 2026-12-15 — pending independent targeted reverification** |
+| A | IDP-02 | CWB-016 | **Partially supported**: layers recorded; retrospective-voice rule added with SA-IV-001; the affected portion is **pending final targeted independent verification** of the residual Jonah Price disclosure |
 | A | IDP-02 | CWB-019 | **Already supported** (see assessments) |
 | A | IDP-02 | CWB-049 | **Partially supported**: statement kinds recorded; pending verification |
-| A | IDP-02 | OD-7 | Implemented; verification found one remaining disclosure (SA-IV-001). **Remediated 2026-12-15 — pending independent targeted reverification** |
+| A | IDP-02 | OD-7 | Implemented; the five original SA-IV-001 passages are independently verified; the residual Jonah Price disclosure was **remediated 2026-12-15 — pending final targeted independent verification** |
 | B | IDP-03 | WB-005 | Open; not started |
 | B | IDP-03 | WB-012 | Open; not started |
 | B | IDP-03 | CWB-001 | Not assessed: stage not authorized |
@@ -240,20 +240,22 @@ Name substitutions outside frozen documents: `Adventures/Solo Adventures.md` (Ru
 
 ## Independent verification and targeted remediation, 2026-12-15
 
+Second verification (2026-12-15) passed the five original passages, SA-IV-002, the nine guardrails and SA-ADM-001 to 005, and found one residual SA-IV-001 instance (Jonah Price ledgers), remediated the same day. Verification of a Stage A obligation is not closure of a finding that has later-package work.
+
 Codex verified the principal Stage A implementation and found two substantive deficiencies. Neither counts as resolved until Codex reverifies.
 
 | ID | Finding | Status |
 |---|---|---|
-| SA-IV-001 | Future-era disclosure in `Signal Lost History.md` (line 161 and four related passages) | **Remediated 2026-12-15 — pending independent targeted reverification** |
-| SA-IV-002 | Contradictory approval declarations for the nine editorial guardrails | **Remediated 2026-12-15 — pending independent targeted reverification** |
+| SA-IV-001 | Future-era disclosure in `Signal Lost History.md` (line 161 and four related passages) | The five original passages are independently verified. A residual instance (Jonah Price ledgers, two passages) was identified and **remediated 2026-12-15 — pending final targeted independent verification** |
+| SA-IV-002 | Contradictory approval declarations for the nine editorial guardrails | **Independently verified and resolved** (Codex, 2026-12-15) |
 
 | ID | Administrative update | Status |
 |---|---|---|
-| SA-ADM-001 | Judith identity: owner confirmation 2026-12-15 recorded; my earlier judgment kept as history | Done |
-| SA-ADM-002 | Guardrail authority for all nine; G-07 approved 2026-12-15 | Done through SA-IV-002 |
-| SA-ADM-003 | CWB-012 accounting: 290 + 4 = 294 labeled entries | Done |
-| SA-ADM-004 | Earlier "all disclosures corrected" statements corrected; WB-001, OD-7, CWB-016 updated | Done |
-| SA-ADM-005 | Dependencies preserved, no closure declared | Done |
+| SA-ADM-001 | Judith identity: owner confirmation 2026-12-15 recorded; my earlier judgment kept as history | Done; independently verified |
+| SA-ADM-002 | Guardrail authority for all nine; G-07 approved 2026-12-15 | Done through SA-IV-002; independently verified |
+| SA-ADM-003 | CWB-012 accounting: 290 + 4 = 294 labeled entries | Done; independently verified |
+| SA-ADM-004 | Earlier "all disclosures corrected" statements corrected; WB-001, OD-7, CWB-016 updated | Done; independently verified |
+| SA-ADM-005 | Dependencies preserved, no closure declared | Done; independently verified |
 
 Owner decisions of 2026-12-15: G-07 approved with its complete wording; W-01 confirmed. Both are in [Stage A Owner Review](Stage%20A%20Owner%20Review.md).
 
@@ -264,8 +266,9 @@ Owner decisions of 2026-12-15: G-07 approved with its complete wording; W-01 con
 | Category | Items |
 |---|---|
 | Fully resolved and independently verified | None |
-| Remediated, pending independent targeted reverification | WB-001, OD-7, CWB-016 (SA-IV-001); WB-003, WB-004 (SA-IV-002) |
-| Stage A obligations complete or already supported, awaiting verification | WB-016, CWB-012, CWB-019, CWB-049, OD-1, OD-2 |
+| Pending final targeted verification of the residual Jonah Price disclosure | WB-001, OD-7, CWB-016 (affected portion) |
+| Stage A obligations independently verified (items with later-stage remainders stay open) | WB-003, WB-004, WB-016, OD-1, OD-2 |
+| Complete or already supported, awaiting verification | CWB-012, CWB-019, CWB-049 |
 | Stage A portion complete, remainder in later packages | WB-017, CWB-003, CWB-011, CWB-030, OD-10 |
 | Outstanding on owner decisions | None |
 | Intentionally unresolved mysteries | Listed in the Owner Review; not items |

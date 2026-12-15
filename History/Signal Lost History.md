@@ -17,7 +17,13 @@ Failures in supply, payment, communication, and institutional coordination occur
 ## 2034–2036: competing institutions
 A working date of **2034** marks Elias Mercer's death. Official Settlement memorials emphasize his vision of discipline while dissenting elders remember his insistence on voluntary membership. In wider society, municipalities, utilities, hospitals, private contractors, and local volunteers compete to keep services operating. The first successful community responses are not necessarily the most heavily armed; maintenance skills and trusted distribution matter.
 
-**People:** Dr. Celia Rourke, a fictional rural physician, resists conditioning medical aid on political affiliation. Jonah Price, a fictional Settlement quartermaster, records both successful food distribution and politically motivated exclusions.
+**People:** Dr. Celia Rourke, a fictional rural physician, resists conditioning medical aid on political affiliation. Jonah Price, a fictional Settlement quartermaster, keeps the Settlement's food-distribution ledgers.
+
+**GM ONLY — BEGIN**
+
+**Later-era note (disclosure boundary):** His ledgers record both successful food distribution and politically motivated exclusions.
+
+**GM ONLY — END**
 
 ## 2037–2039: legitimacy contests
 Communities argue over who may levy service obligations, adjudicate disputes, protect roads, and control shared stores. Some emergency councils become democratic local governments; others harden into patronage networks. The proposed **First Steward Walkout (2037)** creates a network of former Settlement administrators who favor independent local governance.
@@ -254,7 +260,13 @@ From 2035, the Heritage Settlement's influence extends beyond its original bound
 3. **Negotiated transfers.** Some landowners sell or lease to the Settlement willingly, in exchange for protection and supply.
 4. **Security arrangements.** Nathan builds a chain of controlled depots and patrol districts along the county roads.
 
-Rebecca builds the administrative side: settlement registries, schooling standards, approved religious observances and a hierarchy of local **stewards** who administer affiliated properties. Independent families negotiate exceptions, sometimes successfully. **Jonah Price**, the Settlement's quartermaster, keeps ledgers that later show food distribution in these years was both genuinely effective and politically selective.
+Rebecca builds the administrative side: settlement registries, schooling standards, approved religious observances and a hierarchy of local **stewards** who administer affiliated properties. Independent families negotiate exceptions, sometimes successfully. **Jonah Price**, the Settlement's quartermaster, keeps the ledgers of food distribution in these years.
+
+**GM ONLY — BEGIN**
+
+**Later-era note (disclosure boundary):** Price's ledgers later show that food distribution in these years was both genuinely effective and politically selective.
+
+**GM ONLY — END**
 
 **Dr. Celia Rourke**, a rural physician serving several communities, publicly refuses to condition medical care on political affiliation. Her clinic, which treats Settlement members and outsiders alike, becomes a neutral meeting place and an irritant to Settlement leadership.
 
