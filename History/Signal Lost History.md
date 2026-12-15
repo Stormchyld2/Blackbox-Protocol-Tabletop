@@ -213,7 +213,7 @@ Transitional characters from the Core era feel this phase most sharply. A detect
 
 The defining question of these years is practical: when the old institutions can no longer provide a service, who does? The answer varies from town to town, and the competition between possible answers shapes the next decade.
 
-- **Municipal and county governments** retain legal authority and public buildings but lose staff and money. Where they adapt, by recruiting volunteers, pooling resources with neighbours and holding open meetings, they often survive into Dead Zone as settlement councils. Where they do not, they become empty offices.
+- **Municipal and county governments** retain legal authority and public buildings but lose staff and money. Where they adapt, by recruiting volunteers, pooling resources with neighbours and holding open meetings, they often survive as settlement councils. Where they do not, they become empty offices.
 - **Utilities and contractors** like ORG-01 hold the knowledge and equipment to run grids, water plants and radio relays. Their leverage grows as their clients' ability to pay shrinks. Some become, in effect, local governments; some hand their equipment to councils; a few sell their services to the highest bidder.
 - **Private security and logistics firms** like ORG-02 control trucks, warehouses and armed guards. They are indispensable for moving fuel and food, and their price, whether paid in money, goods or political influence, is a constant source of conflict.
 - **Hospitals and clinics** become centres of community life and of moral dispute. Who is treated first? Can care be conditioned on anything?
@@ -286,9 +286,15 @@ Among displaced families across the county, rival accounts of the Settlement's f
 
 ### Calder, Aldane and Ridgeback in the legitimacy years (proposed examples)
 
-- In **Fenwick**, the old county council and an ORG-03-led emergency committee hold competing meetings for most of 2038. The dispute is settled not by force but by a joint ledger audit, after which the two bodies merge. The merged council is the ancestor of the Dead Zone town council.
-- At **Port Aldane**, boat owners, dockworkers and the remaining ORG-02 port security contract fight over harbour access. A harbour board forms that gives fishing crews a vote. Over time it becomes the trade guild (TPL-C) that controls boats in the Dead Zone era.
+- In **Fenwick**, the old county council and an ORG-03-led emergency committee hold competing meetings for most of 2038. The dispute is settled not by force but by a joint ledger audit, after which the two bodies merge.
+- At **Port Aldane**, boat owners, dockworkers and the remaining ORG-02 port security contract fight over harbour access. A harbour board forms that gives fishing crews a vote.
 - In **Hollis Gap**, the dam crew refuses to accept orders from a lowland authority that cannot guarantee their families' food. They negotiate directly with the highland farms instead, a decision that gives the town real leverage for decades.
+
+**GM ONLY — BEGIN**
+
+**Later-era outcomes:** Municipal and county governments that adapt often survive into Dead Zone as settlement councils. The merged Fenwick council is the ancestor of the Dead Zone town council. The Port Aldane harbour board over time becomes the trade guild (TPL-C) that controls boats in the Dead Zone era.
+
+**GM ONLY — END**
 
 ### The Briar Hollow question
 
@@ -316,7 +322,13 @@ The most consequential events in the Heritage region are the **County Road Confl
 
 Neither side is uniformly blameless. Some rival groups genuinely prey on travellers. Settlement officers increasingly treat dissent as hostile action. **Silas Trent**, Nathan's district security commander, earns both praise for keeping routes open and condemnation for collective punishments. The conflicts harden Nathan's command structure into something closer to a standing force and give Rebecca a justification for **emergency courts**.
 
-By 2042, the Settlement's patrol districts cover most of the county's road network. Its borders are still contested and some independent communities, including several founded by the First Steward walkout, still hold out. Dead Zone residents remember the Road Conflicts as **the turning point from negotiated protection to enforced territorial rule**.
+By 2042, the Settlement's patrol districts cover most of the county's road network. Its borders are still contested and some independent communities, including several founded by the First Steward walkout, still hold out.
+
+**GM ONLY — BEGIN**
+
+**Later-era outcome:** Dead Zone residents remember the Road Conflicts as **the turning point from negotiated protection to enforced territorial rule**.
+
+**GM ONLY — END**
 
 ### Regional examples along the routes
 
@@ -353,7 +365,13 @@ The old Blackbox legacy leaves infrastructure and archives behind, and some succ
 
 In the Heritage region, the Settlement leadership imposes a common system of obligations on subordinate villages and farms. The **Settlement Compact** guarantees specified food allocations, basic defence and access to repair services. In exchange it requires production quotas, labour and service obligations, travel controls and loyalty to the governing council.
 
-The Compact's terms are unequal and its enforcement is often coercive. It is also, for many households, the most reliable source of food and protection they have known in a decade. Some communities sign willingly, some sign under pressure and some refuse and live with the consequences. Surviving copies differ, and the question of what the Compact actually promised becomes a political issue in the Dead Zone era.
+The Compact's terms are unequal and its enforcement is often coercive. It is also, for many households, the most reliable source of food and protection they have known in a decade. Some communities sign willingly, some sign under pressure and some refuse and live with the consequences. Surviving copies differ, and what the Compact actually promised is disputed.
+
+**GM ONLY — BEGIN**
+
+**Later-era outcome:** The question of what the Compact actually promised becomes a political issue in the Dead Zone era.
+
+**GM ONLY — END**
 
 By 2045, the Heritage Settlement has become a **territorial regime**, though its borders remain contested. Nathan Mercer, about sixty, commands its security; Rebecca Mercer, about fifty-six, governs its doctrine, schools, membership and tribunals. The original 135-acre ranch remains its capital and the seat of the Mercer family. The regime is not confined to that parcel, and its authority does not extend across Texas. No relationship with a wider secret organization is established by its public history.
 
@@ -428,7 +446,14 @@ Approved dates are in **bold**. Everything else is proposed or a working date.
 | 2038 | Rival accounts of agreements circulate | Fenwick ledger audit and merger; Aldane harbour board (proposed) | Councils diverge into democracies and patronage networks |
 | 2039–2042 | County Road Conflicts (dates approved in 08A) | Hollis Gap trades power for food; Alder Crossing seed exchange | Routes and reach; guilds, escorts and raids |
 | 2043–2045 | Settlement Compact (dates approved in 08A); territorial regime | Example successor states settle | Successor authorities harden |
+
+**GM ONLY — BEGIN**
+
+| Year | Heritage region | Calder / Aldane / Ridgeback (examples) | Wider world |
+|---|---|---|---|
 | **2046** | Nathan (~61) and Rebecca (~57) rule most of the county | Dead Zone example states | **Dead Zone begins** |
+
+**GM ONLY — END**
 
 ---
 

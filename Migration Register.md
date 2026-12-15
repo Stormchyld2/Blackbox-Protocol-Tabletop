@@ -3136,3 +3136,5 @@ Phase 5 authorized 2026-12-14. Records: [readiness](Phase%205%20Final%20Readines
 | Phase 5 findings; author decisions; blockers | 3 of 3 resolved; 0; 0 |
 
 Approval classifications, historical comparison limits, playtesting requirements, disclosure boundaries and controlled revision are unchanged. The owner also authorized an assessment-only worldbuilding completeness audit to follow. Atlas's comparative design packages await a separate directive and are not to be assessed or implemented.
+
+**Integrated development, Stage A, first pass (2026-12-14).** Disclosure and editorial corrections under IDP-01 and IDP-02; no controlling mechanical document changed. Item status is kept only in [Development Register](Development%20Register.md); source authority in [Canon Authority Record](Canon%20Authority%20Record.md); open owner choices in [Stage A Owner Review](Stage%20A%20Owner%20Review.md).

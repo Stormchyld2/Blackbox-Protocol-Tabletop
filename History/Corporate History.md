@@ -18,7 +18,11 @@ Companion to CORPORATE-AND-RETAIL-GUIDE.md and ORGANIZATIONS.md. This narrative 
 
 **2016–2026:** Cindrix is important to communications, healthcare supply, energy, and disaster response through its approved divisions. Legitimate services save time and sometimes lives; commercial conflicts, market power, and security concerns remain plausible without declaring the whole company criminal.
 
+**GM ONLY — BEGIN**
+
 **Cross-era legacy:** In Signal Lost, distribution hubs and trained staff may become indispensable even as systems degrade. In Dead Zone, individual depots or subsidiaries may survive as independent enclaves, guilds, or abandoned infrastructure. These are scenario-dependent possibilities.
+
+**GM ONLY — END**
 
 ## Veydran Group
 **Public identity:** Science, biotechnology, pharmaceuticals, medical technology, and advanced materials. The later 05E starter biography establishes **1974** as its founding year and names **Dr. Evelyn Veydran** and **Dr. Martin Havelock** as founders, with **Dr. Celia Veydran** as 2026 CEO. These details are adopted **working canon**, not independently established earlier history.
@@ -1172,7 +1176,11 @@ The existing retailer founding years and ownership types come from the corporate
 **Public reputation:** Innovative, technically formidable, sometimes inaccessible and guarded.  
 **Principal offerings:** Biotechnology, pharmaceuticals, genetics, medical technology, advanced materials and research services.  
 **Store or game role:** Source of specialized medical and scientific products, laboratory employers, contracts, research leads and ethical dilemmas; not a general merchandise retailer.  
+**GM ONLY — BEGIN**
+
 **Signal Lost / Dead Zone possibilities:** Protecting laboratories, personnel and intellectual property; isolated research facilities or medical enclaves. Survival and control remain scenario-dependent.
+
+**GM ONLY — END**
 
 ### Vantrell Group — Ownership as influence
 
@@ -1185,7 +1193,11 @@ The existing retailer founding years and ownership types come from the corporate
 **Public reputation:** Discreet, financially sophisticated, powerful and frequently scrutinized.  
 **Principal offerings:** Investment, banking, insurance, media interests, lobbying-related institutional influence, real estate and large-scale financing.  
 **Store or game role:** Employer, lender, insurer, landlord, contract sponsor or source of financial pressure rather than a physical-goods storefront.  
+**GM ONLY — BEGIN**
+
 **Signal Lost / Dead Zone possibilities:** Attempts to preserve assets and authority; successor ownership claims, resource enclaves or regional institutions. No outcome is guaranteed.
+
+**GM ONLY — END**
 
 ## The five specialist retailers
 
@@ -1200,7 +1212,11 @@ The existing retailer founding years and ownership types come from the corporate
 **Corporate biography (2026):** Ridgeline sells confidence through expertise rather than novelty. Customers expect staff who can explain equipment, and the company's reputation rests on practical durability. Its independence is a selling point, but also limits how quickly it can match the reach and pricing of much larger retailers. Stores can plausibly serve as gathering points for guides, outdoor workers and preparedness-minded customers without making the chain a survivalist conspiracy.
 
 **Store specialties:** Camping, hiking, fishing, hunting, navigation, outdoor clothing and wilderness survival.  
+**GM ONLY — BEGIN**
+
 **Signal Lost / Dead Zone possibilities:** Heavy demand for emergency equipment; surviving shops and former staff may become sources of field knowledge and outdoor supplies.
+
+**GM ONLY — END**
 
 ### Sentinel Supply Co. — Equipped for the mission.
 
@@ -1213,7 +1229,11 @@ The existing retailer founding years and ownership types come from the corporate
 **Corporate biography (2026):** Sentinel's customers pay for specialized selection and professional credibility. Its commercial advantage comes from understanding field requirements, though its contract relationships and higher prices attract scrutiny. The company supplies equipment; it is not automatically a private military force, and its ordinary employees are not presumed involved in misconduct.
 
 **Store specialties:** Professional communications, protective equipment, duty clothing, field medical and civilian operator gear.  
+**GM ONLY — BEGIN**
+
 **Signal Lost / Dead Zone possibilities:** Institutional orders may take precedence during shortages; former employees, stockrooms and facilities could support organized local communities.
+
+**GM ONLY — END**
 
 ### Ironfield Supply — Built for the work.
 
@@ -1226,7 +1246,11 @@ The existing retailer founding years and ownership types come from the corporate
 **Corporate biography (2026):** Ironfield's appeal is straightforward: working tools, available parts and practical prices. Contractors, mechanics, farmers and homeowners use its stores for repairs that cannot wait. Its scale creates purchasing advantages but can also strain local relationships when smaller suppliers disappear. Its commercial identity is rooted in trades and maintenance, not the classified history of Cindrix.
 
 **Store specialties:** Tools, machinery, construction materials, automotive parts and welding equipment.  
+**GM ONLY — BEGIN**
+
 **Signal Lost / Dead Zone possibilities:** Repair and infrastructure demand reshapes stock; depots may become workshops, reconstruction hubs or regional trade points.
+
+**GM ONLY — END**
 
 ### Harvest & Homestead — Grow. Build. Sustain.
 
@@ -1239,7 +1263,11 @@ The existing retailer founding years and ownership types come from the corporate
 **Corporate biography (2026):** Its brand promises practical self-reliance rather than luxury. Customers value knowledgeable agricultural advice and continuity of seasonal supply, while the company must balance national growth against the regional producers who built its reputation. It serves both working farms and households trying to grow or preserve more of their own food.
 
 **Store specialties:** Agriculture, seeds, livestock, preservation, renewable energy and homesteading.  
+**GM ONLY — BEGIN**
+
 **Signal Lost / Dead Zone possibilities:** Seed, feed and preservation demand rises; supplier relationships may evolve into agricultural cooperatives and local trading networks.
+
+**GM ONLY — END**
 
 ### CircuitPoint — Technology without limits.
 
@@ -1252,7 +1280,11 @@ The existing retailer founding years and ownership types come from the corporate
 **Corporate biography (2026):** CircuitPoint distinguishes itself through technical selection and knowledgeable staff. It serves consumers as well as organizations maintaining communications and information systems. International manufacturing and complex supply chains make the business vulnerable to shortages, even as its technicians become more valuable when replacement equipment is difficult to obtain.
 
 **Store specialties:** Computers, cameras, storage, networking, electronic components and diagnostics.  
+**GM ONLY — BEGIN**
+
 **Signal Lost / Dead Zone possibilities:** Imported components become scarce and repairs increasingly important; remaining stock may support communications recovery and electronics maintenance.
+
+**GM ONLY — END**
 
 **GM ONLY — BEGIN**
 
@@ -5776,7 +5808,7 @@ The percentages below describe **economic ownership of the Cindrix parent**, not
 
 **Control mechanism (adopted working canon):** Cindrix has two classes of voting shares under a disclosed charter. The Halden block carries enhanced voting rights for specified director elections, giving it approximately **56% of ordinary voting power** while holding 38% of economic equity. This does **not** permit lawful disregard of minority shareholders, regulators, lenders, courts or independent directors. Fundamental transactions and related-party deals face additional approval requirements. The structure may attract public criticism and is not invulnerable to dilution, litigation or regulatory reform.
 
-**Cindrix board governance (adopted working canon):** A nine-member Cindrix board includes **three Halden-aligned directors**, **four independent directors**, **one executive director**, and **one investor-nominated director**. Thomas chairs the board in 2026; he does not personally manage every division. Claire occupies one of the family-aligned seats but often votes independently. The current chief executive is a nonfamily professional, **Adrian Renshaw (born 1969; proposed)**, appointed in 2018. He is unrelated to the Heritage Ranch Mercer family and distinct from the deceased continuity planner Adrian Mercer. He prizes operational stability and opposes the institute using Cindrix staff without contracts and approvals.
+**Cindrix board governance (adopted working canon):** A nine-member Cindrix board includes **three Halden-aligned directors**, **four independent directors**, **one executive director**, and **one investor-nominated director**. Thomas chairs the board in 2026; he does not personally manage every division. Claire occupies one of the family-aligned seats but often votes independently. The current chief executive is a nonfamily professional, **Adrian Renshaw (born 1969; proposed)**, appointed in 2018. He is unrelated to the Heritage Ranch Mercer family and distinct from the deceased continuity planner Graham Ellison. He prizes operational stability and opposes the institute using Cindrix staff without contracts and approvals.
 
 **Related-party boundary:** Institute research agreements with Cindrix require written scope, pricing, conflict disclosure and independent review. A classified contract may lawfully restrict publication without excusing unauthorized self-dealing. Historically, some Halden-connected individuals bypassed those safeguards; whether any particular transaction is unlawful must be established through evidence, not assumed from shared names.
 

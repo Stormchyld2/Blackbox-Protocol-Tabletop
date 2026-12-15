@@ -176,9 +176,13 @@ Cattle ranching, trucking, healthcare, teaching, maintenance, retail, farming, t
 ## Emergency preparedness as ordinary culture
 People store water and food, attend first-aid classes, maintain generators, learn radio procedures, and volunteer after storms. Preparedness practices vary by budget and environment. Some groups emphasize independence, others neighborhood cooperation; most are not political extremists.
 
+**GM ONLY — BEGIN**
+
 ## Era transitions as lived experience
 **Signal Lost:** Changes are felt through irregular wages, unavailable replacement parts, rationing arguments, disrupted school routines, and mutual-aid networks, not just dramatic battles.
 **Dead Zone:** Historical knowledge survives in family recipes, trade apprenticeships, schoolbooks, memorials, oral histories, and preserved documents. New social orders differ by region. Do not presume everyone has forgotten modern science or institutions.
+
+**GM ONLY — END**
 
 ## Playable cultural artifacts
 A family photograph of the original Heritage Ranch sign; a union newsletter about Port Meridian; a Greybridge hearing transcript; an independent farm ledger; a maintenance manual annotated by three generations; a recorded local radio interview; and a school assignment comparing conflicting historical accounts can all reveal history without requiring a secret conspiracy.
@@ -929,7 +933,7 @@ S11 Bank of Canada, Legacy of the Financial Crisis (2014): https://www.bankofcan
 Initial source discovery supports selected milestones; full entry-by-entry source reading, Indigenous and refugee perspectives, detailed economic and cultural chronology, additional Asian conflicts and military history, geography and name collision checks remain outstanding. No publication-ready certification. Existing core history, 01A, 03A, 04A, 06A and HW-02–07 are preserved.
 
 ### Post-2001 divergence development note
-Develop separate original events producing relative US geopolitical weakening, uneven domestic insecurity and independent US/international antagonists, including consequences of limited fictional foreign interventions. Do not alter September 11 or the documented wars. See Post-2001 Divergence and Global Antagonists (historical source file, not included in this edition). Existing Redwater and Inland Freight independence remains intact; specific new events and organizations are not yet established.
+Develop separate original events producing relative US geopolitical weakening, uneven domestic insecurity and independent US/international antagonists, including consequences of limited fictional foreign interventions. Do not alter September 11 or the documented wars. See [Post-2001 Divergence and Global Antagonists](#post-2001-divergence-and-global-antagonists--creator-direction-2026-11-28). Existing Redwater and Inland Freight independence remains intact; specific new events and organizations are not yet established.
 
 
 ---
@@ -2920,8 +2924,12 @@ Player-facing gazetteer. Do not invent coordinates or equate fictional regions w
 **Founding parcel:** Existing **135-acre cattle ranch**, acquired by Elias Mercer in 2008 for the express purpose of creating a survivalist compound. Livestock supports food independence and finances construction and operations.
 **Core facilities:** Ranch entrance with timber HERITAGE RANCH sign; cattle pasture and handling facilities; residences; meeting/worship space; maintenance shops; food storage; agricultural work areas; and security/communications infrastructure added as the project develops. Facility footprints and capacities require a separate map.
 **Regional relationships:** Independent farms, local roads, neighboring congregations, county offices, emergency volunteers, and small businesses. Land use must remain physically credible: 135 acres does not support an entire county's population.
+**GM ONLY — BEGIN**
+
 **2029 change:** Under Nathan and Rebecca, a new entrance bears THE HERITAGE SETTLEMENT.
 **Dead Zone:** Original parcel remains the historical capital; broader territorial control extends over additional holdings and subordinate settlements. It is not a 135-acre county.
+
+**GM ONLY — END**
 
 ## Gazetteer editorial standard
 For every future site record specify real/fictional status, era, map reference when established, physical features, governance, economic role, named residents, at least two historical incidents, and publicly discoverable sources.
@@ -3130,7 +3138,7 @@ These names belong to public history, but they are **designations, not settled m
 - A land transfer and road closure that generate contradictory rumours (2025–2026).
 - A faded reference to an old federal continuity contract in county records, an optional thread (Core world foundation).
 **Sources:** County property records; Ruth Calder's local history files; the closure notice; old maps.
-**Dependencies (for later-era reference, not prediction):** one main access road, a county utility network and volunteer responders.
+**Dependencies:** one main access road, a county utility network and volunteer responders.
 **Distinct from:** Calder County, Port Meridian, Heritage Ranch and Zero Day.
 
 ### Calder County (Region 1)
@@ -4255,32 +4263,10 @@ Formal founding is distinct from regional recognition, settlement formation and 
 
 ## Era source records
 
-### 08-DEAD-ZONE-HISTORY.md
+The Signal Lost and Dead Zone records are held only in their own files:
 
-[Detailed source](Dead%20Zone%20History.md#dead-zone-historical-development-2046-onward)
-
-# Dead Zone historical development, 2046 onward
-**Status:** Baseline historical expansion. Dead Zone starts in 2046; exact global conditions and regional state must be reconciled with the era source documents. Outcomes vary by campaign.
-## 2046: a world of successors
-**The County Road Conflicts (2039–2042):** Remembered as the turning point from negotiated protection to enforced territorial rule.
-**The Settlement Compact (2043–2045):** A contested agreement imposing service and loyalty obligations on dependent communities.
-**The Founder's Memory Dispute (2046 onward, proposed):** Elders and younger administrators disagree over whether Elias intended a voluntary community or a permanent governing order. Documents, sermons, and the missing wooden sign become political artifacts.
-**The Border Harvest Disputes (post-2046, proposed):** Independent farms and Settlement administrators contest crop deliveries, seed access, and passage rights. Outcomes remain campaign-dependent.
-
-### 07-SIGNAL-LOST-HISTORY.md
-
-[Detailed source](Signal%20Lost%20History.md#signal-lost-historical-development-20312045)
-
-# Signal Lost historical development, 2031–2045
-## 2031–2033: strain becomes persistent
-**Heritage Settlement:** Nathan and Rebecca Mercer have assumed practical control after the succession begun in 2028 and the 2029 renaming. Their compound, founded on the original 135-acre cattle ranch, has useful food, livestock, maintenance, and storage capacity. They offer assistance but increasingly demand membership obligations and compliance. The proposed South Granary Dispute of 2033 exposes tensions between relief and control.
-## 2034–2036: competing institutions
-A working date of **2034** marks Elias Mercer's death. Official Settlement memorials emphasize his vision of discipline while dissenting elders remember his insistence on voluntary membership. In wider society, municipalities, utilities, hospitals, private contractors, and local volunteers compete to keep services operating. The first successful community responses are not necessarily the most heavily armed; maintenance skills and trusted distribution matter.
-## 2037–2039: legitimacy contests
-Communities argue over who may levy service obligations, adjudicate disputes, protect roads, and control shared stores. Some emergency councils become democratic local governments; others harden into patronage networks. The proposed **First Steward Walkout (2037)** creates a network of former Settlement administrators who favor independent local governance.
-## 2039–2042: routes and regional influence
-## 2043–2045: successor authorities
-
+- [Signal Lost historical development](Signal%20Lost%20History.md#signal-lost-historical-development-20312045)
+- [Dead Zone historical development](Dead%20Zone%20History.md#dead-zone-historical-development-2046-onward)
 
 ## Source coverage audit (Block 9A)
 
@@ -8157,7 +8143,7 @@ Players can expose misconduct, protect innocents, defend a lawful operation, neg
 
 These are narrative structures, not new rules modules.
 
-## A. The Quiet County — Civilian investigation
+## A. Civilian investigation
 
 **Opening:** A small community discovers that a defunct telecommunications site has changed ownership several times, and records disagree about its former use.
 
@@ -8513,7 +8499,7 @@ Apply to all G01–G12 dossiers, adventures, setting guides and encyclopedia-rea
 Develop a few geographically bounded national governmental breakdowns in Core history where Blackbox-derived assistance genuinely preserves services and supports restoration. Include contrasting successes, dependence and policy blowback when former beneficiaries later misuse inherited resources or authority. Preserve local sovereignty, lawful limits, independent actors, historical fidelity and the absence of any inevitable global collapse. See Limited Interventions and Blowback (historical source file, not included in this edition). Identify candidates in HW-08; develop public histories in HW-09 and classified decisions in HW-10; reconcile in HW-15/17/18. Exact countries, dates and case count remain open. No new mechanics.
 
 ## Post-2001 divergence and global antagonists — creator direction 2026-11-28
-Preserve September 11, 2001 entirely as factual history; develop original subsequent events that contribute to relative American weakening and regional insecurity while retaining a functioning major power. Develop independent fictional global and domestic antagonists and armed organizations, including intervention blowback, without collective guilt, universal villainy or mandatory conflict. See Post-2001 Divergence and Global Antagonists (historical source file, not included in this edition). Apply in HW-08/09/10/14/15; exact cases, names and outcomes remain open.
+Preserve September 11, 2001 entirely as factual history; develop original subsequent events that contribute to relative American weakening and regional insecurity while retaining a functioning major power. Develop independent fictional global and domestic antagonists and armed organizations, including intervention blowback, without collective guilt, universal villainy or mandatory conflict. See [Post-2001 Divergence and Global Antagonists](#post-2001-divergence-and-global-antagonists--creator-direction-2026-11-28). Apply in HW-08/09/10/14/15; exact cases, names and outcomes remain open.
 
 ## GE03-C05 — Event provenance and publication treatment
 
@@ -8533,7 +8519,7 @@ For GE01–GE06, retain the existing Core and Shared history manuscripts as sour
 Creator-approved direction: 2026-12-09. Applies across all three eras. This is an editorial standard, not a new gameplay mechanic or mandatory historical trajectory.
 
 ## 01 — Historical foundations
-Apply the Moderate Divergence Standard (historical source file, not included in this edition) and Encyclopedic History Standard (historical source file, not included in this edition). Preserve documented real history under the existing qualitative 98/2 real-event guideline. Ground fictional developments in recognizable geography, institutions, cultures and human behavior.
+Apply the [Moderate Divergence Standard](#moderate-divergence--approved-setting-standard) and Encyclopedic History Standard (historical source file, not included in this edition). Preserve documented real history under the existing qualitative 98/2 real-event guideline. Ground fictional developments in recognizable geography, institutions, cultures and human behavior.
 
 ## 02 — Global stress
 Portray prolonged, uneven political, economic, social, environmental and institutional pressures, with observable local consequences and credible responses. Distinguish confirmed setting events, documented consequences, attributed interpretations and unresolved questions. Do not prescribe a universal causal sequence.
@@ -9292,8 +9278,8 @@ For the public historical accounts of the Meridian Records Petition (2001–2003
 ## Governing references
 - Blackbox Field Operations Standard (historical source file, not included in this edition)
 - Limited Interventions and Blowback (historical source file, not included in this edition)
-- Post-2001 Divergence and Global Antagonists (historical source file, not included in this edition)
-- Moderate Divergence Standard (historical source file, not included in this edition)
+- [Post-2001 Divergence and Global Antagonists](#post-2001-divergence-and-global-antagonists--creator-direction-2026-11-28)
+- [Moderate Divergence Standard](#moderate-divergence--approved-setting-standard)
 - Encyclopedic Historical Editorial Standard (historical source file, not included in this edition)
 - Historical roadmap (historical source file, not included in this edition)
 
