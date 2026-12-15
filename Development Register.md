@@ -128,22 +128,22 @@ Descriptions are in [Comparative Design Candidate Reference](Comparative%20Desig
 | C | IDP-10 | CGD-017 | **Supported after D-10-1** (guidance applied 2026-12-15); no probability change; independently verified by Codex, 2026-12-15 (baseline `5427e48`) |
 | C | IDP-10 | CGD-036 | **Already supported** (see IDP-10 assessment); scale index added by D-10-1; independently verified by Codex, 2026-12-15 (baseline `5427e48`) |
 | C | IDP-10 | CGD-043 | **Supported after D-10-1** (guidance applied 2026-12-15); independently verified by Codex, 2026-12-15 (baseline `5427e48`) |
-| C | IDP-11 | CGD-004 | Not assessed: stage not authorized |
-| C | IDP-11 | CGD-005 | Not assessed: stage not authorized |
-| C | IDP-11 | CGD-006 | Not assessed: stage not authorized |
-| C | IDP-11 | CGD-007 | Not assessed: stage not authorized |
-| C | IDP-11 | CGD-009 | Not assessed: stage not authorized |
-| C | IDP-11 | CGD-013 | Not assessed: stage not authorized |
-| C | IDP-11 | CGD-018 | Not assessed: stage not authorized |
-| C | IDP-11 | CGD-021 | Not assessed: stage not authorized |
-| C | IDP-11 | CGD-022 | Not assessed: stage not authorized |
-| C | IDP-11 | CGD-024 | Not assessed: stage not authorized |
-| C | IDP-11 | CGD-026 | Not assessed: stage not authorized |
-| C | IDP-11 | CGD-027 | Not assessed: stage not authorized |
-| C | IDP-11 | CGD-034 | Not assessed: stage not authorized |
-| C | IDP-11 | CGD-039 | Not assessed: stage not authorized |
-| C | IDP-11 | CWB-041 | Not assessed: stage not authorized |
-| C | IDP-11 | CWB-043 | Not assessed: stage not authorized |
+| C | IDP-11 | CGD-004 | **Already supported.** F10 §§1, 3, 5, 6 and F10B checkpoints award advancement from eligible practice and training hours; F10A §§1–2 state that attendance or goal completion alone awards nothing; assessed 2026-12-15, pending independent verification |
+| C | IDP-11 | CGD-005 | **Already supported.** F07A Bonds and Relationship-to-the-group prompts, F10A §3 character connections, F16/F23 standing records, Rev5 page 5 relationship and affiliation fields; assessed 2026-12-15, pending independent verification |
+| C | IDP-11 | CGD-006 | **Already supported.** F10A §1 structured downtime (window, exclusive hours, resolution owner per activity) and §6 record; assessed 2026-12-15, pending independent verification |
+| C | IDP-11 | CGD-007 | **Already supported.** F10A §1 step 2 (resolve schedule conflicts before committing scarce time) and §5 worked conflict between commitments; assessed 2026-12-15, pending independent verification |
+| C | IDP-11 | CGD-009 | **Already supported.** F07A traits (no mechanical effect, player controls personality), personal dossier, F14 Psychology (recoverable stress, no forced behavior); assessed 2026-12-15, pending independent verification |
+| C | IDP-11 | CGD-013 | **Partial: narrative-guidance deficiency; decision D-11-1 pending owner approval.** Occupation career targets and F10 worked examples exist but no nonbinding pathway examples; assessed 2026-12-15, pending independent verification |
+| C | IDP-11 | CGD-018 | **Supported; examples folded into D-11-1.** Choices already distinguishable through F10 §§1–3, F10A §§1, 4 and occupation career targets; D-11-1 adds only the cost/consequence framing; assessed 2026-12-15, pending independent verification |
+| C | IDP-11 | CGD-021 | **Already supported.** F07A personal identity prompts (History, Complication, Wants) state no mechanical effect by default; F07.1 forbids automatic modifiers; assessed 2026-12-15, pending independent verification |
+| C | IDP-11 | CGD-022 | **Partial: narrative-guidance deficiency; decision D-11-1 pending owner approval.** Occupation records and F07.9 capture documented experience; no short prompt ties occupation to daily responsibilities and identity; assessed 2026-12-15, pending independent verification |
+| C | IDP-11 | CGD-024 | **Already supported.** F10A §§1, 2, 5 (employment in downtime, objectives, roster-change events), F18 income, F10 §6 career evolution; assessed 2026-12-15, pending independent verification |
+| C | IDP-11 | CGD-026 | **Already supported.** F07.1 previous-occupation record, F10 §6 (original occupation and chronological roles retained), Attributes and F07 rules forbid stacking or new allocations on career change; assessed 2026-12-15, pending independent verification |
+| C | IDP-11 | CGD-027 | **Partial: narrative-guidance deficiency; decision D-11-1 pending owner approval.** Session Zero relationships row and F07A group prompt exist; no guidance for shared experiences; assessed 2026-12-15, pending independent verification |
+| C | IDP-11 | CGD-034 | **Already supported.** Pregenerated Characters (native creation ledger, existing occupations and approved creation rules) plus Character Creation Worksheet; populated records are Blackbox-specific, the blank structure is reusable; assessed 2026-12-15, pending independent verification |
+| C | IDP-11 | CGD-039 | **Partial: narrative-guidance deficiency; decision D-11-1 pending owner approval.** F10A §§1, 5 give downtime and events; no explicit guidance for character-focused scenes; assessed 2026-12-15, pending independent verification |
+| C | IDP-11 | CWB-041 | **Already supported.** F07A Bonds and affiliations, F10A §3, F16/F23, Rev5 page 5; setting-dependent relationship examples stay deferred to Stage B; assessed 2026-12-15, pending independent verification |
+| C | IDP-11 | CWB-043 | **Supported; one sentence folded into D-11-1.** F07A Principles and moral boundary, F10A §1 conflicts and Campaign Management §4 (power is not morality); no predetermined answers anywhere; assessed 2026-12-15, pending independent verification |
 | C | IDP-12 | CGD-010 | Not assessed: stage not authorized |
 | C | IDP-12 | CGD-011 | Not assessed: stage not authorized |
 | C | IDP-12 | CGD-012 | Not assessed: stage not authorized |
@@ -182,7 +182,7 @@ The owner revised the execution order to put the universal mechanical foundation
 | Order | Stage or milestone | Status |
 |---|---|---|
 | 1 | Stage A, canon stabilization | Closed 2026-12-15 |
-| 2 | Stage C universal gameplay and mechanical development (IDP-10 to IDP-14) | **Current priority.** IDP-10 closed 2026-12-15; IDP-11 in progress |
+| 2 | Stage C universal gameplay and mechanical development (IDP-10 to IDP-14) | **Current priority.** IDP-10 closed 2026-12-15; IDP-11 assessed 2026-12-15 and awaiting package gate and decision D-11-1 |
 | 3 | Independent mechanical verification | Not started |
 | 4 | Repository consolidation and cleanup (mandatory gate) | Not started. Will retire obsolete handoffs, consolidate controlling decisions, archive completed verification records, remove redundant development material, keep all unique content, and add a permanent housekeeping policy to `AGENTS.md`. Not executed now. No new item created |
 | 5 | IDP-16, universal foundation extraction into `Cindrix-TTRPG-Foundation` | Not started; needs separate owner authorization; neither foundation repository accessed |
@@ -366,3 +366,7 @@ The other findings with Stage A work stay open for later-package or prepublicati
 Candidates assessed: 7 of 100 (2 already supported, 5 partially supported, 0 missing). Stage A is formally closed (owner approval 2026-12-15); the other 93 candidates belong to later stages and were not assessed.
 
 **GM ONLY — END**
+
+## IDP-11 assessment, 2026-12-15
+
+Eleven of sixteen candidates are already supported by current rules. Four (CGD-013, 022, 027, 039) have a narrative-guidance deficiency only; CGD-018 and CWB-043 are supported with a small addition in the same text. No mechanical deficiency was found, so no stat, currency, class, level, hierarchy, mandatory personality mechanic, automatic bonus or Rev5 field is proposed. Decision D-11-1 (Stage C Owner Review §4) proposes one compact guidance section in F10A. Foundation classes: CGD-004, 005, 006, 007, 009, 021, 024, 026 class 1 (reusable as written); CGD-013, 018, 022, 027, 039, CWB-043 class 3 if D-11-1 is approved; CGD-034 class 1 for the blank structure and class 6 for populated pregenerated records; CWB-041 class 1 for the rules, class 7 for setting examples. Cross-package: CGD-029 and CGD-030 reusable portions are already carried by F07A personal interests and obligations and F10A §5; recorded against their existing identifiers, no new items, primary packages unchanged. No candidate gap was found in Rev5.

@@ -46,4 +46,38 @@ Limited freeze exception: the one new section in `Resolution.md`, guidance only.
 
 D-10-1 and all six IDP-10 candidate dispositions are independently verified (Codex PASS on baseline `5427e48fdf3e770dd8ac58630567fb0d2f4e5260`). IDP-10 is formally closed. The approved guidance in `Resolution.md` is unchanged. The current package is IDP-11; IDP-12 waits for the IDP-11 package gate.
 
+## 4. IDP-11 decision D-11-1: optional development and shared-story guidance
+
+**Existing controlling rules.** F10 §§1–6 and F10B (advancement), F10A §§1–5 (downtime, objectives, connections, credentials, obligations), F07A (identity prompts, traits, dossier), F07.9, F16/F23, Social Interaction, Rev5 page 5.
+
+**Confirmed deficiency.** Narrative guidance only. The rules support every mechanic these candidates describe, but four things are not stated anywhere: examples of how existing choices combine into a development direction (CGD-013, 018), a short prompt linking an occupation to daily responsibilities (CGD-022), how player characters can establish shared experiences (CGD-027), and character-focused scenes at downtime boundaries (CGD-039). CWB-043 needs one sentence that competing legitimate commitments have no predetermined correct answer.
+
+**Gameplay consequence.** Without it nothing breaks. New groups and players simply get less help turning the existing rules into character stories.
+
+**Alternatives.**
+- A. Make no change. Accept the dispersed support as sufficient.
+- B. Add one compact optional guidance section at the end of F10A (`Advancement and Training.md`). It adds no rule, number or field.
+- C. Put the guidance in a non-frozen worksheet. Players would not meet it where advancement is described.
+
+**Recommended: B.** Proposed text:
+
+> ### Optional guidance: development directions and shared stories
+> Nothing here is a class, level, requirement, ranking or reward. It shows how existing rules combine. No direction is better than another.
+>
+> **Development directions (examples).** *Deepening:* stay in the occupation, log eligible practice hours (F10 §1) and pursue a recognized qualification (F10A §4); the cost is hours not spent elsewhere. *Broadening:* spend downtime hours on a competency outside the occupation through open learning; the cost is slower progress in the main field. *Commitment-led:* give time to a connection or obligation (F10A §§3, 5); standing or access changes only if it actually happens in play, and nothing advances mechanically. Say what each choice costs in time and what changes in the fiction.
+>
+> **Occupation and identity.** When describing an occupation, say what an ordinary working week involves, whom the character answers to and one thing the work asks of the person. This records documented experience; it adds no modifier and does not stack with earlier occupations.
+>
+> **Shared stories.** Each player may offer one shared experience, place or obligation involving another character. The other player accepts, changes or declines it. It creates no bonus.
+>
+> **Character-focused scenes.** A downtime boundary may include a scene about one character's connection or goal. It is offered, may be declined and earns no advancement.
+>
+> **Competing commitments.** A duty, a bond and a principle may pull in different directions. The table does not decide a correct answer; consequences follow the fiction and existing records.
+
+**Affected systems.** F10A text only; no formulas, dice, resources or advancement results. Rev5 unchanged (existing page 5 fields suffice; no optional narrative field is proposed).
+
+**Freeze exception needed.** A limited exception for `Advancement and Training.md`, the same kind as D-10-1: add the section above and nothing else. **Revision date.** I believe the rules revision date stays 2026-12-14 because nothing mechanical changes; your decision on the exception would also settle that.
+
+**Status: pending owner decision.** Nothing in the rules has been changed. Each of the sixteen candidates is otherwise dispositioned in the Development Register.
+
 **GM ONLY — END**
