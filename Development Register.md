@@ -144,13 +144,13 @@ Descriptions are in [Comparative Design Candidate Reference](Comparative%20Desig
 | C | IDP-11 | CGD-039 | **Narrative-guidance deficiency addressed by D-11-1 (F10A §7, 2026-12-15).** F10A §§1, 5 give downtime and events; no explicit guidance for character-focused scenes; independently verified by Codex, 2026-12-15 (baseline `12fba7d`) |
 | C | IDP-11 | CWB-041 | **Already supported.** F07A Bonds and affiliations, F10A §3, F16/F23, Rev5 page 5; setting-dependent relationship examples stay deferred to Stage B; independently verified by Codex, 2026-12-15 (baseline `12fba7d`) |
 | C | IDP-11 | CWB-043 | **Supported; competing-commitments sentence added by D-11-1 (F10A §7).** F07A Principles and moral boundary, F10A §1 conflicts and Campaign Management §4 (power is not morality); no predetermined answers anywhere; independently verified by Codex, 2026-12-15 (baseline `12fba7d`) |
-| C | IDP-12 | CGD-010 | Not assessed: stage not authorized |
-| C | IDP-12 | CGD-011 | Not assessed: stage not authorized |
-| C | IDP-12 | CGD-012 | Not assessed: stage not authorized |
-| C | IDP-12 | CGD-014 | Not assessed: stage not authorized |
-| C | IDP-12 | CGD-020 | Not assessed: stage not authorized |
-| C | IDP-12 | CGD-028 | Not assessed: stage not authorized |
-| C | IDP-12 | CWB-005 | Not assessed: stage not authorized |
+| C | IDP-12 | CGD-010 | **Navigation deficiency; decision D-12-1 pending owner approval.** Supported by F01.08 progressive accessibility, the Quick Start preset, the Late Return solo scenario, the Zero Day teaching sequence and Player Handbook "How to Use This Book"; no single concise statement of what is needed before play, introduced in play, situational or optional; assessed 2026-12-15, pending independent verification |
+| C | IDP-12 | CGD-011 | **Navigation deficiency; decision D-12-1 pending owner approval.** Pregenerated characters (Player Handbook 12.13, ten approved), guided creation (Optional Rules Quick Start and Casual rows) and full F07 creation all exist; the three routes are not named together as onboarding routes and are not attribute methods; assessed 2026-12-15, pending independent verification |
+| C | IDP-12 | CGD-012 | **Navigation deficiency; decision D-12-1 pending owner approval.** Fourteen families, 352 profiles in contiguous O-ID order (audit counts verified 2026-12-15) and Player Handbook 12.5 list the families; no family-to-O-ID index in the rules; assessed 2026-12-15, pending independent verification |
+| C | IDP-12 | CGD-014 | **Guidance deficiency; decision D-12-1 pending owner approval.** Session Zero worksheet, GM-14 party section, GM-18 step 4, F07A group prompt and D-11-1 shared stories exist; no suggested order for creating characters together; assessed 2026-12-15, pending independent verification |
+| C | IDP-12 | CGD-020 | **Navigation deficiency; decision D-12-1 pending owner approval.** Zero Day teaching sequence, GM-14 first-session checklist, GM-18 Quick Start and GM-01 exist; no short GM learning sequence separating first-session, situational and campaign-scale procedures. GM Handbook not written (out of scope); assessed 2026-12-15, pending independent verification |
+| C | IDP-12 | CGD-028 | **Already supported.** GM-18 ten-step creation (era, place, premise, characters), GM-14 §§1–2, Session Zero worksheet, Character Creation Worksheet §1 and Player Handbook 12.1 "Before you start"; no deficiency; assessed 2026-12-15, pending independent verification |
+| C | IDP-12 | CWB-005 | **Guidance deficiency (reusable portion); decision D-12-1 pending owner approval.** Campaign-date information boundaries and layers of access exist (Canon Authority Record §5; Game Foundations knowledge separation); no short universal method for introducing a setting in depth levels. Blackbox-specific introductory content stays with Stage B and Player Handbook Part VII; assessed 2026-12-15, pending independent verification |
 | C | IDP-13 | WB-015 | Open; not started |
 | C | IDP-13 | CGD-008 | Not assessed: stage not authorized |
 | C | IDP-13 | CGD-025 | Not assessed: stage not authorized |
@@ -182,7 +182,7 @@ The owner revised the execution order to put the universal mechanical foundation
 | Order | Stage or milestone | Status |
 |---|---|---|
 | 1 | Stage A, canon stabilization | Closed 2026-12-15 |
-| 2 | Stage C universal gameplay and mechanical development (IDP-10 to IDP-14) | **Current priority.** IDP-10 closed 2026-12-15; IDP-11 closed 2026-12-15; IDP-12 (Accessibility and Onboarding) in progress |
+| 2 | Stage C universal gameplay and mechanical development (IDP-10 to IDP-14) | **Current priority.** IDP-10 closed 2026-12-15; IDP-11 closed 2026-12-15; IDP-12 (Accessibility and Onboarding) assessed 2026-12-15, awaiting package gate and decision D-12-1 |
 | 3 | Independent mechanical verification | Not started |
 | 4 | Repository consolidation and cleanup (mandatory gate) | Not started. Will retire obsolete handoffs, consolidate controlling decisions, archive completed verification records, remove redundant development material, keep all unique content, and add a permanent housekeeping policy to `AGENTS.md`. Not executed now. No new item created |
 | 5 | IDP-16, universal foundation extraction into `Cindrix-TTRPG-Foundation` | Not started; needs separate owner authorization; neither foundation repository accessed |
@@ -374,3 +374,7 @@ Of sixteen candidates, ten are already supported by current rules (CGD-004, 005,
 **IDP-11 formally closed 2026-12-15** after Codex PASS on baseline `12fba7d481ecfe2da715f571df6bcb2449ae9686`: 16 of 16 dispositions, D-11-1 and its three owner clarifications, eight analytical walkthroughs and six class 3 improvements verified; no deficiency, no unauthorized mechanical change; Rev5 byte-for-byte unchanged; revision date 2026-12-14.
 
 **Cross-package note (IDP-11, closed 2026-12-15).** The reusable portions of CGD-029 and CGD-030 (F07A personal interests and obligations, F10A §5, F10A §7) are independently verified. Their outstanding obligations remain: the setting-dependent and Stage B portions stay open, and both candidates stay assigned to IDP-09 and are not closed. The ten early foundation dependencies and their primary assignments are unchanged.
+
+## IDP-12 assessment, 2026-12-15
+
+Of seven candidates, one (CGD-028) is already supported; six have a navigation or guidance deficiency only (CGD-010, 011, 012, 014, 020, CWB-005): 1 + 6 = 7. No mechanical deficiency was found. No simplified statistics, reduced budgets, parallel rules, new attribute methods or Rev5 field is proposed. Decision D-12-1 (Stage C Owner Review §5) proposes two presentation-only additions: a navigation section in Campaign Management and a family index in Occupations. Foundation classes if approved: CGD-010, 011, 014, 020 class 3; CGD-012 class 3 for the index structure (the O-ID ranges are class 6, Blackbox-specific); CGD-028 class 1; CWB-005 class 3 for the universal method, with Blackbox-specific introductory content class 6 and deferred to Stage B. Cross-package: CGD-030 gains no new reusable support beyond the verified IDP-11 portion except that GM-18 already carries campaign frame and Session Zero; recorded here against the existing identifier, not closed. No change to the ten early dependencies. Candidate CGD-011 relates to CGD-034 (pregenerated templates, verified in IDP-11) without duplicating it.
