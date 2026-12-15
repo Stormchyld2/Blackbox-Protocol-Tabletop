@@ -3160,3 +3160,5 @@ Approval classifications, historical comparison limits, playtesting requirements
 **IDP-11 closure (2026-12-15).** Package closed after independent verification (PASS on `12fba7d`). D-11-1 verified; F10A §7 unchanged. Reusable portions of CGD-029 and CGD-030 verified; both remain open in IDP-09. No mechanical document changed in closing; rules revision date 2026-12-14 unchanged. IDP-12 authorized.
 
 **IDP-12 assessment (2026-12-15).** Seven candidates assessed against current rules (1 already supported, 6 navigation or guidance deficiencies). No mechanical document changed. Decision D-12-1 (Campaign Management navigation section; Occupations family index; two limited freeze exceptions) is pending owner approval. Pending independent verification.
+
+**IDP-12 implementation (2026-12-15).** Owner approved D-12-1 (Alternative B, four corrections). Documentation amendments: Campaign Management navigation section; Occupations family index (counts verified 145/86/121 = 352). Two limited freeze exceptions recorded. No mechanical behavior changed; rules revision date 2026-12-14 unchanged; Rev5 unchanged. Pending independent verification.

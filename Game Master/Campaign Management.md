@@ -141,6 +141,24 @@ Human GM trial is still outstanding (F36).
 
 ---
 
+# Learning sequence, entry routes and setting introduction (navigation only)
+
+This section adds no rule, number or requirement. Where it differs from an owning rule, the owning rule governs.
+
+| When | Players need | GMs need |
+|---|---|---|
+| Before the first session | The character sheet, the D100 roll-under check and what attributes, skills and the occupation mean (F07, Resolution R01) | Resolution (R01–R03, GM-01), the First-Session Checklist (GM-14) and one opening situation |
+| Introduced in play | Degrees of success, helping and retrying (R02), gear and money as they come up | Character capabilities and consequences as each check arises; clues (GM-06) |
+| When a situation arises | Injury and recovery (F13), stress (F14), combat (F12), travel, crafting and similar | Encounter danger (GM-02), downtime and activities (F10A, GM-17), world events (F24) |
+| Minimum campaign records (required) | A current character sheet and a note of their own commitments | The shared date and time, changed facts, resources, injuries and conditions, learning evidence, outstanding agreements and next choices, kept as in GM-14 §5 and GM-18 (Ongoing campaign loop, Session continuity). Set up the opening record in campaign preparation and update it at each session close |
+| Optional or advanced | Optional modules, higher complexity presets, Resolve | Expanded recordkeeping (GM-17 worksheets, detailed Campaign records), advanced campaign management (Advanced and Simulation presets), optional world simulation, homebrew (F27) |
+
+**Entry routes (onboarding, not attribute methods).** *Pregenerated character:* choose one of the approved pregenerated characters; the numbers stay as printed (Player's Handbook 12.13). *Guided creation:* complete F07 with the choices presented step by step, as in the Quick Start and Casual presets (Optional Rules). *Full creation:* complete F07 and the Character Creation Worksheet independently. All routes use the same underlying character rules, budgets and restrictions. Guided and full creation use one of the three approved attribute generation methods. Selecting an existing validated pregenerated character does not require repeating attribute generation.
+
+**Creating characters together.** The group may discuss, in this order: the campaign they want (Session Zero); each character concept in a sentence; what the group can do and what it may lack, as an observation and not a requirement; why these characters work together (F07A group prompt, F10A §7 shared stories); and any boundaries. No party roles, relationships, group bonuses or advancement result. Each player decides their own character.
+
+**Introducing a setting.** Offer it at three depths: (1) essentials: era, year, place and what an ordinary person there knows at the campaign date; (2) campaign-relevant: the region, institutions and people the premise uses; (3) reference: further detail characters would plausibly know or could discover. Provide initial information appropriate to the characters' knowledge and the campaign date. Additional information may be discovered during play through existing procedures. Undiscovered GM-only facts and future events remain restricted until their disclosure is appropriate under the established setting and campaign-date rules.
+
 # GM-18 — Campaign creation and continuity
 Status: Owner-approved GM guidance (2026-12-01); reference scenarios passed; production and human playtest gates remain; F11, F16, F23, F24 and F26 remain authoritative. Restored Stage 1 campaign guidance and optional starting-rank table alongside the later approved continuity rulings (2026-12-03). No new dice, skill or mandatory objective.
 

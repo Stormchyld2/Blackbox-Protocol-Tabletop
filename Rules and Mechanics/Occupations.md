@@ -20,6 +20,28 @@ Primary general allocations BP100/SL80/DZ60; zero/one/two secondary backgrounds 
 
 Advantages must be grounded, contextual and verified, not guaranteed success. Resources distinguish owned, borrowed, institutional, consumable and unavailable; campaign conditions determine actual access. Adaptation is task-specific and evidenced, not automatic era-wide skill loss. Individual profile authoring remains in Section 6.5; do not overwrite parallel editorial work.
 
+### Family index
+
+Presentation aid only. It changes no occupation definition, allocation, eligibility or catalogue content. Occupations are backgrounds, not classes. Ranges and counts were checked against the 352 profiles below.
+
+| Occupation family | Occupation ID range | Blackbox Protocol (Core) | Signal Lost | Dead Zone | Total |
+|---|---|---|---|---|---|
+| Investigator | O-001 to O-017 | 7 | 5 | 5 | 17 |
+| Law Enforcement | O-018 to O-034 | 7 | 5 | 5 | 17 |
+| Military | O-035 to O-054 | 9 | 5 | 6 | 20 |
+| Medical | O-055 to O-081 | 11 | 7 | 9 | 27 |
+| Scientist | O-082 to O-104 | 10 | 6 | 7 | 23 |
+| Technology Specialist | O-105 to O-124 | 8 | 6 | 6 | 20 |
+| Engineer | O-125 to O-144 | 8 | 6 | 6 | 20 |
+| Tradesperson | O-145 to O-179 | 14 | 7 | 14 | 35 |
+| Outdoorsman | O-180 to O-200 | 8 | 5 | 8 | 21 |
+| Agriculturalist | O-201 to O-228 | 10 | 6 | 12 | 28 |
+| Emergency Responder | O-229 to O-248 | 8 | 6 | 6 | 20 |
+| Criminal | O-249 to O-267 | 8 | 5 | 6 | 19 |
+| Academic & Researcher | O-268 to O-290 | 11 | 5 | 7 | 23 |
+| Civilian | O-291 to O-352 | 26 | 12 | 24 | 62 |
+| **Total** | O-001 to O-352 | **145** | **86** | **121** | **352** |
+
 ## Executed structural audit
 
 Source occupational blob 64034edee2d34dea7d4fe2a6bc558363c11320db; competency blob 84cbfe14ce2c34b5f1daa5377f0d62e8ffb482df. Counts: BP145, SL86, DZ121; total352. Unique occupation IDs and fixed primary allocation totals passed initial audit. Flexible status-only profiles: 6. Catalogue complexity records parsed: 550. Baseline CDR/ID checks passed: 352/352. Family distribution:

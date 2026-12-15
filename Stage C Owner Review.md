@@ -122,6 +122,6 @@ D-10-1 and all six IDP-10 candidate dispositions are independently verified (Cod
 
 **Freeze exception needed.** Limited exceptions for `Game Master/Campaign Management.md` (the one new section) and `Rules and Mechanics/Occupations.md` (the one index paragraph), nothing else. **Revision date.** I expect the rules revision date to stay 2026-12-14 because no mechanical behavior changes; your decision settles that.
 
-**Status: pending owner decision.** Nothing in the rules has been changed.
+**Decision recorded 2026-12-15: approved** (Alternative B) with four corrections: (1) minimum campaign records are required and separated from expanded recordkeeping, advanced campaign management and optional world simulation; (2) replacement final sentences for entry routes; (3) replacement final sentences for setting introduction; (4) occupation index as a six-column table with a totals row. The approved text is in Campaign Management (new section before GM-18) and Occupations (Family index); where it differs from the draft above, the implemented text governs. Limited freeze exceptions granted for those two additions only. Rules revision date 2026-12-14 unchanged. Rev5 unchanged. IDP-12 implemented, pending independent verification.
 
 **GM ONLY — END**
