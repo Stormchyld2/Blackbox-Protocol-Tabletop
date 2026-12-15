@@ -3156,3 +3156,5 @@ Approval classifications, historical comparison limits, playtesting requirements
 **IDP-11 assessment (2026-12-15).** Sixteen candidates assessed against current rules; no mechanical document changed. Decision D-11-1 (optional F10A guidance, limited freeze exception) is pending owner approval. Pending independent verification.
 
 **IDP-11 completion (2026-12-15).** Owner approved D-11-1 (Alternative B, three wording clarifications). Documentation amendment: new optional guidance section F10A §7 in `Advancement and Training.md`; limited freeze exception recorded in the Mechanical Rules Freeze Record. No mechanical behavior, eligibility, reward or sheet field changed; rules revision date 2026-12-14 unchanged; Rev5 unchanged. Candidate accounting corrected to 10 + 2 + 4 = 16. Pending independent verification.
+
+**IDP-11 closure (2026-12-15).** Package closed after independent verification (PASS on `12fba7d`). D-11-1 verified; F10A §7 unchanged. Reusable portions of CGD-029 and CGD-030 verified; both remain open in IDP-09. No mechanical document changed in closing; rules revision date 2026-12-14 unchanged. IDP-12 authorized.

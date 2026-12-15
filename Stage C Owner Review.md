@@ -76,8 +76,8 @@ D-10-1 and all six IDP-10 candidate dispositions are independently verified (Cod
 
 **Affected systems.** F10A text only; no formulas, dice, resources or advancement results. Rev5 unchanged (existing page 5 fields suffice; no optional narrative field is proposed).
 
-**Freeze exception needed.** A limited exception for `Advancement and Training.md`, the same kind as D-10-1: add the section above and nothing else. **Revision date.** I believe the rules revision date stays 2026-12-14 because nothing mechanical changes; your decision on the exception would also settle that.
+**Freeze exception needed.** A limited exception for `Advancement and Training.md`, the same kind as D-10-1: add the section above and nothing else. **Revision date.** (The revision-date question was settled by the owner decision of 2026-12-15: the date stays 2026-12-14. Superseded.)
 
-**Decision recorded 2026-12-15: approved** (Alternative B) with three clarifications: commitment-led wording, character-focused scenes wording, and competing-commitments wording. Limited freeze exception granted for `Advancement and Training.md` only. Implemented as F10A §7. Rules revision date 2026-12-14 unchanged. Rev5 unchanged. IDP-11 is complete and pending independent verification; IDP-12 has not started.
+**Decision recorded 2026-12-15: approved** (Alternative B) with three clarifications: commitment-led wording, character-focused scenes wording, and competing-commitments wording. Limited freeze exception granted for `Advancement and Training.md` only. Implemented as F10A §7. Rules revision date 2026-12-14 unchanged. Rev5 unchanged. IDP-11 and D-11-1 were independently verified (Codex PASS on baseline `12fba7d481ecfe2da715f571df6bcb2449ae9686`) and IDP-11 is formally closed. The revision-date question in this section is answered by the recorded decision: the date stays 2026-12-14. Superseded. The approved F10A §7 guidance is unchanged. The current package is IDP-12.
 
 **GM ONLY — END**
