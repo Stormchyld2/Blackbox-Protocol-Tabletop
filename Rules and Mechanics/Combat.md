@@ -244,6 +244,10 @@ A **NPC Group** is a group of identical minor NPCs the GM runs as one participan
 
 The number of hits is capped by the number of minor NPCs who can reach the target (positions around the target; the GM sets this, **4** by default for an open space) and by the NPC Group's current size. **Each hit rolls its own D20 harm** with the minor NPCs' weapon profile, armor and degree (the NPC Group's category sets the degree bonus for the first hit only; later hits use standard degree +0). Armor applies once per hit as usual.
 
+**Multiple targets.** Apply reach and current group-size limits separately to each distinct target. A group member who is eligible against multiple targets may contribute to each applicable target resolution under the group abstraction. Group membership alone does not grant an assistance bonus.
+
+**Example.** Two identical minor NPCs can both reach each of two targets. The group makes one check per target. If both checks win with strong success, each target takes two hits, four in all. Only the first hit against each target gets the degree bonus. Neither member grants +5 for belonging to the group.
+
 **Why this is not a bonus.** The NPC Group does not get a numeric bonus to hit. It gets *more chances to land harm when it wins*, in proportion to its size, and a defender's single reaction still opposes it. A single defender facing four minor NPCs faces the same attack check as one minor NPC but a larger expected harm result.
 
 **NPC Group attrition.** When the NPC Group takes harm, each hit that gets through removes **one minor NPC** (one-hit rule). Area effects (F12B section 2) remove any minor NPC inside the area on a hit. Suppress (F12) pins an NPC Group like any group.
@@ -414,6 +418,10 @@ All values are approved judgment calls (P), on the same 2–20 range as characte
 
 **Driving.** Holding a course on a clear road is routine and uses the movement allowance. Maneuvering in a consequential situation (pursuit, evasion, ramming) uses the driver's main action. In a chase, the opposed check is the one F12 already defines. A vehicle two or more speed classes faster than the other keeps or breaks contact without rolling (routine); the slower vehicle cannot close at all.
 
+**Which speed class applies?** For the two-class contact test, compare the vehicles' listed top speed classes when both can use those classes in the current scene. If terrain, route conditions, or another established limitation prevents this, the GM declares the feasible classes before resolving contact. For collisions, use the vehicle's current speed class under F12B. Journey rates do not determine combat classes. The damaged state below applies its driving penalty without automatically lowering the class.
+
+**Example.** On an unrestricted route, a Highway passenger car (EQ-111) can break contact with an Urban all-terrain vehicle (EQ-115) without rolling. On a constrained route where the GM declares both vehicles limited to Urban, neither has the two-class advantage. Resolve a consequential contest under [Chases](#chases-existing-subsystem-d100).
+
 **Hull states.** At half Hull or less the vehicle is **damaged**: −10 to Vehicle Operation. At zero Hull it is **disabled**: it coasts to a stop within the round and the chase ends; repair uses F21 and Mechanics. Wrecked (not repairable by ordinary means) is a GM judgment for demolition and fire. Hull recovers only through repair.
 
 **Shooting from a vehicle.** A passenger attacks with their weapon at −20 from a moving vehicle (−10 if the vehicle is Slow, no penalty if stationary). The driver cannot make a ranged attack from a moving vehicle with a two-handed weapon; a one-handed weapon takes the same penalty and costs the driver's main action. (P)
@@ -447,5 +455,7 @@ Applying rope or other restraints to a cooperative or incapacitated target is ro
 ## Chases (existing subsystem, D100)
 
 Use engaged, near, far and out-of-reach bands. Set the initial band from the fiction. In each consequential chase round, quarry and pursuer each make **one D100 opposed check**: Athletics on foot, Vehicle Operation in vehicles, or the appropriate riding skill for mounts. Compare using the normal opposed-check procedure. Quarry wins: move one band farther apart; pursuer wins: move one band closer; tie or both fail: no change. At out of reach, the quarry escapes for now. At engaged, the pursuer can attempt a grab or attack on a subsequent turn under the usual action economy.
+
+**Vehicle pursuit timing.** For a contested pursuit, each driver commits their main action to pursuit or evasion on their own turn. Resolve the opposed pursuit check once, when the second driver commits, using the conditions and modifiers in effect at that moment. Resolve intervening passenger actions and other legal events normally. If the pursuit ends before the second commitment, do not roll. This includes a vehicle becoming disabled or a driver abandoning the pursuit. A spent main action is never refunded. This contest costs each driver one main action and grants no extra action, movement allowance or reaction. Use the contact rule in F12B for automatic outcomes.
 
 Apply ordinary terrain, assistance, movement and feasibility rules. An overwhelmingly faster participant may make pursuit routine or impossible without rolling. If the quarry breaks line of sight at far, they may attempt an ordinary opposed Stealth versus Search or applicable perception check to escape. Do not add a chase-specific speed bonus, stamina cost per round, obstacle die or progress track. Longer pursuit uses the existing time, fatigue and travel rules. A chase causes **no automatic damage**; collisions or falls, if they occur, use the D20 environmental harm procedure.

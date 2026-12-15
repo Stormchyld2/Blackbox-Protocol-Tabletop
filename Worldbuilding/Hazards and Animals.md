@@ -20,7 +20,7 @@ Hazards use existing rules only. Harm is a D20 base harm plus severity profile f
 | H-09 | Electrical hazard | Moderate profile to High profile | exposed wiring, wet conditions | Electronics to identify | Power off, insulating tools |
 | H-10 | Fallen power line | High profile | downed cable, sparks | Search to notice | Keep clear, report |
 | H-11 | Fuel fire or explosion risk | High profile to Extreme profile | fuel smell, heat, vapour | Mechanics or Science | Ventilate, no ignition sources |
-| H-12 | Vehicle collision | Moderate profile to Extreme profile by speed | traffic, slick roads, fatigue | Vehicle Operation | Slow down, maintain vehicle |
+| H-12 | Vehicle collision | Low to Extreme by speed class. Apply Combat F12B, Ramming and collisions, steps 1–3 for vehicle and occupant adjustments. | traffic, slick roads, fatigue | Vehicle Operation | Slow down, maintain vehicle |
 | H-13 | Crowd panic or crush | Moderate profile | dense crowd, blocked exits | Athletics, Leadership | Crowd control, clear exits |
 | H-14 | Landslide or avalanche | High profile to Extreme profile | steep slopes, recent rain or snow | Survival or Search | Avoid slope, probe, rescue |
 | H-15 | Wildfire | High profile; smoke Moderate profile | smoke, dry wind | Survival, Navigation | Evacuate early, firebreaks |

@@ -91,6 +91,7 @@ The freeze stays active. Each exception is limited to the text named and changes
 
 
 | 2026-12-15 | `Rules and Mechanics/Combat.md`; `Rules and Mechanics/Character Creation.md` | Owner-approved F12B consciousness and incapacitation procedure: remove Proposed markers from three existing rules and record approval; no numerical changes. Rules revision advanced to 2026-12-15. Playtest and independent verification remain outstanding. Freeze remains ACTIVE | Owner authorization during YZE SRD comparison audit |
+| 2026-12-15 | `Worldbuilding/Hazards and Animals.md`, `Rules and Mechanics/Combat.md` | B01 H-12 reference, B02 contact classes, B03 vehicle pursuit timing, B04 optional F12C per-target contributions. Same-day rules revision 2026-12-15. Freeze remains ACTIVE. | Jay’s explicit B01–B04 authorization, including B04 balance decision. Existing playtest classifications retained. |
 
 ## Activation
 
