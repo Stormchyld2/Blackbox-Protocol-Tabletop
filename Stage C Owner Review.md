@@ -59,7 +59,7 @@ D-10-1 and all six IDP-10 candidate dispositions are independently verified (Cod
 - B. Add one compact optional guidance section at the end of F10A (`Advancement and Training.md`). It adds no rule, number or field.
 - C. Put the guidance in a non-frozen worksheet. Players would not meet it where advancement is described.
 
-**Recommended: B.** Proposed text:
+**Recommended: B.** Proposed text (approved text is in F10A §7; the three owner clarifications are applied there):
 
 > ### Optional guidance: development directions and shared stories
 > Nothing here is a class, level, requirement, ranking or reward. It shows how existing rules combine. No direction is better than another.
@@ -78,6 +78,6 @@ D-10-1 and all six IDP-10 candidate dispositions are independently verified (Cod
 
 **Freeze exception needed.** A limited exception for `Advancement and Training.md`, the same kind as D-10-1: add the section above and nothing else. **Revision date.** I believe the rules revision date stays 2026-12-14 because nothing mechanical changes; your decision on the exception would also settle that.
 
-**Status: pending owner decision.** Nothing in the rules has been changed. Each of the sixteen candidates is otherwise dispositioned in the Development Register.
+**Decision recorded 2026-12-15: approved** (Alternative B) with three clarifications: commitment-led wording, character-focused scenes wording, and competing-commitments wording. Limited freeze exception granted for `Advancement and Training.md` only. Implemented as F10A §7. Rules revision date 2026-12-14 unchanged. Rev5 unchanged. IDP-11 is complete and pending independent verification; IDP-12 has not started.
 
 **GM ONLY — END**

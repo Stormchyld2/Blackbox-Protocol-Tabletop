@@ -178,6 +178,20 @@ Example: an owner agrees to meet a supplier on Tuesday. A conflicting training s
 Standard: calendar window, one-line activity summary and next commitment; detailed ledger only when needed. Advanced/Simulation use existing records, not separate copies. A printable downtime card has dates, obligations, chosen activities, active hours, access/cost, actual outcome, next decision and references. F22A owns property guidance (Block 5.6). F36 tests competing time, interrupted projects, consensual personal hooks, qualification/authority separation and ease of use. No new numerical calibration.
 
 
+## 7. Optional guidance: development directions and shared stories
+
+Nothing here is a class, level, requirement, ranking or reward. It shows how existing rules combine. No direction is better than another.
+
+**Development directions (examples).** *Deepening:* stay in the occupation, log eligible practice hours (F10 §1) and pursue a recognized qualification (F10A §4); the cost is hours not spent elsewhere. *Broadening:* spend downtime hours on a competency outside the occupation through open learning; the cost is slower progress in the main field. *Commitment-led:* give time to a connection or obligation (F10A §§3, 5). Standing or access changes only when justified by events in play and the applicable rules. Choosing this development direction grants no automatic mechanical advancement or benefit. Say what each choice costs in time and what changes in the fiction.
+
+**Occupation and identity.** When describing an occupation, say what an ordinary working week involves, whom the character answers to and one thing the work asks of the person. This records documented experience; it adds no modifier and does not stack with earlier occupations.
+
+**Shared stories.** Each player may offer one shared experience, place or obligation involving another character. The other player accepts, changes or declines it. It creates no bonus.
+
+**Character-focused scenes.** A downtime boundary may include a scene about one character's connection or goal. It is offered and may be declined. Participation is optional and grants no automatic advancement or reward. Existing advancement procedures remain applicable where their requirements are independently satisfied.
+
+**Competing commitments.** A duty, a bond and a principle may pull in different directions. No predetermined correct choice exists. The player determines the character's response, while consequences follow the established fiction and applicable rules.
+
 ---
 
 Source: [Mechanics/Characters/F10B-Advancement-Checkpoints.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Mechanics/Characters/F10B-Advancement-Checkpoints.md) · blob `8b47a5cc8ebb73d9cf869236b53816794fcecc4f`.
