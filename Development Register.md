@@ -35,7 +35,7 @@ CWB and CGD descriptions have not been received. Every candidate is listed with 
 | A | IDP-01 | WB-003 | Awaiting owner: F, N and E items |
 | A | IDP-01 | WB-004 | **Partly resolved**: controlling sources recorded, redundant era copies removed; parallel versions not merged (A-01, A-02) |
 | A | IDP-01 | WB-016 | Awaiting owner: W items |
-| A | IDP-01 | WB-017 | **Partly resolved**: retired title, retired name and in-vault source notes corrected; framework sets (A-03) and corporate rename scan open |
+| A | IDP-01 | WB-017 | **Partly resolved**: retired title, retired name and in-vault source notes corrected; framework sets await owner (A-03). A targeted search found no recorded earlier Northreach or Axiom name, so no further rename correction was made |
 | A | IDP-01 | CWB-030 | Not assessed: description not received |
 | A | IDP-01 | OD-1 | Approved; review package prepared |
 | A | IDP-01 | OD-2 | Approved; in progress |
