@@ -2,12 +2,12 @@
 
 **GM ONLY — BEGIN**
 
-The single register for the Integrated Development Plan authorized 2026-12-14. Findings are defined in `Worldbuilding Audit Record.md`; governing sources are in `Canon Authority Record.md`; open choices are in `Stage A Owner Review.md`. Each item has one assigned package.
+The single register for the Integrated Development Plan authorized 2026-12-14. Findings are defined in `Worldbuilding Audit Record.md`; governing sources are in `Canon Authority Record.md`; open choices are in `Stage A Owner Review.md` (closed) and [Stage C Owner Review](Stage%20C%20Owner%20Review.md). Each item has one assigned package.
 
 - **Mechanical baseline:** `738be8485fd271fb879d111704902dc27a101525`. Mechanical Rules Freeze active.
 - **Assessment record:** `acc44d5e2bb07fca2e58edac2e603fe396134551`.
-- **Current stage:** Stage A formally closed with owner approval dated 2026-12-15 (IDP-01 and IDP-02 closed). Stage B awaits separate owner authorization and has not started. Mechanical Rules Freeze active. Closure covers the Stage A obligations; findings with later-package dependencies stay open as listed below.
-- **IDP-16:** scheduled after Stage C and independent verification, before Stage D. Needs separate execution authorization. Destination `Cindrix-TTRPG-Foundation`. Blackbox stays the authoritative source. Not started.
+- **Current stage:** Stage A formally closed with owner approval dated 2026-12-15 (IDP-01 and IDP-02 closed). **Stage C foundation development is the current priority** (revised sequence, 2026-12-15, below). Stage B is suspended and has not started. Mechanical Rules Freeze active. Closure covers the Stage A obligations; findings with later-package dependencies stay open as listed below.
+- **IDP-16:** rescheduled 2026-12-15 to follow independent mechanical verification of the Stage C foundation and precede the resumption of Stage B. Needs separate execution authorization. Destination `Cindrix-TTRPG-Foundation`. Blackbox stays the authoritative source. Not started.
 
 ## Approved owner decisions
 
@@ -122,12 +122,12 @@ Descriptions are in [Comparative Design Candidate Reference](Comparative%20Desig
 | B | IDP-09 | CGD-050 | Not assessed: stage not authorized |
 | B | IDP-09 | ME-01 | Scheduled; not started |
 | B | IDP-09 | ME-02 | Scheduled; not started |
-| C | IDP-10 | CGD-001 | Not assessed: stage not authorized |
-| C | IDP-10 | CGD-002 | Not assessed: stage not authorized |
-| C | IDP-10 | CGD-003 | Not assessed: stage not authorized |
-| C | IDP-10 | CGD-017 | Not assessed: stage not authorized |
-| C | IDP-10 | CGD-036 | Not assessed: stage not authorized |
-| C | IDP-10 | CGD-043 | Not assessed: stage not authorized |
+| C | IDP-10 | CGD-001 | **Already supported** (see IDP-10 assessment) |
+| C | IDP-10 | CGD-002 | **Already supported** (see IDP-10 assessment) |
+| C | IDP-10 | CGD-003 | **Partially supported**: decision D-10-1 pending |
+| C | IDP-10 | CGD-017 | **Partially supported**: decision D-10-1 pending; no probability change proposed |
+| C | IDP-10 | CGD-036 | **Already supported** (see IDP-10 assessment); optional index in D-10-1 |
+| C | IDP-10 | CGD-043 | **Partially supported**: decision D-10-1 pending |
 | C | IDP-11 | CGD-004 | Not assessed: stage not authorized |
 | C | IDP-11 | CGD-005 | Not assessed: stage not authorized |
 | C | IDP-11 | CGD-006 | Not assessed: stage not authorized |
@@ -174,6 +174,59 @@ Descriptions are in [Comparative Design Candidate Reference](Comparative%20Desig
 | D | IDP-15 | CGD-015 | Not assessed: stage not authorized |
 | D | IDP-15 | CGD-019 | Not assessed: stage not authorized |
 | D | IDP-15 | CWB-010 | Not assessed: stage not authorized |
+
+## Revised execution sequence, 2026-12-15
+
+The owner revised the execution order to put the universal mechanical foundation first. Stage and package identifiers are unchanged, and no item, candidate or assignment moved. Stage A remains closed.
+
+| Order | Stage or milestone | Status |
+|---|---|---|
+| 1 | Stage A, canon stabilization | Closed 2026-12-15 |
+| 2 | Stage C foundation development (IDP-10 to IDP-14) | **Current priority.** IDP-10 assessed; package gate pending |
+| 3 | Independent mechanical verification | Not started |
+| 4 | IDP-16, controlled extraction into `Cindrix-TTRPG-Foundation` | Not started; needs separate owner authorization; neither foundation repository accessed |
+| 5 | Stage B, Blackbox worldbuilding (IDP-03 to IDP-09) | **Suspended**; no Stage B development has started. Resumes only on owner authorization after item 4 |
+| 6 | Stage C setting-dependent remainder | Deferred; Stage C is not closed while it remains |
+| 7 | Integrated verification | Not started |
+| 8 | Stage D, publication readiness | Not started |
+| 9 | Publication production | Separately authorized |
+
+Stage B preservation: nothing in IDP-03 to IDP-09 had been started when the sequence changed. The only earlier setting work is Stage A (closed) and the Stage A portion of findings that list Stage B packages as later dependencies; it is preserved unchanged. All Stage B rows below remain "not started".
+
+### Cross-package mechanical dependencies
+
+These candidates and items sit in Stage B packages but carry universal rules content. Primary assignments are unchanged and nothing is duplicated. The classification is preliminary, from the candidate wording, using the owner's eight categories (1 already supported, 2 universal deficiency, 3 universal improvement, 4 optional reusable module, 5 genre-specific, 6 Blackbox-specific setting, 7 setting-dependent, 8 deferred). Each is assessed for real when its rules portion is scheduled. The mechanical portion is recorded separately from the setting portion.
+
+| Reference | Package | Existing controlling rules | Preliminary class | Foundation action |
+|---|---|---|---|---|
+| CGD-023 Economic abstraction | IDP-06 | Economics and Trade | 1 or 3 | Early foundation dependency |
+| CGD-029 Persistent assets and obligations | IDP-09 | Property and Facilities, Factions and Followers, World Simulation | 3 | Early foundation dependency |
+| CGD-030 Long-term campaign identity | IDP-09 | Game Foundations (campaign frame), Optional Rules | 3 or 4; themes are 6 | Early dependency for the rules portion |
+| CGD-041 Meaningful resource pressure | IDP-09 | Survival, Inventory Rules | 1 or 3 | Early foundation dependency |
+| CGD-042 Environmental storytelling | IDP-09 | None; setting content | 6 or 7 | Stays with Stage B |
+| CGD-045 Sustainable survival gameplay | IDP-09 | Survival, Construction, World Simulation | 4 or 5 | Early dependency; genre module |
+| CGD-047 Independent faction development | IDP-09 | Factions and Followers, World Simulation | 1 or 3 | Early foundation dependency |
+| CGD-048 Collective character objectives | IDP-09 | Factions and Followers, Optional Rules | 3 or 4 | Early foundation dependency |
+| CGD-050 Selective world simulation | IDP-09 | World Simulation | 1 or 3 | Early foundation dependency |
+| ME-01 Regional starting card | IDP-09 | World Simulation (twelve indicators) | Template 3; content 6 | Blank template is an early dependency; filled cards stay Stage B |
+| ME-02 Settlement sheet | IDP-09 | Property and Facilities, Economics and Trade, World Simulation | Template 3; content 6 | Blank template is an early dependency; filled sheets stay Stage B |
+
+The setting-development candidates in IDP-03 to IDP-09 not listed (the other CWB candidates and the worldbuilding findings) are classed 6 or 7. Their obligations stay in Stage B. No universal requirement is deferred by this table: each listed item is scheduled for Stage C foundation work.
+
+## IDP-10 assessment, 2026-12-15
+
+Assessed against `Rules and Mechanics/Resolution.md` (R01 to R06, GM chance roll, GM-01), `Time and Actions.md` (section 2 scales, section 3 procedure), `Investigation.md`, `Psychology.md`, `Social Interaction.md`, `Optional Rules.md`, `Combat.md` (F12C) and `World Simulation.md`. This is a reading of the rules, not a playtest.
+
+| Candidate | Disposition | Existing provisions | Gap |
+|---|---|---|---|
+| CGD-001 Meaningful dice rolls | Already supported (class 1) | R01 and GM-01 step 1: routine and impossible actions are resolved without rolling. R02: no helper roll for routine help, routine extended work earns progress without a roll. F11 section 3. F15: no essential clue gated by a roll | None |
+| CGD-002 Declared intent | Already supported (class 1) | GM-01 step 2: establish intent, stakes, time and consequences. F11 section 3: stakes, scale and feasible intent before uncertainty. F15 declared question and method. Social Interaction: state intent, leverage and plausible result. F12: declared intent on the combat record | None |
+| CGD-003 Escalating risk | Partially supported (class 3) | Rules require stakes before the roll in Psychology, Optional Rules, R02 push and F15. R01 says the GM determines stakes before the roll | The universal rule does not say the stakes the characters could perceive are told to the players before they commit |
+| CGD-017 Degrees of outcome | Partially supported (class 3) | R06 defines five degrees and the probabilities. Degrees have set effects in extended tasks, opposed checks, combat harm and crafting quality | Outside those, no guidance says what a standard, strong or exceptional success means in the fiction. No probability change is needed or proposed |
+| CGD-036 Proportional resolution | Already supported (class 1) | F11 section 2 scales; no-roll, single check (R01), assisted (R02), extended (R02), opposed, group (F12C), and organization and world (F23, F24) | None of substance. An index of these in one place is optional, in D-10-1 |
+| CGD-043 Risk versus reward | Partially supported (class 3) | Declared-cost retry, push (R02), R04, optional Resolve, F15 declared consequences, Psychology stakes first | Same gap as CGD-003: the trade-off is not stated to players as a general step |
+
+Decision D-10-1 in [Stage C Owner Review](Stage%20C%20Owner%20Review.md) covers the three gaps with non-numeric guidance in `Resolution.md`. Nothing has been applied. It needs your approval and a freeze exception. No probability, threshold, effect or advancement value would change.
 
 ## Package titles
 
