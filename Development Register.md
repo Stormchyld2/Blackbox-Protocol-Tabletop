@@ -122,12 +122,12 @@ Descriptions are in [Comparative Design Candidate Reference](Comparative%20Desig
 | B | IDP-09 | CGD-050 | Not assessed: stage not authorized |
 | B | IDP-09 | ME-01 | Scheduled; not started |
 | B | IDP-09 | ME-02 | Scheduled; not started |
-| C | IDP-10 | CGD-001 | **Already supported** (see IDP-10 assessment); pending independent verification |
-| C | IDP-10 | CGD-002 | **Already supported** (see IDP-10 assessment); pending independent verification |
-| C | IDP-10 | CGD-003 | **Supported after D-10-1** (guidance applied 2026-12-15); pending independent verification |
-| C | IDP-10 | CGD-017 | **Supported after D-10-1** (guidance applied 2026-12-15); no probability change; pending independent verification |
-| C | IDP-10 | CGD-036 | **Already supported** (see IDP-10 assessment); scale index added by D-10-1; pending independent verification |
-| C | IDP-10 | CGD-043 | **Supported after D-10-1** (guidance applied 2026-12-15); pending independent verification |
+| C | IDP-10 | CGD-001 | **Already supported** (see IDP-10 assessment); independently verified by Codex, 2026-12-15 (baseline `5427e48`) |
+| C | IDP-10 | CGD-002 | **Already supported** (see IDP-10 assessment); independently verified by Codex, 2026-12-15 (baseline `5427e48`) |
+| C | IDP-10 | CGD-003 | **Supported after D-10-1** (guidance applied 2026-12-15); independently verified by Codex, 2026-12-15 (baseline `5427e48`) |
+| C | IDP-10 | CGD-017 | **Supported after D-10-1** (guidance applied 2026-12-15); no probability change; independently verified by Codex, 2026-12-15 (baseline `5427e48`) |
+| C | IDP-10 | CGD-036 | **Already supported** (see IDP-10 assessment); scale index added by D-10-1; independently verified by Codex, 2026-12-15 (baseline `5427e48`) |
+| C | IDP-10 | CGD-043 | **Supported after D-10-1** (guidance applied 2026-12-15); independently verified by Codex, 2026-12-15 (baseline `5427e48`) |
 | C | IDP-11 | CGD-004 | Not assessed: stage not authorized |
 | C | IDP-11 | CGD-005 | Not assessed: stage not authorized |
 | C | IDP-11 | CGD-006 | Not assessed: stage not authorized |
@@ -182,7 +182,7 @@ The owner revised the execution order to put the universal mechanical foundation
 | Order | Stage or milestone | Status |
 |---|---|---|
 | 1 | Stage A, canon stabilization | Closed 2026-12-15 |
-| 2 | Stage C universal gameplay and mechanical development (IDP-10 to IDP-14) | **Current priority.** IDP-10 complete, awaiting package gate; IDP-11 not started |
+| 2 | Stage C universal gameplay and mechanical development (IDP-10 to IDP-14) | **Current priority.** IDP-10 closed 2026-12-15; IDP-11 in progress |
 | 3 | Independent mechanical verification | Not started |
 | 4 | Repository consolidation and cleanup (mandatory gate) | Not started. Will retire obsolete handoffs, consolidate controlling decisions, archive completed verification records, remove redundant development material, keep all unique content, and add a permanent housekeeping policy to `AGENTS.md`. Not executed now. No new item created |
 | 5 | IDP-16, universal foundation extraction into `Cindrix-TTRPG-Foundation` | Not started; needs separate owner authorization; neither foundation repository accessed |
@@ -229,7 +229,7 @@ Assessed against `Rules and Mechanics/Resolution.md` (R01 to R06, GM chance roll
 
 Decision D-10-1 (approved and applied 2026-12-15, with two owner corrections) added non-numeric guidance to the GM-01 part of `Resolution.md`, under a limited freeze exception. No probability, threshold, effect, outcome definition or advancement value changed, and the rules revision date is unchanged. See [Stage C Owner Review](Stage%20C%20Owner%20Review.md) and [Mechanical Rules Freeze Record](Mechanical%20Rules%20Freeze%20Record.md).
 
-**IDP-10 final dispositions (pending independent verification):** CGD-001 and CGD-002 already supported; CGD-036 already supported, with a scale index added; CGD-003, CGD-017 and CGD-043 supported after D-10-1. IDP-10 is complete and awaits the package gate. IDP-11 has not started.
+**IDP-10 formally closed 2026-12-15** after Codex PASS on baseline `5427e48`: six of six dispositions, both owner corrections and D-10-1 independently verified; no deficiency, no unauthorized change. Final dispositions: CGD-001 and CGD-002 already supported; CGD-036 already supported, with a scale index added; CGD-003, CGD-017 and CGD-043 supported after D-10-1. The IDP-10 package gate is released. IDP-11 is the current package (authorized 2026-12-15).
 
 ## Package titles
 

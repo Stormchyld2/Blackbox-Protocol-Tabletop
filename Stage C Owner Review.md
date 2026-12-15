@@ -32,7 +32,7 @@ Owner decisions for the Stage C foundation development (IDP-10 to IDP-14). Item 
 >
 > **Choosing the scale.** No roll for routine or impossible actions. One check (R01) for a single uncertain act. Assisted (R02) when helpers contribute. Extended (R02) for sustained work. Opposed checks for contests. Group procedures (F12C) for many participants. Organization and world procedures (F23, F24) for institutions and regions.
 
-**Freeze exception needed (granted 2026-12-15).** Adding this section to `Rules and Mechanics/Resolution.md`, limited to the one new section. It needs a Migration Register entry. I believe the rules revision date would not change because nothing mechanical changes. Please confirm that.
+**Freeze exception needed (granted 2026-12-15).** Adding this section to `Rules and Mechanics/Resolution.md`, limited to the one new section. It needs a Migration Register entry. (The question whether the revision date changes was answered by the owner decision of 2026-12-15: it stays 2026-12-14. Superseded.)
 
 **Not proposed.** Any change to dice, probabilities, thresholds, penalties, rewards or advancement.
 
@@ -42,8 +42,8 @@ D-10-1: **approved, Alternative B, applied.** The owner approved the proposed wo
 
 Limited freeze exception: the one new section in `Resolution.md`, guidance only. Rules revision date unchanged. Recorded in the Migration Register and the Mechanical Rules Freeze Record. The implemented text is in `Rules and Mechanics/Resolution.md`, "Table communication and reading results".
 
-## 3. Status
+## 3. IDP-10 closure, 2026-12-15
 
-IDP-10 work is complete and awaits the package gate. IDP-11 has not started.
+D-10-1 and all six IDP-10 candidate dispositions are independently verified (Codex PASS on baseline `5427e48fdf3e770dd8ac58630567fb0d2f4e5260`). IDP-10 is formally closed. The approved guidance in `Resolution.md` is unchanged. The current package is IDP-11; IDP-12 waits for the IDP-11 package gate.
 
 **GM ONLY — END**
