@@ -92,6 +92,15 @@ For an ungoverned circumstance independent of ability, see [GM chance roll](#gm-
 3. Select one inherent difficulty, then distinct situational modifiers and eligible assistance. Apply each source once; clamp final D100 target to **1–99** after summing.
 4. Roll D100. Natural **01** is critical success; **100** is critical failure. A successful opposed action must strictly win the opposition (category, then signed margin); a tie preserves status quo.
 
+## Table communication and reading results
+*Guidance and clarification added 2026-12-15 by owner decision D-10-1. It has no mechanical effect and changes no dice, probability, threshold, penalty, reward, advancement or existing outcome definition.*
+
+**Before the roll.** Ask for the intended outcome and approach. Say what is at stake and any risk the character could perceive. The player may then commit, change the approach, or use a lever the rules already give: help, preparation, more time, a retry that carries a declared cost, or a push. Risks the character could not reasonably perceive may remain hidden. Consequences should follow logically from the established circumstances and applicable rules rather than being introduced arbitrarily after the roll.
+
+**Reading a success.** Failure: the intent is not achieved and a declared consequence applies. Standard: the intent is achieved as stated. Strong: achieved with a small extra benefit in time, quality, subtlety or information. Exceptional: a notable extra benefit. Critical success: an outstanding result. Critical failure: the declared consequence plus a complication. These are fictional benefits. They add no numeric bonus, progress or harm beyond what an owning rule already gives. Where appropriate, these degrees guide the fictional interpretation of the result. Specific subsystem rules take precedence, and additional benefits must not duplicate effects already awarded by those rules.
+
+**Choosing the scale.** No roll for routine or impossible actions. One check (R01) for a single uncertain act. Assisted (R02) when helpers contribute. Extended (R02) for sustained work. Opposed checks for contests. Group procedures (F12C) for many participants. Organization and world procedures (F23, F24) for institutions and regions.
+
 ## Difficulty ladder (R03)
 | Task difficulty | Target modifier |
 |---|---:|

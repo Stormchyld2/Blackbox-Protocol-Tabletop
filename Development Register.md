@@ -7,7 +7,7 @@ The single register for the Integrated Development Plan authorized 2026-12-14. F
 - **Mechanical baseline:** `738be8485fd271fb879d111704902dc27a101525`. Mechanical Rules Freeze active.
 - **Assessment record:** `acc44d5e2bb07fca2e58edac2e603fe396134551`.
 - **Current stage:** Stage A formally closed with owner approval dated 2026-12-15 (IDP-01 and IDP-02 closed). **Stage C foundation development is the current priority** (revised sequence, 2026-12-15, below). Stage B is suspended and has not started. Mechanical Rules Freeze active. Closure covers the Stage A obligations; findings with later-package dependencies stay open as listed below.
-- **IDP-16:** rescheduled 2026-12-15 to follow independent mechanical verification of the Stage C foundation and precede the resumption of Stage B. Needs separate execution authorization. Destination `Cindrix-TTRPG-Foundation`. Blackbox stays the authoritative source. Not started.
+- **IDP-16:** rescheduled 2026-12-15 to follow independent mechanical verification and the repository consolidation and cleanup gate, and to precede the resumption of Stage B. Needs separate execution authorization. Destination `Cindrix-TTRPG-Foundation`. Blackbox stays the authoritative source. Not started.
 
 ## Approved owner decisions
 
@@ -122,12 +122,12 @@ Descriptions are in [Comparative Design Candidate Reference](Comparative%20Desig
 | B | IDP-09 | CGD-050 | Not assessed: stage not authorized |
 | B | IDP-09 | ME-01 | Scheduled; not started |
 | B | IDP-09 | ME-02 | Scheduled; not started |
-| C | IDP-10 | CGD-001 | **Already supported** (see IDP-10 assessment) |
-| C | IDP-10 | CGD-002 | **Already supported** (see IDP-10 assessment) |
-| C | IDP-10 | CGD-003 | **Partially supported**: decision D-10-1 pending |
-| C | IDP-10 | CGD-017 | **Partially supported**: decision D-10-1 pending; no probability change proposed |
-| C | IDP-10 | CGD-036 | **Already supported** (see IDP-10 assessment); optional index in D-10-1 |
-| C | IDP-10 | CGD-043 | **Partially supported**: decision D-10-1 pending |
+| C | IDP-10 | CGD-001 | **Already supported** (see IDP-10 assessment); pending independent verification |
+| C | IDP-10 | CGD-002 | **Already supported** (see IDP-10 assessment); pending independent verification |
+| C | IDP-10 | CGD-003 | **Supported after D-10-1** (guidance applied 2026-12-15); pending independent verification |
+| C | IDP-10 | CGD-017 | **Supported after D-10-1** (guidance applied 2026-12-15); no probability change; pending independent verification |
+| C | IDP-10 | CGD-036 | **Already supported** (see IDP-10 assessment); scale index added by D-10-1; pending independent verification |
+| C | IDP-10 | CGD-043 | **Supported after D-10-1** (guidance applied 2026-12-15); pending independent verification |
 | C | IDP-11 | CGD-004 | Not assessed: stage not authorized |
 | C | IDP-11 | CGD-005 | Not assessed: stage not authorized |
 | C | IDP-11 | CGD-006 | Not assessed: stage not authorized |
@@ -177,25 +177,26 @@ Descriptions are in [Comparative Design Candidate Reference](Comparative%20Desig
 
 ## Revised execution sequence, 2026-12-15
 
-The owner revised the execution order to put the universal mechanical foundation first. Stage and package identifiers are unchanged, and no item, candidate or assignment moved. Stage A remains closed.
+The owner revised the execution order to put the universal mechanical foundation first and, on 2026-12-15, added a repository consolidation and cleanup gate before extraction. Stage and package identifiers are unchanged, and no item, candidate or assignment moved. Stage A remains closed.
 
 | Order | Stage or milestone | Status |
 |---|---|---|
 | 1 | Stage A, canon stabilization | Closed 2026-12-15 |
-| 2 | Stage C foundation development (IDP-10 to IDP-14) | **Current priority.** IDP-10 assessed; package gate pending |
+| 2 | Stage C universal gameplay and mechanical development (IDP-10 to IDP-14) | **Current priority.** IDP-10 complete, awaiting package gate; IDP-11 not started |
 | 3 | Independent mechanical verification | Not started |
-| 4 | IDP-16, controlled extraction into `Cindrix-TTRPG-Foundation` | Not started; needs separate owner authorization; neither foundation repository accessed |
-| 5 | Stage B, Blackbox worldbuilding (IDP-03 to IDP-09) | **Suspended**; no Stage B development has started. Resumes only on owner authorization after item 4 |
-| 6 | Stage C setting-dependent remainder | Deferred; Stage C is not closed while it remains |
-| 7 | Integrated verification | Not started |
-| 8 | Stage D, publication readiness | Not started |
-| 9 | Publication production | Separately authorized |
+| 4 | Repository consolidation and cleanup (mandatory gate) | Not started. Will retire obsolete handoffs, consolidate controlling decisions, archive completed verification records, remove redundant development material, keep all unique content, and add a permanent housekeeping policy to `AGENTS.md`. Not executed now. No new item created |
+| 5 | IDP-16, universal foundation extraction into `Cindrix-TTRPG-Foundation` | Not started; needs separate owner authorization; neither foundation repository accessed |
+| 6 | Stage B, Blackbox worldbuilding (IDP-03 to IDP-09) | **Suspended**; no Stage B development has started. Resumes only on owner authorization after item 5 |
+| 7 | Stage C setting-dependent remainder | Deferred; Stage C is not closed while it remains |
+| 8 | Integrated verification | Not started |
+| 9 | Stage D, publication readiness | Not started |
+| 10 | Publication production | Separately authorized |
 
 Stage B preservation: nothing in IDP-03 to IDP-09 had been started when the sequence changed. The only earlier setting work is Stage A (closed) and the Stage A portion of findings that list Stage B packages as later dependencies; it is preserved unchanged. All Stage B rows below remain "not started".
 
 ### Cross-package mechanical dependencies
 
-These candidates and items sit in Stage B packages but carry universal rules content. Primary assignments are unchanged and nothing is duplicated. The classification is preliminary, from the candidate wording, using the owner's eight categories (1 already supported, 2 universal deficiency, 3 universal improvement, 4 optional reusable module, 5 genre-specific, 6 Blackbox-specific setting, 7 setting-dependent, 8 deferred). Each is assessed for real when its rules portion is scheduled. The mechanical portion is recorded separately from the setting portion.
+These candidates and items sit in Stage B packages but carry universal rules content. Primary assignments are unchanged and nothing is duplicated. **Accounting:** the eight CGD candidates (023, 029, 030, 041, 045, 047, 048, 050) plus ME-01 and ME-02 are ten early foundation dependencies. CGD-042 is an eleventh reference examined that stays with setting development. For ME-01 and ME-02 the reusable blank template is the early dependency; Blackbox-specific populated cards and sheets stay in IDP-09, whose primary package is not closed. The classification is preliminary, from the candidate wording, using the owner's eight categories (1 already supported, 2 universal deficiency, 3 universal improvement, 4 optional reusable module, 5 genre-specific, 6 Blackbox-specific setting, 7 setting-dependent, 8 deferred). Each is assessed for real when its rules portion is scheduled. The mechanical portion is recorded separately from the setting portion.
 
 | Reference | Package | Existing controlling rules | Preliminary class | Foundation action |
 |---|---|---|---|---|
@@ -226,7 +227,9 @@ Assessed against `Rules and Mechanics/Resolution.md` (R01 to R06, GM chance roll
 | CGD-036 Proportional resolution | Already supported (class 1) | F11 section 2 scales; no-roll, single check (R01), assisted (R02), extended (R02), opposed, group (F12C), and organization and world (F23, F24) | None of substance. An index of these in one place is optional, in D-10-1 |
 | CGD-043 Risk versus reward | Partially supported (class 3) | Declared-cost retry, push (R02), R04, optional Resolve, F15 declared consequences, Psychology stakes first | Same gap as CGD-003: the trade-off is not stated to players as a general step |
 
-Decision D-10-1 in [Stage C Owner Review](Stage%20C%20Owner%20Review.md) covers the three gaps with non-numeric guidance in `Resolution.md`. Nothing has been applied. It needs your approval and a freeze exception. No probability, threshold, effect or advancement value would change.
+Decision D-10-1 (approved and applied 2026-12-15, with two owner corrections) added non-numeric guidance to the GM-01 part of `Resolution.md`, under a limited freeze exception. No probability, threshold, effect, outcome definition or advancement value changed, and the rules revision date is unchanged. See [Stage C Owner Review](Stage%20C%20Owner%20Review.md) and [Mechanical Rules Freeze Record](Mechanical%20Rules%20Freeze%20Record.md).
+
+**IDP-10 final dispositions (pending independent verification):** CGD-001 and CGD-002 already supported; CGD-036 already supported, with a scale index added; CGD-003, CGD-017 and CGD-043 supported after D-10-1. IDP-10 is complete and awaits the package gate. IDP-11 has not started.
 
 ## Package titles
 

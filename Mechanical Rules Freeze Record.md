@@ -74,6 +74,16 @@ By area; the status on each record governs.
 
 A change to any controlling document, the allocation data or Rev5 needs explicit owner authorization, a Migration Register entry, verification of the affected dependencies and, when mechanics change, a new rules revision date. No rules are copied elsewhere and the repository is not reorganized.
 
+## Authorized limited exceptions
+
+The freeze stays active. Each exception is limited to the text named and changes no mechanical behavior. Details and diffs are in [Development Register](Development%20Register.md) and [Migration Register](Migration%20Register.md).
+
+| Date | File | Scope | Authority |
+|---|---|---|---|
+| 2026-12-14 | `Game Master/Campaign Management.md` | Approval status lines only | Owner, Stage A decisions |
+| 2026-12-14 | `Game Master/Campaign Management.md` | Approved character name substitutions | Owner, Stage A final reconciliation |
+| 2026-12-15 | `Rules and Mechanics/Resolution.md` | One new guidance section in GM-01, "Table communication and reading results" | Owner, decision D-10-1. The rules revision date (2026-12-14) is unchanged because no mechanical behavior changed |
+
 ## Activation
 
 **Activated 2026-12-14.** The owner authorized formal Phase 5 closure, closure of the five-phase mechanical development process and activation of this freeze. Codex's result, as reported by the owner: 8 of 8 targeted checks passed on `5a5d7cd6b473d556af1cbdb751525b8e9e7b5600`; independent verification was not waived. Baseline `ead27806fd16330286ff2873b35c57b7009b7075`, rules revision 2026-12-14, character sheet Rev5.

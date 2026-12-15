@@ -2,7 +2,7 @@
 
 **GM ONLY — BEGIN**
 
-Owner decisions for the Stage C foundation development (IDP-10 to IDP-14). Item status is kept only in [Development Register](Development%20Register.md). Nothing below is applied until you approve it.
+Owner decisions for the Stage C foundation development (IDP-10 to IDP-14). Item status is kept only in [Development Register](Development%20Register.md).
 
 ## 1. IDP-10 decision D-10-1: table communication, degrees and scale
 
@@ -32,12 +32,18 @@ Owner decisions for the Stage C foundation development (IDP-10 to IDP-14). Item 
 >
 > **Choosing the scale.** No roll for routine or impossible actions. One check (R01) for a single uncertain act. Assisted (R02) when helpers contribute. Extended (R02) for sustained work. Opposed checks for contests. Group procedures (F12C) for many participants. Organization and world procedures (F23, F24) for institutions and regions.
 
-**Freeze exception needed.** Adding this section to `Rules and Mechanics/Resolution.md`, limited to the one new section. It needs a Migration Register entry. I believe the rules revision date would not change because nothing mechanical changes. Please confirm that.
+**Freeze exception needed (granted 2026-12-15).** Adding this section to `Rules and Mechanics/Resolution.md`, limited to the one new section. It needs a Migration Register entry. I believe the rules revision date would not change because nothing mechanical changes. Please confirm that.
 
 **Not proposed.** Any change to dice, probabilities, thresholds, penalties, rewards or advancement.
 
-## 2. Status
+## 2. Decision recorded 2026-12-15
 
-D-10-1 is not applied. Other IDP-10 work needs no decision. IDP-11 has not started and waits for the IDP-10 package gate.
+D-10-1: **approved, Alternative B, applied.** The owner approved the proposed wording with two corrections: the closing sentence of "Before the roll" now reads "Risks the character could not reasonably perceive may remain hidden. Consequences should follow logically from the established circumstances and applicable rules rather than being introduced arbitrarily after the roll." "Reading a success" gained the sentence "Where appropriate, these degrees guide the fictional interpretation of the result. Specific subsystem rules take precedence, and additional benefits must not duplicate effects already awarded by those rules."
+
+Limited freeze exception: the one new section in `Resolution.md`, guidance only. Rules revision date unchanged. Recorded in the Migration Register and the Mechanical Rules Freeze Record. The implemented text is in `Rules and Mechanics/Resolution.md`, "Table communication and reading results".
+
+## 3. Status
+
+IDP-10 work is complete and awaits the package gate. IDP-11 has not started.
 
 **GM ONLY — END**
