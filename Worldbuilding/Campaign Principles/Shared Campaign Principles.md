@@ -57,6 +57,20 @@ The working development sequence is setting identity; historical framework; geop
 
 As brainstorming continues, add cross-era principles here once and put distinct era applications in the corresponding file. Record what is agreed versus proposed. If a proposal would modify mechanics, set it aside for explicit owner authorization instead of implementing it.
 
+## Player Freedom and Group Participation
+
+Blackbox Protocol should allow players to create characters that reflect their own interests, backgrounds, occupations and ambitions without being restricted to predetermined character classes or party roles.
+
+When a campaign premise has been established before character creation, players should develop characters who can credibly participate in that campaign. When no predetermined premise exists, players should be free to create unrelated characters and discover their collective purpose through play.
+
+Characters do not need to share occupations, backgrounds, affiliations, beliefs or personal ambitions to participate in the same campaign. Shared circumstances, opportunities, interests or challenges may provide sufficient reason for characters to come together.
+
+Players should retain their individual identities and ambitions while recognizing that Blackbox Protocol is primarily a cooperative tabletop experience. Every character should have opportunities to contribute meaningfully without being required to fulfill a predetermined group role.
+
+Group cohesion should develop through shared experiences and player decisions rather than imposed character restrictions. Players are encouraged to cooperate without sacrificing the individuality of their characters.
+
+These principles apply equally across Core, Signal Lost and Dead Zone.
+
 **GM ONLY — BEGIN**
 
 ## GM interpretation of the candidate entry points
