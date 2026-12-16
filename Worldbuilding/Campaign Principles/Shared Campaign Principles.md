@@ -1,0 +1,79 @@
+# Shared Campaign Principles
+
+Status: Owner-agreed design direction from the 2026-12-16 brainstorming; working editorial guidance, not a new mechanical rule or setting-canon approval. Specific framework names, examples and final publication wording remain candidates until reviewed. Applies to Core, Signal Lost and Dead Zone. Examples are illustrative, not canonical events.
+
+## Purpose and boundaries
+
+Blackbox Protocol is a group-based, grounded, open-world tabletop RPG. The shared campaign is the primary experience; individual ambitions enrich it. Solo missions and dedicated solo development follow completion of the standard tabletop game. Nothing here authorizes new mechanics, changes to the active mechanical freeze, mandatory roles, software, or resumption of other suspended packages.
+
+Use the existing [Campaign Management](../../Game%20Master/Campaign%20Management.md) procedures (F26, GM-14, GM-16, GM-18, Shared Workshop and the Core campaign foundation), [Game Foundations](../../Rules%20and%20Mechanics/Game%20Foundations.md), and the [mechanical freeze record](../../Development/Mechanical%20Rules%20Freeze%20Record.md). Existing rule owners and approval classifications remain controlling. The term campaign entry point here means an activity/premise, not the existing character-creation onboarding routes.
+
+## Agreed principles
+
+1. One living world across three eras. Each era is independently playable and has its own appeal. Continuity is available, never mandatory. Preserve approved history, global coverage obligations, grounded realism and date-specific knowledge; use a global foundation with deeper playable regional detail, without reducing existing approved coverage commitments.
+2. Offer the same campaign entry points at three levels: **Player** (what I can contribute and experience), **Shared campaign** (what we can pursue together), and **GM** (how to present opportunities, conflicts and consequences). The shared campaign is central; both player and GM publications explain the same underlying choices from their perspectives.
+3. Character occupations are backgrounds and capabilities, not classes or fixed party roles. Entry points are invitations, not new mechanics, bonuses, gates, advancement tracks or bound campaign paths.
+4. Encourage group cohesion in every era, without requiring uniform occupations, values, affiliations, ambitions or established relationships. Organized, voluntary, circumstantial and organically assembled mixed groups are valid. A group can discover its identity through play.
+5. Campaign-first: if the group agrees to a defined premise before creating characters, characters should credibly fit that premise, including legitimate supporting roles. Discuss compatibility before creation; do not enforce a predetermined profession on a player who never agreed to that premise.
+6. Character-first: players can make unrelated or individually desired characters under the existing creation rules, then the GM and table establish plausible common starting circumstances and open opportunities. No preselected organization, profession mix or long-term goal is required. Do not force an elite-unit premise onto unrelated characters.
+7. Freedom does not override world credibility. Organizations, assignments and professions have established requirements; access, geography and capabilities matter. An unrelated civilian chef from Utah with no relevant qualifications or connection does not naturally belong in an agreed company of contract soldiers. The chef remains a valid character in an open sandbox; genuine supporting work or later training may open other opportunities under existing rules. Do not invent qualifications to force compatibility.
+8. Groups may accept, reject, combine or change entry points; neither directed nor characters-first play is preferred mechanically. A directed campaign can open up; an open campaign can develop a shared purpose. Agree changes at the table rather than unexpectedly invalidating existing characters.
+9. The world responds to choices and continues to develop independently. GM preparation should supply situations, opportunities and credible consequences rather than force a plot, conspiracy, combat or era transition. Use only existing rules and relevant world detail.
+10. Shared play includes individual ambitions. Use connections, common activities and existing downtime guidance to provide opportunities for different characters and share table time. Not every task needs every character, but sustained parallel solo campaigns are not the default.
+11. Make the entry understandable before character creation and demonstrate it through adventures. The player-facing promise is what friends can accomplish together; GM material explains how to support that experience. Avoid requiring every campaign to use every subsystem.
+
+## Candidate common entry points
+
+The list is a working vocabulary, not ten new classes or mandatory campaign types. Names and completeness are not yet finalized. These are examples of recurring group activity.
+
+| Entry point | Player contribution | Shared campaign activity |
+|---|---|---|
+| Investigation & Mystery | Ask questions, find evidence, use professional expertise | Pursue cases, resolve mysteries, follow consequences |
+| Espionage & Intelligence | Analyze, gather and evaluate information | Pursue intelligence objectives and competing interests |
+| Security & Operations | Protect, support, assess risk | Undertake protective assignments or response work |
+| Crime & Underworld | Navigate illicit relationships and conflicting loyalties | Pursue fictional underworld opportunities and face consequences |
+| Enterprise & Commerce | Apply practical, financial or professional skills | Build, operate or expand a venture |
+| Politics & Power | Negotiate, advocate, organize | Develop influence, alliances or collective objectives |
+| Humanitarian & Crisis Response | Care, repair, coordinate and assist | Deliver aid, restore services and protect communities |
+| Exploration & Discovery | Navigate, research, document and investigate | Undertake expeditions and pursue discoveries |
+| Settlement & Reconstruction | Design, build, maintain and organize | Develop property, infrastructure or communities |
+| Civilian & Personal Stories | Pursue individual aims and relationships | Explore common experiences, local events and shared opportunities |
+
+Every entry point should have an era-specific interpretation, a credible open and organized group example where appropriate, a repeatable group activity, and GM preparation suggestions. Research, education, agriculture and specialist work can appear across these entries; whether a separate entry is warranted remains open. None establishes a mechanical reward.
+
+## Campaign preparation and worldbuilding use
+
+Discuss the era, location, group expectations, preferred scale, starting circumstances and boundaries using existing Session Zero guidance when useful. An initial objective may be agreed, or left to emerge. Organized groups can belong to an existing faction, found a venture, or accept contracts; open groups can start as neighbors, strangers, travelers or acquaintances. Do not invent canonical organizations or events solely to illustrate a campaign type.
+
+When developing a setting location, consider credible occupations, institutions, relationships, ordinary activities, conflicts, contracts, events and opportunities that support groups over many sessions. Not every place must support every entry point. Use existing histories and distinguish fact, allegation, rumor and GM-only knowledge. The [Canon Authority Record](../../Canon%20Authority%20Record.md) controls disclosure: player material must be appropriate to the campaign date, with no future-era spoilers or hidden truth. Separate worldbuilding depth from what a handbook needs to publish.
+
+The working development sequence is setting identity; historical framework; geopolitical geography; institutions; society; economy and infrastructure; regional detail; playable integration. Reuse existing work and existing assignments instead of reopening closed audits. This sequence is guidance, not a new development plan or authority to advance a stage.
+
+## Era guidance
+
+- [Core](Core.md)
+- [Signal Lost](Signal%20Lost.md)
+- [Dead Zone](Dead%20Zone.md)
+
+As brainstorming continues, add cross-era principles here once and put distinct era applications in the corresponding file. Record what is agreed versus proposed. If a proposal would modify mechanics, set it aside for explicit owner authorization instead of implementing it.
+
+**GM ONLY — BEGIN**
+
+## GM interpretation of the candidate entry points
+
+| Entry point | GM preparation emphasis |
+|---|---|
+| Investigation & Mystery | Evidence, witnesses, plausible alternatives and consequences |
+| Espionage & Intelligence | Competing agendas, contacts and discoverable information |
+| Security & Operations | Clients, legitimate qualifications, risks and consequences |
+| Crime & Underworld | Rivalries, institutions, pressures and fictional consequences |
+| Enterprise & Commerce | Customers, markets, contracts, relationships and competition |
+| Politics & Power | Institutions, constituencies, negotiations and opposition |
+| Humanitarian & Crisis Response | Needs, competing priorities, resources and coordination |
+| Exploration & Discovery | Locations, discoveries, practical hazards and reasons to return |
+| Settlement & Reconstruction | Needs, assets, stakeholders, maintenance and external relations |
+| Civilian & Personal Stories | Local events, relationships, work and opportunities for a mixed group |
+
+Directed preparation can focus on the agreed purpose. Open preparation offers a bounded setting with varied opportunities, NPCs and developments; it need not simulate the entire globe or force unrelated characters into a uniform team. Use GM-18 continuity and existing F26 preparation; introduce optional systems only when relevant and authorized for the selected campaign. Preserve unresolved worldbuilding and classification decisions.
+
+**GM ONLY — END**
