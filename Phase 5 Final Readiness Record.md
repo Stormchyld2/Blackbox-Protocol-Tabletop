@@ -71,3 +71,7 @@ Changes to verify: `git diff d7b6e085c462192173eb1de5e805e6e155e4b481..ead27806f
 | 6. Phase 5 earlier items | P5-001 and P5-002 (diff `9b05fbc..7efc1c6`) change status wording only; Phase 4 closure entry matches commit `60e592581c077a2d9ec04828acc24a7c65237c82` |
 | 7. Records | Readiness and freeze records are accurate; baseline commit and Rev5 blob match; listed documents exist |
 | 8. Scope | Freeze not marked active, Phase 5 not closed, worldbuilding audit and publication work not started |
+
+## Comparative handoff · 2026-12-16
+
+Prior readiness and freeze stand. [B05](Phase%204%20Validation%20Matrix.md#b05-targeted-validation) implemented and internally checked. Follow the [research handoff](https://github.com/Stormchyld2/ttrpg-mechanical-research/blob/main/10-Verification/Claude.md) for Claude's bounded verdict before closing the comparative audit. Quick Start preparation follows clearance. Human playtesting remains a separate downstream requirement.

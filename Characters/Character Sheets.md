@@ -147,7 +147,7 @@ These use existing space and add no fields or rules.
 
 - **Deterioration boxes:** three apply by default, four under Forgiving and two under Unforgiving ([Injuries and Recovery](../Rules%20and%20Mechanics/Injuries%20and%20Recovery.md)). Cross out the boxes your setting does not use.
 - **Advanced injury fields** (source event, penetrating harm, HP lost, stability, care assessment, eligible rest, reassessment): a supplementary line under the same injury ID.
-- **Shortage streaks and unrecovered shortage stamina:** the survival tracker or the one-line record in [Survival](../Rules%20and%20Mechanics/Survival.md).
+- **Shortage streaks and unrecovered shortage stamina:** include active and pending methods per [B05](../Rules%20and%20Mechanics/Survival.md#b05). Use the survival tracker or the one-line record in [Survival](../Rules%20and%20Mechanics/Survival.md).
 - **Advanced stress events:** a supplementary line under the event ID, with the fields in [Psychology](../Rules%20and%20Mechanics/Psychology.md).
 - **Owned vehicle or animal:** one supplementary line each (identity, condition or Hull, cargo, care or upkeep), referenced from page 5.
 

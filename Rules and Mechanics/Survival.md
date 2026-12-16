@@ -27,7 +27,7 @@ The user-approved numbers stated in this file govern (historical source: DESIGN-
 F17 is the only physical stock record; supply records refer to its lots rather than keeping a second inventory. A reservation (F18) reduces what is available without reducing the physical quantity; releasing it restores availability without creating stock. A transfer keeps the quantity and needs matching units or an approved conversion. Check expiry and quality before consumption; the GM decides whether degraded goods are usable. Consume declared project inputs exactly once; failed or abandoned work releases only unused reservations. Record output only when requirements are met; a repair changes an existing item. Review the fictional daily demand (one food and one water unit) once per category per day, without charging the same ration again as a travel cost (F19). F11 sets day boundaries, F13 governs stamina and harm, and F21 and F22 govern projects and facilities. No automatic damage or mortality clock applies.
 
 ## Current deprivation reference (2026-11-30 balance revision)
-the restated §7.3 rule governs daily deprivation and protected shortage stamina; it supersedes the earlier provisional shortage summary above. Standard uses the approved whole-day lookup in the restated §7.3 rule (and 4.2C): count whole days a category went unsupplied (half a ration or more counts as supplied); every four consecutive fully supplied days remove one counted day; thresholds water 2/3/5 days and food 4/7/21 days; flat 5 stamina per unmet category per day. Advanced/Simulation retain fractional accounting. See GM-09. Playtest required.
+the restated §7.3 rule governs daily deprivation and protected shortage stamina; it supersedes the earlier provisional shortage summary above. Standard uses the approved whole-day lookup in the restated §7.3 rule (and 4.2C): count whole days a category went unsupplied (half a ration or more counts as supplied); every four consecutive fully supplied days remove one counted day; thresholds water 2/3/5 days and food 4/7/21 days; flat 5 stamina per unmet category per day. Advanced/Simulation retain fractional accounting. See GM-09, including [B05](#b05) for a change to Standard. Playtest required.
 
 ## Block 5: survival at the table (author direction 2026-12-09)
 Standard procedure. It uses the approved one ration of food and one of water per character per eligible day and the current deprivation lookup above; no value, threshold or consequence changes.
@@ -767,7 +767,15 @@ Use the following thresholds in all modes; Standard uses the whole-day lookup (a
 
 **Standard shortage lookup:** Standard uses the approved whole-day lookup in the restated §7.3 rule (and 4.2C): count whole days a category went unsupplied (half a ration or more counts as supplied); every four consecutive fully supplied days remove one counted day; thresholds water 2/3/5 days and food 4/7/21 days; flat 5 stamina per unmet category per day. Keep food and water separate; apply the table above and existing shortage recovery limits. Once both counters clear, ordinary recovery can restore protected shortage stamina loss; it is not automatically refunded. Record each review once.
 
-Character ____ | Date ____ | Food shortage ____ | Water shortage ____ | Fully supplied streaks ____ | Unrecovered shortage stamina ____ | Condition ____ | Next review ____.
+### B05
+
+**Changing from Advanced or Simulation to Standard · Core, Signal Lost and Dead Zone.** At the agreed boundary, check each character separately. Other mechanics change normally. If both food and water shortage are zero, use Standard immediately. Otherwise mark **fractional active, Standard pending**. Keep both counters exactly, even whole values, and keep the next review, protected stamina loss and supply history. Never round a balance, reassess a past day or charge for the switch.
+
+While either counter remains above zero, apply the Advanced/Simulation method to **both** categories, including new shortages. Resolve each daily review once, then test both balances together. Repeated preset changes do not restart recovery, change the balances or create another review. Returning to Advanced or Simulation cancels the pending switch. Re-selecting Standard repeats the same check.
+
+When both balances reach zero with Standard selected, activate Standard at once. Its first counted day is the next eligible review. Do not reuse earlier days for a Standard streak. Outstanding stamina loss remains on the record for ordinary recovery, with no automatic refund.
+
+Character ____ | Date ____ | Active method ____ | Pending method ____ | Food shortage ____ | Water shortage ____ | Fully supplied streaks ____ | Unrecovered shortage stamina ____ | Condition ____ | Next review ____.
 
 **GM boundary:** Use existing injury, stress and environmental harm rules where applicable. No independent dehydration death clock or real-world treatment claims.
 

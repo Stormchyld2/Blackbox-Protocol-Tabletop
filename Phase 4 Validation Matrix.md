@@ -39,3 +39,20 @@ Five-question completeness audit, 2026-12-14. Desk review by Claude, updated aft
 ## Open items
 
 No Phase 4 finding is open. See the [Migration Register](Migration%20Register.md#phase-4-findings-and-decision-register) for earlier economic observations and the deferred worldbuilding scope.
+
+## B05 targeted validation
+
+Post-freeze comparative correction, 2026-12-16. **Internal pass, independent review pending.** The earlier Phase 4 result stands. Governing text is [GM-09 B05](Rules%20and%20Mechanics/Survival.md#b05), [preset continuity](Rules%20and%20Mechanics/Optional%20Rules.md) L280,300 and [stamina recovery](Rules%20and%20Mechanics/Injuries%20and%20Recovery.md) L58,191–192.
+
+Checked the written transitions against exact fractional arithmetic for Advanced and Simulation entering Standard in Core, Signal Lost and Dead Zone. Apply each era's available supply to declared demand once. B05 changes neither access nor stock. Use one F17 consumption record and one GM-09 review per event. No second charge on changing era, preset or tracking method.
+
+Case | Observed desk result
+---|---
+Water only, then mirrored for food | Miss one day and half the next. Balance 1.5 and protected loss 5 + 3 = 8 persist through the change. No rounding to the water threshold of 2. Six full days yield 1.25, 1, 0.75, 0.5, 0.25, 0. Standard starts clear.
+Both counters and threshold | From water 1 and food 3 the switch alone changes neither. A fully missed day adds 10 loss and reaches 2 and 4. Apply the shared deprived effect once. An integer balance under fractional accounting still uses quarter-day recovery.
+Different clearing days | With water 0.25 and food 0, full water and half food leave 0 and 0.5, add 3 loss and keep Standard pending. Two fully supplied days clear food. Tested quarter-day pairs from 0 through 2.25 against four times the larger balance in fully supplied days.
+Repeated changes and party | Standard → original preset → Standard → Standard leaves balances and review unchanged. Cancel stale pending instructions on return. A clear companion switches immediately. Other mechanics proceed for both.
+Whole-day control | After activation, missing a day adds one tick and 5 loss. Half supply adds nothing and earns no full day. Three full days retain the tick. The fourth removes it. No fractional days carried into the streak.
+Recovery | With maximum 40 and only 8 protected loss, eligible rest cannot restore that loss while either counter remains. Clearing leaves 32. A subsequent eligible hour grants up to 10, capped at 40. No immediate refund or duplicate sleep credit.
+
+Checked GM procedure L261, F28 reconciliation L165 and Character Sheets L150 against the tracker. No changes to earlier B01–B04 rules. F36 playtesting remains downstream.

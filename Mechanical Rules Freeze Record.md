@@ -100,3 +100,9 @@ The freeze stays active. Each exception is limited to the text named and changes
 The limits above (historical comparison not performed, playtesting requirements, disclosure boundaries, classifications and controlled revision) remain in force.
 
 | 2026-12-15 | `Rules and Mechanics/Travel and Environment.md` | Owner-approved F19C advance exposure-interval declaration and Moderate/High suffocation and radiation profiles; existing F11/F12/F13 procedures retained, no new formula, automatic death or duplicate harm. Playtest and independent verification remain outstanding; freeze remains ACTIVE | Owner authorization during YZE SRD comparison audit |
+
+## B05 approved revision
+
+| Date | File | Scope | Authority |
+|---|---|---|---|
+| 2026-12-16 | F20 Survival and GM-09, F28 Optional Rules and reconciliation, Game Master Rules, Character Sheets guidance, Character Creation §7.1.16 date | [B05](Rules%20and%20Mechanics/Survival.md#b05) only. Rules revision 2026-12-16. Freeze remains ACTIVE. | Jay, Final Mechanical Remediation and Closure §§1–3. |
