@@ -6,11 +6,11 @@ For Codex. Written 2026-12-13. **Phase 2 is not authorized to start until the ow
 
 - Status: closed under the author's conditional authorization of 2026-12-13.
 - Closure commit: `08016bd9448e814f6d7bcb5135a8fc57899a8203`. This handoff is committed after it.
-- Evidence: [Migration Register](Migration%20Register.md), "Phase 1 formal closure" and the "Phase 1" sections before it.
+- Evidence: [Migration Register](../Migration%20Register.md), "Phase 1 formal closure" and the "Phase 1" sections before it.
 
 ## Read first
 
-1. [AGENTS](AGENTS.md): repository isolation, standing instructions, Phase Completion and Advancement Governance, Anti-Hamster Protocol, owner directive on tabletop completion (five phases).
+1. [AGENTS](../AGENTS.md): repository isolation, standing instructions, Phase Completion and Advancement Governance, Anti-Hamster Protocol, owner directive on tabletop completion (five phases).
 2. The closure section of the Migration Register. Earlier sections are history; where they say "pending" or "open", the later section controls.
 
 ## Source hierarchy and precedence
@@ -36,15 +36,15 @@ Established determinations:
 
 | Subject | Location |
 |---|---|
-| Dice, attributes, skills | [Resolution](Rules%20and%20Mechanics/Resolution.md), [Attributes](Rules%20and%20Mechanics/Attributes.md), [Skills](Rules%20and%20Mechanics/Skills.md), [Game Foundations](Rules%20and%20Mechanics/Game%20Foundations.md) |
-| Character creation | [Character Creation](Rules%20and%20Mechanics/Character%20Creation.md), [Occupations](Rules%20and%20Mechanics/Occupations.md), [Occupational Attribute Development](Rules%20and%20Mechanics/Occupational%20Attribute%20Development.md) |
-| Competencies and advancement | [Competencies](Rules%20and%20Mechanics/Competencies.md), [Advancement and Training](Rules%20and%20Mechanics/Advancement%20and%20Training.md), [Competency Assessment Approval](Rules%20and%20Mechanics/Competency%20Assessment%20Approval.md) |
-| Encounters | [Time and Actions](Rules%20and%20Mechanics/Time%20and%20Actions.md), [Combat](Rules%20and%20Mechanics/Combat.md), [Injuries and Recovery](Rules%20and%20Mechanics/Injuries%20and%20Recovery.md), [Psychology](Rules%20and%20Mechanics/Psychology.md) |
-| Equipment and economy | [Inventory Rules](Rules%20and%20Mechanics/Inventory%20Rules.md), [Core Inventory](Inventory/Core%20Inventory.md), [Signal Lost Inventory](Inventory/Signal%20Lost%20Inventory.md), [Dead Zone Inventory](Inventory/Dead%20Zone%20Inventory.md), [Economics and Trade](Rules%20and%20Mechanics/Economics%20and%20Trade.md) |
-| Production and survival | [Crafting](Rules%20and%20Mechanics/Crafting.md), [Construction](Rules%20and%20Mechanics/Construction.md), [Property and Facilities](Rules%20and%20Mechanics/Property%20and%20Facilities.md), [Agriculture](Rules%20and%20Mechanics/Agriculture.md), [Survival](Rules%20and%20Mechanics/Survival.md), [Disease](Rules%20and%20Mechanics/Disease.md), [Travel and Environment](Rules%20and%20Mechanics/Travel%20and%20Environment.md) |
-| Campaign layers | [Social Interaction](Rules%20and%20Mechanics/Social%20Interaction.md), [Investigation](Rules%20and%20Mechanics/Investigation.md), [Factions and Followers](Rules%20and%20Mechanics/Factions%20and%20Followers.md), [World Simulation](Rules%20and%20Mechanics/World%20Simulation.md), [Optional Rules](Rules%20and%20Mechanics/Optional%20Rules.md) |
-| Game master | [Game Master Rules](Game%20Master/Game%20Master%20Rules.md), [Campaign Management](Game%20Master/Campaign%20Management.md), [Human Playtest](Game%20Master/Human%20Playtest.md) |
-| Sheets and pregens | [Character Sheets](Characters/Character%20Sheets.md), [Pregenerated Characters](Characters/Pregenerated%20Characters.md), `Characters/Printable/` |
+| Dice, attributes, skills | [Resolution](../Rules%20and%20Mechanics/Resolution.md), [Attributes](../Rules%20and%20Mechanics/Attributes.md), [Skills](../Rules%20and%20Mechanics/Skills.md), [Game Foundations](../Rules%20and%20Mechanics/Game%20Foundations.md) |
+| Character creation | [Character Creation](../Rules%20and%20Mechanics/Character%20Creation.md), [Occupations](../Rules%20and%20Mechanics/Occupations.md), [Occupational Attribute Development](../Rules%20and%20Mechanics/Occupational%20Attribute%20Development.md) |
+| Competencies and advancement | [Competencies](../Rules%20and%20Mechanics/Competencies.md), [Advancement and Training](../Rules%20and%20Mechanics/Advancement%20and%20Training.md), [Competency Assessment Approval](../Rules%20and%20Mechanics/Competency%20Assessment%20Approval.md) |
+| Encounters | [Time and Actions](../Rules%20and%20Mechanics/Time%20and%20Actions.md), [Combat](../Rules%20and%20Mechanics/Combat.md), [Injuries and Recovery](../Rules%20and%20Mechanics/Injuries%20and%20Recovery.md), [Psychology](../Rules%20and%20Mechanics/Psychology.md) |
+| Equipment and economy | [Inventory Rules](../Rules%20and%20Mechanics/Inventory%20Rules.md), [Core Inventory](../Inventory/Core%20Inventory.md), [Signal Lost Inventory](../Inventory/Signal%20Lost%20Inventory.md), [Dead Zone Inventory](../Inventory/Dead%20Zone%20Inventory.md), [Economics and Trade](../Rules%20and%20Mechanics/Economics%20and%20Trade.md) |
+| Production and survival | [Crafting](../Rules%20and%20Mechanics/Crafting.md), [Construction](../Rules%20and%20Mechanics/Construction.md), [Property and Facilities](../Rules%20and%20Mechanics/Property%20and%20Facilities.md), [Agriculture](../Rules%20and%20Mechanics/Agriculture.md), [Survival](../Rules%20and%20Mechanics/Survival.md), [Disease](../Rules%20and%20Mechanics/Disease.md), [Travel and Environment](../Rules%20and%20Mechanics/Travel%20and%20Environment.md) |
+| Campaign layers | [Social Interaction](../Rules%20and%20Mechanics/Social%20Interaction.md), [Investigation](../Rules%20and%20Mechanics/Investigation.md), [Factions and Followers](../Rules%20and%20Mechanics/Factions%20and%20Followers.md), [World Simulation](../Rules%20and%20Mechanics/World%20Simulation.md), [Optional Rules](../Rules%20and%20Mechanics/Optional%20Rules.md) |
+| Game master | [Game Master Rules](../Game%20Master/Game%20Master%20Rules.md), [Campaign Management](../Game%20Master/Campaign%20Management.md), [Human Playtest](../Game%20Master/Human%20Playtest.md) |
+| Sheets and pregens | [Character Sheets](../Characters/Character%20Sheets.md), [Pregenerated Characters](../Characters/Pregenerated%20Characters.md), `Characters/Printable/` |
 
 ## Classifications
 

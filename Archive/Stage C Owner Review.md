@@ -2,7 +2,7 @@
 
 **GM ONLY — BEGIN**
 
-Owner decisions for the Stage C foundation development (IDP-10 to IDP-14). Item status is kept only in [Development Register](Development%20Register.md).
+Owner decisions for the Stage C foundation development (IDP-10 to IDP-14). Item status is kept only in [Development Register](../Development%20Register.md).
 
 ## 1. IDP-10 decision D-10-1: table communication, degrees and scale
 
@@ -122,9 +122,9 @@ D-10-1 and all six IDP-10 candidate dispositions are independently verified (Cod
 
 **Freeze exception needed.** Limited exceptions for `Game Master/Campaign Management.md` (the one new section) and `Rules and Mechanics/Occupations.md` (the one index paragraph), nothing else. **Revision date.** I expect the rules revision date to stay 2026-12-14 because no mechanical behavior changes; your decision settles that.
 
-**Decision recorded 2026-12-15: approved** (Alternative B) with four corrections: (1) minimum campaign records are required and separated from expanded recordkeeping, advanced campaign management and optional world simulation; (2) replacement final sentences for entry routes; (3) replacement final sentences for setting introduction; (4) occupation index as a six-column table with a totals row. The approved text is in Campaign Management (new section before GM-18) and Occupations (Family index); where it differs from the draft above, the implemented text governs. Limited freeze exceptions granted for those two additions only. Rules revision date 2026-12-14 unchanged. Rev5 unchanged. IDP-12 implemented, pending independent verification.
+**Decision recorded 2026-12-15: approved** (Alternative B) with four corrections: (1) minimum campaign records are required and separated from expanded recordkeeping, advanced campaign management and optional world simulation; (2) replacement final sentences for entry routes; (3) replacement final sentences for setting introduction; (4) occupation index as a six-column table with a totals row. The approved text is in Campaign Management (new section before GM-18) and Occupations (Family index); where it differs from the draft above, the implemented text governs. Limited freeze exceptions granted for those two additions only. Rules revision date 2026-12-14 unchanged. Rev5 unchanged. IDP-12 implemented. See the register for verification status.
 
-## 6. Consolidated decisions from IDP-13, IDP-14 and the early foundation dependencies (pending)
+## 6. Consolidated decisions from IDP-13, IDP-14 and the early foundation dependencies (approved)
 
 These decisions are independent. Each adds guidance or a blank template only, with no dice, number, clock, resource, statistic or sheet field. Rev5 is not affected. I expect the rules revision date to stay 2026-12-14 for all three.
 
@@ -220,6 +220,6 @@ These decisions are independent. Each adds guidance or a blank template only, wi
 
 **Affected systems.** None. **Freeze exception:** `Game Master/Game Master Rules.md`, the two templates only.
 
-**Decision recorded 2026-12-15: approved** (Alternative B for D-13-1, D-14-1 and D-EF-1) with corrections: pacing recommendations are not mandatory structures; history, character-scale and in-world documents wording replaced; NPC categories are presentation guidelines with the replaced background statement and record-requirement sentence; regional card has a source field and Unknown, N/A and established-zero entries and applies only where F24 and the configuration apply; the settlement sheet is a reusable summary of existing records. The implemented text governs where it differs from the drafts above. Limited exceptions granted: `Game Master/Campaign Management.md` (D-13-1, D-14-1) and `Game Master/Game Master Rules.md` (ME-01, ME-02). Rules revision date 2026-12-14 unchanged; Rev5 unchanged. Implemented 2026-12-15; pending consolidated independent verification.
+**Decision recorded 2026-12-15: approved** (Alternative B for D-13-1, D-14-1 and D-EF-1) with corrections: pacing recommendations are not mandatory structures; history, character-scale and in-world documents wording replaced; NPC categories are presentation guidelines with the replaced background statement and record-requirement sentence; regional card has a source field and Unknown, N/A and established-zero entries and applies only where F24 and the configuration apply; the settlement sheet is a reusable summary of existing records. The implemented text governs where it differs from the drafts above. Limited exceptions granted: `Game Master/Campaign Management.md` (D-13-1, D-14-1) and `Game Master/Game Master Rules.md` (ME-01, ME-02). Rules revision date 2026-12-14 unchanged; Rev5 unchanged. Implemented 2026-12-15. See the register for consolidated evidence.
 
 **GM ONLY — END**

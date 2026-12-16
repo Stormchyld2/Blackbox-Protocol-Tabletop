@@ -9,7 +9,7 @@
 ## Read in this order
 1. [Validation Matrix](Phase%202%20Validation%20Matrix.md): criteria and results.
 2. [Scenario Record](Phase%202%20Scenario%20Record.md): one result per scenario.
-3. [Migration Register](Migration%20Register.md), "Phase 2 findings and decision register".
+3. [Migration Register](../Migration%20Register.md), "Phase 2 findings and decision register".
 4. [Walkthroughs](Phase%202%20Walkthroughs.md) and [Execution Record](Phase%202%20Execution%20Record.md): evidence.
 
 ## Author decisions: final disposition

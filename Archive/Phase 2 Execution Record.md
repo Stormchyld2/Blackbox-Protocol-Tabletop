@@ -1,6 +1,6 @@
 # Phase 2 Execution Record
 
-Continuation record for Phase 2 mechanical validation (authorized 2026-12-13). Read with the [Validation Matrix](Phase%202%20Validation%20Matrix.md). Findings and decisions are in the [Migration Register](Migration%20Register.md), "Phase 2 findings and decision register". Phase 2 is not closed; Phase 3 has not begun.
+Continuation record for Phase 2 mechanical validation (authorized 2026-12-13). Read with the [Validation Matrix](Phase%202%20Validation%20Matrix.md). Findings and decisions are in the [Migration Register](../Migration%20Register.md), "Phase 2 findings and decision register". Phase 2 is not closed; Phase 3 has not begun.
 
 ## Continuation point
 
@@ -156,7 +156,7 @@ In each row the three-digit numbers are P2 finding suffixes. Every listed resolu
 
 **Failed carry test.** Resume immediately after each stated HP recovery with no extra eligible rest. F13 A-7 keeps Dana at 5/7 and C-1 at 2/7 toward severe clearance. B-2 is still injured at 5 HP before recovery. Full HP alone cannot remove the applicable penalty. Without the injury and rest entries another GM cannot reconstruct clearance from the closing balances. Record the conditional remaining time separately from elapsed travel. This is a walkthrough evidence failure, not a proposed change to F13.
 
-**Progress.** Began with zero reported open. Independently upheld 32 resolutions, reopened three and found one new exception. No remediation or closures in this verification. Four open, net reduction −4. No additional design choice identified. Use the existing [findings register](Migration%20Register.md) for targeted correction and retest. The earlier handoff’s automatic D-08 shorthand is historical only. The later decision and both operative entries agree. No human or print test is a closure condition.
+**Progress.** Began with zero reported open. Independently upheld 32 resolutions, reopened three and found one new exception. No remediation or closures in this verification. Four open, net reduction −4. No additional design choice identified. Use the existing [findings register](../Migration%20Register.md) for targeted correction and retest. The earlier handoff’s automatic D-08 shorthand is historical only. The later decision and both operative entries agree. No human or print test is a closure condition.
 
 ## Targeted remediation • 2026-12-13
 

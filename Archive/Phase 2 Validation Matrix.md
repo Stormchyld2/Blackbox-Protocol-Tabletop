@@ -30,7 +30,7 @@ Independent verification (`9aef566`) then held WP2, 8, 10 and 11 on four finding
 - Mathematical validation: recompute totals, rounding, thresholds and limits. Procedural validation: walk a scenario on paper and confirm each step has an input, a rule and an outcome.
 - For every boundary, test below, at and above it.
 - Human playtesting (balance feel, comprehension, timing, print use) is the owner's later work. It is not a completion criterion and must not be claimed.
-- Record each scenario as pass, fail or blocked, with file and section. Give each failure a persistent ID in the [Migration Register](Migration%20Register.md), with correction and acceptance criteria.
+- Record each scenario as pass, fail or blocked, with file and section. Give each failure a persistent ID in the [Migration Register](../Migration%20Register.md), with correction and acceptance criteria.
 - Fix within existing authority. Do not invent a mechanic or promote a Proposed rule; group owner decisions. Numbers below are test inputs; the authoritative file controls.
 - Cited PP and AR items are closed. Use them as regression checks, not as open findings.
 
@@ -52,7 +52,7 @@ Independent verification (`9aef566`) then held WP2, 8, 10 and 11 on four finding
 
 ## WP1. Resolution, attributes and skills
 
-**Documents:** [Game Foundations](Rules%20and%20Mechanics/Game%20Foundations.md), [Resolution](Rules%20and%20Mechanics/Resolution.md), [Attributes](Rules%20and%20Mechanics/Attributes.md), [Skills](Rules%20and%20Mechanics/Skills.md)
+**Documents:** [Game Foundations](../Rules%20and%20Mechanics/Game%20Foundations.md), [Resolution](../Rules%20and%20Mechanics/Resolution.md), [Attributes](../Rules%20and%20Mechanics/Attributes.md), [Skills](../Rules%20and%20Mechanics/Skills.md)
 
 **Eras:** Core, Signal Lost, Dead Zone
 
@@ -81,7 +81,7 @@ Independent verification (`9aef566`) then held WP2, 8, 10 and 11 on four finding
 
 ## WP2. Character creation and occupations
 
-**Documents:** [Character Creation](Rules%20and%20Mechanics/Character%20Creation.md), [Occupations](Rules%20and%20Mechanics/Occupations.md), [Occupational Attribute Development](Rules%20and%20Mechanics/Occupational%20Attribute%20Development.md), [Attributes](Rules%20and%20Mechanics/Attributes.md), [Pregenerated Characters](Characters/Pregenerated%20Characters.md), [Character Sheets](Characters/Character%20Sheets.md)
+**Documents:** [Character Creation](../Rules%20and%20Mechanics/Character%20Creation.md), [Occupations](../Rules%20and%20Mechanics/Occupations.md), [Occupational Attribute Development](../Rules%20and%20Mechanics/Occupational%20Attribute%20Development.md), [Attributes](../Rules%20and%20Mechanics/Attributes.md), [Pregenerated Characters](../Characters/Pregenerated%20Characters.md), [Character Sheets](../Characters/Character%20Sheets.md)
 
 **Eras:** Core, Signal Lost, Dead Zone
 
@@ -109,7 +109,7 @@ Independent verification (`9aef566`) then held WP2, 8, 10 and 11 on four finding
 
 ## WP3. Competencies, advancement and assessment
 
-**Documents:** [Competencies](Rules%20and%20Mechanics/Competencies.md), [Advancement and Training](Rules%20and%20Mechanics/Advancement%20and%20Training.md), [Competency Assessment Approval](Rules%20and%20Mechanics/Competency%20Assessment%20Approval.md)
+**Documents:** [Competencies](../Rules%20and%20Mechanics/Competencies.md), [Advancement and Training](../Rules%20and%20Mechanics/Advancement%20and%20Training.md), [Competency Assessment Approval](../Rules%20and%20Mechanics/Competency%20Assessment%20Approval.md)
 
 **Eras:** Core, Signal Lost, Dead Zone
 
@@ -137,7 +137,7 @@ Independent verification (`9aef566`) then held WP2, 8, 10 and 11 on four finding
 
 ## WP4. Inventory and load
 
-**Documents:** [Inventory Rules](Rules%20and%20Mechanics/Inventory%20Rules.md), [Core Inventory](Inventory/Core%20Inventory.md), [Signal Lost Inventory](Inventory/Signal%20Lost%20Inventory.md), [Dead Zone Inventory](Inventory/Dead%20Zone%20Inventory.md)
+**Documents:** [Inventory Rules](../Rules%20and%20Mechanics/Inventory%20Rules.md), [Core Inventory](../Inventory/Core%20Inventory.md), [Signal Lost Inventory](../Inventory/Signal%20Lost%20Inventory.md), [Dead Zone Inventory](../Inventory/Dead%20Zone%20Inventory.md)
 
 **Eras:** Each inventory is era-specific; Core and Signal Lost share identities, Dead Zone is independent
 
@@ -164,7 +164,7 @@ Independent verification (`9aef566`) then held WP2, 8, 10 and 11 on four finding
 
 ## WP5. Encounters: time, combat, injuries, psychology
 
-**Documents:** [Time and Actions](Rules%20and%20Mechanics/Time%20and%20Actions.md), [Combat](Rules%20and%20Mechanics/Combat.md), [Injuries and Recovery](Rules%20and%20Mechanics/Injuries%20and%20Recovery.md), [Psychology](Rules%20and%20Mechanics/Psychology.md)
+**Documents:** [Time and Actions](../Rules%20and%20Mechanics/Time%20and%20Actions.md), [Combat](../Rules%20and%20Mechanics/Combat.md), [Injuries and Recovery](../Rules%20and%20Mechanics/Injuries%20and%20Recovery.md), [Psychology](../Rules%20and%20Mechanics/Psychology.md)
 
 **Eras:** Core, Signal Lost, Dead Zone
 
@@ -193,7 +193,7 @@ Independent verification (`9aef566`) then held WP2, 8, 10 and 11 on four finding
 
 ## WP6. Economy and trade
 
-**Documents:** [Economics and Trade](Rules%20and%20Mechanics/Economics%20and%20Trade.md), [Inventory Rules](Rules%20and%20Mechanics/Inventory%20Rules.md)
+**Documents:** [Economics and Trade](../Rules%20and%20Mechanics/Economics%20and%20Trade.md), [Inventory Rules](../Rules%20and%20Mechanics/Inventory%20Rules.md)
 
 **Eras:** Core, Signal Lost, Dead Zone; each keeps its own market procedure
 
@@ -219,7 +219,7 @@ Independent verification (`9aef566`) then held WP2, 8, 10 and 11 on four finding
 
 ## WP7. Crafting, construction and property
 
-**Documents:** [Crafting](Rules%20and%20Mechanics/Crafting.md), [Construction](Rules%20and%20Mechanics/Construction.md), [Property and Facilities](Rules%20and%20Mechanics/Property%20and%20Facilities.md)
+**Documents:** [Crafting](../Rules%20and%20Mechanics/Crafting.md), [Construction](../Rules%20and%20Mechanics/Construction.md), [Property and Facilities](../Rules%20and%20Mechanics/Property%20and%20Facilities.md)
 
 **Eras:** Core, Signal Lost, Dead Zone
 
@@ -246,7 +246,7 @@ Independent verification (`9aef566`) then held WP2, 8, 10 and 11 on four finding
 
 ## WP8. Agriculture, survival, disease and travel
 
-**Documents:** [Agriculture](Rules%20and%20Mechanics/Agriculture.md), [Survival](Rules%20and%20Mechanics/Survival.md), [Disease](Rules%20and%20Mechanics/Disease.md), [Travel and Environment](Rules%20and%20Mechanics/Travel%20and%20Environment.md)
+**Documents:** [Agriculture](../Rules%20and%20Mechanics/Agriculture.md), [Survival](../Rules%20and%20Mechanics/Survival.md), [Disease](../Rules%20and%20Mechanics/Disease.md), [Travel and Environment](../Rules%20and%20Mechanics/Travel%20and%20Environment.md)
 
 **Eras:** Core, Signal Lost, Dead Zone
 
@@ -274,7 +274,7 @@ Independent verification (`9aef566`) then held WP2, 8, 10 and 11 on four finding
 
 ## WP9. Campaign layers
 
-**Documents:** [Social Interaction](Rules%20and%20Mechanics/Social%20Interaction.md), [Investigation](Rules%20and%20Mechanics/Investigation.md), [Factions and Followers](Rules%20and%20Mechanics/Factions%20and%20Followers.md), [World Simulation](Rules%20and%20Mechanics/World%20Simulation.md)
+**Documents:** [Social Interaction](../Rules%20and%20Mechanics/Social%20Interaction.md), [Investigation](../Rules%20and%20Mechanics/Investigation.md), [Factions and Followers](../Rules%20and%20Mechanics/Factions%20and%20Followers.md), [World Simulation](../Rules%20and%20Mechanics/World%20Simulation.md)
 
 **Eras:** Core, Signal Lost, Dead Zone; test era transition separately
 
@@ -301,7 +301,7 @@ Independent verification (`9aef566`) then held WP2, 8, 10 and 11 on four finding
 
 ## WP10. Optional rules and game master procedures
 
-**Documents:** [Optional Rules](Rules%20and%20Mechanics/Optional%20Rules.md), [Game Master Rules](Game%20Master/Game%20Master%20Rules.md), [Campaign Management](Game%20Master/Campaign%20Management.md), [NPCs](Game%20Master/NPCs.md)
+**Documents:** [Optional Rules](../Rules%20and%20Mechanics/Optional%20Rules.md), [Game Master Rules](../Game%20Master/Game%20Master%20Rules.md), [Campaign Management](../Game%20Master/Campaign%20Management.md), [NPCs](../Game%20Master/NPCs.md)
 
 **Eras:** Core, Signal Lost, Dead Zone
 
@@ -328,7 +328,7 @@ Independent verification (`9aef566`) then held WP2, 8, 10 and 11 on four finding
 
 ## WP11. Cross-era desk walkthroughs
 
-**Documents:** [Human Playtest](Game%20Master/Human%20Playtest.md), [Pregenerated Characters](Characters/Pregenerated%20Characters.md)
+**Documents:** [Human Playtest](../Game%20Master/Human%20Playtest.md), [Pregenerated Characters](../Characters/Pregenerated%20Characters.md)
 
 **Eras:** Core, Signal Lost, Dead Zone
 

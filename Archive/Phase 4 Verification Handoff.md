@@ -6,7 +6,7 @@ For Codex. Verification is read-only unless the owner authorizes otherwise. Base
 
 ## Read first
 
-[AGENTS](AGENTS.md), the [Validation Matrix](Phase%204%20Validation%20Matrix.md), the [Execution Record](Phase%204%20Execution%20Record.md) and the Phase 4 section of the [Migration Register](Migration%20Register.md). Do not reopen Phase 1–3 dispositions without contradictory evidence.
+[AGENTS](../AGENTS.md), the [Validation Matrix](Phase%204%20Validation%20Matrix.md), the [Execution Record](Phase%204%20Execution%20Record.md) and the Phase 4 section of the [Migration Register](../Migration%20Register.md). Do not reopen Phase 1–3 dispositions without contradictory evidence.
 
 ## Checks worth doing, in order
 

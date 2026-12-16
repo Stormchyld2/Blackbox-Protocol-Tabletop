@@ -2845,7 +2845,7 @@ Other migration-time file banners ("migration draft", "final reconciliation rema
 
 Human playtesting and physical print testing are outside scope and are not closure criteria. Phase 2 has not begun.
 
-Closure commit: `08016bd9448e814f6d7bcb5135a8fc57899a8203`. Continuation instructions: [Phase 2 Handoff](Phase%202%20Handoff.md).
+Closure commit: `08016bd9448e814f6d7bcb5135a8fc57899a8203`. Continuation instructions: [Phase 2 Handoff](Archive/Phase%202%20Handoff.md).
 
 ## Phase 2 findings and decision register
 
@@ -2894,7 +2894,7 @@ Maintained during Phase 2 execution (authorized 2026-12-13). This is the single 
 
 Earlier progress before independent verification — 35 findings reported resolved.
 
-**2026-12-14 independent verification of 6a29c47.** Started with 0 open. No corrections made. 32 upheld, 3 reopened, 1 new, 4 open at end (net reduction −4). See [Execution Record](Phase%202%20Execution%20Record.md). Retest these four exceptions and their immediate dependencies only. Existing author decisions stand. Phase 2 remains open.
+**2026-12-14 independent verification of 6a29c47.** Started with 0 open. No corrections made. 32 upheld, 3 reopened, 1 new, 4 open at end (net reduction −4). See [Execution Record](Archive/Phase%202%20Execution%20Record.md). Retest these four exceptions and their immediate dependencies only. Existing author decisions stand. Phase 2 remains open.
 
 ### Resolution of independent verification findings (2026-12-13)
 
@@ -3013,7 +3013,7 @@ Noted for Phase 4, not a sheet defect: the combat quick reference listed in Char
 
 Progress, first pass: 0 outstanding at start, 5 new, 4 resolved, 0 reopened, 1 outstanding.
 
-Progress, final remediation: 1 outstanding at start, 4 new (P3-006 to P3-009), 6 resolved (including the reopened item), 1 reopened (P3-002), 0 outstanding; net reduction 1. Evidence: [validation matrix](Phase%203%20Validation%20Matrix.md) and [execution record](Phase%203%20Execution%20Record.md).
+Progress, final remediation: 1 outstanding at start, 4 new (P3-006 to P3-009), 6 resolved (including the reopened item), 1 reopened (P3-002), 0 outstanding; net reduction 1. Evidence: [validation matrix](Archive/Phase%203%20Validation%20Matrix.md) and [execution record](Archive/Phase%203%20Execution%20Record.md).
 
 ### Author decisions
 
@@ -3137,7 +3137,7 @@ Phase 5 authorized 2026-12-14. Records: [readiness](Phase%205%20Final%20Readines
 
 Approval classifications, historical comparison limits, playtesting requirements, disclosure boundaries and controlled revision are unchanged. The owner also authorized an assessment-only worldbuilding completeness audit to follow. Atlas's comparative design packages await a separate directive and are not to be assessed or implemented.
 
-**Integrated development, Stage A, first pass (2026-12-14).** Disclosure and editorial corrections under IDP-01 and IDP-02; no controlling mechanical document changed. Item status is kept only in [Development Register](Development%20Register.md); source authority in [Canon Authority Record](Canon%20Authority%20Record.md); open owner choices in [Stage A Owner Review](Stage%20A%20Owner%20Review.md).
+**Integrated development, Stage A, first pass (2026-12-14).** Disclosure and editorial corrections under IDP-01 and IDP-02; no controlling mechanical document changed. Item status is kept only in [Development Register](Development%20Register.md); source authority in [Canon Authority Record](Canon%20Authority%20Record.md); open owner choices in [Stage A Owner Review](Archive/Stage%20A%20Owner%20Review.md).
 
 **Stage A owner decisions (2026-12-14).** Owner-authorized limited freeze exception: status lines only in `Game Master/Campaign Management.md` (Dead Zone board; Core and Signal Lost mission resolution notes). No mechanics, values or procedures changed, so the rules revision date is unchanged. Detail in [Development Register](Development%20Register.md).
 
@@ -3149,7 +3149,7 @@ Approval classifications, historical comparison limits, playtesting requirements
 
 **Stage A formal closure (2026-12-15).** Owner-approved closure of Stage A, IDP-01 and IDP-02 after independent Codex verification (PASS). Administrative only. No mechanical document changed; the Mechanical Rules Freeze remains active and the rules revision date is unchanged. Stage B is not authorized or started. Detail in [Development Register](Development%20Register.md).
 
-**D-10-1 documentation amendment (2026-12-15).** Owner-approved, limited freeze exception: one guidance section, "Table communication and reading results", added to the GM-01 part of `Rules and Mechanics/Resolution.md` (before the difficulty ladder). Guidance and clarification only: no dice, probability, threshold, penalty, reward, advancement or outcome definition changed, so the rules revision date stays 2026-12-14. Two owner corrections were applied to the proposed wording. Detail in [Stage C Owner Review](Stage%20C%20Owner%20Review.md) and [Mechanical Rules Freeze Record](Mechanical%20Rules%20Freeze%20Record.md).
+**D-10-1 documentation amendment (2026-12-15).** Owner-approved, limited freeze exception: one guidance section, "Table communication and reading results", added to the GM-01 part of `Rules and Mechanics/Resolution.md` (before the difficulty ladder). Guidance and clarification only: no dice, probability, threshold, penalty, reward, advancement or outcome definition changed, so the rules revision date stays 2026-12-14. Two owner corrections were applied to the proposed wording. Detail in [Stage C Owner Review](Archive/Stage%20C%20Owner%20Review.md) and [Mechanical Rules Freeze Record](Mechanical%20Rules%20Freeze%20Record.md).
 
 **IDP-10 closure (2026-12-15).** Package closed after independent verification (PASS on `5427e48`). D-10-1 verified. No mechanical document changed in closing; rules revision date 2026-12-14 unchanged. IDP-11 authorized.
 
@@ -3175,4 +3175,8 @@ Approval classifications, historical comparison limits, playtesting requirements
 
 ## B05 comparative remediation
 
-Jay approved B05 under Final Mechanical Remediation and Closure §§1–3 on baseline d8d8bcca43debc2bad7f641248793a5676a2751c. Rules revision 2026-12-16. [F20 handover](Rules%20and%20Mechanics/Survival.md#b05) and dependent references implemented. [Targeted acceptance evidence](Phase%204%20Validation%20Matrix.md#b05-targeted-validation) passes. Opening 1 P3, 0 newly discovered or reopened, 1 formally closed, ending 0, net reduction 1. Claude's independent verification of 2026-12-15 (Blackbox `b0f2767c1c0882131a16fe7da707f3de6417066b`, research evidence `34ec21c731485b75d2020d128740e9990d8431e6`) accepted B05 and closed the final comparative audit and the current rules and mechanics audit. B01–B04 remain closed. P1, P2 and P3 are 0, no author decision is outstanding, and no mechanic changed in the closure. Human playtesting (F36) remains a separate downstream requirement. Quick Start preparation is the next production stage and has not begun. No further general audit.
+Jay approved B05 under Final Mechanical Remediation and Closure §§1–3 on baseline d8d8bcca43debc2bad7f641248793a5676a2751c. Rules revision 2026-12-16. [F20 handover](Rules%20and%20Mechanics/Survival.md#b05) and dependent references implemented. [Targeted acceptance evidence](Archive/Phase%204%20Validation%20Matrix.md#b05-targeted-validation) passes. Opening 1 P3, 0 newly discovered or reopened, 1 formally closed, ending 0, net reduction 1. Claude's independent verification of 2026-12-15 (Blackbox `b0f2767c1c0882131a16fe7da707f3de6417066b`, research evidence `34ec21c731485b75d2020d128740e9990d8431e6`) accepted B05 and closed the final comparative audit and the current rules and mechanics audit. B01–B04 remain closed. P1, P2 and P3 are 0, no author decision is outstanding, and no mechanic changed in the closure. Human playtesting (F36) remains a separate downstream requirement. Quick Start preparation is the next production stage and has not begun. No further general audit.
+
+## Final development status reconciliation
+
+[Development Register](Development%20Register.md#stage-c-evidence) controls the four approved decisions and Stage C evidence disposition. The original consolidated report remains unlocated. No repeated checks or new gameplay findings. The earlier entries record status at implementation. Archive moves preserve source and approval history. The cleanup gate is complete. Claude’s comparative closure at `1265fbc647924ed0e4fff171955005e07e86e6bf`, active freeze, revision 2026-12-16 and F36 remain unchanged. IDP-16 and Quick Start have not begun.

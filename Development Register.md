@@ -2,12 +2,12 @@
 
 **GM ONLY — BEGIN**
 
-The single register for the Integrated Development Plan authorized 2026-12-14. Findings are defined in `Worldbuilding Audit Record.md`; governing sources are in `Canon Authority Record.md`; open choices are in `Stage A Owner Review.md` (closed) and [Stage C Owner Review](Stage%20C%20Owner%20Review.md). Each item has one assigned package.
+Single Integrated Development Plan register. Use this file for status and approved choices, the [Canon Authority Record](Canon%20Authority%20Record.md) for source precedence, the Worldbuilding Audit Record for finding definitions and the [freeze record](Mechanical%20Rules%20Freeze%20Record.md) for exceptions. [Archived Stage A](Archive/Stage%20A%20Owner%20Review.md) and [Stage C](Archive/Stage%20C%20Owner%20Review.md) reviews preserve exact decisions and alternatives. Earlier pending labels there describe the review date only.
 
 - **Mechanical baseline:** `738be8485fd271fb879d111704902dc27a101525`. Mechanical Rules Freeze active.
 - **Assessment record:** `acc44d5e2bb07fca2e58edac2e603fe396134551`.
-- **Current stage:** Stage A formally closed with owner approval dated 2026-12-15 (IDP-01 and IDP-02 closed). **Stage C foundation development is the current priority** (revised sequence, 2026-12-15, below). Stage B is suspended and has not started. Mechanical Rules Freeze active. Closure covers the Stage A obligations; findings with later-package dependencies stay open as listed below.
-- **IDP-16:** rescheduled 2026-12-15 to follow independent mechanical verification and the repository consolidation and cleanup gate, and to precede the resumption of Stage B. Needs separate execution authorization. Destination `Cindrix-TTRPG-Foundation`. Blackbox stays the authoritative source. Not started.
+- **Current stage:** Stage A and IDP-10/11 closed. Universal implementation complete. See [Stage C evidence](#stage-c-evidence) for the outstanding verification record. Stage B remains suspended. Stage C setting work remains open.
+- **IDP-16:** cleanup complete. Hold extraction for Stage C evidence reconciliation and separate owner authorization. Blackbox remains authoritative. Neither extraction nor Quick Start has begun here.
 
 ## Approved owner decisions
 
@@ -144,31 +144,31 @@ Descriptions are in [Comparative Design Candidate Reference](Comparative%20Desig
 | C | IDP-11 | CGD-039 | **Narrative-guidance deficiency addressed by D-11-1 (F10A §7, 2026-12-15).** F10A §§1, 5 give downtime and events; no explicit guidance for character-focused scenes; independently verified by Codex, 2026-12-15 (baseline `12fba7d`) |
 | C | IDP-11 | CWB-041 | **Already supported.** F07A Bonds and affiliations, F10A §3, F16/F23, Rev5 page 5; setting-dependent relationship examples stay deferred to Stage B; independently verified by Codex, 2026-12-15 (baseline `12fba7d`) |
 | C | IDP-11 | CWB-043 | **Supported; competing-commitments sentence added by D-11-1 (F10A §7).** F07A Principles and moral boundary, F10A §1 conflicts and Campaign Management §4 (power is not morality); no predetermined answers anywhere; independently verified by Codex, 2026-12-15 (baseline `12fba7d`) |
-| C | IDP-12 | CGD-010 | **Navigation deficiency addressed by D-12-1 (2026-12-15).** Supported by F01.08 progressive accessibility, the Quick Start preset, the Late Return solo scenario, the Zero Day teaching sequence and Player Handbook "How to Use This Book"; no single concise statement of what is needed before play, introduced in play, situational or optional; assessed 2026-12-15, pending independent verification |
-| C | IDP-12 | CGD-011 | **Navigation deficiency addressed by D-12-1 (2026-12-15).** Pregenerated characters (Player Handbook 12.13, ten approved), guided creation (Optional Rules Quick Start and Casual rows) and full F07 creation all exist; the three routes are not named together as onboarding routes and are not attribute methods; assessed 2026-12-15, pending independent verification |
-| C | IDP-12 | CGD-012 | **Navigation deficiency addressed by D-12-1 (2026-12-15).** Fourteen families, 352 profiles in contiguous O-ID order (audit counts verified 2026-12-15) and Player Handbook 12.5 list the families; no family-to-O-ID index in the rules; assessed 2026-12-15, pending independent verification |
-| C | IDP-12 | CGD-014 | **Guidance deficiency addressed by D-12-1 (2026-12-15).** Session Zero worksheet, GM-14 party section, GM-18 step 4, F07A group prompt and D-11-1 shared stories exist; no suggested order for creating characters together; assessed 2026-12-15, pending independent verification |
-| C | IDP-12 | CGD-020 | **Navigation deficiency addressed by D-12-1 (2026-12-15).** Zero Day teaching sequence, GM-14 first-session checklist, GM-18 Quick Start and GM-01 exist; no short GM learning sequence separating first-session, situational and campaign-scale procedures. GM Handbook not written (out of scope); assessed 2026-12-15, pending independent verification |
-| C | IDP-12 | CGD-028 | **Already supported.** GM-18 ten-step creation (era, place, premise, characters), GM-14 §§1–2, Session Zero worksheet, Character Creation Worksheet §1 and Player Handbook 12.1 "Before you start"; no deficiency; assessed 2026-12-15, pending independent verification |
-| C | IDP-12 | CWB-005 | **Guidance deficiency (reusable portion) addressed by D-12-1 (2026-12-15).** Campaign-date information boundaries and layers of access exist (Canon Authority Record §5; Game Foundations knowledge separation); no short universal method for introducing a setting in depth levels. Blackbox-specific introductory content stays with Stage B and Player Handbook Part VII; assessed 2026-12-15, pending independent verification |
-| C | IDP-13 | WB-015 | **Deferred (setting-dependent, class 7).** The universal adventure contract (F26), era mission boards and the GM-13 handout kit already exist; full later-era adventures are setting expansion and stay deferred; assessed 2026-12-15, pending independent verification |
-| C | IDP-13 | CGD-008 | **Already supported.** F15 case construction (two independent routes, failure costs time or detail, never erases obvious clues), GM-06 clue routing table; assessed 2026-12-15, pending independent verification |
-| C | IDP-13 | CGD-025 | **Guidance deficiency addressed by D-13-1 (Campaign Management, 2026-12-15).** F26, GM-14 §3 and the GM-18 loop give structure and clocks; no compact pacing guidance; assessed 2026-12-15, pending independent verification |
-| C | IDP-13 | CGD-044 | **Already supported.** OW-3 exploration and discovery (travel and discovery valid ends, maps record knowledge, no mandatory encounters), GM-06, GM-17 objectives; assessed 2026-12-15, pending independent verification |
-| C | IDP-13 | CGD-049 | **Already supported.** F24 events, GM-14 §5 and GM-18 session close and continuity, F26 carry consequences between sessions, D-10-1 logical-consequence guidance; assessed 2026-12-15, pending independent verification |
-| C | IDP-13 | CWB-004 | **Already supported (universal portion).** GM-18 support table by campaign interest, era mission boards, optional collapse overlay framework; era-specific variety stays Stage B; assessed 2026-12-15, pending independent verification |
-| C | IDP-13 | CWB-014 | **Guidance deficiency (reusable portion) addressed by D-13-1 (Campaign Management, 2026-12-15).** No short method for turning documented history into opportunities; populated histories stay Stage B; assessed 2026-12-15, pending independent verification |
-| C | IDP-13 | CWB-015 | **Already supported (Proposed).** GM-13 handout principles, record, document, evidence-tag and timeline templates; document provenance in F15; D-13-1 adds a short in-world documents paragraph that points to GM-13; assessed 2026-12-15, pending independent verification |
-| C | IDP-13 | CWB-050 | **Guidance deficiency addressed by D-13-1 (Campaign Management, 2026-12-15).** F24 and mission boards carry regional consequences; no statement on showing global developments at character scale; assessed 2026-12-15, pending independent verification |
-| C | IDP-13 | OD-9 | **Approved decision preserved.** Introductory adventures Zero Day, Fractured Authority and Dead Air stay as recorded; no change; manuscripts follow setting freeze; assessed 2026-12-15, pending independent verification |
-| C | IDP-14 | CGD-016 | **Already supported.** F11 §2 scales and transitions (clock, unfinished actions, resources and deadlines preserved), §5, F10A §1; assessed 2026-12-15, pending independent verification |
-| C | IDP-14 | CGD-031 | **Already supported.** F28 dependency and incompatibility closure requirements, optional module closure table with fallbacks, preset semantics; assessed 2026-12-15, pending independent verification |
-| C | IDP-14 | CGD-032 | **Already supported.** Session Zero one-page campaign agreement, F28B campaign agreement line, GM-14 §1 campaign frame; assessed 2026-12-15, pending independent verification |
-| C | IDP-14 | CGD-033 | **Already supported.** F28 preset semantics and modes (detail never changes outcomes or rewards), F11 §7, F28B dials; assessed 2026-12-15, pending independent verification |
-| C | IDP-14 | CGD-037 | **Guidance deficiency addressed by D-14-1 (Campaign Management, 2026-12-15).** NPC archetype tiers, F12C minor NPCs and GM-14 §4 exist; no single statement of detail by narrative importance; assessed 2026-12-15, pending independent verification |
-| C | IDP-14 | CGD-038 | **Already supported.** F19D R02 extended tasks, F10 learning ledger, GM-17 reusable activity worksheet; human trial of workload (F36) outstanding; assessed 2026-12-15, pending independent verification |
-| C | IDP-14 | CGD-040 | **Already supported.** Standard-mode notes, GM-14 single page, Casual preset, D-12-1 minimum records; bookkeeping burden measured by F36; assessed 2026-12-15, pending independent verification |
-| C | IDP-14 | CGD-046 | **Already supported.** F11 §8 project sheet, F10 progress bars with numeric labels (MC-08), Construction stage record; assessed 2026-12-15, pending independent verification |
+| C | IDP-12 | CGD-010 | **Navigation deficiency addressed by D-12-1 (2026-12-15).** Supported by F01.08 progressive accessibility, the Quick Start preset, the Late Return solo scenario, the Zero Day teaching sequence and Player Handbook "How to Use This Book"; no single concise statement of what is needed before play, introduced in play, situational or optional; assessed 2026-12-15, see [batch evidence](#stage-c-evidence) |
+| C | IDP-12 | CGD-011 | **Navigation deficiency addressed by D-12-1 (2026-12-15).** Pregenerated characters (Player Handbook 12.13, ten approved), guided creation (Optional Rules Quick Start and Casual rows) and full F07 creation all exist; the three routes are not named together as onboarding routes and are not attribute methods; assessed 2026-12-15, see [batch evidence](#stage-c-evidence) |
+| C | IDP-12 | CGD-012 | **Navigation deficiency addressed by D-12-1 (2026-12-15).** Fourteen families, 352 profiles in contiguous O-ID order (audit counts verified 2026-12-15) and Player Handbook 12.5 list the families; no family-to-O-ID index in the rules; assessed 2026-12-15, see [batch evidence](#stage-c-evidence) |
+| C | IDP-12 | CGD-014 | **Guidance deficiency addressed by D-12-1 (2026-12-15).** Session Zero worksheet, GM-14 party section, GM-18 step 4, F07A group prompt and D-11-1 shared stories exist; no suggested order for creating characters together; assessed 2026-12-15, see [batch evidence](#stage-c-evidence) |
+| C | IDP-12 | CGD-020 | **Navigation deficiency addressed by D-12-1 (2026-12-15).** Zero Day teaching sequence, GM-14 first-session checklist, GM-18 Quick Start and GM-01 exist; no short GM learning sequence separating first-session, situational and campaign-scale procedures. GM Handbook not written (out of scope); assessed 2026-12-15, see [batch evidence](#stage-c-evidence) |
+| C | IDP-12 | CGD-028 | **Already supported.** GM-18 ten-step creation (era, place, premise, characters), GM-14 §§1–2, Session Zero worksheet, Character Creation Worksheet §1 and Player Handbook 12.1 "Before you start"; no deficiency; assessed 2026-12-15, see [batch evidence](#stage-c-evidence) |
+| C | IDP-12 | CWB-005 | **Guidance deficiency (reusable portion) addressed by D-12-1 (2026-12-15).** Campaign-date information boundaries and layers of access exist (Canon Authority Record §5; Game Foundations knowledge separation); no short universal method for introducing a setting in depth levels. Blackbox-specific introductory content stays with Stage B and Player Handbook Part VII; assessed 2026-12-15, see [batch evidence](#stage-c-evidence) |
+| C | IDP-13 | WB-015 | **Deferred (setting-dependent, class 7).** The universal adventure contract (F26), era mission boards and the GM-13 handout kit already exist; full later-era adventures are setting expansion and stay deferred; assessed 2026-12-15, see [batch evidence](#stage-c-evidence) |
+| C | IDP-13 | CGD-008 | **Already supported.** F15 case construction (two independent routes, failure costs time or detail, never erases obvious clues), GM-06 clue routing table; assessed 2026-12-15, see [batch evidence](#stage-c-evidence) |
+| C | IDP-13 | CGD-025 | **Guidance deficiency addressed by D-13-1 (Campaign Management, 2026-12-15).** F26, GM-14 §3 and the GM-18 loop give structure and clocks; no compact pacing guidance; assessed 2026-12-15, see [batch evidence](#stage-c-evidence) |
+| C | IDP-13 | CGD-044 | **Already supported.** OW-3 exploration and discovery (travel and discovery valid ends, maps record knowledge, no mandatory encounters), GM-06, GM-17 objectives; assessed 2026-12-15, see [batch evidence](#stage-c-evidence) |
+| C | IDP-13 | CGD-049 | **Already supported.** F24 events, GM-14 §5 and GM-18 session close and continuity, F26 carry consequences between sessions, D-10-1 logical-consequence guidance; assessed 2026-12-15, see [batch evidence](#stage-c-evidence) |
+| C | IDP-13 | CWB-004 | **Already supported (universal portion).** GM-18 support table by campaign interest, era mission boards, optional collapse overlay framework; era-specific variety stays Stage B; assessed 2026-12-15, see [batch evidence](#stage-c-evidence) |
+| C | IDP-13 | CWB-014 | **Guidance deficiency (reusable portion) addressed by D-13-1 (Campaign Management, 2026-12-15).** No short method for turning documented history into opportunities; populated histories stay Stage B; assessed 2026-12-15, see [batch evidence](#stage-c-evidence) |
+| C | IDP-13 | CWB-015 | **Already supported (Proposed).** GM-13 handout principles, record, document, evidence-tag and timeline templates; document provenance in F15; D-13-1 adds a short in-world documents paragraph that points to GM-13; assessed 2026-12-15, see [batch evidence](#stage-c-evidence) |
+| C | IDP-13 | CWB-050 | **Guidance deficiency addressed by D-13-1 (Campaign Management, 2026-12-15).** F24 and mission boards carry regional consequences; no statement on showing global developments at character scale; assessed 2026-12-15, see [batch evidence](#stage-c-evidence) |
+| C | IDP-13 | OD-9 | **Approved decision preserved.** Introductory adventures Zero Day, Fractured Authority and Dead Air stay as recorded; no change; manuscripts follow setting freeze; assessed 2026-12-15, see [batch evidence](#stage-c-evidence) |
+| C | IDP-14 | CGD-016 | **Already supported.** F11 §2 scales and transitions (clock, unfinished actions, resources and deadlines preserved), §5, F10A §1; assessed 2026-12-15, see [batch evidence](#stage-c-evidence) |
+| C | IDP-14 | CGD-031 | **Already supported.** F28 dependency and incompatibility closure requirements, optional module closure table with fallbacks, preset semantics; assessed 2026-12-15, see [batch evidence](#stage-c-evidence) |
+| C | IDP-14 | CGD-032 | **Already supported.** Session Zero one-page campaign agreement, F28B campaign agreement line, GM-14 §1 campaign frame; assessed 2026-12-15, see [batch evidence](#stage-c-evidence) |
+| C | IDP-14 | CGD-033 | **Already supported.** F28 preset semantics and modes (detail never changes outcomes or rewards), F11 §7, F28B dials; assessed 2026-12-15, see [batch evidence](#stage-c-evidence) |
+| C | IDP-14 | CGD-037 | **Guidance deficiency addressed by D-14-1 (Campaign Management, 2026-12-15).** NPC archetype tiers, F12C minor NPCs and GM-14 §4 exist; no single statement of detail by narrative importance; assessed 2026-12-15, see [batch evidence](#stage-c-evidence) |
+| C | IDP-14 | CGD-038 | **Already supported.** F19D R02 extended tasks, F10 learning ledger, GM-17 reusable activity worksheet; human trial of workload (F36) outstanding; assessed 2026-12-15, see [batch evidence](#stage-c-evidence) |
+| C | IDP-14 | CGD-040 | **Already supported.** Standard-mode notes, GM-14 single page, Casual preset, D-12-1 minimum records; bookkeeping burden measured by F36; assessed 2026-12-15, see [batch evidence](#stage-c-evidence) |
+| C | IDP-14 | CGD-046 | **Already supported.** F11 §8 project sheet, F10 progress bars with numeric labels (MC-08), Construction stage record; assessed 2026-12-15, see [batch evidence](#stage-c-evidence) |
 | Milestone | IDP-16 | CGD-035 | Scheduled milestone; not started |
 | D | IDP-15 | WB-002 | Open; not started |
 | D | IDP-15 | CGD-015 | Not assessed: stage not authorized |
@@ -182,9 +182,9 @@ The owner revised the execution order to put the universal mechanical foundation
 | Order | Stage or milestone | Status |
 |---|---|---|
 | 1 | Stage A, canon stabilization | Closed 2026-12-15 |
-| 2 | Stage C universal gameplay and mechanical development (IDP-10 to IDP-14) | **Current priority.** IDP-10 closed 2026-12-15; IDP-11 closed 2026-12-15; IDP-12 implemented, pending independent verification; IDP-13, IDP-14 and the ten early dependencies assessed 2026-12-15 with D-13-1, D-14-1 and D-EF-1 implemented 2026-12-15; all pending consolidated independent verification |
-| 3 | Independent mechanical verification | Not started |
-| 4 | Repository consolidation and cleanup (mandatory gate) | Not started. Will retire obsolete handoffs, consolidate controlling decisions, archive completed verification records, remove redundant development material, keep all unique content, and add a permanent housekeeping policy to `AGENTS.md`. Not executed now. No new item created |
+| 2 | Stage C universal work | IDP-10 and IDP-11 closed. IDP-12, IDP-13 universal scope, IDP-14 and the ten reusable portions have a reported pass. [Evidence hold](#stage-c-evidence) on formal dispositions only |
+| 3 | Independent mechanical verification | Comparative audit closed at `1265fbc647924ed0e4fff171955005e07e86e6bf` after Claude verification. See [readiness](Phase%205%20Final%20Readiness%20Record.md). Separate from the Codex Stage C report |
+| 4 | Repository consolidation and cleanup | Complete. [Archive](Archive/) holds Phase 2–4 execution, scenario, walkthrough, matrix and handoff records and the owner reviews. This register controls status. AGENTS.md governs maintenance |
 | 5 | IDP-16, universal foundation extraction into `Cindrix-TTRPG-Foundation` | Not started; needs separate owner authorization; neither foundation repository accessed |
 | 6 | Stage B, Blackbox worldbuilding (IDP-03 to IDP-09) | **Suspended**; no Stage B development has started. Resumes only on owner authorization after item 5 |
 | 7 | Stage C setting-dependent remainder | Deferred; Stage C is not closed while it remains |
@@ -227,7 +227,7 @@ Assessed against `Rules and Mechanics/Resolution.md` (R01 to R06, GM chance roll
 | CGD-036 Proportional resolution | Already supported (class 1) | F11 section 2 scales; no-roll, single check (R01), assisted (R02), extended (R02), opposed, group (F12C), and organization and world (F23, F24) | None of substance. An index of these in one place is optional, in D-10-1 |
 | CGD-043 Risk versus reward | Partially supported (class 3) | Declared-cost retry, push (R02), R04, optional Resolve, F15 declared consequences, Psychology stakes first | Same gap as CGD-003: the trade-off is not stated to players as a general step |
 
-Decision D-10-1 (approved and applied 2026-12-15, with two owner corrections) added non-numeric guidance to the GM-01 part of `Resolution.md`, under a limited freeze exception. No probability, threshold, effect, outcome definition or advancement value changed, and the rules revision date is unchanged. See [Stage C Owner Review](Stage%20C%20Owner%20Review.md) and [Mechanical Rules Freeze Record](Mechanical%20Rules%20Freeze%20Record.md).
+Decision D-10-1 (approved and applied 2026-12-15, with two owner corrections) added non-numeric guidance to the GM-01 part of `Resolution.md`, under a limited freeze exception. No probability, threshold, effect, outcome definition or advancement value changed, and the rules revision date is unchanged. See [Stage C Owner Review](Archive/Stage%20C%20Owner%20Review.md) and [Mechanical Rules Freeze Record](Mechanical%20Rules%20Freeze%20Record.md).
 
 **IDP-10 formally closed 2026-12-15** after Codex PASS on baseline `5427e48`: six of six dispositions, both owner corrections and D-10-1 independently verified; no deficiency, no unauthorized change. Final dispositions: CGD-001 and CGD-002 already supported; CGD-036 already supported, with a scale index added; CGD-003, CGD-017 and CGD-043 supported after D-10-1. The IDP-10 package gate is released. IDP-11 is the current package (authorized 2026-12-15).
 
@@ -266,7 +266,7 @@ The repository is public. GM markers do not control access.
 
 ## Stage A owner decisions and freeze exception, 2026-12-14
 
-Decisions F-01 to F-13, N-01 to N-06, E-01 to E-06, A-01 to A-03, W-01 to W-05 and C-01 to C-10 are recorded in [Stage A Owner Review](Stage%20A%20Owner%20Review.md), section 2.
+Decisions F-01 to F-13, N-01 to N-06, E-01 to E-06, A-01 to A-03, W-01 to W-05 and C-01 to C-10 are recorded in [Stage A Owner Review](Archive/Stage%20A%20Owner%20Review.md), section 2.
 
 **Later-stage direction.** A-03: one framework library, distinct premises, IDP-13. C-08: fold into IDP-03, IDP-04, IDP-07 and IDP-15.
 
@@ -313,7 +313,7 @@ Codex verified the principal Stage A implementation and found two substantive de
 | SA-ADM-004 | Earlier "all disclosures corrected" statements corrected; WB-001, OD-7, CWB-016 updated | Done; independently verified |
 | SA-ADM-005 | Dependencies preserved, no closure declared | Done; independently verified |
 
-Owner decisions of 2026-12-15: G-07 approved with its complete wording; W-01 confirmed. Both are in [Stage A Owner Review](Stage%20A%20Owner%20Review.md).
+Owner decisions of 2026-12-15: G-07 approved with its complete wording; W-01 confirmed. Both are in [Stage A Owner Review](Archive/Stage%20A%20Owner%20Review.md).
 
 **Historical preservation limitation.** Codex could not reproduce my population of 51 non-verbatim Core History lines and examined a broader set of 242 lines instead. It found no consequential content loss in the lines examined. This is not a verified 51-of-51 reconciliation and not exhaustive proof of semantic equivalence.
 
@@ -365,7 +365,6 @@ The other findings with Stage A work stay open for later-package or prepublicati
 
 Candidates assessed: 7 of 100 (2 already supported, 5 partially supported, 0 missing). Stage A is formally closed (owner approval 2026-12-15); the other 93 candidates belong to later stages and were not assessed.
 
-**GM ONLY — END**
 
 ## IDP-11 assessment, 2026-12-15
 
@@ -398,4 +397,16 @@ Of seven candidates, one (CGD-028) is already supported; six have a navigation o
 
 CGD-042 stays with setting development. All ten dependencies keep their primary assignments; none is duplicated or closed.
 
-**Foundation readiness (2026-12-15, no playtest, no independent verification).** The batch provides reusable procedures and records for onboarding, adventure pacing, NPC presentation and regional and settlement summaries, each referring to existing owning rules, modules and fallbacks. No unresolved universal foundation blocker is recorded. Setting-dependent obligations remain deferred: WB-015 (later-era adventures), CGD-042, populated regional and settlement records, Blackbox occupation ranges (class 6) and Blackbox introductory content. IDP-12, IDP-13 and IDP-14 are not closed; they await consolidated independent verification.
+## Stage C evidence
+
+**Source and limits.** Jay's Final Development Status Reconciliation reports a consolidated Codex pass against [0fbcccc67487fffdc7002344442ff20e4a8209ec](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/commit/0fbcccc67487fffdc7002344442ff20e4a8209ec). Reported results were 35/35 assessed items, 4/4 decisions, 11/11 walkthroughs, 352/352 occupations and 2/2 templates, with zero substantive deficiencies and zero unauthorized changes. The implementation commit and owner approvals are available. The original verification output was not recovered. The contemporaneous Migration Register entries end at implementation. These totals are attributed to Jay’s report and were not regenerated.
+
+**Applicability.** The [bounded delta to mechanical closure](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/compare/0fbcccc67487fffdc7002344442ff20e4a8209ec...1265fbc647924ed0e4fff171955005e07e86e6bf) leaves Campaign Management, Occupations and the two GM-17 templates intact. The sole Game Master Rules change is the B05 resource instruction at L261. Character Creation changes only the revision date. Apply the current B05 procedure to CGD-041 and preset guidance. F12B, F19C, R02 and B01–B05 retain their later authority. No identified change displaces the approved presentation or template decisions. Specific walkthrough inputs and outcomes cannot be tied to the delta without their original record.
+
+**Controlling decisions.** Approved Alternative B with the recorded corrections in [Stage C §§5–6](Archive/Stage%20C%20Owner%20Review.md). D-12-1 governs learning routes and the occupation index, D-13-1 advisory scenario guidance, D-14-1 proportional NPC presentation and D-EF-1 blank templates. Implemented text governs over draft alternatives. No additional design decision identified.
+
+**Administrative disposition.** Implementation stands for IDP-12 (7), IDP-13 (10 assessed dispositions), IDP-14 (8) and the ten reusable portions in the table above. The 35 include deferrals and preserved decisions. Retain the reported pass without certifying the missing original. Attach the prior verdict or its durable locator here to confirm formal package closure and dependency verification. Do not rerun the work. Existing IDP-11 verifications stand.
+
+**Reserved scope.** CGD-023 stays in IDP-06. The other nine dependencies retain IDP-09 ownership, including populated ME-01/02. CGD-042 stays in IDP-09. Keep the class 6 occupation ranges and introduction separate from reusable navigation. Stage B retains setting examples and populated histories. The IDP-13 remainder retains WB-015, WB-017/A-03 and OD-10/C-07 framework consolidation and approved names. OD-9 manuscripts follow setting freeze. Preserve all other later-package and prepublication assignments. F36 remains downstream.
+
+**GM ONLY — END**

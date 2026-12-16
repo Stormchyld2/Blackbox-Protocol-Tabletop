@@ -13,7 +13,7 @@ This reuses Phase 1 to 4 evidence. No calculation, catalogue count, migration co
 | Point | Result | Evidence |
 |---|---|---|
 | Preceding phases formally closed | Yes | Migration Register: Phase 1 (2026-12-13), Phase 2, Phase 3 and Phase 4 formal closures (2026-12-14) |
-| Required subsystems exist and are executable | Yes | [Phase 4 matrix](Phase%204%20Validation%20Matrix.md), columns E and X |
+| Required subsystems exist and are executable | Yes | [Phase 4 matrix](Archive/Phase%204%20Validation%20Matrix.md), columns E and X |
 | Supporting records and dependencies present | Yes | Phase 4 matrix, column I; internal links and anchors rechecked for this record |
 | Approved author decisions incorporated | Yes, including D-P5-01 and the authority approval | Decision tables and dispositions for Phases 1 to 4 |
 | No known unresolved mechanical contradiction | Yes, after P5-001 to P5-003 | Phase 4 matrix and Codex's final report as accepted by the owner |
@@ -74,4 +74,4 @@ Changes to verify: `git diff d7b6e085c462192173eb1de5e805e6e155e4b481..ead27806f
 
 ## Comparative handoff · 2026-12-16
 
-Prior readiness and freeze stand. [B05](Phase%204%20Validation%20Matrix.md#b05-targeted-validation) implemented, internally checked and independently verified. Claude's [verdict](https://github.com/Stormchyld2/ttrpg-mechanical-research/blob/main/10-Verification/Claude.md) of 2026-12-15 closed B05 and the final comparative audit; P1, P2 and P3 are 0 and no author decision is outstanding. The current rules and mechanics audit is formally closed. Quick Start preparation is cleared to begin under a separate authorization and has not begun. Human playtesting remains a separate downstream requirement.
+Prior readiness and freeze stand. [B05](Archive/Phase%204%20Validation%20Matrix.md#b05-targeted-validation) implemented, internally checked and independently verified. Claude's [verdict](https://github.com/Stormchyld2/ttrpg-mechanical-research/blob/main/10-Verification/Claude.md) of 2026-12-15 closed B05 and the final comparative audit; P1, P2 and P3 are 0 and no author decision is outstanding. The current rules and mechanics audit is formally closed. Quick Start preparation is cleared to begin under a separate authorization and has not begun. Human playtesting remains a separate downstream requirement.
