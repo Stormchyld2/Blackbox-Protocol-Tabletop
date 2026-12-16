@@ -105,4 +105,4 @@ The limits above (historical comparison not performed, playtesting requirements,
 
 | Date | File | Scope | Authority |
 |---|---|---|---|
-| 2026-12-16 | F20 Survival and GM-09, F28 Optional Rules and reconciliation, Game Master Rules, Character Sheets guidance, Character Creation §7.1.16 date | [B05](Rules%20and%20Mechanics/Survival.md#b05) only. Rules revision 2026-12-16. Freeze remains ACTIVE. | Jay, Final Mechanical Remediation and Closure §§1–3. |
+| 2026-12-16 | F20 Survival and GM-09, F28 Optional Rules and reconciliation, Game Master Rules, Character Sheets guidance, Character Creation §7.1.16 date | [B05](Rules%20and%20Mechanics/Survival.md#b05) only. Rules revision 2026-12-16. Freeze remains ACTIVE. | Jay, Final Mechanical Remediation and Closure §§1–3. Independently verified and closed 2026-12-15; freeze remains ACTIVE and no further mechanical change was made. |

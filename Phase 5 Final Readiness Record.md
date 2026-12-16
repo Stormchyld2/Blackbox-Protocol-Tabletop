@@ -74,4 +74,4 @@ Changes to verify: `git diff d7b6e085c462192173eb1de5e805e6e155e4b481..ead27806f
 
 ## Comparative handoff · 2026-12-16
 
-Prior readiness and freeze stand. [B05](Phase%204%20Validation%20Matrix.md#b05-targeted-validation) implemented and internally checked. Follow the [research handoff](https://github.com/Stormchyld2/ttrpg-mechanical-research/blob/main/10-Verification/Claude.md) for Claude's bounded verdict before closing the comparative audit. Quick Start preparation follows clearance. Human playtesting remains a separate downstream requirement.
+Prior readiness and freeze stand. [B05](Phase%204%20Validation%20Matrix.md#b05-targeted-validation) implemented, internally checked and independently verified. Claude's [verdict](https://github.com/Stormchyld2/ttrpg-mechanical-research/blob/main/10-Verification/Claude.md) of 2026-12-15 closed B05 and the final comparative audit; P1, P2 and P3 are 0 and no author decision is outstanding. The current rules and mechanics audit is formally closed. Quick Start preparation is cleared to begin under a separate authorization and has not begun. Human playtesting remains a separate downstream requirement.
