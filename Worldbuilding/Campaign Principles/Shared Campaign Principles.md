@@ -1,6 +1,6 @@
 # Shared Campaign Principles
 
-**Status:** Informal brainstorming notes initiated on 2026-12-16. All principles, ideas, examples and recommendations are provisional and subject to review, revision, acceptance or rejection once brainstorming is complete. Nothing recorded here constitutes approved design direction, new mechanics, binding requirements or established setting canon. Applies to Core, Signal Lost and Dead Zone.
+**Status:** Approved campaign-principles brainstorming, 2026-12-16. Approved as editorial and experiential direction across Core, Signal Lost and Dead Zone; not final publication prose, new mechanics, or new setting canon. Existing rules, historical canon, and disclosure authorities remain controlling.
 
 ## Purpose and boundaries
 
@@ -10,7 +10,7 @@ Use the existing [Campaign Management](https://github.com/Stormchyld2/Blackbox-P
 
 ## Player-facing and shared campaign principles
 
-The following material records the shared player experience and provisional design guidance. It is not final publication copy.
+The following material records the shared player experience and approved design guidance. It is not final publication copy.
 
 ### Agreed principles
 
@@ -155,7 +155,7 @@ The substantive descriptions should also be suitable for inclusion in the SRD, w
 
 See [Publishing Strategy](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/blob/main/Worldbuilding/Campaign%20Principles/Publishing%20Strategy.md) for the separate provisional publication proposal. Core remains a historical era; its standalone publication is conditional.
 
-As brainstorming continues, add cross-era principles here once and put distinct era applications in the corresponding file. Record what is agreed versus proposed. If a proposal would modify mechanics, set it aside for explicit owner authorization instead of implementing it.
+For future revisions, record cross-era principles here once and distinct era applications in the corresponding file. Distinguish approved guidance from future proposals. If a proposal would modify mechanics, set it aside for explicit owner authorization instead of implementing it.
 
 ---
 
