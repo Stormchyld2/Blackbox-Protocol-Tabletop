@@ -76,4 +76,18 @@ As brainstorming continues, add cross-era principles here once and put distinct 
 
 Directed preparation can focus on the agreed purpose. Open preparation offers a bounded setting with varied opportunities, NPCs and developments; it need not simulate the entire globe or force unrelated characters into a uniform team. Use GM-18 continuity and existing F26 preparation; introduce optional systems only when relevant and authorized for the selected campaign. Preserve unresolved worldbuilding and classification decisions.
 
+### Group Formation and Campaign Compatibility
+
+Blackbox Protocol should support both deliberately organized groups and groups of unrelated characters brought together through shared circumstances, interests, opportunities or threats.
+
+The GM may establish a campaign premise before character creation, allowing players to develop characters whose backgrounds, occupations and capabilities are compatible with the intended experience. Alternatively, players may create characters independently, allowing the GM to develop starting circumstances and opportunities appropriate to those characters.
+
+Group cohesion should arise from shared purpose, interests or circumstances rather than mandatory similarities in occupation, background or personal ambition. Characters do not need to have predetermined relationships or collective objectives before play begins.
+
+However, freedom of character creation should not override the credibility of the setting. Specialized organizations, professions and assignments should retain their appropriate qualifications and requirements.
+
+Both approaches should be equally supported across Core, Signal Lost and Dead Zone. Campaign entry points should facilitate group formation and provide direction without unnecessarily restricting player freedom.
+
+A campaign may begin with an established identity or develop its identity naturally through play.
+
 **GM ONLY — END**
