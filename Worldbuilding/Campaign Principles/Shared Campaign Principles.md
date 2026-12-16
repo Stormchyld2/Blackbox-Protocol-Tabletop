@@ -1,6 +1,6 @@
 # Shared Campaign Principles
 
-Status: Owner-agreed design direction from the 2026-12-16 brainstorming; working editorial guidance, not a new mechanical rule or setting-canon approval. Specific framework names, examples and final publication wording remain candidates until reviewed. Applies to Core, Signal Lost and Dead Zone. Examples are illustrative, not canonical events.
+**Status:** Informal brainstorming notes initiated on 2026-12-16. All principles, ideas, examples and recommendations are provisional and subject to review, revision, acceptance or rejection once brainstorming is complete. Nothing recorded here constitutes approved design direction, new mechanics, binding requirements or established setting canon. Applies to Core, Signal Lost and Dead Zone.
 
 ## Purpose and boundaries
 
