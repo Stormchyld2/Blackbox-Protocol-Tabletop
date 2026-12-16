@@ -6,7 +6,25 @@ Read [Shared Campaign Principles](Shared%20Campaign%20Principles.md) and [Signal
 
 ## Era identity and group appeal
 
-Signal Lost places groups in a changing world of disrupted services, uncertainty, competing responsibilities and uneven institutional capacity. The attraction is negotiating real collective choices under pressure while the world changes. Do not assume that every location is in the same condition or that every group must flee, fight or become a survival unit. Campaigns may also focus on work, relationships, ordinary life, negotiation or preserving community institutions where plausible at the campaign date.
+## Signal Lost — Setting Identity
+
+**Genre:** Apocalyptic Societal Collapse RPG
+
+**Player-facing tagline:** Play through a world coming apart and decide what you do within it.
+
+Signal Lost takes place during the collapse of modern civilization. Unlike Dead Zone, which explores the aftermath, Signal Lost allows players to experience the collapse as it unfolds.
+
+Governments, corporations, military forces, communities and established institutions face varying degrees of disruption, fragmentation and failure.
+
+Signal Lost is a grounded, player-driven, open-world tabletop roleplaying game. Its appeal lies in making meaningful individual and collective decisions under pressure as the world changes around the characters.
+
+Not every location experiences the same conditions or severity of collapse. Players are not required to flee, fight or become a survival unit.
+
+Campaigns may focus on survival, investigation, conspiracy, military operations, political intrigue, commerce, humanitarian response, work, relationships, ordinary life, negotiation or preserving community institutions where plausible at the campaign date.
+
+The societal collapse provides the setting for adventure without dictating the story players must pursue.
+
+The mysteries surrounding Blackbox Protocol provide opportunities for investigation and discovery without requiring every campaign to revolve around them.
 
 ## Candidate entry applications
 
