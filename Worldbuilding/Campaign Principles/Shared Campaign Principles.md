@@ -103,6 +103,8 @@ These are possible accomplishments, not mandatory advancement paths or automatic
 
 Players may choose which opportunities to pursue, refuse assignments, negotiate alternatives, change affiliations or abandon objectives. Choices have credible consequences, including benefits, setbacks and changes in relationships. Freedom to attempt an action does not guarantee success or access.
 
+Blackbox Protocol is a player-driven tabletop roleplaying game. The rules, mechanics, history and world setting provide the foundation upon which players and the GM create their own campaigns. Player decisions should meaningfully shape the direction, development and outcome of the story rather than follow a predetermined narrative.
+
 The world continues beyond the characters' immediate activities. Characters may influence individuals, institutions or communities through their actions without being required to save civilization or become central to established global history. Failure can create new opportunities, but players are not obliged to pursue them.
 
 ## Campaign Continuity
@@ -209,6 +211,8 @@ Use existing advancement, training, reputation, affiliation, asset, enterprise a
 Provide meaningful opportunities for combat and noncombat characters. Coordinate individual ambitions with shared objectives and distribute table time fairly. Do not grant automatic wealth, influence, qualifications or mechanical bonuses merely for choosing an entry point. Group assets and obligations should remain subject to existing ownership and management rules.
 
 ## Player Agency and Consequences — GM Guidance
+
+The GM should prepare situations, circumstances, characters and potential developments rather than predetermined story outcomes. Preparation should remain focused on the immediate needs of the campaign and flexible enough to accommodate unexpected player decisions. When players take the story in an unforeseen direction, the GM should adapt to their choices rather than redirect them toward a planned conclusion.
 
 Prepare situations with credible actors, motivations, constraints and multiple possible responses. Communicate foreseeable risks and requirements where characters could reasonably know them. Adjudicate outcomes consistently using existing rules; distinguish consequences of choices from arbitrary punishment for departing from a prepared plot.
 
