@@ -23,6 +23,139 @@ Core is a grounded contemporary world capable of sustaining a complete group cam
 | Settlement & Reconstruction | Apply construction, community and planning skills | Residents or contractors improve a neighborhood or restore a facility |
 | Civilian & Personal Stories | Pursue work, ambitions and relationships | Unrelated characters discover shared interests and opportunities in one community |
 
+## Core — Player-Facing Campaign Entry Points
+
+**Status:** Provisional brainstorming — subject to collective review and approval.
+
+### Purpose
+
+The following campaign entry points are intended to introduce prospective players to the adventure opportunities available within the Core era of Blackbox Protocol.
+
+Their primary purpose is to inspire players to imagine characters they would enjoy creating and adventures they would enjoy experiencing with their group.
+
+These entry points are illustrative rather than restrictive. They do not establish character classes, mandatory campaign structures, occupational restrictions or additional game mechanics.
+
+### Proposed Entry Points
+
+#### 1. Mysteries and Investigations
+
+- Criminal investigations and unsolved cases.
+- Missing persons and suspicious deaths.
+- Hidden secrets, conspiracies and corruption.
+- Forensic investigation and evidence analysis.
+- Cybercrime, digital fraud and electronic evidence.
+- Investigation of digital warfare incidents.
+
+#### 2. Espionage and Covert Operations
+
+- Domestic and international intelligence operations.
+- Undercover assignments and covert investigations.
+- Industrial and corporate espionage.
+- Counterintelligence and competing intelligence organizations.
+- Cyber intelligence and digital warfare.
+- Hidden agendas, conflicting loyalties and international intrigue.
+
+#### 3. Military, Security and Private Contracting
+
+- Military assignments and operations.
+- Private military and security contracting.
+- Executive protection and protective services.
+- Personnel and asset recovery.
+- Security assessments and emergency operations.
+- Intelligence, logistics, medical and technical support.
+
+#### 4. The Criminal Underworld
+
+- Organized crime and criminal enterprises.
+- Heists, theft and illicit opportunities.
+- Rival criminal organizations.
+- Smuggling and underground commerce.
+- Cybercrime, digital theft and technology-driven criminal activity.
+- Conflicting loyalties, criminal ambitions and consequences.
+
+#### 5. Expeditions and Discovery
+
+- Archaeological and paleontological expeditions.
+- Scientific research and discoveries.
+- Remote wilderness exploration.
+- Historical mysteries and lost locations.
+- Unexplained discoveries and unusual events.
+- Expeditions involving specialists from diverse professional backgrounds.
+
+#### 6. Disaster and Emergency Response
+
+- Natural disasters.
+- Industrial accidents.
+- Search and rescue operations.
+- Emergency medical response.
+- Infrastructure failures.
+- Professional and civilian responses to extraordinary emergencies.
+
+#### 7. Ordinary People, Extraordinary Circumstances
+
+- Everyday individuals drawn into unexpected adventures.
+- Strangers united by shared circumstances.
+- Unexpected discoveries and opportunities.
+- Local events with wider consequences.
+- Personal relationships and shared challenges.
+- Ordinary professional and practical skills becoming valuable in extraordinary situations.
+
+#### 8. Survival Against the Odds
+
+- Wilderness survival.
+- Accidents in remote locations.
+- Isolation from established support networks.
+- Escape from dangerous environments.
+- Survival in unfamiliar or hostile territory.
+- Cooperation, resource management and difficult decisions.
+
+### Supporting Worldbuilding and Cross-Campaign Elements
+
+The following subjects remain important to the Core era but are not currently proposed as independent player-facing campaign entry points.
+
+| Subject | Intended Integration |
+|---|---|
+| Corporate intrigue | Corporate rivalries, industrial espionage, corruption, employment and competing interests. |
+| Politics, power and influence | Governments, institutions, factions, political conflicts and competing agendas. |
+| Commerce and enterprise | Business ownership, employment, economic opportunities and character ambitions. |
+| Cybercrime and digital warfare | Investigations, espionage, criminal activity and other appropriate campaign circumstances. |
+
+These subjects should generate adventure opportunities and contribute to a living world without unnecessarily duplicating the primary entry points.
+
+Their exclusion as standalone entry points does not restrict players from pursuing campaigns centered on these activities.
+
+### Player's Handbook Presentation
+
+Each entry point should eventually receive an engaging player-facing description of approximately 200 words, extending toward 300 words where additional explanation is beneficial.
+
+The descriptions should communicate:
+
+- What makes the adventure experience exciting.
+- What kinds of characters players could create.
+- What characters could accomplish together.
+- Why characters might become involved.
+- How different occupations, skills and competencies could contribute, including noncombat roles.
+- How much freedom players have in pursuing their objectives.
+- How the experience could develop into an ongoing campaign.
+
+These considerations are internal editorial guidelines rather than mandatory headings within the published descriptions.
+
+The completed section should appear early in the Player's Handbook, before character creation, allowing prospective players to discover the possibilities of Blackbox Protocol before learning its detailed rules.
+
+The substantive descriptions should also be suitable for inclusion in the SRD, with the Player's Handbook benefiting from additional artwork and publication design.
+
+### Development Boundaries
+
+- Utilize existing rules, mechanics, occupations, skills and competencies.
+- Do not introduce new mechanics through campaign entry point development.
+- Support both directed campaigns and open sandbox play.
+- Prioritize group-based tabletop gameplay.
+- Consider solo gameplay separately during later development.
+- Preserve player freedom and avoid mandatory party compositions.
+- Review all eight candidates collectively before establishing final publication content.
+
+These eight entry points represent the current brainstorming selection for Core and are not an exhaustive definition of the adventures possible within Blackbox Protocol.
+
 ## Starting groups
 
 - Campaign-first: an agreed company of contract soldiers calls for compatible backgrounds, credible support roles and existing qualifications. A totally unrelated chef with no applicable experience should not be shoehorned into the tactical roster. This is a premise decision, not a restriction on all Core characters.
