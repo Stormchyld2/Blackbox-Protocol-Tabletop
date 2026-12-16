@@ -38,11 +38,11 @@ Five-question completeness audit, 2026-12-14. Desk review by Claude, updated aft
 
 ## Open items
 
-No Phase 4 finding is open. See the [Migration Register](../Migration%20Register.md#phase-4-findings-and-decision-register) for earlier economic observations and the deferred worldbuilding scope.
+No Phase 4 finding is open. See the [Migration Register](../Migration%20History/Migration%20Register.md#phase-4-findings-and-decision-register) for earlier economic observations and the deferred worldbuilding scope.
 
 ## B05 targeted validation
 
-Post-freeze comparative correction, 2026-12-16. **Internal pass. Independently verified by Claude, 2026-12-15, against the pinned Blackbox and research evidence; verdict close.** See the [verdict](https://github.com/Stormchyld2/ttrpg-mechanical-research/blob/main/10-Verification/Claude.md). The earlier Phase 4 result stands. Governing text is [GM-09 B05](../Rules%20and%20Mechanics/Survival.md#b05), [preset continuity](../Rules%20and%20Mechanics/Optional%20Rules.md) L280,300 and [stamina recovery](../Rules%20and%20Mechanics/Injuries%20and%20Recovery.md) L58,191–192.
+Post-freeze comparative correction, 2026-12-16. **Internal pass. Independently verified by Claude, 2026-12-15, against the pinned Blackbox and research evidence; verdict close.** See the [verdict](https://github.com/Stormchyld2/ttrpg-mechanical-research/blob/main/10-Verification/Claude.md). The earlier Phase 4 result stands. Governing text is [GM-09 B05](../../Rules%20and%20Mechanics/Survival.md#b05), [preset continuity](../../Rules%20and%20Mechanics/Optional%20Rules.md) L280,300 and [stamina recovery](../../Rules%20and%20Mechanics/Injuries%20and%20Recovery.md) L58,191–192.
 
 Checked the written transitions against exact fractional arithmetic for Advanced and Simulation entering Standard in Core, Signal Lost and Dead Zone. Apply each era's available supply to declared demand once. B05 changes neither access nor stock. Use one F17 consumption record and one GM-09 review per event. No second charge on changing era, preset or tracking method.
 

@@ -2,7 +2,7 @@
 
 **GM ONLY — BEGIN**
 
-Owner decisions for the Stage C foundation development (IDP-10 to IDP-14). Item status is kept only in [Development Register](../Development%20Register.md).
+Owner decisions for the Stage C foundation development (IDP-10 to IDP-14). Item status is kept only in [Development Register](../../Development/Development%20Register.md).
 
 ## 1. IDP-10 decision D-10-1: table communication, degrees and scale
 
@@ -223,6 +223,6 @@ These decisions are independent. Each adds guidance or a blank template only, wi
 **Decision recorded 2026-12-15: approved** (Alternative B for D-13-1, D-14-1 and D-EF-1) with corrections: pacing recommendations are not mandatory structures; history, character-scale and in-world documents wording replaced; NPC categories are presentation guidelines with the replaced background statement and record-requirement sentence; regional card has a source field and Unknown, N/A and established-zero entries and applies only where F24 and the configuration apply; the settlement sheet is a reusable summary of existing records. The implemented text governs where it differs from the drafts above. Limited exceptions granted: `Game Master/Campaign Management.md` (D-13-1, D-14-1) and `Game Master/Game Master Rules.md` (ME-01, ME-02). Rules revision date 2026-12-14 unchanged; Rev5 unchanged. Implemented 2026-12-15. See the register for consolidated evidence.
 
 
-**Formal universal scope closure (2026-12-15).** Owner accepted the recovered Codex PASS and separately closed external comparative audit. IDP-12 and IDP-14 closed; IDP-13 universal scope closed; ten reusable dependency portions accepted without changing primary assignments. D-12-1, D-13-1, D-14-1 and D-EF-1 independently verified and accepted. [Development Register](../Development%20Register.md#stage-c-evidence) controls status. Setting-dependent obligations, F36 and existing classifications preserved. Freeze active; revision 2026-12-16 unchanged. Administrative only; no extraction authorized.
+**Formal universal scope closure (2026-12-15).** Owner accepted the recovered Codex PASS and separately closed external comparative audit. IDP-12 and IDP-14 closed; IDP-13 universal scope closed; ten reusable dependency portions accepted without changing primary assignments. D-12-1, D-13-1, D-14-1 and D-EF-1 independently verified and accepted. [Development Register](../../Development/Development%20Register.md#stage-c-evidence) controls status. Setting-dependent obligations, F36 and existing classifications preserved. Freeze active; revision 2026-12-16 unchanged. Administrative only; no extraction authorized.
 
 **GM ONLY — END**

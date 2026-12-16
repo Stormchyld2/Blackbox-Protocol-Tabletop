@@ -6,7 +6,7 @@
 
 - Verified commit [0fbcccc67487fffdc7002344442ff20e4a8209ec](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/commit/0fbcccc67487fffdc7002344442ff20e4a8209ec)
 - Mechanical freeze baseline [738be8485fd271fb879d111704902dc27a101525](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/commit/738be8485fd271fb879d111704902dc27a101525)
-- [Development Register](../Development%20Register.md#stage-c-evidence) controls package status. This record grants no closure or extraction authority.
+- [Development Register](../../Development/Development%20Register.md#stage-c-evidence) controls package status. This record grants no closure or extraction authority.
 
 ## Verification verdict
 

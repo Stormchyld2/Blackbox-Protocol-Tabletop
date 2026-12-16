@@ -2,12 +2,12 @@
 
 **GM ONLY — BEGIN**
 
-Single Integrated Development Plan register. Use this file for status and approved choices, the [Canon Authority Record](Canon%20Authority%20Record.md) for source precedence, the Worldbuilding Audit Record for finding definitions and the [freeze record](Mechanical%20Rules%20Freeze%20Record.md) for exceptions. [Archived Stage A](Archive/Stage%20A%20Owner%20Review.md) and [Stage C](Archive/Stage%20C%20Owner%20Review.md) reviews preserve exact decisions and alternatives. Earlier pending labels there describe the review date only.
+Single Integrated Development Plan register. Use this file for status and approved choices, the [Canon Authority Record](../Canon%20Authority%20Record.md) for source precedence, the [Worldbuilding Audit Record](Worldbuilding%20Audit%20Record.md) for finding definitions and the [freeze record](Mechanical%20Rules%20Freeze%20Record.md) for exceptions. [Archived Stage A](../Archive/Owner%20Decisions/Stage%20A%20Owner%20Review.md) and [Stage C](../Archive/Owner%20Decisions/Stage%20C%20Owner%20Review.md) reviews preserve exact decisions and alternatives. Earlier pending labels there describe the review date only.
 
-- **Mechanical baseline:** `738be8485fd271fb879d111704902dc27a101525`. Mechanical Rules Freeze active.
+- **Integrated plan assessment baseline:** `738be8485fd271fb879d111704902dc27a101525`. Mechanical Rules Freeze active.
 - **Assessment record:** `acc44d5e2bb07fca2e58edac2e603fe396134551`.
-- **Current stage:** Stage A and IDP-10/11 closed. Universal implementation complete. See [Stage C evidence](#stage-c-evidence) for the recovered verification record. Stage B remains suspended. Stage C setting work remains open.
-- **IDP-16:** cleanup complete. Hold extraction for formal Stage C universal closure and separate owner authorization. Blackbox remains authoritative. Neither extraction nor Quick Start has begun here.
+- **Current stage:** Stage A and the [universal Stage C scope](#stage-c-evidence) are closed. Stage B and setting-dependent Stage C remain suspended. The freeze is active.
+- **IDP-16:** unstarted. Extraction requires separate owner authorization. Blackbox remains authoritative. Quick Start is also unstarted.
 
 ## Approved owner decisions
 
@@ -182,10 +182,10 @@ The owner revised the execution order to put the universal mechanical foundation
 | Order | Stage or milestone | Status |
 |---|---|---|
 | 1 | Stage A, canon stabilization | Closed 2026-12-15 |
-| 2 | Stage C universal work | IDP-10 and IDP-11 closed. IDP-12, IDP-13 universal scope, IDP-14 and the ten reusable portions have a [recorded PASS](#stage-c-evidence). Formal universal scope closed by owner 2026-12-15; setting obligations retained |
-| 3 | Independent mechanical verification | Comparative audit closed at `1265fbc647924ed0e4fff171955005e07e86e6bf` after Claude verification. See [readiness](Phase%205%20Final%20Readiness%20Record.md). Separate from the Codex Stage C report |
-| 4 | Repository consolidation and cleanup | Complete. [Archive](Archive/) holds Phase 2–4 execution, scenario, walkthrough, matrix and handoff records and the owner reviews. This register controls status. AGENTS.md governs maintenance |
-| 5 | IDP-16, universal foundation extraction into `Cindrix-TTRPG-Foundation` | Not started; needs separate owner authorization; neither foundation repository accessed |
+| 2 | Stage C universal work | [Closed by owner](#stage-c-evidence). Later setting obligations remain assigned |
+| 3 | Independent mechanical verification | Comparative audit closed at `1265fbc647924ed0e4fff171955005e07e86e6bf` after Claude verification. See [readiness](../Archive/Audit%20and%20Verification/Phase%205%20Final%20Readiness%20Record.md). Separate from the Codex Stage C report |
+| 4 | Repository consolidation and cleanup | [Reopened for final housekeeping](#repository-housekeeping). No change to gameplay or package scope |
+| 5 | IDP-16, universal foundation extraction into `Cindrix-TTRPG-Foundation` | Not started. Requires separate owner authorization |
 | 6 | Stage B, Blackbox worldbuilding (IDP-03 to IDP-09) | **Suspended**; no Stage B development has started. Resumes only on owner authorization after item 5 |
 | 7 | Stage C setting-dependent remainder | Deferred; Stage C is not closed while it remains |
 | 8 | Integrated verification | Not started |
@@ -227,7 +227,7 @@ Assessed against `Rules and Mechanics/Resolution.md` (R01 to R06, GM chance roll
 | CGD-036 Proportional resolution | Already supported (class 1) | F11 section 2 scales; no-roll, single check (R01), assisted (R02), extended (R02), opposed, group (F12C), and organization and world (F23, F24) | None of substance. An index of these in one place is optional, in D-10-1 |
 | CGD-043 Risk versus reward | Partially supported (class 3) | Declared-cost retry, push (R02), R04, optional Resolve, F15 declared consequences, Psychology stakes first | Same gap as CGD-003: the trade-off is not stated to players as a general step |
 
-Decision D-10-1 (approved and applied 2026-12-15, with two owner corrections) added non-numeric guidance to the GM-01 part of `Resolution.md`, under a limited freeze exception. No probability, threshold, effect, outcome definition or advancement value changed, and the rules revision date is unchanged. See [Stage C Owner Review](Archive/Stage%20C%20Owner%20Review.md) and [Mechanical Rules Freeze Record](Mechanical%20Rules%20Freeze%20Record.md).
+Decision D-10-1 (approved and applied 2026-12-15, with two owner corrections) added non-numeric guidance to the GM-01 part of `Resolution.md`, under a limited freeze exception. No probability, threshold, effect, outcome definition or advancement value changed, and the rules revision date is unchanged. See [Stage C Owner Review](../Archive/Owner%20Decisions/Stage%20C%20Owner%20Review.md) and [Mechanical Rules Freeze Record](Mechanical%20Rules%20Freeze%20Record.md).
 
 **IDP-10 formally closed 2026-12-15** after Codex PASS on baseline `5427e48`: six of six dispositions, both owner corrections and D-10-1 independently verified; no deficiency, no unauthorized change. Final dispositions: CGD-001 and CGD-002 already supported; CGD-036 already supported, with a scale index added; CGD-003, CGD-017 and CGD-043 supported after D-10-1. The IDP-10 package gate is released. IDP-11 is the current package (authorized 2026-12-15).
 
@@ -266,7 +266,7 @@ The repository is public. GM markers do not control access.
 
 ## Stage A owner decisions and freeze exception, 2026-12-14
 
-Decisions F-01 to F-13, N-01 to N-06, E-01 to E-06, A-01 to A-03, W-01 to W-05 and C-01 to C-10 are recorded in [Stage A Owner Review](Archive/Stage%20A%20Owner%20Review.md), section 2.
+Decisions F-01 to F-13, N-01 to N-06, E-01 to E-06, A-01 to A-03, W-01 to W-05 and C-01 to C-10 are recorded in [Stage A Owner Review](../Archive/Owner%20Decisions/Stage%20A%20Owner%20Review.md), section 2.
 
 **Later-stage direction.** A-03: one framework library, distinct premises, IDP-13. C-08: fold into IDP-03, IDP-04, IDP-07 and IDP-15.
 
@@ -313,7 +313,7 @@ Codex verified the principal Stage A implementation and found two substantive de
 | SA-ADM-004 | Earlier "all disclosures corrected" statements corrected; WB-001, OD-7, CWB-016 updated | Done; independently verified |
 | SA-ADM-005 | Dependencies preserved, no closure declared | Done; independently verified |
 
-Owner decisions of 2026-12-15: G-07 approved with its complete wording; W-01 confirmed. Both are in [Stage A Owner Review](Archive/Stage%20A%20Owner%20Review.md).
+Owner decisions of 2026-12-15: G-07 approved with its complete wording; W-01 confirmed. Both are in [Stage A Owner Review](../Archive/Owner%20Decisions/Stage%20A%20Owner%20Review.md).
 
 **Historical preservation limitation.** Codex could not reproduce my population of 51 non-verbatim Core History lines and examined a broader set of 242 lines instead. It found no consequential content loss in the lines examined. This is not a verified 51-of-51 reconciliation and not exhaustive proof of semantic equivalence.
 
@@ -399,17 +399,23 @@ CGD-042 stays with setting development. All ten dependencies keep their primary 
 
 ## Stage C evidence
 
-**Evidence recovered.** Jay supplied the [consolidated Codex verification record](Archive/Stage%20C%20Verification%20Record.md) for `0fbcccc67487fffdc7002344442ff20e4a8209ec`. PASS for the universal scope at that commit. The external SRD comparison remains separately recorded. Evidence recovery did not itself lift the owner's hold; the owner subsequently authorized formal universal closure on 2026-12-15.
+**Evidence recovered.** Jay supplied the [consolidated Codex verification record](../Archive/Audit%20and%20Verification/Stage%20C%20Verification%20Record.md) for `0fbcccc67487fffdc7002344442ff20e4a8209ec`. PASS for the universal scope at that commit. The external SRD comparison remains separately recorded.
 
 **Applicability.** The [bounded delta to mechanical closure](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/compare/0fbcccc67487fffdc7002344442ff20e4a8209ec...1265fbc647924ed0e4fff171955005e07e86e6bf) leaves Campaign Management, Occupations and the two GM-17 templates intact. The sole Game Master Rules change is the B05 resource instruction at L261. Character Creation changes only the revision date. Apply the current B05 procedure to CGD-041 and preset guidance. F12B, F19C, R02 and B01–B05 retain their later authority. No identified change displaces the approved presentation or template decisions. The recovered walkthroughs describe the verified commit only.
 
-**Controlling decisions.** Approved Alternative B with the recorded corrections in [Stage C §§5–6](Archive/Stage%20C%20Owner%20Review.md). D-12-1 governs learning routes and the occupation index, D-13-1 advisory scenario guidance, D-14-1 proportional NPC presentation and D-EF-1 blank templates. Implemented text governs over draft alternatives. No additional design decision identified.
+**Controlling decisions.** Approved Alternative B with the recorded corrections in [Stage C §§5–6](../Archive/Owner%20Decisions/Stage%20C%20Owner%20Review.md). D-12-1 governs learning routes and the occupation index, D-13-1 advisory scenario guidance, D-14-1 proportional NPC presentation and D-EF-1 blank templates. Implemented text governs over draft alternatives. No additional design decision identified.
 
-**Administrative disposition.** Implementation stands for IDP-12 (7), IDP-13 (10 assessed dispositions), IDP-14 (8) and the ten reusable portions in the table above. The 35 include deferrals and preserved decisions. No package status changed during recovery. Existing IDP-11 verifications stand. Subsequent owner closure is recorded below.
+**Assessment boundary.** IDP-12 (7), IDP-13 (10 dispositions), IDP-14 (8) and the ten reusable portions above total 35, including deferrals and preserved decisions.
 
 **Reserved scope.** CGD-023 stays in IDP-06. The other nine dependencies retain IDP-09 ownership, including populated ME-01/02. CGD-042 stays in IDP-09. Keep the class 6 occupation ranges and introduction separate from reusable navigation. Stage B retains setting examples and populated histories. The IDP-13 remainder retains WB-015, WB-017/A-03 and OD-10/C-07 framework consolidation and approved names. OD-9 manuscripts follow setting freeze. Preserve all other later-package and prepublication assignments. F36 remains downstream.
 
 
-**Formal universal development closure (2026-12-15).** Owner authorized closure following the recorded Codex PASS (35/35 dispositions, four decisions, eleven walkthroughs) and the separately closed comparative mechanical audit at `1265fbc647924ed0e4fff171955005e07e86e6bf`. IDP-12 and IDP-14 closed; IDP-13 universal scope closed only. D-12-1, D-13-1, D-14-1 and D-EF-1 independently verified and accepted. All ten early dependency reusable portions accepted; primary assignments and reserved scope above remain open as applicable. IDP-10 and IDP-11 remain closed. Stage B and setting-dependent Stage C remain suspended. No new verification or mechanical changes; freeze active, current revision 2026-12-16 retained, F36 downstream. Cleanup already recorded complete; IDP-16 requires separate authorization and is not started. No further general mechanical audit.
+**Formal universal development closure (2026-12-15).** Owner authorized closure following the recorded Codex PASS (35/35 dispositions, four decisions, eleven walkthroughs) and the separately closed comparative mechanical audit at `1265fbc647924ed0e4fff171955005e07e86e6bf`. IDP-12 and IDP-14 closed; IDP-13 universal scope closed only. D-12-1, D-13-1, D-14-1 and D-EF-1 independently verified and accepted. All ten early dependency reusable portions accepted; primary assignments and reserved scope above remain open as applicable. IDP-10 and IDP-11 remain closed. Stage B and setting-dependent Stage C remain suspended. No new verification or mechanical changes; freeze active, current revision 2026-12-16 retained, F36 downstream. No further general mechanical audit.
+
+## Repository housekeeping
+
+The current owner directive reopens only the administrative gate. [Migration history](../Archive/Migration%20History/Migration%20Register.md) retains earlier decisions, source exclusions and finding IDs. [Owner reviews](../Archive/Owner%20Decisions/) preserve the exact choices. [Execution and validation evidence](../Archive/Audit%20and%20Verification/) includes scenario examples, line-cited walkthroughs and the inherited limits of desk verification. The Phase 2 and 4 execution records retain the retired briefs’ evidence. Old pending labels, historical paths and line numbers refer to their recorded baselines.
+
+**Carry forward within existing assignments.** Preserve the [freeze exclusions and calibration items](Mechanical%20Rules%20Freeze%20Record.md#exclusions-and-deferred-work), RF-69 through RF-74 and farming returns for balance review. Keep [F28 publication criteria](../Archive/Migration%20History/F28%20Reconciliation%20Record.md#acceptance-criteria-for-f28-closure) with the applicable later publication and F36 work, subject to later dispositions. The current owning rules control. Preserve worldbuilding coverage, supplier and name reconciliation, restricted history and disclosure checks under their existing packages. Earlier branch investigations carry no authority to resume scans. Retain the dated F12B and F19C verification limits in the freeze exceptions. The later comparative closure stands within its own scope. Keep sample NPC inclusion (L11), styled aids and formatted Rev5 pregenerations (D-P3-02) for publication. Retain F36 and physical print testing as separate owner work.
 
 **GM ONLY — END**

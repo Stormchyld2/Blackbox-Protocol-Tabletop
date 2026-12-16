@@ -214,7 +214,7 @@ User authorizes recommended options and supporting principles consistent with es
 - F37: all twenty approved guardrails; authoritative mechanics, dependencies, research, versioning, no duplication or silent changes.
 Exact procedures, numerical balance, research and publication manuscripts remain unfinished. No new specialized publications authorized.
 
-**Historical sources.** A citation marked "historical" or "historical source" names where a rule came from; it does not control. The owning tabletop file governs. The [Design Notes and Decision Register](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Development/DESIGN-NOTES.md) stays unchanged in the original repository. Open findings are in the [Migration Register](../Migration%20Register.md).
+**Historical sources.** A citation marked "historical" or "historical source" names where a rule came from; it does not control. The owning tabletop file governs. The [Design Notes and Decision Register](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Development/DESIGN-NOTES.md) stays unchanged in the original repository. Open findings are in the [Migration Register](../Archive/Migration%20History/Migration%20Register.md).
 
 ## Foundation review
 - User accepts consolidated sections I, III, V and VI; section IV accepted in direction, with publication content subject to user reading and feedback. Section II working defaults are established; audit items remain under delegated development.

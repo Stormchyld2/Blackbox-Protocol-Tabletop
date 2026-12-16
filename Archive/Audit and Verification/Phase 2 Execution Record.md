@@ -1,6 +1,6 @@
 # Phase 2 Execution Record
 
-Continuation record for Phase 2 mechanical validation (authorized 2026-12-13). Read with the [Validation Matrix](Phase%202%20Validation%20Matrix.md). Findings and decisions are in the [Migration Register](../Migration%20Register.md), "Phase 2 findings and decision register". Phase 2 is not closed; Phase 3 has not begun.
+Continuation record for Phase 2 mechanical validation (authorized 2026-12-13). Read with the [Validation Matrix](Phase%202%20Validation%20Matrix.md). Findings and decisions are in the [Migration Register](../Migration%20History/Migration%20Register.md), "Phase 2 findings and decision register". Phase 2 is not closed; Phase 3 has not begun.
 
 ## Continuation point
 
@@ -156,7 +156,7 @@ In each row the three-digit numbers are P2 finding suffixes. Every listed resolu
 
 **Failed carry test.** Resume immediately after each stated HP recovery with no extra eligible rest. F13 A-7 keeps Dana at 5/7 and C-1 at 2/7 toward severe clearance. B-2 is still injured at 5 HP before recovery. Full HP alone cannot remove the applicable penalty. Without the injury and rest entries another GM cannot reconstruct clearance from the closing balances. Record the conditional remaining time separately from elapsed travel. This is a walkthrough evidence failure, not a proposed change to F13.
 
-**Progress.** Began with zero reported open. Independently upheld 32 resolutions, reopened three and found one new exception. No remediation or closures in this verification. Four open, net reduction −4. No additional design choice identified. Use the existing [findings register](../Migration%20Register.md) for targeted correction and retest. The earlier handoff’s automatic D-08 shorthand is historical only. The later decision and both operative entries agree. No human or print test is a closure condition.
+**Progress.** Began with zero reported open. Independently upheld 32 resolutions, reopened three and found one new exception. No remediation or closures in this verification. Four open, net reduction −4. No additional design choice identified. Use the existing [findings register](../Migration%20History/Migration%20Register.md) for targeted correction and retest. The earlier handoff’s automatic D-08 shorthand is historical only. The later decision and both operative entries agree. No human or print test is a closure condition.
 
 ## Targeted remediation • 2026-12-13
 
@@ -165,3 +165,212 @@ Corrections `58a9dfe0c2ec4d52f4a2656c55305a09f37a365e`. Started with 4 outstandi
 ## P2-036 final correction • 2026-12-14
 
 Correction `3b27e2eb4e5619cf302999aa2d53c99433622b62`. Dana Endurance 25 + 0 + 10 = 35, injured 15; B-2 Endurance 25 + 10 + 15 = 50, injured 30; C-1 Athletics 27 + 5 + 0 = 32, injured 12 (half governing Base + primary occupation + personal general). Each returns to 35, 50 and 32 when the injury clears. Recalculated from the pregenerated sheets. Full HP before time, time before full HP, both met, interrupted and resumed cases rechecked in the walkthrough table. Only four walkthrough lines changed; statistics, advancement, competencies, inventory, finances and resources are untouched.
+
+## Phase 2 entry evidence
+
+Historical scope and exclusions from the retired Phase 2 brief at `1bed9798e5c032b48da767cfe17d8a480181065c`. Later dispositions control.
+
+## Phase 1 closure
+
+- Status: closed under the author's conditional authorization of 2026-12-13.
+- Closure commit: `08016bd9448e814f6d7bcb5135a8fc57899a8203`. The original brief followed closure.
+- Evidence: [Migration Register](../Migration%20History/Migration%20Register.md), "Phase 1 formal closure" and the "Phase 1" sections before it.
+
+## Source hierarchy and precedence
+
+1. Explicit owner rulings and the AGENTS.md directives.
+2. This vault on `main`: one authoritative file per subject.
+3. Among approved provisions, the later explicitly approved specification controls a conflicting earlier one.
+4. Approved material controls Proposed material. Proposed material never overrides or is promoted by use.
+5. The source repository `Stormchyld2/Blackbox-Protocol` at `c7802a998b21f92d883dadb69f96e56fb7d1db89` is provenance. Do not read it without new owner authorization. Earlier read permissions were specific to their assignments.
+
+Established determinations:
+
+| Matter | Ruling |
+|---|---|
+| Suppress load cost | F12A (6 loads) supersedes F12's six-load non-adoption; automatic free attack stays not adopted |
+| Standard-mode ammunition | The vault carries F12A's one abstract use per firing encounter. F12's Press paragraph also lets the GM require an extra use; it was not transferred, and the later F12A governs |
+| Low CDR | Does not by itself block a training project (PP-007 clarification) |
+| Condition Rating | Retired (N-011) |
+| G-063 prerequisite | CCDD-22 adopted |
+| Occupational attributes | Primary occupation only |
+
+## Authoritative documents
+
+| Subject | Location |
+|---|---|
+| Dice, attributes, skills | [Resolution](../../Rules%20and%20Mechanics/Resolution.md), [Attributes](../../Rules%20and%20Mechanics/Attributes.md), [Skills](../../Rules%20and%20Mechanics/Skills.md), [Game Foundations](../../Rules%20and%20Mechanics/Game%20Foundations.md) |
+| Character creation | [Character Creation](../../Rules%20and%20Mechanics/Character%20Creation.md), [Occupations](../../Rules%20and%20Mechanics/Occupations.md), [Occupational Attribute Development](../../Rules%20and%20Mechanics/Occupational%20Attribute%20Development.md) |
+| Competencies and advancement | [Competencies](../../Rules%20and%20Mechanics/Competencies.md), [Advancement and Training](../../Rules%20and%20Mechanics/Advancement%20and%20Training.md), [Competency Assessment Approval](../../Rules%20and%20Mechanics/Competency%20Assessment%20Approval.md) |
+| Encounters | [Time and Actions](../../Rules%20and%20Mechanics/Time%20and%20Actions.md), [Combat](../../Rules%20and%20Mechanics/Combat.md), [Injuries and Recovery](../../Rules%20and%20Mechanics/Injuries%20and%20Recovery.md), [Psychology](../../Rules%20and%20Mechanics/Psychology.md) |
+| Equipment and economy | [Inventory Rules](../../Rules%20and%20Mechanics/Inventory%20Rules.md), [Core Inventory](../../Inventory/Core%20Inventory.md), [Signal Lost Inventory](../../Inventory/Signal%20Lost%20Inventory.md), [Dead Zone Inventory](../../Inventory/Dead%20Zone%20Inventory.md), [Economics and Trade](../../Rules%20and%20Mechanics/Economics%20and%20Trade.md) |
+| Production and survival | [Crafting](../../Rules%20and%20Mechanics/Crafting.md), [Construction](../../Rules%20and%20Mechanics/Construction.md), [Property and Facilities](../../Rules%20and%20Mechanics/Property%20and%20Facilities.md), [Agriculture](../../Rules%20and%20Mechanics/Agriculture.md), [Survival](../../Rules%20and%20Mechanics/Survival.md), [Disease](../../Rules%20and%20Mechanics/Disease.md), [Travel and Environment](../../Rules%20and%20Mechanics/Travel%20and%20Environment.md) |
+| Campaign layers | [Social Interaction](../../Rules%20and%20Mechanics/Social%20Interaction.md), [Investigation](../../Rules%20and%20Mechanics/Investigation.md), [Factions and Followers](../../Rules%20and%20Mechanics/Factions%20and%20Followers.md), [World Simulation](../../Rules%20and%20Mechanics/World%20Simulation.md), [Optional Rules](../../Rules%20and%20Mechanics/Optional%20Rules.md) |
+| Game master | [Game Master Rules](../../Game%20Master/Game%20Master%20Rules.md), [Campaign Management](../../Game%20Master/Campaign%20Management.md), [Human Playtest](../../Game%20Master/Human%20Playtest.md) |
+| Sheets and pregens | [Character Sheets](../../Characters/Character%20Sheets.md), [Pregenerated Characters](../../Characters/Pregenerated%20Characters.md), `Characters/Printable/` |
+
+## Classifications
+
+- Approved and Proposed labels are stated beside the rule. Keep them.
+- Proposed, accepted by the author as mechanically complete: 347 occupational practice links, 65 adaptation examples, playtest scene A2.2, 17 assessment family reassignments, and the barrier, intrusion and operation procedures in Investigation.
+- Proposed or provisional by author decision: Resolve values, disease profile parameters, the 0 to 6 world indicator scale, general skill example difficulties.
+- Approved rules may still say playtest required. That is not a missing specification.
+
+## Verification to reuse
+
+Do not repeat these without a material change or specific contradictory evidence. Details are in the Migration Register.
+
+| Verified | Result |
+|---|---|
+| Competency records | 550 assessment records and 550 resource rows; 25 shared evidence families accepted |
+| Occupations | 352 profiles match the source; 1,370 grants have practice links; 352 have adaptation examples |
+| Grant arithmetic | Grants resolve to catalogue IDs; prerequisite levels and CDR totals checked (2026-12-12 entry) |
+| DESIGN-NOTES | Clause comparison and method accepted |
+| F12A and F12B | 24 firearm entries match; F12B differences reconciled; balance figures reproduced |
+
+## Phase 2: dependencies and areas to validate
+
+At entry the full validation was still pending. These are the known places to start; they are not Phase 1 findings.
+
+- Attribute Base and Modifier feed skill bases, load capacity and derived values.
+- Competency level, complexity, prerequisites, training hours, CDR and resources must agree across Competencies, Advancement and Training, and Occupations.
+- Combat depends on Time and Actions, Resolution, Injuries and Recovery, and the F12A, F12B and F12C sections. Check ammunition, reload, conditions and area effects together.
+- Load bands depend on item masses in the three inventories. Kit items without a catalogue row are listed in Inventory Rules.
+- Crafting and Construction use non-transferable holds for unresolved packages; held barter needs an explicit agreed exchange. Confirm that play proceeds without them.
+- "Open acceptance gates" listed in Construction, Optional Rules (including F27 precedence and F28 verification) and World Simulation.
+- Era differences across Core, Signal Lost and Dead Zone, including transitional characters.
+
+## Do not reopen without contradictory evidence
+
+- Author decisions D1 to D13 and Q1 (Register, "Phase 1 remediation under author decisions").
+- PP-029 permanent exclusions, and the targeted-remediation and AR-17 author dispositions.
+- Excluded operational weapon, security and intrusion detail stays excluded. Use abstract game mechanics only.
+- Five-page character sheet layout is frozen.
+- Publication manuscripts, Quick Start, artwork, software and website work are suspended.
+- Human playtesting and print testing belong to the owner and are not gates.
+
+## Unresolved items
+
+- No Phase 1 finding is open.
+- Not findings, not re-audited: 2026-12-12 notes on further history and setting editorial comparison (overlapping GE03 accounts, name screening, corporate family continuity). See the note in the closure section.
+- File banners such as "migration draft" or "reconciliation remains pending" date from migration; they do not change approval status.
+
+## Phase 2 final verification evidence
+
+**Phase 2 closed 2026-12-14** by owner authorization ("Close and go to 3"), on verified baseline `3692f83c090a16e56a7711fce7bf585e3002f880`. All 36 findings resolved; provisional and Proposed classifications are unchanged. The owner authorized Phase 3, character sheet reconciliation, in the same instruction. Phases 4 and 5 are not authorized. This handoff is kept as history.
+
+- Baseline: `610bedd0e4ea2c28ea7cf1d838fe2cf4007fac08`
+- Decision remediation: `97e26c7fe832721d38894dbd3fb7cac6e7126dca`
+- Earlier Phase 2 work: commits `387f5e1` to `610bedd` (`git log --grep "Phase 2"`)
+
+## Author decisions: final disposition
+
+| ID | Question | Disposition | Affects |
+|---|---|---|---|
+| D-P2-01 | EQ-146 dollar price | Implemented: $40–$120, reference 8000 cents, Core and Signal Lost; DZ 5.62 BVU unchanged; O-080 totals updated | Inventory Rules; inventories; Character Creation |
+| D-P2-02 | Attack on a vehicle at engaged range | Retained: +10, still Proposed. Consistent with R03: one difficulty step applied once, target clamped 1–99 | Combat F12B section 4 (no change) |
+| D-P2-03 | Travel speeds | Implemented: F19B controls; highway 90, ordinary road 60, damaged 30, open rough 10 km/h; older mph tables removed or converted | Travel and Environment |
+| D-P2-04 | Wound infection | Accepted and completed: one check a day until success, then two intervals; no natural end while untreated | Disease section 5 |
+| D-P2-05 | Default illness treatment | Accepted: removes one interval once per illness; specific treatments take precedence; no negative count | Disease section 5 |
+| D-P2-06 | Skin infestation in crowded quarters | Implemented: automatic infection removed; Standard (0) CON infection check | Disease catalogue and section 5 |
+| D-P2-07 | Campaign procedures | Reviewed and retained as Proposed; legal clock (P2-035), wage fallback, splits/mergers and blocked events completed | Investigation; Social Interaction; Factions and Followers; World Simulation |
+| D-P2-08 | Optional module fallbacks | Accepted; table reviewed and completed (P2-034) | Optional Rules F28.9 |
+| D-P2-09 | Starting skill points | Implemented: primary allocation fixed; 346 profiles reworded | Occupations; Character Creation; Pregenerated Characters; Human Playtest |
+| D-P2-10 | Income | Implemented: player proposes, GM approves within the band, amount recorded | Economics and Trade |
+| D-P2-11 | Vehicle cargo | Implemented: abstract capacity by category, recorded GM exceptions, inventory accounting | Travel and Environment; Combat |
+
+## Findings
+
+36 findings: 33 original, P2-034 and P2-035 from decision remediation, and P2-036 from independent verification, which also reopened P2-018, P2-028 and P2-032. All are now resolved. The table's wording for those four is updated by the resolution section of the register. Full deficiency and evidence text is in the Migration Register. Where an original correction was interim wording, the decision above now governs.
+
+| ID | WP | Verified resolution |
+|---|---|---|
+| P2-001 | 1 | Point to the owning files; no pending pointer remains |
+| P2-002 | 1 | Cross-reference the cap from R03 |
+| P2-003 | 2 | State it in the controlling creation rule |
+| P2-004 | 2 | Match the catalogue; totals unchanged |
+| P2-005 | 3 | State the completed, checked position; keep classifications |
+| P2-006 | 3 | Remove the stale pending statement |
+| P2-007 | 4 | 63 lb 6 oz, 94.8 percent |
+| P2-008 | 4 | Cite C prime |
+| P2-009 | 4 | State how mass is recorded, following the EQ-118 handling; labelled Proposed |
+| P2-010 | 5 | Engaged uses the near value (+10), labelled Proposed |
+| P2-011 | 6 | GM sheet shows the F18C states; old ranges marked superseded |
+| P2-012 | 6 | Point to the in-file sections |
+| P2-013 | 7 | Show ladder crews 4, 8 and 12 to 20 |
+| P2-014 | 7 | State 35 percent for a residence and about 11 percent for the barn |
+| P2-015 | 7 | 22.5 |
+| P2-016 | 8 | F19B governs where it gives a speed, as F19D and the later approval state; older table kept for other modes |
+| P2-017 | 8 | Add the cell |
+| P2-018 | 8 | Catalogue treatment cell conformed; section 5 states that success never stops the illness at once and later checks change nothing |
+| P2-019 | 8 | Proposed default: shorten by 1 interval |
+| P2-020 | 8 | Superseded by D-P2-06: D-08 uses a Standard (0) infection check |
+| P2-021 | 8 | Point to section 17 |
+| P2-022 | 9 | Remove the stale references |
+| P2-023 | 9 | Proposed clarification: Noticed definition, return to Quiet, one difficulty step |
+| P2-024 | 9 | Proposed legal clock procedure |
+| P2-025 | 9 | Proposed fallback to a comparable recorded wage |
+| P2-026 | 9 | Proposed single-owner procedure |
+| P2-027 | 9 | Proposed clamp and once-per-instant rule |
+| P2-028 | 10 | F19B states when burden is in use; same-route comparison added; long example labelled burden-in-use; F28.9 row and GM quick line agree |
+| P2-029 | 10 | Correct the reference |
+| P2-030 | 11 | List all six |
+| P2-031 | 11 | Proposed: player proposes, GM agrees, recorded |
+| P2-032 | 11 | F07 rule and acceptance test conformed; Occupations overview and variation rule say one listed substitution |
+| P2-033 | 4 | Proposed: GM declares and records capacity |
+| P2-034 | 10 | Fallbacks completed and four rows added under D-P2-08 |
+| P2-035 | 9 | Sizes 4/6/8 as in the step 5 row; judgment rests on recorded evidence and hearing results |
+| P2-036 | 11 | All three walkthroughs keep severity, penalty, eligible days and HP; next-check rows and resume cases added |
+
+## Files changed by the decision remediation (`97e26c7`)
+
+- Characters/Pregenerated Characters.md
+- Game Master/Human Playtest.md
+- Inventory/Core Inventory.md
+- Inventory/Signal Lost Inventory.md
+- Rules and Mechanics/Character Creation.md
+- Rules and Mechanics/Combat.md
+- Rules and Mechanics/Disease.md
+- Rules and Mechanics/Economics and Trade.md
+- Rules and Mechanics/Factions and Followers.md
+- Rules and Mechanics/Inventory Rules.md
+- Rules and Mechanics/Investigation.md
+- Rules and Mechanics/Occupations.md
+- Rules and Mechanics/Optional Rules.md
+- Rules and Mechanics/Social Interaction.md
+- Rules and Mechanics/Travel and Environment.md
+- Rules and Mechanics/World Simulation.md
+
+The record files (the original verification brief, the matrix, scenario record, execution record and register) are in the commit that follows it.
+
+## P2-036 final calculations
+
+Dana Endurance 25 + 0 + 10 = 35, injured 15; B-2 Endurance 25 + 10 + 15 = 50, injured 30; C-1 Athletics 27 + 5 + 0 = 32, injured 12 (half governing Base + primary occupation + personal general). Each returns to 35, 50 and 32 when the injury clears. Recovery records: Dana 5 eligible days (2 outstanding), B-2 0 (7), C-1 2 (5).
+
+The author confirmed on 2026-12-14 that Standard's declared burden is distinct from detailed F17A encumbrance.
+
+## Author dispositions on delegated choices
+
+These are settled. Verification should test that the text matches them, not reopen them.
+
+| Item | Author disposition (2026-12-13) |
+|---|---|
+| Delegated implementation judgment calls | Accepted. Existing approval classifications unchanged |
+| Alternative occupational skill | Retain the GM-approved substitution of one listed alternative skill. A controlled exception; it does not authorize redistributing fixed occupational allocations |
+| Travel values (highway 90, farm tractor 20 and 10, off-road difficult terrain 5 km/h) | Accepted as provisional values |
+| Vehicle cargo and passenger figures | Accepted as provisional values |
+| Default illness treatment once per illness | Accepted |
+| EQ-146 price $40–$120, reference 8000 cents | Accepted subject to consistency with catalogue conventions. Checked 2026-12-13: reference price is the range midpoint and masses agree, as for all 127 shared items with both rows; Signal Lost row present; price table row present. Dead Zone inventory carries only a subset of shared items, so no row was added; 5.62 BVU stays in Inventory Rules |
+
+## Evidence that can be reused
+
+Everything in the Execution Record not touched by these decisions: resolution bands, pregenerated characters, competency graph, kit totals other than O-080, combat tables, economy, recipes, agriculture, survival and NPC tables. Do not repeat the full validation.
+
+## Known limits, not counted as findings
+
+- No human playtest, print test or balance judgment.
+- The check scripts were not committed; recompute from the text. Scenario entries are desk readings by the agent that made the corrections.
+- Software and publication gates listed in source files are outside a paper rules check.
+- Balance questions RF-69 to RF-74 and farming returns remain for publication review.
+- Historical links to documents not migrated remain, mostly in History.
+- The supplementary creation worksheet in Character Creation 7.1.16 belongs to Phase 3.

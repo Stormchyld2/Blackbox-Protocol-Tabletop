@@ -1,25 +1,28 @@
-# Blackbox Protocol — Tabletop Vault
+# Blackbox Protocol
 
-**Status: Phase 1 (migration and remediation) closed 2026-12-13. Phase 2 (mechanical validation) closed 2026-12-14. Phase 3 (character sheet reconciliation) closed 2026-12-14; Phase 4 (completeness audit) closed 2026-12-14. Phase 5 (final readiness and rules freeze) closed 2026-12-14, completing the five-phase mechanical development process. The [Mechanical Rules Freeze](Mechanical%20Rules%20Freeze%20Record.md) is active.** Continuation: [Migration Register](Migration%20Register.md), latest sections.
+A tabletop roleplaying game across Core, Signal Lost and Dead Zone. Play uses printed rules, sheets, pencils and physical dice.
 
-A paper tabletop roleplaying game reference. Printed rules, tables, character sheets and physical dice are sufficient for play.
+## At the table
 
-## Permanent organization
-
-The following is the initial destination plan. Each subject has one file; related subjects are linked, not duplicated. Era differences belong in the subject file unless an explicit era split is listed. Inventory and history are deliberately split by era.
-
-| Folder | Subject files |
+| Section | Where to begin |
 |---|---|
-| History | Corporate History.md; Core History.md; Signal Lost History.md; Dead Zone History.md |
-| Inventory | Core Inventory.md; Signal Lost Inventory.md; Dead Zone Inventory.md |
-| Rules and Mechanics | Game Foundations.md; Resolution.md; Character Creation.md; Attributes.md; Skills.md; Competencies.md; Occupations.md; Advancement and Training.md; Time and Actions.md; Combat.md; Injuries and Recovery.md; Psychology.md; Investigation.md; Social Interaction.md; Inventory Rules.md; Economics and Trade.md; Travel and Environment.md; Survival.md; Disease.md; Agriculture.md; Crafting.md; Construction.md; Property and Facilities.md; Factions and Followers.md; World Simulation.md; Optional Rules.md |
-| Worldbuilding | Corporations.md; Organizations.md; Factions.md; Countries and Regions.md; Settlements.md; Notable People.md; Hazards and Animals.md; Technology and Culture.md |
-| Game Master | Game Master Rules.md; NPCs.md; Encounters.md; Campaign Management.md |
-| Adventures | Zero Day.md; Fractured Authority.md; Dead Air.md; Solo Adventures.md |
-| Characters | Pregenerated Characters.md; Character Sheets.md |
-| Publications | Player Handbook.md; Game Master Handbook.md; Player Quick Start.md; Game Master Quick Start.md |
+| [Rules and Mechanics](Rules%20and%20Mechanics/) | [Game foundations](Rules%20and%20Mechanics/Game%20Foundations.md), [resolution](Rules%20and%20Mechanics/Resolution.md) and [character creation](Rules%20and%20Mechanics/Character%20Creation.md) |
+| [Characters](Characters/) | [Rev5 character sheet](Characters/Printable/Blackbox_Character_Sheet_Rev5_Template.docx), [trackers](Characters/Printable/trackers.pdf) with [usage corrections](Characters/Character%20Sheets.md) and [pregenerated characters](Characters/Pregenerated%20Characters.md) |
+| [Game Master](Game%20Master/) | [Campaign preparation](Game%20Master/Campaign%20Management.md), GM procedures and NPCs |
+| [Adventures](Adventures/) | [Zero Day](Adventures/Zero%20Day.md) and [solo adventures](Adventures/Solo%20Adventures.md) |
+| [Inventory](Inventory/) | Core product identities, Signal Lost crisis conditions and independent Dead Zone inventory |
+| [History](History/) and [Worldbuilding](Worldbuilding/) | Era histories, corporations, organizations, settlements and hazards |
+| [Publications](Publications/) | Player and Game Master handbook material derived from the subject files |
 
-### Roadmap: planned, not yet written (author decision D-P4-04, 2026-12-14)
+Some files contain GM-only passages. Keep those passages out of player material. See [audience rule 13](AGENTS.md#tabletop-and-publication-boundaries).
+
+## Authority and development
+
+The tabletop source is this repository on `main`. Use the [Canon Authority Record](Canon%20Authority%20Record.md) for setting precedence and the [active mechanical freeze](Development/Mechanical%20Rules%20Freeze%20Record.md) for governing rules and exceptions. The [Development Register](Development/Development%20Register.md) controls status, decisions and outstanding assignments. Read [AGENTS.md](AGENTS.md) before making changes.
+
+The [audit evidence](Archive/Audit%20and%20Verification/), [migration history](Archive/Migration%20History/), [owner reviews](Archive/Owner%20Decisions/) and [earlier forms](Archive/Superseded%20Materials/) preserve provenance. Use current subject files for play.
+
+## Roadmap — planned, not yet written (author decision D-P4-04, 2026-12-14)
 
 None of these is needed to run the tabletop rules.
 
@@ -30,16 +33,3 @@ None of these is needed to run the tabletop rules.
 | Game Master: Encounters | Encounter procedure in Combat and Time and Actions; group rules in Combat; NPC archetypes; GM-02 | Future adventure work |
 | Worldbuilding: Factions | Faction mechanics in Factions and Followers; setting groups in Organizations and Corporations | Worldbuilding completeness audit, after Phase 5 |
 | Worldbuilding: Countries and Regions, Notable People, Technology and Culture | Partly in the History files; equipment by era in the Inventory files | Worldbuilding completeness audit, after Phase 5 |
-
-Publications are derived reader-facing presentations, not alternative rules authorities. The structure is an initial working plan; creator approval is required before treating it as frozen. Do not create empty subject placeholders merely to populate folders.
-
-## Source authority
-
-`main` of this repository is the authoritative source for Blackbox Protocol tabletop mechanics and supporting mechanical records (owner approval, 2026-12-14). Migration from Stormchyld2/Blackbox-Protocol (baseline commit c7802a998b21f92d883dadb69f96e56fb7d1db89) is closed; that repository is preserved as provenance only and does not override this vault.
-
-- Inventory: Core is the modern master, Signal Lost is its copy with existing crisis prices and supply/service rules, Dead Zone is independent. Keep all three Markdown files in Inventory. No fourth master catalogue.
-- Preserve source identifiers, approved rules, tables, era applicability, status and disclosure boundaries. Keep unresolved content explicitly unresolved. Do not simplify rules during transcription.
-- Never promote proposals silently. Do not import superseded drafts as rules.
-- The repository is public. Under AGENTS rule 13, GM-only material may be kept here and must be marked.
-- Keep application code, machine data, CI, historical audits and publication build systems outside this vault.
-- Record changes and findings in the [Migration Register](Migration%20Register.md). Nothing here changes or merges into the old repository.

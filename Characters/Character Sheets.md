@@ -4,7 +4,7 @@ Status: **Creator-authorized Quick Start structure, 2026-12-06.** The original v
 
 ## Author decisions, 2026-12-13
 
-These govern where older text below differs. Current draft: [Character Sheet Rev5](Printable/Blackbox_Character_Sheet_Rev5_Template.docx), the baseline tabletop character sheet (author decision D-P3-03, 2026-12-14). Physical print testing remains separate. [Rev4](Printable/Blackbox_Character_Sheet_Rev4_Template.docx) is retained as the previous draft.
+These govern where older text below differs. Current draft: [Character Sheet Rev5](Printable/Blackbox_Character_Sheet_Rev5_Template.docx), the baseline tabletop character sheet (author decision D-P3-03, 2026-12-14). Physical print testing remains separate. [Rev4](../Archive/Superseded%20Materials/Blackbox_Character_Sheet_Rev4_Template.docx) is retained as the previous draft.
 
 - One universal five-page sheet for Core, Signal Lost and Dead Zone. Earlier provision for separate primary sheets is superseded. Keep the existing visual template and page organization; add no pages.
 - No optional-module section and no complexity-setting field. Enabled modules may be written in notes. Artwork, PDF production and fillable forms are deferred.
@@ -168,10 +168,10 @@ These use existing space and add no fields or rules.
 The original December 6 Quick Start five-page forms and December 3 table trackers are preserved as provisional paper-play assets. The original three-page form is retained separately as a legacy reference. The corrected field specification above governs subsequent revisions; the recovered PDFs are unchanged source copies and are not yet certified against it.
 
 - [Character Sheet Rev5](Printable/Blackbox_Character_Sheet_Rev5_Template.docx) (baseline sheet)
-- [Character Sheet Rev4, Word draft](Printable/Blackbox_Character_Sheet_Rev4_Template.docx) (previous draft)
-- [Blank five-page character sheet](Printable/blank-character-sheet.pdf)
+- [Character Sheet Rev4, Word draft](../Archive/Superseded%20Materials/Blackbox_Character_Sheet_Rev4_Template.docx) (previous draft)
+- [Blank five-page character sheet](../Archive/Superseded%20Materials/blank-character-sheet.pdf)
 - [Table trackers](Printable/trackers.pdf)
-- Pregenerated sheets: [Dana Reyes](Printable/pregen-dana-reyes.pdf), [Elena Vasquez](Printable/pregen-elena-vasquez.pdf), [Marcus Oyelaran](Printable/pregen-marcus-oyelaran.pdf), [Priya Nair](Printable/pregen-priya-nair.pdf), [Samuel Okafor](Printable/pregen-samuel-okafor.pdf), [Tomas Whitfield](Printable/pregen-tomas-whitfield.pdf).
-- [Legacy three-page sheet](Printable/legacy/character-sheet.pdf)
+- Pregenerated sheets: [Dana Reyes](../Archive/Superseded%20Materials/pregen-dana-reyes.pdf), [Elena Vasquez](../Archive/Superseded%20Materials/pregen-elena-vasquez.pdf), [Marcus Oyelaran](../Archive/Superseded%20Materials/pregen-marcus-oyelaran.pdf), [Priya Nair](../Archive/Superseded%20Materials/pregen-priya-nair.pdf), [Samuel Okafor](../Archive/Superseded%20Materials/pregen-samuel-okafor.pdf), [Tomas Whitfield](../Archive/Superseded%20Materials/pregen-tomas-whitfield.pdf).
+- [Legacy three-page sheet](../Archive/Superseded%20Materials/character-sheet.pdf)
 
 Rev5 printed values were desk-checked against the rules on 2026-12-13 (skills, derived formulas, slot and CDR thresholds, load bands, deprivation thresholds, starting funds, language ceilings) with no discrepancy found. Phase 3 (2026-12-14) recalculated all 17 pregenerated sheets with no arithmetic discrepancy. Rev5 is the accepted baseline. Formatted Rev5 pregenerated sheets are deferred to publication production (D-P3-02). Later: physical print and human paper-play validation. No generator, application code or software infrastructure is part of these printable assets.

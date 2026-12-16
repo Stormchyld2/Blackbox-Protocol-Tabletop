@@ -1,5 +1,7 @@
 # Migration Register
 
+Historical decisions, provenance and acceptance evidence. [Development Register](../../Development/Development%20Register.md) controls current work. Read earlier pending items against subsequent dispositions. Historical assignments confer no authorization.
+
 Source baseline: `c7802a998b21f92d883dadb69f96e56fb7d1db89`.
 
 Initial source discovery from `tests/fixtures/canonical-manifest.json` (blob `5fc631d919f2f5483cbef7cf79320f6143e71c01`). This is not a complete repository inventory; History, non-manifest records and pending PRs require separate discovery. All rows below are candidate mappings, not evidence of migration or approval. Each source must be checked for authoritative sections, superseded text, dependencies and disclosure before copying. Final validation must account for every required source and unresolved mechanic. Migration status is recorded below. Source-text verification does not establish final mechanics, dependency closure or disclosure clearance.
@@ -2072,7 +2074,7 @@ Retain PP-006, PP-029, provisional print assets, human validation and prior excl
 
 Owner-approved change after Phase 4 checkpoint `0987afa39ff585b292741f4c6ef1964eba06385d`. Supersedes earlier 140-discretionary references for native characters in all three eras. Historical checks above describe their original revisions. No source rewrite or authority transfer.
 
-**Allocation authority.** [Unmodified supplied CSV](Rules%20and%20Mechanics/Occupational_Attribute_Allocations_Rebalanced_Proposed.csv), SHA-256 `53cb3cde007b22f64435843464cc2d368767409a34d1e9f73f09c45bba432431`. The retained Proposed label is provenance. The owner approved the seven numeric columns keyed by canonical O-ID. [Paper lookup and procedure](Rules%20and%20Mechanics/Occupational%20Attribute%20Development.md) covers 145 Core, 86 Signal Lost and 121 Dead Zone profiles. All 352 IDs, names and families matched. Each row totals five, with no entry over three. No earlier draft allocation or secondary sequence applies.
+**Allocation authority.** [Unmodified supplied CSV](../../Rules%20and%20Mechanics/Occupational_Attribute_Allocations_Rebalanced_Proposed.csv), SHA-256 `53cb3cde007b22f64435843464cc2d368767409a34d1e9f73f09c45bba432431`. The retained Proposed label is provenance. The owner approved the seven numeric columns keyed by canonical O-ID. [Paper lookup and procedure](../../Rules%20and%20Mechanics/Occupational%20Attribute%20Development.md) covers 145 Core, 86 Signal Lost and 121 Dead Zone profiles. All 352 IDs, names and families matched. Each row totals five, with no entry over three. No earlier draft allocation or secondary sequence applies.
 
 **Decisions.** Establish backgrounds before allocation. Use 210 + 135 discretionary + five primary = 350. Secondaries add zero attributes. For custom primaries record one GM-approved reference O-ID based on documented demands solely for attributes. Leave unmatched cases pending. Preserve 1:1 reclamation up to 15 from each initial score. Protect 15 plus the award per attribute through the starting age trade and respect 80. Preserve the natural ceiling of 100. No later award, replacement or stacking. Skills use permanent Base, derived statistics use effective scores. Keep all qualification and assessment checks.
 
@@ -2096,17 +2098,17 @@ F07A and the page 5 specification now allow a blank Personality Traits field or 
 
 ### CC-03 — Personality Trait Catalogue — 2026-12-12
 
-Author approved the [F07A catalogue](Rules%20and%20Mechanics/Character%20Creation.md#personality-traits) for Core, Signal Lost and Dead Zone. Replaced the short sample list with 60 unique traits in six categories of ten and four illustrative behaviors. The existing page 5 field supports CC-02 unchanged. Players retain control and can leave it blank, choose or write two to four traits and revise them during play. No mechanical dependencies or changes to Resolve. All outstanding remediation findings remain open where previously recorded.
+Author approved the [F07A catalogue](../../Rules%20and%20Mechanics/Character%20Creation.md#personality-traits) for Core, Signal Lost and Dead Zone. Replaced the short sample list with 60 unique traits in six categories of ten and four illustrative behaviors. The existing page 5 field supports CC-02 unchanged. Players retain control and can leave it blank, choose or write two to four traits and revise them during play. No mechanical dependencies or changes to Resolve. All outstanding remediation findings remain open where previously recorded.
 
 ### CC-04 — Standard Array — 2026-12-12
 
-Author-approved clarification of the existing [F07.2 Standard Array](Rules%20and%20Mechanics/Attributes.md#standard-array-at-native-creation). Choose one method at native creation. Match all seven entries once before adding the primary row. Point Allocation remains available separately. The sheet specification records the method and original assignment. The handbook and F07.1 follow the same order.
+Author-approved clarification of the existing [F07.2 Standard Array](../../Rules%20and%20Mechanics/Attributes.md#standard-array-at-native-creation). Choose one method at native creation. Match all seven entries once before adding the primary row. Point Allocation remains available separately. The sheet specification records the method and original assignment. The handbook and F07.1 follow the same order.
 
 Verified 5,040 distinct permutations against all 352 approved O-ID rows. All 1,774,080 combinations (730,800 Core, 433,440 Signal Lost, 609,840 Dead Zone) gave 345 before occupation and 350 after. Base scores ranged from 30 to 68. Checked five-point donor and recipient bounds per score against 15 plus its primary award and 80. Any permitted F07A redistribution conserves the total. Checked derived calculations at zero temporary adjustment, including base carry before Athletics, and 53,222,400 underlying skill bases. No changes to skills, competencies, qualifications, CDR, advancement, transitions, pregens or printable forms. All prior outstanding findings including PP-006 remain outstanding. CC-05 not started.
 
 ### CC-05 — Random Attribute Generation — 2026-12-12
 
-Author-approved native creation procedure for Core, Signal Lost and Dead Zone. [F07.2](Rules%20and%20Mechanics/Attributes.md#random-attribute-generation), F07.1, the Player Handbook and sheet specification now document dice, pairs, assignment including repeats, the primary award and any starting age trade. No mixed methods, selective rerolls, reclamation or redistribution.
+Author-approved native creation procedure for Core, Signal Lost and Dead Zone. [F07.2](../../Rules%20and%20Mechanics/Attributes.md#random-attribute-generation), F07.1, the Player Handbook and sheet specification now document dice, pairs, assignment including repeats, the primary award and any starting age trade. No mixed methods, selective rerolls, reclamation or redistribution.
 
 Checked all 400 ordered D20 outcomes. First values span 32–70 and complements 30–68. Three sums of 100 plus 45 guarantee 345 in any assignment. All 352 primary rows add five once for 350. Tested 42,240 boundary trades across opposite attribute groups, both directions and amounts 1–5. At the extremes the donor retains 25 plus its award and the recipient reaches at most 78. The O-001 worked example with no trade or temporary adjustment gives health 10, stamina and resilience 42 each, initiative 53, movement 49, recovery 42, base carry 1,022 oz and Computing base 27.
 
@@ -2193,7 +2195,7 @@ F21 means Crafting, Block 4 and proposed container and package crosswalk. Each E
 
 ### R-01 — Common assessment approval and integration — 2026-12-12
 
-Author approved the common five-level fictional tabletop rubric (0525ccd), F09/F10 advancement workflow and shared ledger clarification (eefe095). The [approval record](Rules%20and%20Mechanics/Competency%20Assessment%20Approval.md) is referenced by Competencies (ee3aa09) and Advancement and Training (133e6e8). No competency, training-hour, access, prerequisite, CDR, bonus, capacity or occupational grant changes. Missing mandatory individual evidence keeps the affected project pending or paused; the shared rubric does not waive it.
+Author approved the common five-level fictional tabletop rubric (0525ccd), F09/F10 advancement workflow and shared ledger clarification (eefe095). The [approval record](../../Rules%20and%20Mechanics/Competency%20Assessment%20Approval.md) is referenced by Competencies (ee3aa09) and Advancement and Training (133e6e8). No competency, training-hour, access, prerequisite, CDR, bonus, capacity or occupational grant changes. Missing mandatory individual evidence keeps the affected project pending or paused; the shared rubric does not waive it.
 
 Independent roster-to-resource ID comparison: Core general 154/200 and professional 61/150; Signal Lost general 21/35 and professional 4/15; Dead Zone general 62/120 and professional 8/30. Total 310/550, 240 missing, zero unmatched appendix IDs. No missing resource or assessment records recovered in this pass. The earlier blocked assessment transfer was not retried; 550 individual assessment records, 347 withheld practice links and 65 excluded adaptation scenarios remain accounted for. PP-006 and PA-01 remain open. Further eligible recovery requires independently established source evidence within existing exclusions. Approval of a common rubric is not individual assessment coverage.
 
@@ -2412,7 +2414,7 @@ The five level descriptions are author-approved as **provisional playtest standa
 
 ### Dependency noted during D6 checks
 
-G-064 has no individual resource summary (already listed under Resource exceptions in [Competency Assessment Approval](Rules%20and%20Mechanics/Competency%20Assessment%20Approval.md)). G-063 now depends on G-064, but that file's list of records whose prerequisite chain reaches a missing summary does not include G-063. The list was not edited. This stays under the open finding for missing resource summaries; a missing summary alone does not invalidate an independently evidenced gate.
+G-064 has no individual resource summary (already listed under Resource exceptions in [Competency Assessment Approval](../../Rules%20and%20Mechanics/Competency%20Assessment%20Approval.md)). G-063 now depends on G-064, but that file's list of records whose prerequisite chain reaches a missing summary does not include G-063. The list was not edited. This stays under the open finding for missing resource summaries; a missing summary alone does not invalidate an independently evidenced gate.
 
 ## Phase 1 completion (2026-12-13)
 
@@ -2472,7 +2474,7 @@ Scope of count: identifiers PP-001–029, AR-01–13 and AD-1–6, using the PP 
 | Open at the end | 25 | Listed below |
 | Net reduction | 5 | |
 
-AD-3, AD-4 and AD-5 are counted through PP-016, PP-022 and PP-018. Closure evidence: PP-007, the mandatory sentence and historical note in [Advancement and Training](Rules%20and%20Mechanics/Advancement%20and%20Training.md) no longer state an eligibility gate; AR-01–04 and 06, the D1–D5 decisions under "Consolidated authority corrections"; AR-07, D6 section; AR-12, P1-A section.
+AD-3, AD-4 and AD-5 are counted through PP-016, PP-022 and PP-018. Closure evidence: PP-007, the mandatory sentence and historical note in [Advancement and Training](../../Rules%20and%20Mechanics/Advancement%20and%20Training.md) no longer state an eligibility gate; AR-01–04 and 06, the D1–D5 decisions under "Consolidated authority corrections"; AR-07, D6 section; AR-12, P1-A section.
 
 ### Open findings
 
@@ -2518,13 +2520,13 @@ Recommendations are **not adopted**. Answering "accept all recommendations" is e
 | D1e Progression | Level sequence and assessment | Each application advances I–V and is assessed separately; a career target applies to the granted application | One shared level with a second assessment |
 | D1f Language pair | Recording | Record application, pair and direction; the level covers any pair that meets the minimum ratings | Each new pair needs its own assessment |
 
-**D2. G-100 (AR-05).** Recommendation: adopt the Proposed assessment criteria, training requirements, resources and practice example in the [G-100 supporting record](Rules%20and%20Mechanics/Competencies.md#g-100-supporting-record) as provisional playtest standards, with the assessment cases; allow O-275 and O-283 to pursue G-100 with no grant.
+**D2. G-100 (AR-05).** Recommendation: adopt the Proposed assessment criteria, training requirements, resources and practice example in the [G-100 supporting record](../../Rules%20and%20Mechanics/Competencies.md#g-100-supporting-record) as provisional playtest standards, with the assessment cases; allow O-275 and O-283 to pursue G-100 with no grant.
 
-**D3. Credentials.** The [professional credential rule](Rules%20and%20Mechanics/Advancement%20and%20Training.md) gives record fields and GM-determined institutional requirements, with no time, cost, renewal or revocation procedure. Recommendation: accept GM determination as the complete rule. Alternative: request a procedure.
+**D3. Credentials.** The [professional credential rule](../../Rules%20and%20Mechanics/Advancement%20and%20Training.md) gives record fields and GM-determined institutional requirements, with no time, cost, renewal or revocation procedure. Recommendation: accept GM determination as the complete rule. Alternative: request a procedure.
 
 **D4. Language calibration.** Ratings, ceilings, hours and assessment are all stated. Recommendation: keep them provisional, playtest required, and treat them as mechanically complete.
 
-**D5. Resolve.** [F28A](Rules%20and%20Mechanics/Optional%20Rules.md) section 5 states pool, refresh, earning, spends and Team Resolve, all Proposed. Recommendation: adopt them as provisional playtest values; the module stays off in every preset.
+**D5. Resolve.** [F28A](../../Rules%20and%20Mechanics/Optional%20Rules.md) section 5 states pool, refresh, earning, spends and Team Resolve, all Proposed. Recommendation: adopt them as provisional playtest values; the module stays off in every preset.
 
 **D6. Other Proposed material (PP-024, PP-026).** Recommendation: adopt the 0–6 indicator scale as a provisional playtest standard; keep disease profile parameters Proposed and optional, outside Phase 1 completion.
 
@@ -2845,7 +2847,7 @@ Other migration-time file banners ("migration draft", "final reconciliation rema
 
 Human playtesting and physical print testing are outside scope and are not closure criteria. Phase 2 has not begun.
 
-Closure commit: `08016bd9448e814f6d7bcb5135a8fc57899a8203`. Continuation instructions: [Phase 2 Handoff](Archive/Phase%202%20Handoff.md).
+Closure commit: `08016bd9448e814f6d7bcb5135a8fc57899a8203`. [Phase 2 entry evidence](../Audit%20and%20Verification/Phase%202%20Execution%20Record.md#phase-2-entry-evidence).
 
 ## Phase 2 findings and decision register
 
@@ -2894,7 +2896,7 @@ Maintained during Phase 2 execution (authorized 2026-12-13). This is the single 
 
 Earlier progress before independent verification — 35 findings reported resolved.
 
-**2026-12-14 independent verification of 6a29c47.** Started with 0 open. No corrections made. 32 upheld, 3 reopened, 1 new, 4 open at end (net reduction −4). See [Execution Record](Archive/Phase%202%20Execution%20Record.md). Retest these four exceptions and their immediate dependencies only. Existing author decisions stand. Phase 2 remains open.
+**2026-12-14 independent verification of 6a29c47.** Started with 0 open. No corrections made. 32 upheld, 3 reopened, 1 new, 4 open at end (net reduction −4). See [Execution Record](../Audit%20and%20Verification/Phase%202%20Execution%20Record.md). Retest these four exceptions and their immediate dependencies only. Existing author decisions stand. Phase 2 remains open.
 
 ### Resolution of independent verification findings (2026-12-13)
 
@@ -2996,7 +2998,7 @@ Character sheet reconciliation, authorized 2026-12-14. Baseline: Phase 2 closure
 
 | ID | Finding | Resolution | Status |
 |---|---|---|---|
-| P3-001 | The creation worksheet required by Character Creation 7.1.16 did not exist | Added [Character Creation Worksheet](Characters/Character%20Creation%20Worksheet.md) | Resolved |
+| P3-001 | The creation worksheet required by Character Creation 7.1.16 did not exist | Added [Character Creation Worksheet](../../Characters/Character%20Creation%20Worksheet.md) | Resolved |
 | P3-002 | Illness records from the Phase 2 rules had no stated place on the sheet | Recording convention added to Character Sheets; no layout change | Resolved |
 | P3-003 | Transition development plan had no stated place among the paper records | Recording convention added to Character Sheets | Resolved |
 | P3-004 | Blank, pregenerated and legacy PDFs predate Rev5 but were listed without saying which to use | Marked historical; Rev5 named as the sheet for play. PDFs unchanged | Resolved |
@@ -3013,7 +3015,7 @@ Noted for Phase 4, not a sheet defect: the combat quick reference listed in Char
 
 Progress, first pass: 0 outstanding at start, 5 new, 4 resolved, 0 reopened, 1 outstanding.
 
-Progress, final remediation: 1 outstanding at start, 4 new (P3-006 to P3-009), 6 resolved (including the reopened item), 1 reopened (P3-002), 0 outstanding; net reduction 1. Evidence: [validation matrix](Archive/Phase%203%20Validation%20Matrix.md) and [execution record](Archive/Phase%203%20Execution%20Record.md).
+Progress, final remediation: 1 outstanding at start, 4 new (P3-006 to P3-009), 6 resolved (including the reopened item), 1 reopened (P3-002), 0 outstanding; net reduction 1. Evidence: [validation matrix](../Audit%20and%20Verification/Phase%203%20Validation%20Matrix.md) and [execution record](../Audit%20and%20Verification/Phase%203%20Execution%20Record.md).
 
 ### Author decisions
 
@@ -3105,7 +3107,7 @@ Proposed and provisional classifications are unchanged. Phase 4 is not to be reo
 
 ## Phase 5 findings and decision register
 
-Phase 5 authorized 2026-12-14. Records: [readiness](Phase%205%20Final%20Readiness%20Record.md), [freeze](Mechanical%20Rules%20Freeze%20Record.md). Phase 5 is not closed and the freeze is not active.
+Phase 5 authorized 2026-12-14. Records: [readiness](../Audit%20and%20Verification/Phase%205%20Final%20Readiness%20Record.md), [freeze](../../Development/Mechanical%20Rules%20Freeze%20Record.md). Phase 5 is not closed and the freeze is not active.
 
 | ID | Finding | Correction and acceptance | Status |
 |---|---|---|---|
@@ -3137,19 +3139,19 @@ Phase 5 authorized 2026-12-14. Records: [readiness](Phase%205%20Final%20Readines
 
 Approval classifications, historical comparison limits, playtesting requirements, disclosure boundaries and controlled revision are unchanged. The owner also authorized an assessment-only worldbuilding completeness audit to follow. Atlas's comparative design packages await a separate directive and are not to be assessed or implemented.
 
-**Integrated development, Stage A, first pass (2026-12-14).** Disclosure and editorial corrections under IDP-01 and IDP-02; no controlling mechanical document changed. Item status is kept only in [Development Register](Development%20Register.md); source authority in [Canon Authority Record](Canon%20Authority%20Record.md); open owner choices in [Stage A Owner Review](Archive/Stage%20A%20Owner%20Review.md).
+**Integrated development, Stage A, first pass (2026-12-14).** Disclosure and editorial corrections under IDP-01 and IDP-02; no controlling mechanical document changed. Item status is kept only in [Development Register](../../Development/Development%20Register.md); source authority in [Canon Authority Record](../../Canon%20Authority%20Record.md); open owner choices in [Stage A Owner Review](../Owner%20Decisions/Stage%20A%20Owner%20Review.md).
 
-**Stage A owner decisions (2026-12-14).** Owner-authorized limited freeze exception: status lines only in `Game Master/Campaign Management.md` (Dead Zone board; Core and Signal Lost mission resolution notes). No mechanics, values or procedures changed, so the rules revision date is unchanged. Detail in [Development Register](Development%20Register.md).
-
-
-**Stage A final reconciliation (2026-12-14).** Second owner-authorized limited freeze exception: approved character name substitutions in `Game Master/Campaign Management.md` (Judith Amsel, Dana Holloway, Sheriff Helen Stallard, Ruth Harless). Under the existing status exception, approval status lines for C-05, C-06 and the expanded C-03. No mechanics, values or procedures changed, so the rules revision date is unchanged. Detail in [Development Register](Development%20Register.md).
+**Stage A owner decisions (2026-12-14).** Owner-authorized limited freeze exception: status lines only in `Game Master/Campaign Management.md` (Dead Zone board; Core and Signal Lost mission resolution notes). No mechanics, values or procedures changed, so the rules revision date is unchanged. Detail in [Development Register](../../Development/Development%20Register.md).
 
 
-**Stage A targeted remediation (2026-12-15).** Disclosure corrections in `History/Signal Lost History.md`, guardrail authority and status declarations, and register updates, after independent verification. No frozen mechanical document changed; the rules revision date is unchanged. Detail in [Development Register](Development%20Register.md).
+**Stage A final reconciliation (2026-12-14).** Second owner-authorized limited freeze exception: approved character name substitutions in `Game Master/Campaign Management.md` (Judith Amsel, Dana Holloway, Sheriff Helen Stallard, Ruth Harless). Under the existing status exception, approval status lines for C-05, C-06 and the expanded C-03. No mechanics, values or procedures changed, so the rules revision date is unchanged. Detail in [Development Register](../../Development/Development%20Register.md).
 
-**Stage A formal closure (2026-12-15).** Owner-approved closure of Stage A, IDP-01 and IDP-02 after independent Codex verification (PASS). Administrative only. No mechanical document changed; the Mechanical Rules Freeze remains active and the rules revision date is unchanged. Stage B is not authorized or started. Detail in [Development Register](Development%20Register.md).
 
-**D-10-1 documentation amendment (2026-12-15).** Owner-approved, limited freeze exception: one guidance section, "Table communication and reading results", added to the GM-01 part of `Rules and Mechanics/Resolution.md` (before the difficulty ladder). Guidance and clarification only: no dice, probability, threshold, penalty, reward, advancement or outcome definition changed, so the rules revision date stays 2026-12-14. Two owner corrections were applied to the proposed wording. Detail in [Stage C Owner Review](Archive/Stage%20C%20Owner%20Review.md) and [Mechanical Rules Freeze Record](Mechanical%20Rules%20Freeze%20Record.md).
+**Stage A targeted remediation (2026-12-15).** Disclosure corrections in `History/Signal Lost History.md`, guardrail authority and status declarations, and register updates, after independent verification. No frozen mechanical document changed; the rules revision date is unchanged. Detail in [Development Register](../../Development/Development%20Register.md).
+
+**Stage A formal closure (2026-12-15).** Owner-approved closure of Stage A, IDP-01 and IDP-02 after independent Codex verification (PASS). Administrative only. No mechanical document changed; the Mechanical Rules Freeze remains active and the rules revision date is unchanged. Stage B is not authorized or started. Detail in [Development Register](../../Development/Development%20Register.md).
+
+**D-10-1 documentation amendment (2026-12-15).** Owner-approved, limited freeze exception: one guidance section, "Table communication and reading results", added to the GM-01 part of `Rules and Mechanics/Resolution.md` (before the difficulty ladder). Guidance and clarification only: no dice, probability, threshold, penalty, reward, advancement or outcome definition changed, so the rules revision date stays 2026-12-14. Two owner corrections were applied to the proposed wording. Detail in [Stage C Owner Review](../Owner%20Decisions/Stage%20C%20Owner%20Review.md) and [Mechanical Rules Freeze Record](../../Development/Mechanical%20Rules%20Freeze%20Record.md).
 
 **IDP-10 closure (2026-12-15).** Package closed after independent verification (PASS on `5427e48`). D-10-1 verified. No mechanical document changed in closing; rules revision date 2026-12-14 unchanged. IDP-11 authorized.
 
@@ -3175,10 +3177,369 @@ Approval classifications, historical comparison limits, playtesting requirements
 
 ## B05 comparative remediation
 
-Jay approved B05 under Final Mechanical Remediation and Closure §§1–3 on baseline d8d8bcca43debc2bad7f641248793a5676a2751c. Rules revision 2026-12-16. [F20 handover](Rules%20and%20Mechanics/Survival.md#b05) and dependent references implemented. [Targeted acceptance evidence](Archive/Phase%204%20Validation%20Matrix.md#b05-targeted-validation) passes. Opening 1 P3, 0 newly discovered or reopened, 1 formally closed, ending 0, net reduction 1. Claude's independent verification of 2026-12-15 (Blackbox `b0f2767c1c0882131a16fe7da707f3de6417066b`, research evidence `34ec21c731485b75d2020d128740e9990d8431e6`) accepted B05 and closed the final comparative audit and the current rules and mechanics audit. B01–B04 remain closed. P1, P2 and P3 are 0, no author decision is outstanding, and no mechanic changed in the closure. Human playtesting (F36) remains a separate downstream requirement. Quick Start preparation is the next production stage and has not begun. No further general audit.
+Jay approved B05 under Final Mechanical Remediation and Closure §§1–3 on baseline d8d8bcca43debc2bad7f641248793a5676a2751c. Rules revision 2026-12-16. [F20 handover](../../Rules%20and%20Mechanics/Survival.md#b05) and dependent references implemented. [Targeted acceptance evidence](../Audit%20and%20Verification/Phase%204%20Validation%20Matrix.md#b05-targeted-validation) passes. Opening 1 P3, 0 newly discovered or reopened, 1 formally closed, ending 0, net reduction 1. Claude's independent verification of 2026-12-15 (Blackbox `b0f2767c1c0882131a16fe7da707f3de6417066b`, research evidence `34ec21c731485b75d2020d128740e9990d8431e6`) accepted B05 and closed the final comparative audit and the current rules and mechanics audit. B01–B04 remain closed. P1, P2 and P3 are 0, no author decision is outstanding, and no mechanic changed in the closure. Human playtesting (F36) remains a separate downstream requirement. Quick Start preparation is the next production stage and has not begun. No further general audit.
 
 ## Final development status reconciliation
 
-[Development Register](Development%20Register.md#stage-c-evidence) controls the four approved decisions and Stage C evidence disposition. Jay subsequently supplied the [Stage C verification evidence](Archive/Stage%20C%20Verification%20Record.md). The recorded PASS did not itself close the outstanding packages; subsequent owner closure is recorded below. No repeated checks or new gameplay findings. The earlier entries record status at implementation. Archive moves preserve source and approval history. The cleanup gate is complete. Claude’s comparative closure at `1265fbc647924ed0e4fff171955005e07e86e6bf`, active freeze, revision 2026-12-16 and F36 remain unchanged. IDP-16 and Quick Start have not begun.
+[Development Register](../../Development/Development%20Register.md#stage-c-evidence) controls the four approved decisions and Stage C evidence disposition. Jay subsequently supplied the [Stage C verification evidence](../Audit%20and%20Verification/Stage%20C%20Verification%20Record.md). The recorded PASS did not itself close the outstanding packages; subsequent owner closure is recorded below. No repeated checks or new gameplay findings. The earlier entries record status at implementation. Archive moves preserve source and approval history. The cleanup gate is complete. Claude’s comparative closure at `1265fbc647924ed0e4fff171955005e07e86e6bf`, active freeze, revision 2026-12-16 and F36 remain unchanged. IDP-16 and Quick Start have not begun.
 
-**Formal universal scope closure (2026-12-15).** Owner accepted the recovered Codex PASS and separately closed external comparative audit. IDP-12 and IDP-14 closed; IDP-13 universal scope closed; ten reusable dependency portions accepted without changing primary assignments. D-12-1, D-13-1, D-14-1 and D-EF-1 independently verified and accepted. [Development Register](Development%20Register.md#stage-c-evidence) controls status. Setting-dependent obligations, F36 and existing classifications preserved. Freeze active; revision 2026-12-16 unchanged. Administrative only; no extraction authorized.
+**Formal universal scope closure (2026-12-15).** Owner accepted the recovered Codex PASS and separately closed external comparative audit. IDP-12 and IDP-14 closed; IDP-13 universal scope closed; ten reusable dependency portions accepted without changing primary assignments. D-12-1, D-13-1, D-14-1 and D-EF-1 independently verified and accepted. [Development Register](../../Development/Development%20Register.md#stage-c-evidence) controls status. Setting-dependent obligations, F36 and existing classifications preserved. Freeze active; revision 2026-12-16 unchanged. Administrative only; no extraction authorized.
+
+## Source investigation history
+
+From AGENTS.md at `1bed9798e5c032b48da767cfe17d8a480181065c`, lines 46–399. Missing source comparisons remain provenance only unless separately authorized.
+
+Source baseline: Stormchyld2/Blackbox-Protocol at c7802a998b21f92d883dadb69f96e56fb7d1db89. It is provenance only. Source PRs #42, #185 and #186 are outside it and are not part of the tabletop baseline.
+
+These dated checkpoints preserve scope exclusions, held comparisons and source provenance. They do not authorize further scans.
+
+## Source scan exclusions (historical record, owner direction 2026-12-10)
+
+16. The list and checkpoints below record the closed migration scan. Entries marked pending, remaining or unreviewed are not open work and do not override this vault. No further scanning without explicit owner authorization; do not delete branches.
+
+**Excluded repositories:** `Stormchyld2/Catalyst` and `Stormchyld2/Catalyst-Character-Builder` (different software line, owner directive). `Stormchyld2/Blackbox-Character-Creator` and `Stormchyld2/Cindrix-ttrpg-foundation` (zero-size, no branches at time of check; reconsider only if populated).
+
+**Original Blackbox-Protocol branches to ignore as separate sources:** `archive/pre-c5-layout-2026-12-03` (main comparison: zero ahead). The following branch tips were each verified identical to the head of a PR merged into main. Use main for their current material and retain PR history only for authority disputes.
+
+| Branch | Merged PR |
+|---|---:|
+| `audit/agriculture` | #88 |
+| `audit/comprehensive-audit` | #102 |
+| `audit/construction-materials` | #100 |
+| `audit/construction-materials-families` | #109 |
+| `audit/crafting-materials` | #87 |
+| `audit/cross-skill` | #86 |
+| `audit/d15` | #91 |
+| `audit/property-audit` | #95 |
+| `audit/dr01-energy-bases` | #114 |
+| `audit/dr01-followup-dr02` | #115 |
+| `audit/d7-construction-mapping` | #98 |
+| `audit/design-notes-84-reconcile` | #104 |
+| `audit/dr03-livestock` | #116 |
+| `audit/dr04-food-pricing` | #117 |
+| `audit/dz-local-candidates` | #111 |
+| `audit/o080-vet-archetype` | #110 |
+| `audit/f22b-valuation-rental` | #108 |
+| `audit/facility-capacities` | #107 |
+| `audit/f22d-crew-mechanization` | #106 |
+| `audit/f20a-conversions-livestock` | #105 |
+| `audit/f22c-f22e-amendments` | #103 |
+| `audit/f22b-lease-validation` | #101 |
+| `audit/f22e-ownership` | #99 |
+| `audit/property-maintenance` | #97 |
+| `audit/f20a-assumptions` | #96 |
+| `audit/f20a-revision` | #94 |
+| `chatgpt/rf07-glass-dollar` | #184 |
+| `chatgpt/rf07-pricing-approval` | #183 |
+| `claude/rf05-rf07-construction-pricing` | #182 |
+| `claude/rf103-close` | #181 |
+| `claude/rf104-shared-water-table` | #180 |
+| `claude/c2-canned-case` | #179 |
+| `claude/c5-food-energy-approval` | #178 |
+| `claude/c1-c4-ration-vessel-data` | #177 |
+| `claude/rf106-proposal-data-decisions` | #176 |
+| `claude/data-completion-c3-rf106` | #175 |
+| `claude/group4-dz-market` | #174 |
+| `claude/group3-property-upkeep` | #173 |
+| `claude/group5-ration-mass-animal-water` | #172 |
+| `claude/group2-property-economy` | #171 |
+| `claude/f28-f13-row-split` | #170 |
+| `claude/preset-penalty-clarification` | #169 |
+| `claude/trauma-kit-penalty-cap` | #168 |
+| `claude/combat-chain-corrections` | #167 |
+| `claude/m2-reconciliation` | #166 |
+| `claude/session-a1-kit` | #165 |
+| `claude/rf105-standard-deprivation` | #164 |
+| `claude/playtest-package` | #163 |
+| `claude/rf104-animal-water` | #162 |
+| `claude/rf103-editorial` | #161 |
+| `claude/post-simplification-impl` | #160 |
+| `claude/block6-integration` | #159 |
+| `claude/block5-survival-equipment` | #158 |
+| `claude/block4-crafting-economy` | #157 |
+| `claude/rf47-rf50-corrections` | #156 |
+| `claude/block3-construction-property-utilities` | #155 |
+| `claude/block2-sl-dz-basic-living` | #154 |
+| `claude/block1-core-income-housing` | #153 |
+| `claude/rf100-damage-events` | #152 |
+| `claude/property-economics-implementation` | #151 |
+| `claude/rf57-99-100-101-reconciliation` | #150 |
+| `claude/n1-n2-reconciliation` | #149 |
+| `claude/construction-upkeep-housing-investigation` | #148 |
+| `claude/rf08-rf01-implementation` | #147 |
+| `claude/rf08-rf01-investigation` | #146 |
+| `claude/history-corporate-matrix-registration` | #145 |
+| `claude/rf62-rf64-wage-investigation` | #144 |
+| `claude/mutation-suite-repair` | #143 |
+| `claude/final-audit-decouple` | #142 |
+| `claude/rf70-option-a-rf94-clarifications` | #141 |
+| `claude/rf94-decisions-rf70-reconciliation` | #140 |
+| `claude/rf86-rf94-labor-feasibility` | #139 |
+| `claude/dr17-eq146-vet-kit` | #138 |
+| `claude/dr25-f17d-rename` | #137 |
+| `claude/final-audit-2026-12-09` | #136 |
+| `claude/dr14-dr17-dr18-dr20` | #135 |
+| `claude/rf87-rf90-partial-labor` | #134 |
+| `claude/rf93-dr-matrix` | #133 |
+| `claude/rf86-rf70-labor-budget` | #132 |
+| `claude/dr26c-household-cycle` | #131 |
+| `claude/dr26b-household-production` | #130 |
+| `claude/dr26-subsistence-intent` | #129 |
+| `claude/dr13-land-value` | #128 |
+| `claude/dr12-core-wage-mapping` | #127 |
+| `claude/dr11-rent-reference` | #126 |
+| `claude/dr10-facility-capacity` | #125 |
+| `claude/dr09-size-classes` | #124 |
+| `ge06-public-reconciliation` | #123 |
+| `ge05-manuscript` | #122 |
+| `claude/dr08-infrastructure-rates` | #121 |
+| `claude/dr07-era-site-factors` | #120 |
+| `claude/dr06-crew-mix` | #119 |
+| `claude/dr05-f22c-gaps` | #118 |
+| `audit/final-audit-readiness` | #113 |
+| `audit/final-register` | #112 |
+| `audit/kit-corrections` | #93 |
+| `audit/proposed-classes` | #92 |
+| `audit/property` | #90 |
+| `audit/kit-table` | #89 |
+| `audit/d10-d11` | #85 |
+| `audit/s4-deps` | #84 |
+| `audit/dz-occupations` | #83 |
+| `audit/dz-nine` | #82 |
+| `audit/f28-resolve` | #81 |
+
+**Not excluded:** open PR branches `chatgpt/r11-market-defaults` (#42), `chatgpt/rf07-paper-reference` (#185), `chatgpt/master-inventory-reference` (#186); remaining unreviewed branches and GM Command/Blackbox OS, Publisher, website and Dice Tray sources. No claim of exhaustive branch or file reconciliation yet.
+
+### Branch scan block — 2026-12-10
+
+Verified zero commits ahead of main (ignore as independent sources; reopen if branch head changes):
+
+- `chatgpt/block-3-rules`
+- `chatgpt/block-4-rules`
+- `chatgpt/blocks-5-7-gameplay`
+- `chatgpt/c5-repository-organization`
+- `chatgpt/gm18-campaign-continuity`
+- `chatgpt/publication-readiness-stage1`
+- `claude/cica-b1-baseline`
+- `claude/cica-b2-docs`
+- `claude/cica-b3-disclosure`
+- `claude/cica-b4-verification`
+- `claude/cica-b5-canonical`
+- `claude/cica-b5c-history-survey`
+- `claude/cica-b7-scenarios`
+- `claude/cica-b7b-combat-scenarios`
+- `claude/cica-d14-falls`
+- `claude/cica-governance`
+
+Compared but not excluded: the following diverged branches require merged-PR and tip verification or content reconciliation:
+
+- `audit/d5-amend`
+- `audit/d5-sl-market`
+- `audit/d13-verification`
+- `audit/dz-history`
+- `audit/r11-apply`
+- `audit/r11-reconciliation`
+- `audit/register-refresh`
+- `claude/cica-d1`
+- `claude/cica-d4-bvu`
+- `claude/cica-d13-kits`
+- `claude/cica-d13-labor`
+- `claude/cica-d13-rev`
+- `claude/cica-d13`
+- `claude/cica-n011`
+
+### Branch scan next block — 2026-12-10
+
+Verified zero commits ahead of main; exclude as independent sources, subject to existing reopening rules:
+
+- `claude/cica-quickstart-gap`
+- `claude/cica-readiness-baseline`
+- `claude/pregens-full-points`
+- `claude/pregens-ten`
+- `claude/project-thread-00of8o`
+- `claude/project-thread-3lt361`
+- `claude/project-thread-9232ms`
+- `claude/project-thread-ak6lux`
+- `claude/project-thread-axneo3`
+- `claude/project-thread-f27rz6`
+- `claude/project-thread-j8v34g`
+- `claude/project-thread-nmafnk`
+- `claude/project-thread-nmafnk-audit`
+- `claude/project-thread-nmafnk-f10b-rulings`
+- `claude/project-thread-nmafnk-mortality`
+- `claude/project-thread-nqqwnb`
+- `claude/project-thread-qf5pg4`
+- `claude/project-thread-qvjp39`
+- `claude/project-thread-v7rgpa`
+- `claude/project-thread-vx9mwb`
+- `core-inventory-catalogue-consolidation`
+- `dead-zone-catalogue-consolidation`
+- `dice-tray`
+- `expanding-history`
+
+Compared but not excluded; require merged-PR and tip verification or content reconciliation:
+
+- `claude/cica-qs-a`
+- `claude/cica-qs-d`
+- `claude/cica-recon-1`
+- `claude/project-thread-klos3r`
+- `ge03-manuscript`
+- `ge03-manuscript-development`
+
+### Final initial branch comparison block — 2026-12-10
+
+Verified zero commits ahead of main; exclude as independent sources:
+- `ge03-public-history-reconciliation`
+- `ge04-manuscript`
+- `players-handbook`
+- `qs01-publication-reconciliation-mainline`
+- `retail-expansion`
+
+Diverged; do not exclude pending reconciliation:
+- `organizations-factions-development`
+- `publication/core-quickstart-foundation`
+- `qs01-publication-reconciliation`
+
+### Reconciliation checkpoint — 2026-12-10 (supersedes earlier pending classifications for listed branches)
+
+Each following branch was confirmed identical to the head SHA of its PR merged into main. Exclude as independent sources under rule 16.
+
+| Branch | Merged PR |
+|---|---:|
+| `claude/cica-d4-bvu` | #59 |
+| `claude/cica-qs-a` | #65 |
+| `claude/cica-qs-d` | #66 |
+| `claude/cica-recon-1` | #67 |
+| `claude/cica-d1` | #68 |
+| `claude/cica-d13` | #69 |
+| `claude/cica-n011` | #70 |
+| `claude/cica-d13-rev` | #71 |
+| `claude/cica-d13-labor` | #72 |
+| `claude/cica-d13-kits` | #73 |
+| `audit/register-refresh` | #74 |
+| `audit/r11-reconciliation` | #75 |
+| `audit/d5-sl-market` | #76 |
+| `audit/r11-apply` | #77 |
+| `audit/d5-amend` | #78 |
+| `audit/d13-verification` | #79 |
+| `ge03-manuscript` | #49 |
+
+Remaining diverged branches (not excluded):
+- `audit/dz-history`
+- `claude/project-thread-klos3r`
+- `ge03-manuscript-development`
+- `organizations-factions-development`
+- `publication/core-quickstart-foundation`
+- `qs01-publication-reconciliation`
+
+PRs #42, #185, #186 rechecked and still open/unmerged; retain separately. Branch enumeration returned 177 unique branches including main, with no additional page. Corrected count: 176 non-main branches; 167 excluded, six unresolved diverged, three open PR branches. Earlier conversational cumulative counts were inconsistent and are superseded by this name-based inventory. Other repositories remain unverified.
+
+### Divergence investigation — 2026-12-10
+
+Superseding prior unresolved classifications: `audit/dz-history` (#80) and `claude/project-thread-klos3r` (#40/#41) are verified merged into main; current tips identical to latest merged PR head. Exclude as independent sources under rule 16.
+
+Retain for content reconciliation:
+- `organizations-factions-development`: approved organization histories source file exists on branch but not at same path on main; check canonical history locations and disclosure before migration.
+- `publication/core-quickstart-foundation`: three publication foundation documents exist on branch but not at same paths on main; compare current Quick Start sources, distinguish research/editorial planning from gameplay.
+- `ge03-manuscript-development`: historical manuscript chapter exists on branch but not at same path on main; compare successor history and publication locations.
+- `qs01-publication-reconciliation`: PR #47 closed unmerged; branch tip matches that PR. Mainline successor PR #60 merged, but content parity is unverified. Preserve branch pending comparison; do not adopt old rules over newer approved sources.
+
+Updated inventory: 169 exclusions, four unresolved divergent branches, three open PR branches, main separate. No gameplay content migrated in this investigation.
+
+### Supplemental source discovery — 2026-12-10
+
+Open PR metadata and changed-file lists reviewed; no merge or approval transfer: #42 marketplace defaults (Proposed overlay), #185 paper-first construction pricing, #186 master inventory paper snapshot. Retain all three for subject-level authority and data reconciliation. Reported PR counts are not independently verified totals.
+
+Four remaining divergent source branches retained: organization histories (16 historical profiles, possible superseded names), GE03 manuscript (successor history identified, parity pending), Quick Start foundation (research/outlines/planning, check unique tabletop requirements), QS01 closed unmerged #47 (compare newer canonical rules and publication sources). Do not exclude until content disposition is verified.
+
+Additional repositories discovered; main recursive file inventories complete, no truncation. Initial branch enumeration: `Stormchyld2/Blackbox-GM-Command` 622 files/25 branches; `Stormchyld2/Blackbox-Publisher` 22 files/4 branches; `Stormchyld2/blackboxprotocol-ttrpg` 276 files/3 branches; `Stormchyld2/dice-tray-standalone` 126 files/1 branch. Total 1046 files on main and 29 non-main branches. Branch tip comparisons and substantive source review pending. No repository newly excluded. Software-only material remains outside the vault; existing disclosure gate applies.
+
+### Supplemental repository branch comparison — 2026-12-10
+
+Compared all 29 identified non-main branches against their respective main branches. Eight zero-ahead branches are excluded as independent sources under rule 16; their incorporated content on main remains in scope.
+
+Blackbox-GM-Command:
+- `chatgpt/inventory-block-2-retailers`
+- `f28-versioned-module-manifest`
+- `inventory-atomic-trade`
+- `inventory-block-4-migration`
+- `inventory-block-5-marketplace`
+- `inventory-campaign-persistence`
+- `inventory-canonical-catalogue`
+
+blackboxprotocol-ttrpg: `wa01-world-archive` (zero ahead).
+
+The following 21 branches remain unexcluded pending merged-PR tip verification or substantive content disposition. Ahead counts are commit graph counts, not evidence of missing tabletop rules.
+
+| Repository | Branch | Ahead |
+|---|---|---:|
+| Blackbox-GM-Command | `chatgpt/c5-source-compatibility` | 1 |
+| Blackbox-GM-Command | `chatgpt/campaign-accessibility` | 6 |
+| Blackbox-GM-Command | `chatgpt/campaign-recoverable-deletion` | 8 |
+| Blackbox-GM-Command | `chatgpt/campaign-versioned-persistence` | 9 |
+| Blackbox-GM-Command | `claude/creator-dashboard` | 5 |
+| Blackbox-GM-Command | `claude/creator-save-flow` | 1 |
+| Blackbox-GM-Command | `claude/creator-settings-dice` | 1 |
+| Blackbox-GM-Command | `claude/initiative-modifier` | 1 |
+| Blackbox-GM-Command | `claude/project-thread-4j5hxc` | 5 |
+| Blackbox-GM-Command | `claude/project-thread-57mkla` | 8 |
+| Blackbox-GM-Command | `claude/project-thread-b87dzf` | 2 |
+| Blackbox-GM-Command | `claude/project-thread-lyxbhn` | 1 |
+| Blackbox-GM-Command | `claude/project-thread-sfetx8` | 36 |
+| Blackbox-GM-Command | `docs/inventory-marketplace-architecture` | 2 |
+| Blackbox-GM-Command | `inventory-block-5-completion` | 114 |
+| Blackbox-GM-Command | `inventory-marketplace-integration` | 6 |
+| Blackbox-GM-Command | `shared-inventory-engine` | 5 |
+| Blackbox-Publisher | `docs/publisher-foundation` | 11 |
+| Blackbox-Publisher | `feature/publisher-workspace` | 20 |
+| Blackbox-Publisher | `prototype/vivliostyle` | 1 |
+| blackboxprotocol-ttrpg | `photography/run-46998890055-1` | 1 |
+
+Standalone Dice Tray has only main. No entire repository newly excluded; source content on main remains unverified. No gameplay content changed.
+
+### Supplemental branch reconciliation checkpoint — 2026-12-10
+
+Supersedes earlier pending classifications for these branches. Current branch tips identical to PR heads merged into respective main branches:
+
+| Repository | Branch | PR |
+|---|---|---:|
+| Blackbox-GM-Command | `chatgpt/campaign-versioned-persistence` | #55 |
+| Blackbox-GM-Command | `claude/creator-dashboard` | #64 |
+| Blackbox-GM-Command | `claude/creator-save-flow` | #65 |
+| Blackbox-GM-Command | `claude/creator-settings-dice` | #66 |
+| Blackbox-GM-Command | `claude/initiative-modifier` | #27 |
+| Blackbox-GM-Command | `claude/project-thread-57mkla` | #67 |
+| Blackbox-GM-Command | `claude/project-thread-b87dzf` | #73 |
+| Blackbox-GM-Command | `shared-inventory-engine` | #68 |
+| Blackbox-Publisher | `docs/publisher-foundation` | #1 |
+| Blackbox-Publisher | `prototype/vivliostyle` | #2 |
+
+Exclude `blackboxprotocol-ttrpg` branch `photography/run-46998890055-1` from tabletop source audit: complete changed-file listing contains only product image assets and image manifest; reopen if branch changes. No asset deletion.
+
+Remaining supplemental branches: nine GM Command branches below and Publisher `feature/publisher-workspace`. Changed-file lists screened, but implementation-only classification and substantive parity remain unverified. In particular GM Command `claude/project-thread-sfetx8` contains approved decisions and supplier data; Publisher workspace includes publication templates; architecture/handoff documents require scope review. Code-only changes are not automatically proof of no unique game rules.
+
+- `chatgpt/c5-source-compatibility`
+- `chatgpt/campaign-accessibility`
+- `chatgpt/campaign-recoverable-deletion`
+- `claude/project-thread-4j5hxc`
+- `claude/project-thread-lyxbhn`
+- `claude/project-thread-sfetx8`
+- `docs/inventory-marketplace-architecture`
+- `inventory-block-5-completion`
+- `inventory-marketplace-integration`
+
+Cumulative: 188 excluded of 205 non-main branches; 10 supplemental and four original divergent branches remain for content disposition, plus three original open PRs. No gameplay changes or merges.
+
+### Supplemental branch content screening — 2026-12-10
+
+Exclude as independent tabletop migration sources (scope classification, not merged status): GM Command `chatgpt/c5-source-compatibility` (PR #76 source extraction/CI), `chatgpt/campaign-recoverable-deletion` (#51 application undo/storage), `claude/project-thread-lyxbhn` (#75 developer handoff, read in full; reiterates original rules authority), `docs/inventory-marketplace-architecture` (read architecture specification; implementation only). Preserve original branches and reopen if changes or specific authority conflicts arise. Publisher `feature/publisher-workspace` reviewed by changed-file inventory and template contents; older publication list is not canonical, no implementation migration; retain pending package specification comparison. GM `chatgpt/campaign-accessibility` (#49) retain for essential clue flags; `claude/project-thread-4j5hxc` (#85) retain pending code-level screening of encounter changes despite notification-focused PR; `claude/project-thread-sfetx8` (#78) retain for supplier provenance, R14 identifies legacy 5-settlement directory versus canonical 78-settlement data; do not treat legacy data as authority. `inventory-block-5-completion` (#86) and `inventory-marketplace-integration` (#82) retain for economic procedure/authority review; unmerged implementation is not approved rules. Earlier OS D11 widget decision does not override later canonical retirement of Condition Rating. No source content transferred. Cumulative 192 exclusions, six supplemental branches pending, four original divergent branches pending, three original open PR branches. Main content review remains pending.
+
+### Targeted canonical comparison — 2026-12-10
+
+Exclude GM Command `chatgpt/campaign-accessibility` (#49) as independent tabletop migration source: essential conclusion designation implements GM-06; canonical GM-06 and destination Investigation.md both preserve minimum two independent routes, preference for three, and destination preserves independent prerequisite and obvious evidence requirements. UI accessibility changes remain in software. Exclude Publisher `feature/publisher-workspace` (#3) as independent tabletop migration source: package specification, publishing pipeline and templates reviewed; twelve-title preset is superseded by canonical F29 publication revisions. No manuscript or gameplay authority inferred. Reopen either exclusion if branch changes or authority conflict arises.
+
+Remaining supplemental branches: GM `claude/project-thread-4j5hxc` (player-facing encounter disclosure comparison), `claude/project-thread-sfetx8` (legacy supplier provenance), `inventory-block-5-completion` (Proposed playtest stock defaults and economic reconciliation), `inventory-marketplace-integration` (transaction procedure authority). No unmerged software behavior promoted to canonical rules. Cumulative 194 exclusions of 205; four supplemental and four original divergent branches plus three original open PRs remain. No gameplay files changed.
+
+### Supplier and economic authority checkpoint — 2026-12-10
+
+Canonical main supplier-branches.json read and parsed: 15 chains, 78 settlements. supplier-master-inventories.json read and parsed: 15 inventories, 176 local item records. GM Command `claude/project-thread-sfetx8` (#78) remains a legacy provenance reference, not a canonical supplier authority; exclude its interface and legacy directory as independent rules sources, retain provenance until item-level reconciliation. F18 main confirms the general paper exchange procedure; GM Command `inventory-marketplace-integration` (#82) remains supplemental pending order/return detail review. `inventory-block-5-completion` (#86) contains Proposed stock policy; no promotion or copying of unapproved defaults. `claude/project-thread-4j5hxc` (#85) remains pending disclosure comparison; GM-02 read but does not establish parity with the application-specific visibility projection. No new unconditional branch exclusions claimed; count remains 194 of 205. No gameplay files changed.
