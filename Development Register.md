@@ -6,8 +6,8 @@ Single Integrated Development Plan register. Use this file for status and approv
 
 - **Mechanical baseline:** `738be8485fd271fb879d111704902dc27a101525`. Mechanical Rules Freeze active.
 - **Assessment record:** `acc44d5e2bb07fca2e58edac2e603fe396134551`.
-- **Current stage:** Stage A and IDP-10/11 closed. Universal implementation complete. See [Stage C evidence](#stage-c-evidence) for the outstanding verification record. Stage B remains suspended. Stage C setting work remains open.
-- **IDP-16:** cleanup complete. Hold extraction for Stage C evidence reconciliation and separate owner authorization. Blackbox remains authoritative. Neither extraction nor Quick Start has begun here.
+- **Current stage:** Stage A and IDP-10/11 closed. Universal implementation complete. See [Stage C evidence](#stage-c-evidence) for the recovered verification record. Stage B remains suspended. Stage C setting work remains open.
+- **IDP-16:** cleanup complete. Hold extraction for formal Stage C universal closure and separate owner authorization. Blackbox remains authoritative. Neither extraction nor Quick Start has begun here.
 
 ## Approved owner decisions
 
@@ -182,7 +182,7 @@ The owner revised the execution order to put the universal mechanical foundation
 | Order | Stage or milestone | Status |
 |---|---|---|
 | 1 | Stage A, canon stabilization | Closed 2026-12-15 |
-| 2 | Stage C universal work | IDP-10 and IDP-11 closed. IDP-12, IDP-13 universal scope, IDP-14 and the ten reusable portions have a reported pass. [Evidence hold](#stage-c-evidence) on formal dispositions only |
+| 2 | Stage C universal work | IDP-10 and IDP-11 closed. IDP-12, IDP-13 universal scope, IDP-14 and the ten reusable portions have a [recorded PASS](#stage-c-evidence). Formal universal closure remains suspended |
 | 3 | Independent mechanical verification | Comparative audit closed at `1265fbc647924ed0e4fff171955005e07e86e6bf` after Claude verification. See [readiness](Phase%205%20Final%20Readiness%20Record.md). Separate from the Codex Stage C report |
 | 4 | Repository consolidation and cleanup | Complete. [Archive](Archive/) holds Phase 2–4 execution, scenario, walkthrough, matrix and handoff records and the owner reviews. This register controls status. AGENTS.md governs maintenance |
 | 5 | IDP-16, universal foundation extraction into `Cindrix-TTRPG-Foundation` | Not started; needs separate owner authorization; neither foundation repository accessed |
@@ -399,13 +399,13 @@ CGD-042 stays with setting development. All ten dependencies keep their primary 
 
 ## Stage C evidence
 
-**Source and limits.** Jay's Final Development Status Reconciliation reports a consolidated Codex pass against [0fbcccc67487fffdc7002344442ff20e4a8209ec](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/commit/0fbcccc67487fffdc7002344442ff20e4a8209ec). Reported results were 35/35 assessed items, 4/4 decisions, 11/11 walkthroughs, 352/352 occupations and 2/2 templates, with zero substantive deficiencies and zero unauthorized changes. The implementation commit and owner approvals are available. The original verification output was not recovered. The contemporaneous Migration Register entries end at implementation. These totals are attributed to Jay’s report and were not regenerated.
+**Evidence recovered.** Jay supplied the [consolidated Codex verification record](Archive/Stage%20C%20Verification%20Record.md) for `0fbcccc67487fffdc7002344442ff20e4a8209ec`. PASS for the universal scope at that commit. The external SRD comparison remains separately recorded. Evidence recovery does not lift the owner's hold on formal universal development closure.
 
-**Applicability.** The [bounded delta to mechanical closure](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/compare/0fbcccc67487fffdc7002344442ff20e4a8209ec...1265fbc647924ed0e4fff171955005e07e86e6bf) leaves Campaign Management, Occupations and the two GM-17 templates intact. The sole Game Master Rules change is the B05 resource instruction at L261. Character Creation changes only the revision date. Apply the current B05 procedure to CGD-041 and preset guidance. F12B, F19C, R02 and B01–B05 retain their later authority. No identified change displaces the approved presentation or template decisions. Specific walkthrough inputs and outcomes cannot be tied to the delta without their original record.
+**Applicability.** The [bounded delta to mechanical closure](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/compare/0fbcccc67487fffdc7002344442ff20e4a8209ec...1265fbc647924ed0e4fff171955005e07e86e6bf) leaves Campaign Management, Occupations and the two GM-17 templates intact. The sole Game Master Rules change is the B05 resource instruction at L261. Character Creation changes only the revision date. Apply the current B05 procedure to CGD-041 and preset guidance. F12B, F19C, R02 and B01–B05 retain their later authority. No identified change displaces the approved presentation or template decisions. The recovered walkthroughs describe the verified commit only.
 
 **Controlling decisions.** Approved Alternative B with the recorded corrections in [Stage C §§5–6](Archive/Stage%20C%20Owner%20Review.md). D-12-1 governs learning routes and the occupation index, D-13-1 advisory scenario guidance, D-14-1 proportional NPC presentation and D-EF-1 blank templates. Implemented text governs over draft alternatives. No additional design decision identified.
 
-**Administrative disposition.** Implementation stands for IDP-12 (7), IDP-13 (10 assessed dispositions), IDP-14 (8) and the ten reusable portions in the table above. The 35 include deferrals and preserved decisions. Retain the reported pass without certifying the missing original. Attach the prior verdict or its durable locator here to confirm formal package closure and dependency verification. Do not rerun the work. Existing IDP-11 verifications stand.
+**Administrative disposition.** Implementation stands for IDP-12 (7), IDP-13 (10 assessed dispositions), IDP-14 (8) and the ten reusable portions in the table above. The 35 include deferrals and preserved decisions. No package status changed during recovery. Existing IDP-11 verifications stand.
 
 **Reserved scope.** CGD-023 stays in IDP-06. The other nine dependencies retain IDP-09 ownership, including populated ME-01/02. CGD-042 stays in IDP-09. Keep the class 6 occupation ranges and introduction separate from reusable navigation. Stage B retains setting examples and populated histories. The IDP-13 remainder retains WB-015, WB-017/A-03 and OD-10/C-07 framework consolidation and approved names. OD-9 manuscripts follow setting freeze. Preserve all other later-package and prepublication assignments. F36 remains downstream.
 
