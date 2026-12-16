@@ -23,6 +23,242 @@ Dead Zone offers exploration, survival, trade, reconstruction, relationships and
 | Settlement & Reconstruction | Build, grow, repair and organize | Establish or develop a community, facility or shared assets |
 | Civilian & Personal Stories | Pursue family, relationships and livelihoods | A mixed group lives, works and seeks opportunities around a settlement |
 
+## Dead Zone — Player-Facing Campaign Entry Points
+
+**Status:** Provisional brainstorming — subject to collective review and approval.
+
+### Purpose
+
+The following campaign entry points are intended to introduce prospective players to the adventure opportunities available within the Dead Zone era of Blackbox Protocol.
+
+Their primary purpose is to inspire players to imagine characters they would enjoy creating and adventures they would enjoy experiencing with their group.
+
+Dead Zone represents a world that has experienced civilization's collapse but continues to develop through surviving communities, emerging societies, regional economies, political relationships and human adaptation.
+
+Survival remains important, but it should not define every campaign.
+
+These entry points are illustrative rather than restrictive. They do not establish character classes, mandatory campaign structures, occupational restrictions or additional game mechanics.
+
+### Proposed Entry Points
+
+#### 1. Survival Against the Odds
+
+- Wilderness and urban survival.
+- Resource scarcity and environmental hazards.
+- Isolation from established settlements and support networks.
+- Escape from dangerous or hostile circumstances.
+- Survival during natural disasters and medical emergencies.
+- Cooperation, resource management and difficult decisions.
+- Journeys through unfamiliar or dangerous territory.
+
+#### 2. Expeditions and Discovery
+
+- Exploration of abandoned cities, communities and facilities.
+- Discovery and recovery of surviving technology.
+- Recovery of historical records and lost knowledge.
+- Exploration of unfamiliar geographical regions.
+- Rediscovery of isolated communities.
+- Scientific and historical investigations.
+- Expeditions involving specialists from diverse occupational backgrounds.
+
+#### 3. Mysteries and Investigations
+
+- Missing persons and unexplained disappearances.
+- Criminal investigations within established settlements.
+- Suspicious deaths and unresolved historical events.
+- Disputed accounts of events preceding or occurring during the collapse.
+- Corruption, conspiracies and hidden interests.
+- Investigation of recovered documents, records and surviving digital information.
+- Mysteries involving competing settlements, organizations and factions.
+
+#### 4. Military, Security and Mercenary Operations
+
+- Military assignments within surviving or emerging organizations.
+- Independent mercenary and security contracting.
+- Settlement protection and defensive operations.
+- Caravan escorts and protection of trade routes.
+- Personnel and resource recovery.
+- Reconnaissance and regional security assignments.
+- Medical, logistical, intelligence and technical support.
+
+#### 5. Outlaws and Criminal Enterprises
+
+- Banditry and organized criminal activity.
+- Smuggling and illicit commerce.
+- Rival criminal organizations and territorial disputes.
+- Theft, heists and criminal opportunities.
+- Black-market trading and distribution networks.
+- Criminal enterprises operating within or between settlements.
+- Conflicting loyalties, ambitions and consequences.
+
+#### 6. Settlement Building and Reconstruction
+
+- Establishing new settlements and expanding existing communities.
+- Restoring damaged infrastructure and essential services.
+- Developing agricultural and industrial capabilities.
+- Construction, repair and maintenance projects.
+- Establishing localized energy, water and sanitation systems.
+- Community defense, humanitarian assistance and disaster recovery.
+- Developing sustainable communities and regional relationships.
+
+Settlement development should remain an available campaign opportunity rather than an obligation imposed on every group.
+
+#### 7. Trade and Enterprise
+
+- Establishing and operating merchant caravans.
+- Developing commercial relationships between settlements.
+- Establishing shops, workshops and manufacturing operations.
+- Agricultural production and distribution.
+- Recovering, repairing and exchanging valuable goods.
+- Developing trade routes and regional supply networks.
+- Building independent enterprises and commercial reputations.
+
+Trade and enterprise should provide opportunities for adventure, exploration, negotiation, competition and meaningful character advancement rather than merely simulating routine commercial activity.
+
+#### 8. Faction Conflict and Diplomacy
+
+- Competing territorial and political interests.
+- Negotiations between settlements and regional organizations.
+- Establishing alliances and resolving disputes.
+- Intelligence gathering, espionage and covert operations.
+- Resistance movements and rebellion against oppressive authorities.
+- Competition over resources, infrastructure and regional influence.
+- Conflicting loyalties, political ambitions and moral decisions.
+
+Faction participation should remain a player choice. No faction should automatically be presented as universally benevolent or universally hostile without appropriate historical and contextual justification.
+
+#### 9. Ordinary People, Extraordinary Circumstances
+
+- Everyday individuals drawn into unexpected adventures.
+- Unrelated travelers united by shared circumstances.
+- Settlement residents responding to local events.
+- Unexpected discoveries and opportunities.
+- Personal ambitions, relationships and shared challenges.
+- Ordinary occupational and practical skills becoming valuable in extraordinary situations.
+- Groups developing their own identity, reputation and purpose through play.
+
+### Supporting Worldbuilding and Cross-Campaign Elements
+
+The following subjects remain important to Dead Zone but are not currently proposed as independent player-facing campaign entry points.
+
+| **Subject** | **Intended Integration** |
+|---|---|
+| Espionage and intelligence | Faction conflict, military operations, investigations and competing regional interests. |
+| Resistance and rebellion | Faction conflict, political disputes, oppressive authorities and community independence. |
+| Disaster and emergency response | Survival, settlement reconstruction, humanitarian assistance and community recovery. |
+| Salvage and resource recovery | Exploration, trade, reconstruction, survival and commercial opportunities. |
+| Politics, power and influence | Settlement leadership, regional factions, diplomacy and competing interests. |
+| Cybercrime and digital warfare | Investigations, intelligence and criminal activity where surviving technological infrastructure credibly permits them. |
+| Agriculture and manufacturing | Settlement development, commercial enterprise, resource production and regional economies. |
+| Historical research | Exploration, investigations, education and recovery of surviving knowledge. |
+| Humanitarian assistance | Settlement development, emergency response, survival and regional cooperation. |
+
+These subjects should generate adventure opportunities and contribute to a living world without unnecessarily duplicating the primary entry points.
+
+Their exclusion as standalone entry points does not restrict players from pursuing campaigns centered on these activities.
+
+### Dead Zone Era Considerations
+
+Dead Zone should represent the credible historical evolution of the world established during Core and Signal Lost.
+
+The collapse of electrical infrastructure and associated utilities should influence the development of settlements, transportation, communications, agriculture, manufacturing, healthcare and regional economies.
+
+However, infrastructure availability and recovery should vary according to established history, geography, resources, surviving expertise and local circumstances.
+
+Dead Zone should not be portrayed as a universally barren wasteland or a world in which every community remains in a continuous state of emergency.
+
+Worldbuilding should support:
+
+- Established and developing settlements.
+- Surviving and emerging political organizations.
+- Regional cultures and social structures.
+- Independent merchants and settlement-based commercial establishments.
+- Agricultural and industrial development.
+- Trade networks and transportation routes.
+- Uneven technological recovery.
+- Cooperation, competition and conflict between communities.
+- Opportunities for both combat and noncombat characters.
+- Individual ambitions and long-term group accomplishments.
+
+The setting should maintain its grounded, nonfantasy identity while supporting the freedom, exploration and group adventure associated with traditional tabletop roleplaying games.
+
+Dead Zone should develop its own identity through established Blackbox Protocol history rather than reproducing the aesthetics, assumptions or fictional elements of existing post-apocalyptic franchises.
+
+Characters should be able to influence the world without being required to save or rebuild civilization.
+
+### Player-Facing Publication Presentation
+
+Each entry point should eventually receive an engaging player-facing description of approximately 200 words, extending toward 300 words where additional explanation is beneficial.
+
+The descriptions should communicate:
+
+- What makes the adventure experience exciting.
+- What kinds of characters players could create.
+- What characters could accomplish together.
+- Why characters might become involved.
+- How different occupations, skills and competencies could contribute, including noncombat roles.
+- How much freedom players have in pursuing their objectives.
+- How the experience could develop into an ongoing campaign.
+
+These considerations are internal editorial guidelines rather than mandatory headings within the published descriptions.
+
+The completed section should appear early in the primary Dead Zone player-facing publication, before detailed character creation guidance or references to shared character creation rules.
+
+The substantive descriptions should also be suitable for inclusion in the SRD, with commercial publications benefiting from additional artwork and publication design.
+
+The final publication format remains subject to the collective review of the proposed Blackbox Protocol publishing strategy.
+
+### Development Boundaries
+
+- Utilize existing rules, mechanics, occupations, skills and competencies.
+- Do not introduce new mechanics through campaign entry point development.
+- Support both directed campaigns and open sandbox play.
+- Prioritize group-based tabletop gameplay.
+- Consider solo gameplay separately during later development.
+- Preserve player freedom and avoid mandatory party compositions.
+- Maintain established historical and geographical continuity.
+- Respect established canon and date-specific disclosure restrictions.
+- Preserve the ambiguity surrounding the ultimate cause of civilization's collapse.
+- Review all nine candidates collectively before establishing final publication content.
+
+These nine entry points represent the current brainstorming selection for Dead Zone and are not an exhaustive definition of the adventures possible within Blackbox Protocol.
+
+### Illustrative Starting Group Applications
+
+#### Campaign-First Groups
+
+Players may agree upon an established campaign premise before creating their characters.
+
+Examples include:
+
+- A merchant caravan operating between settlements.
+- A security or mercenary company accepting regional contracts.
+- An expedition recovering historical knowledge or surviving technology.
+- A group establishing or developing a settlement.
+- Representatives pursuing diplomatic relationships between communities.
+- Independent investigators resolving local mysteries.
+- A criminal enterprise pursuing opportunities within a regional economy.
+
+Characters should possess backgrounds and capabilities appropriate to the agreed premise, including credible supporting roles.
+
+#### Character-First Groups
+
+Players may independently create characters without establishing a predetermined group identity or campaign objective.
+
+For example, a hunter, mechanic, medical practitioner, trader and former soldier may encounter one another at a settlement market, during a journey or through an unexpected local event.
+
+Their initial cooperation may develop into a commercial venture, expedition, security company, settlement project or another collective pursuit.
+
+The group may also remain independent, accepting opportunities as they arise without establishing a formal organization.
+
+#### Continuing Group Experience
+
+Groups should have opportunities to develop lasting relationships, reputations, assets, commercial interests, affiliations and shared ambitions through existing campaign procedures.
+
+Campaigns may evolve naturally between the proposed entry points as characters encounter new opportunities and circumstances.
+
+These examples are illustrative and do not establish mandatory starting conditions, group compositions, campaign structures or additional mechanics.
+
 ## Starting groups
 
 - Campaign-first: a trade caravan, settlement founding group, exploration team or other agreed premise should have plausible membership and roles; actual capabilities and access follow the existing rules. Do not impose a mandatory checklist of occupations.
