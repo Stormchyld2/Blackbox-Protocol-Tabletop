@@ -13,3 +13,7 @@ Upon effective publication, permission for truthful plain-text compatibility sta
 ## Owner reaffirmation — 2026-12-17
 
 This remains a **separate pre-release trademark and compatibility policy**, not part of the CC BY 4.0 copyright grant. The owner approved preparation of branding, compatibility, attribution and scope boundaries, **not activation**. Verify trademark rights and any required legal review before adopting effective permission language. This policy cannot forbid lawful nominative use or otherwise override applicable trademark law.
+
+## Rights holder and contact — owner declaration 2026-12-17
+
+The owner identifies **Jason Williams** personally as the designated Blackbox rights holder; **Cindrix** is the publishing imprint, not presumed separate owner. Proposed licensing/brand-permission contact: **licensing@blackboxprotocol-ttrpg.com**, pending operational verification. Trademark ownership, use, clearance and any registration remain subject to review; this designation does not establish trademark registration or activate badge permissions.
