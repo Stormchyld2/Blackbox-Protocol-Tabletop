@@ -191,7 +191,7 @@ These unresolved distinctions help explain later arguments over emergency deploy
 
 - Existing anchors: 1962 origins, 1963–1969 studies, 1970s legal disputes, central office closure and dormant architecture, limited Cindrix commercial lineage, 1991 principal divergence.
 - New working details: six fictional named studies/exchanges/reviews (LG-01–03, LG-05–07) and four foundational biographies. LG-04 is existing evidence, expanded without fixing authorship. Dates and roles were checked against the existing source chronology.
-- Duplicate-name correction: provisional early planner Adrian Mercer renamed Graham Ellison in Core GM Secret History §3.1 and §16. Cindrix CEO Adrian Mercer remains unchanged. No relationship to the Heritage Mercers is inferred.
+- Duplicate-name correction: provisional early planner Adrian Mercer renamed Graham Ellison in Core GM Secret History §3.1 and §16. Cindrix CEO Adrian Renshaw remains unchanged. No relationship to the Heritage Mercers is inferred.
 - Exact country membership in the 1991 coalition, treaty provisions, national rival programs, specific sites, legal authorities and later operational consequences remain for their owning phases. No real person is assigned invented conduct.
 - No collapse trajectory, new mechanics, global command system or operational Continuity Zero is established.
 - Sources: Core GM Secret History §§2–4, 10, 16; Core Alternate History Part I; 01A global history; 05C founder history; HW-02 institutional history; HW-01 audit; F01/F02 and AGENTS. This is fictional expansion using the existing historical context, not an external historical fact-check. Full cross-corpus name and chronology audit remains HW-18.
