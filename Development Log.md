@@ -70,3 +70,43 @@ Chronological record of actual development work. Append dated entries to this si
 
 - Owner requested elimination of numbered groups and retention of only practical tabletop content. Expanded 129 shared-term definitions across 2,146 original retailer rows in `Inventory/Equipment Catalogue.md`; removed group column and lookup section. Direct columns now state condition, item type/load distinction, GM approval, optional purchase terms and special notes. Common estimate, F17/F21 condition/repair and ordinary equipment rules appear once, not in every item. Retained relevant vehicle/profile/availability review, proposed statuses and GM restrictions; optional tax/delivery/tier terms remain only for campaigns using the existing paper procedure. Literal battery group-size product names preserved. Updated `Development/Development Register.md`.
 - Commit `fd5c6f7caa165f3bb8d47a9d47e4bf608a184d97`: exact parity of seven pre-existing listing fields for 2,146 rows and 69 tables, every formerly referenced group accounted for, 129 lookups removed, seven GM-only boundary pairs unchanged, remaining description/setting/recovered sections identical. Prepublication and main readback matched both blobs; scoped diff only catalogue and register. No mechanics, prices, identities, classifications or phase changed. No separate Codex session, CI or human playtest claimed. Broader catalogue disclosure and source reconciliation remain as previously recorded.
+
+## 2026-12-17 · History restoration checkpoint · Codex
+
+Jay authorized approved historical recovery from `c7802a998b21f92d883dadb69f96e56fb7d1db89`, separate restricted review of proposals and ambiguous material, and requested handoff to Claude. Content commit `1f1deb4c93560be1a069c4a6867986e65b41a3ba` on `69bd51f126f10fd612190e596d286700492aff2b` restores passages, corrects references and records provisional dispositions. **Incomplete.** No new approvals or mechanical changes.
+
+Changed paths
+
+- `Archive/Migration History/History Source Dispositions.md`
+- `Archive/Owner Decisions/History Restoration Proposals.md`
+- `Canon Authority Record.md`
+- `Development/Development Register.md`
+- `History/Core/GLOBAL-EVENTS-PUBLIC.md`
+- `History/Core/HISTORICAL-TIMELINE-PUBLIC.md`
+- `History/Core/Regional/G01-REGIONAL-OVERVIEW.md`
+- `History/Core/Regional/G01-US-PUBLIC-HISTORY.md`
+- `History/Core/Regional/G02-REGIONAL-OVERVIEW.md`
+- `History/Core/Regional/G03-GY-PUBLIC-HISTORY.md`
+- `History/Core/Regional/G03-REGIONAL-OVERVIEW.md`
+- `History/Core/Regional/G03-SR-PUBLIC-HISTORY.md`
+- `History/Dead-Zone/08A-DEAD-ZONE-REGIONAL-FORMATION.md`
+- `History/Dead-Zone/DZ-INF-INFRASTRUCTURE-AND-RECONSTRUCTION.md`
+- `History/Dead-Zone/DZ-INF-REGIONAL-SETTLEMENT-REGISTER.md`
+- `History/GM-Classified/00-MASTER-HISTORICAL-TIMELINE.md`
+- `History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md`
+- `History/GM-Classified/05C-HALDEN-INSTITUTE-AND-CINDRIX-ORIGINS-GM.md`
+- `History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md`
+- `History/GM-Classified/CORE-SETTING-CANON-DECISIONS.md`
+- `History/GM-Classified/Core History GM Companion.md`
+- `History/GM-Classified/Corporate History GM Companion.md`
+- `History/GM-Classified/Dead Zone History GM Companion.md`
+- `History/GM-Classified/HERITAGE-RANCH-AND-SETTLEMENT-THREE-ERA-HISTORY.md`
+- `History/GM-Classified/HW-10-CLASSIFIED-OPERATIONS-INITIAL-OUTLINE-GM.md`
+- `History/Reference/ENCYCLOPEDIC-HISTORY-STANDARD.md`
+- `History/Reference/GLOBAL-HISTORY-PROGRAM.md`
+- `History/Shared/01A-GLOBAL-EVENTS-IN-DEPTH.md`
+- `History/Signal-Lost/07A-SIGNAL-LOST-HISTORY-IN-DEPTH.md`
+
+Readback covered the 136 source paths, 23 authority rows, 23 leadership rows, 21 region descriptions, 214 event identifiers and 13 approved quotations. The 170 review excerpts were checked against the original line ranges. These are review entries, not 170 independent decisions. All 1,040 active History links and anchors resolved in the local check. GM markers balance and no new public links into GM history were found. One unrelated pre-existing GM-02 anchor in the Development Register is stale. Diff whitespace check passed.
+
+Claude handoff outstanding. Verify unmatched and partial passages, especially mixed approvals, material inside the ten excluded sources, original audience restrictions and proposals absent from the review set. The original 82-file subset has not been separately identified. Do not infer semantic completeness from the correspondence table. Jay alone resolves conflicts. Preserve subsequent rulings and do not import administrative records into History.
