@@ -741,20 +741,20 @@ Record the item once with its location and supported mass. A planning total cann
 
 ## EQ-146 — distinct kit versions
 
-Keep these records separate. The older proposal and the DR-17 bundle use the same ID. Owner decision OD-23 (2026-12-17): keeping both records, with the DR-17 bundle and the older proposal each retaining its own recorded status, is approved; values marked provisional stay provisional.
+Keep these records separate. The older proposal and the DR-17 bundle use the same ID. Owner decisions OD-23 and OD-24 (2026-12-17): both source records are retained separately; the active DR-17 bundle's specified values and four components are final game values, while the earlier conflicting EQ-146 proposal remains Proposed and inactive.
 
-### DR-17 — Approved bundle, provisional values as marked
+### DR-17 — Approved bundle, values finalized under OD-24
 
 - **ID** — EQ-146
 - **Name** — Veterinary field kit
 - **Kind** — bundled kit
-- **Status** — approved by the project owner 2026-12-09 (DR-17); values provisional where marked
+- **Status** — approved 2026-12-09 (DR-17); specified values finalized by owner 2026-12-17 (OD-24)
 - **Purchasable Unit** — one kit
 - **Components Purchasable Separately** — No
 - **Weight Oz** — 60
-- **Weight Status** — provisional assumption (sum of the documented component assumptions); not a measurement
+- **Weight Status** — final game value (sum of the four approved component values); not a physical measurement
 - **Labor Hours** — 9
-- **Labor Hours Status** — provisional assumption (sum of the documented component assumptions); not a measurement
+- **Labor Hours Status** — final game value (sum of the four approved component values); not a physical measurement
 - **Dollar Price** — $40–$120 (catalogue reference 8000 cents)
 - **Dollar Price Status** — game-reference estimate, set under author decision D-P2-01 (2026-12-13)
 - **Dollar Price Rationale** — the earlier proposal's recorded range ($60–$180 for 96 oz) scaled to the bundle's 60 oz gives $37.50–$112.50, rounded to $40–$120. It sits between the first aid kit ($25–$75) and the trauma kit ($60–$180), with the same one-to-three spread. The reference price is the midpoint. Applies to Core and Signal Lost; Signal Lost market states apply as for other goods. Dead Zone stays 5.62 BVU
@@ -769,10 +769,10 @@ Keep these records separate. The older proposal and the DR-17 bundle use the sam
 
 | Item | Weight Oz | Labor Hours | Status | Catalogue Product |
 |---|---|---|---|---|
-| halter and lead | 24 | 2 | provisional assumption | No |
-| hoof pick and trimming nippers | 16 | 3 | provisional assumption | No |
-| large-animal dosing syringe and drench tube | 10 | 3 | provisional assumption | No |
-| examination gloves (consumable, 10 pairs) | 10 | 1 | provisional assumption | No |
+| halter and lead | 24 | 2 | final game value (OD-24) | No |
+| hoof pick and trimming nippers | 16 | 3 | final game value (OD-24) | No |
+| large-animal dosing syringe and drench tube | 10 | 3 | final game value (OD-24) | No |
+| examination gloves (consumable, 10 pairs) | 10 | 1 | final game value (OD-24) | No |
 
 #### Distinct From
 
@@ -1058,7 +1058,7 @@ Required skill (typical): Resource Management. Default availability C/C/C.
 | EQ-143 | Spare parts bundle (generic) | repair supplies | C/C/C | 5 lb | $20–$100 | Game-reference estimate, 2026-11-25; Assorted general repair supplies |
 | EQ-144 | Medicine bundle (assorted) | trade good | C/R/Ra | 1 lb | $30–$100 | Game-reference estimate, 2026-11-25; Abstract assorted medical trade supplies |
 | EQ-145 | Fuel (small lot) | trade good | C/R/Ra | 6 lb 8 oz | $3–$6 | Game-reference estimate, 2026-11-25; One gallon of fuel with lightweight container allowance |
-| EQ-146 | Veterinary field kit | animal care only; no medication | C/C/C | 3 lb 12 oz | $40–$120 | Game-reference estimate, 2026-12-13 (D-P2-01); DR-17 bundle, provisional components |
+| EQ-146 | Veterinary field kit | animal care only; no medication | C/C/C | 3 lb 12 oz | $40–$120 | Game-reference estimate, 2026-12-13 (D-P2-01); DR-17 bundle, component values finalized OD-24 |
 
 
 
