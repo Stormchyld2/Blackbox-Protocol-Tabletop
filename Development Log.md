@@ -138,3 +138,5 @@ Task: complete the emergency History restoration from Codex checkpoint `b13a332`
 - The Q11 quotation decision (HR-090-0017).
 - 05B Seven narratives (HR-049-*) and the reconciliation conditions.
 - Proposal-flagged lines outside the review set (status headers and working-fiction labels, for example in G01-CA, HW-02, HW-06, 05E) remain active as working canon under their original labels. They are not independently approved or rejected.
+
+Commit for the changes above: `23dbabc7440dfe2ebc0323ea577f001889e927c1`. Remote `main` matched it at read-back.
