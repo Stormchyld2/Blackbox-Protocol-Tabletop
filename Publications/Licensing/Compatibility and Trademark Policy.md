@@ -17,3 +17,7 @@ This remains a **separate pre-release trademark and compatibility policy**, not 
 ## Rights holder and contact — owner declaration 2026-12-17
 
 The owner identifies **Jason Williams** personally as the designated Blackbox rights holder; **Cindrix** is the publishing imprint, not presumed separate owner. Proposed licensing/brand-permission contact: **licensing@blackboxprotocol-ttrpg.com**, pending operational verification. Trademark ownership, use, clearance and any registration remain subject to review; this designation does not establish trademark registration or activate badge permissions.
+
+## Licensing email confirmation — owner confirmation 2026-12-17
+
+The owner expressly confirms **licensing@blackboxprotocol-ttrpg.com** is a valid, operational licensing and permissions email address. This supersedes earlier statements in this draft that mailbox setup or verification is pending. The address is approved for inclusion in official licensing and permissions notices, subject to the separate owner-controlled publication/release gate. No license is activated by this confirmation.
