@@ -2,6 +2,8 @@
 
 **GM-only.** Recovered historical source, preserved in full below. Original approval and proposal labels retained; historical cross-references refer to the source repository and have not been remapped.
 
+**Current authority notice (17 December 2026):** This file reproduces an earlier historical source verbatim for provenance. Its statements that the Halden family roster, legal ownership vehicles, or institute schools are open/proposed reflect the original source date and are **not current canon status**. The owner has adopted the full GM-only 05D dossier; consult `History/GM-Classified/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md` for current authority and `Archive/Superseded Materials/Superseded History - 05D.md` for verified superseded passages. Do not edit the preserved historical text to imply retroactive approval.
+
 Source: https://github.com/Stormchyld2/Blackbox-Protocol/blob/583e8d4fbbb2734ac337be963accbd6841c8ea2d/lore/history-expansion/05C-HALDEN-INSTITUTE-AND-CINDRIX-ORIGINS-GM.md
 
 ---
