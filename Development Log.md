@@ -182,3 +182,7 @@ FMJ/JHP storefront records restored (catalogue GM-only block) with prices from t
 ## 2026-12-17 · Owner decisions OD-14 to OD-17 · Claude
 
 Recorded in the Development Register and Migration Register; one classification sentence added to the FMJ/JHP section of `Inventory/Equipment Catalogue.md`. No values, IDs or prices changed; SRD untouched. Closes ME-01/ME-02 targeted recovery only. Outstanding: SRD synchronization (deferred, OD-17); the overall mechanical migration is not complete.
+
+## 2026-12-17 · Remaining mechanical migration, Phases 1 and 2 · Claude
+
+Baseline `5549203`. Sets A and B (215 Core products, 181 Dead Zone IDs) were already recovered by Finding 004 on 2026-12-16 and re-verified against the JSON catalogues (IDs, prices, weights, 2,360 listings, 2,966 supplier links). Sets C and D: restored 65 source adaptation examples (`Occupations.md`) and 347 source practice rows (`Advancement and Training.md`); the Proposed D7 stand-ins are retained, not active. Also updated: Migration Register, Freeze Record. Verified: generator reproduces all 287 existing adaptation entries; 1,369 of 1,370 practice rows equal the source (O-283 G-099 is a pre-existing approved correction); no stand-in line lost; `git diff --check` clean. Outstanding: Phases 3 to 7 not performed; owner confirmation of the source-versus-stand-in decision and audience review of six flagged entries. Not complete.

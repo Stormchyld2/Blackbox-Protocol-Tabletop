@@ -8751,14 +8751,20 @@ A missing person's digital contact history is unavailable; reconcile voluntary w
 
 ### O-002 · Criminal Detective
 
-**Proposed** (added 2026-12-13 under D7).
-
-Laboratory support is gone; weigh a case on witness accounts and surviving items and state what stays unproven.
+An old case lacks its original laboratory reports; distinguish documented facts from unresolved claims in surviving files.
 
 - **Forensics** — BP · unfamiliar SL application · -15 · 3 milestones
 - **Basis** — BP-trained unfamiliar SL Forensics reference (Section 5.3 table)
-- **Feasibility** — Without a second source the case stays open; missing sources limit the result.
-- **Milestone** — Present a fictional case finding with its limits stated, reviewed by an experienced investigator.
+- **Feasibility** — Without laboratory testing, some claims stay unresolved; the gap limits conclusions rather than adding to the deficit.
+- **Milestone** — Produce a cold-case review separating proven facts from open questions, reviewed by an experienced senior detective.
+
+> **Proposed stand-in (added 2026-12-13 under D7), not active; retained for provenance.** Superseded by the source record above, restored 2026-12-17.
+> Laboratory support is gone; weigh a case on witness accounts and surviving items and state what stays unproven.
+>
+> - **Forensics** — BP · unfamiliar SL application · -15 · 3 milestones
+> - **Basis** — BP-trained unfamiliar SL Forensics reference (Section 5.3 table)
+> - **Feasibility** — Without a second source the case stays open; missing sources limit the result.
+> - **Milestone** — Present a fictional case finding with its limits stated, reviewed by an experienced investigator.
 
 ### O-003 · Intelligence Analyst
 
@@ -8771,14 +8777,20 @@ Conflicting regional reports replace standardized feeds; produce a confidence-ra
 
 ### O-004 · Forensic Investigator
 
-**Proposed** (added 2026-12-13 under D7).
-
-No laboratory will answer; record a fictional scene and separate observation from inference.
+Laboratory services are unavailable; document observable evidence and explicitly defer conclusions requiring testing.
 
 - **Forensics** — BP · unfamiliar SL application · -15 · 3 milestones
 - **Basis** — BP-trained unfamiliar SL Forensics reference (Section 5.3 table)
-- **Feasibility** — Items that cannot be examined stay unexplained.
-- **Milestone** — Deliver a scene record a second reviewer can follow, reviewed by an experienced examiner.
+- **Feasibility** — Without testing, many conclusions must wait; equipment limits the result rather than adding to the deficit.
+- **Milestone** — Produce a scene report that clearly separates observations from untested inferences, reviewed by an experienced examiner.
+
+> **Proposed stand-in (added 2026-12-13 under D7), not active; retained for provenance.** Superseded by the source record above, restored 2026-12-17.
+> No laboratory will answer; record a fictional scene and separate observation from inference.
+>
+> - **Forensics** — BP · unfamiliar SL application · -15 · 3 milestones
+> - **Basis** — BP-trained unfamiliar SL Forensics reference (Section 5.3 table)
+> - **Feasibility** — Items that cannot be examined stay unexplained.
+> - **Milestone** — Deliver a scene record a second reviewer can follow, reviewed by an experienced examiner.
 
 ### O-005 · Investigative Journalist
 
@@ -8845,25 +8857,37 @@ Inventory software is lost; reconcile paper stock counts and distinguish shortag
 
 ### O-012 · Missing Persons Specialist
 
-**Proposed** (added 2026-12-13 under D7).
-
-Paper traces are fragmentary and old; rebuild a fictional timeline from what people remember.
+Displaced families have inconsistent registration details; reconcile voluntary records while preserving uncertainty.
 
 - **Forensics** — SL · unfamiliar DZ application · -5 · 1 milestone
 - **Basis** — SL-trained with documented SL methods: max(0, DZ 20 - SL 15) for Forensics (Section 5.3)
-- **Feasibility** — With no independent accounts the timeline stays uncertain.
-- **Milestone** — Present a timeline that marks each uncertain step, reviewed by an experienced investigator.
+- **Feasibility** — If families decline to register, records stay incomplete; consent limits the work rather than adding to the deficit.
+- **Milestone** — Reunite a fictional family through reconciled records, reviewed by an experienced tracing officer.
+
+> **Proposed stand-in (added 2026-12-13 under D7), not active; retained for provenance.** Superseded by the source record above, restored 2026-12-17.
+> Paper traces are fragmentary and old; rebuild a fictional timeline from what people remember.
+>
+> - **Forensics** — SL · unfamiliar DZ application · -5 · 1 milestone
+> - **Basis** — SL-trained with documented SL methods: max(0, DZ 20 - SL 15) for Forensics (Section 5.3)
+> - **Feasibility** — With no independent accounts the timeline stays uncertain.
+> - **Milestone** — Present a timeline that marks each uncertain step, reviewed by an experienced investigator.
 
 ### O-013 · Settlement Investigator
 
-**Proposed** (added 2026-12-13 under D7).
+A dispute has no surviving formal case file; assemble mutually acknowledged facts without assuming judicial authority.
 
-A settlement disputes what happened; learn how its people record and recall events before drawing a finding.
+- **Forensics** — DZ · local unfamiliar context · -10 · 2 milestones
+- **Basis** — The GM judges investigative method transfers, but the settlement's customs of proof and testimony must be learned before findings are accepted.
+- **Feasibility** — If parties refuse to acknowledge any facts, no common record can be built; consent limits the work rather than adding to the deficit.
+- **Milestone** — Produce an agreed statement of facts for a dispute that the council uses, reviewed by a respected council member.
 
-- **Forensics** — DZ · local unfamiliar context · -5 · 1 milestone
-- **Basis** — GM-assessed minor contextual deficit: native practice does not yet cover this local context
-- **Feasibility** — Without residents willing to talk, no finding is possible.
-- **Milestone** — Give a finding the settlement can check, reviewed by a local arbiter.
+> **Proposed stand-in (added 2026-12-13 under D7), not active; retained for provenance.** Superseded by the source record above, restored 2026-12-17.
+> A settlement disputes what happened; learn how its people record and recall events before drawing a finding.
+>
+> - **Forensics** — DZ · local unfamiliar context · -5 · 1 milestone
+> - **Basis** — GM-assessed minor contextual deficit: native practice does not yet cover this local context
+> - **Feasibility** — Without residents willing to talk, no finding is possible.
+> - **Milestone** — Give a finding the settlement can check, reviewed by a local arbiter.
 
 ### O-014 · Independent Investigator
 
@@ -8930,14 +8954,20 @@ Federal institutional support is absent; distinguish documented past authority f
 
 ### O-021 · Tactical Police Officer
 
-**Proposed** (added 2026-12-13 under D7).
-
-Central dispatch is gone; keep a fictional community response team informed by message runners and logs.
+Specialist support is unavailable; refer a fictional crisis to available qualified services and document limitations.
 
 - **Communications** — BP · unfamiliar SL application · -15 · 3 milestones
 - **Basis** — BP-trained unfamiliar SL Communications reference (Section 5.3 table)
-- **Feasibility** — Messages that never arrive leave the picture incomplete.
-- **Milestone** — Run one fictional incident log with confirmed handoffs, reviewed by an experienced coordinator.
+- **Feasibility** — If no qualified services exist to refer to, the officer must document the gap; capacity limits the response rather than adding to the deficit.
+- **Milestone** — Produce a referral map of surviving qualified services and use it in a drill, reviewed by an experienced crisis coordinator.
+
+> **Proposed stand-in (added 2026-12-13 under D7), not active; retained for provenance.** Superseded by the source record above, restored 2026-12-17.
+> Central dispatch is gone; keep a fictional community response team informed by message runners and logs.
+>
+> - **Communications** — BP · unfamiliar SL application · -15 · 3 milestones
+> - **Basis** — BP-trained unfamiliar SL Communications reference (Section 5.3 table)
+> - **Feasibility** — Messages that never arrive leave the picture incomplete.
+> - **Milestone** — Run one fictional incident log with confirmed handoffs, reviewed by an experienced coordinator.
 
 ### O-022 · Corrections Officer
 
@@ -9067,91 +9097,139 @@ Without satellite positioning or a battalion operations net, the former infantry
 
 ### O-036 · Military Officer
 
-**Proposed** (added 2026-12-13 under D7).
+With headquarters communications gone, the officer must turn an ad hoc group of former soldiers and civilians into an organization whose authority rests on consent rather than rank.
 
-Automated supply records stop; keep a fictional unit's welfare stores on paper.
+- **Leadership** — BP · unfamiliar SL application · -5 · 1 milestone
+- **Basis** — BP-trained unfamiliar SL Leadership reference (Section 5.3 table)
+- **Feasibility** — If no group is willing to accept coordination, the leadership application cannot be attempted at all; refusal is a narrative fact, not an extra modifier.
+- **Milestone** — Run a facilitated planning meeting where civilian volunteers agree roles without invoking rank, documented by an observer's notes and the group's own assignment list.
 
-- **Resource Management** — BP · unfamiliar SL application · -10 · 2 milestones
-- **Basis** — BP-trained unfamiliar SL Resource Management reference (Section 5.3 table)
-- **Feasibility** — Stores that were never counted cannot be planned.
-- **Milestone** — Close a month of paper accounts that reconcile, reviewed by an experienced administrator.
+> **Proposed stand-in (added 2026-12-13 under D7), not active; retained for provenance.** Superseded by the source record above, restored 2026-12-17.
+> Automated supply records stop; keep a fictional unit's welfare stores on paper.
+>
+> - **Resource Management** — BP · unfamiliar SL application · -10 · 2 milestones
+> - **Basis** — BP-trained unfamiliar SL Resource Management reference (Section 5.3 table)
+> - **Feasibility** — Stores that were never counted cannot be planned.
+> - **Milestone** — Close a month of paper accounts that reconcile, reviewed by an experienced administrator.
 
 ### O-037 · Special Operations Veteran
 
-**Proposed** (added 2026-12-13 under D7).
-
-Scheduled rest, supplies and support disappear; plan a sustainable fictional workload for a long civilian relief effort.
-
-- **Endurance** — BP · unfamiliar SL application · -5 · 1 milestone
-- **Basis** — BP-trained unfamiliar SL Endurance reference (Section 5.3 table)
-- **Feasibility** — No plan removes the need for food and rest.
-- **Milestone** — Complete a fictional week of relief work within the plan, reviewed by an experienced supervisor.
-
-### O-038 · Military Intelligence Specialist
-
-**Proposed** (added 2026-12-13 under D7).
-
-Shared databases are unavailable; assess conflicting fictional reports and state confidence.
-
-- **Research** — BP · unfamiliar SL application · -15 · 3 milestones
-- **Basis** — BP-trained unfamiliar SL Research reference (Section 5.3 table)
-- **Feasibility** — Unchecked reports stay low confidence.
-- **Milestone** — Deliver a confidence-rated summary used for civilian planning, reviewed by an experienced analyst.
-
-### O-039 · Military Engineer
-
-**Proposed** (added 2026-12-13 under D7).
-
-Contracted materials never arrive; revise a fictional shelter plan around salvaged stock.
-
-- **Construction** — BP · unfamiliar SL application · -5 · 1 milestone
-- **Basis** — BP-trained unfamiliar SL Construction reference (Section 5.3 table)
-- **Feasibility** — Unsound stock cannot be planned into use.
-- **Milestone** — Submit a revised plan that passes an independent fictional check, reviewed by an experienced builder.
-
-### O-040 · Military Communications Specialist
-
-**Proposed** (added 2026-12-13 under D7).
-
-Networked services fail; organize a fictional message schedule with paper logs.
-
-- **Communications** — BP · unfamiliar SL application · -15 · 3 milestones
-- **Basis** — BP-trained unfamiliar SL Communications reference (Section 5.3 table)
-- **Feasibility** — A message with no receipt is not confirmed.
-- **Milestone** — Keep an accurate log across a fictional week, reviewed by an experienced operator.
-
-### O-041 · Military Logistics Specialist
-
-**Proposed** (added 2026-12-13 under D7).
-
-Electronic tracking is gone; reconcile fictional relief shipments by hand.
-
-- **Resource Management** — BP · unfamiliar SL application · -10 · 2 milestones
-- **Basis** — BP-trained unfamiliar SL Resource Management reference (Section 5.3 table)
-- **Feasibility** — Missing manifests leave quantities unknown.
-- **Milestone** — Reconcile two fictional shipments and list the gaps, reviewed by an experienced logistician.
-
-### O-042 · Military Medic
-
-**Proposed** (added 2026-12-13 under D7).
-
-Referral and resupply are unreliable; keep a fictional care record and decide what must be referred.
+Supply lines have collapsed, so the veteran's casualty care must rely on improvised dressings and splints instead of a standard issue medical kit.
 
 - **Medicine** — BP · unfamiliar SL application · -10 · 2 milestones
 - **Basis** — BP-trained unfamiliar SL Medicine reference (Section 5.3 table)
-- **Feasibility** — Unavailable equipment makes a task unavailable, not merely harder.
-- **Milestone** — Complete a simulated case record with a sound referral decision, reviewed by a qualified assessor.
+- **Feasibility** — If no sterile dressings or clean water exist at all, wound care that requires them is unavailable; improvising does not substitute for absent sterile supplies.
+- **Milestone** — Demonstrate improvised splinting and pressure dressing on a manikin under a first aid instructor's checklist, then apply the method in a separate field scenario.
 
-### O-043 · Military Aviation Specialist
+> **Proposed stand-in (added 2026-12-13 under D7), not active; retained for provenance.** Superseded by the source record above, restored 2026-12-17.
+> Scheduled rest, supplies and support disappear; plan a sustainable fictional workload for a long civilian relief effort.
+>
+> - **Endurance** — BP · unfamiliar SL application · -5 · 1 milestone
+> - **Basis** — BP-trained unfamiliar SL Endurance reference (Section 5.3 table)
+> - **Feasibility** — No plan removes the need for food and rest.
+> - **Milestone** — Complete a fictional week of relief work within the plan, reviewed by an experienced supervisor.
 
-**Proposed** (added 2026-12-13 under D7).
+### O-038 · Military Intelligence Specialist
 
-Scheduled traffic ends; coordinate a fictional civilian relief timetable by intermittent messages.
+Digital databases and imagery feeds are unavailable; the analyst must assess regional threats from traveller interviews, handwritten logs and conflicting rumours.
+
+- **Research** — BP · unfamiliar SL application · -15 · 3 milestones
+- **Basis** — BP-trained unfamiliar SL Research reference (Section 5.3 table)
+- **Feasibility** — When no sources of any kind can be gathered, assessment is unavailable rather than penalised; analysis cannot proceed on nothing.
+- **Milestone** — Produce a graded assessment from paper sources and interviews, with every claim tied to a source and reliability rating, reviewed by a competent assessor.
+
+> **Proposed stand-in (added 2026-12-13 under D7), not active; retained for provenance.** Superseded by the source record above, restored 2026-12-17.
+> Shared databases are unavailable; assess conflicting fictional reports and state confidence.
+>
+> - **Research** — BP · unfamiliar SL application · -15 · 3 milestones
+> - **Basis** — BP-trained unfamiliar SL Research reference (Section 5.3 table)
+> - **Feasibility** — Unchecked reports stay low confidence.
+> - **Milestone** — Deliver a confidence-rated summary used for civilian planning, reviewed by an experienced analyst.
+
+### O-039 · Military Engineer
+
+Engineering supply depots are gone, so a field crossing must be designed around salvaged timber and recovered steel of unknown grade.
+
+- **Construction** — BP · unfamiliar DZ application · -10 · 2 milestones
+- **Basis** — BP-trained unfamiliar DZ Construction reference (Section 5.3 table)
+- **Feasibility** — If load-bearing members cannot be tested or identified at all, the crossing is unavailable until material testing is possible; no penalty substitutes for unknown capacity.
+- **Milestone** — Design and supervise a small salvaged-timber footbridge with documented load estimates, inspected by a qualified engineer before use.
+
+> **Proposed stand-in (added 2026-12-13 under D7), not active; retained for provenance.** Superseded by the source record above, restored 2026-12-17.
+> Contracted materials never arrive; revise a fictional shelter plan around salvaged stock.
+>
+> - **Construction** — BP · unfamiliar SL application · -5 · 1 milestone
+> - **Basis** — BP-trained unfamiliar SL Construction reference (Section 5.3 table)
+> - **Feasibility** — Unsound stock cannot be planned into use.
+> - **Milestone** — Submit a revised plan that passes an independent fictional check, reviewed by an experienced builder.
+
+### O-040 · Military Communications Specialist
+
+Commercial networks fail and the specialist must rebuild communications with mixed civilian handheld radios that use unfamiliar channel plans.
 
 - **Communications** — BP · unfamiliar SL application · -15 · 3 milestones
 - **Basis** — BP-trained unfamiliar SL Communications reference (Section 5.3 table)
-- **Feasibility** — Unconfirmed arrivals cannot be scheduled.
-- **Milestone** — Keep a timetable and receipt log that agree, reviewed by an experienced coordinator.
+- **Feasibility** — Without any working transmitter or power, communication by radio is unavailable; the deficit applies only once equipment exists.
+- **Milestone** — Establish and log a working mixed-equipment net between three stations, with a written channel plan checked by an experienced operator.
+
+> **Proposed stand-in (added 2026-12-13 under D7), not active; retained for provenance.** Superseded by the source record above, restored 2026-12-17.
+> Networked services fail; organize a fictional message schedule with paper logs.
+>
+> - **Communications** — BP · unfamiliar SL application · -15 · 3 milestones
+> - **Basis** — BP-trained unfamiliar SL Communications reference (Section 5.3 table)
+> - **Feasibility** — A message with no receipt is not confirmed.
+> - **Milestone** — Keep an accurate log across a fictional week, reviewed by an experienced operator.
+
+### O-041 · Military Logistics Specialist
+
+The supply chain has broken and the specialist must manage a shelter stockpile with handwritten ledgers and no resupply schedule.
+
+- **Resource Management** — BP · unfamiliar SL application · -10 · 2 milestones
+- **Basis** — BP-trained unfamiliar SL Resource Management reference (Section 5.3 table)
+- **Feasibility** — If the stockpile itself has been destroyed or seized, there is nothing to manage; the task is unavailable rather than penalized.
+- **Milestone** — Reconcile a full paper stock count against a consumption forecast and present a rationing plan accepted by an experienced reviewer.
+
+> **Proposed stand-in (added 2026-12-13 under D7), not active; retained for provenance.** Superseded by the source record above, restored 2026-12-17.
+> Electronic tracking is gone; reconcile fictional relief shipments by hand.
+>
+> - **Resource Management** — BP · unfamiliar SL application · -10 · 2 milestones
+> - **Basis** — BP-trained unfamiliar SL Resource Management reference (Section 5.3 table)
+> - **Feasibility** — Missing manifests leave quantities unknown.
+> - **Milestone** — Reconcile two fictional shipments and list the gaps, reviewed by an experienced logistician.
+
+### O-042 · Military Medic
+
+Evacuation to hospital is impossible, so the medic must provide prolonged field care for several days with limited monitoring equipment.
+
+- **Medicine** — BP · unfamiliar SL application · -10 · 2 milestones
+- **Basis** — BP-trained unfamiliar SL Medicine reference (Section 5.3 table)
+- **Feasibility** — Interventions needing missing drugs or equipment are unavailable; the Medicine deficit applies only to feasible care under unfamiliar conditions.
+- **Milestone** — Complete a supervised prolonged-care simulation with recorded observations every few hours and a handover note assessed by a qualified clinician.
+
+> **Proposed stand-in (added 2026-12-13 under D7), not active; retained for provenance.** Superseded by the source record above, restored 2026-12-17.
+> Referral and resupply are unreliable; keep a fictional care record and decide what must be referred.
+>
+> - **Medicine** — BP · unfamiliar SL application · -10 · 2 milestones
+> - **Basis** — BP-trained unfamiliar SL Medicine reference (Section 5.3 table)
+> - **Feasibility** — Unavailable equipment makes a task unavailable, not merely harder.
+> - **Milestone** — Complete a simulated case record with a sound referral decision, reviewed by a qualified assessor.
+
+### O-043 · Military Aviation Specialist
+
+Air traffic services and parts supply cease; the specialist must coordinate a helicopter landing zone for medical evacuation using improvised markings and handheld radios.
+
+- **Communications** — BP · unfamiliar SL application · -15 · 3 milestones
+- **Basis** — BP-trained unfamiliar SL Communications reference (Section 5.3 table)
+- **Feasibility** — If no aircraft is available, the landing zone task is moot; absence of aircraft is a feasibility fact rather than a penalty.
+- **Milestone** — Run a rehearsal landing zone exercise with marked hazards, wind indication and radio procedure, evaluated by a qualified aircrew member.
+
+> **Proposed stand-in (added 2026-12-13 under D7), not active; retained for provenance.** Superseded by the source record above, restored 2026-12-17.
+> Scheduled traffic ends; coordinate a fictional civilian relief timetable by intermittent messages.
+>
+> - **Communications** — BP · unfamiliar SL application · -15 · 3 milestones
+> - **Basis** — BP-trained unfamiliar SL Communications reference (Section 5.3 table)
+> - **Feasibility** — Unconfirmed arrivals cannot be scheduled.
+> - **Milestone** — Keep a timetable and receipt log that agree, reviewed by an experienced coordinator.
 
 ### O-044 · National Guard Service Member
 
@@ -9164,36 +9242,54 @@ State command structures dissolve; a former Guard member trained in organized di
 
 ### O-045 · Military Crisis Coordinator
 
-**Proposed** (added 2026-12-13 under D7).
-
-No chain of authority remains; win agreement for a fictional relief plan among independent groups.
+Established interagency frameworks have vanished; the coordinator must negotiate shared priorities among independent settlements whose leaders owe nothing to former structures.
 
 - **Leadership** — SL · unfamiliar DZ application · -5 · 1 milestone
 - **Basis** — SL-trained with documented SL methods: max(0, DZ 10 - SL 5) for Leadership (Section 5.3)
-- **Feasibility** — A group that will not meet cannot be committed.
-- **Milestone** — Record an agreement the groups accept, reviewed by a local mediator.
+- **Feasibility** — Where settlement leaders refuse to meet, coordination is unavailable; persuasion attempts follow ordinary social rules.
+- **Milestone** — Facilitate a multi-settlement planning session resulting in a signed resource-sharing schedule, witnessed by participating leaders.
+
+> **Proposed stand-in (added 2026-12-13 under D7), not active; retained for provenance.** Superseded by the source record above, restored 2026-12-17.
+> No chain of authority remains; win agreement for a fictional relief plan among independent groups.
+>
+> - **Leadership** — SL · unfamiliar DZ application · -5 · 1 milestone
+> - **Basis** — SL-trained with documented SL methods: max(0, DZ 10 - SL 5) for Leadership (Section 5.3)
+> - **Feasibility** — A group that will not meet cannot be committed.
+> - **Milestone** — Record an agreement the groups accept, reviewed by a local mediator.
 
 ### O-046 · Independent Security Contractor
 
-**Proposed** (added 2026-12-13 under D7).
+Contracts and payment systems collapse; the former contractor must negotiate barter terms for guarding a settlement storehouse.
 
-Contracts and radio schedules lapse; agree how a settlement's watch passes messages.
+- **Resource Management** — SL · unfamiliar DZ application · -5 · 1 milestone
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 15 - SL 10) for Resource Management (Section 5.3)
+- **Feasibility** — Without anything to guard or anyone offering terms, the task cannot arise; the deficit only affects feasible arrangements.
+- **Milestone** — Draft and negotiate a barter-based guard agreement with clear duties and payment, accepted by both parties and reviewed by an experienced trader.
 
-- **Communications** — SL · unfamiliar DZ application · -5 · 1 milestone
-- **Basis** — SL-trained with documented SL methods: max(0, DZ 20 - SL 15) for Communications (Section 5.3)
-- **Feasibility** — Without willing relays, messages stop.
-- **Milestone** — Run a fictional message handoff the settlement accepts, reviewed by a local coordinator.
+> **Proposed stand-in (added 2026-12-13 under D7), not active; retained for provenance.** Superseded by the source record above, restored 2026-12-17.
+> Contracts and radio schedules lapse; agree how a settlement's watch passes messages.
+>
+> - **Communications** — SL · unfamiliar DZ application · -5 · 1 milestone
+> - **Basis** — SL-trained with documented SL methods: max(0, DZ 20 - SL 15) for Communications (Section 5.3)
+> - **Feasibility** — Without willing relays, messages stop.
+> - **Milestone** — Run a fictional message handoff the settlement accepts, reviewed by a local coordinator.
 
 ### O-047 · Military Support Specialist
 
-**Proposed** (added 2026-12-13 under D7).
-
-Spare parts are scarce; decide what a settlement can keep running and what to set aside.
+Parts suppliers disappear and the specialist must keep a settlement generator running by cannibalising unfamiliar civilian equipment.
 
 - **Mechanics** — SL · unfamiliar DZ application · -5 · 1 milestone
 - **Basis** — SL-trained with documented SL methods: max(0, DZ 10 - SL 5) for Mechanics (Section 5.3)
-- **Feasibility** — A missing part cannot be replaced by skill.
-- **Milestone** — Record a verified repair or referral on a fictional machine, reviewed by an experienced mechanic.
+- **Feasibility** — If no compatible parts can be found, the repair is unavailable regardless of skill; feasibility is checked first.
+- **Milestone** — Restore a generator using adapted salvaged parts under supervision, with a written record of substitutions inspected by a qualified mechanic.
+
+> **Proposed stand-in (added 2026-12-13 under D7), not active; retained for provenance.** Superseded by the source record above, restored 2026-12-17.
+> Spare parts are scarce; decide what a settlement can keep running and what to set aside.
+>
+> - **Mechanics** — SL · unfamiliar DZ application · -5 · 1 milestone
+> - **Basis** — SL-trained with documented SL methods: max(0, DZ 10 - SL 5) for Mechanics (Section 5.3)
+> - **Feasibility** — A missing part cannot be replaced by skill.
+> - **Milestone** — Record a verified repair or referral on a fictional machine, reviewed by an experienced mechanic.
 
 ### O-048 · Civil Defense Coordinator
 
@@ -9215,14 +9311,20 @@ A trade caravan brings a restored regional radio network with formal procedures 
 
 ### O-050 · Militia Officer
 
-**Proposed** (added 2026-12-13 under D7).
+Militia members arrive from several settlements with incompatible drill customs, forcing the officer to lead a mixed force under unfamiliar norms.
 
-An unfamiliar neighboring settlement uses its own signals and customs; learn them before relying on reports.
+- **Leadership** — DZ · local unfamiliar context · -5 · 1 milestone
+- **Basis** — GM-assessed minor contextual deficit: core leadership practice is native, only the cross-settlement customs are unfamiliar
+- **Feasibility** — If a contingent refuses joint command, coordination with them is unavailable; it is not a penalty.
+- **Milestone** — Lead a joint drill with a written common procedure accepted by each contingent leader and reviewed afterwards.
 
-- **Communications** — DZ · local unfamiliar context · -5 · 1 milestone
-- **Basis** — GM-assessed minor contextual deficit: native practice does not yet cover this local context
-- **Feasibility** — Untaught signals cannot be read.
-- **Milestone** — Exchange and confirm a fictional report with the neighbors, reviewed by their messenger.
+> **Proposed stand-in (added 2026-12-13 under D7), not active; retained for provenance.** Superseded by the source record above, restored 2026-12-17.
+> An unfamiliar neighboring settlement uses its own signals and customs; learn them before relying on reports.
+>
+> - **Communications** — DZ · local unfamiliar context · -5 · 1 milestone
+> - **Basis** — GM-assessed minor contextual deficit: native practice does not yet cover this local context
+> - **Feasibility** — Untaught signals cannot be read.
+> - **Milestone** — Exchange and confirm a fictional report with the neighbors, reviewed by their messenger.
 
 ### O-051 · Frontier Scout
 
@@ -9262,25 +9364,37 @@ A group of recently arrived pre-collapse survivors expects classroom methods and
 
 ### O-055 · Physician
 
-**Proposed** (added 2026-12-13 under D7).
-
-Tests and records are unavailable; reason through a simulated case and state what remains unknown.
+Laboratory services stop and the physician must diagnose a spreading fever in a shelter using history, examination and bedside observation alone.
 
 - **Medicine** — BP · unfamiliar SL application · -10 · 2 milestones
 - **Basis** — BP-trained unfamiliar SL Medicine reference (Section 5.3 table)
-- **Feasibility** — Without needed equipment, some care is unavailable.
-- **Milestone** — Submit a simulated case with referral limits, reviewed by a qualified assessor.
+- **Feasibility** — Treatments that depend on unavailable drugs remain unavailable; the deficit affects only diagnosis and care that can actually be performed.
+- **Milestone** — Diagnose three simulated shelter cases using clinical criteria without laboratory support, with reasoning documented and reviewed by an experienced clinician.
+
+> **Proposed stand-in (added 2026-12-13 under D7), not active; retained for provenance.** Superseded by the source record above, restored 2026-12-17.
+> Tests and records are unavailable; reason through a simulated case and state what remains unknown.
+>
+> - **Medicine** — BP · unfamiliar SL application · -10 · 2 milestones
+> - **Basis** — BP-trained unfamiliar SL Medicine reference (Section 5.3 table)
+> - **Feasibility** — Without needed equipment, some care is unavailable.
+> - **Milestone** — Submit a simulated case with referral limits, reviewed by a qualified assessor.
 
 ### O-056 · Surgeon
 
-**Proposed** (added 2026-12-13 under D7).
-
-Theatre support is unreliable; decide in simulation which fictional cases can be taken and which must be referred.
+Hospital theatres close and the surgeon must perform wound debridement in a converted school room with improvised lighting and limited sterilization.
 
 - **Medicine** — BP · unfamiliar SL application · -10 · 2 milestones
 - **Basis** — BP-trained unfamiliar SL Medicine reference (Section 5.3 table)
-- **Feasibility** — No decision makes missing facilities available.
-- **Milestone** — Defend a fictional capacity and referral decision, reviewed by a qualified assessor.
+- **Feasibility** — Operations requiring general anaesthesia, blood products or imaging remain unavailable without them; austere surgery is limited to procedures feasible with what exists.
+- **Milestone** — Complete a supervised debridement simulation in an improvised theatre layout, with sterility checklist and outcome note reviewed by a qualified surgeon.
+
+> **Proposed stand-in (added 2026-12-13 under D7), not active; retained for provenance.** Superseded by the source record above, restored 2026-12-17.
+> Theatre support is unreliable; decide in simulation which fictional cases can be taken and which must be referred.
+>
+> - **Medicine** — BP · unfamiliar SL application · -10 · 2 milestones
+> - **Basis** — BP-trained unfamiliar SL Medicine reference (Section 5.3 table)
+> - **Feasibility** — No decision makes missing facilities available.
+> - **Milestone** — Defend a fictional capacity and referral decision, reviewed by a qualified assessor.
 
 ### O-057 · Nurse
 
@@ -9329,25 +9443,37 @@ Psychiatric medications become scarce and the psychiatrist must manage patients 
 
 ### O-062 · Medical Examiner
 
-**Proposed** (added 2026-12-13 under D7).
-
-Laboratory confirmation is gone; report a fictional case's findings and their limits.
+No morgue or refrigeration exists; the examiner must establish cause of death in the field using external examination and witness accounts.
 
 - **Forensics** — BP · unfamiliar SL application · -15 · 3 milestones
 - **Basis** — BP-trained unfamiliar SL Forensics reference (Section 5.3 table)
-- **Feasibility** — Unconfirmed points stay open.
-- **Milestone** — Write a simulated report a second assessor accepts, reviewed by a qualified assessor.
+- **Feasibility** — Internal examination and toxicology are unavailable without facilities; the deficit applies to feasible external examination.
+- **Milestone** — Complete a documented field examination of a simulated case with findings reviewed by a qualified pathologist.
+
+> **Proposed stand-in (added 2026-12-13 under D7), not active; retained for provenance.** Superseded by the source record above, restored 2026-12-17.
+> Laboratory confirmation is gone; report a fictional case's findings and their limits.
+>
+> - **Forensics** — BP · unfamiliar SL application · -15 · 3 milestones
+> - **Basis** — BP-trained unfamiliar SL Forensics reference (Section 5.3 table)
+> - **Feasibility** — Unconfirmed points stay open.
+> - **Milestone** — Write a simulated report a second assessor accepts, reviewed by a qualified assessor.
 
 ### O-063 · Dentist
 
-**Proposed** (added 2026-12-13 under D7).
-
-Appointment and imaging systems fail; prioritize fictional patients and record referrals.
+Powered dental equipment fails and the dentist must manage toothache and infection using hand instruments and limited anaesthetic.
 
 - **Medicine** — BP · unfamiliar SL application · -10 · 2 milestones
 - **Basis** — BP-trained unfamiliar SL Medicine reference (Section 5.3 table)
-- **Feasibility** — Without instruments, some care is unavailable.
-- **Milestone** — Complete a simulated clinic day record, reviewed by a qualified assessor.
+- **Feasibility** — Without anaesthetic, procedures requiring it are unavailable; the deficit applies to feasible hand-instrument care.
+- **Milestone** — Perform supervised hand-instrument treatments on simulators with documented technique, assessed by a qualified dentist.
+
+> **Proposed stand-in (added 2026-12-13 under D7), not active; retained for provenance.** Superseded by the source record above, restored 2026-12-17.
+> Appointment and imaging systems fail; prioritize fictional patients and record referrals.
+>
+> - **Medicine** — BP · unfamiliar SL application · -10 · 2 milestones
+> - **Basis** — BP-trained unfamiliar SL Medicine reference (Section 5.3 table)
+> - **Feasibility** — Without instruments, some care is unavailable.
+> - **Milestone** — Complete a simulated clinic day record, reviewed by a qualified assessor.
 
 ### O-064 · Veterinary Physician
 
@@ -9360,14 +9486,20 @@ Veterinary drug supply ends and the vet must treat livestock disease using husba
 
 ### O-065 · Medical Laboratory Technician
 
-**Proposed** (added 2026-12-13 under D7).
-
-Automated analysis stops; decide which fictional results can still be trusted.
+Automated analysers fail and the technician must perform manual blood counts and urine tests with a microscope and reagent strips.
 
 - **Science** — BP · unfamiliar SL application · -10 · 2 milestones
 - **Basis** — BP-trained unfamiliar SL Science reference (Section 5.3 table)
-- **Feasibility** — A result with no quality check is not reportable.
-- **Milestone** — Keep a simulated result log with rejected items justified, reviewed by a qualified assessor.
+- **Feasibility** — Tests requiring missing reagents remain unavailable; the deficit affects manual methods that can actually be performed.
+- **Milestone** — Perform manual counts on reference slides within tolerance, checked by a qualified laboratory scientist.
+
+> **Proposed stand-in (added 2026-12-13 under D7), not active; retained for provenance.** Superseded by the source record above, restored 2026-12-17.
+> Automated analysis stops; decide which fictional results can still be trusted.
+>
+> - **Science** — BP · unfamiliar SL application · -10 · 2 milestones
+> - **Basis** — BP-trained unfamiliar SL Science reference (Section 5.3 table)
+> - **Feasibility** — A result with no quality check is not reportable.
+> - **Milestone** — Keep a simulated result log with rejected items justified, reviewed by a qualified assessor.
 
 ### O-066 · Field Medic
 
@@ -9416,14 +9548,20 @@ Settlement life replaces acute crisis with long-term grief and resentment, so th
 
 ### O-071 · Public Health Specialist
 
-**Proposed** (added 2026-12-13 under D7).
-
-District reporting ends; compare what neighboring settlements observe.
+Settlements lack laboratories, so the specialist must track disease through symptom-based case definitions and handwritten reports from runners.
 
 - **Science** — SL · unfamiliar DZ application · -5 · 1 milestone
 - **Basis** — SL-trained with documented SL methods: max(0, DZ 15 - SL 10) for Science (Section 5.3)
-- **Feasibility** — Settlements that keep no record cannot be compared.
-- **Milestone** — Present a summary with uncertainty stated, reviewed by an experienced health organizer.
+- **Feasibility** — Confirmatory testing is unavailable without a laboratory; the deficit applies only to symptom-based surveillance that can actually be run.
+- **Milestone** — Operate a symptom-based surveillance system for a simulated settlement and present a trend report reviewed by an experienced epidemiologist.
+
+> **Proposed stand-in (added 2026-12-13 under D7), not active; retained for provenance.** Superseded by the source record above, restored 2026-12-17.
+> District reporting ends; compare what neighboring settlements observe.
+>
+> - **Science** — SL · unfamiliar DZ application · -5 · 1 milestone
+> - **Basis** — SL-trained with documented SL methods: max(0, DZ 15 - SL 10) for Science (Section 5.3)
+> - **Feasibility** — Settlements that keep no record cannot be compared.
+> - **Milestone** — Present a summary with uncertainty stated, reviewed by an experienced health organizer.
 
 ### O-072 · Emergency Pharmacist
 
@@ -9517,25 +9655,37 @@ The settlement doubles in size within a season and the specialist must plan sani
 
 ### O-082 · Biologist
 
-**Proposed** (added 2026-12-13 under D7).
-
-Instruments and journals are unavailable; record field observations on paper.
+Laboratory culture media and incubators are gone, so the biologist must identify a contaminating organism in a water supply from field signs and a hand microscope.
 
 - **Science** — BP · unfamiliar SL application · -10 · 2 milestones
 - **Basis** — BP-trained unfamiliar SL Science reference (Section 5.3 table)
-- **Feasibility** — An observation that cannot be repeated stays tentative.
-- **Milestone** — Submit a reproducible fictional observation record, reviewed by an experienced scientist.
+- **Feasibility** — Tests that need missing reagents or incubators cannot be run; their absence limits options rather than adding a penalty.
+- **Milestone** — Identify contamination in two sample sets using only field methods and a hand lens or simple microscope, with results checked against a reference by a competent biologist.
+
+> **Proposed stand-in (added 2026-12-13 under D7), not active; retained for provenance.** Superseded by the source record above, restored 2026-12-17.
+> Instruments and journals are unavailable; record field observations on paper.
+>
+> - **Science** — BP · unfamiliar SL application · -10 · 2 milestones
+> - **Basis** — BP-trained unfamiliar SL Science reference (Section 5.3 table)
+> - **Feasibility** — An observation that cannot be repeated stays tentative.
+> - **Milestone** — Submit a reproducible fictional observation record, reviewed by an experienced scientist.
 
 ### O-083 · Chemist
 
-**Proposed** (added 2026-12-13 under D7).
-
-Supply and analysis services stop; judge which fictional claims the surviving records support.
+Commercial reagent supply ends, and the chemist must test well water for nitrates and heavy metals using improvised reagents and visual colour comparison.
 
 - **Science** — BP · unfamiliar SL application · -10 · 2 milestones
 - **Basis** — BP-trained unfamiliar SL Science reference (Section 5.3 table)
-- **Feasibility** — Unsupported claims stay unproven.
-- **Milestone** — Deliver a supported conclusion with limits, reviewed by an experienced scientist.
+- **Feasibility** — Analyses that require unavailable instruments or reagents cannot be performed; the deficit applies only to improvised methods that are actually feasible.
+- **Milestone** — Validate an improvised colour test against known standards with documented error ranges, reviewed by a competent analytical chemist.
+
+> **Proposed stand-in (added 2026-12-13 under D7), not active; retained for provenance.** Superseded by the source record above, restored 2026-12-17.
+> Supply and analysis services stop; judge which fictional claims the surviving records support.
+>
+> - **Science** — BP · unfamiliar SL application · -10 · 2 milestones
+> - **Basis** — BP-trained unfamiliar SL Science reference (Section 5.3 table)
+> - **Feasibility** — Unsupported claims stay unproven.
+> - **Milestone** — Deliver a supported conclusion with limits, reviewed by an experienced scientist.
 
 ### O-084 · Physicist
 
@@ -9548,25 +9698,37 @@ The grid fails and the physicist is asked to size a salvaged solar array and bat
 
 ### O-085 · Geologist
 
-**Proposed** (added 2026-12-13 under D7).
+Without published hazard maps or remote sensing, the geologist must assess landslide risk above a settlement from outcrops and field observation alone.
 
-Digital maps are lost; describe a fictional site from paper maps and observation.
+- **Science** — BP · unfamiliar DZ application · -15 · 3 milestones
+- **Basis** — BP-trained unfamiliar DZ Science reference (Section 5.3 table)
+- **Feasibility** — If the slope is inaccessible, direct assessment is unavailable; the geologist may only report what can be observed from a distance.
+- **Milestone** — Produce a field-based hazard map of a slope with evidence notes, reviewed by an experienced geologist.
 
-- **Science** — BP · unfamiliar SL application · -10 · 2 milestones
-- **Basis** — BP-trained unfamiliar SL Science reference (Section 5.3 table)
-- **Feasibility** — Ground never visited stays unassessed.
-- **Milestone** — Submit a site description with uncertainty marked, reviewed by an experienced surveyor.
+> **Proposed stand-in (added 2026-12-13 under D7), not active; retained for provenance.** Superseded by the source record above, restored 2026-12-17.
+> Digital maps are lost; describe a fictional site from paper maps and observation.
+>
+> - **Science** — BP · unfamiliar SL application · -10 · 2 milestones
+> - **Basis** — BP-trained unfamiliar SL Science reference (Section 5.3 table)
+> - **Feasibility** — Ground never visited stays unassessed.
+> - **Milestone** — Submit a site description with uncertainty marked, reviewed by an experienced surveyor.
 
 ### O-086 · Environmental Scientist
 
-**Proposed** (added 2026-12-13 under D7).
+Fuel spills from abandoned depots contaminate a creek, and the scientist must judge how far the plume spreads without laboratory analysis.
 
-Monitoring feeds end; assemble a fictional trend from scattered written records.
+- **Science** — BP · unfamiliar SL application · -10 · 2 milestones
+- **Basis** — BP-trained unfamiliar SL Science reference (Section 5.3 table)
+- **Feasibility** — Quantitative concentration measurement is unavailable without instruments; the deficit applies to qualitative field assessment.
+- **Milestone** — Map the plume using sheen, odour and biological indicators at marked stations, with findings checked by a competent environmental scientist.
 
-- **Research** — BP · unfamiliar SL application · -15 · 3 milestones
-- **Basis** — BP-trained unfamiliar SL Research reference (Section 5.3 table)
-- **Feasibility** — Gaps in the record cannot be filled by inference alone.
-- **Milestone** — Present a trend with its gaps shown, reviewed by an experienced scientist.
+> **Proposed stand-in (added 2026-12-13 under D7), not active; retained for provenance.** Superseded by the source record above, restored 2026-12-17.
+> Monitoring feeds end; assemble a fictional trend from scattered written records.
+>
+> - **Research** — BP · unfamiliar SL application · -15 · 3 milestones
+> - **Basis** — BP-trained unfamiliar SL Research reference (Section 5.3 table)
+> - **Feasibility** — Gaps in the record cannot be filled by inference alone.
+> - **Milestone** — Present a trend with its gaps shown, reviewed by an experienced scientist.
 
 ### O-087 · Meteorologist
 
@@ -9606,36 +9768,54 @@ Refrigeration fails across the city and the food scientist must advise on safe p
 
 ### O-091 · Laboratory Scientist
 
-**Proposed** (added 2026-12-13 under D7).
-
-Controlled conditions are intermittent; decide which fictional work can still give reliable results.
+Power to the laboratory becomes intermittent, and the scientist must reproduce routine assays with manual titration and gravimetric methods instead of automated instruments.
 
 - **Science** — BP · unfamiliar SL application · -10 · 2 milestones
 - **Basis** — BP-trained unfamiliar SL Science reference (Section 5.3 table)
-- **Feasibility** — Uncontrolled runs are not reliable evidence.
-- **Milestone** — Keep a simulated work record with justified rejections, reviewed by an experienced scientist.
+- **Feasibility** — Assays that only a powered instrument can perform remain unavailable; manual substitutes are attempted only where a valid method exists.
+- **Milestone** — Reproduce a standard assay manually on reference material within stated tolerance, with the record reviewed by a competent laboratory scientist.
+
+> **Proposed stand-in (added 2026-12-13 under D7), not active; retained for provenance.** Superseded by the source record above, restored 2026-12-17.
+> Controlled conditions are intermittent; decide which fictional work can still give reliable results.
+>
+> - **Science** — BP · unfamiliar SL application · -10 · 2 milestones
+> - **Basis** — BP-trained unfamiliar SL Science reference (Section 5.3 table)
+> - **Feasibility** — Uncontrolled runs are not reliable evidence.
+> - **Milestone** — Keep a simulated work record with justified rejections, reviewed by an experienced scientist.
 
 ### O-092 · Disaster Scientist
 
-**Proposed** (added 2026-12-13 under D7).
+With regional authorities gone, the scientist must persuade several independent settlements to share flood observations and agree on common warning signs.
 
-No agency collects reports; build a settlement's own record of fictional disruptions.
+- **Resource Management** — SL · unfamiliar DZ application · -5 · 1 milestone
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 15 - SL 10) for Resource Management (Section 5.3)
+- **Feasibility** — Settlements that refuse to share observations simply cannot be included; their refusal limits coverage rather than adding a penalty.
+- **Milestone** — Establish a shared observation log among at least two settlements with agreed thresholds, reviewed by participating leaders and an experienced hazard scientist.
 
-- **Research** — SL · unfamiliar DZ application · -5 · 1 milestone
-- **Basis** — SL-trained with documented SL methods: max(0, DZ 20 - SL 15) for Research (Section 5.3)
-- **Feasibility** — Events nobody records stay unknown.
-- **Milestone** — Present a season's record and its limits, reviewed by a local record keeper.
+> **Proposed stand-in (added 2026-12-13 under D7), not active; retained for provenance.** Superseded by the source record above, restored 2026-12-17.
+> No agency collects reports; build a settlement's own record of fictional disruptions.
+>
+> - **Research** — SL · unfamiliar DZ application · -5 · 1 milestone
+> - **Basis** — SL-trained with documented SL methods: max(0, DZ 20 - SL 15) for Research (Section 5.3)
+> - **Feasibility** — Events nobody records stay unknown.
+> - **Milestone** — Present a season's record and its limits, reviewed by a local record keeper.
 
 ### O-093 · Water Quality Scientist
 
-**Proposed** (added 2026-12-13 under D7).
-
-Testing services are gone; record what can be observed about a fictional water supply and what cannot.
+Test strips and reagents run out in the settlement era, and the scientist must judge water safety with boiling, settling and biological indicators.
 
 - **Science** — SL · unfamiliar DZ application · -5 · 1 milestone
 - **Basis** — SL-trained with documented SL methods: max(0, DZ 15 - SL 10) for Science (Section 5.3)
-- **Feasibility** — Observation alone cannot certify water as safe.
-- **Milestone** — Give a cautious finding with referral limits, reviewed by an experienced water scientist.
+- **Feasibility** — Quantitative testing becomes unavailable once reagents are gone; the deficit applies to indicator-based methods that can actually be used.
+- **Milestone** — Develop an indicator-based water assessment protocol validated against remaining test strips, reviewed by a competent water scientist.
+
+> **Proposed stand-in (added 2026-12-13 under D7), not active; retained for provenance.** Superseded by the source record above, restored 2026-12-17.
+> Testing services are gone; record what can be observed about a fictional water supply and what cannot.
+>
+> - **Science** — SL · unfamiliar DZ application · -5 · 1 milestone
+> - **Basis** — SL-trained with documented SL methods: max(0, DZ 15 - SL 10) for Science (Section 5.3)
+> - **Feasibility** — Observation alone cannot certify water as safe.
+> - **Milestone** — Give a cautious finding with referral limits, reviewed by an experienced water scientist.
 
 ### O-094 · Emergency Epidemiologist
 
@@ -9657,14 +9837,20 @@ Commercial fertilizer disappears and the scientist must maintain yields with com
 
 ### O-096 · Environmental Hazard Specialist
 
-**Proposed** (added 2026-12-13 under D7).
-
-Specialist support never comes; mark fictional areas to avoid from observation and reports.
+The specialist must assess an abandoned chemical plant for a settlement that wants to salvage it, without detection instruments.
 
 - **Science** — SL · unfamiliar DZ application · -5 · 1 milestone
 - **Basis** — SL-trained with documented SL methods: max(0, DZ 15 - SL 10) for Science (Section 5.3)
-- **Feasibility** — An unrecognized hazard stays unrecognized.
-- **Milestone** — Produce a settlement warning record, reviewed by an experienced assessor.
+- **Feasibility** — Areas that cannot be entered safely are unavailable; the specialist reports only what can be observed.
+- **Milestone** — Produce a salvage safety assessment with exclusion zones, reviewed by a competent hazard specialist.
+
+> **Proposed stand-in (added 2026-12-13 under D7), not active; retained for provenance.** Superseded by the source record above, restored 2026-12-17.
+> Specialist support never comes; mark fictional areas to avoid from observation and reports.
+>
+> - **Science** — SL · unfamiliar DZ application · -5 · 1 milestone
+> - **Basis** — SL-trained with documented SL methods: max(0, DZ 15 - SL 10) for Science (Section 5.3)
+> - **Feasibility** — An unrecognized hazard stays unrecognized.
+> - **Milestone** — Produce a settlement warning record, reviewed by an experienced assessor.
 
 ### O-097 · Independent Research Scientist
 
@@ -9695,25 +9881,37 @@ The naturalist accompanies an expedition into coastal marshes whose plants and a
 
 ### O-100 · Agricultural Scientist
 
-**Proposed** (added 2026-12-13 under D7).
+Traders bring a blight that local growers have never seen, and the scientist must diagnose and contain it with no reference collection or laboratory.
 
-A distant settlement's soils and seasons are unfamiliar; learn local records before advising.
+- **Agriculture** — DZ · local unfamiliar context · -5 · 1 milestone
+- **Basis** — GM-assessed minor contextual deficit: disease management practice applies, but the pathogen's symptoms and spread are unfamiliar
+- **Feasibility** — Fields already destroyed cannot be saved; containment applies only to plots still recoverable.
+- **Milestone** — Identify the blight from field symptoms and contain it in one supervised plot, with spread records reviewed by an experienced grower.
 
-- **Agriculture** — DZ · local unfamiliar context · -10 · 2 milestones
-- **Basis** — GM-assessed moderate contextual deficit: native practice does not yet cover this local context
-- **Feasibility** — Advice with no local record is a guess.
-- **Milestone** — Record one fictional season's comparison, reviewed by a local grower.
+> **Proposed stand-in (added 2026-12-13 under D7), not active; retained for provenance.** Superseded by the source record above, restored 2026-12-17.
+> A distant settlement's soils and seasons are unfamiliar; learn local records before advising.
+>
+> - **Agriculture** — DZ · local unfamiliar context · -10 · 2 milestones
+> - **Basis** — GM-assessed moderate contextual deficit: native practice does not yet cover this local context
+> - **Feasibility** — Advice with no local record is a guess.
+> - **Milestone** — Record one fictional season's comparison, reviewed by a local grower.
 
 ### O-101 · Water Scientist
 
-**Proposed** (added 2026-12-13 under D7).
+A neighbouring settlement asks for help with a lowland river supply affected by upstream livestock, very different from the upland springs the scientist knows.
 
-An unfamiliar settlement's water works follow local custom; study them before proposing changes.
+- **Science** — DZ · local unfamiliar context · -5 · 1 milestone
+- **Basis** — GM-assessed minor contextual deficit: treatment knowledge applies, but lowland river contamination patterns are unfamiliar
+- **Feasibility** — If no treatment materials can be obtained, the scientist can only advise boiling; treatment design is otherwise unavailable.
+- **Milestone** — Survey the lowland supply and recommend a treatment plan, validated by test results and reviewed by an experienced water steward.
 
-- **Construction** — DZ · local unfamiliar context · -5 · 1 milestone
-- **Basis** — GM-assessed minor contextual deficit: native practice does not yet cover this local context
-- **Feasibility** — Without access to the works, no judgment is possible.
-- **Milestone** — Submit an inspection record its keepers accept, reviewed by a local builder.
+> **Proposed stand-in (added 2026-12-13 under D7), not active; retained for provenance.** Superseded by the source record above, restored 2026-12-17.
+> An unfamiliar settlement's water works follow local custom; study them before proposing changes.
+>
+> - **Construction** — DZ · local unfamiliar context · -5 · 1 milestone
+> - **Basis** — GM-assessed minor contextual deficit: native practice does not yet cover this local context
+> - **Feasibility** — Without access to the works, no judgment is possible.
+> - **Milestone** — Submit an inspection record its keepers accept, reviewed by a local builder.
 
 ### O-102 · Weather Observer
 
@@ -9735,14 +9933,20 @@ A recovered digital archive becomes readable on a restored computer, but the res
 
 ### O-104 · Anomaly Researcher
 
-**Proposed** (added 2026-12-13 under D7).
+A settlement asks the researcher to assess a site where traders report lights and illness, and ordinary explanations such as gas, contamination or deliberate hoax must be excluded first.
 
-Another region tells of the same events differently; learn its sources before comparing accounts.
+- **Forensics** — DZ · local unfamiliar context · -5 · 1 milestone
+- **Basis** — GM-assessed minor contextual deficit: evidence methods transfer, but industrial contamination traces are unfamiliar to a researcher used to natural sites
+- **Feasibility** — Areas that cannot be entered safely are unavailable; the researcher documents from the perimeter rather than taking a penalty.
+- **Milestone** — Produce a site assessment that tests and records ordinary explanations, reviewed by a competent investigator.
 
-- **Research** — DZ · local unfamiliar context · -10 · 2 milestones
-- **Basis** — GM-assessed moderate contextual deficit: native practice does not yet cover this local context
-- **Feasibility** — Accounts with no independent support stay unverified.
-- **Milestone** — Present a comparison that separates report from evidence, reviewed by a careful skeptic.
+> **Proposed stand-in (added 2026-12-13 under D7), not active; retained for provenance.** Superseded by the source record above, restored 2026-12-17.
+> Another region tells of the same events differently; learn its sources before comparing accounts.
+>
+> - **Research** — DZ · local unfamiliar context · -10 · 2 milestones
+> - **Basis** — GM-assessed moderate contextual deficit: native practice does not yet cover this local context
+> - **Feasibility** — Accounts with no independent support stay unverified.
+> - **Milestone** — Present a comparison that separates report from evidence, reviewed by a careful skeptic.
 
 ### O-105 · Software Developer
 
@@ -9764,14 +9968,20 @@ Internet links fail permanently and the administrator must keep a local network 
 
 ### O-107 · Cybersecurity Analyst
 
-**Proposed** (added 2026-12-13 under D7).
-
-Connected services are gone; keep the integrity of a fictional offline record store.
+Settlements share a fragile radio-linked data network, and the analyst must protect it from tampering using physical controls and community rules instead of security software.
 
 - **Computing** — BP · unfamiliar SL application · -15 · 3 milestones
 - **Basis** — BP-trained unfamiliar SL Computing reference (Section 5.3 table)
-- **Feasibility** — Lost data is not restored by skill.
-- **Milestone** — Verify an isolated fictional record set and document limits, reviewed by an experienced analyst.
+- **Feasibility** — Threats that require unavailable tools to detect remain undetectable; the analyst works with physical and procedural controls only.
+- **Milestone** — Design and implement access rules for the network that a competent reviewer tests against a simulated tampering attempt.
+
+> **Proposed stand-in (added 2026-12-13 under D7), not active; retained for provenance.** Superseded by the source record above, restored 2026-12-17.
+> Connected services are gone; keep the integrity of a fictional offline record store.
+>
+> - **Computing** — BP · unfamiliar SL application · -15 · 3 milestones
+> - **Basis** — BP-trained unfamiliar SL Computing reference (Section 5.3 table)
+> - **Feasibility** — Lost data is not restored by skill.
+> - **Milestone** — Verify an isolated fictional record set and document limits, reviewed by an experienced analyst.
 
 ### O-108 · Telecommunications Technician
 
@@ -9793,14 +10003,20 @@ Replacement parts and service manuals become unobtainable, and the technician mu
 
 ### O-110 · Radio Communications Specialist
 
-**Proposed** (added 2026-12-13 under D7).
-
-Infrastructure relays fail; organize fictional scheduled contacts and logs.
+Repeaters and commercial towers fail, and the specialist must build a regional net using simplex relays and improvised antennas.
 
 - **Communications** — BP · unfamiliar SL application · -15 · 3 milestones
 - **Basis** — BP-trained unfamiliar SL Communications reference (Section 5.3 table)
-- **Feasibility** — An unanswered call is not a delivered message.
-- **Milestone** — Keep a verified contact log, reviewed by an experienced operator.
+- **Feasibility** — Without working transceivers at the relay points, the net cannot be built; missing equipment limits coverage rather than adding to the deficit.
+- **Milestone** — Establish a three-station simplex relay with a written schedule and traffic logs, checked by an experienced operator during a live exercise.
+
+> **Proposed stand-in (added 2026-12-13 under D7), not active; retained for provenance.** Superseded by the source record above, restored 2026-12-17.
+> Infrastructure relays fail; organize fictional scheduled contacts and logs.
+>
+> - **Communications** — BP · unfamiliar SL application · -15 · 3 milestones
+> - **Basis** — BP-trained unfamiliar SL Communications reference (Section 5.3 table)
+> - **Feasibility** — An unanswered call is not a delivered message.
+> - **Milestone** — Keep a verified contact log, reviewed by an experienced operator.
 
 ### O-111 · Digital Intelligence Specialist
 
@@ -9822,14 +10038,20 @@ A settlement wants to restart a small water pumping station whose programmable c
 
 ### O-113 · Emergency Communications Technician
 
-**Proposed** (added 2026-12-13 under D7).
-
-No restoration crews remain; help settlements agree on a message schedule.
+A regional settlement network runs fixed schedules, local codewords and relay etiquette quite unlike the improvised crisis nets the technician knows.
 
 - **Communications** — SL · unfamiliar DZ application · -5 · 1 milestone
 - **Basis** — SL-trained with documented SL methods: max(0, DZ 20 - SL 15) for Communications (Section 5.3)
-- **Feasibility** — A settlement that will not take part cannot be reached.
-- **Milestone** — Confirm a fictional round of messages, reviewed by a local coordinator.
+- **Feasibility** — If no settlement will give the technician a station slot or equipment, operating on the network is unavailable; exclusion is narrative, not a modifier.
+- **Milestone** — Pass traffic correctly on the regional net under its controller's supervision, then independently relay a priority message during a scheduled session.
+
+> **Proposed stand-in (added 2026-12-13 under D7), not active; retained for provenance.** Superseded by the source record above, restored 2026-12-17.
+> No restoration crews remain; help settlements agree on a message schedule.
+>
+> - **Communications** — SL · unfamiliar DZ application · -5 · 1 milestone
+> - **Basis** — SL-trained with documented SL methods: max(0, DZ 20 - SL 15) for Communications (Section 5.3)
+> - **Feasibility** — A settlement that will not take part cannot be reached.
+> - **Milestone** — Confirm a fictional round of messages, reviewed by a local coordinator.
 
 ### O-114 · Offline Systems Administrator
 
@@ -9932,14 +10154,20 @@ A regional network begins broadcasting by radio, and the broadcaster must adapt 
 
 ### O-125 · Civil Engineer
 
-**Proposed** (added 2026-12-13 under D7).
-
-Surveys and contractors are unavailable; inspect a fictional community building and state limits.
+Washouts cut roads after the collapse of public works departments, and the engineer must design temporary crossings using local timber and stone without design codes or testing laboratories.
 
 - **Construction** — BP · unfamiliar SL application · -5 · 1 milestone
 - **Basis** — BP-trained unfamiliar SL Construction reference (Section 5.3 table)
-- **Feasibility** — An unreachable structure cannot be judged.
-- **Milestone** — Submit an inspection record with referral limits, reviewed by an experienced engineer.
+- **Feasibility** — If no suitable materials or labour exist near the washout, the crossing cannot be built; the deficit applies only to designs that are actually achievable.
+- **Milestone** — Design a temporary timber and stone crossing with documented load assumptions, supervise its construction and have it inspected by a qualified engineer.
+
+> **Proposed stand-in (added 2026-12-13 under D7), not active; retained for provenance.** Superseded by the source record above, restored 2026-12-17.
+> Surveys and contractors are unavailable; inspect a fictional community building and state limits.
+>
+> - **Construction** — BP · unfamiliar SL application · -5 · 1 milestone
+> - **Basis** — BP-trained unfamiliar SL Construction reference (Section 5.3 table)
+> - **Feasibility** — An unreachable structure cannot be judged.
+> - **Milestone** — Submit an inspection record with referral limits, reviewed by an experienced engineer.
 
 ### O-126 · Mechanical Engineer
 
@@ -9961,36 +10189,54 @@ The grid collapses and the engineer must design a safe local microgrid joining s
 
 ### O-128 · Structural Engineer
 
-**Proposed** (added 2026-12-13 under D7).
-
-Design tools are offline; decide whether a fictional shelter is fit for continued use.
+Building codes and material grading are gone, and the engineer must assess whether a damaged warehouse can be reused as shelter using only visual inspection and hand calculations.
 
 - **Construction** — BP · unfamiliar SL application · -5 · 1 milestone
 - **Basis** — BP-trained unfamiliar SL Construction reference (Section 5.3 table)
-- **Feasibility** — Missing drawings leave parts unassessed.
-- **Milestone** — Defend a fit, restrict or close judgment, reviewed by an experienced engineer.
+- **Feasibility** — If key members cannot be accessed or identified, a safe assessment is unavailable and the building stays closed; this is a feasibility limit.
+- **Milestone** — Produce a reuse assessment with hand calculations and marked hazards, reviewed by a qualified structural engineer.
+
+> **Proposed stand-in (added 2026-12-13 under D7), not active; retained for provenance.** Superseded by the source record above, restored 2026-12-17.
+> Design tools are offline; decide whether a fictional shelter is fit for continued use.
+>
+> - **Construction** — BP · unfamiliar SL application · -5 · 1 milestone
+> - **Basis** — BP-trained unfamiliar SL Construction reference (Section 5.3 table)
+> - **Feasibility** — Missing drawings leave parts unassessed.
+> - **Milestone** — Defend a fit, restrict or close judgment, reviewed by an experienced engineer.
 
 ### O-129 · Chemical Engineer
 
-**Proposed** (added 2026-12-13 under D7).
-
-Process records stop; decide which fictional operations must stay shut down.
+The engineer must scale down an industrial soap and disinfectant process to batch production in a shelter kitchen without control systems.
 
 - **Science** — BP · unfamiliar SL application · -10 · 2 milestones
 - **Basis** — BP-trained unfamiliar SL Science reference (Section 5.3 table)
-- **Feasibility** — Unverified conditions keep the work closed.
-- **Milestone** — Give a supported shutdown or review decision, reviewed by a qualified assessor.
+- **Feasibility** — Processes requiring unavailable reagents or dangerous pressures are unavailable; the deficit applies to feasible small-batch methods.
+- **Milestone** — Run a supervised small-batch production with quality checks and safety controls, reviewed by a competent chemical engineer.
+
+> **Proposed stand-in (added 2026-12-13 under D7), not active; retained for provenance.** Superseded by the source record above, restored 2026-12-17.
+> Process records stop; decide which fictional operations must stay shut down.
+>
+> - **Science** — BP · unfamiliar SL application · -10 · 2 milestones
+> - **Basis** — BP-trained unfamiliar SL Science reference (Section 5.3 table)
+> - **Feasibility** — Unverified conditions keep the work closed.
+> - **Milestone** — Give a supported shutdown or review decision, reviewed by a qualified assessor.
 
 ### O-130 · Environmental Engineer
 
-**Proposed** (added 2026-12-13 under D7).
-
-Municipal services end; plan a fictional settlement drainage inspection.
+Sewage pumping stations fail across the district, and the engineer must design low-technology sanitation for crowded shelters without power or chemicals.
 
 - **Construction** — BP · unfamiliar SL application · -5 · 1 milestone
 - **Basis** — BP-trained unfamiliar SL Construction reference (Section 5.3 table)
-- **Feasibility** — Without access or records, parts stay uninspected.
-- **Milestone** — Submit an inspection plan and record, reviewed by an experienced engineer.
+- **Feasibility** — If no space or digging labour exists for latrines and soakaways, construction is unavailable; the deficit applies only to buildable options.
+- **Milestone** — Design and supervise a shelter sanitation layout with siting distances and capacity calculations, inspected by a qualified engineer.
+
+> **Proposed stand-in (added 2026-12-13 under D7), not active; retained for provenance.** Superseded by the source record above, restored 2026-12-17.
+> Municipal services end; plan a fictional settlement drainage inspection.
+>
+> - **Construction** — BP · unfamiliar SL application · -5 · 1 milestone
+> - **Basis** — BP-trained unfamiliar SL Construction reference (Section 5.3 table)
+> - **Feasibility** — Without access or records, parts stay uninspected.
+> - **Milestone** — Submit an inspection plan and record, reviewed by an experienced engineer.
 
 ### O-131 · Industrial Engineer
 
@@ -10210,14 +10456,20 @@ Commercial coal and steel stock vanish, and the smith must work with charcoal an
 
 ### O-155 · Locksmith
 
-**Proposed** (added 2026-12-13 under D7).
+Settlement security relies on bars, chains and heavy timber rather than standard locks, so the locksmith must make simple locks from scrap metal.
 
-Supplier parts and records vanish; repair or retire fittings with the owner's documented permission.
+- **Crafting** — BP · unfamiliar DZ application · -10 · 2 milestones
+- **Basis** — BP-trained unfamiliar DZ Crafting reference (Section 5.3 table)
+- **Feasibility** — Without sheet metal, springs or files, lockmaking is unavailable; the deficit applies only once materials and tools can be obtained.
+- **Milestone** — Make a working ward lock and key from scrap metal, fitted to a door and tested by an experienced locksmith or smith.
 
-- **Construction** — BP · unfamiliar SL application · -5 · 1 milestone
-- **Basis** — BP-trained unfamiliar SL Construction reference (Section 5.3 table)
-- **Feasibility** — Without proof of permission, the work is unavailable.
-- **Milestone** — Record an authorized fictional repair or refusal, reviewed by an experienced tradesperson.
+> **Proposed stand-in (added 2026-12-13 under D7), not active; retained for provenance.** Superseded by the source record above, restored 2026-12-17.
+> Supplier parts and records vanish; repair or retire fittings with the owner's documented permission.
+>
+> - **Construction** — BP · unfamiliar SL application · -5 · 1 milestone
+> - **Basis** — BP-trained unfamiliar SL Construction reference (Section 5.3 table)
+> - **Feasibility** — Without proof of permission, the work is unavailable.
+> - **Milestone** — Record an authorized fictional repair or refusal, reviewed by an experienced tradesperson.
 
 ### O-156 · Tailor
 
@@ -10275,14 +10527,20 @@ In the settlement era, the carpenter must build permanent houses meant to last d
 
 ### O-162 · Utility Technician
 
-**Proposed** (added 2026-12-13 under D7).
+No utility remains in the settlement era, and the technician must maintain small community water and power systems built from salvage.
 
-No utility organization remains; agree which fictional services a settlement can maintain.
+- **Electronics** — SL · unfamiliar DZ application · -5 · 1 milestone
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 15 - SL 10) for Electronics (Section 5.3)
+- **Feasibility** — Systems whose failed parts cannot be salvaged or improvised stay out of service; missing parts are a feasibility limit rather than part of the deficit.
+- **Milestone** — Restore a community pump or lighting circuit using salvaged parts with a written fault and repair record, inspected by a competent technician.
 
-- **Construction** — SL · unfamiliar DZ application · -5 · 1 milestone
-- **Basis** — SL-trained with documented SL methods: max(0, DZ 10 - SL 5) for Construction (Section 5.3)
-- **Feasibility** — Missing parts make a service unavailable.
-- **Milestone** — Keep a maintenance record the settlement follows, reviewed by a local builder.
+> **Proposed stand-in (added 2026-12-13 under D7), not active; retained for provenance.** Superseded by the source record above, restored 2026-12-17.
+> No utility organization remains; agree which fictional services a settlement can maintain.
+>
+> - **Construction** — SL · unfamiliar DZ application · -5 · 1 milestone
+> - **Basis** — SL-trained with documented SL methods: max(0, DZ 10 - SL 5) for Construction (Section 5.3)
+> - **Feasibility** — Missing parts make a service unavailable.
+> - **Milestone** — Keep a maintenance record the settlement follows, reviewed by a local builder.
 
 ### O-163 · Salvage Mechanic
 
@@ -10367,14 +10625,20 @@ A trading partner asks for casks to ship oil overseas, requiring tighter constru
 
 ### O-172 · Potter
 
-**Proposed** (added 2026-12-13 under D7).
+A trader asks for glazed food storage jars, requiring glazes the potter has never made safely.
 
-Local clay and fuel behave differently; learn them before promising vessels.
+- **Science** — DZ · local unfamiliar context · -10 · 2 milestones
+- **Basis** — GM-assessed moderate contextual deficit: native pottery is unglazed or ash-glazed, and safe glaze chemistry is unfamiliar
+- **Feasibility** — Without safe glaze materials, glazed food wares are unavailable rather than penalized.
+- **Milestone** — Develop a glaze from tested local materials and fire jars that pass a leach and soak test, reviewed by an experienced potter.
 
-- **Crafting** — DZ · local unfamiliar context · -5 · 1 milestone
-- **Basis** — GM-assessed minor contextual deficit: native practice does not yet cover this local context
-- **Feasibility** — Without a working kiln, no vessels are finished.
-- **Milestone** — Produce an accepted sample, reviewed by a local maker.
+> **Proposed stand-in (added 2026-12-13 under D7), not active; retained for provenance.** Superseded by the source record above, restored 2026-12-17.
+> Local clay and fuel behave differently; learn them before promising vessels.
+>
+> - **Crafting** — DZ · local unfamiliar context · -5 · 1 milestone
+> - **Basis** — GM-assessed minor contextual deficit: native practice does not yet cover this local context
+> - **Feasibility** — Without a working kiln, no vessels are finished.
+> - **Milestone** — Produce an accepted sample, reviewed by a local maker.
 
 ### O-173 · Leatherworker
 
@@ -10405,14 +10669,20 @@ A trader asks for pneumatic-tyred carts using recovered car axles, unlike the wo
 
 ### O-176 · General Mechanic
 
-**Proposed** (added 2026-12-13 under D7).
-
-Another settlement's machines are unfamiliar; learn them from their keepers before repairing.
+A recovered modern tractor with electronic fuel injection arrives, unfamiliar to a mechanic trained on old carbureted engines.
 
 - **Mechanics** — DZ · local unfamiliar context · -10 · 2 milestones
-- **Basis** — GM-assessed moderate contextual deficit: native practice does not yet cover this local context
-- **Feasibility** — Without the keeper's consent or parts, work does not start.
-- **Milestone** — Record a verified fictional repair, reviewed by the keeper.
+- **Basis** — GM-assessed moderate contextual deficit: native mechanical practice predates electronic engine controls
+- **Feasibility** — Without a working control unit or replaceable sensors, the engine cannot be repaired; that is a feasibility limit rather than part of the deficit.
+- **Milestone** — Diagnose and fix a fuel-system fault on the tractor under supervision, documenting each step, then independently trace a second fault.
+
+> **Proposed stand-in (added 2026-12-13 under D7), not active; retained for provenance.** Superseded by the source record above, restored 2026-12-17.
+> Another settlement's machines are unfamiliar; learn them from their keepers before repairing.
+>
+> - **Mechanics** — DZ · local unfamiliar context · -10 · 2 milestones
+> - **Basis** — GM-assessed moderate contextual deficit: native practice does not yet cover this local context
+> - **Feasibility** — Without the keeper's consent or parts, work does not start.
+> - **Milestone** — Record a verified fictional repair, reviewed by the keeper.
 
 ### O-177 · Handyman
 
@@ -10434,14 +10704,20 @@ A trading partner needs precision gauges and measuring tools, demanding accuracy
 
 ### O-179 · Glassworker
 
-**Proposed** (added 2026-12-13 under D7).
+The settlement clinic asks for glass vials and tubes, needing thin, even work the glassworker has never attempted.
 
-Local materials differ; learn how they behave before taking commissions.
+- **Crafting** — DZ · local unfamiliar context · -10 · 2 milestones
+- **Basis** — GM-assessed moderate contextual deficit: native glasswork produces bottles and panes, not fine laboratory pieces
+- **Feasibility** — Without enough fuel to hold the furnace at working temperature for long sessions, fine work is unavailable; bottle and pane work continue without penalty.
+- **Milestone** — Draw tubing and form a set of vials with even walls under supervision, annealed and passed by the clinic's inspection for cracks and seal.
 
-- **Crafting** — DZ · local unfamiliar context · -5 · 1 milestone
-- **Basis** — GM-assessed minor contextual deficit: native practice does not yet cover this local context
-- **Feasibility** — Unsuitable material cannot be used.
-- **Milestone** — Produce an accepted sample, reviewed by a local maker.
+> **Proposed stand-in (added 2026-12-13 under D7), not active; retained for provenance.** Superseded by the source record above, restored 2026-12-17.
+> Local materials differ; learn how they behave before taking commissions.
+>
+> - **Crafting** — DZ · local unfamiliar context · -5 · 1 milestone
+> - **Basis** — GM-assessed minor contextual deficit: native practice does not yet cover this local context
+> - **Feasibility** — Unsuitable material cannot be used.
+> - **Milestone** — Produce an accepted sample, reviewed by a local maker.
 
 ### O-180 · Wilderness Guide
 
@@ -10454,14 +10730,20 @@ Search and rescue services and cell coverage disappear, and the guide must lead 
 
 ### O-181 · Hunter
 
-**Proposed** (added 2026-12-13 under D7).
-
-Services and resupply are gone; plan a fictional seasonal food effort with local permission.
+Ammunition becomes scarce, and the hunter must provide meat through snaring, stalking and close-range methods with few rounds available.
 
 - **Survival** — BP · unfamiliar SL application · -10 · 2 milestones
 - **Basis** — BP-trained unfamiliar SL Survival reference (Section 5.3 table)
-- **Feasibility** — Skill does not create game where there is none.
-- **Milestone** — Record a sustainable fictional season, reviewed by an experienced hunter.
+- **Feasibility** — Without any weapon or snare material, hunting is unavailable; scarcity limits methods rather than adding to the deficit.
+- **Milestone** — Harvest game using low-ammunition methods across distinct outings, with each harvest and method recorded and reviewed by an experienced hunter.
+
+> **Proposed stand-in (added 2026-12-13 under D7), not active; retained for provenance.** Superseded by the source record above, restored 2026-12-17.
+> Services and resupply are gone; plan a fictional seasonal food effort with local permission.
+>
+> - **Survival** — BP · unfamiliar SL application · -10 · 2 milestones
+> - **Basis** — BP-trained unfamiliar SL Survival reference (Section 5.3 table)
+> - **Feasibility** — Skill does not create game where there is none.
+> - **Milestone** — Record a sustainable fictional season, reviewed by an experienced hunter.
 
 ### O-182 · Fisherman
 
@@ -10474,14 +10756,20 @@ Fuel becomes scarce, and the fisherman must fish by rowing, sailing or from shor
 
 ### O-183 · Trapper
 
-**Proposed** (added 2026-12-13 under D7).
-
-Regular licensing and markets end; keep a fictional seasonal record agreed with the community.
+Fur markets and trap suppliers disappear, so the trapper must make snares and deadfalls from salvaged wire and wood to feed a household.
 
 - **Survival** — BP · unfamiliar SL application · -10 · 2 milestones
 - **Basis** — BP-trained unfamiliar SL Survival reference (Section 5.3 table)
-- **Feasibility** — Without agreed limits and permission, the activity is unavailable.
-- **Milestone** — Present a season record the community accepts, reviewed by an experienced trapper.
+- **Feasibility** — Without wire or suitable materials, trap making is limited; scarcity restricts methods rather than adding to the deficit.
+- **Milestone** — Build and run a line of improvised traps with catch records across distinct outings, reviewed by an experienced trapper.
+
+> **Proposed stand-in (added 2026-12-13 under D7), not active; retained for provenance.** Superseded by the source record above, restored 2026-12-17.
+> Regular licensing and markets end; keep a fictional seasonal record agreed with the community.
+>
+> - **Survival** — BP · unfamiliar SL application · -10 · 2 milestones
+> - **Basis** — BP-trained unfamiliar SL Survival reference (Section 5.3 table)
+> - **Feasibility** — Without agreed limits and permission, the activity is unavailable.
+> - **Milestone** — Present a season record the community accepts, reviewed by an experienced trapper.
 
 ### O-184 · Park Ranger
 
@@ -10521,14 +10809,20 @@ Resupply flights, satellite phones and paid porters disappear, and the specialis
 
 ### O-188 · Wilderness Scout
 
-**Proposed** (added 2026-12-13 under D7).
-
-Familiar markers are gone; learn a new district from residents before guiding others.
+Years into the settlement era, roads have washed out and familiar landmarks have collapsed, so the scout must navigate by terrain and hand-drawn charts rather than remembered routes.
 
 - **Navigation** — SL · unfamiliar DZ application · -5 · 1 milestone
 - **Basis** — SL-trained with documented SL methods: max(0, DZ 15 - SL 10) for Navigation (Section 5.3)
-- **Feasibility** — Ground with no guide or map stays uncertain.
-- **Milestone** — Lead a fictional route and record verified positions, reviewed by a local guide.
+- **Feasibility** — Routes cut by floods or ruins remain impassable regardless of navigation skill; the scout reports them rather than taking a penalty.
+- **Milestone** — Scout and chart a new route with dated checkpoints and hazard notes, then guide a party along it, reviewed by an experienced pathfinder.
+
+> **Proposed stand-in (added 2026-12-13 under D7), not active; retained for provenance.** Superseded by the source record above, restored 2026-12-17.
+> Familiar markers are gone; learn a new district from residents before guiding others.
+>
+> - **Navigation** — SL · unfamiliar DZ application · -5 · 1 milestone
+> - **Basis** — SL-trained with documented SL methods: max(0, DZ 15 - SL 10) for Navigation (Section 5.3)
+> - **Feasibility** — Ground with no guide or map stays uncertain.
+> - **Milestone** — Lead a fictional route and record verified positions, reviewed by a local guide.
 
 ### O-189 · Search and Rescue Guide
 
@@ -10631,14 +10925,20 @@ A regional compact requests sawn timber to agreed dimensions, requiring the wood
 
 ### O-200 · Frontier Explorer
 
-**Proposed** (added 2026-12-13 under D7).
+Exploring a ruined city exposes the explorer to collapsing buildings and contamination unlike wilderness terrain.
 
-A distant region's weather and foods are unfamiliar; learn from its residents before extending journeys.
+- **Survival** — DZ · local unfamiliar context · -10 · 2 milestones
+- **Basis** — GM-assessed moderate contextual deficit: native exploration is wilderness-based, and urban ruin hazards are unfamiliar
+- **Feasibility** — Buildings judged unsafe are avoided entirely; collapse or contamination risk limits where the explorer can go rather than adding a penalty.
+- **Milestone** — Explore a defined ruin section with a guide who knows the city, producing a hazard map reviewed by an experienced salvager.
 
-- **Survival** — DZ · local unfamiliar context · -5 · 1 milestone
-- **Basis** — GM-assessed minor contextual deficit: native practice does not yet cover this local context
-- **Feasibility** — Without supplies the journey does not continue.
-- **Milestone** — Complete a fictional journey plan with stop points, reviewed by a local guide.
+> **Proposed stand-in (added 2026-12-13 under D7), not active; retained for provenance.** Superseded by the source record above, restored 2026-12-17.
+> A distant region's weather and foods are unfamiliar; learn from its residents before extending journeys.
+>
+> - **Survival** — DZ · local unfamiliar context · -5 · 1 milestone
+> - **Basis** — GM-assessed minor contextual deficit: native practice does not yet cover this local context
+> - **Feasibility** — Without supplies the journey does not continue.
+> - **Milestone** — Complete a fictional journey plan with stop points, reviewed by a local guide.
 
 ### O-201 · Crop Farmer
 
@@ -10705,14 +11005,20 @@ Commercial foundation, sugar for winter feed and mite treatments disappear, and 
 
 ### O-208 · Agricultural Technician
 
-**Proposed** (added 2026-12-13 under D7).
-
-Testing services stop; compare fictional field records by hand.
+Soil labs and sensor networks fail, and the technician must monitor crops with simple field tests and observation.
 
 - **Science** — BP · unfamiliar SL application · -10 · 2 milestones
 - **Basis** — BP-trained unfamiliar SL Science reference (Section 5.3 table)
-- **Feasibility** — Untested points stay unknown.
-- **Milestone** — Deliver a field record with limits, reviewed by an experienced agronomist.
+- **Feasibility** — Tests needing unavailable reagents or sensors cannot be run; field observation continues without any deficit for those methods.
+- **Milestone** — Run a season of crop monitoring using jar soil tests, plant tissue observation and rain gauges, with records reviewed by an experienced agronomist.
+
+> **Proposed stand-in (added 2026-12-13 under D7), not active; retained for provenance.** Superseded by the source record above, restored 2026-12-17.
+> Testing services stop; compare fictional field records by hand.
+>
+> - **Science** — BP · unfamiliar SL application · -10 · 2 milestones
+> - **Basis** — BP-trained unfamiliar SL Science reference (Section 5.3 table)
+> - **Feasibility** — Untested points stay unknown.
+> - **Milestone** — Deliver a field record with limits, reviewed by an experienced agronomist.
 
 ### O-209 · Homesteader
 
@@ -10941,14 +11247,20 @@ International agencies withdraw, and the aid worker must run relief entirely thr
 
 ### O-234 · Hazardous Materials Technician
 
-**Proposed** (added 2026-12-13 under D7).
-
-Response teams do not come; decide which fictional areas to isolate and what to record.
+Detection instruments and protective suits wear out, and the technician must assess chemical spills with observation and improvised protection.
 
 - **Science** — BP · unfamiliar SL application · -10 · 2 milestones
 - **Basis** — BP-trained unfamiliar SL Science reference (Section 5.3 table)
-- **Feasibility** — An unidentified material stays off limits.
-- **Milestone** — Give a cautious isolate-and-report decision, reviewed by a qualified assessor.
+- **Feasibility** — Incidents that cannot be approached safely without proper protection are avoided; exclusion is a feasibility decision rather than a penalty.
+- **Milestone** — Assess a mock spill using observation and improvised protection with exclusion zones, reviewed by an experienced hazmat officer.
+
+> **Proposed stand-in (added 2026-12-13 under D7), not active; retained for provenance.** Superseded by the source record above, restored 2026-12-17.
+> Response teams do not come; decide which fictional areas to isolate and what to record.
+>
+> - **Science** — BP · unfamiliar SL application · -10 · 2 milestones
+> - **Basis** — BP-trained unfamiliar SL Science reference (Section 5.3 table)
+> - **Feasibility** — An unidentified material stays off limits.
+> - **Milestone** — Give a cautious isolate-and-report decision, reviewed by a qualified assessor.
 
 ### O-235 · Disaster Relief Coordinator
 
@@ -11033,25 +11345,37 @@ The warden moves to a river settlement that cooks over open pits and thatches ev
 
 ### O-244 · Settlement Emergency Coordinator
 
-**Proposed** (added 2026-12-13 under D7).
+The coordinator is asked to plan for raids in a valley settlement after years spent handling only floods and storms in a lowland village.
 
-A neighboring community answers to its own leaders; learn how it decides before coordinating aid.
+- **Leadership** — DZ · local unfamiliar context · -15 · 3 milestones
+- **Basis** — The GM judges raid response needs different warning, shelter and leadership habits from natural disasters, with no local plan to start from.
+- **Feasibility** — Without watch posts or agreed refuges a raid plan has nothing to rest on; building those is part of feasibility, not extra deficit.
+- **Milestone** — Write and drill a raid warning and refuge plan accepted by the valley council, reviewed by an experienced guard captain.
 
-- **Leadership** — DZ · local unfamiliar context · -10 · 2 milestones
-- **Basis** — GM-assessed moderate contextual deficit: native practice does not yet cover this local context
-- **Feasibility** — Aid cannot be committed without consent.
-- **Milestone** — Record an agreed fictional response plan, reviewed by a local organizer.
+> **Proposed stand-in (added 2026-12-13 under D7), not active; retained for provenance.** Superseded by the source record above, restored 2026-12-17.
+> A neighboring community answers to its own leaders; learn how it decides before coordinating aid.
+>
+> - **Leadership** — DZ · local unfamiliar context · -10 · 2 milestones
+> - **Basis** — GM-assessed moderate contextual deficit: native practice does not yet cover this local context
+> - **Feasibility** — Aid cannot be committed without consent.
+> - **Milestone** — Record an agreed fictional response plan, reviewed by a local organizer.
 
 ### O-245 · Rescue Specialist
 
-**Proposed** (added 2026-12-13 under D7).
+The specialist joins a coastal settlement where rescues mean tidal cliffs and small boats, after training among inland ruins and forests.
 
-Unfamiliar ground and people; learn local signals before leading a fictional search.
+- **Search** — DZ · local unfamiliar context · -10 · 2 milestones
+- **Basis** — The GM judges search method transfers, but tides, cliff hazards and boat searching are unfamiliar and must be learned with local crews.
+- **Feasibility** — Without a boat or a crew willing to take the specialist out, sea searches are not possible; that is feasibility, not deficit.
+- **Milestone** — Take part in a supervised tidal-cliff search exercise with the local crew and a written debrief, reviewed by an experienced boat captain.
 
-- **Leadership** — DZ · local unfamiliar context · -5 · 1 milestone
-- **Basis** — GM-assessed minor contextual deficit: native practice does not yet cover this local context
-- **Feasibility** — Without volunteers the search cannot widen.
-- **Milestone** — Run a fictional search record with stop decisions, reviewed by an experienced rescuer.
+> **Proposed stand-in (added 2026-12-13 under D7), not active; retained for provenance.** Superseded by the source record above, restored 2026-12-17.
+> Unfamiliar ground and people; learn local signals before leading a fictional search.
+>
+> - **Leadership** — DZ · local unfamiliar context · -5 · 1 milestone
+> - **Basis** — GM-assessed minor contextual deficit: native practice does not yet cover this local context
+> - **Feasibility** — Without volunteers the search cannot widen.
+> - **Milestone** — Run a fictional search record with stop decisions, reviewed by an experienced rescuer.
 
 ### O-246 · Humanitarian Organizer
 
@@ -11064,14 +11388,20 @@ The organizer must set up aid for refugees from a fallen town who speak a differ
 
 ### O-247 · Community Safety Inspector
 
-**Proposed** (added 2026-12-13 under D7).
+The inspector moves to a settlement living inside a reclaimed factory, where the hazards are rusted gantries and old chemical stores rather than cottages.
 
-Local building methods are unfamiliar; learn them before judging safety.
+- **Search** — DZ · local unfamiliar context · -15 · 3 milestones
+- **Basis** — The GM judges inspection habits transfer, but industrial structures and chemical residues are new and need local study before findings can be trusted.
+- **Feasibility** — Without access to the factory's upper levels and stores, the inspection cannot be completed; that is feasibility, not extra deficit.
+- **Milestone** — Complete a full factory hazard survey accepted by the settlement council, reviewed by an experienced reclamation engineer.
 
-- **Construction** — DZ · local unfamiliar context · -5 · 1 milestone
-- **Basis** — GM-assessed minor contextual deficit: native practice does not yet cover this local context
-- **Feasibility** — Hidden parts stay unassessed.
-- **Milestone** — Submit an inspection record its owners accept, reviewed by a local builder.
+> **Proposed stand-in (added 2026-12-13 under D7), not active; retained for provenance.** Superseded by the source record above, restored 2026-12-17.
+> Local building methods are unfamiliar; learn them before judging safety.
+>
+> - **Construction** — DZ · local unfamiliar context · -5 · 1 milestone
+> - **Basis** — GM-assessed minor contextual deficit: native practice does not yet cover this local context
+> - **Feasibility** — Hidden parts stay unassessed.
+> - **Milestone** — Submit an inspection record its owners accept, reviewed by a local builder.
 
 ### O-248 · Disaster Recovery Coordinator
 
@@ -11102,14 +11432,20 @@ In the collapse, the con artist joins a survivor camp where reputations travel b
 
 ### O-251 · Smuggler
 
-**Proposed** (added 2026-12-13 under D7).
+After the collapse, the smuggler must move trade goods between settlements whose roads are blocked and whose gatekeepers want payment in kind.
 
-Familiar contacts and price sources vanish; judge whether a fictional offer is credible.
+- **Resource Management** — BP · unfamiliar DZ application · -15 · 3 milestones
+- **Basis** — BP-trained unfamiliar DZ Resource Management reference (Section 5.3 table)
+- **Feasibility** — Without a cart, vehicle or porters there is nothing to carry goods in; the lack of transport is feasibility, not deficit.
+- **Milestone** — Complete a supervised barter run between two settlements with written tallies, confirmed by both gatekeepers in play.
 
-- **Streetwise** — BP · unfamiliar SL application · -10 · 2 milestones
-- **Basis** — BP-trained unfamiliar SL Streetwise reference (Section 5.3 table)
-- **Feasibility** — With no second source the offer stays unconfirmed.
-- **Milestone** — Record a fictional assessment of offers and their risks, reviewed by an experienced trader.
+> **Proposed stand-in (added 2026-12-13 under D7), not active; retained for provenance.** Superseded by the source record above, restored 2026-12-17.
+> Familiar contacts and price sources vanish; judge whether a fictional offer is credible.
+>
+> - **Streetwise** — BP · unfamiliar SL application · -10 · 2 milestones
+> - **Basis** — BP-trained unfamiliar SL Streetwise reference (Section 5.3 table)
+> - **Feasibility** — With no second source the offer stays unconfirmed.
+> - **Milestone** — Record a fictional assessment of offers and their risks, reviewed by an experienced trader.
 
 ### O-252 · Criminal Fixer
 
@@ -11131,25 +11467,37 @@ After the collapse, the associate must hold together a group of survivors whose 
 
 ### O-254 · Cybercriminal
 
-**Proposed** (added 2026-12-13 under D7).
-
-Networks are gone; rebuild a fictional lawful paper ledger from surviving printouts.
+Once networks fail in the collapse, the cybercriminal must find value in salvaged drives and local machines with no internet to reach.
 
 - **Computing** — BP · unfamiliar SL application · -15 · 3 milestones
 - **Basis** — BP-trained unfamiliar SL Computing reference (Section 5.3 table)
-- **Feasibility** — Data that was never printed is lost.
-- **Milestone** — Reconcile a fictional ledger and list gaps, reviewed by an experienced bookkeeper.
+- **Feasibility** — Without power and working machines no computing work is possible; the outage is a feasibility limit, not a further deficit.
+- **Milestone** — Recover usable records from salvaged drives for a survivor group, confirmed by that group in play.
+
+> **Proposed stand-in (added 2026-12-13 under D7), not active; retained for provenance.** Superseded by the source record above, restored 2026-12-17.
+> Networks are gone; rebuild a fictional lawful paper ledger from surviving printouts.
+>
+> - **Computing** — BP · unfamiliar SL application · -15 · 3 milestones
+> - **Basis** — BP-trained unfamiliar SL Computing reference (Section 5.3 table)
+> - **Feasibility** — Data that was never printed is lost.
+> - **Milestone** — Reconcile a fictional ledger and list gaps, reviewed by an experienced bookkeeper.
 
 ### O-255 · Illegal Gambling Operator
 
-**Proposed** (added 2026-12-13 under D7).
-
-Cash and records break down; settle a fictional club's obligations openly.
+In the collapse, the operator wants to run games in a survivor camp where stakes are food and ammunition and losses can mean hunger.
 
 - **Resource Management** — BP · unfamiliar SL application · -10 · 2 milestones
 - **Basis** — BP-trained unfamiliar SL Resource Management reference (Section 5.3 table)
-- **Feasibility** — Debts with no record cannot be proven.
-- **Milestone** — Present an accounting the members accept, reviewed by a community arbiter.
+- **Feasibility** — If the camp leaders ban gambling, there is no venue; that is a social limit, not a modifier.
+- **Milestone** — Run a tolerated games night with written rules and fair stakes, confirmed by the camp leaders in play.
+
+> **Proposed stand-in (added 2026-12-13 under D7), not active; retained for provenance.** Superseded by the source record above, restored 2026-12-17.
+> Cash and records break down; settle a fictional club's obligations openly.
+>
+> - **Resource Management** — BP · unfamiliar SL application · -10 · 2 milestones
+> - **Basis** — BP-trained unfamiliar SL Resource Management reference (Section 5.3 table)
+> - **Feasibility** — Debts with no record cannot be proven.
+> - **Milestone** — Present an accounting the members accept, reviewed by a community arbiter.
 
 ### O-256 · Fence
 
@@ -11180,14 +11528,20 @@ Moving into the settlement era, the fixer must work among settlements with counc
 
 ### O-259 · Independent Smuggler
 
-**Proposed** (added 2026-12-13 under D7).
+In the settlement era, fuel runs out and the smuggler must switch to pack animals and foot porters on longer routes.
 
-No replacement devices remain; decide what surviving equipment is worth keeping.
+- **Resource Management** — SL · unfamiliar DZ application · -5 · 1 milestone
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 15 - SL 10) for Resource Management (Section 5.3)
+- **Feasibility** — Without animals or porters there is no transport; that is feasibility, not deficit.
+- **Milestone** — Complete a supervised pack-animal trade run with written tallies, confirmed by the receiving settlement in play.
 
-- **Electronics** — SL · unfamiliar DZ application · -5 · 1 milestone
-- **Basis** — SL-trained with documented SL methods: max(0, DZ 15 - SL 10) for Electronics (Section 5.3)
-- **Feasibility** — A device with no power source is unusable.
-- **Milestone** — Record a verified fictional inspection, reviewed by an experienced technician.
+> **Proposed stand-in (added 2026-12-13 under D7), not active; retained for provenance.** Superseded by the source record above, restored 2026-12-17.
+> No replacement devices remain; decide what surviving equipment is worth keeping.
+>
+> - **Electronics** — SL · unfamiliar DZ application · -5 · 1 milestone
+> - **Basis** — SL-trained with documented SL methods: max(0, DZ 15 - SL 10) for Electronics (Section 5.3)
+> - **Feasibility** — A device with no power source is unusable.
+> - **Milestone** — Record a verified fictional inspection, reviewed by an experienced technician.
 
 ### O-260 · Opportunistic Criminal
 
@@ -11218,25 +11572,37 @@ The merchant moves to a lakeside market where trade runs on fish, salt and boat 
 
 ### O-263 · Smuggler
 
-**Proposed** (added 2026-12-13 under D7).
+The smuggler must start work in a mountain region with snow-closed passes, after years on lowland river routes.
 
-A new region's trade customs are unfamiliar; learn them before exchanging goods openly.
+- **Research** — DZ · local unfamiliar context · -15 · 3 milestones
+- **Basis** — The GM judges the smuggler must study seasonal passes, mountain settlements and their trade before routes can be planned with any confidence.
+- **Feasibility** — Passes closed by snow cannot be crossed at all; that limits timing, not the deficit.
+- **Milestone** — Assemble and test a seasonal mountain route plan from gathered accounts, confirmed by an experienced mountain guide in play.
 
-- **Research** — DZ · local unfamiliar context · -10 · 2 milestones
-- **Basis** — GM-assessed moderate contextual deficit: native practice does not yet cover this local context
-- **Feasibility** — Without a willing partner no exchange occurs.
-- **Milestone** — Record one accepted fictional exchange, reviewed by a local trader.
+> **Proposed stand-in (added 2026-12-13 under D7), not active; retained for provenance.** Superseded by the source record above, restored 2026-12-17.
+> A new region's trade customs are unfamiliar; learn them before exchanging goods openly.
+>
+> - **Research** — DZ · local unfamiliar context · -10 · 2 milestones
+> - **Basis** — GM-assessed moderate contextual deficit: native practice does not yet cover this local context
+> - **Feasibility** — Without a willing partner no exchange occurs.
+> - **Milestone** — Record one accepted fictional exchange, reviewed by a local trader.
 
 ### O-264 · Raider
 
-**Proposed** (added 2026-12-13 under D7).
+The former raider tries to settle in a farming community and must learn to keep a household through the year rather than take from others.
 
-The character seeks to live by agreed exchange instead; learn how a settlement counts its stores.
+- **Survival** — DZ · local unfamiliar context · -10 · 2 milestones
+- **Basis** — The GM judges field skills transfer, but year-round settled living, storage and local weather must be learned with neighbours.
+- **Feasibility** — If no family will take the character in, settled life cannot begin; that is social, not deficit.
+- **Milestone** — Keep a household through one full season with neighbours' help, confirmed by a settlement elder in play.
 
-- **Resource Management** — DZ · local unfamiliar context · -5 · 1 milestone
-- **Basis** — GM-assessed minor contextual deficit: native practice does not yet cover this local context
-- **Feasibility** — Trust cannot be assumed; the settlement may refuse.
-- **Milestone** — Keep a season of shared stores records, reviewed by the settlement's storekeeper.
+> **Proposed stand-in (added 2026-12-13 under D7), not active; retained for provenance.** Superseded by the source record above, restored 2026-12-17.
+> The character seeks to live by agreed exchange instead; learn how a settlement counts its stores.
+>
+> - **Resource Management** — DZ · local unfamiliar context · -5 · 1 milestone
+> - **Basis** — GM-assessed minor contextual deficit: native practice does not yet cover this local context
+> - **Feasibility** — Trust cannot be assumed; the settlement may refuse.
+> - **Milestone** — Keep a season of shared stores records, reviewed by the settlement's storekeeper.
 
 ### O-265 · Outlaw
 
@@ -11618,14 +11984,20 @@ After the collapse, the author must write practical guides on water, sanitation 
 
 ### O-307 · Musician
 
-**Proposed** (added 2026-12-13 under D7).
-
-Instrument suppliers are gone; keep a fictional instrument playable with local materials.
+After the collapse, the musician must keep spirits up in a camp with only acoustic instruments and no amplification.
 
 - **Crafting** — BP · unfamiliar SL application · -5 · 1 milestone
 - **Basis** — BP-trained unfamiliar SL Crafting reference (Section 5.3 table)
-- **Feasibility** — A part with no substitute leaves it unplayable.
-- **Milestone** — Produce an accepted repair sample, reviewed by an experienced maker.
+- **Feasibility** — Without a working instrument, only voice is available; equipment limits the work rather than adding to the deficit.
+- **Milestone** — Organize regular camp music evenings that residents attend, reviewed by an experienced performer.
+
+> **Proposed stand-in (added 2026-12-13 under D7), not active; retained for provenance.** Superseded by the source record above, restored 2026-12-17.
+> Instrument suppliers are gone; keep a fictional instrument playable with local materials.
+>
+> - **Crafting** — BP · unfamiliar SL application · -5 · 1 milestone
+> - **Basis** — BP-trained unfamiliar SL Crafting reference (Section 5.3 table)
+> - **Feasibility** — A part with no substitute leaves it unplayable.
+> - **Milestone** — Produce an accepted repair sample, reviewed by an experienced maker.
 
 ### O-308 · Photographer
 
@@ -11791,14 +12163,20 @@ Entering the settlement era, the caregiver must care for elders and disabled res
 
 ### O-326 · Displaced Civilian
 
-**Proposed** (added 2026-12-13 under D7).
+Moving into the settlement era, a displaced character whose history records farm work chooses Agriculture and must farm unfamiliar soil.
 
-A settlement's rationing and exchange customs are unfamiliar; learn them before managing a household's share.
+- **Agriculture** — SL · unfamiliar DZ application · -5 · 1 milestone
+- **Basis** — SL-trained with documented SL methods: max(0, DZ 15 - SL 10) for Agriculture (Section 5.3)
+- **Feasibility** — Without seed or tools, farming cannot start; supplies limit the work rather than adding to the deficit.
+- **Milestone** — Bring a plot to harvest with a written planting record, reviewed by an experienced local farmer.
 
-- **Resource Management** — SL · unfamiliar DZ application · -5 · 1 milestone
-- **Basis** — SL-trained with documented SL methods: max(0, DZ 15 - SL 10) for Resource Management (Section 5.3)
-- **Feasibility** — Without stores there is nothing to allocate.
-- **Milestone** — Keep a month's fictional household record, reviewed by a local storekeeper.
+> **Proposed stand-in (added 2026-12-13 under D7), not active; retained for provenance.** Superseded by the source record above, restored 2026-12-17.
+> A settlement's rationing and exchange customs are unfamiliar; learn them before managing a household's share.
+>
+> - **Resource Management** — SL · unfamiliar DZ application · -5 · 1 milestone
+> - **Basis** — SL-trained with documented SL methods: max(0, DZ 15 - SL 10) for Resource Management (Section 5.3)
+> - **Feasibility** — Without stores there is nothing to allocate.
+> - **Milestone** — Keep a month's fictional household record, reviewed by a local storekeeper.
 
 ### O-327 · Crisis Administrator
 
@@ -11865,14 +12243,20 @@ The merchant must trade with a forest people who exchange furs and honey through
 
 ### O-334 · Caravan Master
 
-**Proposed** (added 2026-12-13 under D7).
+The caravan master must open a route across a dry steppe after years on wooded hill routes with plentiful water.
 
-A new route crosses unfamiliar country; learn its seasons before committing the caravan.
+- **Research** — DZ · local unfamiliar context · -15 · 3 milestones
+- **Basis** — The GM judges route planning transfers, but water sources, grazing and steppe hazards must be studied before a route is credible.
+- **Feasibility** — Without known water sources, the route cannot be attempted; that limits the work rather than adding to the deficit.
+- **Milestone** — Lead a supervised steppe crossing with recorded water stops, reviewed by an experienced steppe guide.
 
-- **Survival** — DZ · local unfamiliar context · -5 · 1 milestone
-- **Basis** — GM-assessed minor contextual deficit: native practice does not yet cover this local context
-- **Feasibility** — Without water and fodder the route is unavailable.
-- **Milestone** — Submit a route plan with stop points, reviewed by a local guide.
+> **Proposed stand-in (added 2026-12-13 under D7), not active; retained for provenance.** Superseded by the source record above, restored 2026-12-17.
+> A new route crosses unfamiliar country; learn its seasons before committing the caravan.
+>
+> - **Survival** — DZ · local unfamiliar context · -5 · 1 milestone
+> - **Basis** — GM-assessed minor contextual deficit: native practice does not yet cover this local context
+> - **Feasibility** — Without water and fodder the route is unavailable.
+> - **Milestone** — Submit a route plan with stop points, reviewed by a local guide.
 
 ### O-335 · Teamster
 
@@ -11993,14 +12377,20 @@ The spiritual leader joins a settlement of mixed faiths that wants shared rites 
 
 ### O-348 · Settlement Diplomat
 
-**Proposed** (added 2026-12-13 under D7).
+The diplomat must open relations with a settlement that has refused all contact since a raid blamed on the diplomat's people.
 
-An unfamiliar community decides matters its own way; learn its customs before negotiating.
+- **Leadership** — DZ · local unfamiliar context · -15 · 3 milestones
+- **Basis** — The GM judges diplomatic skill transfers, but the other settlement's grievances, customs and leaders must be learned before talks can open.
+- **Feasibility** — If the other settlement refuses any envoy, talks cannot begin; that limits the work rather than adding to the deficit.
+- **Milestone** — Open talks with the estranged settlement that end in a ratified truce, reviewed by both councils.
 
-- **Leadership** — DZ · local unfamiliar context · -10 · 2 milestones
-- **Basis** — GM-assessed moderate contextual deficit: native practice does not yet cover this local context
-- **Feasibility** — A community may refuse to talk.
-- **Milestone** — Record an accepted fictional agreement, reviewed by a local mediator.
+> **Proposed stand-in (added 2026-12-13 under D7), not active; retained for provenance.** Superseded by the source record above, restored 2026-12-17.
+> An unfamiliar community decides matters its own way; learn its customs before negotiating.
+>
+> - **Leadership** — DZ · local unfamiliar context · -10 · 2 milestones
+> - **Basis** — GM-assessed moderate contextual deficit: native practice does not yet cover this local context
+> - **Feasibility** — A community may refuse to talk.
+> - **Milestone** — Record an accepted fictional agreement, reviewed by a local mediator.
 
 ### O-349 · Independent Survivor
 
