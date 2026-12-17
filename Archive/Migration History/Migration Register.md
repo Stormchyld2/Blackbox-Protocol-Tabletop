@@ -3786,3 +3786,38 @@ Source: `FIREARM-COMBAT-STATS.json`, "Approved by Jason 2026-11-30, playtest req
 - **Source-verification tasks:** OD-18 confirmation of the 65 scenarios and 347 practice records against the original intended source; human playtest (none performed).
 - **Deferred:** Phase 6 (SRD sync), OD-17.
 - **Not blockers:** Rev5 (Provisional, reconciled); the five History links (reserved).
+
+### Phase 7 controlled reconciliation — 2026-12-17
+
+Authorized by the owner's instruction of 2026-12-17 (10:17). Bounded restoration; no redesign.
+
+#### F15A to F15C restored (Investigation.md, all Proposed, playtest required)
+
+Restored unchanged from the source at `c7802a9` into the active F15A, F15B and F15C sections: F15A security grades and tools paragraph; forcing and breaching; the critical-failure setback; the F15A worked example; F15B system grades with the air-gap note; the F15B attempt (Reach, Foothold, Objective, Cover); defence (Notice, Trace, Recover); evidence and consequences; the F15B worked example; F15C roles, fallback and abort, exit and aftermath. Section-number references now name the heading; nothing else was reworded. The owner-approved Stage 1 task-scope ruling was restored to the active F15A, so skills are chosen by the actual task and never by the highest percentage; the source's "whichever is higher" wording for the lock pick set is not restored. The broken reference to the missing grade scale (the vault sentence) now reads: the grade scale is an optional Proposed reference and the procedure stands without it. Not restored (kept in the source record, pending D2 to D4): detection and response tables, the "Reduce alert" bullet, the F15B alert table and its −10, the F15C preparation entries, beats and free advantage, and the F15C worked example.
+
+The F15C worked example was not restored into the active text because it uses +5 preparation entries, which do not match the active one-step procedure. It stays at the F15C source record (worked example) and travels with D4.
+
+#### Owner decisions (not implemented)
+
+| ID | Decision | Alternatives (exact) | Consequence | Conflict with approved rulings |
+|---|---|---|---|---|
+| D1 | Do the original grade tables drive the procedure? | (a) Keep the stand-in: GM chooses an R03 difficulty from the fiction, R02 targets 3, 6 or 10. (b) Make the source grade tables the default: grade sets difficulty, target and interval for F15A and F15B | (a) loses fixed values; (b) is the source's design, still Proposed, and makes the two worked examples the governing illustration | None. Stage 1 leaves grade values at their review status |
+| D2 | Alert causality and defender reduction | (a) Stand-in: the alert moves one step only on plausible fictional detection or response; the GM restores Quiet when the fiction removes the cause. (b) Source: a critical failure always raises the alert; an ordinary failure raises it only with monitoring; an R04 roll of 1 to 3 raises it; a defender's successful check lowers it one step | (b) can raise the alert where nothing is watching and lets a check reduce it | Possible conflict only for the critical-failure trigger with no monitoring, against the Stage 1 alert-scope ruling (a failed check alone does not establish detection without monitoring, witness or response). The reduce-alert check is not addressed by the ruling |
+| D3 | GM response-time guidance | (a) None: record the response the fiction supplies (stand-in). (b) F15A response arrival 10 to 20, 8 to 15, 2 to 5 minutes, police 10 to 20 or none in Dead Zone; F15B 30 minutes to a few hours at Noticed, minutes at Locked down | (b) gives the GM defaults | Stage 1 ruling: "no new alert pool or universal response timetable". The F15B per-alert times are the likelier conflict; the F15A per-response-type table is GM-chosen |
+| D4 | Preparation bonuses | (a) Stand-in: preparation that changes circumstances lowers the beat's R03 difficulty one step; no stacking. (b) Source: each entry +5 on one beat, entries and helpers capped at +10, Noticed −10 on the next beat, fallback +5 | (b) also decides the Noticed −10 and the fallback +5 already restored; the F15C worked example then applies | The Stage 1 ruling keeps existing numerical effects at their review status, which favours preserving (b)'s Noticed −10; it does not choose between (a) and (b) for preparation |
+
+Where an original mechanic does not affect the active procedure it is preserved: the unchosen alternatives stay in the source record, and the restored fallback +5 and chase +5 stay as Proposed.
+
+#### O-234 for owner approval
+
+Preserved unchanged at `Occupations.md` (block "O-234 · Hazardous Materials Technician (Q9, V5)"). Contents: alternative skill Endurance; the source experience, credentials, authority and specialist-training fields; the resource-familiarity advantage; package P-074 III, G-168 II, G-167 II; primary allocation Science 30, Search 25, Medicine 20, Communications 15, Leadership 10 (total 100); baseline CDR 4,700 (3,500 + 600 + 600). Compatibility verified against Q9, V5 and the catalogue. Approval status: source-authored, owner approval pending. Not promoted.
+
+#### Firearms: four columns verified
+
+Checked all 24 models against the approved F12A text in `Combat.md`. Profile basis equals "approved exception" exactly where the class profile is marked (P), approved by the owner on 2026-11-30 (SMG, PDW, light rifle), and "canon class default" elsewhere. Range bands equal the class range table. Reload wording equals the feed reload table for every feed. Handling equals the one-hand rule for handguns, the two-hand rule otherwise, and the Heavy −10 and −20 entries. No difference. The rapid-fire column is not proposed, since Press and Suppress already express it. All 24 models, their statistics and the November 30 approval notation stay in the source record; nothing was activated.
+
+Naming differences for owner disposition (not resolved by assumption): FW-014 feed, source "chambers", active "Break-action" (the catalogue says "two chambers"; reload cost is the same); FW-023 and FW-024 feed, source "belt", active "Belt box" (same cost). Options: keep the active terms, or adopt the source terms.
+
+#### Unchanged
+
+PP-029 classifications stay as recorded until individually approved. No SRD, History, Worldbuilding or character sheet file was touched. Phase 7 is not complete.

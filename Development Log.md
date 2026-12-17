@@ -242,3 +242,10 @@ Baseline `5549203`. Sets A and B (215 Core products, 181 Dead Zone IDs) were alr
 - Changed: Migration Register (F15A to F15C reconciliation, O-234, firearm and readiness package), Development Log.
 - Verified: source and active line references; Stage 1 ruling text; D-P2-07 is a migration review disposition.
 - Outstanding: owner decisions D1 to D4, firearm columns, O-234; OD-18 source confirmation; Phase 6 deferred. Phase 7 not complete.
+
+## 2026-12-17 — Phase 7 controlled reconciliation
+
+- Authorized: owner instruction of 2026-12-17 (10:17).
+- Changed: `Investigation.md` (F15A to F15C restoration as Proposed), Migration Register (D1 to D4, O-234 and firearm packages), Freeze Record, Development Log.
+- Verified: every restored section equals its source after heading references; four firearm columns equal F12A for all 24 models; links in the edited file resolve; no approved text replaced.
+- Outstanding: D1 to D4; firearm naming; O-234 approval; OD-18 source confirmation; Phase 6 deferred. Phase 7 not complete.
