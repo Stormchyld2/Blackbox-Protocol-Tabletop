@@ -365,6 +365,8 @@ The same hour targets and credit multipliers apply to independently acquired com
 
 Catalogue requirements, prerequisite levels, hours and assessment remain mandatory. CCDD-19 CDR thresholds affect training slot capacity only; global eligibility gates are retired. When a listed resource or competent assessor is unavailable, training is queued or paused (CCDD-22) rather than waived; an equivalent resource qualifies only when it supports the same assessment evidence, and a manual alone never unlocks professional training.
 
+**Source wording retained as inactive provenance (OD-19, 2026-12-17).** The original `resourceRule` field, identical in all 352 occupation profiles (`OCCUPATION-INDEX.json` at `c7802a9`), reads: "Catalogue requirements, prerequisite levels, CCDD-19 CDR thresholds, hours and assessment remain mandatory." The rest of the sentence is unchanged. The CCDD-19 CDR thresholds as a mandatory gate were retired by the approved 2026-11-26 revision and are not reactivated; the paragraph above is the active wording, and CDR thresholds apply to concurrent training slot capacity only. No threshold, requirement or progression value was added.
+
 ### Competency reference
 
 | ID | Title | Governing skill | Scope | Training resources |
