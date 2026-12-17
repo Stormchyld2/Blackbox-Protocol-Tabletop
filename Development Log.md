@@ -221,3 +221,10 @@ Baseline `5549203`. Sets A and B (215 Core products, 181 Dead Zone IDs) were alr
 - Changed: `Game Master Rules.md` (original GM-15 as inactive GM-only source record), Migration Register.
 - Verified: settlement, faction, world simulation, option and GM source files compared; remaining differences are software or verification text.
 - Outstanding: Phases 4 to 7; owner items listed in the Migration Register. Not complete.
+
+## 2026-12-17 — OD-19 six-item reconciliation
+
+- Authorized: OD-19, six items; implementation findings in the Migration Register.
+- Changed: `Occupations.md` (O-234), `Competency Assessment Approval.md` (16 corrections), `Game Master Rules.md`, `Game Foundations.md`, `Campaign Management.md`, Development Register (4 anchors and OD-19 row), `Inventory Rules.md` (EQ-101/102; retailer source records), `Investigation.md` (F15A to F15C source records), `Advancement and Training.md` (CCDD-19 provenance), Freeze Record, Migration Register.
+- Verified: F12A values against Combat; ID and anchor checks on the edited files; no active threshold changed.
+- Outstanding: SL-G-014; F15A–C and firearm statistics decisions; O-234 approval; Phases 4, 5 and 7. Not complete.

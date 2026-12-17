@@ -3659,3 +3659,31 @@ Source `SKILL-NOTES.md` (550 records) against Competencies, Advancement and Trai
 **Corrected.** The active GM-15 recovers and expands the source, so the original GM-15 (resolution desk reference, six worked examples and the example of play) is preserved verbatim as an inactive GM-only source record in `Game Master Rules.md`. No active text changed.
 
 **Not examined here.** The A2.2 scene and GM-02 danger labels are recorded under Groups 1 and 3.
+
+### OD-19 reconciliation — 2026-12-17
+
+Owner authorization OD-19 (bounded implementation authority, six items). The owner decided what was authorized; the findings and dispositions below are my implementation findings from the source at `c7802a9`, not owner decisions.
+
+| Item | Discrepancy | Authority and evidence | Correction | Disposition |
+|---|---|---|---|---|
+| 1 O-234 | Block missing from `Occupations.md` though its package existed | Source `OCCUPATION-INDEX.json` profile is valid; no exclusion or supersession found. Owner approval of the profile is not documented | Hazardous Materials Technician block restored verbatim (Q9, V5) | Resolved (source-authored; approval undocumented) |
+| 2 Seventeen family corrections | Proposed reassignments awaiting judgment | Examined individually against family definitions and each competency's evidence | 16 accepted and recorded in a table in `Competency Assessment Approval.md`; originals kept as inactive provenance. SL-G-014 (16 to 12) stays Proposed because family 16 is defensible. G-100 not reopened | Partially Resolved |
+| 3 GM-02 labels | Original used Dangerous/Severe; active text uses Manageable/Serious/Grave | Both sets are qualitative with no number, roll or threshold | Four broken anchors fixed; original GM-02 record annotated as wording-only. No mechanic changed | Resolved |
+| 4 EQ-101/102 | Notes said near and far at −20 | F12A (Combat): bow engaged −20, near +0, far −20; crossbow engaged −10, near +0, far −20 | Notes corrected; original wording kept as inactive provenance; no other active file conflicted | Resolved |
+| 5 PP-029 | Exclusions called permanent without recorded authority | See table below | F15A, F15B, F15C and the retailer registry and expansion plan recovered verbatim as inactive source records | Partially Resolved |
+| 6 CCDD-19 | `resourceRule` in 352 profiles cites CDR thresholds as mandatory | Advancement and Training (approved 2026-11-26 revision): CDR affects training slot capacity only; the gate is retired | Active wording was already corrected; original sentence kept as inactive provenance. No threshold invented. The per-resource `catalogueRequirement` strings contain no CCDD-19 text | Resolved |
+
+#### PP-029 exclusions re-examined
+
+| Exclusion | Controlling authority or justification | Result |
+|---|---|---|
+| Software, application design, implementation | Owner direction: no software content in the paper-only repo | Permanent, justified |
+| Retailer planning targets and department guidance | Source status states they are planning targets, not stock or play rules | Recovered as inactive source records (`Inventory Rules.md`); not active rules |
+| Operational weapon, security and intrusion detail; per-model firearm statistics | Review rejected an earlier public write; no owner ruling excludes it | **Unresolved.** F15A to F15C recovered as inactive source records; per-model firearm statistics not re-examined and not declared permanent |
+| F12A per-class range modifiers | Already recovered (Combat, OD-19 item 4) | Resolved |
+| F15A–C detailed grades and procedures | Source status: Stage 1 scope approved, grades Proposed | Recovered verbatim as inactive source records (`Investigation.md`); which set is active is an owner decision |
+| F12C task examples | F12C has no task-example section; group procedures present | Nothing to restore |
+| Withheld product, listing and supplier IDs | Recovered earlier by Finding 004 | Resolved |
+| Kit items without catalogue row; package holds; EQ-146 variants; visibility differences | Not rules gaps; handled as recorded | Unchanged |
+
+**Open for the owner.** Whether the F15A–C source set replaces the 2026-12-13 Proposed stand-ins; whether per-model firearm statistics from the source are wanted in the tabletop; SL-G-014; approval of the O-234 profile.
