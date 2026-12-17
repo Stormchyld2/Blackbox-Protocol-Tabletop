@@ -140,3 +140,26 @@ Task: complete the emergency History restoration from Codex checkpoint `b13a332`
 - Proposal-flagged lines outside the review set (status headers and working-fiction labels, for example in G01-CA, HW-02, HW-06, 05E) remain active as working canon under their original labels. They are not independently approved or rejected.
 
 Commit for the changes above: `23dbabc7440dfe2ebc0323ea577f001889e927c1`. Remote `main` matched it at read-back.
+
+## 2026-12-17 · Targeted mechanical migration recovery · Claude
+
+Task: recover ME-01, ME-02 and AM-P records per owner directive. Original `c7802a99` read-only. Tabletop baseline `5c0fc74` (fast-forwarded; 19 intervening commits were History-only).
+
+**Changes (committed; SHA below)**
+- `Rules and Mechanics/Combat.md`: new "Arrow and bolt condition (Advanced and Simulation)" subsection from original L596-L628 as approved at L963-L967. Standard unchanged.
+- `Rules and Mechanics/Inventory Rules.md`: AM-P06 and AM-P07 package records.
+- `Inventory/Equipment Catalogue.md`: new GM-only section with the pricing policy, parent-to-variant lists, the 57 variant price bands and the core mechanical lock.
+- `Rules and Mechanics/Character Creation.md`: rules revision date 2026-12-17.
+- `Development/Mechanical Rules Freeze Record.md`, `Development/Development Register.md`, `Archive/Migration History/Migration Register.md`: exception, disposition and evidence records.
+
+**Verified (run here)**
+- Price table header and all 57 rows byte-identical to original L900-L958.
+- `git diff --check` clean. Tabletop has no automated validation suite, so none ran.
+- Original text of ME-02 compared by reading the final diff; no unrelated files changed.
+
+**Not done / outstanding for Jay**
+- AM-P01 to AM-P05: status unresolved (proposed label versus AM-C replacement text); not restored.
+- AM-P06/P07 mass and price: source table was labelled Proposed; covered only by the blanket approval. Confirm.
+- FMJ and JHP storefront variants and per-variant stock/fit commentary not restored.
+- Blackbox SRD draft still reconciled to revision 2026-12-16.
+- Windows, GUI and paper play not tested; the mechanical migration is not declared complete.

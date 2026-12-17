@@ -5376,6 +5376,102 @@ Confirm local stock and access. Use the product ID to identify the same item acr
 
 ---
 
+## Specialty ammunition variants (owner-approved 2026-11-25)
+
+Recovered 2026-12-17. Source: [original catalogue](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/World/Equipment-and-Commerce/EQUIPMENT-CATALOGUE.md#L895-L958) (price bands), [pricing policy](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/World/Equipment-and-Commerce/EQUIPMENT-CATALOGUE.md#L856) and [owner approval](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/World/Equipment-and-Commerce/EQUIPMENT-CATALOGUE.md#L963-L967), commit `c7802a998b21f92d883dadb69f96e56fb7d1db89`. The owner approved the 57 published specialty variant price bands and the 17 parent packages on 2026-11-25 ("I approve what wasn't approved already"). Prices are fictional game estimates in 2026 USD, not market quotes. The variants follow the audience status of their SKU-AM-C parent records below: GM only pending disclosure review, with no stock or automatic availability established. Each variant keeps its AM-C parent's pack count, packaged weight and weapon compatibility. This section restores only the identifiers, parent relationships, factors and price bands; the per-variant stock and fit commentary of the source is not restored here.
+
+**GM ONLY — BEGIN**
+
+**Specialty-ammunition pricing policy: APPROVED AS GAME ECONOMY, NOT RETAIL RESEARCH.** The 17 AM-C base packages remain the reference prices, weights, counts and chambering compatibility. A compatible specialty variant uses its parent AM-C package count and nominal package weight as an *abstract game estimate*, with these transparent pricing bands applied to both endpoints of the parent price range, rounded to the nearest whole USD: standard FMJ/ordinary lead/standard shotgun loads ×1.00; HP or SP ×1.20; OTM/match or polymer ballistic-tip ×1.40; frangible ×1.50; subsonic ×1.30; restricted tracer ×1.75; restricted armor-piercing ×2.00. When a cartridge has two labels (for example HP and subsonic), use the **higher single factor**, never multiply factors together. Shotgun birdshot/buckshot/slugs, muzzleloader traditional/saboted, and rimfire lead variants use the ×1.00 base unless a separately priced named variant already exists; a separately listed SKU price overrides this fallback. The factors are balancing conventions, not claims about actual market price. Restricted, specialty and era-specific stock remains subject to the existing access and GM-stock rules, with no invented guaranteed availability. Only variants explicitly listed as compatible with the cartridge and weapon may be offered; the price rule does not create new cartridge combinations.
+
+**Specialty ammunition — fully materialized fictional 2026 USD pack price bands.** Each row inherits its AM-C parent pack count, approximate packaged weight, weapon compatibility and inventory accounting; it does not imply that a niche variant is in stock. Restricted TR/AP remain restricted, and the existing cartridge-specific variant constraints and era supply rules remain binding. Prices use the approved parent-range multiplier, nearest whole dollar per endpoint; these are **game estimates**, not sourced market quotes.
+
+**Variants by parent package** (only the listed variants may be offered for the parent; the price rule creates no new combinations):
+
+| Parent SKU / compatible weapons | Variants |
+|---|---|
+| AM-C01 9×19mm; FW-001/002/017/018 | `-FR`, `-SUB`, `-LRN` |
+| AM-C02 .38 Special; FW-003 | `-LRN`, `-LHP`, `-SP`, `-FR` |
+| AM-C03 .357 Magnum; FW-004 | `-SP`, `-LRN`, `-LHP`, `-FR` |
+| AM-C04 .45 ACP; FW-005 | `-FR`, `-SUB`, `-LRN` |
+| AM-C05 5.56×45mm; FW-006/007 | `-SP`, `-OTM`, `-BT`, `-FR`, `-TR`, `-AP` |
+| AM-C06 .308 Winchester; FW-008/009 | `-SP`, `-OTM`, `-BT`, `-FR`, `-SUB`, `-TR`, `-AP` |
+| AM-C07 .30-30 Winchester; FW-010 | `-SP`, `-BT` (compatible design only) |
+| AM-C08 .22 LR; FW-011/021 | `-SOLID`, `-HP`, `-SUB` |
+| AM-C09 6.5 Creedmoor; FW-012 | `-SP`, `-OTM`, `-BT`, `-SUB` (specialty) |
+| AM-C10 12-gauge; FW-013/016 | `-BIRD`, `-BUCK`, `-SLUG` |
+| AM-C11 16-gauge; FW-014 | `-BIRD`, `-BUCK`, `-SLUG` |
+| AM-C12 20-gauge; FW-015 | `-BIRD`, `-BUCK`, `-SLUG` |
+| AM-C13 5.7×28mm; FW-019 | `-FR`, `-SUB` (specialty) |
+| AM-C14 .338 Northfield Magnum; FW-020 | `-SP`, `-OTM`, `-BT` **special order; compatible loads only** |
+| AM-C15 .50 black-powder muzzleloader; FW-022 | `-ROUND`, `-CONICAL`, `-SABOT` |
+| AM-C16 5.56 linked; FW-023 | `-TR`, `-AP` |
+| AM-C17 7.62×51 linked; FW-024 | `-TR`, `-AP` |
+
+| Variant SKU | Factor | Price per parent-size pack |
+|---|---:|---:|
+| AM-C01-FR | ×1.50 | $21–$42 |
+| AM-C01-SUB | ×1.30 | $18–$36 |
+| AM-C01-LRN | ×1.00 | $14–$28 |
+| AM-C02-LRN | ×1.00 | $23–$43 |
+| AM-C02-LHP | ×1.20 | $28–$52 |
+| AM-C02-SP | ×1.20 | $28–$52 |
+| AM-C02-FR | ×1.50 | $35–$65 |
+| AM-C03-SP | ×1.20 | $34–$66 |
+| AM-C03-LRN | ×1.00 | $28–$55 |
+| AM-C03-LHP | ×1.20 | $34–$66 |
+| AM-C03-FR | ×1.50 | $42–$83 |
+| AM-C04-FR | ×1.50 | $36–$72 |
+| AM-C04-SUB | ×1.30 | $31–$62 |
+| AM-C04-LRN | ×1.00 | $24–$48 |
+| AM-C05-SP | ×1.20 | $12–$23 |
+| AM-C05-OTM | ×1.40 | $14–$27 |
+| AM-C05-BT | ×1.40 | $14–$27 |
+| AM-C05-FR | ×1.50 | $15–$29 |
+| AM-C05-TR | ×1.75 | $18–$33 |
+| AM-C05-AP | ×2.00 | $20–$38 |
+| AM-C06-SP | ×1.20 | $23–$47 |
+| AM-C06-OTM | ×1.40 | $27–$55 |
+| AM-C06-BT | ×1.40 | $27–$55 |
+| AM-C06-FR | ×1.50 | $29–$59 |
+| AM-C06-SUB | ×1.30 | $25–$51 |
+| AM-C06-TR | ×1.75 | $33–$68 |
+| AM-C06-AP | ×2.00 | $38–$78 |
+| AM-C07-SP | ×1.20 | $24–$50 |
+| AM-C07-BT | ×1.40 | $28–$59 |
+| AM-C08-SOLID | ×1.00 | $5–$13 |
+| AM-C08-HP | ×1.20 | $6–$16 |
+| AM-C08-SUB | ×1.30 | $7–$17 |
+| AM-C09-SP | ×1.20 | $29–$62 |
+| AM-C09-OTM | ×1.40 | $34–$73 |
+| AM-C09-BT | ×1.40 | $34–$73 |
+| AM-C09-SUB | ×1.30 | $31–$68 |
+| AM-C10-BIRD | ×1.00 | $12–$32 |
+| AM-C10-BUCK | ×1.00 | $12–$32 |
+| AM-C10-SLUG | ×1.00 | $12–$32 |
+| AM-C11-BIRD | ×1.00 | $17–$38 |
+| AM-C11-BUCK | ×1.00 | $17–$38 |
+| AM-C11-SLUG | ×1.00 | $17–$38 |
+| AM-C12-BIRD | ×1.00 | $12–$30 |
+| AM-C12-BUCK | ×1.00 | $12–$30 |
+| AM-C12-SLUG | ×1.00 | $12–$30 |
+| AM-C13-FR | ×1.50 | $48–$98 |
+| AM-C13-SUB | ×1.30 | $42–$85 |
+| AM-C14-SP | ×1.20 | $102–$204 |
+| AM-C14-OTM | ×1.40 | $119–$238 |
+| AM-C14-BT | ×1.40 | $119–$238 |
+| AM-C15-ROUND | ×1.00 | $20–$55 |
+| AM-C15-CONICAL | ×1.00 | $20–$55 |
+| AM-C15-SABOT | ×1.00 | $20–$55 |
+| AM-C16-TR | ×1.75 | $96–$201 |
+| AM-C16-AP | ×2.00 | $110–$230 |
+| AM-C17-TR | ×1.75 | $175–$385 |
+| AM-C17-AP | ×2.00 | $200–$440 |
+
+**Core mechanical lock:** All approved ammunition variants use their parent firearm's existing attack calculation, damage and armor application. Price premiums purchase a distinct inventory/fictional role, not automatic numeric superiority. Advanced penetration, spread, sound/detection and injury changes remain **explicitly outside this closeout** until validated against the canonical combat and armor system.
+
+**GM ONLY — END**
+
 ## Recovered contemporary equipment records
 
 These fictional game-reference identities were absent from the retained tables. Source: [consolidated inventory master](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/World/Equipment-and-Commerce/CORE-INVENTORY-CATALOGUE.json), blob `63b82a3880bbf67edaf39915110e631823aff0d3`. Owner authorized recovery in Finding 004. A price is a fictional reference estimate in cents, not a real-world offer. The reference-only status, review requirement and unknown values are not lifted. These recovered records are GM-only pending disclosure review; no stock or automatic availability is established. General equipment capabilities use the current approved rules; no operational specifications, compatibility matrices or real-world instructions are restored.

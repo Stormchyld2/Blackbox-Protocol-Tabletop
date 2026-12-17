@@ -1085,6 +1085,17 @@ Source: [approved archetype reference](https://github.com/Stormchyld2/Blackbox-P
 | EQ-135 | Evidence collection kit | Forensics procedures | R/R/Ra | 4 lb | $60–$200 | Game-reference estimate, 2026-11-25; Packaged evidence collection supplies |
 | EQ-136 | Fingerprint kit | Forensics | R/R/Ra | 2 lb | $50–$150 | Game-reference estimate, 2026-11-25; Fictional forensic supply kit |
 
+### Arrow and bolt packages (AM-P06 and AM-P07)
+
+Recovered 2026-12-17 from the [original package table](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/World/Equipment-and-Commerce/EQUIPMENT-CATALOGUE.md#L248-L256) and [recoverable-projectile text](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/World/Equipment-and-Commerce/EQUIPMENT-CATALOGUE.md#L596-L628). Fictional game-reference estimates, not retail quotes. Prices are per package. AM-P06 and AM-P07 are separate from EQ-105's abstract box (1 lb, $15–$50), which does not contain them and whose price and mass they do not inherit. Reusable projectiles are never converted into firearm ammunition uses.
+
+| ID | Supply category | Advanced package contents | Package mass | 2026 game price | Used by | Standard accounting |
+|---|---|---:|---:|---:|---|---|
+| AM-P06 | Arrows, standard | 6 reusable projectiles | 0.6 lb | $25–$60 | EQ-101 bow | Track recoverable projectiles separately in Advanced |
+| AM-P07 | Crossbow bolts, standard | 6 reusable projectiles | 0.8 lb | $20–$50 | EQ-102 crossbow | Track recoverable projectiles separately in Advanced |
+
+Each projectile in a pack is tracked in Advanced and Simulation play with its own location (carried, in field, recovered, damaged, lost) and condition tier under [Arrow and bolt condition](Combat.md#arrow-and-bolt-condition-advanced-and-simulation); Standard play may keep a single six-pack supply record. **Status note:** the pack contents and the four-tier procedure are owner-approved (2026-11-25). The mass and price figures come from a source table that was labelled Proposed; they fall under the owner's blanket 2026-11-25 approval of documented equipment proposals but are not itemised there, and AM-P01 to AM-P05 are not restored (see the Migration Register, 2026-12-17).
+
 ## Equipment Compendium — reference boundaries
 
 **Status:** Approved publication concept; **working 145-item game-reference catalogue and Core equipment draft exist**, but the Equipment Compendium is not a finished, playtest-certified manuscript.

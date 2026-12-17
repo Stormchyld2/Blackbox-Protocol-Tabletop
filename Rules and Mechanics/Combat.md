@@ -173,6 +173,36 @@ Handguns are one-handed; other ranged weapons need two hands. There is no hit-lo
 
 A weapon that cannot spend the loads an action needs cannot take that action, and a reload never exceeds capacity or the loads held. A relevant critical failure may jam or empty the weapon, costing a main action to clear; it is not automatic breakage. A Suppress from a support weapon may cover up to the near band; other weapons cover one engaged band or a doorway, corridor or window.
 
+#### Arrow and bolt condition (Advanced and Simulation)
+
+Owner-approved 2026-11-25; recovered 2026-12-17 from the [original catalogue](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/World/Equipment-and-Commerce/EQUIPMENT-CATALOGUE.md#L596-L628) (procedure) and [owner approval](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/World/Equipment-and-Commerce/EQUIPMENT-CATALOGUE.md#L963-L967). **Standard play is unchanged** and keeps the encounter-level ammunition abstraction above; this procedure applies only to Advanced and Simulation play. The core D100 Archery check remains the attack: no extra attack roll and no mandatory independent R04 D20 circumstance roll.
+
+**Projectile inventory:** EQ-101 bow uses AM-P06 arrows, six per purchased pack; EQ-102 crossbow uses AM-P07 bolts, six per purchased pack (see [Inventory Rules](Inventory%20Rules.md#arrow-and-bolt-packages-am-p06-and-am-p07)). Each projectile has a location and a condition. The initial six are serviceable. There is no six-shots-per-ammunition-use conversion: the Standard abstraction stays independent of the Advanced physical count.
+
+| Tier | State | Can be fired? | Handling |
+|---|---|---|---|
+| 0 | Serviceable | Yes | No penalty |
+| 1 | Worn | Yes | No penalty; maintenance indicated |
+| 2 | Damaged | No | Repair or replacement required |
+| 3 | Destroyed | No | Remove from usable stock; salvage only if fiction permits |
+
+**Recovery sequence (Advanced):**
+
+1. Mark the fired arrow or bolt **in field** after the normal Archery attack; do not resolve another attack or an automatic wear check.
+2. After the encounter, determine whether the projectile's location is accessible. If not, mark it **unrecovered** (not necessarily destroyed). A retrieval attempt, if genuinely uncertain, uses an appropriate existing D100 skill or task check at the GM's established difficulty; a visible, reachable projectile requires no roll.
+3. For an accessible projectile, classify the impact: **soft** (soft ground, loose vegetation, ordinary recoverable hit), **hard** (stone, masonry, metal, severe impact) or **extreme** (fire, crushing, catastrophic environmental event). These are narrative classes.
+4. **Condition change:** soft = no change; hard = worsen one tier; extreme = worsen two tiers (maximum tier 3). A projectile recovered from an ordinary soft impact can therefore be reused indefinitely until a meaningful damaging event or loss; there is no per-shot breakage lottery.
+5. A Worn projectile remains usable. A Damaged projectile requires repair; a Destroyed projectile is unusable. A successful repair under the existing F21 crafting and repair procedure may restore one tier if materials and access permit. The GM uses existing task difficulty; there is no universal repair DC or material cost. A destroyed projectile is not automatically repaired.
+6. Return only **recovered and usable** projectiles to the character's carried ammunition inventory. Damaged, destroyed, in-field or lost items are not available shots. Unrecovered items are unavailable, not automatically destroyed.
+
+**Standard:** keep one abstract ammunition use per firing encounter. A six-pack is a purchase unit, not a Standard-use conversion. Record only narratively significant projectile loss or recovery; do not roll six recovery checks after every encounter.
+
+**Simulation:** record projectile-specific tier, last known location, retrieval, repair resources and salvage separately, on the same scale. Add no independent hit-point track and no hidden breakage probability.
+
+**Worked example (Advanced):** a character carries six serviceable arrows and fires three. One lands in soft ground and is accessible (tier 0, recovered); one hits stone (tier 1, recovered); the third cannot be located (unrecovered). Five arrows are then carried and usable (three never fired plus two recovered), four serviceable and one worn, and one is unavailable. Retrieval creates no ammunition and adds no attack roll.
+
+**Scope:** bow and crossbow use the same condition rules. Condition never alters the High harm profile of the bow or crossbow or the far-range −20, and grants no extra Archery attack or accuracy bonus. Worn has no numerical penalty; Damaged prevents use rather than imposing a penalty. Existing ammunition expenditure, recovery, reload and inventory rules above are unchanged.
+
 **Suppress** (F12, approved rule recovered 2026-12-13 from [F12](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Rules/Combat-and-Health/F12-Combat.md)). Instead of dealing immediate harm, make one Firearms D100 check at ordinary difficulty to establish temporary covering pressure over a feasible area until the shooter's next turn. On success, exposed characters in the area take **−10 to attacks** while the pressure lasts; cover and fictional positioning matter. It takes the place of the attack. It causes no automatic harm, free attack, loss of reaction or separate stress roll. **Load cost:** the F12A value of 6 controls. F12's earlier provision that the fixed six-load draft is not adopted is superseded on the load cost only (owner determination 2026-12-13; [Migration Register](../Archive/Migration%20History/Migration%20Register.md)). The automatic free attack remains not adopted.
 
 ### Armor
