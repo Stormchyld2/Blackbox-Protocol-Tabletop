@@ -285,7 +285,7 @@ Reuse GM-09 resource ledger, GM-17 property/project/organization records and eve
 
 ---
 
-# GM-02 — Encounter danger (Proposed)
+# GM-02 — Encounter danger
 
 Status: **Proposed, playtest required** (drafted under author decision D-P4-01, 2026-12-14). Fictional tabletop guidance. It adds no number, roll, rating or balance formula, and it is not required: use it to think about a scene before and during play.
 
