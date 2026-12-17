@@ -3667,7 +3667,7 @@ Owner authorization OD-19 (bounded implementation authority, six items). The own
 | Item | Discrepancy | Authority and evidence | Correction | Disposition |
 |---|---|---|---|---|
 | 1 O-234 | Block missing from `Occupations.md` though its package existed | Source `OCCUPATION-INDEX.json` profile is valid; no exclusion or supersession found. Owner approval of the profile is not documented | Hazardous Materials Technician block restored verbatim (Q9, V5) | Resolved (source-authored; approval undocumented) |
-| 2 Seventeen family corrections | Proposed reassignments awaiting judgment | Examined individually against family definitions and each competency's evidence | 16 accepted and recorded in a table in `Competency Assessment Approval.md`; originals kept as inactive provenance. SL-G-014 (16 to 12) stays Proposed because family 16 is defensible. G-100 not reopened | Partially Resolved |
+| 2 Seventeen family corrections | Proposed reassignments awaiting judgment | Examined individually against family definitions and each competency's evidence | 16 accepted and recorded in a table in `Competency Assessment Approval.md`; originals kept as inactive provenance. SL-G-014 (16 to 12) not accepted: family 16 retained by owner decision (follow-up below). G-100 not reopened | Resolved |
 | 3 GM-02 labels | Original used Dangerous/Severe; active text uses Manageable/Serious/Grave | Both sets are qualitative with no number, roll or threshold | Four broken anchors fixed; original GM-02 record annotated as wording-only. No mechanic changed | Resolved |
 | 4 EQ-101/102 | Notes said near and far at −20 | F12A (Combat): bow engaged −20, near +0, far −20; crossbow engaged −10, near +0, far −20 | Notes corrected; original wording kept as inactive provenance; no other active file conflicted | Resolved |
 | 5 PP-029 | Exclusions called permanent without recorded authority | See table below | F15A, F15B, F15C and the retailer registry and expansion plan recovered verbatim as inactive source records | Partially Resolved |
@@ -3686,4 +3686,58 @@ Owner authorization OD-19 (bounded implementation authority, six items). The own
 | Withheld product, listing and supplier IDs | Recovered earlier by Finding 004 | Resolved |
 | Kit items without catalogue row; package holds; EQ-146 variants; visibility differences | Not rules gaps; handled as recorded | Unchanged |
 
-**Open for the owner.** Whether the F15A–C source set replaces the 2026-12-13 Proposed stand-ins; whether per-model firearm statistics from the source are wanted in the tabletop; SL-G-014; approval of the O-234 profile.
+**Open for the owner.** Whether the F15A–C source set replaces the 2026-12-13 Proposed stand-ins; whether per-model firearm statistics from the source are wanted in the tabletop; SL-G-014; approval of the O-234 profile. (SL-G-014 is settled in the follow-up below.)
+
+### Phase 5 and OD-19 follow-up — 2026-12-17
+
+Owner direction of 2026-12-17 (09:59). Owner decisions are marked; the rest are my implementation findings.
+
+#### Character Sheet Rev5 reconciliation (Rev5 stays Provisional, no layout change)
+
+Checked against the active rules by reading the five page images and the rule files. No transcription or calculation error was found, so Rev5 is unchanged.
+
+| Page | Checked | Result |
+|---|---|---|
+| 1 | Skill list and governing attributes; derived formulas; creation budget; skill ceilings; deterioration default; Resolve label; water counters 2 / 3 / 5 and food counters 4 / 7 / 21 | Match Skills, Attributes, Character Creation and the Survival deprivation lookup |
+| 2 | Level bonuses +0 / +5 / +10 / +15 / +20; slot base 2 / 3 / 4; thresholds 10k +1 to 400k +6; retraining 1 / 1 / 2; adaptation milestone −5 | Match Advancement and Training (MC-05) and Game Foundations (milestone removes 5 deficit points) |
+| 3 | Athletics bonus bands 40 / 55 / 70 / 85; four load bands and their skill, movement and foot-travel effects; over 150% and 200% lines | Match Inventory Rules sections 2 and 4 |
+| 4 | Starting funds $2,500 / $1,500 / 100 BVU; Means and cash exclusive; no new grant at era transition | Match Economics and Trade (F18, starting funds by era, D1) |
+| 5 | Language ratings 0 to 5 and ceilings 20 / 40 / 60 / 80 / 99; modalities; fields added in Rev5 | Match Character Creation language rules and the Rev5 field list |
+
+No design decision arose that needs the owner for Rev5. The language ceilings are provisional in the rules, and the sheet labels them provisional.
+
+#### SL-G-014 (owner decision)
+
+Family 16 retained. The proposed change to family 12 has not demonstrated a classification error and is not to be implemented without new evidence. The active assignment table and the active resource row in Advancement and Training were returned to the original family 16 wording, so the source record is the active text again. No other family changed.
+
+#### O-234 compatibility check (no mechanics altered)
+
+Source recovery is not owner approval, and this record does not claim approval. Verified against the framework: Q9 (responder training, supervised experience, no automatic authority) and V5 (obvious identification without a roll; no free resources) match the block's wording; Endurance is a valid skill; the fixed primary allocation 30 + 25 + 20 + 15 + 10 totals 100 and its Science and Search match the governing skills of P-074 (Science) and G-168 and G-167 (Search); baseline CDR 4,700 recomputes from the catalogue (P-074 complexity 5 at III, 3,500; G-168 and G-167 complexity 2 at II, 600 each); no prerequisite is listed for the three grants. Compatible. The profile remains source-authored, approval undocumented.
+
+#### F15A to F15C: recovered source against the 2026-12-13 Proposed stand-ins
+
+| | F15A (physical entry) | F15B (technology intrusion) | F15C (infiltration) |
+|---|---|---|---|
+| Preserved in both | Never a dead end; consequences declared before the roll; law separate from ability (F16A); D100 on existing skills at R03 difficulty; R02 extended tasks with targets 3, 6 or 10; essential information keeps another route | Same principles; D100, R02 and R03 on Computing, Electronics or Communications; three alert states Quiet, Noticed, Locked down; one step per plausible detection; Locked down closes that way in; P-105 and P-106 defensive | Beats as the unit; one lead check per beat or an F15A or F15B task; prepared advantage lowers difficulty or adds a bonus once and does not stack; failure adds a complication and leaves a way forward; F16A, F23 and F24 afterward |
+| In the original only | "Many ways in" principle; the barrier, detection and response parts; security grades 0 to 4 with difficulty, target, interval and tools; detection types and response arrival times; −20 without tools; forcing and breaching table; worked example; judgment register | Skills table; system grades 0 to 4 with difficulty, target and intervals; Noticed −10 to the next check; defender response times; defence and recovery (notice, trace, reduce alert, recover); worked example; judgment register | Five phases; preparation entries (information, access, tool, distraction) at +5 each for one beat, capped at +10 with helpers; roles; 3 to 6 beats; strong result gives +5 free advantage; fallback gives +5; alert −10 at Noticed; worked example; judgment register |
+| In the stand-in only | Step list that omits the grade scale | "No numerical alert modifier applies"; GM returns the alert to Quiet only when the fiction removes the cause | Preparation lowers difficulty one step instead of +5 each; no numerical alert modifier |
+| Later approved decisions | Stage 1 task-scope ruling (existing skills and competencies, EQ-052 wording unresolved) supersedes the original's Mechanics or Streetwise "higher of" proposal | Stage 1 alert-scope ruling: three states only, transition needs plausible fictional detection, one event resolved once, no new alert pool or universal response timetable | Stage 1 alert clarification applies; no new skill or bonus |
+| Actual conflicts | None in the grade scale; it is Proposed in both its source and the stand-in | The original's alert rises on any critical failure and says defender response runs "in minutes" or "30 minutes to a few hours", against the ruling that a failed check alone does not establish detection without relevant monitoring and that there is no universal response timetable; the original Noticed −10 is a numeric effect the ruling leaves at its review status | Original +5 per entry and alert −10 at Noticed against the stand-in's one-step difficulty reduction and no alert modifier; the original critical-failure alert rise has the same causality question as F15B |
+
+Neither version is ready for owner approval as it stands. The stand-ins are shorter, entirely Proposed, and omit the grade tables and numbers the source carries. The source carries the same Proposed status for its grades and intervals, and three of its alert and response rules need the owner's reading of the Stage 1 ruling before they could be activated. Nothing was replaced, deleted or promoted.
+
+**Decisions for the owner:** (1) keep the stand-ins as active, or activate the source grade scale and tables (original numbers, still playtest required); (2) whether the source's critical-failure alert rise and response-time tables are consistent with the Stage 1 "no universal response timetable" ruling; (3) preparation: +5 per entry (source) or one difficulty step (stand-in).
+
+#### Per-model firearm statistics: compatibility assessment
+
+The source file `FIREARM-COMBAT-STATS.json` is marked "Approved by Jason 2026-11-30, playtest required", with the F12A file as the source of truth for the rule text. It holds 24 fictional models. Compared field by field with the active `Combat.md` entries and tables: names, classes, harm profiles, capacities, feeds and Press or Suppress tags match for all 24 (FW-001 to FW-024); the per-model range bands equal the F12A class table for every model; and every reload cost equals the active feed table. The only items not already written per model are the profile basis ("canon class default" or "approved exception" for light rifle, SMG and PDW), the explicit band tuple, and the handling text. It is a per-entry copy of the same system, not a competing one, and not optional simulation detail: it adds no value that differs. It contains no real ballistic or manufacturing data. The full table is preserved as an inactive source record at the end of `Combat.md`; nothing was activated or discarded.
+
+**Design choice for the owner:** leave it as an inactive reference record, since every value is already active through the class table and entry list; or add the band tuple and handling to the active firearm table as columns, which would duplicate the class table.
+
+#### PP-029 disposition after this follow-up
+
+Software-only exclusions stay permanent. The weapon and intrusion material is not declared permanently excluded: the F15A to F15C source set and the firearm statistics are preserved as inactive source records, pending the owner decisions above. Per-model firearm statistics were previously labelled "Permanent"; that classification is withdrawn. No inactive record was reactivated.
+
+#### History references
+
+The five broken links in `Worldbuilding/Organizations.md` are acknowledged and left untouched, reserved for the owner's history reconciliation. No History file was modified.

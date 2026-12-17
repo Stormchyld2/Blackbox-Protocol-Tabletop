@@ -228,3 +228,10 @@ Baseline `5549203`. Sets A and B (215 Core products, 181 Dead Zone IDs) were alr
 - Changed: `Occupations.md` (O-234), `Competency Assessment Approval.md` (16 corrections), `Game Master Rules.md`, `Game Foundations.md`, `Campaign Management.md`, Development Register (4 anchors and OD-19 row), `Inventory Rules.md` (EQ-101/102; retailer source records), `Investigation.md` (F15A to F15C source records), `Advancement and Training.md` (CCDD-19 provenance), Freeze Record, Migration Register.
 - Verified: F12A values against Combat; ID and anchor checks on the edited files; no active threshold changed.
 - Outstanding: SL-G-014; F15A–C and firearm statistics decisions; O-234 approval; Phases 4, 5 and 7. Not complete.
+
+## 2026-12-17 — Phase 5 and OD-19 follow-up
+
+- Authorized: owner direction of 2026-12-17 (09:59).
+- Changed: `Competency Assessment Approval.md` and `Advancement and Training.md` (SL-G-014 returned to family 16), `Combat.md` (per-model firearm statistics as inactive source record), `Character Sheets.md` (reconciliation note), Development Register, Freeze Record, Migration Register.
+- Verified: Rev5 pages 1 to 5 against the rules, no discrepancy and no sheet change; O-234 CDR recomputed (4,700); firearm statistics compared field by field with Combat (all 24 consistent).
+- Outstanding: F15A to F15C choice; firearm table choice; O-234 approval; Phases 4 (History links reserved), 5 (done, provisional) and 7. Not complete.

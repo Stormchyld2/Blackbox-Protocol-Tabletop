@@ -175,3 +175,5 @@ The original December 6 Quick Start five-page forms and December 3 table tracker
 - [Legacy three-page sheet](../Archive/Superseded%20Materials/character-sheet.pdf)
 
 Rev5 printed values were desk-checked against the rules on 2026-12-13 (skills, derived formulas, slot and CDR thresholds, load bands, deprivation thresholds, starting funds, language ceilings) with no discrepancy found. Phase 3 (2026-12-14) recalculated all 17 pregenerated sheets with no arithmetic discrepancy. Rev5 is the accepted baseline. Formatted Rev5 pregenerated sheets are deferred to publication production (D-P3-02). Later: physical print and human paper-play validation. No generator, application code or software infrastructure is part of these printable assets.
+
+Rev5 pages 1 to 5 were read against the active rules again on 2026-12-17 (Phase 5 reconciliation), including the water and food counters, load bands, Athletics bonuses, starting funds, language ceilings, slot thresholds and adaptation milestones: no discrepancy. Rev5 stays Provisional and unchanged.
