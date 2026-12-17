@@ -193,3 +193,10 @@ Baseline `5549203`. Sets A and B (215 Core products, 181 Dead Zone IDs) were alr
 - Changed: `Development/Development Register.md` (OD-18), `Development/Mechanical Rules Freeze Record.md`, `Archive/Migration History/Migration Register.md`, `Rules and Mechanics/Occupations.md` (153 source field lines restored in 99 detail blocks; no grant or number changed).
 - Verified: restored text equals the pinned source; practice keys equal the 1,370 grants; no stand-in lost; 252 blocks already exact.
 - Outstanding: O-234 detail block (exclusion reason undocumented); CCDD-19 threshold wording in held source fields; rest of Group 1 (F09B examples, A2.2 scene, PP-029 exclusions) and Groups 2 to 5. Not complete.
+
+## 2026-12-17 — Phase 3 groups 1 and 2
+
+- Authorized: continue Phase 3 in order without restarting completed work.
+- Changed: `Skills.md` (F09B judgment register), `Human Playtest.md` (original A2.2 source record), `Competency Assessment Approval.md` (18 source records as inactive provenance), Migration Register. Commits `efe630a`, `30a65e6` and the group 2 commit.
+- Verified: F09B 30 of 30 rows equal source; 541 of 550 resource texts equal source; remaining differences explained; `git diff --check` clean.
+- Outstanding: owner confirmation of the 17 family corrections and of PP-029 permanent classifications; O-234 detail block; Groups 3 to 5. Not complete.
