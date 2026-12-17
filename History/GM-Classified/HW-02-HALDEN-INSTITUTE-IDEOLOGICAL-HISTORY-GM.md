@@ -191,7 +191,7 @@ A successful intervention could also provide misleading reassurance about the ne
 - New working development: institutional incentives, successive interpretations of independence, expertise and founder legacy, and the causal explanation of growing hubris above. These are additions, not revisions of fixed events.
 - Illustrative campaign material: early review form and possible archival comparisons; exact document custody and availability are GM choices.
 - Still provisional: historical director tenures and biographies beyond adopted 2026 appointments, precise legal formation dates, named school origins and optional 1998 Institute warning incident. No new named personnel, facilities, shareholdings or crimes introduced.
-- HW-03 dependency: early Looking Glass planner Adrian Mercer shares a name with the proposed 1969-born Cindrix executive in 05D. They cannot be the same person. Resolve duplicate naming in the relevant dossiers before expanding that planner's biography; do not infer family ties. Dorothy Bellamy and the Institute officer now named Judith Ambler have no established kinship.
+- HW-03 naming reconciliation: the early Looking Glass planner is Graham Ellison (formerly provisionally Adrian Mercer); the distinct Cindrix CEO is Adrian Renshaw. Do not merge their identities or infer family ties. Dorothy Bellamy and the Institute officer now named Judith Ambler have no established kinship.
 - Sources: 05C, 05D, 05B, Core GM Secret History §§2–11, Core Alternate History Parts I–V, F01/F02, Core canon decisions and HW-01. AGENTS editorial standard applied. No external historical research or full corpus verification claimed.
 
 **GM ONLY — END**
