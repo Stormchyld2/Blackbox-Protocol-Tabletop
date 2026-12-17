@@ -23,7 +23,7 @@ Player-facing gazetteer. Do not invent coordinates or equate fictional regions w
 **Ridgeback Highlands:** Established fictional mountain region with Hollis Gap and its hydroelectric infrastructure.
 
 ## Heritage Ranch, Texas
-**Placement:** Fictional rural west-central Texas county, broadly between real Abilene and San Angelo, without assigning a real county.
+**Placement:** **Red Willow County**, a fictional county in rural west-central Texas, broadly between real Abilene and San Angelo; no real county is assigned. Exact boundaries and roads remain unspecified.
 **Founding parcel:** Existing **135-acre cattle ranch**, acquired by Elias Mercer in 2008 for the express purpose of creating a survivalist compound. Livestock supports food independence and finances construction and operations.
 **Core facilities:** Ranch entrance with timber HERITAGE RANCH sign; cattle pasture and handling facilities; residences; meeting/worship space; maintenance shops; food storage; agricultural work areas; and security/communications infrastructure added as the project develops. Facility footprints and capacities require a separate map.
 **Regional relationships:** Independent farms, local roads, neighboring congregations, county offices, emergency volunteers, and small businesses. Land use must remain physically credible: 135 acres does not support an entire county's population.
@@ -32,3 +32,5 @@ Player-facing gazetteer. Do not invent coordinates or equate fictional regions w
 
 ## Gazetteer editorial standard
 For every future site record specify real/fictional status, era, map reference when established, physical features, governance, economic role, named residents, at least two historical incidents, and publicly discoverable sources.
+
+**Expanded people and places history:** [02A — People and Places of History](02A-PEOPLE-AND-PLACES-OF-HISTORY.md).
