@@ -101,6 +101,14 @@ Each example uses canon arithmetic. Skill base is half the governing attribute r
 5. **No roll.** Navigating a road to a known town in clear weather is routine for a traveler with Navigation at all; the GM does not call a check.
 6. **Wrong skill.** Disabling a security panel with a screwdriver is Mechanics or Electronics by the task; if the panel's software must be bypassed, Computing, per F15B. Name the skill from the task, not from the occupation.
 
+### Judgment-call register (F09B §8, Proposed)
+
+1. The example tasks and the difficulty each is assigned are illustrative, set by the writer.
+2. The "Not this skill" column says where a task falls when two skills overlap; it follows 3.2 (resolve by task, one lead skill) and adds no rule.
+3. The overlap guidance for Forensics and Science, Survival and Navigation, Medicine and Science, and Crafting and Construction.
+
+Source §9 (automated test reference) is software-specific and is not migrated. Not playtested.
+
 ## Resolve by task, not job title
 
 Recovered from [DESIGN-NOTES](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Development/DESIGN-NOTES.md) (commit `c7802a9`, blob `e6530996cc1ce96d8a65fa3802650baa477e73e5`), §3.2 (delegated working default). No new general skills.

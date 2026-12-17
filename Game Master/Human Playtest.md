@@ -8,7 +8,7 @@
 
 **GM ONLY — BEGIN**
 
-**NONCANONICAL — PLAYTEST ONLY.** File 08 is in Pregenerated Characters. Share only player-facing sheets. Scene A2.2 is a Proposed replacement; the original scene is not in this copy.
+**NONCANONICAL — PLAYTEST ONLY.** File 08 is in Pregenerated Characters. Share only player-facing sheets. Scene A2.2 is a Proposed replacement for playtest; the original scene is recorded below as a source record.
 
 ### Facilitator schedule and continuity
 
@@ -257,6 +257,7 @@ The recovery rule is in the manifest (`moduleLifecycle.recoveryPolicy`): explici
 
 ### 1. Core (Track A) reference
 - Check: D100 roll-under against skill; difficulty and modifiers per GM-01 (GM 01 DIFFICULTY AND CHECKS REFERENCE).
+- **Original A2.2 scene (source record, recovered 2026-12-17; not the active playtest scene).** Source `Development/Playtesting/HUMAN-PLAYTEST-PACKAGE/02-TRACK-A-CORE.md` row A2.2 at `c7802a9`: "Encounter: confrontation with three armed opponents", 50 minutes. Assumed set-up: two minor NPCs plus one named NPC; cover available; one weapon fired from cover; players declare actions; the GM runs initiative and rounds. References: GM-02 "Encounter flow", "Cover and attack modifiers" and "Damage: D20 only"; F11 §4.1; F12 "Encounter procedure"; F12C. Checks: attack is a D100 roll-under, damage is D20, defensive reaction declared before dice, ammunition spent as fired. Watch for: minutes per round, GM page turns, any rule not found. It depends on GM-02, whose transfer is unconfirmed, so the Proposed replacement stays the playable scene until GM-02 is dispositioned.
 - A2.2 uses the Proposed replacement above with the Combat and Time and Actions rules; GM-02 is not required. Use F13 in Injuries and Recovery for the separate A2.3 exercise.
 - Zero HP and recovery: GM-03 §"At zero HP", §"Recovery".
 - Pressure: GM-04 §"2. Meaningful pressure event: one WIL check", §"3. Apply the current band".
