@@ -110,3 +110,31 @@ Changed paths
 Readback covered the 136 source paths, 23 authority rows, 23 leadership rows, 21 region descriptions, 214 event identifiers and 13 approved quotations. The 170 review excerpts were checked against the original line ranges. These are review entries, not 170 independent decisions. All 1,040 active History links and anchors resolved in the local check. GM markers balance and no new public links into GM history were found. One unrelated pre-existing GM-02 anchor in the Development Register is stale. Diff whitespace check passed.
 
 Claude handoff outstanding. Verify unmatched and partial passages, especially mixed approvals, material inside the ten excluded sources, original audience restrictions and proposals absent from the review set. The original 82-file subset has not been separately identified. Do not infer semantic completeness from the correspondence table. Jay alone resolves conflicts. Preserve subsequent rulings and do not import administrative records into History.
+
+## 2026-12-17 · History restoration verification · Claude
+
+Task: complete the emergency History restoration from Codex checkpoint `b13a332`. Original source `c7802a99` read-only. Tabletop baseline `69bd51f`.
+
+**Changes (committed, then read back)**
+- `History/GM-Classified/Core History GM Companion.md`: restored the HW01-10 disclosure boundary (reform after Port Meridian; restricted findings or perpetrators not public fact; no assumed full public availability of an internal review). The HW-17 review assignment is not imported.
+- `Archive/Owner Decisions/History Restoration Proposals.md`: three Pending entries added under source 72 (HR-072-0085, HR-072-0101, HR-072-0229) holding the 09 register's real-event source citations verbatim. The file now has 173 entries.
+- `Archive/Migration History/History Source Dispositions.md`: rows 72 and 87 updated.
+
+**Verified (run here)**
+- Independent normalized line matching of all 136 sources against the active Tabletop, before and after restoration: unmatched lines fell from 1,025 to 820. Of those 820, about 640 are administrative lines in `History/Reference/*`; the rest were examined individually.
+- All 170 original entries match their original line ranges exactly: 0 mismatches, 0 overlaps, 0 duplicate texts, all Pending. The three new entries match as well.
+- Originals that differ from the active text at byte level: 73 of 78 same-path files, 71 after link normalization, with 58 relocated. The "82 modified sources" figure cannot be reproduced from any available evidence, so it is not identified here.
+- No line from an original GM-Classified source appears outside a GM section, except the deliberately GM-only `History/Persons of Interest/Malcolm Halden.md`. This is unchanged from the baseline.
+- Roadmap pension figures: the Desjardins model (CAD 37,603.20 and 3,133.60) is retained at Corporate History GM Companion L226. The original writes the figures without thousands separators.
+- `git diff --check` clean.
+
+**Not changed**
+- Secret History section 20 keeps its later "Approved fixed foundations" wording under owner decisions F-01 to F-13. The original wording stays in the original repository and the owner file.
+- The unrelated GM-02 anchor in the Development Register was left alone.
+
+**Outstanding for Jay**
+- All Pending entries in the owner file, including the three new ones.
+- Whether real-event source citations from the 09 register should become an editorial source note.
+- The Q11 quotation decision (HR-090-0017).
+- 05B Seven narratives (HR-049-*) and the reconciliation conditions.
+- Proposal-flagged lines outside the review set (status headers and working-fiction labels, for example in G01-CA, HW-02, HW-06, 05E) remain active as working canon under their original labels. They are not independently approved or rejected.

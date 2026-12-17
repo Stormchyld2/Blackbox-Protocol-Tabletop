@@ -1075,6 +1075,8 @@ Blackbox autonomy must mean operational/institutional independence, inherited pe
 
 Port Meridian remains the decisive moral failure of 1998; earlier ambition and internal disagreement can develop without inventing an earlier equivalent established abuse. Harrowgate and Fragmentation Audit must retain their actual consequences.
 
+Public master includes discussion of reform after Port Meridian; do not reveal restricted findings or perpetrators as public fact without checking public/GM boundary. No assumption that an internal review is publicly available in full.
+
 Clarksville, Tennessee, Fort Campbell, Kentucky and other real geographic locations may be used. Do not suggest real installations, named personnel, or real corporations actually committed invented abuses. Fictionalize sensitive incidents and personnel; include the alternate-history disclaimer in published books.
 
 Keep the historical existence and original purpose of Continuity Zero GM-only. Its **present operational status** remains a GM-controlled open variable. The player history must not disclose it as a fact.
