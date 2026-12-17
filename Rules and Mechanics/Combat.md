@@ -122,32 +122,34 @@ Handguns are one-handed; other ranged weapons need two hands. There is no hit-lo
 
 ### Firearm entries
 
-| ID | Name | Class | Profile | Loads | Feed | Tags |
-|---|---|---|---|---:|---|---|
-| FW-001 | Alder V9 | Handgun | High | 17 | Magazine | Press |
-| FW-002 | Alder C9 | Handgun | High | 12 | Magazine | Press |
-| FW-003 | Hartwell M38 | Handgun | High | 6 | Cylinder | — |
-| FW-004 | Hartwell M357 | Handgun | High | 6 | Cylinder | — |
-| FW-005 | Vesper H45 | Handgun | High | 8 | Magazine | Press |
-| FW-006 | Rook AR-15 | Rifle | Extreme | 20 | Magazine | Press, Suppress |
-| FW-007 | Rook Patrol | Rifle | Extreme | 30 | Magazine | Press, Suppress |
-| FW-008 | Northfield P308 | Rifle | Extreme | 10 | Magazine | Press, Suppress |
-| FW-009 | Northfield Trail | Rifle | Extreme | 5 | Internal | — |
-| FW-010 | Hartwell Timber | Rifle | Extreme | 6 | Tubular | — |
-| FW-011 | Alder Field .22 | Light rifle | High | 10 | Magazine | — |
-| FW-012 | Vesper DMR | Rifle | Extreme | 10 | Magazine | Press, Suppress |
-| FW-013 | Marshland Twelve | Shotgun | Extreme | 5 | Tubular | — |
-| FW-014 | Marshland Sixteen | Shotgun | Extreme | 2 | Break-action | — |
-| FW-015 | Marshland Twenty | Shotgun | Extreme | 4 | Tubular | Press |
-| FW-016 | Rook Breacher | Shotgun | Extreme | 6 | Tubular | — |
-| FW-017 | Vesper K9 | SMG | High | 20 | Magazine | Press, Suppress |
-| FW-018 | Vesper S9 | SMG | High | 30 | Magazine | Press, Suppress |
-| FW-019 | Alder PDW | PDW | High | 20 | Magazine | Press, Suppress |
-| FW-020 | Northfield Summit | Heavy rifle | Extreme | 5 | Magazine | Heavy −10 |
-| FW-021 | Hartwell Wayfarer | Light rifle | High | 1 | Single | — |
-| FW-022 | Hartwell Ember | Muzzleloader | Extreme | 1 | Single charge | — |
-| FW-023 | Rook SAW | Support | Extreme | 100 | Belt box | Press, Suppress, Heavy −20 |
-| FW-024 | Rook GPMG | Support | Extreme | 100 | Belt box | Press, Suppress, Heavy −20 |
+| ID | Name | Class | Profile | Loads | Feed | Tags | Profile basis | Range bands (engaged / near / far) | Reload | Handling |
+|---|---|---|---|---:|---|---|---|---|---|---|
+| FW-001 | Alder V9 | Handgun | High | 17 | Magazine | Press | Canon class default | +0 / +0 / −20 | Movement (ready magazine) / main action (loose) | One-handed |
+| FW-002 | Alder C9 | Handgun | High | 12 | Magazine | Press | Canon class default | +0 / +0 / −20 | Movement (ready magazine) / main action (loose) | One-handed |
+| FW-003 | Hartwell M38 | Handgun | High | 6 | Cylinder | — | Canon class default | +0 / +0 / −20 | Main action (loose) / movement (speedloader AX-012 if it fits) | One-handed |
+| FW-004 | Hartwell M357 | Handgun | High | 6 | Cylinder | — | Canon class default | +0 / +0 / −20 | Main action (loose) / movement (speedloader AX-012 if it fits) | One-handed |
+| FW-005 | Vesper H45 | Handgun | High | 8 | Magazine | Press | Canon class default | +0 / +0 / −20 | Movement (ready magazine) / main action (loose) | One-handed |
+| FW-006 | Rook AR-15 | Rifle | Extreme | 20 | Magazine | Press, Suppress | Canon class default | −10 / +0 / +0 | Movement (ready magazine) / main action (loose) | Two-handed |
+| FW-007 | Rook Patrol | Rifle | Extreme | 30 | Magazine | Press, Suppress | Canon class default | −10 / +0 / +0 | Movement (ready magazine) / main action (loose) | Two-handed |
+| FW-008 | Northfield P308 | Rifle | Extreme | 10 | Magazine | Press, Suppress | Canon class default | −10 / +0 / +0 | Movement (ready magazine) / main action (loose) | Two-handed |
+| FW-009 | Northfield Trail | Rifle | Extreme | 5 | Internal | — | Canon class default | −10 / +0 / +0 | Main action | Two-handed |
+| FW-010 | Hartwell Timber | Rifle | Extreme | 6 | Tubular | — | Canon class default | −10 / +0 / +0 | Main action | Two-handed |
+| FW-011 | Alder Field .22 | Light rifle | High | 10 | Magazine | — | Approved exception | −10 / +0 / −10 | Movement (ready magazine) / main action (loose) | Two-handed |
+| FW-012 | Vesper DMR | Rifle | Extreme | 10 | Magazine | Press, Suppress | Canon class default | −10 / +0 / +0 | Movement (ready magazine) / main action (loose) | Two-handed |
+| FW-013 | Marshland Twelve | Shotgun | Extreme | 5 | Tubular | — | Canon class default | +0 / +0 / −30 | Main action | Two-handed |
+| FW-014 | Marshland Sixteen | Shotgun | Extreme | 2 | Break-action | — | Canon class default | +0 / +0 / −30 | Movement | Two-handed |
+| FW-015 | Marshland Twenty | Shotgun | Extreme | 4 | Tubular | Press | Canon class default | +0 / +0 / −30 | Main action | Two-handed |
+| FW-016 | Rook Breacher | Shotgun | Extreme | 6 | Tubular | — | Canon class default | +0 / +0 / −30 | Main action | Two-handed |
+| FW-017 | Vesper K9 | SMG | High | 20 | Magazine | Press, Suppress | Approved exception | +0 / +0 / −20 | Movement (ready magazine) / main action (loose) | Two-handed |
+| FW-018 | Vesper S9 | SMG | High | 30 | Magazine | Press, Suppress | Approved exception | +0 / +0 / −20 | Movement (ready magazine) / main action (loose) | Two-handed |
+| FW-019 | Alder PDW | PDW | High | 20 | Magazine | Press, Suppress | Approved exception | +0 / +0 / −10 | Movement (ready magazine) / main action (loose) | Two-handed |
+| FW-020 | Northfield Summit | Heavy rifle | Extreme | 5 | Magazine | Heavy −10 | Canon class default | −20 / +0 / +0 | Movement (ready magazine) / main action (loose) | Two-handed; Heavy (−10 unless braced) |
+| FW-021 | Hartwell Wayfarer | Light rifle | High | 1 | Single | — | Approved exception | −10 / +0 / −10 | Movement | Two-handed |
+| FW-022 | Hartwell Ember | Muzzleloader | Extreme | 1 | Single charge | — | Canon class default | −10 / +0 / −10 | Two main actions | Two-handed |
+| FW-023 | Rook SAW | Support | Extreme | 100 | Belt box | Press, Suppress, Heavy −20 | Canon class default | −20 / +0 / +0 | Main action (new belt box) | Two-handed; Heavy (−20 unless braced) |
+| FW-024 | Rook GPMG | Support | Extreme | 100 | Belt box | Press, Suppress, Heavy −20 | Canon class default | −20 / +0 / +0 | Main action (new belt box) | Two-handed; Heavy (−20 unless braced) |
+
+**Descriptive columns (owner approval 2026-12-17).** The last four columns were added for all 24 models from `FIREARM-COMBAT-STATS.json`, whose statistics the owner approved on 2026-11-30, playtest required. Every value equals the approved class, range, reload and handling tables above and below, so no mechanic changes; the playtest requirement stands. Profile basis "Approved exception" marks the (P) class profiles (SMG, PDW, light rifle); "Canon class default" marks the rest. The source's rapid-fire column is not added; Press and Suppress already state it. Mechanical feed classification (owner approval 2026-12-17): FW-014 is Break-action and may be described as having two chambers; FW-023 and FW-024 are Belt box and may be described as belt-fed. Capacity, reload cost and statistics are unchanged.
 
 ### Ammunition and reload
 
@@ -496,7 +498,7 @@ Apply ordinary terrain, assistance, movement and feasibility rules. An overwhelm
 
 ## Per-model firearm statistics (source record, inactive)
 
-**Source record, not an active rule.** Recovered verbatim 2026-12-17 under OD-19 from `Mechanics/Combat-and-Health/FIREARM-COMBAT-STATS.json` in `Stormchyld2/Blackbox-Protocol` at `c7802a9`. The source status reads: "Approved by Jason 2026-11-30, playtest required; see Mechanics/Combat-and-Health/F12A-Weapons-Ranges-and-Armor.md. Source of truth for the rule text is that file; this JSON is the machine-readable copy checked by tests/f12a-weapons-reference.test.mjs." These are fictional game statistics for the 24 listed models: class, harm profile, range-band modifiers, capacity, feed, reload cost, rapid-fire tag and handling. They contain no real ballistic, dimensional or manufacturing data. The active firearm entries and range table above already carry every value in this record (see the compatibility note in the Migration Register); this record keeps the source's per-model band tuples, profile basis, reload wording and handling text.
+**Source record, not an active rule.** Recovered verbatim 2026-12-17 under OD-19 from `Mechanics/Combat-and-Health/FIREARM-COMBAT-STATS.json` in `Stormchyld2/Blackbox-Protocol` at `c7802a9`. The source status reads: "Approved by Jason 2026-11-30, playtest required; see Mechanics/Combat-and-Health/F12A-Weapons-Ranges-and-Armor.md. Source of truth for the rule text is that file; this JSON is the machine-readable copy checked by tests/f12a-weapons-reference.test.mjs." These are fictional game statistics for the 24 listed models: class, harm profile, range-band modifiers, capacity, feed, reload cost, rapid-fire tag and handling. They contain no real ballistic, dimensional or manufacturing data. Since 2026-12-17 the active firearm table also carries the profile basis, range bands, reload and handling columns (owner approval). The active firearm entries and range table above already carry every value in this record (see the compatibility note in the Migration Register); this record keeps the source's per-model band tuples, profile basis, reload wording and handling text.
 
 | ID | Model | Class | Profile | Profile basis | Bands engaged / near / far | Capacity | Feed | Reload | Rapid fire | Handling |
 |---|---|---|---|---|---|---:|---|---|---|---|
