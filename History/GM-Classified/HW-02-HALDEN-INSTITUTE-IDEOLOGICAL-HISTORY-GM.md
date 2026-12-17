@@ -8,6 +8,8 @@ Source: [History/GM-Classified/HW-02-HALDEN-INSTITUTE-IDEOLOGICAL-HISTORY-GM.md]
 
 Restricted fictional institutional history; source status and newer approved canon govern. Publication and link reconciliation deferred.
 
+**Subsequent owner approval (17 December 2026):** The complete 05D Halden dossier is adopted as GM-classified Core canon. References below calling the institute director tenures, specific family/legal dates, faction leadership or the 1998 incident provisional describe their *earlier drafting status*, not their current approval status. The 05D text controls those details. Optional GM hooks remain optional. This note does not approve unrelated new examples in HW-02.
+
 # HW-02 — The Burden of Knowing
 ## The Halden Institute and the gradual enlargement of its authority, 1960–January 2026
 
