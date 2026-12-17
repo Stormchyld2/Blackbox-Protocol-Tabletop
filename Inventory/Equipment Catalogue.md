@@ -5470,6 +5470,36 @@ Recovered 2026-12-17. Source: [original catalogue](https://github.com/Stormchyld
 
 **Core mechanical lock:** All approved ammunition variants use their parent firearm's existing attack calculation, damage and armor application. Price premiums purchase a distinct inventory/fictional role, not automatic numeric superiority. Advanced penetration, spread, sound/detection and injury changes remain **explicitly outside this closeout** until validated against the canonical combat and armor system.
 
+### FMJ and JHP projectile-type variants (owner-approved scope, 2026-11-25)
+
+Restored 2026-12-17 from [original L663-L689](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/World/Equipment-and-Commerce/EQUIPMENT-CATALOGUE.md#L663-L689). Availability, compatibility and stock classifications are the source wording. Prices apply the approved pricing policy above (owner closeout 2026-11-25): FMJ is ordinary and uses the parent price (×1.00); HP/JHP uses ×1.20, applied to both endpoints of the parent AM-C range and rounded to the nearest whole USD (the same rule that reproduces all 57 rows above). The source's earlier statement that these variants share the parent price provisionally is superseded by that policy and is preserved in the Migration Register. No combat effect, stock or new ammunition mechanic is added.
+
+**Design scope:** Add **FMJ (full metal jacket)** and **JHP (jacketed hollow point)** as separately purchasable variants **where a conventional compatible cartridge and commercial load actually supports both**. They share the parent AM-C package count and weight estimate; these are **not** free interchangeable modes of the same purchased ammunition. Use variant IDs `AM-Cxx-FMJ` and `AM-Cxx-JHP`; maintain quantity, cost and inventory independently. These are fictional Blackgate Standard Loads storefront labels, not real branded ammunition.
+
+| Parent SKU | Cartridge | FMJ variant | JHP variant | FMJ price per parent-size pack (×1.00) | JHP price per parent-size pack (×1.20) | Applicability / caveat (source wording) |
+|---|---|---|---|---:|---:|---|
+| AM-C01 | 9×19mm | AM-C01-FMJ | AM-C01-JHP | $14–$28 | $17–$34 | FW-001/002/017/018 |
+| AM-C02 | .38 Special | AM-C02-FMJ | AM-C02-JHP | $23–$43 | $28–$52 | FW-003; check individual firearm ammunition compatibility |
+| AM-C03 | .357 Magnum | AM-C03-FMJ | AM-C03-JHP | $28–$55 | $34–$66 | FW-004 |
+| AM-C04 | .45 ACP | AM-C04-FMJ | AM-C04-JHP | $24–$48 | $29–$58 | FW-005 |
+| AM-C05 | 5.56×45mm | AM-C05-FMJ | AM-C05-JHP | $10–$19 | $12–$23 | FW-006/007; JHP availability less common, era stock dependent |
+| AM-C06 | .308 Winchester | AM-C06-FMJ | AM-C06-JHP | $19–$39 | $23–$47 | FW-008/009; expanding hunting soft-point is a separate future variant, not synonymous with JHP |
+| AM-C07 | .30-30 Winchester | AM-C07-FMJ (special-order) | AM-C07-JHP (special-order) | $20–$42 | $24–$50 | FW-010; both are niche relative to typical flat/round-nose hunting loads; **not default stock**; lever-action feed compatibility must be confirmed |
+| AM-C08 | .22 LR | AM-C08-FMJ **not offered** | AM-C08-JHP **not offered** | — (not offered) | — (not offered) | FW-011/021; offer `AM-C08-SOLID` and `AM-C08-HP` (un-jacketed lead solid / hollow point) instead |
+| AM-C09 | 6.5 Creedmoor | AM-C09-FMJ | AM-C09-JHP (special-order) | $24–$52 | $29–$62 | FW-012; JHP niche; match actual load and rifle specifications |
+| AM-C10 | 12-gauge | Not applicable | Not applicable | — (no variant ID in source) | — (no variant ID in source) | FW-013/016; use shell payload classes (birdshot, buckshot, slug) in a separate balancing pass |
+| AM-C11 | 16-gauge | Not applicable | Not applicable | — (no variant ID in source) | — (no variant ID in source) | FW-014; shell payload classes instead |
+| AM-C12 | 20-gauge | Not applicable | Not applicable | — (no variant ID in source) | — (no variant ID in source) | FW-015; shell payload classes instead |
+| AM-C13 | 5.7×28mm | AM-C13-FMJ | AM-C13-JHP | $32–$65 | $38–$78 | FW-019; variant stock and feed compatibility must be checked |
+| AM-C14 | .338 Northfield Magnum | FW-020 only | Fictional dedicated cartridge; compatibility specified | — (no variant ID in source) | — (no variant ID in source) | Specialty variant stocking remains conditional |
+| AM-C15 | .50 black-powder muzzleloader | Not applicable | Not applicable | — (no variant ID in source) | — (no variant ID in source) | FW-022; muzzleloader projectile/supply types are separate |
+| AM-C16 | 5.56 linked | AM-C16-FMJ | AM-C16-JHP **not standard stock** | $55–$115 | $66–$138 | FW-023; linked-feed specialty loads need explicit approval |
+| AM-C17 | 7.62×51 linked | AM-C17-FMJ | AM-C17-JHP **not standard stock** | $100–$220 | $120–$264 | FW-024; linked-feed specialty loads need explicit approval |
+
+**Gameplay balancing boundary:** Both variants use the **parent firearm's existing harm profile and D20 base roll and D100 Firearms check** until the combat chapter explicitly approves differentiated terminal effects. **No automatic JHP damage bonus, armor bypass, guaranteed expansion, or FMJ penetration bonus.** Variant choice is currently a procurement/availability and roleplaying distinction, not an invented armor/damage mechanic. Firearm and magazine listings link only to compatible variant SKUs; each round occupies one ammunition unit. Standard mode may abstract ammo but must not treat both variants as free inventory when only one was purchased. Advanced tracks separate load counts.
+
+**Realism audit:** FMJ and JHP describe bullet construction, not universal calibers or guaranteed terminal outcomes. Rimfire .22 LR is normally unjacketed and should use solid/HP naming; shotgun shells use payload rather than FMJ/JHP categories. A rare or theoretical load is **not** automatically a regular Blackgate shelf item. Era availability inherits the parent cartridge restrictions and may narrow for specialty variants.
+
 **GM ONLY — END**
 
 ## Recovered contemporary equipment records

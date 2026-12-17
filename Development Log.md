@@ -174,3 +174,7 @@ Owner decisions recorded (OD-11 to OD-13): AM-P06/P07 values approved as restore
 **Verified (run here):** the 57 rows plus header are byte-identical to original L900-L958; all 17 parent-to-variant lists match and every variant suffix is listed under its parent; the six recovery steps and tier table match in substance (wording condensed in steps 3 to 6, no value changed); anchors and inventory references resolve; `git diff --check` clean.
 
 **Unresolved:** FMJ/JHP storefront variants (original L663-L682) not restored, awaiting owner direction; Blackbox SRD draft still reconciled to 2026-12-16. The mechanical migration is not declared complete.
+
+## 2026-12-17 · Final targeted recovery · Claude
+
+FMJ/JHP storefront records restored (catalogue GM-only block) with prices from the approved policy (FMJ ×1.00, JHP ×1.20); ME-02 wording restored to the original; revision date 2026-12-17 retained; SRD untouched (reconciled 2026-12-16, synchronization unverified). Files: `Inventory/Equipment Catalogue.md`, `Rules and Mechanics/Combat.md`, `Archive/Migration History/Migration Register.md`, this log. Unresolved: AM-C14 FMJ/JHP classification (no source variant ID), AM-C16/C17 explicit approval wording. Not declared complete.
