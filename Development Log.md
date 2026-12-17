@@ -207,3 +207,10 @@ Baseline `5549203`. Sets A and B (215 Core products, 181 Dead Zone IDs) were alr
 - Changed: `Game Master Rules.md` (original GM-02 as inactive GM-only source record), Migration Register.
 - Verified: F11, F11A, F12, F12B, F12C compared with the source; numeric values in original GM-02 equal the active files; no rule changed.
 - Outstanding: danger-label authority (Dangerous/Severe versus Serious/Grave); Groups 4 and 5. Not complete.
+
+## 2026-12-17 — Phase 3 group 4
+
+- Authorized: continue Phase 3 in order.
+- Changed: `Inventory Rules.md` (16 EQ gameplay notes restored; F17D access workflow, guardrails and validation cases restored), Migration Register.
+- Verified: 146 of 146 EQ rows present and equal after correction; 85 material packages 1,289 of 1,289 fields; 16 tool candidates; ids for recipes, materials and construction families all present.
+- Outstanding: EQ-101/102 note versus F12A; Group 5; Phases 4 to 7. Not complete.

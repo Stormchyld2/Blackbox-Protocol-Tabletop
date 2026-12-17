@@ -268,10 +268,22 @@ C Common, R Restricted (needs a licence, credential, contact or seller), Ra Rare
 | **Signal Lost** | Uneven commerce, disrupted transport, surviving authorities and faction-controlled distribution | Existing authorizations may remain meaningful where institutions function; elsewhere access follows actual controlling organization and stock | Currency may still circulate; shortages, barter and allocation vary by location, with no blanket scarcity multiplier |
 | **Dead Zone** | Settlement/faction stores, salvage, trade networks and limited production | No universal 2026 credential requirement; permission is controlled by settlement rules, faction relationships and custody; R and Ra remain meaningful as controlled/rare supply | Barter, obligations, local scrip or currency according to settlement; listed USD is reference value, **not** an automatic barter exchange rate |
 
-**Tabletop restricted goods:** Apply the item's fictional access code, the GM's campaign authorization, and actual local stock. Ownership, access, and availability are distinct; a refused transaction does not transfer funds or goods. Item-specific restricted-equipment transaction examples were not transferred and are not part of this tabletop reference.
+**Tabletop restricted goods:** Apply the item's fictional access code, the GM's campaign authorization, and actual local stock. Ownership, access, and availability are distinct; a refused transaction does not transfer funds or goods. The access workflow, category guardrails and validation cases below were recovered verbatim from F17D on 2026-12-17; they are abstract marketplace access rules and contain no weapon procedure.
+
+**Blackgate Armory access workflow:**
+
+1. Identify exact SKU, variant and era; show the **item-specific** BP/SL/DZ availability code, not merely category default. If the code is missing, use the documented category default and mark it provisional.
+2. Check the **local market's actual stock** separately. A C item can be sold out; an R item may be stocked but unavailable to this character; a Ra item may have a named source but no local shelf stock; U is not a routine purchase.
+3. Check the seller/controller's access condition. For R, require a campaign-defined credential, legitimate allocation, institutional authority, faction approval or documented special contact as appropriate. A character's background, occupation or Firearms skill **never automatically grants authorization**. A military/police affiliation does not transfer universal authority across eras.
+4. Check affordability and transaction method using the local economy. For special-order or barter, record the **actual agreed** price, goods, debt or favor; do not invent a fixed post-collapse multiplier.
+5. On completed acquisition, transfer the item from seller stock to buyer inventory **once**, preserving stable SKU, count, condition, ammunition contents, provenance, location and access status. A magazine is empty unless an explicit bundle includes compatible ammunition; an owned weapon may be inaccessible, broken or out of ammunition.
+6. Record refusal, unavailable stock, or conditional approval as a **non-transaction**. Do not deduct funds, generate goods, or treat a failed access check as automatic confiscation. GM handles scenario consequences through established rules.
+
+**Category-specific guardrails:** Conventional civilian firearms and compatible ordinary ammunition may be R depending on setting; do not claim a single universal real-world legal rule. Automatic/support weapons FW-023/FW-024, their linked ammunition AM-C16/AM-C17, and restricted TR/AP variants are **never default civilian shelf inventory**. They require specific institutional/faction/GM provenance even if a general firearm has a compatible cartridge. Specialist optics, lights, magazines, knives and ordinary protective equipment do **not** inherit firearm restrictions merely because they are sold in Blackgate Armory; apply each item's own code. Rare specialty ammunition is not automatically prohibited. A buyer may browse an item without qualifying to buy it.
 
 **Era-transition continuity:** At BP→SL→DZ transitions preserve the character's **owned** equipment, ammunition counts, physical condition, location, and acquisition history. Recompute only current **local access, available sellers, repairability and supply** under the new era and location. No magical confiscation, automatic restock, retroactive license, or conversion of a 2026 USD price to barter. Settlement/party shared stores retain a single authoritative stock count; withdrawals and transfers cannot duplicate inventory.
 
+**Validation cases:** (1) R firearm in BP with money but no required campaign authorization → not purchasable. (2) C magazine with no ammunition bundle → empty magazine. (3) R linked ammunition in DZ at a settlement controlled by a faction → faction decision and actual stock required, not ordinary Blackgate checkout. (4) Ra specialist item in SL with a known seller → negotiable but not automatically in stock. (5) U item retained from earlier era → ownership remains; no new retail listing. (6) Two characters withdraw one shared magazine → only one receives it. (7) A credentialed buyer encounters a sold-out R item → no transaction. (8) An R item may be lawfully issued to a character without being commercially purchasable.
 
 ---
 
@@ -1061,26 +1073,26 @@ Source: [approved archetype reference](https://github.com/Stormchyld2/Blackbox-P
 |---|---|---|---|---|---|---|
 | EQ-028 | Chemical light sticks | one-use, safe | C/C/R | 6 oz | $8–$20 | Game-reference estimate, 2026-11-25; Pack of six chemical lights |
 | EQ-029 | Claw hammer | Section 4.2: improvised harm Moderate profile if used as weapon | C/C/R | 1 lb 8 oz | $15–$35 | Game-reference estimate, 2026-11-25; General-purpose claw hammer; total weight |
-| EQ-031 | Hatchet | Use applicable fictional equipment, access and action rules; no new combat or task modifier. | C/C/R | 2 lb | $20–$60 | Game-reference estimate, 2026-11-25; source archetype record. |
-| EQ-032 | Felling axe | Use applicable fictional equipment, access and action rules; no new combat or task modifier. | C/C/R | 5 lb | $35–$100 | Game-reference estimate, 2026-11-25; source archetype record. |
-| EQ-034 | Crowbar | Use applicable fictional equipment, access and action rules; no new combat or task modifier. | C/C/R | 3 lb | $15–$40 | Game-reference estimate, 2026-11-25; source archetype record. |
-| EQ-049 | Machete | Use applicable fictional equipment, access and action rules; no new combat or task modifier. | C/C/R | 1 lb 8 oz | $20–$50 | Game-reference estimate, 2026-11-25; source archetype record. |
-| EQ-050 | Utility knife | Use applicable fictional equipment, access and action rules; no new combat or task modifier. | C/C/R | 5 oz | $8–$25 | Game-reference estimate, 2026-11-25; source archetype record. |
-| EQ-052 | Lock pick set | Use applicable fictional equipment, access and action rules; no new combat or task modifier. | R/C/C | 4 oz | $20–$60 | Game-reference estimate, 2026-11-25; source archetype record. |
+| EQ-031 | Hatchet | harm Moderate profile | C/C/R | 2 lb | $20–$60 | Game-reference estimate, 2026-11-25; General camp hatchet |
+| EQ-032 | Felling axe | harm High profile, two-handed | C/C/R | 5 lb | $35–$100 | Game-reference estimate, 2026-11-25; Full-size axe |
+| EQ-034 | Crowbar | harm Moderate profile | C/C/R | 3 lb | $15–$40 | Game-reference estimate, 2026-11-25; General pry bar |
+| EQ-049 | Machete | harm High profile | C/C/R | 1 lb 8 oz | $20–$50 | Game-reference estimate, 2026-11-25; General brush-clearing tool |
+| EQ-050 | Utility knife | harm Moderate profile | C/C/R | 5 oz | $8–$25 | Game-reference estimate, 2026-11-25; Utility knife |
+| EQ-052 | Lock pick set | restricted in BP; Streetwise or Mechanics | R/C/C | 4 oz | $20–$60 | Game-reference estimate, 2026-11-25; Compact specialist tool set |
 | EQ-053 | Toolbox (full set) | removes improvised-tools penalty for most Mechanics work | C/C/R | 35 lb | $150–$500 | Game-reference estimate, 2026-11-25; Loaded general mechanic toolbox |
 | EQ-082 | Binoculars | Surveillance, Search | C/C/R | 1 lb 8 oz | $50–$200 | Game-reference estimate, 2026-11-25; General outdoor binoculars |
 | EQ-094 | Respirator | protects against covered airborne hazards; filters are supplies | C/R/Ra | 1 lb | $30–$100 | Game-reference estimate, 2026-11-25; Reusable respirator with filters |
 | EQ-097 | Protective suit (chemical) | specialist hazard protection | R/R/Ra | 3 lb | $50–$200 | Game-reference estimate, 2026-11-25; Specialist protective garment |
-| EQ-098 | Improvised weapon | Use applicable fictional equipment, access and action rules; no new combat or task modifier. | C/C/C | 2 lb | $0–$20 | Game-reference estimate, 2026-11-25; source archetype record. |
-| EQ-099 | Baton or club | Use applicable fictional equipment, access and action rules; no new combat or task modifier. | C/C/C | 2 lb | $10–$40 | Game-reference estimate, 2026-11-25; source archetype record. |
-| EQ-100 | Heavy hand weapon | Use applicable fictional equipment, access and action rules; no new combat or task modifier. | R/C/C | 5 lb | $30–$100 | Game-reference estimate, 2026-11-25; source archetype record. |
-| EQ-101 | Bow | Use applicable fictional equipment, access and action rules; no new combat or task modifier. | C/C/C | 3 lb | $100–$300 | Game-reference estimate, 2026-11-25; source archetype record. |
-| EQ-102 | Crossbow | Use applicable fictional equipment, access and action rules; no new combat or task modifier. | C/C/C | 7 lb | $150–$400 | Game-reference estimate, 2026-11-25; source archetype record. |
-| EQ-103 | Handgun | Use applicable fictional equipment, access and action rules; no new combat or task modifier. | R/R/Ra | 2 lb | $300–$700 | Game-reference estimate, 2026-11-25; source archetype record. |
-| EQ-104 | Long gun (hunting) | Use applicable fictional equipment, access and action rules; no new combat or task modifier. | R/R/Ra | 8 lb | $400–$900 | Game-reference estimate, 2026-11-25; source archetype record. |
-| EQ-105 | Ammunition box | Use applicable fictional equipment, access and action rules; no new combat or task modifier. | R/R/Ra | 1 lb | $15–$50 | Game-reference estimate, 2026-11-25; source archetype record. |
-| EQ-106 | Weapon maintenance kit | Use applicable fictional equipment, access and action rules; no new combat or task modifier. | R/R/Ra | 1 lb | $15–$40 | Game-reference estimate, 2026-11-25; source archetype record. |
-| EQ-107 | Holster or sling | Use applicable fictional equipment, access and action rules; no new combat or task modifier. | R/C/C | 8 oz | $20–$60 | Game-reference estimate, 2026-11-25; source archetype record. |
+| EQ-098 | Improvised weapon | harm Low–Moderate profile | C/C/C | 2 lb | $0–$20 | Game-reference estimate, 2026-11-25; Abstract improvised item |
+| EQ-099 | Baton or club | harm Moderate profile, engaged | C/C/C | 2 lb | $10–$40 | Game-reference estimate, 2026-11-25; Generic fictional club |
+| EQ-100 | Heavy hand weapon | harm High profile, engaged | R/C/C | 5 lb | $30–$100 | Game-reference estimate, 2026-11-25; Generic fictional heavy hand weapon |
+| EQ-101 | Bow | harm High profile, near and far at −20 | C/C/C | 3 lb | $100–$300 | Game-reference estimate, 2026-11-25; Generic fictional bow |
+| EQ-102 | Crossbow | harm High profile, near and far at −20 | C/C/C | 7 lb | $150–$400 | Game-reference estimate, 2026-11-25; Generic fictional crossbow |
+| EQ-103 | Handgun | harm High profile, near; far −20 | R/R/Ra | 2 lb | $300–$700 | Game-reference estimate, 2026-11-25; Fictional generic game category |
+| EQ-104 | Long gun (hunting) | harm Extreme profile, near and far | R/R/Ra | 8 lb | $400–$900 | Game-reference estimate, 2026-11-25; Fictional generic game category |
+| EQ-105 | Ammunition box | counted as uses (7.3) | R/R/Ra | 1 lb | $15–$50 | Game-reference estimate, 2026-11-25; Abstract game supply unit; no real cartridge specification |
+| EQ-106 | Weapon maintenance kit | removes wear penalty | R/R/Ra | 1 lb | $15–$40 | Game-reference estimate, 2026-11-25; Abstract maintenance supply kit |
+| EQ-107 | Holster or sling | carrying aid | R/C/C | 8 oz | $20–$60 | Game-reference estimate, 2026-11-25; Generic fictional carrying accessory |
 | EQ-118 | Hand cart or wheelbarrow | — | C/C/C | 35 lb | $60–$150 | Game-reference estimate, 2026-11-25; Empty wheelbarrow |
 | EQ-135 | Evidence collection kit | Forensics procedures | R/R/Ra | 4 lb | $60–$200 | Game-reference estimate, 2026-11-25; Packaged evidence collection supplies |
 | EQ-136 | Fingerprint kit | Forensics | R/R/Ra | 2 lb | $50–$150 | Game-reference estimate, 2026-11-25; Fictional forensic supply kit |
