@@ -1086,8 +1086,8 @@ Source: [approved archetype reference](https://github.com/Stormchyld2/Blackbox-P
 | EQ-098 | Improvised weapon | harm Low–Moderate profile | C/C/C | 2 lb | $0–$20 | Game-reference estimate, 2026-11-25; Abstract improvised item |
 | EQ-099 | Baton or club | harm Moderate profile, engaged | C/C/C | 2 lb | $10–$40 | Game-reference estimate, 2026-11-25; Generic fictional club |
 | EQ-100 | Heavy hand weapon | harm High profile, engaged | R/C/C | 5 lb | $30–$100 | Game-reference estimate, 2026-11-25; Generic fictional heavy hand weapon |
-| EQ-101 | Bow | harm High profile, near and far at −20 | C/C/C | 3 lb | $100–$300 | Game-reference estimate, 2026-11-25; Generic fictional bow |
-| EQ-102 | Crossbow | harm High profile, near and far at −20 | C/C/C | 7 lb | $150–$400 | Game-reference estimate, 2026-11-25; Generic fictional crossbow |
+| EQ-101 | Bow | harm High profile; engaged −20, near +0, far −20 (F12A) | C/C/C | 3 lb | $100–$300 | Game-reference estimate, 2026-11-25; Generic fictional bow |
+| EQ-102 | Crossbow | harm High profile; engaged −10, near +0, far −20 (F12A) | C/C/C | 7 lb | $150–$400 | Game-reference estimate, 2026-11-25; Generic fictional crossbow |
 | EQ-103 | Handgun | harm High profile, near; far −20 | R/R/Ra | 2 lb | $300–$700 | Game-reference estimate, 2026-11-25; Fictional generic game category |
 | EQ-104 | Long gun (hunting) | harm Extreme profile, near and far | R/R/Ra | 8 lb | $400–$900 | Game-reference estimate, 2026-11-25; Fictional generic game category |
 | EQ-105 | Ammunition box | counted as uses (7.3) | R/R/Ra | 1 lb | $15–$50 | Game-reference estimate, 2026-11-25; Abstract game supply unit; no real cartridge specification |
@@ -1096,6 +1096,8 @@ Source: [approved archetype reference](https://github.com/Stormchyld2/Blackbox-P
 | EQ-118 | Hand cart or wheelbarrow | — | C/C/C | 35 lb | $60–$150 | Game-reference estimate, 2026-11-25; Empty wheelbarrow |
 | EQ-135 | Evidence collection kit | Forensics procedures | R/R/Ra | 4 lb | $60–$200 | Game-reference estimate, 2026-11-25; Packaged evidence collection supplies |
 | EQ-136 | Fingerprint kit | Forensics | R/R/Ra | 2 lb | $50–$150 | Game-reference estimate, 2026-11-25; Fictional forensic supply kit |
+
+**Source notes retained as inactive provenance (OD-19, 2026-12-17).** The original catalogue notes for EQ-101 Bow and EQ-102 Crossbow read "harm High profile, near and far at −20" (`EQUIPMENT-CATALOGUE.md`, `c7802a9`, game-reference estimate of 2026-11-25). The later-approved F12A range table controls: bow engaged −20, near +0, far −20; crossbow engaged −10, near +0, far −20 ([Combat](Combat.md)). F12A is unchanged.
 
 ### Arrow and bolt packages (AM-P06 and AM-P07)
 
@@ -1152,3 +1154,69 @@ Some occupation kits list an item that has no row of its own. The values below a
 **EQ-118** is shared equipment available only through GM access. Kit totals give it no carried mass or price; the restored archetype values are reference estimates, not an automatic carried item or price. Record actual values if a character takes custody of one.
 
 **Player visibility (Proposed).** Where sources disagree about whether a price or sales channel is GM-only, the GM keeps it private until a character learns it in play. This changes no price or availability.
+
+---
+
+## Retailer planning source records (Proposed, inactive)
+
+Recovered verbatim 2026-12-17 under OD-19 from `World/Equipment-and-Commerce/RETAILER-REGISTRY.json` and `MARKETPLACE-TOOLS-EXPANSION.md` in `Stormchyld2/Blackbox-Protocol` at `c7802a9`. They are merchandising and authoring plans, not stock and not play rules: the registry's own status says new inventory targets are "planning targets, not existing stock", and the expansion file says it is "not a claim that the additional SKUs already exist". The catalogue and listings above control. Kept as provenance only.
+
+#### Original retailer registry (names approved; targets are planning figures)
+
+| Retailer | Target listings | Existing retailer |
+|---|---:|---|
+| Cindrix Market | 198 | yes |
+| Ironfield Supply | 204 | yes |
+| Sentinel Supply Co. | 130 | yes |
+| Blackgate Armory | 111 | yes |
+| CircuitPoint | 106 | yes |
+| Harvest & Homestead | 99 | yes |
+| Ridgeline Outfitters | 97 | yes |
+| Vitalis Medical Supply | 150 | no |
+| Redline Auto Parts | 200 | no |
+| Freshfield Market | 300 | no |
+| Haven Home | 200 | no |
+| Stride Athletics | 150 | no |
+| OfficePoint | 150 | no |
+| Gridline Energy | 100 | no |
+| Motorway Direct | 100 | no |
+| Meridian Foodservice Supply | 200 | no |
+
+#### Original — Marketplace tool expansion — department allocation and inventory plan
+
+Status: proposed expansion, 2026-11-25. This is a merchandising and product-authoring plan, **not** a claim that the additional SKUs already exist. All measurements in US customary units (lb, oz, in, ft). All manufacturers and model names must be fictional. Preserve F17/F18/F20/F21/F22 rules and avoid automatic equipment bonuses.
+
+##### Store ownership
+- **Ironfield Supply — primary industrial and trades retailer:** hammers, screwdrivers, pliers, socket sets, wrenches, ratchets, torque wrenches, levels, squares, measuring tapes, saws, clamps, vises, files, chisels, drills, bits, impact drivers, circular/reciprocating saws, grinders, sanders, compressors, jacks, stands, automotive diagnostic kits, welding machines, welding PPE, metalworking and masonry tools.
+- **Harvest & Homestead — agriculture and food-production tools:** shovels, spades, hoes, rakes, digging forks, pruning shears, loppers, wheelbarrows, post-hole diggers, fencing pliers, irrigation repair kits, livestock handling tools, seeders, soil testers, canning equipment, grain mills, food-processing knives and sharpening supplies.
+- **Ridgeline Outfitters — wilderness and off-grid tools:** hatchets, felling axes, folding saws, bow saws, multitools, camp knives, machetes, fire starters, cordage tools, field sharpening kits, compact shovels, repair/sewing kits, compass and navigation instruments.
+- **Sentinel Supply Co. — emergency response and field operations:** rescue cutters, pry bars, portable bolt cutters, forcible-entry rescue tools, scene lighting, emergency vehicle kits, first-response tool rolls, barricade tape, inspection mirrors, portable maintenance kits. Access restrictions follow scenario, not a universal legality claim.
+- **Blackgate Armory — firearm care and specialist bench tools:** cleaning rods, brushes, bore-cleaning supplies, gun vises, bench mats, non-marring punches, precision screwdrivers, inspection lights, protective storage and tool cases. Product compatibility and GM access remain explicit; no modification mechanics implied.
+- **CircuitPoint — electronics and computing:** precision driver sets, spudgers, soldering stations, solder removal tools, multimeters, cable testers, wire strippers, crimpers, network termination kits, ESD mats, inspection magnifiers, small-part organizers, electronics repair kits.
+- **Cindrix Market — general consumer tools:** basic household tool kits, hammer/driver sets, tape measures, utility knives, cordless household drills, ladders, flashlights, storage organizers, homeowner repair supplies and budget alternatives.
+
+##### Shared products, without double counting
+A tool may be listed by multiple stores, but its unique SKU is counted **once**. A store listing is a separate record referencing the SKU, with store-specific stock, price/discount, access and shipping. Product ownership (manufacturer) is separate from seller. Existing EQ records are equipment archetypes, and the 575 branded products are product records: do not count them again merely because they appear in a new department. Distinct sizes/materials/contents warrant distinct SKU records; alternate sellers do not.
+
+##### Expansion priorities
+1. **Hand tools:** claw and ball-peen hammers, mallets, screwdriver/bit sets, pliers/cutters, combination/adjustable wrenches, ratchet/socket sets, clamps, pry bars, tape measures, levels, squares, hand saws, files and sharpening tools.
+2. **Power and workshop:** drills/drivers, bit sets, saws, grinders, sanders, compressors, battery packs, chargers, welding gear, vises and benches.
+3. **Vehicle and repair:** hydraulic/bottle jacks, stands, lug wrenches, tire inflators, repair kits, diagnostic scanners, jumper packs, funnels and fluid tools.
+4. **Farm and garden:** shovels, hoes, rakes, forks, pruners, loppers, fencing, irrigation, seeding and soil-test tools.
+5. **Outdoor and survival:** axes, hatchets, folding saws, camp shovels, multitools, field repair and sharpening.
+6. **Electronics:** soldering, multimeters, cable and network tools, precision drivers and inspection equipment.
+7. **Emergency and specialist:** rescue cutters, bolt cutters, first-response tool rolls, specialty maintenance and cleaning.
+
+##### SKU specification checklist
+For each new product: unique ID; fictional manufacturer and model; parent EQ archetype or new approved category; seller department; physical dimensions and unit mass (lb/oz); included components; power/fuel/battery dependencies; condition and consumables; plausible game-estimate USD price; BP/SL/DZ availability; stock/GM restrictions; shipping class; packaging mass; relevant skill and existing tool adequacy; no new unapproved combat modifier. Price and stock are gameplay estimates, not researched offers.
+
+##### Balancing and economic controls
+- Avoid mechanical power creep: better tools can remove an existing improvised-tools penalty only where appropriate, not stack new skill bonuses.
+- Preserve tool use as a prerequisite for F21 recipes/F22 facilities; ownership alone does not satisfy materials, labor or power.
+- A kit's contents must be itemized or treated as one indivisible kit; do not also grant each component as free inventory.
+- Heavy machinery and workshop fixtures use freight/local collection, not ordinary parcel delivery.
+- Cindrix and Ironfield may overlap on basic drills or hammers; Ironfield specializes in professional variants. Harvest and Ridgeline may share axes/saws but offer distinct field and farm products.
+- Before assigning new item counts, reconcile existing EQ-029–EQ-054, EQ-067, EQ-083, EQ-088, EQ-118, EQ-120–EQ-129, EQ-143 and matching MARKET-PRODUCTS SKUs to prevent duplicates.
+
+##### Next execution gate
+Audit existing tool-related SKUs, then author **new, individually differentiated** tool product records and add seller listings. Validate unique IDs, seller coverage, lb/oz arithmetic, price bands, shipping and cross-system dependencies. Do not claim these new items are included in the current 821-record total until created and counted.
