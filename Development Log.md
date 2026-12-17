@@ -235,3 +235,10 @@ Baseline `5549203`. Sets A and B (215 Core products, 181 Dead Zone IDs) were alr
 - Changed: `Competency Assessment Approval.md` and `Advancement and Training.md` (SL-G-014 returned to family 16), `Combat.md` (per-model firearm statistics as inactive source record), `Character Sheets.md` (reconciliation note), Development Register, Freeze Record, Migration Register.
 - Verified: Rev5 pages 1 to 5 against the rules, no discrepancy and no sheet change; O-234 CDR recomputed (4,700); firearm statistics compared field by field with Combat (all 24 consistent).
 - Outstanding: F15A to F15C choice; firearm table choice; O-234 approval; Phases 4 (History links reserved), 5 (done, provisional) and 7. Not complete.
+
+## 2026-12-17 — Phase 7 preparation
+
+- Authorized: owner direction of 2026-12-17 (10:05); no rule change.
+- Changed: Migration Register (F15A to F15C reconciliation, O-234, firearm and readiness package), Development Log.
+- Verified: source and active line references; Stage 1 ruling text; D-P2-07 is a migration review disposition.
+- Outstanding: owner decisions D1 to D4, firearm columns, O-234; OD-18 source confirmation; Phase 6 deferred. Phase 7 not complete.

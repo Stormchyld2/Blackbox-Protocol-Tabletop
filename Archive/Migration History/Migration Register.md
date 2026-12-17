@@ -3741,3 +3741,48 @@ Software-only exclusions stay permanent. The weapon and intrusion material is no
 #### History references
 
 The five broken links in `Worldbuilding/Organizations.md` are acknowledged and left untouched, reserved for the owner's history reconciliation. No History file was modified.
+
+### Phase 7 preparation: F15A to F15C reconciliation and decision package — 2026-12-17
+
+No rule text changed in this step. File references are to `Rules and Mechanics/Investigation.md` (active stand-ins L39 to L50, L71 to L76, L95 to L104; recovered source records L148 onward).
+
+#### F15A to F15C section-by-section reconciliation
+
+Controlling owner decisions: the Stage 1 task-scope ruling (F15A source L256) and the Stage 1 alert-scope ruling (F15B source L362; F15C alert clarification, active L93). Both state that existing numerical effects and detailed grade and interval proposals remain at their existing review status. The 2026-12-13 stand-ins are migration authorship marked Proposed (D-P2-07 was a review disposition, not an owner ruling on values). The source numbers are also Proposed. Neither is owner-approved.
+
+| # | Topic | Source wording (source L) | Active stand-in | Controlling decision | Conflict | Recommended disposition |
+|---|---|---|---|---|---|---|
+| 1 | Security grades 0 to 4 (F15A) | Five-row table: difficulty Routine/+10, 0, −10, −20, −30; targets n/a, 3, 6, 6, 10; intervals n/a, 1, 1, 5, 10 minutes; tools (L177) | None. Active text says R02 targets 3, 6 or 10 and "The vault does not use the security-grade scale named above" (L41), which points to a scale the active file does not contain | Stage 1: grade values remain Proposed | None with the ruling; active L41 refers to an absent scale | Restorable unchanged as Proposed |
+| 2 | System grades 0 to 4 (F15B) | Same difficulty ladder; targets n/a, 3, 6, 6, 10; intervals n/a, 10, 10, 30, 60 minutes (L287) | None | Stage 1: Proposed | None | Restorable unchanged as Proposed |
+| 3 | Routes and skills (F15A 4, F15B 2) | Mechanical bypass: Mechanics, "or Streetwise, whichever is higher" (L191); Stealth against Search; Athletics for forcing | "Relevant existing skill ... chosen from the fiction" | Stage 1 task scope (owner-approved): select by actual task, not highest percentage; EQ-052 wording unresolved | Source "whichever is higher" conflicts with the ruling | Restore with the ruling controlling; mark the "higher" wording superseded. Needs owner confirmation |
+| 4 | Detection types and response arrival (F15A 5) | Five detection types; response times 10 to 20, 8 to 15, 2 to 5 minutes, police 10 to 20 or none in Dead Zone (L206) | None | Alert-scope ruling: "no universal response timetable" | Interpretive: the table is chosen per situation by the GM, not universal, but it is a timetable | Owner decision (see D3) |
+| 5 | Forcing and breaching (F15A 6) | STR checks at −10 or −20, targets 1, 3, 6, loud, harm only through F13 Low profile on critical failure (L228) | None | None; Proposed | None | Restorable unchanged as Proposed |
+| 6 | Critical failure, F15A | Mechanism jams (grade +1) or a tool use is lost (L191) | None | None | None | Restorable unchanged as Proposed |
+| 7 | Alert causality (F15B 5) | Alert rises on an ordinary failure only where the system has active monitoring, on any critical failure, and on an R04 roll of 1 to 3 (L316) | "A failed check alone does not move it"; moves one step on plausible detection or response | Alert-scope ruling: a transition needs plausible fictional detection or institutional response; a failed check alone does not establish detection where no monitoring, witness or response exists | Only the "any critical failure" trigger can fire with no monitoring | Owner decision (D2) |
+| 8 | Noticed effect | Next foothold or objective check takes −10 (L316) | "No numerical alert modifier applies" (L73) | Ruling: existing numerical effects remain at their existing review status | **Actual conflict:** the stand-in drops a numeric effect the ruling expressly leaves in place | Restore −10 as Proposed. This is the strongest case for restoration |
+| 9 | Defender response timing (F15B 5) | Noticed: 30 minutes to a few hours; Locked down: minutes if on duty (L316) | None | Ruling: no universal response timetable | Likely conflict: a fixed timing per alert state is a universal timetable | Owner decision (D3); otherwise keep inactive |
+| 10 | Defence and recovery (F15B 6) | Notice (Computing, challenging), Trace (R02 target 3 or 6), Reduce alert, Recover (L330) | "GM returns the state to Quiet only when the fiction removes the cause" | P-105 and P-106 retained as defensive; F09 governs nonstacking | Reduce-alert by check versus fiction-only return | Restore Notice, Trace and Recover unchanged; reduce-alert is part of D2 |
+| 11 | Evidence and consequences (F15B 7) | Cover stage; failed Cover or alert leaves a record found by Forensics or Computing (L339) | None | None | None | Restorable unchanged as Proposed |
+| 12 | F15C preparation | Each entry +5 on one beat; entries and helpers capped at +10 together (L391) | One difficulty step, no stacking (L100) | None approved | Different Proposed mechanics; neither owner-approved | Owner decision (D4) |
+| 13 | F15C Noticed penalty | Next beat −10; Locked down, fallback or leave (L419) | None ("no numerical alert modifier") | Ruling as in row 8 | Same as row 8 | Restore −10 as Proposed |
+| 14 | F15C critical failure and free advantage | Critical failure complication and alert +1; strong result gives +5 free advantage (L419) | Failure adds a complication; alert follows the intrusion procedure | Ruling as in row 7 | Alert rise on critical failure as in row 7 | Part of D2; free advantage restorable as Proposed |
+| 15 | F15C roles, fallback, exit | Six roles; +5 on first beat after a declared fallback; chase and stealth exits (L404, L435, L439) | Fallback named in step 1 only; no bonus | None | None | Restorable unchanged as Proposed |
+| 16 | Worked examples (all three) | L242, L347, L446 | None | None | Examples use the source numbers, so they go with the grade decision | Restore with D1 |
+
+**Can be restored unchanged (no mechanical decision):** rows 1, 2, 5, 6, 11, 15 and the Notice, Trace and Recover parts of row 10, with their worked examples, as Proposed, playtest required.
+**Needs a mechanical decision:** D1 whether the source grade tables replace the stand-ins as the active Proposed text; D2 whether a critical failure raises the alert with no monitoring and whether a check can reduce alert; D3 whether response times are consistent with the "no universal timetable" ruling; D4 preparation bonus (+5 per entry capped at +10, or one difficulty step). Row 3 needs only confirmation that the Stage 1 ruling controls.
+
+#### O-234 approval package
+
+Restored block: `Occupations.md` L7833, "O-234 · Hazardous Materials Technician (Q9, V5)", with the alternative skill Endurance; experience, credentials, authority and specialist-training fields; and the advantage (resource familiarity: recognizing hazardous materials from placards, container types, labels and visible reactions; identification only where obvious; unknown substances treated as hazardous until tested). Package at L2013: P-074 III, G-168 II, G-167 II; primary skills Science 30, Search 25, Medicine 20, Communications 15, Leadership 10; baseline CDR 4,700. Evidence: source profile in `OCCUPATION-INDEX.json` at `c7802a9`; no exclusion or supersession found; Q9 and V5 definitions match; allocation totals 100; governing skills align; CDR recomputes from the catalogue (3,500 + 600 + 600). Owner approval is absent. Recommended: approve as written, or return for revision.
+
+#### Firearm columns restorable without changing F12A
+
+Source: `FIREARM-COMBAT-STATS.json`, "Approved by Jason 2026-11-30, playtest required". Active table `Combat.md` L123 has ID, name, class, profile, loads, feed, tags. These source columns could be added without changing F12A, because each equals what the class table and feed table already give: profile basis; range bands engaged, near, far; reload cost wording; handling. The rapid-fire column duplicates the Press and Suppress tags. Naming differences to settle: the source calls FW-014's feed "chambers" (active: Break-action) and FW-023 and FW-024 "belt" (active: Belt box). All 24 source records are preserved at `Combat.md` L497 with the notation and the playtest requirement. Recommended: restore the four columns with the original notation, or leave as reference. Awaiting approval; nothing activated.
+
+#### Phase 7 readiness
+
+- **Owner decisions:** D1 to D4 (F15A to F15C); firearm columns; O-234 approval; acceptance of the remaining PP-029 classifications (kit items, package holds, visibility differences, EQ-146 variants), still open as recorded.
+- **Source-verification tasks:** OD-18 confirmation of the 65 scenarios and 347 practice records against the original intended source; human playtest (none performed).
+- **Deferred:** Phase 6 (SRD sync), OD-17.
+- **Not blockers:** Rev5 (Provisional, reconciled); the five History links (reserved).
