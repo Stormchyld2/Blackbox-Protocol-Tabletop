@@ -6,23 +6,28 @@ Consolidated Core and Signal Lost authoring catalogue; not released. No live sto
 
 ### Retailer key
 
-| Retailer ID | Name | History status |
+The sixteen storefront identities and their published corporate biographies are reconciled to the [website retailer directory](https://github.com/Stormchyld2/blackboxprotocol-ttrpg/blob/7ce2eb160d1492769ef0e1eaacccc2e64307fad6/market/index.html). History links identify the published fictional company profile; they do not authorize stock, access, prices or product release.
+
+| Retailer ID | Name | Corporate history reference |
 |---|---|---|
-| cindrix-market | Cindrix Market | existing catalogue identity |
-| ironfield-supply | Ironfield Supply | existing catalogue identity |
-| sentinel-supply-co | Sentinel Supply Co. | existing catalogue identity |
-| circuitpoint | CircuitPoint | existing catalogue identity |
-| harvest-homestead | Harvest & Homestead | existing catalogue identity |
-| ridgeline-outfitters | Ridgeline Outfitters | existing catalogue identity |
-| vitalis-medical-supply | Vitalis Medical Supply | pending |
-| redline-auto-parts | Redline Auto Parts | pending |
-| freshfield-market | Freshfield Market | pending |
-| haven-home | Haven Home | pending |
-| stride-athletics | Stride Athletics | pending |
-| officepoint | OfficePoint | pending |
-| gridline-energy | Gridline Energy | pending |
-| motorway-direct | Motorway Direct | pending |
-| meridian-foodservice-supply | Meridian Foodservice Supply | pending |
+| cindrix-market | Cindrix Market | [Cindrix Corporation — Cindrix Market](https://github.com/Stormchyld2/blackboxprotocol-ttrpg/blob/7ce2eb160d1492769ef0e1eaacccc2e64307fad6/world/core/corporations/cindrix.md) |
+| ironfield-supply | Ironfield Supply | [Published history](https://github.com/Stormchyld2/blackboxprotocol-ttrpg/blob/7ce2eb160d1492769ef0e1eaacccc2e64307fad6/world/core/corporations/ironfield.md) |
+| sentinel-supply-co | Sentinel Supply Co. | [Published history](https://github.com/Stormchyld2/blackboxprotocol-ttrpg/blob/7ce2eb160d1492769ef0e1eaacccc2e64307fad6/world/core/corporations/sentinel.md) |
+| blackgate-armory | Blackgate Armory | [Published history](https://github.com/Stormchyld2/blackboxprotocol-ttrpg/blob/7ce2eb160d1492769ef0e1eaacccc2e64307fad6/world/core/corporations/blackgate-armory.md) |
+| circuitpoint | CircuitPoint | [Published history](https://github.com/Stormchyld2/blackboxprotocol-ttrpg/blob/7ce2eb160d1492769ef0e1eaacccc2e64307fad6/world/core/corporations/circuitpoint.md) |
+| harvest-homestead | Harvest & Homestead | [Published history](https://github.com/Stormchyld2/blackboxprotocol-ttrpg/blob/7ce2eb160d1492769ef0e1eaacccc2e64307fad6/world/core/corporations/harvest.md) |
+| ridgeline-outfitters | Ridgeline Outfitters | [Published history](https://github.com/Stormchyld2/blackboxprotocol-ttrpg/blob/7ce2eb160d1492769ef0e1eaacccc2e64307fad6/world/core/corporations/ridgeline.md) |
+| vitalis-medical-supply | Vitalis Medical Supply | [Published history](https://github.com/Stormchyld2/blackboxprotocol-ttrpg/blob/7ce2eb160d1492769ef0e1eaacccc2e64307fad6/world/core/corporations/vitalis-medical-supply.md) |
+| redline-auto-parts | Redline Auto Parts | [Published history](https://github.com/Stormchyld2/blackboxprotocol-ttrpg/blob/7ce2eb160d1492769ef0e1eaacccc2e64307fad6/world/core/corporations/redline-auto-parts.md) |
+| freshfield-market | Freshfield Market | [Published history](https://github.com/Stormchyld2/blackboxprotocol-ttrpg/blob/7ce2eb160d1492769ef0e1eaacccc2e64307fad6/world/core/corporations/freshfield-market.md) |
+| haven-home | Haven Home | [Published history](https://github.com/Stormchyld2/blackboxprotocol-ttrpg/blob/7ce2eb160d1492769ef0e1eaacccc2e64307fad6/world/core/corporations/haven-home.md) |
+| stride-athletics | Stride Athletics | [Published history](https://github.com/Stormchyld2/blackboxprotocol-ttrpg/blob/7ce2eb160d1492769ef0e1eaacccc2e64307fad6/world/core/corporations/stride-athletics.md) |
+| officepoint | OfficePoint | [Published history](https://github.com/Stormchyld2/blackboxprotocol-ttrpg/blob/7ce2eb160d1492769ef0e1eaacccc2e64307fad6/world/core/corporations/officepoint.md) |
+| gridline-energy | Gridline Energy | [Published history](https://github.com/Stormchyld2/blackboxprotocol-ttrpg/blob/7ce2eb160d1492769ef0e1eaacccc2e64307fad6/world/core/corporations/gridline-energy.md) |
+| motorway-direct | Motorway Direct | [Published history](https://github.com/Stormchyld2/blackboxprotocol-ttrpg/blob/7ce2eb160d1492769ef0e1eaacccc2e64307fad6/world/core/corporations/motorway-direct.md) |
+| meridian-foodservice-supply | Meridian Foodservice Supply | [Published history](https://github.com/Stormchyld2/blackboxprotocol-ttrpg/blob/7ce2eb160d1492769ef0e1eaacccc2e64307fad6/world/core/corporations/meridian-foodservice-supply.md) |
+
+Blackgate Armory is a confirmed storefront identity; its omitted product listings remain subject to Finding 004 catalogue recovery. This directory correction does not restore or authorize any listing. The four other corporate-directory entities are not retailer storefronts.
 
 ### Shared terms
 
