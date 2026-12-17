@@ -193,4 +193,3 @@ Baseline `5549203`. Sets A and B (215 Core products, 181 Dead Zone IDs) were alr
 - Changed: `Development/Development Register.md` (OD-18), `Development/Mechanical Rules Freeze Record.md`, `Archive/Migration History/Migration Register.md`, `Rules and Mechanics/Occupations.md` (153 source field lines restored in 99 detail blocks; no grant or number changed).
 - Verified: restored text equals the pinned source; practice keys equal the 1,370 grants; no stand-in lost; 252 blocks already exact.
 - Outstanding: O-234 detail block (exclusion reason undocumented); CCDD-19 threshold wording in held source fields; rest of Group 1 (F09B examples, A2.2 scene, PP-029 exclusions) and Groups 2 to 5. Not complete.
-
