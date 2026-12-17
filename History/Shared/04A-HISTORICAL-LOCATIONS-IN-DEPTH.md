@@ -2,7 +2,7 @@
 ## An in-depth player-facing gazetteer of the Core world, 1 January 2026
 
 **Setting:** Blackbox Protocol (Core)
-**Status:** Expanded draft, and the single controlling gazetteer for Core places (owner decision A-02, 2026-12-14). Approved records govern over it, including `World/Setting` records consolidated into the Worldbuilding files. The Proposed manuscript does not override it. Points of interest, residents and incidents marked **(proposed)** stay proposed.
+**Status:** Controlling public gazetteer for Core-era places under owner decision A-02 (2026-12-14); expanded manuscript with mixed item-level approval status, not blanket approval of every detail. Separately approved records, including the consolidated Worldbuilding sources, and later owner decisions govern conflicts. Details explicitly marked **(proposed)** remain proposed unless a specific later owner approval supersedes that marker; this document's controlling-reference status does not promote them. The earlier Proposed manuscript does not override this reference.
 **Audience:** Player-safe, as of 1 January 2026.
 **Fiction notice:** Real cities, regions and installations are used as geography and public context only. No real institution, agency, military unit, company or community is implied to have taken part in fictional programs or wrongdoing. No coordinates are invented, and no fictional region is identified with a real county.
 **Rules notice:** Setting history only. Service ratings, where mentioned, come from the regions file and are not changed here.
