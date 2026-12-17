@@ -30,7 +30,7 @@ It is written in the voice of a public historian working from records that survi
 | A Core-era player | Nothing in this document. |
 | A Signal Lost player, native or transitional | Public events up to the campaign's current date, filtered through local sources. Distant regions arrive as rumour, radio fragments or traveller accounts. |
 | A Dead Zone player | The broad public shape of this era, as remembered and argued about. Official histories, especially in Heritage territory, may be distorted. |
-| The GM | This document plus the [GM Secret History](../Core%20History.md#game-masters-secret-history-and-campaign-foundation). The GM decides which events are official in their campaign. |
+| The GM | This document plus the GM Secret History (restricted GM volume). The GM decides which events are official in their campaign. |
 
 ---
 
@@ -435,5 +435,3 @@ Approved dates are in **bold**. Everything else is proposed or a working date.
 
 
 ---
-
-

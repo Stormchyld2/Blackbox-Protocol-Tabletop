@@ -7,7 +7,7 @@ South America contains twelve sovereign states, with French Guiana treated separ
 
 **SA-R01 | 1983–1990 | Constitutional and democratic transitions (REAL).** Argentina returned to elected civilian government in 1983, Brazil and Uruguay in 1985, and Chile in 1990. Brazil adopted a new constitution in 1988. These transitions followed different national histories; they are not a single regional event engineered by outside actors. [S1]
 
-**SA-R02 | 26 March 1991 | Treaty of Asunción (REAL).** Argentina, Brazil, [Paraguay](#g03-py--paraguay-the-river-and-the-interior) and Uruguay signed the agreement founding Mercosur. The actual agreement remains part of the setting. Commercial cooperation does not eliminate differences between the four economies or transfer all national authority to a regional institution. [S2]
+**SA-R02 | 26 March 1991 | Treaty of Asunción (REAL).** Argentina, Brazil, [Paraguay](G03-PY-PUBLIC-HISTORY.md#g03-py--paraguay-the-river-and-the-interior) and Uruguay signed the agreement founding Mercosur. The actual agreement remains part of the setting. Commercial cooperation does not eliminate differences between the four economies or transfer all national authority to a regional institution. [S2]
 
 ## Independent regional divergence
 
@@ -23,11 +23,11 @@ Brazil's size and diverse economy do not make it the representative of all South
 
 ## Coverage and next dossiers
 
-- [Brazil](#g03-br--brazil-the-price-of-independence), [Argentina](#g03-ar--argentina-the-cost-of-recovery), [Chile](#g03-cl--chile-between-the-mountains-and-the-sea), [Paraguay](#g03-py--paraguay-the-river-and-the-interior), [Uruguay](#g03-uy--uruguay-the-estuary-and-the-interior) — approved initial dossiers.
-- [Colombia](#g03-co--colombia-beyond-the-cartel-era) — approved initial dossier; [Ecuador](#g03-ec--ecuador-mountains-markets-and-the-pacific) — approved initial dossier.
-- [Peru](#g03-pe--peru-inheritance-and-the-frontier) — approved; [Bolivia](#g03-bo--bolivia-beneath-the-highlands) — approved; [Venezuela](#g03-ve--venezuela-the-weight-of-petroleum) — approved.
-- [Guyana](#g03-gy--guyana-rivers-forests-and-the-atlantic) — approved; [Suriname](#g03-sr--suriname-rivers-memory-and-industry) — approved, with G02 cross-links.
-- [French Guiana](#g03-gf--french-guiana-equatorial-science-and-industry) — approved territorial profile, with G04 France cross-reference pending.
+- [Brazil](G03-BR-PUBLIC-HISTORY.md#g03-br--brazil-the-price-of-independence), [Argentina](G03-AR-PUBLIC-HISTORY.md#g03-ar--argentina-the-cost-of-recovery), [Chile](G03-CL-PUBLIC-HISTORY.md#g03-cl--chile-between-the-mountains-and-the-sea), [Paraguay](G03-PY-PUBLIC-HISTORY.md#g03-py--paraguay-the-river-and-the-interior), [Uruguay](G03-UY-PUBLIC-HISTORY.md#g03-uy--uruguay-the-estuary-and-the-interior) — approved initial dossiers.
+- [Colombia](G03-CO-PUBLIC-HISTORY.md#g03-co--colombia-beyond-the-cartel-era) — approved initial dossier; [Ecuador](G03-EC-PUBLIC-HISTORY.md#g03-ec--ecuador-mountains-markets-and-the-pacific) — approved initial dossier.
+- [Peru](G03-PE-PUBLIC-HISTORY.md#g03-pe--peru-inheritance-and-the-frontier) — approved; [Bolivia](G03-BO-PUBLIC-HISTORY.md#g03-bo--bolivia-beneath-the-highlands) — approved; [Venezuela](G03-VE-PUBLIC-HISTORY.md#g03-ve--venezuela-the-weight-of-petroleum) — approved.
+- [Guyana](G03-GY-PUBLIC-HISTORY.md#g03-gy--guyana-rivers-forests-and-the-atlantic) — approved; [Suriname](G03-SR-PUBLIC-HISTORY.md#g03-sr--suriname-rivers-memory-and-industry) — approved, with G02 cross-links.
+- [French Guiana](G03-GF-PUBLIC-HISTORY.md#g03-gf--french-guiana-equatorial-science-and-industry) — approved territorial profile, with G04 France cross-reference pending.
 
 All twelve sovereign national dossiers and French Guiana's territorial profile are approved; the restricted GM companion is creator-approved (GM-only). The three regional fictional developments are creator-approved. The comprehensive regional audit is underway. Regional cross-links, including EC-F03/SA-F02, have been checked at development stage; detailed localities, full name clearance and corpus reconciliation remain open. No rules changed.
 
@@ -40,4 +40,3 @@ S2 MERCOSUR, founding texts, https://www.mercosur.int/en/documents/founding-text
 ---
 
 Source: [History/Core/Regional/G03-SR-PUBLIC-HISTORY.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/main/History/Core/Regional/G03-SR-PUBLIC-HISTORY.md) · blob `00959d0c3b9ca6cf87c03b97891ef132fa7e692e`.
-

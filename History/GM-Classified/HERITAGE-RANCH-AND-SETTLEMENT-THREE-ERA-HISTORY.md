@@ -134,3 +134,9 @@ In Core, characters may attend a preparedness workshop, report on a zoning heari
 3. Treat the **2008 founding, Mercer family, two-sibling succession, original and successor names, 2029 sign change, and eventual county-scale Dead Zone rule** as approved story direction. The precise 2028 succession mechanism, 2034 death date, proposed named conflicts, and supporting NPCs remain editable until the era chronology and county atlas are reconciled.
 4. Avoid attributing invented wrongdoing to real people, communities, military installations, or counties.
 5. Do not assume a global collapse or faction victory is inevitable for campaigns beginning in Core; the published multi-era history is a default campaign trajectory.
+
+Later-era Heritage trajectory is a default, not inevitability. Elias's 2034 death, named disputes and precise dates are provisional. Core baseline cannot expose them as future facts.
+
+## Three-era chronology and extent
+
+1962 Looking Glass origins; 1991 Blackbox Initiative activation; later Blackbox Protocol designation. Core baseline 2026, Signal Lost 2031–2045, Dead Zone 2046 onward. Elias Mercer acquires an existing 135-acre cattle ranch in 2008 **expressly to build a survivalist compound**, with cattle providing food self-reliance and revenue. Nathan and Rebecca succeed him and become the authoritarian rulers of the later Heritage Settlement. The original ranch parcel must never be confused with their later county-wide territory.

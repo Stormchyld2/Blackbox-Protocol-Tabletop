@@ -604,4 +604,34 @@ These are setting and adventure themes, not new mechanics or established details
 
 **Disposition:** Historical narrative and non-operational investigative themes are recovered at summary level. Detailed operational descriptions are intentionally not reproduced; the original source remains intact. This is not a claim of full-text parity.
 
+## Signal Lost · succession in the split scenario
+
+Sébastien's 2003–2023 Regular Force armour career and release without an assumed immediate pension are recorded; his eventual pension amount is not established. Michael Bellerose and Sébastien remain Northreach's principal successors; Andrew Whitaker leads Axiom International in the approved Signal Lost split scenario.
+
+## Cindrix and Halden · headquarters and governance
+
+CCA-04 headquarters-city questions are resolved by 05G: both Cindrix Corporation and the Halden Institute were founded in Minneapolis, Minnesota, and retain headquarters there in January 2026.
+
+The 05D capitalization (38% economic family stake and approximately 56% ordinary voting power), separate family holding/trust structure, two distinct corporate boards, and current 2026 chairs/executives have been adopted as **working canon** and reconciled in 05D, 05H and the corporate guide.
+
+## Northreach · regional mandate and founding families
+
+Creator delegates Canada/Australia choice; Canada selected. Independent Canadian multinational replaces proposed American owner; fictional transfer of relinquished British facilities in Belize replaces Blackwater Point/Stann Creek greenfield campus and earlier founding chronology. Preserve Belize sovereignty, separate national defense facilities, established campus functions, Cindrix alliance and independent Blackbox relationship.
+
+Northreach Global Security Ltd. (NGS), Ottawa, founded 2003 by a former JTF 2 officer, independently privately held, internationally recruited workforce, motto 'Beyond Borders. Without Compromise.' Belize compound is the permanent Central American and Caribbean Regional Headquarters. Security and defence services replace the earlier proposed diversified engineering parent identity; logistics and related services support the core business.
+
+Cindrix and Northreach Global Security are the two prominent allied international private military contractors, with a third smaller recurring antagonist organization to be developed. Cindrix maintains permanent international bases. Northreach retains independent governance and its Belize regional headquarters.
+
+Lieutenant-Colonel Daniel Bellerose (Ret.), born 1963 in Ottawa, bilingual French-Canadian former JTF 2 officer, founded Northreach in 2003 and remains chairman and CEO in January 2026.
+
+**Approved regional and family development:** Grace Whitaker is Thomas Whitaker's younger sister and remains based in the United States, pursuing her independent career at CircuitPoint. Thomas relocates to Canada following his 2003 retirement and subsequently to Belize during development of Northreach's regional headquarters; exact family relocation dates remain subject to his full biography. Northreach also establishes a smaller rural UK satellite compound, linked to Ashcombe's British professional relationships. Ashcombe remains a low-profile shareholder and adviser rather than an assumed facility commander.
+
+**Ashcombe revision — creator-approved:** Richard Edward Ashcombe (born 14 March 1950) retires as Brigadier on 1 September 2003, aged 53, after 35 years of continuous service (5 enlisted, 1 cadet, 29 commissioned), including substantive brigadier from 1 August 2000. Colonel at the 1997 Bellerose meeting; brigadier during the 2001–2002 coalition liaison period. CAD 100,000 founding subscription and capitalization unchanged. Principal successors remain Michael Bellerose, Sébastien Desjardins and Andrew Whitaker.
+
+## Retailer relationships · 05E
+
+**Cindrix Market remains the separate general marketplace**; its established 1998 launch and the 1984 parent-company history belong to the completed Halden/Cindrix dossier. These seven organizations are not automatically owned by Cindrix, secretly connected to Looking Glass or implicated in the Blackbox Initiative. Routine supplier, financing and distribution agreements are not evidence of conspiracy.
+
+- **Scope:** Other retailers retain short merchandise-focused histories; no new connection to Looking Glass or the Blackbox Initiative.
+
 **GM ONLY — END**

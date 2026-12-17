@@ -165,6 +165,8 @@ Governments and businesses undertake extensive reviews and upgrades of computer 
 
 The September 11 attacks are factual history and led to significant changes in security policy and international relations. The setting does not alter the documented causes or outcomes.
 
+The attacks fundamentally reshape international security policy, aviation regulations and government priorities.
+
 ### 2001 — Death of Malcolm Halden
 
 The founder of the Halden Institute dies, leaving behind an established scientific research institution.

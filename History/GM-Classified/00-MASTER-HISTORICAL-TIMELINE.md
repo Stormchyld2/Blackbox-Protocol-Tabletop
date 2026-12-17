@@ -370,7 +370,7 @@ Recovered from the approved Northreach section of [05E](../Corporate%20History.m
 
 ## Global historical events and Core foundations (1962–2026)
 
-Sources: [In-depth public history](#blackbox-protocol-the-world-before-2026). The latter is the controlling public history; it is an expanded draft, approved records govern over it, and "A History of the Divergent World" remains Proposed and does not take precedence. Draft additions remain provisional. Real events and fictional developments are distinct; no fictional causation of real catastrophes is implied. The following chronology reproduces the source's summary, ordered by starting year.
+Sources: [Global events](../Shared/01-GLOBAL-EVENTS.md) and [In-depth public history](../Shared/01A-GLOBAL-EVENTS-IN-DEPTH.md). The latter is an expanded draft; the [authoritative Core manuscript](BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md) takes precedence. Draft additions remain provisional. Real events and fictional developments are distinct; no fictional causation of real catastrophes is implied. The following chronology reproduces the source's summary, ordered by starting year.
 
 | Year | Real event | Fictional divergence |
 |---|---|---|
@@ -421,7 +421,7 @@ Sources: [In-depth public history](#blackbox-protocol-the-world-before-2026). Th
 
 ## Notable historical people — public biographical chronology
 
-Sources: [People of Note](#blackbox-protocol-people-of-note), [Regional leadership](#regional-leadership-and-biographical-standard). Proposed details are not promoted to canon. Real historical figures retain their real roles; see People of Note for their biographies. No fictional death dates are supplied by these entries.
+Sources: [Public register](../Shared/02-NOTABLE-PEOPLE.md), [Expanded draft](../Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md). Expanded draft details are not promoted to canon. Real historical figures retain their real roles; see the source register for their biographies. No fictional death dates are supplied by these entries.
 
 | Date | Event | Status |
 |---|---|---|
@@ -461,7 +461,7 @@ Undated career records remain in the source biographies, including Sofia Valdez'
 
 ## Conflicts and incidents — chronological register
 
-Sources: Public conflict register (historical source file, not included in this edition), Expanded Core register (historical source file, not included in this edition). All named conflicts in this table are fictional. The expanded register is a draft; its additional dates and details retain provisional status. The table describes public knowledge as of 1 January 2026, not GM truth.
+Sources: [Public conflict register](../Shared/03-CONFLICTS-AND-INCIDENTS.md), [Expanded Core register](../Shared/03A-CONFLICTS-AND-INCIDENTS-IN-DEPTH.md). All named conflicts in this table are fictional. The expanded register is a draft; its additional dates and details retain provisional status. The table describes public knowledge as of 1 January 2026, not GM truth.
 
 | Years | Conflict | Status on 1 January 2026 |
 |---|---|---|
@@ -509,7 +509,7 @@ Continuity note: the later approved 08A regional chronology establishes the Coun
 
 ## Historical locations — dated site development
 
-Sources: [Places of History](#blackbox-protocol-places-of-history). Draft additions retain provisional status. Real places are geographic anchors only; no real institution is implicated in fictional wrongdoing.
+Sources: [Gazetteer](../Shared/04-HISTORICAL-LOCATIONS.md), [Expanded gazetteer](../Shared/04A-HISTORICAL-LOCATIONS-IN-DEPTH.md). Draft additions retain provisional status. Real places are geographic anchors only; no real institution is implicated in fictional wrongdoing.
 
 | Date | Place | Development | Status |
 |---|---|---|---|
@@ -616,7 +616,7 @@ Resolved in 9B: Veydran co-founder Dr. Martin Havelock is distinct from former c
 
 ## Corporate history — Halden family and Cindrix leadership (Block 6B)
 
-**GM reference section; not for wholesale player publication.** Sources: [Halden origins](../Corporate%20History.md#blackbox-protocol-the-halden-legacy), [Family and governance dossier](../Corporate%20History.md#blackbox-protocol-the-halden-family-corporate-control-and-the-institutes-divided-leadership). Public facts may be adapted only according to the source firewall. The November 26 governance decision supersedes earlier provisional governance labels; biographical and appointment dates remain provisional where specified.
+**GM reference section; not for wholesale player publication.** Sources: [Halden origins](05C-HALDEN-INSTITUTE-AND-CINDRIX-ORIGINS-GM.md#blackbox-protocol-the-halden-legacy), [Family and governance dossier](05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md#blackbox-protocol-the-halden-family-corporate-control-and-the-institutes-divided-leadership). Public facts may be adapted only according to the source firewall. The November 26 governance decision supersedes earlier provisional governance labels; biographical and appointment dates remain provisional where specified.
 
 | Date | Milestone | Status |
 |---|---|---|
@@ -669,7 +669,7 @@ Classified research relationships and incidents remain in their GM sources and w
 
 ## Classified institutional chronology (Block 6C) — GM ONLY
 
-Sources: Classified Cindrix dossier (historical source file, not included in this edition), Core GM Secret History (historical source file, not included in this edition). Do not export this section to player-facing books or website. The Core GM manuscript governs conflicts; approved principal-contractor direction is already incorporated there. All individual operations and detailed relationship milestones in 05B remain proposed unless independently established.
+Sources: [Classified Cindrix dossier](05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md), [Core GM Secret History](BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md). Do not export this section to player-facing books or website. The Core GM manuscript governs conflicts; approved principal-contractor direction is already incorporated there. All individual operations and detailed relationship milestones in 05B remain proposed unless independently established.
 
 ### Established GM foundations
 
@@ -722,7 +722,7 @@ Field Services Group 7 formation in 1992 and dissolution after Harrowgate in 201
 
 ## Corporate locations and facilities (Block 6D)
 
-Source: [Corporate locations and facilities](../Corporate%20History.md#blackbox-protocol-corporate-locations-and-facilities), with 05E as authority for established headquarters. This is a **2026 snapshot**, not a dated facility-opening chronology. The source supplies no individual facility opening dates. Corporate founding dates remain in 6A.
+Source: [Corporate locations and facilities](05G-CORPORATE-LOCATIONS-AND-FACILITIES.md#blackbox-protocol-corporate-locations-and-facilities), with 05E as authority for established headquarters. This is a **2026 snapshot**, not a dated facility-opening chronology. The source supplies no individual facility opening dates. Corporate founding dates remain in 6A.
 
 | Organization | Established 2026 headquarters city | Proposed facilities for setting development |
 |---|---|---|
@@ -758,7 +758,7 @@ Seven headquarters cities are working canon; Cindrix and Halden Institute headqu
 
 ## Corporate relationships and organizational integration (Block 6E)
 
-Sources: [Relationships](../Corporate%20History.md#blackbox-protocol-corporate-relationships-rivalries-and-influence), [Faction integration](../Corporate%20History.md#blackbox-protocol-corporate-organization-and-faction-integration), [Organization records](../Corporate%20History.md#corporate-and-institutional-organization-records--2026-and-three-era-continuity), Continuity audit (historical source file, not included in this edition). This is a 2026 relationship snapshot and conditional era reference, not a register of historical transactions.
+Sources: [Relationships](05F-CORPORATE-RELATIONSHIPS-RIVALRIES-AND-INFLUENCE.md), [Faction integration](05H-CORPORATE-ORGANIZATION-AND-FACTION-INTEGRATION.md), [Organization records](05I-CORPORATE-AND-INSTITUTIONAL-ORGANIZATION-RECORDS.md), [Continuity audit](Corporate%20History%20GM%20Companion.md). This is a 2026 relationship snapshot and conditional era reference, not a register of historical transactions.
 
 Cindrix supplies distribution and infrastructure, Veydran specialized science and medicine, and Vantrell financing and insurance. Their interdependence does not establish common ownership or command. The five specialist retailers retain independent identities. Illustrative disputes in 05F are scenario options, not dated events.
 
@@ -789,7 +789,7 @@ The source audit closes the corporate narrative milestone for its current phase,
 
 ## Everyday life and cultural history (Block 7)
 
-Sources: [How People Live](#blackbox-protocol-how-people-live). It is a player-safe expanded draft; new social details and vignettes remain proposed. Broad real-world trends are background, not new fictional divergence events.
+Sources: [Everyday life and culture](../Core/06-EVERYDAY-LIFE-AND-CULTURE.md), [Expanded social history](../Core/06A-EVERYDAY-LIFE-AND-CULTURE-IN-DEPTH.md). The latter is a player-safe expanded draft; new social details and vignettes remain proposed. Broad real-world trends are background, not new fictional divergence events.
 
 | Period | Social and technological development |
 |---|---|
@@ -1026,41 +1026,41 @@ The Signal Lost and Dead Zone records are held only in their own files:
 
 Repository inventory checked 2026-12-02. All 27 history-expansion source files are indexed below; indexing does not establish exhaustive extraction of every dated statement or resolve canon conflicts.
 
-- [01 Global Events](#blackbox-protocol-the-world-before-2026)
-- [01A Global Events In Depth](#blackbox-protocol-the-world-before-2026)
-- [02 Notable People](#blackbox-protocol-people-of-note)
-- [02A Notable People In Depth](#blackbox-protocol-people-of-note)
-- 03 Conflicts And Incidents (historical source file, not included in this edition)
-- 03A Conflicts And Incidents In Depth (historical source file, not included in this edition)
-- [04 Historical Locations](#blackbox-protocol-places-of-history)
-- [04A Historical Locations In Depth](#blackbox-protocol-places-of-history)
-- [05 Corporate History](../Corporate%20History.md#corporate-and-institutional-history)
-- [05A Corporate History In Depth](../Corporate%20History.md#blackbox-protocol-the-companies-that-built-the-present)
-- 05B Cindrix Classified Operations GM (historical source file, not included in this edition)
-- [05C Halden Institute And Cindrix Origins GM](../Corporate%20History.md#blackbox-protocol-the-halden-legacy)
-- [05D Halden Family Ownership And Institute Factions GM](../Corporate%20History.md#blackbox-protocol-the-halden-family-corporate-control-and-the-institutes-divided-leadership)
-- [05E Other Corporate Powers And Retailer Bios](../Corporate%20History.md#other-corporate-powers-and-retailers--starter-histories-and-profiles)
-- [05F Corporate Relationships Rivalries And Influence](../Corporate%20History.md#blackbox-protocol-corporate-relationships-rivalries-and-influence)
-- [05G Corporate Locations And Facilities](../Corporate%20History.md#blackbox-protocol-corporate-locations-and-facilities)
-- [05H Corporate Organization And Faction Integration](../Corporate%20History.md#blackbox-protocol-corporate-organization-and-faction-integration)
-- [05I Corporate And Institutional Organization Records](../Corporate%20History.md#corporate-and-institutional-organization-records--2026-and-three-era-continuity)
-- 05J Corporate Continuity Audit (historical source file, not included in this edition)
-- [06 Everyday Life And Culture](#blackbox-protocol-how-people-live)
-- [06A Everyday Life And Culture In Depth](#blackbox-protocol-how-people-live)
-- [07 Signal Lost History](../Signal%20Lost%20History.md#signal-lost-historical-development-20312045)
-- [07A Signal Lost History In Depth](../Signal%20Lost%20History.md#signal-lost-the-long-unravelling-20312045)
-- [08 Dead Zone History](../Dead%20Zone%20History.md#dead-zone-historical-development-2046-onward)
-- [08A Dead Zone Regional Formation](../Dead%20Zone%20History.md#dead-zone-regional-formation-histories)
-- [08B Dead Zone Settlement Formation](../Dead%20Zone%20History.md#dead-zone-settlement-formation-histories)
-- 09 History Integration Register (historical source file, not included in this edition)
+- [01-GLOBAL-EVENTS.md](../Shared/01-GLOBAL-EVENTS.md)
+- [01A-GLOBAL-EVENTS-IN-DEPTH.md](../Shared/01A-GLOBAL-EVENTS-IN-DEPTH.md)
+- [02-NOTABLE-PEOPLE.md](../Shared/02-NOTABLE-PEOPLE.md)
+- [02A-NOTABLE-PEOPLE-IN-DEPTH.md](../Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md)
+- [03-CONFLICTS-AND-INCIDENTS.md](../Shared/03-CONFLICTS-AND-INCIDENTS.md)
+- [03A-CONFLICTS-AND-INCIDENTS-IN-DEPTH.md](../Shared/03A-CONFLICTS-AND-INCIDENTS-IN-DEPTH.md)
+- [04-HISTORICAL-LOCATIONS.md](../Shared/04-HISTORICAL-LOCATIONS.md)
+- [04A-HISTORICAL-LOCATIONS-IN-DEPTH.md](../Shared/04A-HISTORICAL-LOCATIONS-IN-DEPTH.md)
+- [05-CORPORATE-HISTORY.md](../Core/05-CORPORATE-HISTORY.md)
+- [05A-CORPORATE-HISTORY-IN-DEPTH.md](../Core/05A-CORPORATE-HISTORY-IN-DEPTH.md)
+- [05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md](05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md)
+- [05C-HALDEN-INSTITUTE-AND-CINDRIX-ORIGINS-GM.md](05C-HALDEN-INSTITUTE-AND-CINDRIX-ORIGINS-GM.md)
+- [05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md](05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md)
+- [05E-OTHER-CORPORATE-POWERS-AND-RETAILER-BIOS.md](../Core/05E-OTHER-CORPORATE-POWERS-AND-RETAILER-BIOS.md)
+- [05F-CORPORATE-RELATIONSHIPS-RIVALRIES-AND-INFLUENCE.md](05F-CORPORATE-RELATIONSHIPS-RIVALRIES-AND-INFLUENCE.md)
+- [05G-CORPORATE-LOCATIONS-AND-FACILITIES.md](05G-CORPORATE-LOCATIONS-AND-FACILITIES.md)
+- [05H-CORPORATE-ORGANIZATION-AND-FACTION-INTEGRATION.md](05H-CORPORATE-ORGANIZATION-AND-FACTION-INTEGRATION.md)
+- [05I-CORPORATE-AND-INSTITUTIONAL-ORGANIZATION-RECORDS.md](05I-CORPORATE-AND-INSTITUTIONAL-ORGANIZATION-RECORDS.md)
+- [05J-CORPORATE-CONTINUITY-AUDIT.md](Corporate%20History%20GM%20Companion.md)
+- [06-EVERYDAY-LIFE-AND-CULTURE.md](../Core/06-EVERYDAY-LIFE-AND-CULTURE.md)
+- [06A-EVERYDAY-LIFE-AND-CULTURE-IN-DEPTH.md](../Core/06A-EVERYDAY-LIFE-AND-CULTURE-IN-DEPTH.md)
+- [07-SIGNAL-LOST-HISTORY.md](../Signal-Lost/07-SIGNAL-LOST-HISTORY.md)
+- [07A-SIGNAL-LOST-HISTORY-IN-DEPTH.md](../Signal-Lost/07A-SIGNAL-LOST-HISTORY-IN-DEPTH.md)
+- [08-DEAD-ZONE-HISTORY.md](../Dead-Zone/08-DEAD-ZONE-HISTORY.md)
+- [08A-DEAD-ZONE-REGIONAL-FORMATION.md](../Dead-Zone/08A-DEAD-ZONE-REGIONAL-FORMATION.md)
+- [08B-DEAD-ZONE-SETTLEMENT-FORMATION.md](../Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md)
+- [09-HISTORY-INTEGRATION-REGISTER.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Reference/09-HISTORY-INTEGRATION-REGISTER.md)
 
-The integration register (historical source file, not included in this edition) establishes source precedence and publication boundaries. Authoritative companion records requiring comparison in 9B–9E: Core public and GM manuscripts, Heritage three-era history, corporate guide, organization register, region and settlement register, and Core canon decisions. The register's earlier provisional governance wording is superseded where the later 05D/05J decision explicitly adopts working canon. The duplicate Part VIII heading in Core public history remains an editorial issue to verify before changing cross-references.
+The [integration register](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Reference/09-HISTORY-INTEGRATION-REGISTER.md) establishes source precedence and publication boundaries. Authoritative companion records requiring comparison in 9B–9E: Core public and GM manuscripts, Heritage three-era history, corporate guide, organization register, region and settlement register, and Core canon decisions. The register's earlier provisional governance wording is superseded where the later 05D/05J decision explicitly adopts working canon. The duplicate Part VIII heading in Core public history remains an editorial issue to verify before changing cross-references.
 
 Verified master counts: 36 global summary entries; 21 regional recognition rows; 78 settlement formation rows. No dates changed. The 2051 atlas is retrospective for earlier campaigns.
 
 ## Source coverage audit (Block 9A)
 
-All 27 companion files in this directory are now referenced, including the history integration and editorial register (historical source file, not included in this edition). Repository readback confirms the 36-row global chronology, all eight integration blocks and 99 unique formation identifiers (21 regions and 78 settlements). Coverage means indexed, not exhaustive transcription or canon approval.
+All 27 companion files in this directory are now referenced, including the [history integration and editorial register](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Reference/09-HISTORY-INTEGRATION-REGISTER.md). Repository readback confirms the 36-row global chronology, all eight integration blocks and 99 unique formation identifiers (21 regions and 78 settlements). Coverage means indexed, not exhaustive transcription or canon approval.
 
 Source authority: Core public and GM manuscripts, Heritage three-era history, corporate guide, organization register, regions and settlements register, and Core canon decisions take precedence within their respective scopes. Later explicit approved decisions supersede older proposal wording. The editorial register contains superseded governance and principal-contractor caveats; the current 05D/05J decision and GM manuscript control. The duplicated Part VIII heading in the Core public manuscript requires cross-reference review before renumbering.
 
@@ -1093,8 +1093,8 @@ DZ-SET-055, South Africa, founded 2046: local municipal council affiliated with 
 
 | Date | Public historical event | Authority |
 |---|---|---|
-| 2001–2003 | Meridian Records Petition: limited releases through records-access litigation; unresolved allegations remain distinct from documented findings. | [HW-05](#hw-05--the-right-to-ask) |
-| 2009–2010 | Service Independence Inquiry: separate British and Canadian public reviews of essential service continuity when commercial providers change. | [HW-05](#hw-05--the-right-to-ask) |
+| 2001–2003 | Meridian Records Petition: limited releases through records-access litigation; unresolved allegations remain distinct from documented findings. | [HW-05](../Core/HW-05-ACCOUNTABILITY-PUBLIC-HISTORY.md#hw-05--the-right-to-ask) |
+| 2009–2010 | Service Independence Inquiry: separate British and Canadian public reviews of essential service continuity when commercial providers change. | [HW-05](../Core/HW-05-ACCOUNTABILITY-PUBLIC-HISTORY.md#hw-05--the-right-to-ask) |
 
 These public entries supplement the existing internal chronology; no classified events are superseded.
 

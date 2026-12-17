@@ -574,7 +574,7 @@ The Halden family's controlling voting interests in Cindrix are administered thr
 
 # 21. Reconciled historical detail supplement (CV03)
 
-This GM-only supplement preserves specific details from the older Core and Shared historical manuscripts alongside the expanded HW histories. It does not promote provisional details to approved canon. Original wording and line provenance are retained in GE03 historical source preservation (historical source file, not included in this edition). H05 controls disclosure; older claims of public knowledge of classified research or audit findings are superseded.
+This GM-only supplement preserves specific details from the older Core and Shared historical manuscripts alongside the expanded HW histories. It does not promote provisional details to approved canon. Original wording and line provenance are retained in [GE03 historical source preservation](GE03-HISTORICAL-SOURCE-PRESERVATION.md). H05 controls disclosure; older claims of public knowledge of classified research or audit findings are superseded.
 
 ## Research and institutional development
 
@@ -621,10 +621,10 @@ The older expanded Global Events draft's claims that internal schools, the archi
 
 | Moved | Now in |
 |---|---|
-| Historical conventions; 1960 and 1992 material; contractor-economy detail; research entry points | [The World Before 2026](#blackbox-protocol-the-world-before-2026) |
-| Heritage Ranch public history | [Places of History](#blackbox-protocol-places-of-history) |
+| Historical conventions; 1960 and 1992 material; contractor-economy detail; research entry points | [The World Before 2026](../Shared/01A-GLOBAL-EVENTS-IN-DEPTH.md#blackbox-protocol-the-world-before-2026) |
+| Heritage Ranch public history | [Places of History](../Shared/04A-HISTORICAL-LOCATIONS-IN-DEPTH.md#blackbox-protocol-places-of-history) |
 | Editorial guardrails | GM Secret History (each on its own authority) |
-| People and places lists | [People of Note](#blackbox-protocol-people-of-note) and [Places of History](#blackbox-protocol-places-of-history) |
+| People and places lists | [People of Note](../Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md#blackbox-protocol-people-of-note) and [Places of History](../Shared/04A-HISTORICAL-LOCATIONS-IN-DEPTH.md#blackbox-protocol-places-of-history) |
 
 **Reference record**
 
@@ -1095,6 +1095,6 @@ For most people, history is something they learn in school or hear about in the 
 
 ## Accountability history source
 
-For the public historical accounts of the Meridian Records Petition (2001–2003) and Service Independence Inquiry (2009–2010), see [HW-05 — Accountability Public History](#hw-05--the-right-to-ask). The dedicated history governs the detailed public account; unresolved allegations are not established findings.
+For the public historical accounts of the Meridian Records Petition (2001–2003) and Service Independence Inquiry (2009–2010), see [HW-05 — Accountability Public History](../Core/HW-05-ACCOUNTABILITY-PUBLIC-HISTORY.md#hw-05--the-right-to-ask). The dedicated history governs the detailed public account; unresolved allegations are not established findings.
 
 **GM ONLY — END**

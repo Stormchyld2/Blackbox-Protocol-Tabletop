@@ -47,7 +47,7 @@ Dates below describe the setting's historical sequence. Fictional names are used
 
 ## Before 1962: the Halden Institute (fictional)
 
-The Halden Institute is founded in 1960 and takes part in the wider scientific environment through its public research. The [corporate records](../Corporate%20History.md#blackbox-protocol-the-halden-legacy) govern its history.
+The Halden Institute is founded in 1960 and takes part in the wider scientific environment through its public research. The [corporate records](../Core/05A-CORPORATE-HISTORY-IN-DEPTH.md) govern its history.
 
 ## Part I — The Shadow of the Bomb, 1962–1990
 
@@ -445,10 +445,9 @@ Public events remain subject to the current creator-approved disclosure boundary
 
 ## Accountability history source
 
-For the public historical accounts of the Meridian Records Petition (2001–2003) and Service Independence Inquiry (2009–2010), see [HW-05 — Accountability Public History](#hw-05--the-right-to-ask). The dedicated history governs the detailed public account; unresolved allegations are not established findings.
+For the public historical accounts of the Meridian Records Petition (2001–2003) and Service Independence Inquiry (2009–2010), see [HW-05 — Accountability Public History](../Core/HW-05-ACCOUNTABILITY-PUBLIC-HISTORY.md#hw-05--the-right-to-ask). The dedicated history governs the detailed public account; unresolved allegations are not established findings.
 
 
 ---
 
 Source: [History/Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/main/History/Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md) · blob `1e2c1ba14e68a3e94662ebbbf86d6ad7f5d6851b`.
-

@@ -161,7 +161,7 @@ GM reference. The 2051 roster is era-restricted. All figures listed are fictiona
 | Outstanding decisions or dependencies | Unspecified biographies; 2046 snapshot (IDP-07) |
 
 
-The Core-era entries formerly repeated here are consolidated into [Blackbox Protocol: People of Note](#blackbox-protocol-people-of-note), the single controlling register (owner decision A-02). This section keeps the two parts that record does not hold.
+The Core-era entries formerly repeated here are consolidated into [Blackbox Protocol: People of Note](../Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md#blackbox-protocol-people-of-note), the single controlling register (owner decision A-02). This section keeps the two parts that record does not hold.
 
 **Heritage family, GM notes carried over:** Elias Mercer values discipline, faith, voluntary membership and mutual aid, but fails to build safeguards against concentration of authority. Rebecca Mercer by 2026 argues for stronger doctrinal and membership obligations; her future conduct is not yet public history.
 
@@ -1000,7 +1000,7 @@ Setting history is a resource for GM/player agency, not a mandatory storyline. B
 Apply to all G01–G12 dossiers, adventures, setting guides and encyclopedia-ready records. Document divergence scope, local causes, consequences and public/GM knowledge boundaries. Later regional specifics are developed as working canon, not automatically fixed by this qualitative approval. HW-17/18 reconcile earlier material. No mechanics, publication count or release plan changed.
 
 ## Limited national interventions — creator direction 2026-11-28
-Develop a few geographically bounded national governmental breakdowns in Core history where Blackbox-derived assistance genuinely preserves services and supports restoration. Include contrasting successes, dependence and policy blowback when former beneficiaries later misuse inherited resources or authority. Preserve local sovereignty, lawful limits, independent actors, historical fidelity and the absence of any inevitable global collapse. See Limited Interventions and Blowback (historical source file, not included in this edition). Identify candidates in HW-08; develop public histories in HW-09 and classified decisions in HW-10; reconcile in HW-15/17/18. Exact countries, dates and case count remain open. No new mechanics.
+Develop a few geographically bounded national governmental breakdowns in Core history where Blackbox-derived assistance genuinely preserves services and supports restoration. Include contrasting successes, dependence and policy blowback when former beneficiaries later misuse inherited resources or authority. Preserve local sovereignty, lawful limits, independent actors, historical fidelity and the absence of any inevitable global collapse. See [Limited Interventions and Blowback](LIMITED-INTERVENTIONS-AND-BLOWBACK.md). Identify candidates in HW-08; develop public histories in HW-09 and classified decisions in HW-10; reconcile in HW-15/17/18. Exact countries, dates and case count remain open. No new mechanics.
 
 ## Post-2001 divergence and global antagonists — creator direction 2026-11-28
 Preserve September 11, 2001 entirely as factual history; develop original subsequent events that contribute to relative American weakening and regional insecurity while retaining a functioning major power. Develop independent fictional global and domestic antagonists and armed organizations, including intervention blowback, without collective guilt, universal villainy or mandatory conflict. See [Post-2001 Divergence and Global Antagonists](#post-2001-divergence-and-global-antagonists--creator-direction-2026-11-28). Apply in HW-08/09/10/14/15; exact cases, names and outcomes remain open.
@@ -1023,7 +1023,7 @@ For GE01–GE06, retain the existing Core and Shared history manuscripts as sour
 Creator-approved direction: 2026-12-09. Applies across all three eras. This is an editorial standard, not a new gameplay mechanic or mandatory historical trajectory.
 
 ## 01 — Historical foundations
-Apply the [Moderate Divergence Standard](#moderate-divergence--approved-setting-standard) and Encyclopedic History Standard (historical source file, not included in this edition). Preserve documented real history under the existing qualitative 98/2 real-event guideline. Ground fictional developments in recognizable geography, institutions, cultures and human behavior.
+Apply the [Moderate Divergence Standard](#moderate-divergence--approved-setting-standard) and [Encyclopedic History Standard](../Reference/ENCYCLOPEDIC-HISTORY-STANDARD.md). Preserve documented real history under the existing qualitative 98/2 real-event guideline. Ground fictional developments in recognizable geography, institutions, cultures and human behavior.
 
 ## 02 — Global stress
 Portray prolonged, uneven political, economic, social, environmental and institutional pressures, with observable local consequences and credible responses. Distinguish confirmed setting events, documented consequences, attributed interpretations and unresolved questions. Do not prescribe a universal causal sequence.
@@ -1053,7 +1053,7 @@ Preserve ordinary life, cultural and national identities, education, families, p
 Include credible successes, reforms, cooperation and periods of recovery alongside deterioration. No predetermined universal outcome: survival is as historically legitimate as failure.
 
 ## 11 — Unresolved causality and campaign independence
-No single definitive cause of global societal collapse is established, including in GM-only material. Core and Signal Lost remain independently playable; no canonical civilization-wide collapse event, fixed chain of causes, irreversible threshold or mandatory transition is introduced. Dead Zone provides a possible starting condition; its antecedent histories are conditional where they imply a particular transition. Preserve established local facts and approved setting baselines without imposing them on every campaign. The Collapse Scenario Overlay Framework (historical source file, not included in this edition) and existing rules retain authority over campaign-specific causes and outcomes. Blackbox may mitigate, exacerbate or be absent from particular crises.
+No single definitive cause of global societal collapse is established, including in GM-only material. Core and Signal Lost remain independently playable; no canonical civilization-wide collapse event, fixed chain of causes, irreversible threshold or mandatory transition is introduced. Dead Zone provides a possible starting condition; its antecedent histories are conditional where they imply a particular transition. Preserve established local facts and approved setting baselines without imposing them on every campaign. The [Collapse Scenario Overlay Framework](COLLAPSE-SCENARIO-OVERLAY-FRAMEWORK.md) and existing rules retain authority over campaign-specific causes and outcomes. Blackbox may mitigate, exacerbate or be absent from particular crises.
 
 
 **GM ONLY — END**
@@ -1064,5 +1064,29 @@ No single definitive cause of global societal collapse is established, including
 **GM ONLY — BEGIN**
 
 [GM-only field personnel and compromised operations reference](BLACKBOX-FIELD-OPERATIONS-STANDARD.md)
+
+## Scope, interpretation and disclosure
+
+The creator has expanded the scope to pursue a setting library comparable in ambition and depth to the established reference RPGs (D&D, Pathfinder, Call of Cthulhu and Warhammer Fantasy Roleplay), without copying their intellectual property or assuming equivalent publication volume. Retain HW-01–18 identifiers. Global history is a parallel subject within each relevant phase, not a subordinate account of Halden's activities. The detailed global work packages in [GLOBAL-HISTORY-PROGRAM.md](../Reference/GLOBAL-HISTORY-PROGRAM.md) are required deliverables of HW-08/09/11–16, with HW-17/18 auditing the whole corpus. Do not defer all non-Blackbox history until the end or write every global event as a consequence of Blackbox.
+
+Brief Player's Handbook treatment; comprehensive GM Handbook guidance; required free promotional adventure supplement (four adventures; working title Divergent Futures).
+
+Blackbox autonomy must mean operational/institutional independence, inherited permissions and dependency, not a universal command system. Continuity Zero remains bounded, incomplete and never globally activated. A future proposal to change that requires an explicit canon revision.
+
+Port Meridian remains the decisive moral failure of 1998; earlier ambition and internal disagreement can develop without inventing an earlier equivalent established abuse. Harrowgate and Fragmentation Audit must retain their actual consequences.
+
+Clarksville, Tennessee, Fort Campbell, Kentucky and other real geographic locations may be used. Do not suggest real installations, named personnel, or real corporations actually committed invented abuses. Fictionalize sensitive incidents and personnel; include the alternate-history disclaimer in published books.
+
+Keep the historical existence and original purpose of Continuity Zero GM-only. Its **present operational status** remains a GM-controlled open variable. The player history must not disclose it as a fact.
+
+## Worldbuilding principles
+
+Preserve established canon; record explicit revisions and reconcile affected sources. Develop sustained historical narratives with meaningful alternate outcomes, credible causes and consequences, regional agency and varied human experiences. Halden's humanitarian origins evolve into institutional hubris among some members, contested internally. Blackbox grows institutionally autonomous through distributed authority and dependency; corrupt officials exploit it, but no single actor controls the entire system. Demonstrate genuine benefits as well as abuses. Distinguish publicly knowable history, classified truth, rumor and flexible campaign variables. Treat real tragedies respectfully and label fictional divergences. No inevitable collapse or mandatory metaplot. No new mechanics.
+
+Blackbox may contribute to later-era deterioration through its accumulated weaknesses and decisions, never as the sole, necessary or sufficient cause of civilization's collapse. Its accumulated institutional dependency, compromised oversight, conflicting mandates and abuses may amplify independent crises; legitimate capabilities and ethical personnel can also mitigate those crises. Develop multiple interacting political, economic, environmental, technological and social causes with regional variation in HW-07–16. Do not establish an inevitable collapse, a universal villain, a single mastermind or a fixed initiating event. The organization is morally heterogeneous: good-faith service, reform, resistance, negligence, ambition and deliberate wrongdoing coexist. Attribute culpability to specific people, decisions and units rather than collective membership. Players may cooperate with, investigate, oppose, reform or ignore Blackbox. Keep future outcomes out of Core player-facing history. Develop plausible contribution mechanisms and warning signs, not a fixed later-era causal sequence.
+
+The GM must be able to apply independently chosen or custom causes of deterioration to the same setting and rules, then replay the setting with a different overlay and a separate campaign history. See [Collapse Scenario Overlay Framework](COLLAPSE-SCENARIO-OVERLAY-FRAMEWORK.md).
+
+Apply the [Global Stress Doctrine](../Reference/GLOBAL-STRESS-DOCTRINE.md) across historical development, especially HW-16–18. Retain existing phase identifiers and permanent History structure. Review regional and settlement chronology and corporate continuity within existing work packages; no mandatory collapse or new mechanics are authorized.
 
 **GM ONLY — END**

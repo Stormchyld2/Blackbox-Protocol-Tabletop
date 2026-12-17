@@ -16,18 +16,18 @@ Established 2026-12-14 under IDP-01 and IDP-02 (owner decisions OD-1, OD-2, OD-5
 
 | Subject | Controlling source | Supporting sources |
 |---|---|---|
-| Core approved decisions, identity, firewall | `History/Core History.md`, "Core setting canon — approved decisions" | Moderate Divergence; Historical Continuity and Global Stress Doctrine |
-| World history to 1 January 2026 (public) | `Core History.md`, "The World Before 2026" and the public country dossiers | HW-02 to HW-07 public companions |
-| The GM's underlying truth | Approved Core decisions above, then the GM Secret History in `Core History.md` (the single controlling Secret History; only its section 20 foundations, named figures and the nine editorial guardrails are approved, the guardrails each on its own authority) | HW-02 to HW-07 GM histories (working canon) |
-| Countries and regions | `Core History.md` G01 to G03 dossiers (Americas); regional lenses elsewhere | Campaign Management, "World regions and agency" (proposed) |
-| People | `Core History.md`, "People of Note" | "Regional leadership and biographical standard" |
-| Heritage Ranch public history | `Core History.md`, "Places of History" | People of Note |
-| Places | `Core History.md`, "Places of History" | Gazetteer |
-| Everyday life | `Core History.md`, "How People Live" | None |
-| Corporations | `Corporate History.md`, approved starter canon and corporate GM dossiers | `Worldbuilding/Corporations.md` |
-| Organizations and factions | `Worldbuilding/Organizations.md`; approved criminal dossiers in `Core History.md` | 16 organizational histories (profiles approved 2026-12-09; reconciled 2026-12-14) |
-| Signal Lost history | `Signal Lost History.md` | Its approved dates and direction govern over "(proposed)" text |
-| Dead Zone regions and settlements | `Dead Zone History.md` regional and settlement formation histories (approved 2026-12-02) | Infrastructure register; `Worldbuilding/Settlements.md` sample detail |
+| Core approved decisions, identity, firewall | [`History/GM-Classified/CORE-SETTING-CANON-DECISIONS.md`](History/GM-Classified/CORE-SETTING-CANON-DECISIONS.md), "Core setting canon — approved decisions" | Moderate Divergence; Historical Continuity and Global Stress Doctrine |
+| World history to 1 January 2026 (public) | [`History/Shared/01A-GLOBAL-EVENTS-IN-DEPTH.md`](History/Shared/01A-GLOBAL-EVENTS-IN-DEPTH.md), "The World Before 2026" and the public country dossiers | HW-02 to HW-07 public companions |
+| The GM's underlying truth | Approved Core decisions above, then the GM Secret History in [`History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md`](History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md) (the single controlling Secret History; only its section 20 foundations, named figures and the nine editorial guardrails are approved, the guardrails each on its own authority) | HW-02 to HW-07 GM histories (working canon) |
+| Countries and regions | [`History/Core/Regional/`](History/Core/Regional/) G01 to G03 dossiers (Americas); regional lenses elsewhere | Campaign Management, "World regions and agency" (proposed) |
+| People | [`History/Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md`](History/Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md), "People of Note" | "Regional leadership and biographical standard" |
+| Heritage Ranch public history | [`History/Shared/04A-HISTORICAL-LOCATIONS-IN-DEPTH.md`](History/Shared/04A-HISTORICAL-LOCATIONS-IN-DEPTH.md), "Places of History" | People of Note |
+| Places | [`History/Shared/04A-HISTORICAL-LOCATIONS-IN-DEPTH.md`](History/Shared/04A-HISTORICAL-LOCATIONS-IN-DEPTH.md), "Places of History" | Gazetteer |
+| Everyday life | [`History/Core/06A-EVERYDAY-LIFE-AND-CULTURE-IN-DEPTH.md`](History/Core/06A-EVERYDAY-LIFE-AND-CULTURE-IN-DEPTH.md), "How People Live" | None |
+| Corporations | [`History/Core/05E-OTHER-CORPORATE-POWERS-AND-RETAILER-BIOS.md`](History/Core/05E-OTHER-CORPORATE-POWERS-AND-RETAILER-BIOS.md), approved starter canon and corporate GM dossiers | `Worldbuilding/Corporations.md` |
+| Organizations and factions | `Worldbuilding/Organizations.md`; approved criminal dossiers in [`History/Core/Organizations/`](History/Core/Organizations/) | 16 organizational histories (profiles approved 2026-12-09; reconciled 2026-12-14) |
+| Signal Lost history | [`History/Signal-Lost/`](History/Signal-Lost/) | Its approved dates and direction govern over "(proposed)" text |
+| Dead Zone regions and settlements | [`History/Dead-Zone/`](History/Dead-Zone/) regional and settlement formation histories (approved 2026-12-02) | Infrastructure register; `Worldbuilding/Settlements.md` sample detail |
 | Campaign material | `Game Master/Campaign Management.md`, per the status on each section | Adventures |
 
 ## 3. Status of recovered documents
@@ -36,7 +36,7 @@ Established 2026-12-14 under IDP-01 and IDP-02 (owner decisions OD-1, OD-2, OD-5
 |---|---|---|
 | Public country dossiers, public companions | Mixed approved fiction and verified context | Controlling |
 | "In depth" histories (World Before 2026, People of Note, Places, How People Live) | Expanded drafts; earlier summaries consolidated into them (A-02) | Controlling for their subjects; approved records govern over them |
-| "A History of the Divergent World" (inside `Core History.md`) | Proposed for editorial approval | Remainder is Proposed; approved portions moved to controlling records (A-01) |
+| "A History of the Divergent World" (inside [`History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md`](History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md)) | Proposed for editorial approval | Remainder is Proposed; approved portions moved to controlling records (A-01) |
 | GM Secret History | Controlling Secret History (E-06); foundations and named figures approved 2026-12-14; nine editorial guardrails approved on individually recorded authority (G-07 on 2026-12-15) | Approved where stated; otherwise proposed |
 | HW-02 to HW-07 GM histories | Working canon under delegated development | Supporting |
 | HW-10 | Planning notes | Not canon |
@@ -62,7 +62,7 @@ The Signal Lost and Dead Zone copies formerly held inside `Core History.md` were
 | English working names of regional organizations | OF02 regional names | 2026-12-05 naming reconciliation |
 | "Anomaly Compendium", "ANOMALY-CATALOGUE.md" | `Rules and Mechanics/Optional Rules.md`, F25 and the anomaly catalogue | Same content, one location |
 | "Collapse Scenario Overlay Framework (not included)" | `Game Master/Campaign Management.md`, same title | Content is present |
-| "GM Secret History (historical source)" | `Core History.md`, GM Secret History | Content is present |
+| "GM Secret History (historical source)" | [`History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md`](History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md), GM Secret History | Content is present |
 | `World/Setting/...` paths | Earlier repository layout; use section 2 | Provenance only |
 
 Other "historical source file, not included" notes name material that is not in this vault. It is provenance. Nothing may be assumed from it.
@@ -80,7 +80,7 @@ The boundary is the **campaign date**, not the book.
 
 Era names and the existence of three eras are public product information. Events and outcomes are not.
 
-`Signal Lost History.md` and `Dead Zone History.md` hold history across many dates. Their public passages are public in the world at their own dates. They are not handouts: a player edition must be filtered by date.
+[Signal Lost](History/Signal-Lost/) and [Dead Zone](History/Dead-Zone/) histories hold history across many dates. Their public passages are public in the world at their own dates. They are not handouts: a player edition must be filtered by date.
 
 These histories are written in a retrospective historian's voice. A passage that reports how records or accounts turn out after the date it describes (for example that a document survives into a later era) is later-era knowledge. The date-appropriate fact stays public; the later-era statement goes in a GM note.
 
@@ -102,7 +102,7 @@ These histories are written in a retrospective historian's voice. A passage that
 | Discoverable | Characters who investigate, request records or earn cooperation | Say how it can be found |
 | Restricted GM | The GM until revealed in play | GM ONLY markers |
 
-Existing detail: `Corporate History.md` on layers of site information and on public corporate history versus GM-only secrets.
+Existing detail: [`History/GM-Classified/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md`](History/GM-Classified/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md) on layers of site information and on public corporate history versus GM-only secrets.
 
 ### Statements about canon
 
@@ -112,7 +112,7 @@ GM markers label audience. They do not restrict access: this repository is publi
 
 ### Editorial guardrail authority
 
-The nine guardrails in the GM Secret History (`Core History.md`, "Editorial guardrails") each rest on their own authority, recorded there: six on existing approved authority, two on the A-01 authorization (G-03, G-06) and one (G-07, regional specificity) on the owner's approval of 2026-12-15. The statement in G-06 that the timeline ends at the start of 2026 applies to the Core baseline only.
+The nine guardrails in the GM Secret History ([`History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md`](History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md), "Editorial guardrails") each rest on their own authority, recorded there: six on existing approved authority, two on the A-01 authorization (G-03, G-06) and one (G-07, regional specificity) on the owner's approval of 2026-12-15. The statement in G-06 that the timeline ends at the start of 2026 applies to the Core baseline only.
 
 ## 6. Chronology (OD-5)
 

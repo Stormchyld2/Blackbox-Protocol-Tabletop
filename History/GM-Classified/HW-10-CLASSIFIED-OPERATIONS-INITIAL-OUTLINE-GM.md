@@ -38,7 +38,7 @@
 - Distinguish state capacity failure from loss of sovereignty. Never establish an inevitable global collapse or automatic transition between eras.
 
 ### Candidate register (GM-only; not established events)
-- G02-IC01: Dominica, proposed 2006–2008, separate fictional governmental-capacity crisis and successful limited assistance/handover. See G02 GM companion (historical source file, not included in this edition). Location and chronology subject to historical suitability review and HW-09/10 reconciliation; no real official assigned invented wrongdoing. Does not modify actual disasters or establish an adopted operation.
+- G02-IC01: Dominica, proposed 2006–2008, separate fictional governmental-capacity crisis and successful limited assistance/handover. See [G02 GM companion](G02-GM-COMPANION.md). Location and chronology subject to historical suitability review and HW-09/10 reconciliation; no real official assigned invented wrongdoing. Does not modify actual disasters or establish an adopted operation.
 - G02 independent antagonist development: MX-F02, SV-F02 and HN-F02; no established Blackbox affiliation or common sponsor. Develop named actors in the owning histories.
 
 - Develop several distinct competing fictional regional cartels and their historical relationships as appropriate; retain independent motives and narrative-level economic rivalries. Names, membership and relationships are open.
@@ -74,12 +74,12 @@
 - Preserve all existing historical passages; integrate additions into the owning narratives as appropriate.
 
 ## Governing references
-- Blackbox Field Operations Standard (historical source file, not included in this edition)
-- Limited Interventions and Blowback (historical source file, not included in this edition)
-- [Post-2001 Divergence and Global Antagonists](#post-2001-divergence-and-global-antagonists--creator-direction-2026-11-28)
-- [Moderate Divergence Standard](#moderate-divergence--approved-setting-standard)
-- Encyclopedic Historical Editorial Standard (historical source file, not included in this edition)
-- Historical roadmap (historical source file, not included in this edition)
+- [Blackbox Field Operations Standard](BLACKBOX-FIELD-OPERATIONS-STANDARD.md)
+- [Limited Interventions and Blowback](LIMITED-INTERVENTIONS-AND-BLOWBACK.md)
+- [Post-2001 Divergence and Global Antagonists](POST-2001-DIVERGENCE-AND-ANTAGONISTS.md)
+- [Moderate Divergence Standard](../Reference/MODERATE-DIVERGENCE-STANDARD.md)
+- [Encyclopedic Historical Editorial Standard](../Reference/ENCYCLOPEDIC-HISTORY-STANDARD.md)
+- [Worldbuilding principles](Core%20History%20GM%20Companion.md#worldbuilding-principles)
 
 ## Open-world balance — approved creator direction
 

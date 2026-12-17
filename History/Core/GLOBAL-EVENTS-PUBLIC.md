@@ -826,6 +826,10 @@ The millennium transition demonstrated that extensive preparation and cooperatio
 
 The September 11 attacks are factual history and led to significant changes in security policy and international relations. The setting does not alter the documented causes or outcomes.
 
+The terrorist attacks of September 11, 2001, profoundly affected the United States and international relations. The loss experienced by families and communities was accompanied by a reassessment of aviation security, emergency preparedness and international cooperation.
+
+Governments introduced new security arrangements, expanded investigative capabilities and reconsidered the responsibilities of institutions charged with protecting the public. These measures generated continuing debates about civil liberties, privacy and the appropriate limits of government authority.
+
 ### Commercial and Institutional Responses
 
 Public agencies required additional communications, transportation, technical and administrative support. Established suppliers and specialist businesses competed to meet these requirements, while governments retained responsibility for the exercise of public authority.

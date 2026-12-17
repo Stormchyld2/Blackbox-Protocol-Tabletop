@@ -30,13 +30,13 @@ Industrial and commercial decline during Signal Lost progressively reduces the a
 
 ## Reconciliation and limits
 Initial source inspection on 2026-12-09:
-- [08 history](#dead-zone-historical-development-2046-onward), blob 91a8e51deee83ca93c268986abfc313e94d2074a: supports uneven infrastructure and Hollis Gap hydro.
-- [08A regional formation](#dead-zone-regional-formation-histories), blob 6f2d7752d682f7daa7ced0b3fba544bb67a14f76: Pacific Watershed Assembly, Northern Utilities Accord, Northern Relay Council, Central Works Federation, River Basin Exchange and Highland Water Compact support localized utilities, trade and technical continuity. Relay technology unspecified; preserve existing identities and review capabilities.
-- [08B settlement formation](#dead-zone-settlement-formation-histories), blob 259877130c72cb48889ec311d44d756abc3ac4f6: Hollis Gap hydro and workshops, Fenwick railway/hospital heritage, water and industrial restoration examples. Heritage does not establish current operational capacity.
+- [08 history](08-DEAD-ZONE-HISTORY.md), blob 91a8e51deee83ca93c268986abfc313e94d2074a: supports uneven infrastructure and Hollis Gap hydro.
+- [08A regional formation](08A-DEAD-ZONE-REGIONAL-FORMATION.md), blob 6f2d7752d682f7daa7ced0b3fba544bb67a14f76: Pacific Watershed Assembly, Northern Utilities Accord, Northern Relay Council, Central Works Federation, River Basin Exchange and Highland Water Compact support localized utilities, trade and technical continuity. Relay technology unspecified; preserve existing identities and review capabilities.
+- [08B settlement formation](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md), blob 259877130c72cb48889ec311d44d756abc3ac4f6: Hollis Gap hydro and workshops, Fenwick railway/hospital heritage, water and industrial restoration examples. Heritage does not establish current operational capacity.
 - [07 Signal Lost history](../Signal%20Lost%20History.md#signal-lost-historical-development-20312045), blob 91c887e34a8827c77c609639d39e75161c8217cf: supports uneven service continuity and regional adaptation.
-- Global Stress Doctrine (historical source file, not included in this edition), blob 400aade6bcf259d2fc4fe4649797f841133b1f71: preserve campaign independence and multifactorial deterioration; broader BLACKBOX historical reconciliation remains separate.
+- [Global Stress Doctrine](../Reference/GLOBAL-STRESS-DOCTRINE.md), blob 400aade6bcf259d2fc4fe4649797f841133b1f71: preserve campaign independence and multifactorial deterioration; broader BLACKBOX historical reconciliation remains separate.
 
-These are targeted source extracts, not exhaustive settlement verification. All 21 regions and 78 settlement records retain authority. No new facility, route, stock, price, occupation, rule, numerical capacity or availability is established by this document. Detailed local capabilities, Common Post chronology, occupational catalogue mapping and sector-specific historical dates remain open. Existing mechanical audit and publication freeze remain in force. Publication excerpts require era and audience review. See quotation register (historical source file, not included in this edition).
+These are targeted source extracts, not exhaustive settlement verification. All 21 regions and 78 settlement records retain authority. No new facility, route, stock, price, occupation, rule, numerical capacity or availability is established by this document. Detailed local capabilities, Common Post chronology, occupational catalogue mapping and sector-specific historical dates remain open. Existing mechanical audit and publication freeze remain in force. Publication excerpts require era and audience review. See quotation permissions (restricted editorial use).
 
 ## Approved electrical infrastructure refinement (2026-12-09)
 Localized hydroelectric generation is viable where maintained, without restoration of national grids or universal household service. Solar and wind may also survive locally. Classify infrastructure separately from production and reliability:
@@ -45,10 +45,9 @@ Localized hydroelectric generation is viable where maintained, without restorati
 - Reliability: unavailable; intermittent; scheduled; seasonal; continuous (ordinary maintenance interruptions allowed). Seasonal variation may coexist with other reliability descriptions.
 - Unspecified is not E0. No numerical generation figures, service entitlement or mechanical modifiers are implied. Prosperity does not require electricity.
 Settlement prosperity, governance, regional security and resilience interact narratively; hostile faction activity is not an automatic consequence of prosperity. Future faction development must reconcile these relationships separately.
-See [formation-history infrastructure register](#regional-and-settlement-infrastructure-register) and pending mechanical requirements (historical source file, not included in this edition).
+See [formation-history infrastructure register](DZ-INF-REGIONAL-SETTLEMENT-REGISTER.md#regional-and-settlement-infrastructure-register) and historical mechanical requirements (outside this history).
 
 
 ---
 
 Source: [History/Dead-Zone/DZ-INF-REGIONAL-SETTLEMENT-REGISTER.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/main/History/Dead-Zone/DZ-INF-REGIONAL-SETTLEMENT-REGISTER.md) · blob `2d48393b20aeae0189d30b0de2ceb782281361d3`.
-

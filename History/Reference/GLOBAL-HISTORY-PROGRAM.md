@@ -12,6 +12,25 @@ A living alternate Earth needs histories of its own, not simply a chronological 
 - 2020–January 2026: emergency responses, rivalries, successes, public memory and contemporary regional conditions.
 - 2031 onward: separate Signal Lost and Dead Zone records, default trajectories not compulsory outcomes.
 
+## Regional atlas work packages (HW-08/09/15)
+Each region receives a full narrative overview and country-level profiles in staged batches. Geographic coverage does not imply uniform detail or shared political interests.
+| ID | Coverage |
+|---|---|
+| G01 | United States and Canada |
+| G02 | Mexico, Central America and Caribbean |
+| G03 | South America |
+| G04 | British Isles and continental Europe |
+| G05 | Russia, Caucasus and Central Asia |
+| G06 | Middle East and North Africa |
+| G07 | West, Central, East and Southern Africa |
+| G08 | South Asia |
+| G09 | East Asia |
+| G10 | Southeast Asia, including Philippines |
+| G11 | Australia, New Zealand and Pacific island nations |
+| G12 | Arctic, Antarctic, oceans and transnational institutions |
+
+Country profiles identify historical roots, dated divergent developments, domestic institutions, major cities/regions, internal diversity, relationships, economic and technological conditions, everyday life, public historical figures and playable local concerns. Identify whether a topic is real history, established fiction, new working fiction or unresolved. Give local actors independent objectives; avoid continental generalizations. Begin with regional overview and representative country dossiers, then expand country by country; track coverage explicitly rather than claim exhaustive coverage.
+
 ## Cross-border histories
 HW-08: regional alliances, independent national programs, cooperation and resistance.
 HW-09: major fictional events and meaningful alternate outcomes, including events entirely unrelated to the Protocol; maintain chronological and causal links across regional dossiers.
@@ -26,6 +45,14 @@ HW-16: region-specific later-era histories and alternative trajectories.
 ## Editorial standard
 Write substantial coherent narrative, not just event lists. Each major invented historical event records date/range, location, participants, prior conditions, cause, outcome, immediate effects, long-term consequences, connections to other regions, public knowledge and campaign relevance. Include genuine successes, failures, ordinary life and independent events. Provide real-world source notes when factual claims require research; clearly distinguish them from invented outcomes. Never attribute fictional crimes to real people or exploit real tragedies as conspiracy explanations. Use existing fictional names only after checking continuity. Preserve the public/GM firewall. Avoid a universal hidden controller, mandatory collapse or compulsory campaign plot.
 
+No fixed word count or country-by-country completion date is promised; depth and internal consistency govern the work.
+
+Maintain a master chronological index, geographic coverage register, person/institution cross-reference register, and public/classified event links as material grows. These indexes supplement rather than replace narratives. A region is not complete merely because it appears in a table.
+
 ## Approved warning-only collapse boundary — 2026-11-28
 Supersedes any earlier direction implying a definitive default collapse trajectory. Core and Signal Lost may establish conditions, warning signs, mounting pressures, localized failures, responses and competing interpretations, but must not establish a canonical civilization-wide collapse event, fixed chain of causes, irreversible threshold or mandatory transition. Signal Lost is playable indefinitely; recovery, adaptation and regional divergence remain possible. Blackbox may exacerbate or mitigate pressures, with responsibility attributed to particular actors and decisions. Dead Zone supplies a playable post-collapse starting condition, not a retrospective canonical explanation of how the world reached it. The GM and players establish their own causal history and outcomes. Era dates are setting metadata, not triggers. Existing later-era narratives and faction trajectories must be reviewed in HW-16 and framed as optional scenario histories wherever they imply mandatory outcomes; preserve their useful detail, distinguish scenario assumptions from universal canon, and reconcile publication boundaries in HW-17. Do not treat a later-era starting condition as foreknowledge in Core or Signal Lost. No mechanics changed.
 
+## Encyclopedic historical mandate — 2026-11-28
+Creator requires actual historical events interleaved chronologically with fictional history throughout the regional and national dossiers, with encyclopedia-ready entries, cross-references, source verification and separate public/GM knowledge boundaries. Follow [Encyclopedic Historical Editorial Standard](ENCYCLOPEDIC-HISTORY-STANDARD.md) from G01 onward; apply retrospective reconciliation in HW-17/18. A standalone encyclopedia is a possible future publication, not yet an approved fourteenth title. Preserve all thirteen approved publications and the warning-only collapse boundary.
+
+Publication counts reflect the dated mandate. Later owner decisions govern the current list.

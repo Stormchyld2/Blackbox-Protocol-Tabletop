@@ -12,9 +12,9 @@ The new American Allegheny Industrial Receivership Disputes and Canadian Norther
 In 2026, continental travel, trade and public institutions remain functional. Some districts have greater insecurity and demand for lawful security, investigation, emergency services and local resilience. Other districts have benefited from industrial recovery or independent service capacity. Campaigns can concern an agricultural cooperative, a transport business, an investigative agency, a fictional criminal organization, a scientific project or a community's development without ever encountering classified history.
 
 ## Dossiers
-- [United States](#g01-us--united-states-a-republic-under-pressure)
-- [Canada](#g01-ca--canada-confederation-and-the-geography-of-responsibility)
-- Restricted companion (historical source file, not included in this edition) — editorial/GM reference only, not for player publication.
+- [United States](G01-US-PUBLIC-HISTORY.md#g01-us--united-states-a-republic-under-pressure)
+- [Canada](G01-CA-PUBLIC-HISTORY.md#g01-ca--canada-confederation-and-the-geography-of-responsibility)
+- Restricted companion — editorial/GM reference only, not for player publication.
 
 ## Coverage limits
 Initial national narratives and event entries only. State, province, territory, Indigenous nation, city and fictional locality profiles remain staged work. Detailed thematic histories, cultural and scientific milestones, military histories and verified source notes require further development in HW-09–15. No new borders, real political culpability, nationwide civil war or predetermined collapse established.
@@ -23,4 +23,3 @@ Initial national narratives and event entries only. State, province, territory, 
 ---
 
 Source: [History/Core/Regional/G01-CA-PUBLIC-HISTORY.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/main/History/Core/Regional/G01-CA-PUBLIC-HISTORY.md) · blob `84ab74f3808500c5b57c9b0d5aabbd043a9e8e16`.
-

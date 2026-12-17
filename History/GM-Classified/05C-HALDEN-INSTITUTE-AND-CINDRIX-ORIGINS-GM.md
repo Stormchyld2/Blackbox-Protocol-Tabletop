@@ -193,4 +193,9 @@ A fourth tension runs through the corporate workforce. Cindrix's ordinary employ
 
 The detailed 2026 family roster, proposed legal shareholding and voting structure, institute directors, and named leadership of the three ideological schools are developed in **`05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md`**. That document distinguishes new working proposals from Malcolm's already approved chronology. Consult it before inventing further Halden heirs, Cindrix control percentages or institute officers.
 
+## Malcolm Halden · family and education
+
+- **Approved:** Malcolm Halden (correct spelling), American-born to comfortably situated Norwegian immigrants seeking better opportunities; technical-to-research leadership career; humanitarian institute founding around 1960; gradually corrupted, internally divided institute; Halden family origin and ownership influence over Cindrix; institute quietly active in 2026.
+- **Approved after timeline review (2026-11-26):** Malcolm born 1926 in Minneapolis, died 2001; Norwegian parents immigrated in early 1920s; University of Minnesota electrical engineering degree (1948), MIT master's (1950), systems research 1950–1955, research leadership 1955–1959, institute founding 1960. The sequence is consistent with Looking Glass (1962–63), Cindrix (1984), Initiative (1991), and Cindrix Market (1998).
+
 **GM ONLY — END**

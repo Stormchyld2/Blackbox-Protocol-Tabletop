@@ -12,9 +12,9 @@ The Caribbean's diverse economies support maritime business, agriculture, resear
 Belize's fictional regional security and services compound (BZ-F02) provides an additional center of commercial, maritime and diplomatic activity in the alternate setting. Its Canadian multinational operator remains independent, subject to host-country authority, and is not an automatic antagonist. Panama retains its distinct canal and commerce history. The compound is not located in Dominica. Its origin is a fictional transfer and redevelopment of relinquished British facilities after the actual 2011 reduction; the British emergency and transfer details remain working history.
 
 ## Dossiers
-- [Mexico](#g02-mx--mexico-the-terms-of-interdependence)
-- [Central America](#g02--central-america-seven-histories-of-sovereignty)
-- [Caribbean sovereign states](#g02--caribbean-islands-nations-and-the-sea-between)
+- [Mexico](G02-MX-PUBLIC-HISTORY.md#g02-mx--mexico-the-terms-of-interdependence)
+- [Central America](G02-CENTRAL-AMERICA-PUBLIC-HISTORY.md#g02--central-america-seven-histories-of-sovereignty)
+- [Caribbean sovereign states](G02-CARIBBEAN-PUBLIC-HISTORY.md#g02--caribbean-islands-nations-and-the-sea-between)
 
 ## Editorial coverage
 All 21 sovereign states receive initial entries; depth is uneven and not yet comparable to a full encyclopedia. Non-sovereign territorial histories, local-language sources, detailed contemporary politics, named actors and geographic placement remain outstanding. The GM companion holds proposed intervention and antagonist development, not public canon. No change to actual borders or political status.
@@ -23,4 +23,3 @@ All 21 sovereign states receive initial entries; depth is uneven and not yet com
 ---
 
 Source: [History/Core/Regional/G03-AR-PUBLIC-HISTORY.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/main/History/Core/Regional/G03-AR-PUBLIC-HISTORY.md) · blob `052ca1aca6e4f4f7e7efdb035aa24c67e44e9be7`.
-

@@ -2,10 +2,15 @@
 
 **Audience:** GM only — not for player publication. **Source:** original Blackbox Protocol history, `History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md` (c7802a9). Original draft/approval classifications remain in force; later approved tabletop canon prevails. This reference does not establish new canon.
 
+**Setting:** Blackbox Protocol (Core)
+**Audience:** **GM only.** Nothing in this file is public knowledge on 1 January 2026. Players learn of it only through play.
+
+**Fiction notice:** All operations, places marked fictional, and people are invented. Real countries appear only as broad geography where unavoidable, and no real government, military unit, service member, agency or company is implicated in any fictional wrongdoing. Where a real state would otherwise be implied, the location is left as an unnamed fictional or "successor" state.
+**Rules notice:** Setting history only.
 
 **Approved direction (2026-11-26):** Cindrix's security and contracting arm participated in classified activities, including original fictional conflicts. Cindrix is a complex institution rather than a single unified antagonist. The Blackbox relationship developed over time, and institutional incentives, internal disagreement, accountability and continuity differ by era. Real historical events remain factual. No fixed explanation for global collapse or mandatory conspiracy is established.
 
-The original individual operation entries are proposed, not approved canon; do not treat their working details as established history. The current restricted history and the existing GM corporate dossiers control revelations and campaign usage. Operation-specific sensitive material is not restored. See [GM secret history](BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md), [corporate relationships](05F-CORPORATE-RELATIONSHIPS-RIVALRIES-AND-INFLUENCE.md), and [corporate organization and faction integration](05H-CORPORATE-ORGANIZATION-AND-FACTION-INTEGRATION.md).
+The original individual operation entries are proposed, not approved canon; do not treat their working details as established history. The current restricted history and the existing GM corporate dossiers control revelations and campaign usage. Individual proposals await owner review. See [GM secret history](BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md), [corporate relationships](05F-CORPORATE-RELATIONSHIPS-RIVALRIES-AND-INFLUENCE.md), and [corporate organization and faction integration](05H-CORPORATE-ORGANIZATION-AND-FACTION-INTEGRATION.md).
 
 ## Retained source setting and adjudication material
 
@@ -53,8 +58,17 @@ Core is the era that sets up the other two. These operations leave behind traine
 
 ---
 
+Decided 2026-11-26 (Jason): Cindrix entered conflict contracting in Operation Earnest Will (1987–88), expanded in the Gulf War, and from 1991 is the Blackbox Initiative's principal private contractor (GM-only; see 05B).
+
+## Part 0 — Cindrix and the Blackbox Initiative (approved direction, Jason 2026-11-26)
+
+**GM truth.** Cindrix is the **principal private contractor of the Blackbox Initiative and its successor programs**. Its jump from a mid-sized supplier and Gulf contractor to a national corporate power is explained by that relationship. The public sees contracts, acquisitions and good emergency work. It does not see that much of the money, many of the acquisitions and the company's privileged access came through the Initiative's classified framework.
+
+This fits the established frame. The public history says the 1991 Initiative gave "selected private organizations" long-term responsibilities, and that the big corporations were "not founded as arms of Blackbox" and became involved "through ordinary business growth, acquisitions, contracts, and personal decisions". Cindrix was founded independently in 1984. It was **selected** in 1991 because of what it had already proved in the Gulf. From then on, the Initiative shaped its growth. Cindrix is still a company, not the Initiative itself, and most of its employees have no idea.
 
 ### How the relationship grew
+
+**Proposed in Part 0:** the year-by-year relationship table.
 
 | Years | What the public saw | GM truth (proposed detail) |
 |---|---|---|
@@ -115,6 +129,13 @@ The records sit in several places: sealed government archives, Cindrix's legal d
 
 ---
 
+## Approved direction and governance
+
+**Approved direction (Jason, 2026-11-26):** Cindrix entered private security and independent contracting in a late-1980s conflict (placed in Operation Earnest Will, 1987–88), so it was established before Desert Storm; it was prominent in Desert Storm and Operation Iraqi Freedom; it took part in classified operations, including fictional conflicts, that resolved global threats before the public heard of them.
+
+**Canon change (Jason, 2026-11-26):** Cindrix is tied to the Blackbox Initiative as its principal private contractor from 1991, which explains its growth. The public history's line that the corporations were not founded as arms of Blackbox still holds: Cindrix was founded in 1984 and selected in 1991.
+
+**2026 governance cross-reference:** Thomas and Margaret Halden co-chair the separate seven-member Halden Holdings board; Thomas chairs Cindrix Corporation's nine-member board; Margaret chairs the institute trustees; Dr. Miriam Calder is institute executive director. None of these offices grants control over government programs. Full GM-only structure and compartmented knowledge matrix: `05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md`.
 
 ## International private military presence — approved development direction
 

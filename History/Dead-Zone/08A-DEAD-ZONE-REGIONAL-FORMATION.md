@@ -418,3 +418,12 @@ Preserve established Heritage leadership and county-scale territorial origins. R
 
 Source: [History/Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md) · blob `259877130c72cb48889ec311d44d756abc3ac4f6`.
 
+## Founding years and leadership · authority limits
+
+Status: Approved by owner 2026-12-02. Canonical founding years for the named principal authorities of the 2051 atlas. Geographic recognition is distinct from formal organizational founding, predecessor formation, settlement affiliation and office opening. Core 2026–2030; Signal Lost 2031–2045; Dead Zone 2046 onward.
+
+Heritage: preserve the 2008 Ranch origin, 2029 Settlement renaming and 2043–2045 Settlement Compact territorial formation. The 2044 geographic recognition does not truncate the Compact. No exact day/month, predecessor founding date, affiliation date or territorial extent is established here. Local settlements may predate authorities and offices. G03 administrative arrangements apply to the 2051 baseline, not automatically to founding years. Independent unnamed authorities are outside this register.
+
+Status: Approved by owner 2026-12-02; canonical 2051 leadership. Applies to the 2051 atlas baseline only. Existing Mercer leadership is preserved, not proposed anew. All other names, officeholders and succession procedures are owner-approved fictional content. Do not imply that current officeholders founded the organizations. G04 founding dates and G03 administrative arrangements remain distinct.
+
+Except for the established Heritage territorial regime, each office acts only within the member authority's existing remit. Commercial, technical, treaty and cooperative leadership does not establish sovereignty over an entire geographic region or nonmember settlement. Local governments retain their existing authority. Heritage's established territorial limits and Mercer family history are unchanged; any subsequent succession remains subject to the authoritative faction dossier. No new age, birth date, founder identity, term length, precise election date, family relation, secret motive or numerical faction statistic is established.

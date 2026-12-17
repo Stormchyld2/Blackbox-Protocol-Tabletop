@@ -2,7 +2,7 @@
 
 Formation-history reconciliation, 2026-12-09. All 21 regions and 78 settlements reviewed in seven batches. No direct contradiction identified within this source scope. Not an exhaustive catalogue or mechanical audit.
 
-Sources: [regional formation](#dead-zone-regional-formation-histories) blob 6f2d7752d682f7daa7ced0b3fba544bb67a14f76; [settlement formation](#dead-zone-settlement-formation-histories) blob 259877130c72cb48889ec311d44d756abc3ac4f6. Source histories retain authority. Default 2051 baseline; founding and affiliation dates remain unchanged.
+Sources: [regional formation](08A-DEAD-ZONE-REGIONAL-FORMATION.md#dead-zone-regional-formation-histories) blob 6f2d7752d682f7daa7ced0b3fba544bb67a14f76; [settlement formation](08B-DEAD-ZONE-SETTLEMENT-FORMATION.md#dead-zone-settlement-formation-histories) blob 259877130c72cb48889ec311d44d756abc3ac4f6. Source histories retain authority. Default 2051 baseline; founding and affiliation dates remain unchanged.
 
 ## Regional coverage
 - DZ-R01: Municipal services, coastal trade.
@@ -112,7 +112,7 @@ The evidence column reproduces formation narratives, including historical rather
 | DZ-SET-078 — Reef Anchorage | Fishing families and traders established sheltered landing, preservation and boat repair facilities; trades with Southern Maritime Accord. | Refrigeration |
 
 ## Follow-up
-Reconcile additional canonical sources before assigning local capabilities. Distinguish established, legacy, proposed and unspecified evidence; never equate missing evidence with absence. See [foundation](#dead-zone--infrastructure-and-reconstruction-foundation). No changes to rules, facilities, prices, faction assignments or software.
+Reconcile additional canonical sources before assigning local capabilities. Distinguish established, legacy, proposed and unspecified evidence; never equate missing evidence with absence. See [foundation](DZ-INF-INFRASTRUCTURE-AND-RECONSTRUCTION.md#dead-zone--infrastructure-and-reconstruction-foundation). No changes to rules, facilities, prices, faction assignments or software.
 
 
 ---
@@ -135,5 +135,3 @@ Reconcile additional canonical sources before assigning local capabilities. Dist
 
 
 ---
-
-
