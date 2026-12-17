@@ -53,7 +53,7 @@ These are the people most associated in the public mind with the Blackbox legacy
 ### Nadia Serrano — the Harrowgate whistleblower
 
 **Born:** 1979 (proposed). **Home region:** Grew up in Albuquerque, New Mexico; lives in the Washington, D.C., area (proposed).
-**Affiliations:** Former technical auditor for a contractor operating a Blackbox-related system; now an independent compliance consultant (proposed).
+**Affiliations:** Former technical auditor for the contractor involved in the publicly documented Harrowgate unlawful-monitoring case; now an independent compliance consultant (proposed). The contractor's classified program relationships are not public knowledge.
 
 **Career.** Serrano trained in computer science and information assurance and spent most of her early career auditing access controls for large contractors. By the mid-2010s she was a technical auditor whose job was to check that the people using a sensitive system were allowed to. In 2016 she preserved access logs that she believed showed civilians being monitored far beyond lawful authority, and submitted them through protected reporting channels. When those channels did not act in time, she took them to independent investigators. The resulting scandal became the Harrowgate Affair.
 
