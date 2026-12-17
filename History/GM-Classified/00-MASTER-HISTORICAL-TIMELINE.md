@@ -715,7 +715,7 @@ Field Services Group 7 formation in 1992 and dissolution after Harrowgate in 201
 
 ### Continuity flags
 
-- Resolved in 9B: deceased continuity planner Adrian Mercer retains his name; serving Cindrix CEO is Adrian Renshaw.
+- Current naming reconciliation: deceased continuity planner Graham Ellison (formerly provisionally Adrian Mercer) is distinct from serving Cindrix CEO Adrian Renshaw (formerly Adrian Mercer). Preserve both separate identities and their established histories.
 - Resolved in 9B: former senior official Martin Kessler retains his name; Veydran co-founder is Dr. Martin Havelock.
 - 05B requests incorporation of principal-contractor status into Core GM history; current section 7 already contains it. No additional amendment required for that point.
 - Master timeline contains restricted material: treat the entire compilation as GM/editorial reference, not a player handout. Public exports require separate filtering.
