@@ -327,6 +327,282 @@ Do not reveal GM-only facts to give a warning. For a Grave course, confirm that 
 
 Do not change dice results or rules in secret. Offer what the fiction supports: a parley, a withdrawal, a changed opposing goal, arriving help or a cost short of loss. Record what happened in the campaign event ledger.
 
+## Combat and encounter desk reference (GM-02 continued)
+
+**Status: Proposed editorial GM aid; playtest required.** Recovered and expanded from [original GM-02](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Resources/GM-Support/GM-02-COMBAT-AND-ENCOUNTER-REFERENCE.md). The numerical rules below summarize the current tabletop owners, not the historical draft. No balance budget, new mechanic or change of classification is established. Use [Combat](../Rules%20and%20Mechanics/Combat.md), [Time and Actions](../Rules%20and%20Mechanics/Time%20and%20Actions.md), [Injuries and Recovery](../Rules%20and%20Mechanics/Injuries%20and%20Recovery.md), [Resolution](../Rules%20and%20Mechanics/Resolution.md) and [Psychology](../Rules%20and%20Mechanics/Psychology.md) for the governing procedures. These fictional abstractions are for tabletop play only.
+
+### Prepare the encounter
+
+1. Identify the stakes and each participant's objective (including what would make opposition leave, yield or negotiate). An encounter need not be a fight.
+2. Establish what each party knows, positions, access, cover, hazards, exits, help and relevant equipment. Record any scheduled event or deadline and the starting clock. Decide feasibility before dice.
+3. Choose NPC archetypes and record current rather than maximum pools alone. For named or important characters use full relevant records. Check the six danger questions above; compare plausible penetrating harm to **current HP**, not a nominal character level. Count available actions and reactions, and consider sustained hazards and recovery supplies. No guaranteed fair fight or mandatory encounter quota.
+4. Confirm active preset, optional modules, mortality choice, boundaries and any existing campaign overrides. Warn of foreseeable Serious or Grave danger as above; offer available alternatives without deciding the players' actions.
+5. Establish awareness, then initiative. Ordinary conversation and exploration stay at scene time until round-by-round action is needed.
+
+**Durability prompts recovered from the original GM-02 (advice only):** 3–5 HP suggests lower-harm threats and credible exit choices; 6–10 HP suggests ordinary mixed threats adjusted to circumstances; 11+ HP can support more danger if skills, armor and circumstances justify it. These are neither eligibility rules nor difficulty modifiers. A Moderate environmental harm roll of 12 produces 3+1=4 harm: an unprotected 3-HP participant reaches zero, an 8-HP participant reaches 4; both suffer severe injury by penetrating harm. Keep the current Manageable/Serious/Grave descriptions above; the older labels do not supersede them.
+
+### Run each round
+
+| Step | Table procedure |
+|---|---|
+| Initiative | Initiative stat = floor((effective DEX + effective PER)/2); IM = floor((Initiative − 50)/10). Roll D20 + IM once per encounter. Highest acts first; ties favor higher Initiative stat, then effective PER, then simultaneous actions. If effective DEX or PER changes, recompute IM using the original die. F11 quick option uses Initiative stat instead of rolling. |
+| Surprise (provisional) | Determine at start; apply F11's opposed awareness check when genuinely uncertain. A surprised participant loses main, movement and reaction in round 1 only. If everyone or no one is surprised, no effect. No extra round, automatic hit or later surprise round. |
+| Action budget | Each participant gets one main action, one movement allowance and one reaction each round. Main may become a second movement, not another reaction. Brief feasible speech is incidental; no banking. A round is six seconds for everyone. |
+| Main actions | Resolve a declared feasible attack or other meaningful task; use the F11A action entries for aim, help, hiding, taking cover, using items and operating equipment (Proposed as marked in owner). Stabilization requires a main action. Withdrawal or negotiation follows the ordinary action economy and fiction. |
+| Movement | Standard uses abstract position bands. When measuring, mobile walk allowance = max(1, floor(M/5)) metres; M = floor((effective STR + DEX + CON)/3). An immobile participant has zero movement. |
+| Attack | Determine applicable skill, effective target, difficulty, distinct range/cover/condition modifiers and relevant proficiency once. Out of reach or completely obstructed direct attack is infeasible. Partial cover −10; substantial cover −20, only if not included already. |
+| Defense | Aware eligible defender declares DEX evasion or applicable Close Combat reaction **before dice**. Spend that reaction; attacker must succeed and strictly win category, then signed margin. Tie or both fail means no hit. With no eligible reaction, resolve ordinary attack. |
+| Harm | If harmful attack succeeds, resolve one D20 harm as below. A genuinely noninjurious effect uses the relevant stamina procedure instead; declaring an injurious action harmless is not sufficient. |
+| End of round | Apply due hazards, deterioration and resource changes once at their proper intervals. Reset allowances for the next round; do not reroll initiative. End when objectives resolve, surrender or withdrawal occurs, or meaningful opposition ends. Record six seconds per completed round; a started partial round counts six seconds unless the GM records a shorter actual interval. No double counting. |
+
+**Advanced optional timing (provisional, F11 §§4.3–4.4).** Delay before acting; take the turn immediately after another participant's turn, with initiative thereafter just below theirs. If it expires at round end, lose main/movement, retain original initiative; the reaction is available normally. Ready spends the main action on a perceivable trigger; response uses the reaction before the next turn, and a readied movement also requires unspent movement. An unused ready expires at the next turn. Joiners roll initiative on arrival, act this round only if their slot is later; otherwise next round. No new surprise round. Standard does not require delay/ready.
+
+No automatic extra attack on retreat, no universal multiple-opponent numerical bonus. The Advanced fictional functional-objective option uses the existing −20 modifier and temporary condition instead of additional harm where feasible.
+
+### Equipment and protection — abstract lookup
+
+Use the applicable F12A equipment entry, profile and tags; consult the era catalogue for actual availability. These are fictional rule categories, not real-world equipment descriptions.
+
+| D20 harm | Base | Profile | Add | Attack success | Add |
+|---|---:|---|---:|---|---:|
+| 1–5 | 1 | Low | 0 | Standard | 0 |
+| 6–10 | 2 | Moderate | 1 | Strong | 1 |
+| 11–15 | 3 | High | 2 | Exceptional | 2 |
+| 16–20 | 4 | Extreme | 3 | Critical | 3 |
+
+Penetrating harm = max(0, base + profile + success-degree bonus − applicable armor). Environmental harm ordinarily omits degree bonus; special area/collision rules below govern their own cases. Add genuinely applicable armor pieces, cap at 3, subtract once per hit. No extra armor roll or minimum penetrating damage. Record penetrating harm before clamping HP down to zero.
+
+| Penetrating harm | Injury | Highest relevant penalty |
+|---:|---|---:|
+| 0 | None | 0 |
+| 1 | Minor | 0 |
+| 2–3 | Moderate | −10 |
+| 4–6 | Severe | −20 |
+| 7+ | Critical | −30 or infeasible |
+
+| Fictional class | Harm profile | Engaged | Near | Far |
+|---|---|---:|---:|---:|
+| Unarmed / hand weapons | Low / Moderate (light) / High (heavy) | 0 | — | — |
+| Improvised object | Low; Moderate if solid, heavy and hard (P) | 0 (hand use) | — | — |
+| Thrown object | Low; Moderate for qualifying F12A entry (P) | — | −10 | — |
+| Bow | High | −20 | 0 | −20 |
+| Crossbow | High | −10 | 0 | −20 |
+| Handgun / SMG | High (SMG P) | 0 | 0 | −20 |
+| PDW | High (P) | 0 | 0 | −10 |
+| Rifle | Extreme | −10 | 0 | 0 |
+| Light rifle / muzzleloader | High (P) / Extreme | −10 | 0 | −10 |
+| Shotgun | Extreme | 0 | 0 | −30 |
+| Heavy rifle / support | Extreme | −20 | 0 | 0 |
+
+Dash means infeasible; all out-of-reach attacks are infeasible. The F12A entry governs specific exceptions, tags and equipment penalties. Armor: heavy work clothing 1, hard hat 1, protective vest 2, rigid helmet 1, chemical protective suit 1, respirator 0; use the F12A coverage column, not every piece against every harm. Two head pieces count only the higher (P). Ordinary worn armor does not mitigate falls or collisions unless its entry says so. Example D20 12, Moderate, strong, applicable armor 2 = 3+1+1−2 = 3 penetrating harm, moderate injury.
+
+**Ammunition:** Standard tracks one abstract ammunition use per firing encounter, not individual attacks or reloads. Advanced/Simulation track F12A loads: ordinary 1; eligible Press 3 (even on a miss); eligible Suppress 6; bow/crossbow one projectile. Press uses the existing +10 option; Suppress requires its check, never grants an automatic hit or extra attack, and on success imposes the existing −10 attack penalty until the suppressing participant's next turn. Use the F12A feed/reload table and eligibility tags rather than inventing a reload cost. No stacking Aim and Press.
+
+**Conditions:** apply distinct relevant conditions, highest applicable injury and stress band once, with feasibility and preset caps from F12B (see GM-15 below). Do not count the same cover, impairment or armor twice. Respect the condition's cause and end; mark removal when met.
+
+| Condition | Key effect / end |
+|---|---|
+| Prone | Own Close Combat and DEX evasion −10; engaged attackers +10; far or beyond ranged attackers −10. Stand using movement allowance. |
+| Dim / Dark | Sight tasks −10 / −20; ends when lighting improves. |
+| Blinded | Sight tasks infeasible; attacks against known position by sound/contact −30; ranged beyond near infeasible. Source duration. |
+| Deafened | Hearing tasks infeasible; sound-dependent PER −10; source duration. |
+| Dazed | All checks −10, no reaction through end of next turn. |
+| Burning | At start of each turn, Moderate environmental harm; F12B main-action extinguishing procedure. |
+| Held / restrained | F12 grappling procedure. |
+| Suppressed | −10 to attacks while pressure lasts. |
+| Exhausted | Zero stamina blocks strenuous activity; F13 recovery. |
+| Helpless / unconscious | No actions or reactions; F12B governs attacks and consciousness; engaged attack against helpless character is routine standard success, then ordinary harm. |
+
+**Special harm:** F12B area effects use one D20 base and profile, each affected participant's eligible DEX reaction, reach (Contained = engaged, Wide = engaged/near, Massive = engaged/near/far) and relevant cover (+10 partial, +20 substantial on evasion; complete obstruction prevents direct effect), profile falloff and protection. Strong or better evasion avoids harm, standard halves it (round down), failure takes full harm, critical failure may also impose the stated condition. No ordinary attack degree bonus. Use the complete F12B area table for reach and the order of reductions. Gas/exposure follows its F13 procedure. Vehicle encounters, collisions and chases use the relevant F12B and travel sections rather than an improvised personal attack or armor rule.
+
+### Incapacitation and aftermath
+
+- At zero HP, incapacitate; severe/critical injury or ongoing life-threatening cause makes the character unstable, otherwise stable. Use the governing [Saving a fallen teammate](../Rules%20and%20Mechanics/Injuries%20and%20Recovery.md#saving-a-fallen-teammate-existing-stabilization-rules) procedure: eligible Medicine check, main action and supplies. A trauma kit is consumed per attempt regardless of result; ordinary first aid kit is not stabilization equipment.
+- Do not mark deterioration on the initial depletion round. Mark a box at the end of each subsequent unresolved unstable round (default three; Forgiving four, Unforgiving two); use the selected mortality rule at the limit. Successful stabilization stops deterioration but does not refill HP or automatically restore combat readiness; ordinary failure spends the action and supplies, critical failure also marks one deterioration box. Stable zero-HP characters are conscious but incapacitated; unstable zero-HP characters are unconscious. Consciousness returns when stabilized and at least one hour has passed or when HP rises above zero, whichever comes first (F12B). Follow F13 for rest and subsequent recovery; a healed pool alone does not end an injury penalty before the relevant minimum rest.
+- Resolve meaningful distinct psychological pressure under F14, not a generic morale or shock die. Record the actual injured, exhausted or stressed records and consequences; do not require a player to act against their choice.
+- Account for actual ammunition, equipment, time, medical supplies and other resources under the selected mode. Record visible consequences, NPC disposition, unfinished objectives and relevant evidence or standing changes using their respective owners. No automatic reputation change merely for entering combat. Return to scene time when rounds are no longer necessary.
+
+**GM ONLY — BEGIN**
+
+### Optional NPC simplification and larger clashes (F12C)
+
+Choose these existing optional rules only when appropriate to the encounter and selected modules; their owner approval/playtest status is unchanged. Do not apply the minor-NPC shortcut to important named characters merely for convenience.
+
+| Method | Use | Resolution |
+|---|---|---|
+| Minor NPC | GM-designated human Novice whose individual HP record is unnecessary | First penetrating hit of 1+ removes them from the fight, not automatically from life; decide fate from fiction. No HP roll. |
+| NPC Group | 2–8 identical minor NPCs, one initiative slot | One attack check per distinct target. On strict successful win: standard 1 hit, strong 2, exceptional 3, critical 4; cap by remaining group size and members able to reach each target (default reach cap 4 in open space). Failure/defender win/tie = 0. |
+| Group harm | Each hit is separate | Each hit rolls its own D20, armor once per hit; degree bonus only on first hit against each target, subsequent hits standard. Group membership gives no assistance bonus. Each penetrating hit against group removes one member. Use F12B for area effects. |
+
+**Force clashes (optional, provisional numerical balance).** A clash is separate from personal rounds. Force ratings: 1 = 4–8 people, 2 = 9–20, 3 = 21–50, 4 = 51–120, 5 = 121+. Declare roughly 1–15 minutes per clash round per fiction. Leaders contest Leadership (Resource Management for logistics-driven clash); rating difference ±10 per step capped ±30, ground ±10/20, supply/morale ±10, surprising side +10 first round, PC scene outcome up to ±10 on next check. Compare category, then signed margin; tie/both fail no loss. Standard winner reduces losing rating 1 only if margin difference ≥20, otherwise position changes; strong −1; exceptional −1 and withdraw/surrender; critical −2. Floor rating at 0. A rating reduction is not an exact casualty total. PCs remain in personal scenes; track their time and results separately without double charging the shared clock. Example: equal rating 2 forces; targets 60/50, rolls 25/40 (strong/standard), winning side retains 2, losing side drops to 1. No automatic PC harm.
+
+**GM ONLY — END**
+
+### Proposed playtest coverage
+
+Test 3-, 8- and 16-HP participants facing clearly described stakes; check meaningful alternatives, limited reactions, cover, surrender, withdrawal, stabilization and group attrition. Test tied initiative, round-one surprise, late arrivals, force-zero outcomes and PC participation; separately confirm that proposed labels help first-time GMs communicate danger without forcing a fight. Preserve existing F36 gates. No playtest or balance certification is claimed.
+
+### Copyable encounter record
+
+| Scene / date / clock | Era / preset / modules | Stakes and exit conditions | Danger / warning |
+|---|---|---|---|
+| | | | |
+
+| Participant / objective | Initiative stat / die / IM / score | Awareness / position / cover | HP / stamina / stress | Injury / condition / armor |
+|---|---|---|---|---|
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+
+For each round, copy one row per participant or relevant action. M = main, V = movement, R = reaction used; a reaction can be consumed before the participant's own turn.
+
+| Round / participant | M / V / R used | Intent / target / modifiers | D100 / degree / opposition | D20 / profile / armor / penetrating harm | Pool, condition or position change |
+|---|---|---|---|---|---|
+| | | | | | |
+| | | | | | |
+| | | | | | |
+
+| Incident / patient | Initial depletion round / stable? | Subsequent deterioration boxes / limit | Care action / roll / supply spent | Result / follow-up |
+|---|---|---|---|---|
+| | | | | |
+
+| Optional group/force ID | Members or rating before | Target / modifiers / roll / outcome | Hit(s) or rating change / new state |
+|---|---|---|---|
+| | | | |
+
+| End clock / actual elapsed | Resources spent | Evidence / NPC disposition / objectives | Recovery / event-ledger follow-up |
+|---|---|---|---|
+| | | | |
+
+---
+
+# GM-15 — Resolution Desk Reference and Example of Play
+
+**Status: Proposed editorial GM aid; playtest required.** Recovered and expanded from [original GM-15](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Resources/GM-Support/GM-15-RESOLUTION-DESK-REFERENCE-AND-EXAMPLE-OF-PLAY.md). Drawn from current tabletop rules, not a competing rule owner. See [R01–R06 and GM-01](../Rules%20and%20Mechanics/Resolution.md), [Skills](../Rules%20and%20Mechanics/Skills.md), [F11](../Rules%20and%20Mechanics/Time%20and%20Actions.md), [F15](../Rules%20and%20Mechanics/Investigation.md) and GM-02 above. The examples illustrate handling, not new canon, balancing evidence or approval.
+
+## 1. Decide whether and what to roll
+
+| Situation | Procedure |
+|---|---|
+| Obvious fact, routine feasible act | Describe it; no roll. |
+| Impossible, blocked or outside capability | No roll; explain barrier and options the character could know. |
+| Uncertain raw ability | Full effective attribute (Base + signed Modifier once), R01. |
+| Learned technique matters | Relevant skill and applicable competency, R01–R03. Do not substitute an attribute merely for higher odds. |
+| Active opposition | Each side makes applicable check; compare categories, signed margins if necessary. |
+| Sustained effort | R02 extended check; declare intervals, progress target, resources and consequences. |
+| Independent circumstance | Optional R04 D20 alongside D100, if justified; not a replacement for the ability check. |
+| Pure probability outside existing procedures | GM chance D20; no skill, attribute or Luck modifier. |
+| Meaningful distinct stress event | WIL check under F14 with declared intensity. |
+| Harm or initiative | D20 governed by the specific F11/F12 procedure, not a D100 ability roll. |
+
+## 2. Build the target and adjudicate
+
+Use recorded skill target (attribute base contribution, learned allocation, applicable effective-attribute adjustment) or effective attribute as appropriate. Apply relevant specialization and the highest applicable competency bonus once: levels untrained/I/II/III/IV/V = 0/0/+5/+10/+15/+20. Do not re-add a value already included on the sheet. One inherent difficulty, then distinct situational modifiers and permitted assistance.
+
+| Difficulty | Very easy | Easy | Favorable | Standard | Challenging | Difficult | Severe | Extreme |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Modifier | +30 | +20 | +10 | 0 | −10 | −20 | −30 | −40 |
+
+**Feasibility and penalties:** raw combined injury, stress and condition penalties worse than −40 make the task infeasible. Quick Start, Casual and Standard then cap that combined penalty at −30; Advanced/Simulation do not; Custom follows its chosen modules. Apply difficulty separately; add distinct bonuses, clamp target to 1–99 last. Do not cap all modifiers together.
+
+| D100 (highest category first) | Result | Extended progress |
+|---|---|---:|
+| 01 | Critical success | 4 |
+| ≤ floor(T/5) | Exceptional success | 3 |
+| ≤ floor(T/2) | Strong success | 2 |
+| ≤ T | Standard success | 1 |
+| > T, excluding 100 | Failure | 0 |
+| 100 | Critical failure | 0 and declared setback |
+
+Signed margin = target − roll. In opposed checks, compare category first, margin second; exact tie preserves status quo, both fail means neither accomplishes intended action. Relative-only contests may compare failed rolls for placement, not to grant successful action. Combat additionally requires the attacker to succeed and strictly win.
+
+**Examples:** Search 55, hidden nonessential letter, standard difficulty, roll 31 = standard success; obvious accessible evidence needs no roll. A Stealth 45 roll 30 (standard) loses to Search 40 roll 20 (strong), so observer spots hider. Effective STR 65 +3 = 68, challenging −10 → 58; roll 27 = strong (exceptional ≤11, strong ≤29). Skill 55, two materially relevant helpers +5 each, difficulty −20 →45; roll 36 = standard. Helpers share applicable consequences; do not award bonus and roll independently for the same contribution. A target 60 roll 29 (strong, margin 31) beats target 90 roll 50 (standard, margin 40). Targets 60 and 50 rolling 40 and 30 both standard, margins 20: tie, no change. Raw injury −20, stress −10, condition −10 = −40; in Standard cap at −30, skill 65 with difficulty −10 becomes 25, whereas Advanced becomes 15. Raw −60 remains infeasible even with bonuses.
+
+## 3. Failure, retries and sustained work
+
+State meaningful stakes and costs first. Failure can mean time, resource cost, incomplete result, lost opportunity or escalation as established. Do not erase accessible obvious evidence. Retry only when changed circumstances, new information/resources or meaningful additional time with a declared cost justifies it. Optional push is once for a plausible failed noncritical check, with extra risk and cost declared before the new roll; original consequences remain. No push for irreversible instantaneous events, unchanged opposed checks, critical failure, extra combat action or free extended interval.
+
+**Worked retry:** research target 52, 15 minutes per attempt. Roll 71 fails; 15 minutes spent, no corroboration. A new archive index enables a justified second 15-minute attempt. The GM chooses unchanged target 52; roll 24 strong. Total 30 minutes, first failure's time not refunded. Alternatively if using optional push, state the additional risk (e.g., losing remaining archive access on another failure) and cost before the roll; the same time and consequence limits apply.
+
+**Worked extended task:** catalogue reconciliation, substantial target 6 progress, target 60, 30-minute intervals, four intervals available, declare lost progress on critical failure. Rolls 25 (strong +2), 76 (failure +0), 10 (exceptional +3), 41 (standard +1). Progress 2→2→5→6, total two hours. Had the second roll been 100, progress would drop to 1, not incur a second equivalent cost by default. Default progress targets 3 simple, 6 substantial, 10 complex. Stop/resume retains progress unless deterioration is justified. No extra roll for same interval or overflow reward. Project-specific procedures take precedence.
+
+## 4. Independent uncertainty and pressure
+
+| R04 D20 | Category |
+|---:|---|
+| 1–3 | Major complication |
+| 4–7 | Minor complication |
+| 8–17 | Neutral |
+| 18–20 | Opportunity |
+
+Declare plausible independent categories before D100; they do not reverse the primary result. Example: successful repair with D20 6 uses an additional available spare part (declared minor complication), repair still succeeds. If no independent uncertainty, omit R04.
+
+GM chance is separate: declare an ungoverned event and probability first, one D20, event occurs on roll ≤ target. Each face = 5%; common targets 2/5/10/15/18 = 10/25/50/75/90%. A 35% chance of a clerk still being available needs ≤7; roll 7 means present. No critical effects, character modifiers, spendable Luck or Condition Rating. Whether the clerk cooperates is a separate uncertainty.
+
+F14 pressure: declare low 5, moderate 10 or high 20 intensity, one WIL check. Standard success adds floor(intensity/2), strong or better adds 0, fail adds intensity, critical fail adds intensity+5; clamp stress 0–100. Thresholds relative to resilience P: strained max(1,ceil(P/2)), pressured max(1,P), overwhelmed max(1,min(100,P+25)). Highest band only, −5/−10/−20 on affected tasks. No repeated rolls for unchanged stimulus and no compelled character response.
+
+## 5. Example of play — the warehouse ledger
+
+**Illustrative Core-era scene, 2026; Standard mode and mortality, no optional push or R04.** Mara Osei is an illustrative investigator from the historical example, not a new approved pre-generated character. The following partial at-table values suffice for this example: effective STR 40, CON 45, DEX 55, PER 60, WIL 45; current/max HP 8, resilience 45, stress 0, Initiative 57 (IM 0), Research 52, Search 55, Persuasion 35 and Firearms 37. Values are illustrative recorded targets rather than occupation grants or a certified character build. No unlisted bonus is assumed.
+
+**GM preparation (private):** the warehouse records have been falsified. A discrepancy in the ledger and an independent clerk's account can lead to the same conclusion; corroboration helps verify it. A named caretaker, not a minor NPC, wants to prevent further inquiry, but will yield if injured. Record fictional facts separately from evidence; no predetermined fight.
+
+**Scene A — discover, don't roll for the obvious.**
+
+GM: “The ledger is open on the counter. One page lists a shipment as received twice.”
+
+Mara: “I'll compare it to the archived receipts.”
+
+GM reveals the visible duplicate without a Search check. Research may establish which entry is unsupported. Target 52, standard, one 15-minute interval. Mara rolls 71: failure. The archive is incomplete; the interval is spent, but the original clue remains. At 09:15 (started 09:00), Mara chooses to contact the clerk instead of repeating the same roll. The GM establishes availability from the fiction and declares 10 minutes for reaching and speaking with the clerk. They willingly identify the duplicated shipment; no roll for a willing routine exchange. Record the ledger as observed, clerk's account as testimony, discrepancies as inference pending verification. Clock 09:25.
+
+**Scene B — meaningful pressure and player choice.**
+
+At the warehouse, the caretaker confronts her and makes a credible threat. GM describes the foreseeable Serious danger and available exit; Mara could leave, seek help, talk or stand her ground. She tries to de-escalate. The caretaker is not willing to listen in these circumstances; the GM rules the proposed persuasion infeasible rather than granting a roll that can never succeed. The threat is a distinct moderate pressure event. WIL 45, roll 52, failure → stress 10. Resilience 45, strained threshold 23; stress 10 remains composed and carries no penalty. Mara chooses to remain. The return and conversation take one established minute; clock 09:26.
+
+**Scene C — one complete encounter round.**
+
+Both are aware at the start, near, no cover or surprise. The named caretaker has effective DEX 40, PER 60, Initiative 50, IM 0, 7 current HP, armor 0. They intend harm; Mara decides to use her fictional High-profile handgun. The GM confirms the stakes and confirms she can instead withdraw. Initiative rolls: Mara 12 +0 =12; caretaker 9 +0 =9. One round, two participant turns, not twelve seconds.
+
+| Turn | Declaration and resolution | Record |
+|---|---|---|
+| Mara (12) | Main: ordinary attack, near-range modifier 0, target 37. Caretaker declares DEX reaction 40 **before dice**. Mara rolls 18 (strong; ≤18); caretaker rolls 29 (standard). Mara strictly wins. | Mara main used; caretaker reaction used. |
+| Harm | D20 14 → base 3, High +2, strong +1, armor 0 = 6 penetrating harm. | Caretaker HP 7→1; severe injury, −20 on affected tasks. Not incapacitated merely by severity. |
+| Caretaker (9) | On their turn, yields rather than continue; Mara accepts and ceases hostility. No check for voluntary surrender. | Opposition ends. No forced additional attack; unused allowances expire. |
+
+Standard ammunition: mark one abstract firing-encounter use, not a single load or reload. No surprise applied mid-round, no extra attack from surrender or withdrawal. Advance clock once by six seconds, to 09:26:06. If the caretaker instead reached zero HP, use F13 and GM-02's recovery procedure; do not invent instant recovery. This scene is a fictional tabletop demonstration, not a recommendation for player behavior or real-world action.
+
+**Scene D — return to ordinary time.**
+
+Mara chooses to arrange help for the injured caretaker and secure the ledger. The GM records the unresolved injury, evidence handover if one occurs, current stress 10, spent ammunition, elapsed time and what is actually known. Use separate declared scene intervals for any care or additional investigation. Standing changes only if warranted under F16, not automatically because dice were rolled. The case is still open: the ledger and clerk's account point to a discrepancy, but they do not prove motive. The players choose the next lead.
+
+**End record:** 09:26:06, one full combat round, Mara HP 8/stress 10, caretaker HP 1/severe injury, one abstract ammunition use, observed ledger and clerk testimony, corroboration pending. No additional downtime or healing assumed. Equivalent Signal Lost or Dead Zone scenes use the same resolution, with era-appropriate access and resources.
+
+## 6. Judgment calls and playtest checks
+
+The fictional characters, numerical starting targets, time costs, danger description, NPC objectives and voluntary surrender are illustrative scene choices. No additional reward, penalty, automatic clue, action or mechanic is created. Check low and high clamped targets, category and margin ties, capped/uncapped penalties, helper limits, changed circumstances, optional push, extended setbacks, independent D20 use and the full encounter at the table with a first-time GM. Not yet playtested.
+
+## 7. Copyable check and task records
+
+| Intent / stakes / feasible? | Skill or attribute / base target | Difficulty / distinct modifiers | Final target / roll / degree | Opposition / outcome / cost | Time / evidence ID |
+|---|---|---|---|---|---|
+| | | | | | |
+| | | | | | |
+
+| Extended goal / prerequisites | Lead / helpers | Interval / deadline | Progress target / setback / resources |
+|---|---|---|---|
+| | | | |
+
+| Interval / clock | Target / roll / degree | Progress gained/lost | Total / resources / next action |
+|---|---|---|---|
+| | | | |
+| | | | |
+| | | | |
+
+These templates can be copied or printed on ordinary paper. Use the same campaign clock/event ledger rather than making each worksheet an independent timeline.
+
+---
+
 # GM-11 — Random Tables and Generators
 
 **Status: Proposed GM aid; no new mechanics.** Original tables for the GM, using one D20 each (the same die the game already uses for harm and initiative). Rolls are inspiration: the GM decides what is true. Tables never override a clue route (F15), a standing (F16) or a player's choice.
