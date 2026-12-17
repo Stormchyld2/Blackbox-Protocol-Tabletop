@@ -200,3 +200,10 @@ Baseline `5549203`. Sets A and B (215 Core products, 181 Dead Zone IDs) were alr
 - Changed: `Skills.md` (F09B judgment register), `Human Playtest.md` (original A2.2 source record), `Competency Assessment Approval.md` (18 source records as inactive provenance), Migration Register. Commits `efe630a`, `30a65e6` and the group 2 commit.
 - Verified: F09B 30 of 30 rows equal source; 541 of 550 resource texts equal source; remaining differences explained; `git diff --check` clean.
 - Outstanding: owner confirmation of the 17 family corrections and of PP-029 permanent classifications; O-234 detail block; Groups 3 to 5. Not complete.
+
+## 2026-12-17 — Phase 3 group 3
+
+- Authorized: continue Phase 3 in order.
+- Changed: `Game Master Rules.md` (original GM-02 as inactive GM-only source record), Migration Register.
+- Verified: F11, F11A, F12, F12B, F12C compared with the source; numeric values in original GM-02 equal the active files; no rule changed.
+- Outstanding: danger-label authority (Dangerous/Severe versus Serious/Grave); Groups 4 and 5. Not complete.
