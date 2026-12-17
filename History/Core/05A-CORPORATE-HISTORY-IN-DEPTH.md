@@ -158,7 +158,7 @@ The same company can be a trusted employer in one town and a troubling political
 
 ### Harrowgate and the contractors
 
-The 2016 Harrowgate Affair centres on a contractor operating a Blackbox-related system. The public record identifies that contractor and the individuals prosecuted; it does not implicate Cindrix, Veydran or Vantrell, and this history does not either. The affair nonetheless changes the whole industry. New audit-trail requirements, access restrictions and independent reporting duties raise compliance costs for every firm in the sector. Compliance departments grow. Professionals like **Leena Okafor** and **Nadia Serrano** become consultants to firms trying to avoid being the next Harrowgate.
+The 2016 Harrowgate Affair centres on a contractor operating a specialist system under government contract. The public record identifies that contractor and the individuals prosecuted; it does not implicate Cindrix, Veydran or Vantrell, and this history does not either. The affair nonetheless changes the whole industry. New audit-trail requirements, access restrictions and independent reporting duties raise compliance costs for every firm in the sector. Compliance departments grow. Professionals like **Leena Okafor** and **Nadia Serrano** become consultants to firms trying to avoid being the next Harrowgate.
 
 ### Corporate custody and public accountability
 
@@ -203,7 +203,7 @@ The 2024 Greybridge Hearings examine emergency contracting, revolving-door appoi
 
 ### The Orion contractor
 
-The 2025 Orion Data Dispute begins with records from **a defunct technology contractor** that went out of business years earlier (name pending; deliberately not one of the companies above). Some of its files concern ordinary procurement; others appear to reference obsolete Blackbox access procedures. Corporate compliance teams race to find out whether any of the files mention their companies.
+The 2025 Orion Data Dispute begins with records from **a defunct technology contractor** that went out of business years earlier (name pending; deliberately not one of the companies above). Some of its files concern ordinary procurement; others contain disputed references to obsolete technical and administrative access procedures. Corporate compliance teams race to find out whether any of the files mention their companies.
 
 ---
 
