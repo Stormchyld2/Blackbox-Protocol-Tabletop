@@ -1,16 +1,24 @@
 # Occupations
 
+## Approval status (OD-22, 2026-12-17)
+
+**Owner approval.** On 2026-12-17 the owner explicitly approved all existing occupations in this repository and their established occupation-specific rules: profiles and descriptions; entry requirements, qualifications and prerequisites; starting skills and allocations; competency packages and progression provisions; attribute and skill modifiers; advantages, disadvantages and restrictions; experience, credentials and authority provisions; starting resources and equipment; occupation-specific special rules and exceptions; and their established applications across Core, Signal Lost and Dead Zone. The decision is recorded as OD-22 in the [Development Register](../Development/Development%20Register.md).
+
+**Covered records (352 occupations, O-001 to O-352; 145 Blackbox Protocol, 86 Signal Lost, 121 Dead Zone).** In this file: the 352 package entries under "Occupational packages and career tracks", the 352 detail blocks under "Occupational variations and qualifications" (including O-234, also approved by OD-20), the reverse career index, the career cross-reference, the specialization references, and the prerequisite amendments. In [Occupational Attribute Development](Occupational%20Attribute%20Development.md): the 352 primary allocation rows. In [Character Creation](Character%20Creation.md): the 352 occupation starting kits. Statements elsewhere in this file that call these packages "proposed" or "first pass" describe their history; this declaration supersedes them as to approval, and the conditions they state (documented history, no automatic authority) remain.
+
+**Not covered.** The approval does not extend to the OD-18 practice and adaptation records, the "Practice by occupation" and "Occupational adaptation examples" material, Proposed stand-ins, or any other Proposed system that merely names an occupation. Those keep their own classification. The approval does not authorize redesign, rebalancing, consolidation, deletion or replacement of any occupation.
+
 ## Primary attribute allocation
 
 Each profile here includes the row with its O-ID in the [primary allocation chart](Occupational%20Attribute%20Development.md). Establish backgrounds first. At native creation apply all five Base points from the primary once inside 350. Secondary backgrounds add zero attribute points. Keep all independently approved background benefits. Skill choices and alternatives do not alter the row. For a custom primary record the GM’s closest documented reference O-ID for attributes alone. Leave unmatched cases pending approval. No later occupation, retraining or transition changes the award.
 
-Proposed grants and career associations retain their existing status. The occupation index was compared with the source in Phase 1 ([Migration Register](../Archive/Migration%20History/Migration%20Register.md)).
+The approval status of grants and career associations is stated in the Approval status section below (OD-22, 2026-12-17). The occupation index was compared with the source in Phase 1 ([Migration Register](../Archive/Migration%20History/Migration%20Register.md)).
 
 Source: [Mechanics/Characters/F08-Occupational-Framework.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Mechanics/Characters/F08-Occupational-Framework.md) · blob `807037ce31959ee77e3e4ca3ac51ba42e0d2e5c7`.
 
 ## F08 — Occupational framework and structural audit
 
-Status: foundation working reference; individual profile editorial work remains separate. Tabletop authority: this file with [Competencies](Competencies.md) and F07. Historical sources: DESIGN-NOTES, OCCUPATION-PACKAGES, SKILL-NOTES and CAREER-INDEX (not fully compared). No new mechanics.
+Status: foundation working reference; individual profile editorial work remains separate. The occupation records are owner-approved (OD-22, 2026-12-17; see Approval status above). Tabletop authority: this file with [Competencies](Competencies.md) and F07. Historical sources: DESIGN-NOTES, OCCUPATION-PACKAGES, SKILL-NOTES and CAREER-INDEX (not fully compared). No new mechanics.
 
 ## Framework
 
@@ -72,7 +80,7 @@ Source: [Mechanics/Characters/OCCUPATION-PACKAGES.md](https://github.com/Stormch
 
 ## Occupational packages and career tracks — working data
 
-Delegated draft, not validated professional credentials. Historical source roster: DESIGN-NOTES Section 2.2 (not compared line by line). Each setting entry has a stable profile ID; same family/name shares track identity. Listed grants are proposed qualified baseline, not automatic authority. General foundations II, matched discipline III; restricted grants require documented authorized history and GM validation, otherwise omit. Trainee reduces baseline to I only where credible; experienced/specialist/supervisor tiers require individual documented upgrades, not blanket promotion. Prior careers merge max level. No competency grants for status-only backgrounds without documented history. Their primary Base allocation still applies. Career targets are recommendations, not prerequisites. This generated mapping is a first pass requiring individual review; do not treat as final occupational data.
+Delegated draft, not validated professional credentials. Historical source roster: DESIGN-NOTES Section 2.2 (not compared line by line). Each setting entry has a stable profile ID; same family/name shares track identity. Listed grants are proposed qualified baseline, not automatic authority. General foundations II, matched discipline III; restricted grants require documented authorized history and GM validation, otherwise omit. Trainee reduces baseline to I only where credible; experienced/specialist/supervisor tiers require individual documented upgrades, not blanket promotion. Prior careers merge max level. No competency grants for status-only backgrounds without documented history. Their primary Base allocation still applies. Career targets are recommendations, not prerequisites. *Approval note (2026-12-17):* the statements that this mapping is a first pass, a delegated draft and not final occupational data were superseded by the owner's approval OD-22 (see Approval status above); the rules in this paragraph (grants are not automatic authority, documented history, no blanket promotion) stay in force.
 
 ### O-001 — Private Investigator (Blackbox Protocol)
 Family: Investigator. Specializations: Missing persons, surveillance, background investigations.
@@ -7838,7 +7846,6 @@ The Q and V references identify the checks above. An omitted entry grants no new
 - **Authority** — Authority to evacuate areas or control hazardous materials incidents exists only through a functioning agency.
 - **Specialist training** — Radiological response, weapons of mass destruction or industrial plant safety require separately documented training.
 - **Advantage** — resource familiarity — Recognizing hazardous materials from placards, container types, labels and visible reactions at incident scenes. Identification only where obvious; unknown substances are treated as hazardous until tested.
-- **Approval** — owner-approved 2026-12-17 (OD-20); the profile is the source profile as recovered and verified, unchanged.
 
 #### O-235 · Disaster Relief Coordinator (Q9, V1)
 
