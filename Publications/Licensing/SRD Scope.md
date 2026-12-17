@@ -4,7 +4,7 @@ Migration source: [original SRD-SCOPE.md](https://github.com/Stormchyld2/Blackbo
 
 Owner-approved licensing direction; pre-release specification, not a license grant or completed SRD.
 
-Designated SRD material will be released under Creative Commons Attribution 4.0 International (CC BY 4.0), proposed for final legal review. License text: https://creativecommons.org/licenses/by/4.0/legalcode . Only material explicitly identified in the released SRD is covered. CC BY permits commercial reuse, adaptation and redistribution of that material with attribution; it is irrevocable for compliant recipients. Do not include proprietary material that the owner wishes to control.
+Owner direction 2026-12-17: prepare designated SRD material for **alternative dual licensing under CC BY 4.0 and OGL 1.0a**, subject to final legal review and explicit approval of the exact SRD contents and license notices. See [Dual-License Preparation](SRD%20Dual-License%20Preparation.md). No license is operative or SRD released. License text: https://creativecommons.org/licenses/by/4.0/legalcode . Only material explicitly identified in the released SRD is covered. CC BY permits commercial reuse, adaptation and redistribution of that material with attribution; it is irrevocable for compliant recipients. Do not include proprietary material that the owner wishes to control.
 
 ## Inclusion schedule
 - Core D100 resolution, degrees, difficulty, opposed checks and assistance.
