@@ -68,7 +68,7 @@ The earliest work is deliberately unglamorous: redundant records, transport prio
 
 ### Foundational figures (fictional)
 
-**Dr. Eleanor Vale — systems engineer, United States.** A leading advocate for redundant communications and locally verifiable records. Vale believes resilience requires decentralization. She becomes one of the earliest critics of opaque emergency authority. By 2026 she is deceased; her technical memoranda survive in dispersed archives.
+**Dr. Dorothy Bellamy — systems engineer, United States.** A leading advocate for redundant communications and locally verifiable records. Bellamy believes resilience requires decentralization. She becomes one of the earliest critics of opaque emergency authority. By 2026 she is deceased; her technical memoranda survive in dispersed archives.
 
 **Graham Ellison (1918–1989) — continuity planner, United States.** A disciplined advocate for exceptional, time-limited emergency delegation. Ellison insists that delayed action can be as deadly as unauthorized action. He does not intend permanent emergency rule, but later administrators cite his work selectively.
 
@@ -430,7 +430,7 @@ These are fictional setting figures. The people in this table are approved with 
 
 | Person | Position or legacy | Knows | Does not know | Dramatic use |
 |---|---|---|---|---|
-| Eleanor Vale | Deceased Looking Glass engineer | Original technical aims and objections | Later Protocol operations | Archival testimony and engineering notes |
+| Dorothy Bellamy | Deceased Looking Glass engineer | Original technical aims and objections | Later Protocol operations | Archival testimony and engineering notes |
 | Graham Ellison | Deceased continuity planner | Exceptional-authority arguments | Later abuses | Misquoted writings and conflicting interpretations |
 | Miriam Saye | Deceased legal adviser, historical record | Early safeguard disputes | Full 2017 system inventory | Legal trail and reform precedent |
 | Tomas Aranda | Deceased logistics researcher | Local resilience concepts | Later classified annexes | Global perspective and overlooked archives |
