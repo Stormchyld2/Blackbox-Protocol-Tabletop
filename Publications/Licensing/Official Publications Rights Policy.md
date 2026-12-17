@@ -17,3 +17,7 @@ Do not apply this template indiscriminately or remove existing notices. Verify o
 Record title, edition/version, creator/rightsholder, source and asset rights, attribution, exact authorized distribution format, print/digital permissions, third-party notices and owner sign-off. Free-of-charge distribution is not the same as permission for third parties to redistribute, modify or sell. No release or license activation through this draft.
 
 Related policies: [F30](F30%20-%20Licensing%20and%20Intellectual%20Property.md), [Proprietary Content Notice](Proprietary%20Content%20Notice.md), [SRD Scope](SRD%20Scope.md), [Compatibility and Trademark Policy](Compatibility%20and%20Trademark%20Policy.md), [Free Materials Permissions](Free%20Materials%20Permissions.md).
+
+## Named rights holder and imprint — owner declaration 2026-12-17
+
+Draft copyright notice rights holder: **Jason Williams**, personally. Publishing imprint: **Cindrix**. Proposed licensing contact: **licensing@blackboxprotocol-ttrpg.com** (mailbox not yet verified; not for active public notices). Use the appropriate publication year and verify ownership of included works before finalizing each notice. No grant or release is activated.
