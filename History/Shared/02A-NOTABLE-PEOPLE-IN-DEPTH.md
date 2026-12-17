@@ -2,7 +2,7 @@
 ## An in-depth public biographical register, Core baseline 1 January 2026
 
 **Setting:** Blackbox Protocol (Core)
-**Status:** Expanded draft, and the single controlling public register of people in the Core era (owner decision A-02, 2026-12-14). Approved records govern over it. The Proposed manuscript does not override it. Birth years, home regions, relationships and contacts marked **(proposed)** stay proposed.
+**Status:** Controlling public reference for Core-era people under owner decision A-02 (2026-12-14); expanded manuscript with mixed item-level approval status, not blanket approval of every detail. Separately approved records and later owner decisions govern conflicts. Details explicitly marked **(proposed)** remain proposed unless a specific later owner approval supersedes that marker; this document's controlling-reference status does not promote them. The earlier Proposed manuscript does not override this reference.
 **Audience:** Player-safe. Each entry records only what a well-read resident could learn by January 2026. Where the GM Secret History holds more about a person, this register says only that the public record is incomplete.
 **Fiction notice:** Real historical figures appear only in their real public roles. They are not implicated in any fictional program, scandal or wrongdoing, and no private biography is invented for them. Every other person here is fictional.
 **Rules notice:** Setting history only. Contact entries describe who a character might talk to, not new mechanics.
