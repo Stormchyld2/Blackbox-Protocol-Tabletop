@@ -75,7 +75,7 @@ Sorted by earliest stated year, not inferred exact date. This is a navigation in
 | 1990s | Personal computing and public web reshape work and commerce; contractor economy expands. CircuitPoint opens in 1992; Cindrix Market in 1998; Y2K planning creates historical records. | Everyday life and cultural history (Block 7) |
 | Early 1990s | Berlin — Inherited infrastructure and archives debated — Fictional draft | Historical locations — dated site development |
 | 1991 | Soviet Union dissolves — **Blackbox Initiative activated** | Global historical events and Core foundations (1962–2026) |
-| 1991 | Blackbox Initiative; private firms receive long-term continuity responsibilities | Corporate and institutional history — public chronology (Block 6A) |
+| 1991 | Blackbox Initiative; private firms receive long-term continuity responsibilities | Established GM foundations — classified institutional chronology (Block 6C) |
 | 1991 | Blackbox Initiative authorized; Cindrix selected as principal private contractor | Established GM foundations |
 | 1991 | Nothing — Cindrix is among the first private organisations given long-term Initiative responsibilities: emergency communications interoperability, secure logistics and records redundancy. | Proposed Cindrix relationship chronology (source table) |
 | 1992 | CircuitPoint founded | Corporate and institutional history — public chronology (Block 6A) |
@@ -176,7 +176,7 @@ Sorted by earliest stated year, not inferred exact date. This is a navigation in
 | 2016–2020 | Northreach corporate maturation | Northreach and Axiom historical chronology — GM/editorial |
 | 2017 | — — Fragmentation Audit | Global historical events and Core foundations (1962–2026) |
 | 2017 | Fragmentation Audit — Residual risks disputed | Conflicts and incidents — chronological register |
-| 2017 | Fragmentation Audit raises acquisition-custody questions | Corporate and institutional history — public chronology (Block 6A) |
+| 2017 | Fragmentation Audit raises acquisition-custody questions | Established GM foundations — classified institutional chronology (Block 6C) |
 | 2017 | Miriam Calder succeeds Ward — Officeholder adopted; tenure proposed | Corporate history — Halden family and Cindrix leadership (Block 6B) |
 | 2017 | Fragmentation Audit establishes that no single body can reliably inventory all surviving descendants | Established GM foundations |
 | 2017 | Fragmentation Audit — Several of the systems no one can trace passed through Cindrix acquisitions. The legacy component in GM Secret History section 7 is one of them. | Proposed Cindrix relationship chronology (source table) |
