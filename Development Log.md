@@ -186,3 +186,11 @@ Recorded in the Development Register and Migration Register; one classification 
 ## 2026-12-17 · Remaining mechanical migration, Phases 1 and 2 · Claude
 
 Baseline `5549203`. Sets A and B (215 Core products, 181 Dead Zone IDs) were already recovered by Finding 004 on 2026-12-16 and re-verified against the JSON catalogues (IDs, prices, weights, 2,360 listings, 2,966 supplier links). Sets C and D: restored 65 source adaptation examples (`Occupations.md`) and 347 source practice rows (`Advancement and Training.md`); the Proposed D7 stand-ins are retained, not active. Also updated: Migration Register, Freeze Record. Verified: generator reproduces all 287 existing adaptation entries; 1,369 of 1,370 practice rows equal the source (O-283 G-099 is a pre-existing approved correction); no stand-in line lost; `git diff --check` clean. Outstanding: Phases 3 to 7 not performed; owner confirmation of the source-versus-stand-in decision and audience review of six flagged entries. Not complete.
+
+## 2026-12-17 — Owner decision OD-18 and Phase 3 Group 1 occupation fields
+
+- Authorized: record the conditional approval of the recovered 65 adaptation scenarios and 347 practice records after verification; continue Phase 3 in order.
+- Changed: `Development/Development Register.md` (OD-18), `Development/Mechanical Rules Freeze Record.md`, `Archive/Migration History/Migration Register.md`, `Rules and Mechanics/Occupations.md` (153 source field lines restored in 99 detail blocks; no grant or number changed).
+- Verified: restored text equals the pinned source; practice keys equal the 1,370 grants; no stand-in lost; 252 blocks already exact.
+- Outstanding: O-234 detail block (exclusion reason undocumented); CCDD-19 threshold wording in held source fields; rest of Group 1 (F09B examples, A2.2 scene, PP-029 exclusions) and Groups 2 to 5. Not complete.
+

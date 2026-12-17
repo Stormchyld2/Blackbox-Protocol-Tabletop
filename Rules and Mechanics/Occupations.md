@@ -5769,10 +5769,12 @@ The Q and V references identify the checks above. An omitted entry grants no new
 
 #### O-004 · Forensic Investigator (Q1, V1)
 
+- **Alternative skills** — Science — Forensic investigators interpreting chemical and biological evidence legitimately emphasize science. Medicine — Investigators working with injuries and remains legitimately emphasize medicine.
 - **Experience** — Documented crime scene work, listing scene types, roles and supervising examiners.
 - **Credentials** — Forensic science qualifications and scene examiner accreditation recorded separately with issuer and date.
 - **Authority** — Scene examination authority depends on a functioning force; it confers no power to enter property alone.
 - **Specialist training** — Bloodstain analysis, fire investigation and forensic anthropology require separately documented training.
+- **Advantage** — professional contact — A laboratory records custodian who can explain the limits of earlier examinations. Explanations only; the custodian runs no tests and releases no samples.
 
 #### O-005 · Investigative Journalist (Q1, V1)
 
@@ -5789,6 +5791,7 @@ The Q and V references identify the checks above. An omitted entry grants no new
 - **Experience** — Documented fraud investigation work, listing case types, employers and supervisors.
 - **Credentials** — Fraud examiner or accounting qualifications recorded separately with issuer and date.
 - **Authority** — Fraud investigation authority comes from an employer or force; it grants no power to seize records independently.
+- **Specialist training** — Forensic accounting for court and cyber fraud investigation require separately documented training.
 - **Advantage** — professional contact — An accountant familiar with the investigator's previous audit work. Professional opinion only; the accountant opens no client books and testifies to nothing on the investigator's behalf.
 
 #### O-007 · Corporate Investigator (Q1, V1)
@@ -5802,6 +5805,7 @@ The Q and V references identify the checks above. An omitted entry grants no new
 
 #### O-008 · Crisis Investigator (Q1, V1)
 
+- **Alternative skills** — Communications — Crisis investigators relaying findings over improvised networks legitimately emphasize communications. Navigation — Investigators reconstructing incidents across damaged areas legitimately emphasize navigation.
 - **Experience** — Documented crisis investigation work, listing incidents, roles and supervisors.
 - **Credentials** — Investigation or emergency management certificates recorded separately with issuer and date.
 - **Authority** — Crisis investigation carries no authority to compel witnesses or seize records.
@@ -5823,6 +5827,7 @@ The Q and V references identify the checks above. An omitted entry grants no new
 - **Experience** — Documented crisis reporting, listing stories, outlets and editors.
 - **Credentials** — Journalism qualifications and press credentials recorded separately with issuer and date.
 - **Authority** — Press credentials confer no access or protection; reporting depends on consent and goodwill.
+- **Specialist training** — Reporting from armed conflict and handling traumatic testimony require separately documented training.
 - **Advantage** — professional contact — A local editor or consenting interviewee familiar with previous reporting. Recognition only; the contact prints nothing for the correspondent and names no other sources.
 
 #### O-011 · Supply Investigator (Q1, V2)
@@ -5858,6 +5863,7 @@ The Q and V references identify the checks above. An omitted entry grants no new
 - **Experience** — Documented independent inquiries across settlements, listing cases, clients and outcomes.
 - **Credentials** — Any surviving investigation papers recorded separately; letters from clients or councils noted with who wrote them.
 - **Authority** — Independent inquiry grants no authority; cooperation depends on each settlement's consent.
+- **Specialist training** — Examining remains or poisons requires separately documented training.
 - **Advantage** — professional contact — A consenting community contact familiar with previous inquiries. Recollections only; the contact speaks for no one else and guarantees nothing about others' cooperation.
 
 #### O-015 · Intelligence Gatherer (Q1, V1)
@@ -5893,6 +5899,7 @@ The Q and V references identify the checks above. An omitted entry grants no new
 - **Experience** — Documented patrol service, listing forces, beats, shifts and supervising sergeants.
 - **Credentials** — Police academy certification and driving authorizations recorded separately with force and date.
 - **Authority** — Police powers depend on a functioning force and jurisdiction; a former badge confers no arrest or search authority.
+- **Specialist training** — Firearms authorization, advanced driving and public order duties require separately documented training.
 - **Advantage** — professional contact — A neighborhood association representative familiar with prior public-service work. Recognition and local knowledge only; the representative commands no residents and grants no access to homes.
 
 #### O-019 · Sheriff's Deputy (Q2, V1)
@@ -5910,10 +5917,16 @@ The Q and V references identify the checks above. An omitted entry grants no new
 - **Experience** — Documented federal investigative service, listing agencies, case types and supervising agents.
 - **Credentials** — Federal agent training and credentials recorded separately with agency and date.
 - **Authority** — Federal authority ends with the agency; former credentials grant no powers in any surviving jurisdiction.
+- **Specialist training** — Counter-terrorism, cyber crime and undercover work require separately documented training.
 - **Advantage** — professional contact — A former agency records liaison who can confirm the provenance of historical documents. Provenance confirmation only; the liaison holds no current agency role and releases nothing restricted.
 
 #### O-021 · Tactical Police Officer (Q2, V1)
 
+- **Alternative skills** — Close Combat — Tactical officers trained in entry and arrest techniques legitimately emphasize close combat; selecting it grants no weapon or authority. Research — Officers responsible for operational planning and professional standards legitimately emphasize research. Persuasion — Officers trained in crisis negotiation and de-escalation legitimately emphasize persuasion.
+- **Experience** — Documented tactical unit service, listing units, deployments and supervising officers.
+- **Credentials** — Tactical unit qualifications recorded separately with force, level and date.
+- **Authority** — Tactical authority depended on force command; a former unit role grants nothing now.
+- **Specialist training** — Crisis negotiation, firearms command and protective operations each require separately documented training.
 - **Advantage** — professional contact — A former crisis-service coordinator familiar with the officer's qualifications. Confirmation of past qualifications only; the coordinator dispatches no teams and provides no equipment.
 
 #### O-022 · Corrections Officer (Q2, V1)
@@ -5932,6 +5945,7 @@ The Q and V references identify the checks above. An omitted entry grants no new
 - **Credentials** — Conservation officer certification recorded separately with agency and date.
 - **Authority** — Enforcement powers came from the conservation agency; they lapse with it and confer nothing over landowners now.
 - **Specialist training** — Wildlife immobilization and water rescue require separately documented training.
+- **Advantage** — professional contact — A local wildlife biologist familiar with regional conservation records. Field knowledge and records only; the biologist enforces nothing and grants no permits.
 
 #### O-024 · Probation Officer (Q2, V1)
 
@@ -5948,6 +5962,7 @@ The Q and V references identify the checks above. An omitted entry grants no new
 - **Experience** — Documented crisis law enforcement, listing communities served, duties and who appointed the sheriff.
 - **Credentials** — Peace officer certification recorded separately with issuer and date; emergency appointments noted with who made them.
 - **Authority** — A crisis sheriff's authority rests on recognition by the communities served and lapses when withdrawn.
+- **Specialist training** — Detention, firearms command and search and rescue require separately documented training.
 - **Advantage** — professional contact — A rural community clerk who can confirm local service history. Confirmation of past service only; the clerk confers no office and commands no residents.
 
 #### O-026 · Emergency Peace Officer (Q2, V1)
@@ -5965,6 +5980,7 @@ The Q and V references identify the checks above. An omitted entry grants no new
 - **Experience** — Documented protective service, listing facilities, duties and supervisors.
 - **Credentials** — Security officer licences and protective training records recorded separately with issuer and date.
 - **Authority** — Protective authority covers only the facility that engages the officer and ends with that engagement.
+- **Specialist training** — Close protection and armed security require separately documented training.
 - **Advantage** — professional contact — A facility administrator who can verify prior service credentials. Verification only; the administrator assigns no posts and opens no facilities.
 
 #### O-028 · Community Patrol Officer (Q2, V1)
@@ -5973,6 +5989,7 @@ The Q and V references identify the checks above. An omitted entry grants no new
 - **Experience** — Documented community patrol work, listing neighbourhoods, incidents and supervisors.
 - **Credentials** — Security or community safety certificates recorded separately with issuer and date.
 - **Authority** — Community patrol carries no arrest authority beyond any resident's; it depends on neighbours' consent.
+- **Specialist training** — Detention and handling armed incidents require separately documented training.
 - **Advantage** — professional contact — A neighborhood representative willing to explain local concerns. Local concerns only; the representative commands no residents and offers no protection.
 
 #### O-029 · Detention Officer (Q2, V1)
@@ -6008,6 +6025,7 @@ The Q and V references identify the checks above. An omitted entry grants no new
 - **Experience** — Documented peacekeeping between settlements, listing disputes, agreements and councils served.
 - **Credentials** — Any surviving mediation papers recorded separately; letters of standing noted with the issuing councils.
 - **Authority** — A peacekeeper proposes; agreements bind settlements only when their councils ratify them.
+- **Specialist training** — Negotiating after violence or with hostages requires separately documented training.
 - **Advantage** — professional contact — A neutral intersettlement representative who can introduce consenting parties. Introductions only; the representative binds no settlement and guarantees no outcome.
 
 #### O-033 · Settlement Warden (Q2, V3)
@@ -6025,11 +6043,14 @@ The Q and V references identify the checks above. An omitted entry grants no new
 - **Experience** — Documented service as a frontier law officer, listing regions, cases and who appointed the officer.
 - **Credentials** — Any surviving police papers recorded separately; settlement appointments noted with who made them.
 - **Authority** — The officer's authority extends only to communities that recognise it, and lapses where they do not.
+- **Specialist training** — Investigating deaths and pursuing armed suspects require separately documented training.
 - **Advantage** — professional contact — A rural records keeper familiar with local community agreements. Knowledge of agreements only; the keeper enforces nothing and represents no community.
 
 #### O-035 · Infantry Service Member (Q3, V1)
 
+- **Alternative skills** — Search — Perimeter observation and area inspection are core infantry duties and are supported by the existing workplace safety grant. Firearms — Weapons handling is legitimate infantry variation; selecting it reflects documented qualification history only and grants no weapon, ammunition or competency.
 - **Experience** — Documented enlistment, completed initial and unit training, and service in a line infantry role, including field exercises or deployment records.
+- **Credentials** — Discharge or service record establishing the role; weapons, vehicle or specialist qualifications are separate entries with issuer and date.
 - **Authority** — Former service confers no current military, police or arrest authority; any present appointment must come from a functioning authority in the campaign.
 - **Specialist training** — Marksmanship instructor, demolitions, airborne or similar designations each require their own documented course record and are not implied by infantry service.
 - **Advantage** — professional contact — A former squad leader from the character's unit who now works at a regional veterans' service office and can confirm service history or point toward discharge records. Confirms only what the contact personally knows or can lawfully retrieve; does not vouch for later conduct or arrange equipment, transport or employment.
@@ -6044,6 +6065,7 @@ The Q and V references identify the checks above. An omitted entry grants no new
 
 #### O-037 · Special Operations Veteran (Q3, V4)
 
+- **Alternative skills** — Search — Reconnaissance and site inspection are standard special operations tasks and are supported by the workplace safety grant. Navigation — Long-range land navigation is legitimate variation for reconnaissance-focused veterans with documented course history.
 - **Experience** — Documented selection, qualification and service in a special operations unit, with deployment or exercise records consistent with the claimed role.
 - **Credentials** — Selection and qualification records; parachute, dive, language or medical courses are separate credentials with issuer and date.
 - **Authority** — Veteran status confers no current authority, security clearance or access to classified material in the campaign.
@@ -6052,6 +6074,7 @@ The Q and V references identify the checks above. An omitted entry grants no new
 
 #### O-038 · Military Intelligence Specialist (Q3, V1)
 
+- **Experience** — Documented service in a military intelligence role producing assessments, briefings or reconnaissance reports.
 - **Credentials** — Intelligence course completion and assignment record; any clearance is historical and lapses with service.
 - **Authority** — Former clearance grants no current access to protected information or authority to collect on others.
 - **Specialist training** — Signals, imagery or human intelligence disciplines are distinct specialist training and require separate documentation.
@@ -6080,6 +6103,8 @@ The Q and V references identify the checks above. An omitted entry grants no new
 - **Experience** — Documented service in supply, transportation or equipment accountability posts.
 - **Credentials** — Military logistics course records; civilian supply chain certifications are separate credentials.
 - **Authority** — No authority to requisition, seize or allocate property beyond what a functioning organization assigns.
+- **Specialist training** — Hazardous material, ammunition or fuel handling require separate documented training.
+- **Advantage** — practiced workflow — Setting up a familiar stock-control ledger and issue procedure for a supply point. Applies only to routine supply set-up the character has run before; does not speed audits, hazardous material handling or training.
 
 #### O-042 · Military Medic (Q3, V2)
 
@@ -6104,6 +6129,7 @@ The Q and V references identify the checks above. An omitted entry grants no new
 - **Experience** — Documented part-time military service with state activations for disaster response or civil support.
 - **Credentials** — Unit service record and training certificates; state emergency management credentials are separate.
 - **Authority** — Activation orders confer authority only while valid and within their stated mission; no ongoing authority after release.
+- **Specialist training** — Medical, engineer or hazardous material roles require separate documented training.
 - **Advantage** — institutional access — Access to the drill-floor facility and training records office of the character's former Guard unit while it continues operating. Limited to the records office and drill floor; no access to arms rooms, vehicles or stores, and it lapses when the unit disbands.
 
 #### O-045 · Military Crisis Coordinator (Q3, V1)
@@ -6119,7 +6145,9 @@ The Q and V references identify the checks above. An omitted entry grants no new
 
 - **Alternative skills** — Research — Security risk assessment and incident documentation are governed by Research and supported by existing grants.
 - **Experience** — Documented employment with a security contractor in protective or site security roles.
+- **Credentials** — Security licence, contractor certifications and firearms permits are separate credentials with issuer and expiry.
 - **Authority** — Private security status confers no arrest, search or detention authority beyond what campaign law allows any person.
+- **Specialist training** — Executive protection or armed security specialties require separate documented training.
 - **Advantage** — professional contact — A former client's facilities manager who can describe site layouts and past security arrangements for a commercial property the character protected. Information is historical and may be outdated; provides no keys, codes or authorized entry.
 
 #### O-047 · Military Support Specialist (Q3, V5)
@@ -6137,6 +6165,7 @@ The Q and V references identify the checks above. An omitted entry grants no new
 - **Experience** — Documented work planning community protection, evacuation or emergency organization with military or civil defense bodies.
 - **Credentials** — Civil defense or emergency management training records are separate from military service records.
 - **Authority** — No authority to order evacuations or requisition property without a current appointment.
+- **Specialist training** — Shelter engineering, hazardous material or mass-casualty planning require separate documented training.
 - **Advantage** — professional contact — A school principal who worked with the character on evacuation drills and knows local families and buildings. Provides local knowledge and introductions; cannot command school resources or guarantee community cooperation.
 
 #### O-049 · Community Defender (Q3, V1)
@@ -6145,12 +6174,17 @@ The Q and V references identify the checks above. An omitted entry grants no new
 - **Experience** — Documented service defending a settlement through watches, drills and organized response.
 - **Credentials** — Any settlement-issued recognition is local and records its issuer and scope.
 - **Authority** — Authority exists only as granted by the settlement and does not extend beyond it.
+- **Specialist training** — Weapons instruction, medical support or engineering roles require separate documented training.
 - **Advantage** — professional contact — A neighbouring settlement's watch captain who has trained with the character and shares warnings about raider movements. Shares information voluntarily; offers no reinforcements, and the relationship depends on reciprocity.
 
 #### O-050 · Militia Officer (Q3, V2)
 
+- **Alternative skills** — Search — Some militia officers conduct inspections and patrols as a substantial duty.
+- **Experience** — Documented service leading militia members in training, duty rosters and organized defense.
 - **Credentials** — Settlement recognition of rank is local and records issuer and scope.
 - **Authority** — Authority depends on the settlement's continuing consent and does not extend outside it.
+- **Specialist training** — Weapons instruction or medical roles require separate documented training.
+- **Advantage** — mentor relationship — A former militia commander who trained the character in drill and organization and still advises on training plans. Mentoring only; no command authority, equipment or personnel are provided.
 
 #### O-051 · Frontier Scout (Q3, V5)
 
@@ -6167,6 +6201,7 @@ The Q and V references identify the checks above. An omitted entry grants no new
 - **Experience** — Documented paid protective or field work under written or witnessed contracts.
 - **Credentials** — No formal credential exists; record contracts and references.
 - **Authority** — Mercenary work confers no authority beyond the contract and local law.
+- **Specialist training** — Medical, weapons instruction or escort leadership require separate documented training.
 - **Advantage** — professional contact — A caravan master who has employed the character on past contracts and can vouch for completed work. Reference only; offers no future contracts, payment or protection.
 
 #### O-053 · Defense Logistics Specialist (Q3, V4)
@@ -6175,6 +6210,8 @@ The Q and V references identify the checks above. An omitted entry grants no new
 - **Experience** — Documented depot, convoy or equipment accountability work for a settlement or defense force.
 - **Credentials** — Settlement recognition as quartermaster or depot keeper, recorded with issuer, scope and date; depot ledgers kept by the character are supporting evidence.
 - **Authority** — Depot duties carry no authority to requisition, seize or tax goods; issues follow the rules the settlement sets.
+- **Specialist training** — Fuel, ammunition or hazardous material handling require separate documented training.
+- **Advantage** — practiced workflow — Laying out a familiar supply store, tally sheets and issue procedure for a settlement depot. Applies only to routine depot setup; not audits, hazardous materials or training.
 
 #### O-054 · Veteran Instructor (Q3, V2)
 
@@ -6182,6 +6219,7 @@ The Q and V references identify the checks above. An omitted entry grants no new
 - **Experience** — Documented teaching of defense, safety or leadership skills to settlement members.
 - **Credentials** — Settlement recognition as an instructor, recorded with issuer, subjects taught and date; lesson records and former trainees serve as evidence.
 - **Authority** — No command authority over trainees outside training sessions.
+- **Specialist training** — Weapons, medical or survival instruction require separate documented training.
 - **Advantage** — mentor relationship — A former drill instructor who trained the character and remains willing to observe lessons and give feedback. Feedback and instruction only within their own competence; no authority, equipment or students are provided.
 
 #### O-055 · Physician (Q4, V1)
@@ -6190,6 +6228,8 @@ The Q and V references identify the checks above. An omitted entry grants no new
 - **Experience** — Documented medical degree, supervised residency and independent practice in general or internal medicine.
 - **Credentials** — Medical licence and any board certification recorded separately with issuer, scope and status; a lapsed licence remains historical evidence of training.
 - **Authority** — Practising, prescribing and admitting rights depend on a recognized current licence or a CCDD-22 local recognition; neither travels automatically between jurisdictions.
+- **Specialist training** — Infectious disease, cardiology or other subspecialty practice requires documented fellowship or equivalent supervised training.
+- **Advantage** — professional contact — A hospital infectious disease consultant who trained alongside the physician and will discuss difficult cases by phone or letter. Advice only, given within the consultant's own competence and confidentiality obligations; no admissions, medications, laboratory work or referrals are arranged.
 
 #### O-056 · Surgeon (Q4, V2)
 
@@ -6207,6 +6247,7 @@ The Q and V references identify the checks above. An omitted entry grants no new
 - **Credentials** — Nursing licence recorded separately with issuer, level and status.
 - **Authority** — Medication administration and independent clinical decisions depend on a current recognized licence and local protocols.
 - **Specialist training** — Intensive care, emergency or community nursing specialisms require documented specialty courses or supervised placements.
+- **Advantage** — institutional access — Staff access to the nursing education office and skills laboratory of the character's former hospital while it operates. Limited to the education office and skills lab; no wards, pharmacy or supply rooms, and access ends if the hospital closes or revokes it.
 
 #### O-058 · Paramedic (Q4, V4)
 
@@ -6214,6 +6255,7 @@ The Q and V references identify the checks above. An omitted entry grants no new
 - **Experience** — Documented paramedic programme with clinical and field placements, followed by ambulance service employment.
 - **Credentials** — Paramedic certification or licence recorded separately with issuer, level and expiry.
 - **Authority** — Advanced interventions and controlled drugs depend on current licence, medical direction and service protocols.
+- **Specialist training** — Critical care transport, tactical or flight paramedic roles require separate documented training.
 - **Advantage** — practiced workflow — Checking and restocking a familiar ambulance or jump-bag layout at the start of a shift. Covers only kit the character has used before; never speeds patient treatment, drug preparation or driving.
 
 #### O-059 · Pharmacist (Q4, V5)
@@ -6249,6 +6291,7 @@ The Q and V references identify the checks above. An omitted entry grants no new
 - **Credentials** — Medical licence and forensic pathology certification recorded separately.
 - **Authority** — Authority to order examinations or certify cause of death belongs to the appointing jurisdiction and ends with it.
 - **Specialist training** — Forensic anthropology, toxicology or neuropathology require separate documented training.
+- **Advantage** — institutional access — Access to the regional forensic pathology office's reference library and case archive while the office operates. Archive and library only; no autopsy suite, laboratory or legal authority to order examinations.
 
 #### O-063 · Dentist (Q4, V5)
 
@@ -6256,6 +6299,7 @@ The Q and V references identify the checks above. An omitted entry grants no new
 - **Credentials** — Dental licence or registration recorded separately with issuer and status; sedation or radiography permits are distinct entries.
 - **Authority** — Prescribing and surgical practice require current recognized authorization.
 - **Specialist training** — Oral surgery, orthodontics or prosthodontics require documented specialty training.
+- **Advantage** — resource familiarity — Recognizing dental instruments, materials and anaesthetic cartridges and judging whether they are usable from packaging and condition. Identification only where obvious; sterility and expiry still require checks.
 
 #### O-064 · Veterinary Physician (Q4, V1)
 
@@ -6267,6 +6311,11 @@ The Q and V references identify the checks above. An omitted entry grants no new
 
 #### O-065 · Medical Laboratory Technician (Q4, V4)
 
+- **Alternative skills** — Computing — Laboratory information systems and analyser data management are a substantial duty in many labs.
+- **Experience** — Documented medical laboratory science education and employment in a clinical laboratory.
+- **Credentials** — Medical laboratory technician certification or registration recorded separately with issuer, discipline and status.
+- **Authority** — Reporting results for clinical decisions requires current laboratory authorization and supervision.
+- **Specialist training** — Microbiology, blood banking or molecular diagnostics require documented specialty training.
 - **Advantage** — practiced workflow — Setting up a familiar bench for routine microscopy and staining. Routine setup only; never speeds hazardous procedures, quality control or training.
 
 #### O-066 · Field Medic (Q4, V1)
@@ -6284,6 +6333,8 @@ The Q and V references identify the checks above. An omitted entry grants no new
 - **Experience** — Documented emergency medicine practice including mass-casualty triage during the crisis, supported by colleagues or incident records.
 - **Credentials** — Medical licence and emergency medicine board certification recorded separately with issuer and status; crisis triage work is evidence of experience, not a new credential.
 - **Authority** — Clinical authority depends on recognized current licensure or explicit community authorization; triage decisions bind only those who accept the physician's role.
+- **Specialist training** — Disaster medicine, toxicology or chemical-casualty management require documented specialist training beyond emergency practice.
+- **Advantage** — practiced workflow — Laying out a familiar triage area: entry point, colour-coded tag zones, treatment bays and casualty flow. Covers routine setup of the area only; patient assessment, treatment and any hazardous decontamination are unaffected, and it never applies during training or assessment.
 
 #### O-068 · Emergency Nurse (Q4, V3)
 
@@ -6346,6 +6397,7 @@ The Q and V references identify the checks above. An omitted entry grants no new
 - **Credentials** — Settlement or caravan recognition recorded with issuer and scope; no pre-collapse credential is implied.
 - **Authority** — Treatment authority extends only as far as the recognizing community or caravan accepts it.
 - **Specialist training** — Surgery, obstetrics or advanced wound care require separately documented training.
+- **Advantage** — resource familiarity — Picking out usable field medical supplies: clean cloth fit for dressings, sound splinting materials and the common medicinal plants of terrain the medic knows. Applies only to obvious identification; uncertain plants and improvised materials of doubtful cleanliness still require checks.
 
 #### O-075 · Settlement Nurse (Q4, V4)
 
@@ -6353,6 +6405,7 @@ The Q and V references identify the checks above. An omitted entry grants no new
 - **Experience** — Documented nursing training through a settlement apprenticeship or local programme, with a record of supervised patient care and recovery work.
 - **Credentials** — Settlement or regional recognition as a nurse, recorded with issuer, scope and date; it is not a pre-collapse nursing licence and is not recognized elsewhere automatically.
 - **Authority** — Nursing authority comes from the recognizing community and covers care within its clinic or homes; it confers no right to override a family or another community's healers.
+- **Specialist training** — Midwifery, surgical assistance or care of infectious patients in isolation each require separately documented supervised training.
 - **Advantage** — practiced workflow — Preparing a familiar recovery room for a new patient: bedding, wash water, hygiene supplies, observation chart and a way for the patient to call for help. Covers routine room preparation only; it never speeds nursing assessment, medication or infection-control procedures, and does not apply during training or assessment.
 
 #### O-076 · Midwife (Q4, V1)
@@ -6370,6 +6423,7 @@ The Q and V references identify the checks above. An omitted entry grants no new
 - **Experience** — Documented apprenticeship preparing, storing and issuing remedies for a settlement or trading post.
 - **Credentials** — Local recognition as an apothecary recorded with issuer and scope; not a pharmacist licence.
 - **Authority** — Apothecaries prepare and issue remedies but carry no authority to diagnose, prescribe or treat beyond what their community accepts.
+- **Specialist training** — Toxic plant preparation, distillation of strong extracts or compounding for clinicians require separately documented training.
 - **Advantage** — resource familiarity — Recognizing common medicinal plants, the usable parts and the signs of spoilage or mould in dried stock. Identification only where obvious to an experienced apothecary; look-alike plants and doubtful stock still require checks or are rejected.
 
 #### O-078 · Community Mental Health Practitioner (Q4, V1)
@@ -6411,12 +6465,20 @@ The Q and V references identify the checks above. An omitted entry grants no new
 #### O-082 · Biologist (Q5, V1)
 
 - **Alternative skills** — Survival — Field ecologists and zoologists who spend long seasons in remote study sites legitimately emphasize outdoor self-reliance. Animal Husbandry — Zoologists who maintain study colonies or work with captive animals often build husbandry into their professional practice.
+- **Experience** — Documented biology degree and employment or graduate research in ecology, microbiology or zoology, with field or bench records.
 - **Credentials** — Degrees recorded with institution and date; animal research, collection or biosafety permits are separate entries with their own expiry.
+- **Authority** — Biologists hold no authority to restrict land use or seize animals; permits lapse with the issuing body.
+- **Specialist training** — Pathogen work at higher biosafety levels, wildlife capture or diving surveys require separately documented training.
+- **Advantage** — professional contact — A natural history museum collections manager who worked with the biologist on specimen loans and can still identify preserved reference specimens. Helps with identification and access to the reference collection when the museum allows it; no specimens, equipment or laboratory space are lent.
 
 #### O-083 · Chemist (Q5, V5)
 
+- **Alternative skills** — Mechanics — Process and industrial chemists frequently maintain reaction equipment and pumps as part of plant duties. Medicine — Chemists in toxicology or pharmaceutical roles legitimately emphasize medical knowledge of chemical effects.
+- **Experience** — Documented chemistry degree and employment in analytical, materials or environmental chemistry laboratories.
 - **Credentials** — Degree records and any professional chemist registration recorded separately; hazardous substance permits are distinct entries.
 - **Authority** — No authority to acquire controlled precursors or declare sites safe without a functioning regulator's appointment.
+- **Specialist training** — Explosives, radiochemistry or pharmaceutical synthesis require separately documented training and are never implied by a general chemistry background.
+- **Advantage** — resource familiarity — Recognizing common laboratory and industrial chemicals from labels, hazard pictograms and physical appearance, and spotting degraded or unsafe containers. Obvious identification only; unlabelled or doubtful chemicals require testing or are treated as unknown and unavailable.
 
 #### O-084 · Physicist (Q5, V1)
 
@@ -6424,6 +6486,8 @@ The Q and V references identify the checks above. An omitted entry grants no new
 - **Experience** — Documented physics degree and work in applied physics, energy research or instrumentation.
 - **Credentials** — Degrees and any radiation safety or laser safety certificates recorded separately with issuer and date.
 - **Authority** — No authority to operate regulated radiation sources or licensed facilities without current authorization.
+- **Specialist training** — Nuclear, high-voltage or laser work require separately documented specialist training.
+- **Advantage** — professional contact — A former doctoral adviser who now runs a university electronics teaching laboratory and will discuss measurement problems and loan reference texts. Advice and short-term text loans only; no laboratory access, equipment or funding.
 
 #### O-085 · Geologist (Q5, V4)
 
@@ -6438,8 +6502,10 @@ The Q and V references identify the checks above. An omitted entry grants no new
 
 - **Alternative skills** — Agriculture — Environmental scientists working on soil and land management often emphasize agricultural practice. Navigation — Field monitoring across remote sites makes route-finding a substantial duty for some environmental scientists.
 - **Experience** — Documented environmental science degree and work in pollution monitoring, ecosystem assessment or environmental consultancy.
+- **Credentials** — Degrees and any accredited sampling or laboratory method certificates recorded separately.
 - **Authority** — No authority to close sites, issue fines or order remediation.
 - **Specialist training** — Contaminated land remediation, asbestos or radiological surveys require separately documented training.
+- **Advantage** — institutional access — Use of the regional environmental agency's sample archive and monitoring station records while the agency operates. Records and archived samples only; no laboratory instruments, vehicles or authority to enforce regulations.
 
 #### O-087 · Meteorologist (Q5, V1)
 
@@ -6457,6 +6523,7 @@ The Q and V references identify the checks above. An omitted entry grants no new
 - **Credentials** — Public health or epidemiology degrees recorded separately; field epidemiology programme certificates are distinct.
 - **Authority** — Advisory role only; mandatory reporting, quarantine or closure powers belong to a lawful authority.
 - **Specialist training** — Genomic epidemiology, vaccine trials or biostatistics leadership require separately documented training.
+- **Advantage** — professional contact — A hospital infection control nurse who collaborated on outbreak studies and still notices unusual clusters of illness. Shares observations within patient confidentiality; no records, laboratory work or authority.
 
 #### O-089 · Botanist (Q5, V5)
 
@@ -6464,6 +6531,8 @@ The Q and V references identify the checks above. An omitted entry grants no new
 - **Experience** — Documented botany degree and herbarium, field survey or plant science research work.
 - **Credentials** — Degree records and any plant collection or import permits recorded separately.
 - **Authority** — Botanical expertise gives no authority over land, harvesting rights or seed stores; identifications are advice to those who decide.
+- **Specialist training** — Plant pathology, genetics or pharmacognosy require separately documented training.
+- **Advantage** — resource familiarity — Recognizing edible, medicinal and poisonous plants of the regions the botanist has studied, from leaves, flowers and habitat. Obvious identification only in familiar regions; look-alikes and unfamiliar flora still require checks.
 
 #### O-090 · Food Scientist (Q5, V5)
 
@@ -6471,10 +6540,14 @@ The Q and V references identify the checks above. An omitted entry grants no new
 - **Experience** — Documented food science degree and work in food safety, preservation or production.
 - **Credentials** — Degree records and any food safety auditor certification recorded separately.
 - **Authority** — The food scientist can recommend discarding unsafe stock but has no authority to condemn food or close kitchens without the owner's or community's decision.
+- **Specialist training** — Microbiology laboratory work or canning process authority require separately documented training.
 - **Advantage** — resource familiarity — Recognizing spoiled, contaminated or unsafe stored food from packaging condition, odour and texture. Obvious cases only; uncertain foods require testing.
 
 #### O-091 · Laboratory Scientist (Q5, V4)
 
+- **Alternative skills** — Electronics — Laboratory scientists who maintain and troubleshoot their own instruments legitimately emphasize electronics as a professional variation.
+- **Experience** — Documented employment as a laboratory scientist running experiments and analyses in a research, industrial or contract laboratory.
+- **Credentials** — Degree records plus any laboratory accreditation or method-specific training certificates, each recorded with issuer and date.
 - **Authority** — Results carry no legal or regulatory standing unless issued under a recognized accreditation that still exists in the campaign.
 - **Specialist training** — Work with select agents, radioactive tracers or high-hazard synthesis requires separately documented training and approvals.
 - **Advantage** — practiced workflow — Preparing a familiar general analytical bench: levelling balances, laying out clean glassware, checking reference standards and opening the run logbook. Routine bench preparation only; it never shortens method validation, hazardous preparations, quality control or any training or assessment.
@@ -6491,6 +6564,8 @@ The Q and V references identify the checks above. An omitted entry grants no new
 #### O-093 · Water Quality Scientist (Q5, V5)
 
 - **Alternative skills** — Construction — Water scientists who design or maintain treatment systems legitimately emphasize construction.
+- **Experience** — Documented water quality work in testing, contamination assessment or environmental health, before or during the crisis.
+- **Credentials** — Degree records and any water treatment operator or laboratory certificates recorded separately.
 - **Authority** — No authority to close wells or condemn water supplies without a community or lawful decision.
 - **Specialist training** — Operating a municipal treatment plant or handling chlorine gas requires separately documented training.
 - **Advantage** — resource familiarity — Picking out usable water testing and treatment supplies: in-date test strips and reagents, chlorine that has not degraded and filters that are still intact. Obvious cases only; expired reagents and doubtful filters still require checks, and water is never declared safe without testing.
@@ -6501,6 +6576,7 @@ The Q and V references identify the checks above. An omitted entry grants no new
 - **Experience** — Documented emergency epidemiology during the crisis, such as shelter surveillance or outbreak response teams.
 - **Credentials** — Epidemiology or public health degrees recorded separately from crisis deployment records.
 - **Authority** — The epidemiologist recommends; isolation or quarantine decisions belong to whoever holds lawful or community authority.
+- **Specialist training** — Field laboratory work or mass vaccination planning require separately documented training.
 - **Advantage** — professional contact — A former shelter nurse who now runs a settlement clinic and reports unusual clusters of fever or diarrhoea. Shares observations within patient confidentiality; no records, samples or authority.
 
 #### O-095 · Applied Agricultural Scientist (Q5, V2)
@@ -6515,8 +6591,11 @@ The Q and V references identify the checks above. An omitted entry grants no new
 #### O-096 · Environmental Hazard Specialist (Q5, V5)
 
 - **Alternative skills** — Survival — Field hazard specialists working in remote contaminated areas legitimately emphasize survival skills.
+- **Experience** — Documented environmental hazard assessment during the crisis, such as contamination monitoring after industrial failures.
+- **Credentials** — Degree records and hazardous materials certificates recorded separately.
 - **Authority** — The specialist can recommend exclusion zones but holds no authority to close sites, seize property or order evacuations.
 - **Specialist training** — Radiological or asbestos work require separately documented training.
+- **Advantage** — resource familiarity — Recognizing hazardous materials and contamination signs at industrial sites from container labels, staining, residue and vegetation die-off. Obvious cases only; unknown materials are treated as hazardous until tested.
 
 #### O-097 · Independent Research Scientist (Q5, V4)
 
@@ -6524,6 +6603,8 @@ The Q and V references identify the checks above. An omitted entry grants no new
 - **Experience** — Documented independent research carried out during the crisis without institutional support, with notebooks and findings shared with a community.
 - **Credentials** — Pre-crisis degrees recorded separately; crisis research produces evidence of experience, not a new qualification.
 - **Authority** — Findings carry only the weight a community chooses to give them; the scientist cannot compel anyone to act on them.
+- **Specialist training** — Research involving pathogens, explosives or toxic synthesis requires separately documented training and appropriate supervision.
+- **Advantage** — practiced workflow — Setting up a familiar improvised field laboratory in a borrowed room: wiped work surface, labelled jars, sample log, notebook and a separate dirty area. Routine setup only; it never speeds experiments involving hazardous substances, method validation, or any training or assessment.
 
 #### O-098 · Applied Scientist (Q5, V4)
 
@@ -6531,6 +6612,8 @@ The Q and V references identify the checks above. An omitted entry grants no new
 - **Experience** — Documented applied science work for a settlement, such as testing materials, improving processes or solving practical technical problems.
 - **Credentials** — Settlement recognition recorded with issuer and scope; any pre-collapse or apprenticed training is recorded separately.
 - **Authority** — Recommendations have only advisory weight unless the settlement adopts them.
+- **Specialist training** — Chemical production, high-voltage or pressure-vessel work require separately documented training.
+- **Advantage** — practiced workflow — Setting up a familiar trial bench for testing salvaged materials: marked samples, simple load rig, scales and results sheet. Routine setup of non-hazardous tests only; never applies to pressure, electrical or chemical hazard testing or to training.
 
 #### O-099 · Naturalist (Q5, V5)
 
@@ -6547,6 +6630,7 @@ The Q and V references identify the checks above. An omitted entry grants no new
 - **Experience** — Documented agricultural science work for a settlement, including soil testing, crop variety trials and plant disease management.
 - **Credentials** — Settlement or regional recognition recorded with issuer and scope; apprenticeship records with the mentor are kept as evidence.
 - **Authority** — Recommendations on planting or seed are advisory; land allocation and seed store decisions belong to the settlement's own process.
+- **Specialist training** — Formal plant breeding programmes or chemical pest control require separately documented training.
 - **Advantage** — mentor relationship — A senior farmer-scientist who taught the character to run plot trials and still reviews experiment plans before planting. Review and advice within the mentor's own competence; costs and availability apply, and no land, seed or labour is provided.
 
 #### O-101 · Water Scientist (Q5, V5)
@@ -6555,6 +6639,8 @@ The Q and V references identify the checks above. An omitted entry grants no new
 - **Experience** — Documented water stewardship work for a settlement: testing water, protecting springs, planning treatment and watershed care.
 - **Credentials** — Settlement recognition recorded with issuer and scope; any apprenticeship to a pre-collapse engineer is recorded separately.
 - **Authority** — The scientist advises on wells and water points; closing a source or allocating water rights needs a council decision.
+- **Specialist training** — Designing dams, large cisterns or chemical disinfection systems requires separately documented engineering training.
+- **Advantage** — resource familiarity — Picking out serviceable well and water supplies: sound pump parts, pipe and well rope, clean buckets and treatment chemicals still in date. Obvious cases only in familiar equipment; drinking-water safety always requires testing or treatment, and nothing is supplied.
 
 #### O-102 · Weather Observer (Q5, V4)
 
@@ -6571,6 +6657,7 @@ The Q and V references identify the checks above. An omitted entry grants no new
 - **Experience** — Documented research for a settlement: preserving knowledge, testing recovered methods and supporting technological development.
 - **Credentials** — Settlement recognition recorded with issuer and scope; any pre-collapse education recorded separately.
 - **Authority** — Research findings are advisory; adoption is a settlement decision.
+- **Specialist training** — Hazardous technologies such as chemical production or high-voltage systems require separately documented training.
 - **Advantage** — institutional access — Reading and copying rights at the settlement archive and library the researcher helped organize. Archive and library use only while the settlement keeps it; no right to remove originals or restrict others' access.
 
 #### O-104 · Anomaly Researcher (Q5, V4)
@@ -6606,6 +6693,8 @@ The Q and V references identify the checks above. An omitted entry grants no new
 - **Experience** — Documented employment in security monitoring, assessment or incident response.
 - **Credentials** — Security certifications recorded separately with issuer and expiry.
 - **Authority** — No authority to access, test or monitor systems without the owner's permission; prior authorization does not carry over.
+- **Specialist training** — Digital forensics for legal proceedings or malware reverse engineering require separately documented training.
+- **Advantage** — professional contact — A former incident response teammate who now consults for local businesses and will discuss suspicious device behaviour. Advice only, within legal and ethical limits; no tools, intrusion help or access to others' systems.
 
 #### O-108 · Telecommunications Technician (Q5, V5)
 
@@ -6798,7 +6887,12 @@ The Q and V references identify the checks above. An omitted entry grants no new
 
 #### O-129 · Chemical Engineer (Q5, V5)
 
+- **Alternative skills** — Electronics — Chemical engineers responsible for process instrumentation legitimately emphasize electronics.
+- **Experience** — Documented chemical engineering degree and work in industrial processing, materials processing or chemical systems.
 - **Credentials** — Professional engineering licence and process safety certificates recorded separately.
+- **Authority** — No authority to restart chemical plants or handle regulated substances without current authorization.
+- **Specialist training** — Explosives, pharmaceuticals or high-pressure reactor design require separately documented training.
+- **Advantage** — resource familiarity — Recognizing usable process chemicals, pipe fittings, valves, pumps and vessels in industrial sites and salvage. Obvious identification only; unknown contents and vessel integrity still require testing.
 
 #### O-130 · Environmental Engineer (Q5, V3)
 
@@ -6869,6 +6963,7 @@ The Q and V references identify the checks above. An omitted entry grants no new
 - **Experience** — Documented crisis work adapting production lines, restoring equipment or improving material efficiency.
 - **Credentials** — Professional engineering licence and any manufacturing or quality certifications recorded separately with issuer and date.
 - **Authority** — Restoring production gives the engineer no ownership of factories, machines or output; owners or the community decide their use.
+- **Specialist training** — Pressure systems, foundry work or chemical processing lines require separately documented specialist training.
 - **Advantage** — resource familiarity — Recognizing usable machine tools, motors, dies and stock materials in shuttered factories and salvage yards. Obvious judgments only; condition and safety still require testing.
 
 #### O-138 · Transportation Infrastructure Engineer (Q5, V1)
@@ -6931,6 +7026,7 @@ The Q and V references identify the checks above. An omitted entry grants no new
 - **Experience** — Documented work restarting manufacturing or production facilities for a settlement.
 - **Credentials** — Settlement recognition recorded with issuer and scope; restored production lines serve as evidence.
 - **Authority** — Restart management carries no ownership of facilities or output.
+- **Specialist training** — Chemical or metallurgical processes require separately documented training.
 - **Advantage** — professional contact — A trader who supplies spare parts from distant salvage markets and remembers what the engineer needs. Trades on normal terms; no credit, priority or obligation.
 
 #### O-145 · Carpenter (Q6, V5)
@@ -7057,6 +7153,7 @@ The Q and V references identify the checks above. An omitted entry grants no new
 - **Credentials** — Woodworking course or apprenticeship certificates recorded separately; finished pieces and client references serve as evidence.
 - **Authority** — Woodworking skill gives no right to timber, machines or workshop space owned by others.
 - **Specialist training** — Boatbuilding, instrument making or wood turning at production scale require separately documented training.
+- **Advantage** — practiced workflow — Setting up a familiar bench for a furniture job: sharpened edge tools, marking gauges, clamps, glue station and cut list. Routine bench setup only; never speeds machine operation, finishing with hazardous chemicals, training or assessment.
 
 #### O-159 · Emergency Repair Technician (Q6, V4)
 
@@ -7105,6 +7202,7 @@ The Q and V references identify the checks above. An omitted entry grants no new
 
 #### O-164 · Emergency Fabricator (Q6, V4)
 
+- **Alternative skills** — Leadership — Emergency fabricators who run improvised workshops with volunteer helpers legitimately emphasize leadership.
 - **Experience** — Documented crisis work fabricating replacement components, repairing metal equipment and adapting gear for relief or communities.
 - **Credentials** — Any welding or fabrication certificates recorded separately with process and expiry; crisis work is experience, not certification.
 - **Authority** — Fabrication skill gives no right to use others' workshops or materials without permission.
@@ -7126,6 +7224,7 @@ The Q and V references identify the checks above. An omitted entry grants no new
 - **Experience** — Documented apprenticeship and practice at a settlement forge making tools, hardware and agricultural implements.
 - **Credentials** — Settlement recognition as a smith recorded with issuer and scope; the master's reference and finished tools serve as evidence.
 - **Authority** — The smith has no claim on community iron stocks or charcoal beyond what the settlement allocates.
+- **Specialist training** — Making firearms parts, blades for sale or farrier work requires separately documented training.
 - **Advantage** — mentor relationship — The older smith who took the character as an apprentice and still shares forge time on difficult heat treatments. Instruction within the mentor's competence; fuel and forge time cost something in trade, and the mentor may refuse.
 
 #### O-167 · Carpenter (Q6, V1)
@@ -7144,6 +7243,7 @@ The Q and V references identify the checks above. An omitted entry grants no new
 - **Credentials** — Settlement recognition as a mason recorded with issuer and scope; standing walls and fired brick batches serve as evidence.
 - **Authority** — The mason has no right to quarry or dig clay without the landholder's or settlement's agreement.
 - **Specialist training** — Arches, vaults or kiln construction for other trades require separately documented training.
+- **Advantage** — resource familiarity — Recognizing good building stone, clay for bricks and lime sources in the local landscape. Obvious judgments only; strength and firing quality still require testing.
 
 #### O-169 · Fabricator (Q6, V5)
 
@@ -7175,8 +7275,11 @@ The Q and V references identify the checks above. An omitted entry grants no new
 #### O-172 · Potter (Q6, V5)
 
 - **Alternative skills** — Science — Clay resource assessment is an existing Science-governed grant, and testing clays and glazes is central to the work.
+- **Experience** — Documented apprenticeship and practice making household pottery and firing kilns for a settlement.
 - **Credentials** — Settlement recognition as potter recorded with issuer and scope; fired wares in daily use serve as evidence.
 - **Authority** — The potter needs the landholder's agreement to dig clay or cut fuel.
+- **Specialist training** — Lead-free glaze chemistry for food use or high-temperature stoneware firing require separately documented training.
+- **Advantage** — resource familiarity — Recognizing workable clay beds, temper materials and kiln fuel in the landscape by look, feel and plasticity. Obvious judgments only; firing behaviour of a new clay still requires test firing.
 
 #### O-173 · Leatherworker (Q6, V1)
 
@@ -7184,6 +7287,7 @@ The Q and V references identify the checks above. An omitted entry grants no new
 - **Experience** — Documented apprenticeship and practice tanning hides and making footwear, harness and equipment.
 - **Credentials** — Settlement recognition as leatherworker recorded with issuer and scope; finished goods serve as evidence.
 - **Authority** — The leatherworker has no right to hides or bark beyond what is traded or allocated.
+- **Specialist training** — Saddle making or chemical tanning require separately documented training.
 - **Advantage** — professional contact — A herder family who supplies hides to the leatherworker and expects good harness and boots in trade. Trade relationship on ordinary terms; supply depends on their herd and season.
 
 #### O-174 · Weaver (Q6, V4)
@@ -7237,6 +7341,7 @@ The Q and V references identify the checks above. An omitted entry grants no new
 - **Experience** — Documented apprenticeship and practice making and repairing glass for a settlement.
 - **Credentials** — Settlement recognition as glassworker recorded with issuer and scope; glassware and glazing in use serve as evidence.
 - **Authority** — The glassworker has no claim on fuel or salvage beyond what is traded or allocated.
+- **Specialist training** — Laboratory or optical glass require separately documented training.
 - **Advantage** — resource familiarity — Recognizing suitable sand, ash and cullet for glassmaking, and salvageable panes and bottles. Obvious judgments only; batch composition still requires test melts.
 
 #### O-180 · Wilderness Guide (Q7, V1)
@@ -7250,9 +7355,12 @@ The Q and V references identify the checks above. An omitted entry grants no new
 
 #### O-181 · Hunter (Q7, V5)
 
+- **Alternative skills** — Firearms — Rifle hunters with documented qualification history legitimately emphasize marksmanship; selecting it grants no weapon or ammunition. Archery — Bowhunters with documented experience legitimately substitute archery; selecting it grants no bow or arrows.
 - **Experience** — Documented hunting history with seasons, species and successful harvests, supported by licences, tags or companions.
+- **Credentials** — Hunting licences, hunter education certificates and firearms permits recorded separately with issuer and expiry.
 - **Authority** — Hunting skill gives no right to hunt on others' land or outside lawful seasons and limits where they still apply.
 - **Specialist training** — Guiding other hunters, butchery for sale or professional wildlife control require separately documented training.
+- **Advantage** — resource familiarity — Picking out serviceable hunting supplies in a store or a cache: ammunition matched to a firearm, sound snare wire, sharp skinning knives, game bags and drag ropes. Obvious identifications only; unfamiliar calibres, worn or reloaded ammunition and damaged firearms still require checks, and nothing is supplied.
 
 #### O-182 · Fisherman (Q7, V4)
 
@@ -7310,6 +7418,7 @@ The Q and V references identify the checks above. An omitted entry grants no new
 
 #### O-188 · Wilderness Scout (Q7, V5)
 
+- **Alternative skills** — Stealth — Scouts assessing routes through contested areas emphasize moving unseen.
 - **Experience** — Documented route assessment and scouting during the crisis for convoys, evacuees or relief groups.
 - **Credentials** — Any pre-crisis navigation, guiding or orienteering certificates recorded separately; crisis route reports and the groups guided serve as evidence of experience.
 - **Authority** — Scouting gives no authority over routes, checkpoints or the groups that use them; the scout advises those who decide.
@@ -7354,6 +7463,7 @@ The Q and V references identify the checks above. An omitted entry grants no new
 
 #### O-193 · Hunter (Q7, V1)
 
+- **Alternative skills** — Archery — Settlement hunters who rely on bows legitimately emphasize archery; selecting it grants no bow or arrows. Crafting — Hunters who process hides, sinew and bone into goods legitimately emphasize crafting.
 - **Experience** — Documented subsistence hunting for a settlement, with seasons, game taken and processing work.
 - **Credentials** — Settlement recognition as a hunter recorded with issuer and scope; any hunting rights agreements are separate entries.
 - **Authority** — Hunting rights follow settlement and neighbouring agreements; the hunter has no right to hunt others' claimed grounds.
@@ -7367,6 +7477,7 @@ The Q and V references identify the checks above. An omitted entry grants no new
 - **Credentials** — Settlement recognition as a trapper recorded with issuer and scope; trapline agreements recorded separately.
 - **Authority** — Trapline rights follow settlement agreements; the trapper has no right to others' lines or grounds.
 - **Specialist training** — Tanning for trade or training apprentices require separately documented experience.
+- **Advantage** — resource familiarity — Picking out serviceable trapping supplies: snare wire of the right gauge, working springs and jaws, stretching boards and safe lure ingredients. Obvious identifications only; rusted mechanisms, unknown lures and makeshift traps still require checks, and nothing is supplied.
 
 #### O-195 · Forager (Q7, V5)
 
@@ -7375,6 +7486,7 @@ The Q and V references identify the checks above. An omitted entry grants no new
 - **Credentials** — Settlement recognition as a forager recorded with issuer and scope; identification records serve as evidence.
 - **Authority** — Foraging rights follow settlement agreements; the forager cannot claim stands others manage.
 - **Specialist training** — Mushroom identification for distribution or preparing strong medicinal extracts require separately documented training.
+- **Advantage** — resource familiarity — Recognizing edible, medicinal and poisonous plants and their harvest seasons across the forager's home range. Obvious identification only within that range; look-alikes and unfamiliar species still require checks.
 
 #### O-196 · Pathfinder (Q7, V4)
 
@@ -7428,9 +7540,11 @@ The Q and V references identify the checks above. An omitted entry grants no new
 - **Credentials** — Pesticide applicator licences, farm management courses or agricultural degrees recorded separately.
 - **Authority** — Farming skill gives no title to land, equipment or stored crops; ownership and leases are separate campaign records.
 - **Specialist training** — Restricted-use pesticide application, seed certification or irrigation design require separately documented training.
+- **Advantage** — professional contact — The county agricultural extension agent who advised the farmer on soil tests and pest outbreaks and still keeps local trial results. Advice and records only; no seed, chemicals, equipment or authority over land.
 
 #### O-202 · Livestock Farmer (Q8, V4)
 
+- **Alternative skills** — Medicine — Livestock farmers who give routine injections and treat injuries under veterinary guidance emphasize medical knowledge.
 - **Experience** — Documented operation of or work on a livestock farm with cattle, sheep or goats, with herd records.
 - **Credentials** — Livestock handling, artificial insemination or farm management certificates recorded separately.
 - **Authority** — The farmer owns only animals recorded as theirs; stock movement and sale rules apply where they still exist.
@@ -7461,6 +7575,7 @@ The Q and V references identify the checks above. An omitted entry grants no new
 - **Experience** — Documented employment in greenhouses, nurseries or intensive cultivation.
 - **Credentials** — Horticulture certificates, degrees and any pesticide applicator licence recorded separately with issuer and expiry.
 - **Authority** — Horticultural skill gives no claim on nursery stock, greenhouses, seed or land; use depends on the owner's agreement.
+- **Specialist training** — Hydroponic systems, plant breeding or tissue culture require separately documented training.
 - **Advantage** — institutional access — Staff access to the propagation house and seed room at the botanic nursery where the horticulturist still works part-time. Propagation house and seed room only while employed; no right to take stock or seed.
 
 #### O-206 · Orchardist (Q8, V4)
@@ -7487,6 +7602,7 @@ The Q and V references identify the checks above. An omitted entry grants no new
 - **Experience** — Documented employment as an agricultural technician running irrigation, equipment and crop monitoring.
 - **Credentials** — Agricultural technician diplomas and pesticide or irrigation certificates recorded separately with issuer and expiry.
 - **Authority** — Technician work gives no authority over farm decisions, station land or research resources; the station or farm owner decides their use.
+- **Specialist training** — Plant breeding, soil laboratory accreditation or irrigation system design require separately documented training.
 - **Advantage** — institutional access — Technician access to the agricultural research station's field plots and soil lab while the station operates. Field plots and soil lab only while the technician is employed there; no authority over station resources, land or other staff.
 
 #### O-209 · Homesteader (Q8, V4)
@@ -7540,6 +7656,7 @@ The Q and V references identify the checks above. An omitted entry grants no new
 - **Experience** — Documented crisis work restoring abandoned or damaged farms, adapting equipment and rebuilding soils.
 - **Credentials** — Agronomy or agricultural science degrees recorded separately with institution and date.
 - **Authority** — Restoration work gives no title to abandoned farms, stored crops or the equipment found on them; claims follow community rules.
+- **Specialist training** — Soil contamination remediation or large-scale drainage require separately documented training.
 - **Advantage** — mentor relationship — A retired agronomy professor who supervised the specialist's early work and still advises on soil recovery trials. Advice within the mentor's competence; availability and costs apply, and no land, seed or equipment is provided.
 
 #### O-215 · Seed Steward (Q8, V3)
@@ -7558,6 +7675,7 @@ The Q and V references identify the checks above. An omitted entry grants no new
 - **Credentials** — Any pre-crisis irrigation, plumbing or pump certificates recorded separately with issuer and date.
 - **Authority** — Irrigation work gives no right to divert water others depend on; water sharing follows community agreement.
 - **Specialist training** — Dam building or borehole drilling require separately documented training.
+- **Advantage** — resource familiarity — Recognizing usable pipe, fittings, pumps and tanks in salvage and judging whether they can carry water. Obvious judgments only; pressure rating and contamination still require testing.
 
 #### O-217 · Homesteader (Q8, V4)
 
@@ -7671,7 +7789,9 @@ The Q and V references identify the checks above. An omitted entry grants no new
 
 - **Alternative skills** — Athletics — Firefighters whose role centres on ladder, hose and rescue work rely on athletic conditioning as a professional emphasis. Construction — Firefighters with building inspection or ventilation specialisms legitimately emphasize construction knowledge.
 - **Experience** — Documented service with a career or volunteer fire department in structural firefighting, rescue and hazardous incident response.
+- **Credentials** — Firefighter certifications, emergency medical and hazardous materials certificates recorded separately with issuer, level and expiry.
 - **Authority** — Fire service authority to enter property, close roads or command an incident exists only through a functioning department and appointment.
+- **Specialist training** — Fire investigation, hazardous materials technician, technical rescue or fire officer roles require separately documented training.
 - **Advantage** — professional contact — A retired fire captain from the firefighter's old station who knows hydrant locations, building layouts and which older structures burn worst. Shares local knowledge and advice only; no apparatus, crews, equipment or authority at an incident.
 
 #### O-230 · Search and Rescue Specialist (Q9, V1)
@@ -7698,6 +7818,7 @@ The Q and V references identify the checks above. An omitted entry grants no new
 - **Experience** — Documented employment as an emergency dispatcher or call-taker for police, fire or ambulance services.
 - **Credentials** — Dispatcher certifications and emergency medical dispatch protocols recorded separately with issuer and expiry.
 - **Authority** — Dispatch authority to assign units existed only within the service; it ends with employment and confers no command at scenes.
+- **Specialist training** — Emergency medical dispatch protocols, tactical dispatch or dispatch supervision require separately documented training.
 - **Advantage** — practiced workflow — Setting up a familiar dispatch position: console check, call-taking scripts, unit status board, maps and incident log. Routine position setup only; never speeds call triage decisions, training or assessment.
 
 #### O-233 · Humanitarian Aid Worker (Q9, V1)
@@ -7819,9 +7940,11 @@ The Q and V references identify the checks above. An omitted entry grants no new
 
 #### O-247 · Community Safety Inspector (Q9, V5)
 
+- **Alternative skills** — Mechanics — Safety inspectors focused on mills, presses and other machinery hazards legitimately emphasize mechanics. Science — Inspectors judging chemical residues, water quality and sanitation risks legitimately emphasize science.
 - **Experience** — Documented inspections of communal buildings, workshops and sanitation in named settlements, with findings recorded.
 - **Credentials** — Any surviving building or safety inspection papers recorded separately with issuer and date.
 - **Authority** — The inspector reports hazards; closing a building or ordering repairs belongs to the settlement council or the building's users.
+- **Specialist training** — Structural assessment of multi-storey ruins and handling of chemical hazards require separately documented training.
 - **Advantage** — resource familiarity — Picking out sound repair and safety supplies: timber without rot, unrusted fixings, usable fire buckets and extinguishers, and rope fit to bear a load. Obvious identifications only; materials of unknown age or load rating still require checks, and nothing is supplied.
 
 #### O-248 · Disaster Recovery Coordinator (Q9, V3)
@@ -7835,6 +7958,7 @@ The Q and V references identify the checks above. An omitted entry grants no new
 
 #### O-249 · Burglar (Q10, V5)
 
+- **Alternative skills** — Stealth — Burglars whose work depends on moving unseen through buildings and yards legitimately emphasize stealth. Surveillance — Burglars who study a target's routines over days legitimately emphasize surveillance. Scavenging — Burglars who know which salvaged goods hold value legitimately emphasize scavenging.
 - **Experience** — Fictional history of property crime recorded as background, including any convictions, partners and areas worked.
 - **Credentials** — No credentials apply to the criminal work; any lawful trade papers, such as security or building work, are recorded separately.
 - **Authority** — A criminal past carries no authority; it gives no claim on fences, crews or territory beyond relationships established in play.
@@ -7852,7 +7976,10 @@ The Q and V references identify the checks above. An omitted entry grants no new
 
 #### O-251 · Smuggler (Q10, V1)
 
+- **Alternative skills** — Vehicle Operation — Smugglers who drive their own loads across long distances legitimately emphasize vehicle operation. Navigation — Smugglers who pick back roads and unmarked routes legitimately emphasize navigation. Stealth — Smugglers who move goods past watchers legitimately emphasize stealth.
 - **Experience** — Fictional history of moving contraband recorded as background, including routes, partners, losses and any convictions.
+- **Credentials** — No credentials apply to smuggling; any lawful licences such as commercial driving or customs brokerage are recorded separately.
+- **Authority** — Knowing smuggling routes gives no control over them; any claim on a route or crew must be established in play.
 - **Specialist training** — Lawful specialist skills such as hazardous-goods transport must be separately documented and are not implied by the background.
 - **Advantage** — professional contact — A long-haul freight dispatcher who once looked the other way and still knows which routes, depots and border crossings run slow or lax. Information only; the dispatcher moves no cargo, forges no manifests and risks nothing personally.
 
@@ -7876,8 +8003,10 @@ The Q and V references identify the checks above. An omitted entry grants no new
 
 #### O-254 · Cybercriminal (Q10, V5)
 
+- **Alternative skills** — Electronics — Cybercriminals who build and repair their own hardware legitimately emphasize electronics. Research — Cybercriminals who gather information on targets legitimately emphasize research.
 - **Experience** — Fictional history of online crime recorded as background, including handles used, associates and any convictions.
 - **Credentials** — No credentials apply; any lawful computing certifications are recorded separately with issuer and date.
+- **Authority** — Past intrusion gives no standing access to any system; every access in play requires its own justification.
 - **Specialist training** — Lawful specialist fields such as security auditing or forensics must be separately documented and are not implied.
 - **Advantage** — resource familiarity — Picking out usable computing hardware in salvage: working drives, laptops, routers, cables and power adapters, and spotting obviously dead or damaged units. Obvious identifications only; data recovery and whether a device works still require checks, and no access credentials come with it.
 
@@ -7888,6 +8017,7 @@ The Q and V references identify the checks above. An omitted entry grants no new
 - **Credentials** — No credentials apply; any lawful bookkeeping or hospitality qualifications are recorded separately.
 - **Authority** — Running games conferred no authority; any claim on players, venues or debts must be established in play.
 - **Specialist training** — Lawful training such as accounting must be separately documented and is not implied by the background.
+- **Advantage** — resource familiarity — Picking out marked cards, loaded dice, counterfeit chips and forged notes among gaming supplies, and sound playing equipment worth keeping. Obvious identifications only; skilled forgeries still require checks, and no bankroll, venue or customers come with it.
 
 #### O-256 · Fence (Q10, V1)
 
@@ -7900,9 +8030,11 @@ The Q and V references identify the checks above. An omitted entry grants no new
 
 #### O-257 · Black Market Trader (Q10, V3)
 
+- **Alternative skills** — Scavenging — Black market traders sourcing goods from ruins legitimately emphasize scavenging. Search — Traders checking goods for defects and counterfeits legitimately emphasize search.
 - **Experience** — Fictional history of informal and black market trading recorded as background, including goods handled and partners.
 - **Credentials** — No credentials apply; any lawful market trading or retail qualifications are recorded separately.
 - **Authority** — A stall gives no authority over the market; rules bind only as far as stallholders and the camp accept them.
+- **Specialist training** — Trading in medicines or weapons requires separately documented knowledge and the market's consent.
 - **Advantage** — institutional access — Has a recognised stall pitch at the camp's informal market and the stallholders' agreement on rules and dispute handling. Pitch and rules only while the market tolerates the trader; no stock, credit or protection.
 
 #### O-258 · Underground Fixer (Q10, V1)
@@ -7916,13 +8048,16 @@ The Q and V references identify the checks above. An omitted entry grants no new
 
 #### O-259 · Independent Smuggler (Q10, V5)
 
+- **Alternative skills** — Vehicle Operation — Independent smugglers who drive their own vehicles legitimately emphasize vehicle operation. Navigation — Smugglers choosing routes across ruined country legitimately emphasize navigation. Mechanics — Smugglers keeping old vehicles running legitimately emphasize mechanics.
 - **Experience** — Fictional history of moving goods between camps in the collapse recorded as background, including routes and losses.
 - **Credentials** — No credentials apply; any lawful driving or mechanical licences are recorded separately.
 - **Authority** — Knowing routes gives no right of passage; tolls and permissions must be negotiated in play.
+- **Specialist training** — Transporting fuel or chemicals safely requires separately documented training.
 - **Advantage** — resource familiarity — Picking out serviceable transport supplies: fuel that has not gone stale, spare tyres with safe tread, belts and hoses that fit common vehicles, and sound cargo straps. Obvious identifications only; fuel of unknown origin and worn parts still require checks, and no vehicle, fuel or passage comes with it.
 
 #### O-260 · Opportunistic Criminal (Q10, V4)
 
+- **Alternative skills** — Scavenging — Opportunistic criminals who live off salvaged goods legitimately emphasize scavenging. Stealth — Opportunists who avoid notice while taking what they can legitimately emphasize stealth. Deception — Opportunists who talk their way out of trouble legitimately emphasize deception.
 - **Experience** — Fictional history of petty theft and opportunism in the collapse recorded as background, including any feuds created.
 - **Credentials** — No credentials apply; any lawful trade papers such as a craft apprenticeship are recorded separately.
 - **Authority** — Taking goods gives no ownership recognised by others; disputes over them are resolved in play.
@@ -7944,16 +8079,21 @@ The Q and V references identify the checks above. An omitted entry grants no new
 - **Experience** — Fictional history of trading restricted goods at barter markets recorded as background, including suppliers and rivals.
 - **Credentials** — No credentials apply; any settlement trade tokens or letters are recorded separately with who issued them.
 - **Authority** — A token gives a stall, not authority; market rules bind only as the traders' circle agrees.
+- **Specialist training** — Trading medicines or weapons requires separately documented knowledge and market consent.
 - **Advantage** — institutional access — Holds a trader's token at the regional barter market, which grants a stall place and a voice in the traders' circle. Stall and voice only while the circle recognises the token; no stock, credit or protection.
 
 #### O-263 · Smuggler (Q10, V1)
 
+- **Alternative skills** — Navigation — Smugglers crossing wild country by hidden trails legitimately emphasize navigation. Animal Husbandry — Smugglers who move goods by pack animal legitimately emphasize animal husbandry. Stealth — Smugglers who avoid settlement watchers legitimately emphasize stealth.
 - **Experience** — Fictional history of moving goods between settlements outside agreed trade recorded as background, including routes and losses.
 - **Credentials** — No credentials apply; any settlement trade letters are recorded separately with who issued them.
+- **Authority** — A smuggler's routes belong to no one; each crossing, toll or settlement gate must be bargained for in play.
+- **Specialist training** — Safe handling of medicines, fuel or chemicals in transit requires separately documented training.
 - **Advantage** — professional contact — A ferry keeper on the main river crossing who knows which caravans pass, when patrols come through and what they carry. Information only; the keeper ferries nothing free and will not hide goods.
 
 #### O-264 · Raider (Q10, V1)
 
+- **Alternative skills** — Crafting — Raiders who make and mend their own weapons, tools and gear legitimately emphasize crafting. Close Combat — Raiders who fight at close quarters legitimately emphasize close combat. Navigation — Raiders moving across open country legitimately emphasize navigation.
 - **Experience** — Fictional history of raiding recorded as background, including group, victims, feuds and how the character left or stayed.
 - **Credentials** — No credentials apply; any settlement amnesty or pardon papers are recorded separately with who issued them.
 - **Authority** — A raiding past confers no authority; settlements may refuse the character entry, and standing must be earned in play.
@@ -7962,10 +8102,12 @@ The Q and V references identify the checks above. An omitted entry grants no new
 
 #### O-265 · Outlaw (Q10, V4)
 
+- **Alternative skills** — Resource Management — Outlaws who ration their own stores legitimately emphasize resource management. Stealth — Outlaws who avoid patrols and watchers legitimately emphasize stealth. Navigation — Outlaws who travel by hidden routes legitimately emphasize navigation.
 - **Experience** — Fictional history of living outside settlement law recorded as background, including why the character was outlawed.
 - **Credentials** — No credentials apply; any pardons or exile records are recorded separately with who issued them.
 - **Authority** — Outlawry removes rather than grants standing; any welcome must be earned in play.
 - **Specialist training** — Lawful skills such as hunting or trapping must be separately documented.
+- **Advantage** — practiced workflow — Moves camp at regular intervals, leaves little trace and always keeps a second shelter site ready. A habit of evasion only; no supplies, hideouts or allies come with it.
 
 #### O-266 · Criminal Broker (Q10, V1)
 
@@ -8018,6 +8160,7 @@ The Q and V references identify the checks above. An omitted entry grants no new
 - **Experience** — Documented university teaching and research, listing courses, students supervised and publications.
 - **Credentials** — Doctoral and professional teaching qualifications recorded separately with institution and year.
 - **Authority** — A professorship gives authority only within its institution while appointed; it carries no weight outside it.
+- **Specialist training** — Laboratory supervision, clinical teaching and examination of doctoral work require separately documented training.
 - **Advantage** — mentor relationship — Was supervised by a senior professor, now emeritus, who still reads drafts and advises on teaching difficult material to mixed audiences. Advice and reading only; the mentor holds no appointment power and cannot open any institution's doors.
 
 #### O-272 · Teacher (Q11, V4)
@@ -8152,6 +8295,7 @@ The Q and V references identify the checks above. An omitted entry grants no new
 - **Experience** — Documented years training apprentices in trades, listing learners and their outcomes.
 - **Credentials** — Any trade or instructor papers recorded separately; guild or council recognition noted with who gave it.
 - **Authority** — The instructor directs training only; no authority over apprentices' families or workshops.
+- **Specialist training** — Teaching dangerous trades such as smithing or chemistry requires separately documented training.
 - **Advantage** — professional contact — A master smith who takes apprentices and will tell the instructor which crafts are short of trained hands. Information only; the smith offers no apprenticeships or workshop space on the instructor's behalf.
 
 #### O-287 · Historian (Q11, V2)
@@ -8187,6 +8331,7 @@ The Q and V references identify the checks above. An omitted entry grants no new
 - **Experience** — Documented self-directed study and knowledge recovery, listing works studied and findings.
 - **Credentials** — Any surviving academic papers recorded separately; recognition from settlements noted with who gave it.
 - **Authority** — Independent scholarship gives no authority over settlements or collections.
+- **Specialist training** — Laboratory work and medicine require separately documented training.
 - **Advantage** — resource familiarity — Picking out surviving pre-collapse reference works in salvage: technical manuals, encyclopaedias and textbooks complete and legible enough to use. Obvious identifications only; whether a damaged copy is reliable still requires study, and it gives no claim on any collection.
 
 #### O-291 · Chef (Q12, V1)
@@ -8214,6 +8359,7 @@ The Q and V references identify the checks above. An omitted entry grants no new
 - **Credentials** — Butchery qualifications and food hygiene certificates recorded separately with issuer and date.
 - **Authority** — A butcher has no authority over slaughter regulation, farms or markets.
 - **Specialist training** — Slaughter of live animals and curing of meat require separately documented training.
+- **Advantage** — resource familiarity — Picking out sound butchery supplies: meat fit to sell, knives and saws in usable condition, clean hooks, curing salt and casings. Obvious identifications only; meat of doubtful freshness still requires checks, and nothing is supplied.
 
 #### O-294 · Restaurant Manager (Q12, V3)
 
@@ -8267,6 +8413,7 @@ The Q and V references identify the checks above. An omitted entry grants no new
 - **Credentials** — Retail or customer service certificates recorded separately with issuer and date.
 - **Authority** — A retail job carries no authority over customers or stock beyond the employer's policies.
 - **Specialist training** — Pharmacy retail and licensed goods sales require separately documented training.
+- **Advantage** — resource familiarity — Picking out saleable stock among mixed goods: in-date food, undamaged packaging, and genuine branded items rather than counterfeits. Obvious identifications only; good counterfeits and stock of uncertain storage still require checks, and it gives no claim on any shop's stock.
 
 #### O-300 · Warehouse Worker (Q12, V4)
 
@@ -8346,6 +8493,7 @@ The Q and V references identify the checks above. An omitted entry grants no new
 - **Experience** — Documented photography work, listing clients, publications and studios.
 - **Credentials** — Photography degrees or diplomas recorded separately with institution and year.
 - **Authority** — Photography gives no right to enter property or photograph people without consent.
+- **Specialist training** — Forensic photography and darkroom chemistry require separately documented training.
 - **Advantage** — resource familiarity — Picking out usable photographic supplies: working batteries and memory cards, film not fogged by heat, and lenses free of fungus or scratches. Obvious identifications only; doubtful film and damaged electronics still require checks, and nothing is supplied.
 
 #### O-309 · Social Worker (Q12, V1)
@@ -8381,6 +8529,7 @@ The Q and V references identify the checks above. An omitted entry grants no new
 - **Experience** — Documented study, listing courses, institutions and supervising tutors.
 - **Credentials** — Exam results and any diplomas recorded separately with institution and year.
 - **Authority** — Student status gives no authority; it establishes study, not a profession.
+- **Specialist training** — Any laboratory or clinical placements require separately documented supervision records.
 - **Advantage** — institutional access — Holds a student card for the university library and labs during term. Library and lab access only while enrolled and during term; no right to equipment or materials.
 
 #### O-313 · General Laborer (Q12, V1)
@@ -8487,6 +8636,7 @@ The Q and V references identify the checks above. An omitted entry grants no new
 - **Credentials** — Any business or trading licences recorded separately with issuer and date.
 - **Authority** — Trading gives no authority over markets, gatekeepers or other traders; each deal stands only on the parties' agreement.
 - **Specialist training** — Trading medicines or fuel safely requires separately documented knowledge.
+- **Advantage** — resource familiarity — Picking out tradeable goods and common fakes: diluted fuel, counterfeit tokens or coins, and imitation tools passed off as quality makes. Obvious identifications only; skilled fakes still require checks, and no stock, credit or market place comes with it.
 
 #### O-325 · Community Caregiver (Q12, V2)
 
@@ -8601,6 +8751,7 @@ The Q and V references identify the checks above. An omitted entry grants no new
 - **Experience** — Documented seasons managing a settlement's stores, listing goods, issues and audits.
 - **Credentials** — Any surviving stores or logistics papers recorded separately; council appointments noted with who made them.
 - **Authority** — The quartermaster issues stores only under council rules and cannot change allocations alone.
+- **Specialist training** — Storing medicines, seed stock or hazardous materials requires separately documented training.
 - **Advantage** — institutional access — Holds the keys to the settlement storehouse and its tally boards, by appointment of the council. Storehouse keys only while appointed; the stores belong to the settlement and issues follow council rules.
 
 #### O-338 · Settlement Administrator (Q12, V4)
@@ -8627,6 +8778,7 @@ The Q and V references identify the checks above. An omitted entry grants no new
 - **Experience** — Documented mediation of disputes within or between settlements, listing cases and outcomes.
 - **Credentials** — Any surviving mediation papers recorded separately; settlement recognition noted with who gave it.
 - **Authority** — A mediator proposes; agreements bind only the parties who accept them.
+- **Specialist training** — Mediating disputes involving violence or abuse requires separately documented training.
 - **Advantage** — professional contact — A respected elder in each of two neighbouring settlements who trust the mediator and will bring disputants to the table. Introductions only; the elders bind no one to accept the mediator's proposals.
 
 #### O-341 · Innkeeper (Q12, V3)
@@ -8662,6 +8814,7 @@ The Q and V references identify the checks above. An omitted entry grants no new
 - **Experience** — Documented craft work, listing goods made, buyers and masters learned from.
 - **Credentials** — Any surviving craft papers recorded separately; guild or settlement recognition noted with who gave it.
 - **Authority** — Craft skill gives no authority over workshops, materials or markets.
+- **Specialist training** — Making tools or weapons from metal requires separately documented training.
 - **Advantage** — resource familiarity — Knows the region's woods, which trees give good timber, carving stock or dyes, and when to cut them. Knowledge only; supplies no wood, tools or right to cut trees.
 
 #### O-345 · Storyteller (Q12, V2)
@@ -8732,7 +8885,6 @@ The Q and V references identify the checks above. An omitted entry grants no new
 - **Authority** — Retirement ends professional authority; former titles confer nothing in the settlement.
 - **Specialist training** — Specialist skills from the former career may need refreshing and require documented training.
 - **Advantage** — mentor relationship — Respected by former colleagues from a pre-collapse or early settlement career who still seek and value the specialist's advice. Respect and advice only; former colleagues provide no positions, equipment or authority.
-
 
 ---
 

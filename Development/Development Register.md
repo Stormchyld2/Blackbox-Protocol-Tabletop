@@ -30,6 +30,7 @@ Single Integrated Development Plan register. Use this file for status and approv
 | OD-15 (2026-12-17) | AM-C16 and AM-C17: the documented linked-feed specialty loads and approved pricing are retained as GM-authorized special-order options, not routinely available stock; original source qualifications preserved |
 | OD-16 (2026-12-17) | The detailed FMJ/JHP storefront table is GM-only; players retain normal access to ammunition purchasing through existing equipment procedures |
 | OD-17 (2026-12-17) | SRD synchronization deferred until the mechanical migration is substantively complete; the SRD is not modified |
+| OD-18 (2026-12-17) | The recovered 65 adaptation scenarios and 347 practice records are approved as active tabletop content, conditional on confirmation against the original intended source and no earlier owner rejection or later approved supersession. Conditions verified 2026-12-17 (see Migration Register); the O-283 G-099 level 3 correction is preserved; the D7 stand-ins stay inactive provenance. Any record with conflicting authority stays pending |
 
 ## Candidate status
 
