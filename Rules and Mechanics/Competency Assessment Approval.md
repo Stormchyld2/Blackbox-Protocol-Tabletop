@@ -78,12 +78,12 @@ These records describe evidence about a fictional character. The player is never
 | 24 | Documented scenario performance and assessor feedback | Identify expected outcomes, boundaries and assessment criteria for [discipline]. | Complete a guided scenario and record assessor feedback for [discipline]. | Complete an independent scenario meeting predefined outcomes for [discipline]. | Adapt to competing scenario constraints and justify decisions for [discipline]. | Pass two contrasting complex scenarios with reviewed outcomes and documented limitations for [discipline]. |
 | 25 | Lighting allocation ledger, runtime calculation and verified coverage plan | Identify essential lighting tasks, energy limits and safety constraints. | Prepare a guided lighting allocation and calculate expected runtime. | Independently allocate available lighting to required locations and demonstrate adequate coverage within energy limits. | Reallocate under equipment failure or reduced energy and reconcile the revised runtime ledger. | Validate two contrasting shortage scenarios with measured coverage, documented tradeoffs and consistent safety controls. |
 
-**Family corrections (OD-19, 2026-12-17).** The source bound these records to an evidence family that does not fit their scope, so the family was reassigned on 2026-12-13 as Proposed. Under the owner's OD-19 authorization each was re-examined against the competency's scope and assessment wording. No earlier owner rejection or later superseding approval was found. Sixteen are **accepted**, individually below, as corrections of a demonstrable classification error; one stays **Proposed**. No level, hour, prerequisite or scope changed. The original source assignment is kept as inactive provenance (next section). G-100 is not reopened (D2).
+**Family corrections (OD-19, 2026-12-17).** The source bound these records to an evidence family that does not fit their scope, so the family was reassigned on 2026-12-13 as Proposed. Under the owner's OD-19 authorization each was re-examined against the competency's scope and assessment wording. No earlier owner rejection or later superseding approval was found. Sixteen are **accepted**, individually below, as corrections of a demonstrable classification error; one (SL-G-014) is not accepted and keeps its original family 16 by owner decision. No level, hour, prerequisite or scope changed. The original source assignment is kept as inactive provenance (next section). G-100 is not reopened (D2).
 
 | ID | Competency | Source family → active family | Disposition and reason |
 |---|---|---|---|
 | SL-G-013 | Household fuel conservation | 16 → 15 | Accepted. Fuel budgeting is a ledger task; a safe-training-setup test does not fit |
-| SL-G-014 | Emergency heating safety | 16 → 12 | **Remains Proposed.** Family 16 (system boundaries, expected behaviour, safety limits) is defensible for heating equipment, so a classification error is not demonstrated; family 12 may fit risk recognition better. Owner to decide |
+| SL-G-014 | Emergency heating safety | 16 → 12 | **Not accepted; family 16 retained (owner decision, 2026-12-17).** The proposed change has not demonstrated a classification error: family 16 (system boundaries, expected behaviour, safety limits) is defensible for heating equipment. Not to be implemented without new evidence. No other family changed |
 | SL-G-015 | Temporary shelter repair | 16 → 3 | Accepted. Shelter repair is assessed by plan or inspection against a specification, not by a system test |
 | SL-G-016 | Emergency transport coordination | 16 → 7 | Accepted. Coordination is a decision record with participant feedback |
 | SL-G-017 | Vehicle fuel management | 16 → 15 | Accepted. Fuel budgeting is a ledger task |
@@ -100,11 +100,11 @@ These records describe evidence about a fictional character. The player is never
 | P-139 | Educational administration | 10 → 7 | Accepted. Administration is a decision record |
 | P-140 | Academic program management | 10 → 7 | Accepted. Program oversight is a decision record |
 
-The additional resource text for SL-G-013 to SL-G-020 follows each family decision: accepted for the seven accepted records, Proposed for SL-G-014.
+The additional resource text for SL-G-013 to SL-G-020 follows each family decision: accepted for the seven accepted records; SL-G-014 keeps its original family 16 text.
 
 ### Source records replaced by the family corrections (inactive provenance)
 
-Recovered 2026-12-17 from `Mechanics/Characters/SKILL-NOTES.md` at `c7802a9`. These 18 source records (the 17 reassigned above and G-100) carry resources, evidence type and focus that differ from the active records. They are kept as provenance only and are not active; no level, hour, prerequisite or scope differs. G-100 is settled under D2 (its source row described signing ability, not interpretation). The 16 accepted corrections are recorded above; SL-G-014 stays Proposed.
+Recovered 2026-12-17 from `Mechanics/Characters/SKILL-NOTES.md` at `c7802a9`. These 18 source records (the 17 reassigned above and G-100) carry resources, evidence type and focus that differ from the active records. They are kept as provenance only and are not active; no level, hour, prerequisite or scope differs. G-100 is settled under D2 (its source row described signing ability, not interpretation). The 16 accepted corrections are recorded above; SL-G-014 stays at family 16 by owner decision, so its source record above is the active text again.
 
 | ID | Competency | Source resources | Source evidence | Source focus |
 |---|---|---|---|---|
@@ -646,7 +646,7 @@ G-099 applies this record separately to each application (written translation, s
 | SL-G-011 | Temporary power distribution | 16 | Temporary electrical service coordination. | — |
 | SL-G-012 | Portable refrigeration management | 16 | Portable cold-storage operation. | — |
 | SL-G-013 | Household fuel conservation | 15 | Household fuel budgeting. | — |
-| SL-G-014 | Emergency heating safety | 12 | Temporary heating risk recognition. | — |
+| SL-G-014 | Emergency heating safety | 16 | Temporary heating risk recognition. | — |
 | SL-G-015 | Temporary shelter repair | 3 | Temporary shelter maintenance. | — |
 | SL-G-016 | Emergency transport coordination | 7 | Emergency journey and vehicle coordination. | — |
 | SL-G-017 | Vehicle fuel management | 15 | Vehicle fuel budgeting. | — |
