@@ -26,6 +26,10 @@ Single Integrated Development Plan register. Use this file for status and approv
 | OD-11 (2026-12-17) | AM-P06 and AM-P07: the original masses, quantities and price ranges are approved exactly as restored in Inventory Rules |
 | OD-12 (2026-12-17) | ME-01: the detailed 57-row specialty ammunition pricing table is GM-only; players keep normal access to purchasing appropriate ammunition through the existing equipment procedures |
 | OD-13 (2026-12-17) | AM-P01 to AM-P05 are retained as historical archetypes only, consistent with the original supersession statement; not additional active stock; source records and provenance preserved |
+| OD-14 (2026-12-17) | AM-C14 (.338 Northfield Magnum): conditional stocking preserved; no FMJ/JHP variant IDs, prices, availability classifications or mechanics invented |
+| OD-15 (2026-12-17) | AM-C16 and AM-C17: the documented linked-feed specialty loads and approved pricing are retained as GM-authorized special-order options, not routinely available stock; original source qualifications preserved |
+| OD-16 (2026-12-17) | The detailed FMJ/JHP storefront table is GM-only; players retain normal access to ammunition purchasing through existing equipment procedures |
+| OD-17 (2026-12-17) | SRD synchronization deferred until the mechanical migration is substantively complete; the SRD is not modified |
 
 ## Candidate status
 

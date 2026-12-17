@@ -178,3 +178,7 @@ Owner decisions recorded (OD-11 to OD-13): AM-P06/P07 values approved as restore
 ## 2026-12-17 · Final targeted recovery · Claude
 
 FMJ/JHP storefront records restored (catalogue GM-only block) with prices from the approved policy (FMJ ×1.00, JHP ×1.20); ME-02 wording restored to the original; revision date 2026-12-17 retained; SRD untouched (reconciled 2026-12-16, synchronization unverified). Files: `Inventory/Equipment Catalogue.md`, `Rules and Mechanics/Combat.md`, `Archive/Migration History/Migration Register.md`, this log. Unresolved: AM-C14 FMJ/JHP classification (no source variant ID), AM-C16/C17 explicit approval wording. Not declared complete.
+
+## 2026-12-17 · Owner decisions OD-14 to OD-17 · Claude
+
+Recorded in the Development Register and Migration Register; one classification sentence added to the FMJ/JHP section of `Inventory/Equipment Catalogue.md`. No values, IDs or prices changed; SRD untouched. Closes ME-01/ME-02 targeted recovery only. Outstanding: SRD synchronization (deferred, OD-17); the overall mechanical migration is not complete.
