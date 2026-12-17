@@ -263,3 +263,10 @@ Baseline `5549203`. Sets A and B (215 Core products, 181 Dead Zone IDs) were alr
 - Changed: `Investigation.md` (D1 to D4), `Occupations.md` (approval declaration, three superseded statements, O-234 line removed), `AGENTS.md` (approval-recording bullet), Development Register, Freeze Record, Migration Register, Development Log.
 - Verified: R02 and R03 support the grade tables; restored sections match the source except marked D2, D3 and D4 adjustments; 352 occupation IDs consistent across four records; no occupation content changed.
 - Outstanding: OD-18 source confirmation; remaining PP-029 classifications; Phase 6 deferred. Phase 7 not complete.
+
+## 2026-12-17 — OD-18 confirmation and OD-23
+
+- Authorized: owner instruction (10:31) that PP-029 and EQ-146 are approved; quick OD-18 source scan.
+- Changed: `Inventory Rules.md` (two status labels), Development Register, Freeze Record, Migration Register, Development Log.
+- Verified: OD-18 records equal the pinned source (1,370 practice keys, 1,369 texts plus the preserved O-283 correction; 352 adaptation blocks). No values changed.
+- Outstanding: Phase 6 deferred; human playtest. Phase 7 not complete.

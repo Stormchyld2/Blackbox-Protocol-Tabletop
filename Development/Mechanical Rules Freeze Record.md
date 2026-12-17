@@ -103,6 +103,7 @@ The freeze stays active. Each exception is limited to the approved scope recorde
 | 2026-12-17 | `Occupations.md`, `Combat.md` | Owner decision OD-20: O-234 approved (profile unchanged; the approval line was later replaced by the OD-22 declaration); four descriptive columns added to the active firearm table for all 24 models and feed naming noted for FW-014, FW-023 and FW-024. No value, capacity, reload cost or F12A mechanic changed. |
 | 2026-12-17 | `Investigation.md` | Owner decisions OD-21 (D1 to D4): grade tables activated; alert escalation, reduction and Noticed −10 restored with plausible-detection causality; response times as optional GM guidance; F15C preparation (+5 per entry, combined +10 cap), beats, fallback, free advantage and worked example restored; the stand-in one-step preparation rule and the no-alert-modifier sentence are superseded. The F15A to F15C source records are unchanged. D100 resolution, R02 and R03 unchanged. |
 | 2026-12-17 | `Occupations.md`, `AGENTS.md` | Owner decision OD-22: approval declaration for the 352 occupations at the top of `Occupations.md`; superseded the first-pass and Proposed-grant statements as to approval; no occupation content changed. A narrowly scoped approval-recording requirement was added to `AGENTS.md`. |
+| 2026-12-17 | `Inventory Rules.md` | Owner decision OD-23: PP-029 classifications and EQ-146 recorded as approved. Two status labels changed (player visibility rule: Proposed to owner-approved; EQ-146 note). No price, mass, availability or rule value changed. |
 
 ## B05 approved revision
 

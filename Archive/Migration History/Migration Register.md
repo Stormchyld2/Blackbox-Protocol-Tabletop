@@ -3860,3 +3860,15 @@ Ambiguities reported, not resolved by assumption: (1) the "Practice by occupatio
 #### Governance
 
 A narrowly scoped bullet in `AGENTS.md` now requires explicit approvals to be recorded in the Development Register and the content classification. Phase 7 is not complete.
+
+### OD-18 source confirmation and OD-23 (PP-029 and EQ-146) — 2026-12-17
+
+#### OD-18 confirmation (my verification)
+
+Rechecked by script against `Mechanics/Characters/OCCUPATION-INDEX.json` at `c7802a9` (source unmodified). Practice rows: 1,370 in `Advancement and Training.md`, keys (occupation, competency, level) identical to the 1,370 source `resourceRequirements`; 1,369 texts identical, and the one difference is O-283 G-099 level 3, the correction OD-18 preserves. Adaptation examples: all 352 blocks in `Occupations.md` (65 restored plus 287 earlier) equal the source `adaptationExample` in scenario, skill, origin, context, deficit, milestones, basis, feasibility and milestone. No change was made. The OD-18 source condition is met for all 65 and 347; the earlier rejection and supersession checks stand. The only flagged item remains the held CCDD-19 `resourceRule` wording, kept as inactive provenance.
+
+#### OD-23 (owner decision)
+
+The owner stated that the PP-029 classifications and EQ-146 should already have been approved. Recorded as approved: kit items with no catalogue row, unresolved package contents and barter holds, price and channel visibility differences, EQ-146 variants and revision citations, and the software exclusion. This supersedes the earlier "pending owner" and "acceptance criterion never marked accepted" statements. Rows overtaken by later owner decisions (F12A values, per-model firearms, F15A to F15C) stay governed by OD-19, OD-20 and OD-21. Changes: two labels in `Inventory Rules.md`; no value changed.
+
+Interpretation to confirm: I read "EQ-146" as the variants classification (both records kept). The DR-17 bundle was already approved on 2026-12-09 with provisional components, and the older EQ-146 archetype is still labelled proposed; I did not change either status.

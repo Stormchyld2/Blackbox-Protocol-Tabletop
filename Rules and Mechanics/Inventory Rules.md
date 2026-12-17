@@ -741,7 +741,7 @@ Record the item once with its location and supported mass. A planning total cann
 
 ## EQ-146 — distinct kit versions
 
-Keep these records separate. The older proposal and the DR-17 bundle use the same ID.
+Keep these records separate. The older proposal and the DR-17 bundle use the same ID. Owner decision OD-23 (2026-12-17): keeping both records, with the DR-17 bundle and the older proposal each retaining its own recorded status, is approved; values marked provisional stay provisional.
 
 ### DR-17 — Approved bundle, provisional values as marked
 
@@ -1153,7 +1153,7 @@ Some occupation kits list an item that has no row of its own. The values below a
 
 **EQ-118** is shared equipment available only through GM access. Kit totals give it no carried mass or price; the restored archetype values are reference estimates, not an automatic carried item or price. Record actual values if a character takes custody of one.
 
-**Player visibility (Proposed).** Where sources disagree about whether a price or sales channel is GM-only, the GM keeps it private until a character learns it in play. This changes no price or availability.
+**Player visibility (owner-approved, PP-029, OD-23, 2026-12-17).** Where sources disagree about whether a price or sales channel is GM-only, the GM keeps it private until a character learns it in play. This changes no price or availability.
 
 ---
 
