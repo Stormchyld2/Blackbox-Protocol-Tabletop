@@ -9,3 +9,7 @@ License permits sharing and adaptation including commercial use, subject to lega
 ## Attribution and scope gate — 2026-12-17
 
 The owner reconfirmed CC BY 4.0 as the **sole planned** SRD license. The earlier OGL alternative is superseded, not activated. Before release, confirm the exact versioned SRD text and source URL, verified licensor/rights holder, attribution and copyright notices, third-party exclusions, and a clear indication of any changes. CC BY 4.0 must remain unmodified: no additional restrictions on its licensed content. Trademark and branding permissions are governed separately. No license becomes effective through this planning document.
+
+## Identified licensor — owner declaration 2026-12-17
+
+Designated licensor and attribution rights holder for the proposed Blackbox SRD: **Jason Williams**, personally, subject to verification of underlying rights and third-party contributions. Publisher/imprint: **Cindrix**. Proposed contact: **licensing@blackboxprotocol-ttrpg.com** (not yet verified operational; do not publish as active). In the draft notice above, replace the rights-holder placeholder with Jason Williams when preparing the final owner-review copy; version, year, exact release URL and content scope remain pending. This is not an operative CC BY grant.
