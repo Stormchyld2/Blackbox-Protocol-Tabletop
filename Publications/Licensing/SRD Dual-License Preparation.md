@@ -1,6 +1,8 @@
-# Blackbox Protocol SRD — Dual-License Preparation (UNRELEASED)
+# Blackbox Protocol SRD — Superseded Dual-License Alternative (HISTORICAL)
 
-**Owner direction: 2026-12-17. Status: preparation only. No license grant, public SRD release, or final legal approval.**
+**Superseded by later owner decision on 2026-12-17: CC BY 4.0 alone is the planned license. This file is retained as historical alternative, not operative policy; do not implement its OGL preparations without new owner approval.**
+
+**Original owner direction: 2026-12-17. Status: preparation only. No license grant, public SRD release, or final legal approval.**
 
 ## Intended licensing model
 
