@@ -256,3 +256,10 @@ Baseline `5549203`. Sets A and B (215 Core products, 181 Dead Zone IDs) were alr
 - Changed: `Occupations.md` (O-234 approval line), `Combat.md` (four columns, naming note), Development Register, Freeze Record, Migration Register, Development Log.
 - Verified: O-234 block against the source and CDR 4,700; all 24 firearm rows (existing columns unchanged, new columns equal F12A and the source).
 - Outstanding: D1 to D4 (F15A to F15C); OD-18 source confirmation; remaining PP-029 classifications; Phase 6 deferred. Phase 7 not complete.
+
+## 2026-12-17 — OD-21 and OD-22
+
+- Authorized: owner decisions D1 to D4 and the global occupation approval (10:25).
+- Changed: `Investigation.md` (D1 to D4), `Occupations.md` (approval declaration, three superseded statements, O-234 line removed), `AGENTS.md` (approval-recording bullet), Development Register, Freeze Record, Migration Register, Development Log.
+- Verified: R02 and R03 support the grade tables; restored sections match the source except marked D2, D3 and D4 adjustments; 352 occupation IDs consistent across four records; no occupation content changed.
+- Outstanding: OD-18 source confirmation; remaining PP-029 classifications; Phase 6 deferred. Phase 7 not complete.

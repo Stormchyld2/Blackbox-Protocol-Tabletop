@@ -3833,3 +3833,30 @@ Explicit owner approvals of 2026-12-17 (10:22), recorded as OD-20. The owner dec
 | Four descriptive columns for all 24 models (profile basis, range bands, reload, handling); no rapid-fire column | Added to the active firearm table in `Combat.md`; the 2026-11-30 approval notation and the playtest requirement are carried in a note and in the source record | All 24 rows: first seven columns identical to before; bands equal the F12A class range table; reload equals the feed table; handling equals the one-hand, two-hand and Heavy rules; profile basis matches the (P) marking; capacity equals the source |
 
 No genuine conflict found. The earlier "owner approval pending" statements for O-234 and the "awaiting approval" statements for the firearm columns above are superseded by this record.
+
+### OD-21 and OD-22 implementation — 2026-12-17
+
+Owner decisions of 2026-12-17 (10:25). Verification below is my implementation finding.
+
+#### D1 to D4 (`Investigation.md`)
+
+| Decision | Implemented | Check |
+|---|---|---|
+| D1 grades | Grade tables for F15A and F15B are active. "Resolving a barrier" and "Resolving an intrusion" take difficulty, target and interval from the grade the GM chooses | Resolution R02 supports targets 3, 6 and 10 ("3 simple, 6 substantial, 10 complex"), progress values +4, +3, +2, +1, 0, the declared setback, routine +1 progress without a roll, and the interval and deadline rules. The R03 ladder has the −10, −20 and −30 steps the tables use. The tables fit the existing procedure; no incompatibility, no new accumulation procedure |
+| D2 alert | F15B alert table and Noticed −10 restored; the alert can rise only where monitoring or a plausible detection mechanism could notice; a failed check does not automatically raise it; a critical failure adds complications but raises alert only with a plausible detection mechanism; the Reduce alert action restored with the cause requirement; the same causality applied to F15A detection and the F15C alert. The Stage 1 alert-scope ruling is unchanged | The source's "any critical failure raises the alert" and "monitored failure raises the alert" triggers were narrowed to match the ruling, and each narrowing is marked "owner decision D2" in the text |
+| D3 response times | F15A response table and F15B defender response restored as optional GM guidance with the owner's wording; no universal schedule | Stage 1 ruling stated alongside |
+| D4 preparation | F15C Preparation (+5 per entry, combined +10 cap with helpers), beats, free advantage, Noticed −10, fallback and the worked example restored; the stand-in step that lowered difficulty one step was replaced | Cap equals the R02 helper cap (two helpers at +5, total +10). The F15C worked example uses grade 2 challenging −10 with +5 preparation and matches the active text. The F15A and F15B worked examples match the grade tables |
+
+The superseded stand-in text (one-step preparation, "No numerical alert modifier applies", the optional-grade sentence) was replaced; D2, D3 and D4 changes to restored wording are marked in the text. Not restored because no decision called for them: the "Many ways in" principle, the three-part security-situation table, the skills table and the F15C five phases; they remain in the source record.
+
+#### OD-22 global occupation approval (`Occupations.md`, `AGENTS.md`)
+
+Coverage verified by script: 352 distinct occupation IDs, O-001 to O-352, split 145 Blackbox Protocol, 86 Signal Lost and 121 Dead Zone. The same 352 IDs appear in the package entries, the detail blocks, the primary allocation chart in `Occupational Attribute Development.md` (352 rows) and the starting-kit table in `Character Creation.md` (352 kits). A single declaration at the top of `Occupations.md` establishes the approval; no line was added to the occupation blocks, and the O-234 approval line from OD-20 was removed as redundant. Occupation content, counts, identifiers, packages, values and era assignments are unchanged (the diff to `Occupations.md` touches only the declaration, the three superseded statements and the removed line).
+
+Superseded approval-pending statements: "Proposed grants and career associations retain their existing status" (`Occupations.md`); "foundation working reference; individual profile editorial work remains separate" (status line, qualified); "generated mapping is a first pass ... do not treat as final occupational data" (marked superseded; its operating rules remain); the O-234 "approval pending" entries (already superseded by OD-20). The attribute-allocation CSV keeps its supplied "Proposed" filename as recorded in the Freeze Record; its classification is approved.
+
+Ambiguities reported, not resolved by assumption: (1) the "Practice by occupation" table in `Advancement and Training.md` (1,370 source rows, of which 347 are the OD-18 records), which is training-record material; (2) the "Occupational adaptation examples" section in `Occupations.md` (OD-18); (3) competency catalogue entries that occupation packages grant, which are competency definitions. All three keep their existing classification.
+
+#### Governance
+
+A narrowly scoped bullet in `AGENTS.md` now requires explicit approvals to be recorded in the Development Register and the content classification. Phase 7 is not complete.
