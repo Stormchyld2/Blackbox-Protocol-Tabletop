@@ -36,3 +36,5 @@ Core sections are player-facing candidates; the 2051 roster is era-restricted. A
 
 ## Editorial biographical requirements
 Before final publication each invented figure should receive verified birth year or an explicitly unspecified date, home region, career milestones, affiliations, public reputation, relationships, and at least two playable contacts or records. Do not manufacture biographies for real people beyond their historical record.
+
+**Expanded people and places history:** [02A — People and Places of History](02A-PEOPLE-AND-PLACES-OF-HISTORY.md).
