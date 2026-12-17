@@ -12,3 +12,7 @@ Before release replace placeholder with verified legal rights holder and contact
 ## Owner reaffirmation — 2026-12-17
 
 Keep this proprietary-content notice separate from the proposed CC BY 4.0 SRD license. It reserves protected material **outside the specifically designated SRD**, subject to existing licenses and applicable copyright, trademark and other law. It does not create exclusive rights in ideas, abstract mechanics or facts. Final scope and notice require owner approval before release.
+
+## Rights-holder identification — owner declaration 2026-12-17
+
+For forthcoming publication-specific notices, the owner identifies **Jason Williams** personally as legal rights holder and **Cindrix** as publishing imprint. The earlier placeholder in the historical draft above is superseded for drafting purposes. Intended rights/permissions contact: **licensing@blackboxprotocol-ttrpg.com**, pending mailbox verification. Copyright ownership of commissioned, contributed or third-party assets must still be substantiated individually; this declaration does not transfer their rights or activate a license.
