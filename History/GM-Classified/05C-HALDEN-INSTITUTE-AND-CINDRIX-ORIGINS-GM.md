@@ -12,7 +12,7 @@ Editorial precedence: subsequent approved governance decisions in 05D control th
 ## Malcolm Halden, the institute that conceived Looking Glass, and the family behind Cindrix, 1920s–2026
 
 **Setting:** Blackbox Protocol (Core)  
-**Status:** Founder, family origins, institute survival, and Cindrix parentage approved by Jason, 26 November 2026. Malcolm's 1926 Minneapolis birth, early-1920s parental immigration, education, career sequence, 1960 institute founding and 2001 death are **approved after timeline review**. Family members' names, exact ownership vehicles, unrecorded incidents and named ideological schools remain open.  
+**Status:** Founder, family origins, institute survival, and Cindrix parentage approved by Jason, 26 November 2026. Malcolm's 1926 Minneapolis birth, early-1920s parental immigration, education, career sequence, 1960 institute founding and 2001 death are **approved after timeline review**. The 05D family roster, ownership vehicles, institute leadership and named schools were subsequently approved by the owner on 17 December 2026; see 05D for controlling details. Unrelated incidents outside its scope remain subject to their own approval.  
 **Audience:** **GM-only master history.** The public-facing biographical material in Part I may be adapted into Core player material; Parts III–VI contain classified institutional history.  
 **Authority:** Supplements, does not replace, `History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md`, `History/Core/BLACKBOX-PROTOCOL-ALTERNATE-HISTORY.md`, `History/Core/05A-CORPORATE-HISTORY-IN-DEPTH.md`, and `05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md`. Existing fixed chronology and the Core player/GM firewall govern any conflict.  
 **Fiction notice:** Malcolm Halden, his family, the Halden Institute, Cindrix, and the institute's classified conduct are fictional. Historical crises and wars remain real events; fictional institutions did not cause them.
@@ -96,7 +96,7 @@ The institute began supporting independent technical suppliers and acquiring min
 
 **Approved canon:** The **Halden Institute is the institutional origin of Cindrix Corporation**, and the **Halden family retains ownership and influence** over both. Cindrix was established in **1984** as a legitimate wholesale supplier of communications and electrical components. The corporation is **commonly called Cindrix**.
 
-The precise legal ownership structure remains **proposed** pending corporate documentation: the family could control Cindrix through a holding trust or family-owned investment vehicle while the nonprofit institute holds no direct controlling shares. This distinction is important for realism. A charitable research institute cannot simply treat a for-profit corporation as an unregulated private treasury. There would be boards, tax obligations, auditors, disclosure rules and possible conflicts of interest. The institute's influence can travel through overlapping trustees, family shareholders, research partnerships, contract referrals and trusted executives without implying that every subsidiary or employee belongs to a secret organization.
+**Controlling ownership authority (owner-approved 17 December 2026):** The Halden family exercises its Cindrix influence through Halden Holdings LLC and the Halden Family Voting Trust, with 38% economic ownership and approximately 56% ordinary voting power under the approved 05D governance model. The nonprofit Halden Institute is legally separate and does not control Cindrix. See 05D sections III, VIII and XIII. The earlier speculative ownership wording is preserved verbatim in `Archive/Superseded Materials/Superseded History - 05D.md`.
 
 Malcolm supported the venture because he wanted reliable commercial access to equipment, a workforce trained in maintaining it, and a funding stream less vulnerable to the annual politics of research appropriations. The family also expected the company to earn a legitimate return. Its first sales were real: cables, radio and telephone equipment, electrical components, maintenance parts and procurement services for utilities and public agencies.
 
@@ -186,12 +186,12 @@ A fourth tension runs through the corporate workforce. Cindrix's ordinary employ
 | Malcolm born 1926 in Minneapolis, died 2001; University of Minnesota BSEE, MIT MSEE; 1950–1959 engineering-to-research leadership sequence | **Approved after timeline review, 2026-11-26** | Founder biography and canon timeline |\n| Internal school labels and particular incidents | **Proposed specifics** | Develop faction roster separately |
 | Specific ownership vehicle, family succession and criminal incidents | **Open** | Do not silently canonize |
 
-**Editorial integration note:** This file preserves the long-form historical narrative and separate public/GM treatment used by the 01A–06A expansion series. The institute's institutional relationship with Cindrix is now canon; family succession, precise legal ownership and faction labels are developed as working canon in 05D, subject to final editorial confirmation.
+**Editorial integration note:** This file preserves the long-form historical narrative and separate public/GM treatment used by the 01A–06A expansion series. The institute's institutional relationship with Cindrix is now canon; family succession, precise legal ownership and faction labels are adopted as GM-classified canon in 05D under owner approval of 17 December 2026.
 
 
 ## Companion dossier: family, ownership, and leadership
 
-The detailed 2026 family roster, proposed legal shareholding and voting structure, institute directors, and named leadership of the three ideological schools are developed in **`05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md`**. That document distinguishes new working proposals from Malcolm's already approved chronology. Consult it before inventing further Halden heirs, Cindrix control percentages or institute officers.
+The approved 2026 family roster, legal shareholding and voting structure, institute directors, and named leadership of the three ideological schools are established in **`05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md`**. That document records the subsequent 17 December 2026 owner approval without changing the historical dates of earlier decisions. Consult it before inventing further Halden heirs, Cindrix control percentages or institute officers.
 
 ## Malcolm Halden · family and education
 
