@@ -11,7 +11,7 @@
 
 ## Cross-reference findings, not silently rewritten
 
-- **Owner-confirmed naming decision:** Judith Ambler is the approved Institutional Continuity School leader; Judith Vale is the superseded name for that same character, not a second person. HW-02's stray 'Vale's tendency' reference was corrected to 'Ambler's tendency'. Preserve source-history provenance where necessary; Eleanor Vale remains a separate named person with no established kinship.
+- **Owner-confirmed naming decision:** Judith Ambler is the approved Institutional Continuity School leader; Judith Vale is the superseded name for that same character, not a second person. HW-02's stray 'Vale's tendency' reference was corrected to 'Ambler's tendency'. Preserve source-history provenance where necessary; Dr. Dorothy Bellamy (formerly Eleanor Vale) remains a separate named person with no established kinship.
 - HW-02's conclusion still describes 05D-approved director tenures, legal formation dates and the optional 1998 incident as provisional. The new authority notice qualifies this without retroactively changing the original drafting text.
 - `History/GM-Classified/05H-CORPORATE-ORGANIZATION-AND-FACTION-INTEGRATION.md` describes the Halden governance as 'adopted working canon'. Verify all mentions against the 17 December adoption and ensure no separate incompatible governance model is active.
 - `History/GM-Classified/05I-CORPORATE-AND-INSTITUTIONAL-ORGANIZATION-RECORDS.md` recognizes the nonprofit's separation and 2026 institute leadership; compatible with 05D in reviewed passages.
@@ -23,3 +23,7 @@
 The repository tree contains 116 Markdown paths related to history, including archival documents. The 05D-specific checks above are **not** a full reading of all 116 files. The full task requires inspecting active Core and corporate chronology, GM Secret History, the master timeline, public histories, other corporate dossiers, shared historical events, and Signal Lost/Dead Zone continuity where relevant. Compare actual source passages before changing or archiving them. A missing entry or a summary is not evidence of a contradiction. Record any irreconcilable conflict for owner decision.
 
 **Certification:** NOT COMPLETE. No claim that all contradictions or historical omissions have been eliminated.
+
+## Owner-approved Looking Glass character rename
+
+Owner selected **Dr. Dorothy Bellamy** as the replacement for **Dr. Eleanor Vale**, preserving her 1921–1994 dates, electrical-engineering career, Looking Glass work and historical actions. This is a name change, not a character merger. **Eleanor Price Halden** remains Malcolm Halden's wife. Updated active HW-03 and HW-02 references; further corpus-wide occurrence checking remains necessary. Prior naming preserved here for provenance.
