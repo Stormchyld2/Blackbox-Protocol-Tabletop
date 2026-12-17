@@ -164,3 +164,13 @@ Task: recover ME-01, ME-02 and AM-P records per owner directive. Original `c7802
 - Blackbox SRD draft still reconciled to revision 2026-12-16.
 - Windows, GUI and paper play not tested; the mechanical migration is not declared complete.
 Commit for the changes above: `070296ffb7d7eba58c7b952f7551281fe595115f` (remote `main` matched at read-back).
+
+## 2026-12-17 · Targeted recovery closeout · Claude
+
+Owner decisions recorded (OD-11 to OD-13): AM-P06/P07 values approved as restored; the 57-row variant table is GM-only with normal player purchasing preserved; AM-P01 to AM-P05 retained as historical archetypes only (values verbatim in `Rules and Mechanics/Inventory Rules.md`).
+
+**Files:** `Rules and Mechanics/Inventory Rules.md`, `Inventory/Equipment Catalogue.md` (audience sentence only), `Development/Development Register.md`, `Development/Mechanical Rules Freeze Record.md`, `Archive/Migration History/Migration Register.md`.
+
+**Verified (run here):** the 57 rows plus header are byte-identical to original L900-L958; all 17 parent-to-variant lists match and every variant suffix is listed under its parent; the six recovery steps and tier table match in substance (wording condensed in steps 3 to 6, no value changed); anchors and inventory references resolve; `git diff --check` clean.
+
+**Unresolved:** FMJ/JHP storefront variants (original L663-L682) not restored, awaiting owner direction; Blackbox SRD draft still reconciled to 2026-12-16. The mechanical migration is not declared complete.

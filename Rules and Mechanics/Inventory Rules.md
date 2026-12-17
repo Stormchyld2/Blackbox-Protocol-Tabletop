@@ -1094,7 +1094,17 @@ Recovered 2026-12-17 from the [original package table](https://github.com/Stormc
 | AM-P06 | Arrows, standard | 6 reusable projectiles | 0.6 lb | $25–$60 | EQ-101 bow | Track recoverable projectiles separately in Advanced |
 | AM-P07 | Crossbow bolts, standard | 6 reusable projectiles | 0.8 lb | $20–$50 | EQ-102 crossbow | Track recoverable projectiles separately in Advanced |
 
-Each projectile in a pack is tracked in Advanced and Simulation play with its own location (carried, in field, recovered, damaged, lost) and condition tier under [Arrow and bolt condition](Combat.md#arrow-and-bolt-condition-advanced-and-simulation); Standard play may keep a single six-pack supply record. **Status note:** the pack contents and the four-tier procedure are owner-approved (2026-11-25). The mass and price figures come from a source table that was labelled Proposed; they fall under the owner's blanket 2026-11-25 approval of documented equipment proposals but are not itemised there, and AM-P01 to AM-P05 are not restored (see the Migration Register, 2026-12-17).
+Each projectile in a pack is tracked in Advanced and Simulation play with its own location (carried, in field, recovered, damaged, lost) and condition tier under [Arrow and bolt condition](Combat.md#arrow-and-bolt-condition-advanced-and-simulation); Standard play may keep a single six-pack supply record. **Status:** the pack contents and the four-tier procedure are owner-approved (2026-11-25). The AM-P06 and AM-P07 masses, quantities and price ranges above are owner-approved exactly as restored (2026-12-17, OD-11).
+
+**Historical archetypes AM-P01 to AM-P05.** Retained as historical package archetypes only (owner decision 2026-12-17, OD-13), consistent with the original statement that the AM-C packages replace them for item-level transactions. They are **not** additional active stock and must not be double counted with the AM-C packages; no Standard-to-Advanced conversion is implied. Source records, values verbatim from the [original table](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/World/Equipment-and-Commerce/EQUIPMENT-CATALOGUE.md#L248-L254), whose source heading read "PROPOSED FOR PLAYTEST":
+
+| ID | Supply category | Advanced package contents | Package mass | 2026 game price | Standard accounting |
+|---|---|---:|---:|---:|---|
+| AM-P01 | Sidearm cartridges, common | 50 loads | 1.5 lb | $15–$30 | 1 supply use per encounter; package-to-use equivalence not fixed |
+| AM-P02 | Carbine cartridges, common | 20 loads | 0.8 lb | $12–$25 | As above |
+| AM-P03 | Hunting rifle cartridges | 20 loads | 1.2 lb | $25–$55 | As above |
+| AM-P04 | Heavy hunting cartridges | 20 loads | 1.7 lb | $40–$90 | As above |
+| AM-P05 | Shot cartridges | 25 loads | 2.5 lb | $12–$30 | As above |
 
 ## Equipment Compendium — reference boundaries
 

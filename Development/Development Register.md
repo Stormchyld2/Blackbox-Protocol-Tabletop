@@ -23,6 +23,9 @@ Single Integrated Development Plan register. Use this file for status and approv
 | OD-8 | Reconcile geography and organizations; no silent relocation |
 | OD-9 | Introductory adventures: Zero Day, Fractured Authority, Dead Air; manuscripts after setting freeze |
 | OD-10 | Review all proposed Campaign Management material on merits |
+| OD-11 (2026-12-17) | AM-P06 and AM-P07: the original masses, quantities and price ranges are approved exactly as restored in Inventory Rules |
+| OD-12 (2026-12-17) | ME-01: the detailed 57-row specialty ammunition pricing table is GM-only; players keep normal access to purchasing appropriate ammunition through the existing equipment procedures |
+| OD-13 (2026-12-17) | AM-P01 to AM-P05 are retained as historical archetypes only, consistent with the original supersession statement; not additional active stock; source records and provenance preserved |
 
 ## Candidate status
 
@@ -450,4 +453,4 @@ CGD-042 stays with setting development. All ten dependencies keep their primary 
 
 ## Targeted mechanical recovery, 2026-12-17
 
-Owner-directed recovery of mechanics approved 2026-11-25 in the original catalogue; no new mechanical decision. ME-02 arrow and bolt four-tier condition procedure (Combat, Advanced and Simulation only), AM-P06 and AM-P07 package records (Inventory Rules) and ME-01 57 specialty ammunition variant price bands (Equipment Catalogue, GM only) recovered. AM-P01 to AM-P05 remain an **unresolved owner decision**. Rules revision date 2026-12-17; freeze remains ACTIVE. Evidence and dispositions: [Migration Register](../Archive/Migration%20History/Migration%20Register.md#targeted-mechanical-recovery--me-01-me-02-am-p01-to-am-p07-2026-12-17). The mechanical migration is not declared complete.
+Owner-directed recovery of mechanics approved 2026-11-25 in the original catalogue; no new mechanical decision. ME-02 arrow and bolt four-tier condition procedure (Combat, Advanced and Simulation only), AM-P06 and AM-P07 package records (Inventory Rules) and ME-01 57 specialty ammunition variant price bands (Equipment Catalogue, GM only) recovered. AM-P01 to AM-P05 are retained as historical archetypes only (OD-13). AM-P06/P07 values approved (OD-11); the 57-row table is GM-only with normal player purchasing preserved (OD-12). Rules revision date 2026-12-17; freeze remains ACTIVE. Evidence and dispositions: [Migration Register](../Archive/Migration%20History/Migration%20Register.md#targeted-mechanical-recovery--me-01-me-02-am-p01-to-am-p07-2026-12-17). The mechanical migration is not declared complete.
