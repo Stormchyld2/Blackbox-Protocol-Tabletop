@@ -42,3 +42,7 @@ Establish the [Official Publications Rights Policy](Official%20Publications%20Ri
 ## Licensing email confirmation — owner confirmation 2026-12-17
 
 The owner expressly confirms **licensing@blackboxprotocol-ttrpg.com** is a valid, operational licensing and permissions email address. This supersedes earlier statements in this draft that mailbox setup or verification is pending. The address is approved for inclusion in official licensing and permissions notices, subject to the separate owner-controlled publication/release gate. No license is activated by this confirmation.
+
+## Publishing imprint decision — 2026-12-17
+
+**Owner-approved official publishing imprint: Cindrix Games.** This supersedes earlier references identifying the imprint simply as “Cindrix” for future Blackbox Protocol publication and licensing notices. **Cindrix** remains the broader master brand. **Jason Williams** remains the owner-designated personal legal rights holder; this imprint designation does not transfer ownership or create a separate legal entity. Licensing contact: **licensing@blackboxprotocol-ttrpg.com** (confirmed by owner). Existing historical wording is retained as a record, not current imprint guidance. External name/trademark clearance and any registration are separate future steps; no public release or rights grant is activated by this decision.
