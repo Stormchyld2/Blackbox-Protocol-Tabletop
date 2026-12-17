@@ -12,6 +12,12 @@ Established 2026-12-14 under IDP-01 and IDP-02 (owner decisions OD-1, OD-2, OD-5
 4. Indexes, audit notes and recovery copies never govern. They point to sources.
 5. Status (Approved, working canon, Proposed, held) and audience (public or GM only) are separate. Neither implies the other.
 
+## Owner-approved character naming continuity
+
+| Dr. Eleanor Vale (Looking Glass engineer) | Dr. Dorothy Bellamy | Owner-approved 2026-12-17; identity, 1921–1994 dates and history unchanged |
+
+This naming correction is distinct from the two separate Judith Vale replacements (Judith Ambler and Judith Amsel). Original names in decision/audit archives remain provenance, not active character identities.
+
 ## 2. Controlling source by subject
 
 | Subject | Controlling source | Supporting sources |
