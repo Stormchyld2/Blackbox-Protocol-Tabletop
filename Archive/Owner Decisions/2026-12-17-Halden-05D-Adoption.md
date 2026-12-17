@@ -7,7 +7,7 @@
 
 Owner explicitly approved full adoption and implementation of `History/GM-Classified/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md` as GM-classified canon: family roster, biographies, exact dates, ownership/trust model, corporate boards, institutional leadership, factions and historical incidents. Explicitly optional GM hooks remain optional. Earlier proposal labels are historical drafting labels, not current canon status. Approval does not imply earlier approval on the dates of original drafts.
 
-When 05D **explicitly supersedes** earlier history on the same subject, preserve the original passage and its provenance in `Archive/Superseded Items/`; do not delete or indiscriminately archive entire mixed documents. Preserve compatible earlier canon and update affected links. Unresolved contradictions remain owner decisions.
+When 05D **explicitly supersedes** earlier history on the same subject, preserve the original passage and its provenance in `Archive/Superseded Materials/Superseded History - 05D.md`; do not delete or indiscriminately archive entire mixed documents. Preserve compatible earlier canon and update affected links. Unresolved contradictions remain owner decisions.
 
 ## Earlier batch 1 decisions
 
