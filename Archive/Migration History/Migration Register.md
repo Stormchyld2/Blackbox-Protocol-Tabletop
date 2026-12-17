@@ -3651,3 +3651,11 @@ Source `SKILL-NOTES.md` (550 records) against Competencies, Advancement and Trai
 **Crafting and construction data.** 85 material packages: all 1,289 populated fields equal the source. 16 specialist tool candidates: equal except the source's software file-path references in availability. Recipe, material, discipline and construction-family identifiers: 90, 174 and 27, all present. The 45 unresolved package references are unresolved in the source itself (no package quantity); no estimate added.
 
 **Economy, survival, property, travel.** F17B/C, F18, F18C, F19, F19A, F19C, F19D, F20 to F20D, F22A to F22G compared by sentence. Unmatched sentences are software behaviour (stock sync, notifications, Android and browser features, test fixtures) or verification status text, excluded for the paper-only repository; the rule sentences checked (half-ration rule, Signal Lost market states, purchase limits, per-audience standing) are present in condensed wording.
+
+#### Phase 3 Group 5 (settlement, faction and GM procedures) (2026-12-17)
+
+**Compared.** F22A to F22G, F23, F23A, F24, F25, F26, F28 to F28B, Session Zero and GM-01 to GM-18, by sentence. Unmatched sentences are software and verification text (fixtures, notifications, Android and browser behaviour, test results), which the paper-only repository excludes. The rule sentences checked in F23, F24 and F28 (hidden events give no GM-only knowledge, simultaneous events, blocked events, era thresholds give eligibility only, people are never bought, Proposed procedures excluded from presets, module disable keeps event records) are present in condensed wording. GM-13 handouts, GM-14 and GM-16 are present.
+
+**Corrected.** The active GM-15 recovers and expands the source, so the original GM-15 (resolution desk reference, six worked examples and the example of play) is preserved verbatim as an inactive GM-only source record in `Game Master Rules.md`. No active text changed.
+
+**Not examined here.** The A2.2 scene and GM-02 danger labels are recorded under Groups 1 and 3.
