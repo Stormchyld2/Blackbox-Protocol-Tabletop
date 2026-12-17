@@ -38,3 +38,7 @@ Establish the [Official Publications Rights Policy](Official%20Publications%20Ri
 ## Owner identification and licensing contact — 2026-12-17
 
 **Owner declaration:** Jason Williams personally is the designated legal rights holder for Blackbox Protocol. **Publishing imprint:** Cindrix (publisher identity, not presumed separate legal owner). **Intended licensing contact:** licensing@blackboxprotocol-ttrpg.com; mailbox setup and operational verification pending. This supersedes earlier undecided-owner placeholders for drafting purposes only. Verify title/chain of rights for contributions, commissions and third-party assets before any public grant, filing or binding agreement. Do not publish the email as an active contact until verified. Final legal review and explicit owner release approval remain required.
+
+## Licensing email confirmation — owner confirmation 2026-12-17
+
+The owner expressly confirms **licensing@blackboxprotocol-ttrpg.com** is a valid, operational licensing and permissions email address. This supersedes earlier statements in this draft that mailbox setup or verification is pending. The address is approved for inclusion in official licensing and permissions notices, subject to the separate owner-controlled publication/release gate. No license is activated by this confirmation.
