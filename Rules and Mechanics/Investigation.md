@@ -24,7 +24,7 @@ Source: [Rules/World-Systems/F15A-Physical-Security-and-Entry.md](https://github
 
 # F15A — Physical Security and Entry
 
-Fictional tabletop reference. Companion to F15 (investigation and evidence), R02 (extended tasks), R03 (difficulty) and R04 (circumstance D20). **Status: mixed approval. Stage 1 task scope and retention of existing skills and competencies are owner-approved; detailed security grades, intervals, response values and other granular procedures remain proposed, playtest required.** This is the procedure for getting past locks, alarms, guards and walls in the game. It is an abstraction for storytelling. It describes no real lock, alarm or building system, gives no technical method, and implies nothing about real-world security.
+Fictional tabletop reference. Companion to F15 (investigation and evidence), R02 (extended tasks), R03 (difficulty) and R04 (circumstance D20). **Status: mixed approval. Stage 1 task scope and retention of existing skills and competencies are owner-approved; the security grade tables are activated by owner decision D1 and the response times are optional GM guidance by owner decision D3 (both 2026-12-17); the remaining granular values stay proposed, playtest required.** This is the procedure for getting past locks, alarms, guards and walls in the game. It is an abstraction for storytelling. It describes no real lock, alarm or building system, gives no technical method, and implies nothing about real-world security.
 
 It adds no new die, pool or track. It uses D100 checks, the R03 ladder, R02 extended tasks and the optional R04 circumstance die.
 
@@ -36,14 +36,14 @@ It adds no new die, pool or track. It uses D100 checks, the R03 ladder, R02 exte
 - **Consequences, not punishment.** A failed attempt costs something declared in advance. Characters are never hurt by a failed lock check; harm comes from the situation (a guard, a fall) under F12 and F13.
 - **Law and conscience are separate from mechanics.** Whether a character *may* enter is F16A. This file says whether they *can*.
 
-## Resolving a barrier (Proposed, 2026-12-13; playtest required)
+## Resolving a barrier (Proposed 2026-12-13; step 4 and the grade reference follow owner decision D1, 2026-12-17; playtest required)
 
-The security grade scale (Security grades, below) is an optional Proposed reference; this procedure stands without it, with difficulty chosen from the fiction.
+**Owner decision D1 (2026-12-17).** The GM chooses the security grade (Security grades, below) from the fictional circumstances. Once chosen, the grade sets the difficulty modifier, the success target and the time interval used in step 4.
 
 1. The players state what they want to get past and what success gives them.
 2. The GM states what failure will cost (time, noise, a damaged tool, lost trust or a response from people present) before any roll.
 3. If the outcome is certain or impossible, say so without rolling.
-4. Otherwise roll one D100 check on the relevant existing skill at an R03 difficulty chosen from the fiction, with existing competency modifiers. A barrier that needs sustained work uses an R02 extended task (targets 3, 6 or 10).
+4. Otherwise roll one D100 check on the relevant existing skill, chosen by the actual task under the Stage 1 task-scope ruling, at the difficulty the grade sets, with existing competency modifiers. A barrier that needs sustained work uses an R02 extended task with the grade's progress target (3, 6 or 10) and interval.
 5. Guards and witnesses are handled through F16 and F12. Legal consequences are F16A.
 6. Essential information always has another route (F15).
 
@@ -51,11 +51,11 @@ The security grade scale (Security grades, below) is an optional Proposed refere
 
 Use Mechanics for mechanical systems, Electronics for physical electronic systems, Computing for software authorization, Search for observable inspection, Surveillance for monitoring, Research for risk evaluation, Leadership for protective-service coordination and Resource Management for contracted resources and administration. Select by actual task, not highest percentage. Existing EQ-052 alternative-skill wording is a separate unresolved equipment concordance question; this scope ruling does not silently change it. Existing professional competencies P-045–P-050 and P-105–P-106 retain their catalogue scopes, prerequisites and governing skills. P-046 clearance administration remains Research. No new skill, competency ID or bonus. Authorization remains separate from ability. Detailed grade values and other granular numerical proposals remain subject to their existing review status.
 
-## Security grades (Proposed, restored 2026-12-17; playtest required)
+## Security grades (owner-approved activation D1, 2026-12-17; playtest required)
 
-*Restoration note (2026-12-17).* Restored from the source at `c7802a9`; the wording is unchanged except that references to source section numbers now name the heading. Status: Proposed, playtest required.
+*Restoration note (2026-12-17).* Restored from the source at `c7802a9`; the wording is unchanged except that references to source section numbers now name the heading. Status: owner-approved activation (D1), playtest required.
 
-The owner has not decided whether the grades drive the procedure above (decision D1). The GM may take difficulty, target and interval from the grade; the procedure above stands without it.
+**Owner decision D1 (2026-12-17).** The GM chooses the grade from the fictional circumstances; the grade then sets the difficulty modifier, the progress target and the interval. Resolution stays the existing D100 check, R03 ladder and R02 extended task. The existing R02 rules support targets 3, 6 and 10 and the progress values used here, so no new accumulation procedure is added. Status: playtest required.
 
 A **grade** (0 to 4) sums up how serious the barrier is. The GM chooses it from the fiction.
 
@@ -73,7 +73,7 @@ A character without the right tools takes **−20**; if the tools are plainly ab
 
 *Restoration note (2026-12-17).* Restored from the source at `c7802a9`; the wording is unchanged except that references to source section numbers now name the heading. Status: Proposed, playtest required.
 
-Casual detection and noise refer to the detection tables, which stay in the source record below pending decisions D2 and D3.
+Casual detection and noise refer to the Detection and response tables above.
 
 When a character breaks something instead of bypassing it:
 
@@ -93,11 +93,37 @@ Breaching is always **loud**: every interval counts as noise, and Casual detecti
 
 **Critical failure** on a bypass check is a declared setback: the mechanism is jammed (the grade rises by one for further attempts by that method) or a tool is spoiled (one use consumed from the kit). Pushing (R02) works as written and is the way to keep trying a jammed mechanism: the second failure costs the declared consequence.
 
+## Detection and response (Proposed; response times are optional GM guidance, owner decision D3, 2026-12-17; playtest required)
+
+*Restoration note (2026-12-17).* Restored from the source at `c7802a9`; the wording is unchanged except that references to source section numbers now name the heading. Section D2 and D3 additions are marked.
+
+When the party is entering a situation with detection, the GM chooses **detection** and **response** from the tables and declares them before the attempt (R02 requires consequences stated up front).
+
+| Detection | What notices | Defeating it |
+|---|---|---|
+| **None** | Nothing | n/a |
+| **Casual** | Neighbors, a distant guard, a barking dog | Stealth against Search; waiting for a quiet moment |
+| **Local alarm** | A siren or bell that carries to anyone nearby | Electronics, standard to challenging, one interval to silence or bypass |
+| **Monitored alarm** | A signal sent to a remote service | Electronics, challenging to difficult; or cut power or the link, which is itself an event the service may notice |
+| **Active watch** | A guard or camera operator who may be looking | Stealth opposed by Search; the watcher gets a reaction each round |
+
+**Optional GM guidance (owner decision D3, 2026-12-17).** The times in the Response table are ranges the GM may use. They are not mandatory universal schedules: actual response depends on staffing, location, communications, available resources and the fictional circumstances, and the Stage 1 ruling against universal response timetables stands.
+
+| Response | Arrives in *(P)* | Notes |
+|---|---|---|
+| **Siren only** | none | Nearby people are alerted; no one is coming |
+| **Owner or neighbor** | 10 to 20 minutes | May come to look rather than to intervene |
+| **Security patrol** | 8 to 15 minutes | Arrives armed only if the fiction says so |
+| **On-site guards** | 2 to 5 minutes | Already inside the compound |
+| **Police or emergency dispatch** | 10 to 20 minutes in populated areas, much longer or never in remote or collapsed areas | Era and setting matter (F19, F24); in Dead Zone settings there is often no dispatch at all |
+
+**Triggering.** Detection is tripped by (a) a declared failure of the check that was meant to defeat it, (b) an R04 circumstance roll of 1 to 3 (major complication) when the GM has declared a die for the scene, or (c) a critical failure on any check made while inside its reach. A minor complication (4 to 7) costs extra time, a tool use, or a delay of one interval. Nothing is tripped by a success. **Alert causality (owner decision D2, 2026-12-17).** Detection is tripped only where the situation has a detection type that could plausibly notice the attempt. With detection None, or where nothing plausible is watching, a failure or critical failure costs time, a tool use or a complication but trips nothing. The R04 die is optional and the GM may omit it (R04).
+
 ## Worked example, physical entry (Proposed, restored 2026-12-17; playtest required)
 
 *Restoration note (2026-12-17).* Restored from the source at `c7802a9`; the wording is unchanged except that references to source section numbers now name the heading. Status: Proposed, playtest required.
 
-The example uses grade 2 and the bypass numbers from Security grades above. Its terms local alarm and owner are descriptive; the detection and response tables stay in the source record pending decisions D2 and D3.
+The example uses grade 2 and the bypass numbers from Security grades above, and the local alarm and owner from the Detection and response tables above.
 
 A character in a rural county office needs a records cabinet (grade 2, challenging −10, target 6, interval 1 minute, lock pick set) in a building with a **local alarm** and an **owner** who lives a few minutes away. Mechanics is 55, so the target is 55 − 10 = 45 (a friend watching the street is not a contribution to the check and gives no bonus). Rolls: strong (+2), standard (+1), failure (0), standard (+1), strong (+2): progress 6 in five intervals, five minutes. The GM did not call for an R04 die, so no alarm sounded. The character took five minutes and there is no clue gated behind the cabinet because the same record is available from the clerk if asked politely (F15).
 
@@ -107,7 +133,7 @@ Source: [Rules/World-Systems/F15B-Technology-Intrusion.md](https://github.com/St
 
 # F15B — Technology Intrusion
 
-Fictional tabletop reference. Companion to F15A (physical security), F15 (investigation), R02 (extended tasks), R03 (difficulty), R04 (circumstance D20) and the Computing, Electronics and Communications skills. **Status: mixed approval. The Stage 1 three-state alert scope and fictional causality are owner-approved; detailed grade values, intervals, numerical alert effects and other granular procedures remain proposed, playtest required.** This is the procedure for getting into, reading, changing or shutting down a computer system, a radio network or an electronic control in the game. It is a storytelling abstraction. It names no real software, vulnerability or technique, contains no instructions, and implies nothing about real-world computer systems.
+Fictional tabletop reference. Companion to F15A (physical security), F15 (investigation), R02 (extended tasks), R03 (difficulty), R04 (circumstance D20) and the Computing, Electronics and Communications skills. **Status: mixed approval. The Stage 1 three-state alert scope and fictional causality are owner-approved; the system grade tables are activated by owner decision D1, alert escalation and reduction follow owner decision D2, and response times are optional GM guidance by owner decision D3 (all 2026-12-17); the remaining granular values stay proposed, playtest required.** This is the procedure for getting into, reading, changing or shutting down a computer system, a radio network or an electronic control in the game. It is a storytelling abstraction. It names no real software, vulnerability or technique, contains no instructions, and implies nothing about real-world computer systems.
 
 It adds no die, pool or track beyond one three-step **alert** marker. Everything else is D100 checks, R02 extended tasks, the R03 ladder and the optional R04 die.
 
@@ -122,17 +148,17 @@ It adds no die, pool or track beyond one three-step **alert** marker. Everything
 ## Stage 1 owner ruling — alert scope
 Retain Quiet, Noticed and Locked down as the only three alert states. A transition requires a plausible fictional detection or institutional response; a failed check alone does not establish detection where no relevant monitoring, witness or response exists. Resolve one event once, not separate duplicate site and system escalation for the same consequence. Record the actual scope and available response; no new alert pool or universal response timetable. Existing numerical effects and detailed grade/interval proposals remain at their existing review status. P-105 and P-106 remain authorized defensive competencies; F09 governs their use and nonstacking.
 
-## Resolving an intrusion (Proposed, 2026-12-13; playtest required)
+## Resolving an intrusion (Proposed 2026-12-13; grade and Noticed −10 follow owner decisions D1 and D2, 2026-12-17; playtest required)
 
-Use the barrier procedure above with the fitting existing skill (Computing, Electronics or Communications). The alert state starts at Quiet. When the fiction gives a plausible detection or response, move it one step, to Noticed and then Locked down. A failed check alone does not move it. While Locked down, that way in is closed until the situation changes; essential information keeps another route. No numerical alert modifier applies.
+Use the barrier procedure above with the fitting existing skill (Computing, Electronics or Communications), taking difficulty, target and interval from the system grade (System grades, below; owner decision D1, 2026-12-17). The alert state starts at Quiet. When the fiction gives a plausible detection or response, move it one step, to Noticed and then Locked down. A failed check alone does not move it. While Locked down, that way in is closed until the situation changes; essential information keeps another route. At Noticed, the next foothold or objective check takes −10 (owner decision D2, 2026-12-17; see Alert).
 
 **Alert states (Proposed 2026-12-13, retained under D-P2-07; playtest required).** Noticed means someone able to respond is aware and checking; the way in stays open, and the next plausible detection moves the state to Locked down. The GM returns the state to Quiet only when the fiction removes the cause, and records why.
 
-## System grades (Proposed, restored 2026-12-17; playtest required)
+## System grades (owner-approved activation D1, 2026-12-17; playtest required)
 
-*Restoration note (2026-12-17).* Restored from the source at `c7802a9`; the wording is unchanged except that references to source section numbers now name the heading. Status: Proposed, playtest required.
+*Restoration note (2026-12-17).* Restored from the source at `c7802a9`; the wording is unchanged except that references to source section numbers now name the heading. Status: owner-approved activation (D1), playtest required.
 
-The owner has not decided whether the grades drive the procedure above (decision D1).
+**Owner decision D1 (2026-12-17).** The GM chooses the grade from the fictional circumstances; the grade then sets the difficulty modifier, the progress target and the interval. Resolution stays the existing D100 check, R03 ladder and R02 extended task; no new accumulation procedure is added. Status: playtest required.
 
 A **grade** (0 to 4) describes how well a system resists. The GM chooses it from the fiction.
 
@@ -163,16 +189,31 @@ Progress follows R02: critical success +4, exceptional +3, strong +2, standard +
 
 Each interval costs **real fictional time**. The F11 clock advances by the intervals used. A character who does not have the time can try to rush: −10 or worse, declared before the roll.
 
-## Defence: notice, trace and recover (Proposed, restored 2026-12-17; playtest required)
+## Alert (owner-approved D2 and D3, 2026-12-17; numerical effects playtest required)
+
+*Restoration note (2026-12-17).* Restored from the source at `c7802a9`; the wording is unchanged except that references to source section numbers now name the heading. The critical-failure and R04 triggers and the defender-response wording carry the owner's D2 and D3 adjustments, marked in the text.
+
+The one new marker is the system's **alert**, tracked per system by the GM:
+
+| Alert | Meaning | Effect |
+|---|---|---|
+| **Quiet** | No one has noticed | None |
+| **Noticed** | An administrator or automated tool has seen something odd | The next foothold or objective check takes −10; a defender may begin to respond |
+| **Locked down** | The system has cut access and called for help | The character is out; a new foothold needs a changed approach (a different credential, physical access or waiting out the lockdown) |
+
+The alert can rise one step when (a) a foothold or objective check is an ordinary failure *and* active monitoring (grade 3 or 4, or a grade 2 with an administrator on duty) could plausibly notice it, (b) a critical failure or (c) an R04 circumstance roll of 1 to 3 comes up during the intrusion (when the GM has declared a die for the scene) *and* the system has a plausible way to detect it. It does not rise on a success. Failures against a system with no active monitoring cost time but not alert. **Alert causality (owner decision D2, 2026-12-17).** A failed check does not automatically raise the alert: a plausible detection or response must notice it. A critical failure may add complications (lost time, a spoiled tool, evidence), but it raises the alert only where a plausible detection mechanism exists.
+
+**Defender response (optional GM guidance, owner decision D3, 2026-12-17; not a mandatory universal schedule, and actual response depends on staffing, location, communications, available resources and the fictional circumstances)** follows the alert: *Noticed* means a response in 30 minutes to a few hours; *Locked down* means a response in minutes if someone is on duty, or by the next shift if not. Remote, collapsed or understaffed settings stretch these times (F19, F24).
+
+## Defence: notice, trace, reduce alert and recover (Proposed; reduce alert owner-approved D2, 2026-12-17; playtest required)
 
 *Restoration note (2026-12-17).* Restored from the source at `c7802a9`; the wording is unchanged except that references to source section numbers now name the heading. Status: Proposed, playtest required.
-
-The source bullet "Reduce alert" is not restored here: whether a defender's check can lower the alert is decision D2, and the bullet stays in the source record below.
 
 A character on the defending side (an administrator, responder or technician) uses the same checks:
 
 - **Notice**: Computing, challenging for a monitored system, standard when the intrusion is blunt, to realize something happened.
 - **Trace**: R02 extended task, Computing or P-105, target 3 at grade 1 to 2 systems, target 6 at 3 to 4. Success identifies the access path and roughly when; it does not identify a person without further F15 work.
+- **Reduce alert**: a successful check by a defender with the right authority and tools moves the alert back one step; a standard success restores *Noticed* to *Quiet* once the cause is understood, and a *Locked down* system returns to *Noticed* after the cause is resolved, usually at least an hour later. **Owner decision D2 (2026-12-17):** the check or action must address the underlying cause.
 - **Recover**: restoring altered records or controls uses the same grade difficulty; the target is the same as the intrusion's progress target.
 
 ## Evidence and consequences (Proposed, restored 2026-12-17; playtest required)
@@ -197,7 +238,7 @@ Source: [Rules/World-Systems/F15C-Infiltration-and-Heist.md](https://github.com/
 
 # F15C — Infiltration and Heist Subsystem
 
-Fictional tabletop reference. Companion to F15A (physical security), F15B (technology intrusion), F15 (investigation), F16A (law), F11A (standard actions) and F12 (chases). **Status: optional working procedure, proposed and playtest required; the referenced Stage 1 security scope and alert-state causality are owner-approved.** It strings the pieces of F15A and F15B into one planned operation: getting a person or a team into a protected place, getting something or someone out, and leaving. It is a storytelling structure for a scene or session. It describes no real operation and gives no technique. It adds no die and no new pool beyond the site's **alert** (F15B) and a short preparation list.
+Fictional tabletop reference. Companion to F15A (physical security), F15B (technology intrusion), F15 (investigation), F16A (law), F11A (standard actions) and F12 (chases). **Status: optional working procedure, playtest required; the referenced Stage 1 security scope and alert-state causality are owner-approved, and the preparation procedure (+5 per entry, combined +10 cap with helpers), the Noticed −10 and the fallback, free advantage and worked example are owner-approved by decision D4 (2026-12-17).** It strings the pieces of F15A and F15B into one planned operation: getting a person or a team into a protected place, getting something or someone out, and leaving. It is a storytelling structure for a scene or session. It describes no real operation and gives no technique. It adds no die and no new pool beyond the site's **alert** (F15B) and a short preparation list.
 
 ## 1. Principles
 
@@ -209,14 +250,47 @@ Fictional tabletop reference. Companion to F15A (physical security), F15B (techn
 
 **Stage 1 alert clarification:** apply F15B's owner-approved three-state scope and fictional causality. No duplicate escalation for the same event; no automatic detection in the absence of a plausible cause. No new skill or bonus.
 
-## Running an operation (Proposed, optional, 2026-12-13; playtest required)
+## Running an operation (optional; Proposed 2026-12-13; step 4 follows owner decision D4, 2026-12-17; playtest required)
 
 1. Agree the goal and what happens if the team withdraws.
 2. The players state their plan and preparation.
 3. The GM lists a few beats (approach, entry, objective, exit), each resolved by one lead check or one barrier or intrusion task.
-4. Preparation that really changes circumstances may lower the R03 difficulty of the affected beat by one step (Proposed 2026-12-13, retained under D-P2-07). It does not stack and never guarantees success.
+4. Each qualifying preparation entry gives +5 on checks for the one beat it applies to; preparation and helpers share a combined +10 cap (Preparation, below; owner decision D4, 2026-12-17). Preparation does not also lower the difficulty, and never guarantees success.
 5. A failure adds a complication and leaves another way forward. Alert states follow the intrusion procedure.
 6. Afterwards apply F16A, F23 and F24.
+
+## Preparation (owner-approved D4, 2026-12-17; playtest required)
+
+*Restoration note (2026-12-17).* Restored from the source at `c7802a9`; the wording is unchanged except that references to source section numbers now name the heading.
+
+Recon and planning produce **preparation entries**. Each entry is a specific, true piece of knowledge or resource that applies to **one named beat**:
+
+| Entry | Example | Earned by |
+|---|---|---|
+| **Information** | Guard rotation, floor plan, wiring diagram, the right door | A recon success (Search, Surveillance, Research, Streetwise, F16) that yields a specific answer |
+| **Access** | A key, a code, a uniform, an invitation, an unlocked window | A social check, a trade, a recon success, an obtained item |
+| **Tool** | The right kit for the grade (F15A, F15B) | Equipment (F17) |
+| **Distraction** | A call, a delivery, an alarm elsewhere | A planned action that needs its own check |
+
+Each entry gives **+5** on checks for the one beat it applies to (the same cap as helpers, R02: preparation and helpers together never exceed **+10** on a single check). An entry that does not fit the beat gives nothing. An entry can be lost: a changed routine, a replaced lock, a leak. The GM says when an entry is stale and why, ideally before the check.
+
+## Execution: beats (owner-approved D4, 2026-12-17; playtest required)
+
+*Restoration note (2026-12-17).* Restored from the source at `c7802a9`; the wording is unchanged except that references to source section numbers now name the heading. Alert wording carries the owner's D2 adjustments, marked in the text.
+
+A **beat** is one stage of the operation with a clear goal and a lead character. The GM sets **3 to 6 beats**: for example *approach, entry, the objective, the exit*. For each beat:
+
+1. **State the obstacle** (a barrier, a watcher, a system, a crowd) and which parts of F15A, F15B or the social rules apply.
+2. **The lead** for that beat makes **one check** with the relevant skill and the R03 difficulty the obstacle sets. If the obstacle is a barrier or a system with a progress target, use the F15A or F15B extended task for that beat.
+3. **Others contribute**: help (F11A, up to +10 total with preparation), distraction, cover. A contribution that needs its own risk is its own check.
+4. **Result.**
+   - **Strong or better**: the beat succeeds cleanly and the team gains one **free advantage** for the next beat (+5 on its check, counts toward the +10 cap).
+   - **Standard**: the beat succeeds.
+   - **Failure**: the beat succeeds only with a **cost** the GM names before the roll (time, noise, a tool, a witness, one point of the site's alert where the site could plausibly detect the team). Or the team takes the **fallback** (see Fallback and abort).
+   - **Critical failure**: a complication the team must deal with before moving on, and, where the site has a plausible way to detect the team, the site's alert rises by one step (F15B; owner decision D2, 2026-12-17).
+5. **The R04 die** (optional) may be used once per beat for outside events when the GM declared it.
+
+**Alert.** The site tracks **Quiet, Noticed, Locked down** as in F15B. It rises only where the site has plausible detection or response: on monitored failures that the monitoring could plausibly notice, and on critical failures or R04 major complications that a detector could notice (owner decision D2, 2026-12-17). At *Noticed*, the next beat takes **−10**. At *Locked down*, the team cannot continue as planned: use the fallback or leave.
 
 ## Roles (Proposed, restored 2026-12-17; playtest required)
 
@@ -235,11 +309,9 @@ Roles are conveniences, not classes. Any character can do any job; the roles nam
 
 A role is not required. A team of two covers multiple roles. A character with no role has no fixed duty and may help (F11A).
 
-## Fallback and abort (Proposed, restored 2026-12-17; playtest required)
+## Fallback and abort (owner-approved D4, 2026-12-17; playtest required)
 
-*Restoration note (2026-12-17).* Restored from the source at `c7802a9`; the wording is unchanged except that references to source section numbers now name the heading. Status: Proposed, playtest required.
-
-The interaction of the fallback bonus with the preparation cap belongs to decision D4.
+*Restoration note (2026-12-17).* Restored from the source at `c7802a9`; the wording is unchanged except that references to source section numbers now name the heading. Status: owner-approved (D4), playtest required.
 
 At the plan stage the team names a **fallback**: what they do if a beat fails or the alert reaches Locked down. A fallback can be *abort and leave*, *switch to the loud route*, *drop the objective and extract the team* or *negotiate*. Using the fallback has a cost but never a penalty beyond what the fiction says. Teams that name a fallback gain **+5** on the first beat made *after* the fallback is triggered *(P)*.
 
@@ -247,13 +319,19 @@ At the plan stage the team names a **fallback**: what they do if a beat fails or
 
 *Restoration note (2026-12-17).* Restored from the source at `c7802a9`; the wording is unchanged except that references to source section numbers now name the heading. Status: Proposed, playtest required.
 
-The reference to F15A detection points to the detection tables, which stay in the source record below pending decisions D2 and D3.
+The reference to F15A detection points to the Detection and response tables in F15A above.
 
 - **Leaving unseen**: Stealth against the site's watchers (F15A detection), as a beat.
 - **Leaving fast**: a chase (F12): the quarry's skill against the pursuers' Vehicle Operation, Athletics or Animal Husbandry. A road or hideout the team prepared can give +5 to the first chase check.
 - **What it costs**: items taken or left, evidence left behind (F15, F15B Evidence and consequences), witnesses, faction reactions (F23), legal consequences (F16A).
 - **Stress.** A heist's tense moments are distinct pressure events (F14A) at low or moderate intensity; the GM calls for a check only for moments that truly qualify, not for the whole operation.
 
+
+## Worked example, operation (owner-approved D4, 2026-12-17; playtest required)
+
+*Restoration note (2026-12-17).* Restored from the source at `c7802a9`; the wording is unchanged except that references to source section numbers now name the heading.
+
+A three-person team needs a signed inspection record from a contractor's depot (grade 2 barrier with a local alarm, grade 2 office computer, no active guards at night). Recon gives two preparation entries: *the night janitor's schedule* (information, applies to the entry beat) and *the records cabinet's key location* (access, applies to the objective beat). Plan: four beats (approach, entry, objective, exit); fallback: leave through the loading bay. Beat 1 approach, Stealth against Search at standard (Stealth 50, +5 information): standard success. Beat 2 entry, F15A grade 2 lock at challenging (Mechanics 55 − 10 + 5 information = 50), six progress: a six-interval attempt with one failure costs a few minutes, no alert. Beat 3 objective: the key access makes the cabinet routine (access entry ends the need for a check); the office computer needs F15B at grade 2 only for a second record. Beat 4 exit: unseen; the team leaves with the record and no alert. The GM notes the same fact can be obtained from the junior employee if the team approaches fairly (F15).
 ---
 
 # GM-06 — Investigation and Evidence GM Tables
@@ -300,7 +378,7 @@ The reference to F15A detection points to the detection tables, which stay in th
 
 ## Original F15A, F15B and F15C (source records, Proposed, inactive)
 
-**Source records, not active rules.** Recovered verbatim 2026-12-17 under OD-19 from `Rules/World-Systems/F15A-Physical-Security-and-Entry.md`, `F15B-Technology-Intrusion.md` and `F15C-Infiltration-and-Heist.md` in `Stormchyld2/Blackbox-Protocol` at `c7802a9` (heading levels adjusted; each file's "Acceptance" section, a software test reference, is not carried). Their own status is mixed: the Stage 1 task scope and the retention of existing skills and competencies are owner-approved, and the detailed grades, intervals and response values are Proposed, playtest required. They are abstract fictional procedures and name no real method. The procedures above, written 2026-12-13 as Proposed stand-ins, stay in place; which set is to be active is an owner decision, not made here.
+**Source records, not active rules.** Recovered verbatim 2026-12-17 under OD-19 from `Rules/World-Systems/F15A-Physical-Security-and-Entry.md`, `F15B-Technology-Intrusion.md` and `F15C-Infiltration-and-Heist.md` in `Stormchyld2/Blackbox-Protocol` at `c7802a9` (heading levels adjusted; each file's "Acceptance" section, a software test reference, is not carried). Their own status is mixed: the Stage 1 task scope and the retention of existing skills and competencies are owner-approved, and the detailed grades, intervals and response values are Proposed, playtest required. They are abstract fictional procedures and name no real method. Under the owner decisions D1 to D4 of 2026-12-17, the grade tables, alert, response-time guidance, preparation, beats, fallback and worked examples are now active in the sections above, with the D2 and D3 adjustments marked there. The source wording here is unchanged and is the reference for them. Material still only here: the "Many ways in" principle, the three parts of a security situation, the skills table and routes (the Stage 1 task-scope ruling governs skill choice, not the source's "whichever is higher" wording), the F15C five phases, the F15C free-advantage and alert wording before the D2 adjustment, and each file's judgment-call register.
 
 ### Original — F15A — Physical Security and Entry
 
