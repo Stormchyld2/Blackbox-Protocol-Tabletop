@@ -3666,7 +3666,7 @@ Owner authorization OD-19 (bounded implementation authority, six items). The own
 
 | Item | Discrepancy | Authority and evidence | Correction | Disposition |
 |---|---|---|---|---|
-| 1 O-234 | Block missing from `Occupations.md` though its package existed | Source `OCCUPATION-INDEX.json` profile is valid; no exclusion or supersession found. Owner approval of the profile is not documented | Hazardous Materials Technician block restored verbatim (Q9, V5) | Resolved (source-authored; approval undocumented) |
+| 1 O-234 | Block missing from `Occupations.md` though its package existed | Source `OCCUPATION-INDEX.json` profile is valid; no exclusion or supersession found. Owner approval of the profile is not documented | Hazardous Materials Technician block restored verbatim (Q9, V5) | Resolved (source-authored; owner-approved 2026-12-17, OD-20) |
 | 2 Seventeen family corrections | Proposed reassignments awaiting judgment | Examined individually against family definitions and each competency's evidence | 16 accepted and recorded in a table in `Competency Assessment Approval.md`; originals kept as inactive provenance. SL-G-014 (16 to 12) not accepted: family 16 retained by owner decision (follow-up below). G-100 not reopened | Resolved |
 | 3 GM-02 labels | Original used Dangerous/Severe; active text uses Manageable/Serious/Grave | Both sets are qualitative with no number, roll or threshold | Four broken anchors fixed; original GM-02 record annotated as wording-only. No mechanic changed | Resolved |
 | 4 EQ-101/102 | Notes said near and far at −20 | F12A (Combat): bow engaged −20, near +0, far −20; crossbow engaged −10, near +0, far −20 | Notes corrected; original wording kept as inactive provenance; no other active file conflicted | Resolved |
@@ -3821,3 +3821,15 @@ Naming differences for owner disposition (not resolved by assumption): FW-014 fe
 #### Unchanged
 
 PP-029 classifications stay as recorded until individually approved. No SRD, History, Worldbuilding or character sheet file was touched. Phase 7 is not complete.
+
+### OD-20 owner approvals — 2026-12-17
+
+Explicit owner approvals of 2026-12-17 (10:22), recorded as OD-20. The owner decided; the verification below is my implementation finding.
+
+| Approval | Implementation | Verification |
+|---|---|---|
+| O-234 profile approved as verified in the Phase 7 preparation report | Approval line added to the block in `Occupations.md`. Alternative skill Endurance, experience, credentials, authority, specialist training, resource-familiarity advantage, package P-074 III, G-168 II, G-167 II, primary allocation (total 100) and baseline CDR 4,700 are unchanged. The OD-18 Proposed practice records for O-234 in `Advancement and Training.md` keep their own status | Block compared with the source profile before and after; CDR recomputed (3,500 + 600 + 600) |
+| FW-014 mechanical feed Break-action, "chambers" descriptive; FW-023 and FW-024 Belt box, "belt-fed" descriptive | Stated in a note under the firearm table in `Combat.md`; the Feed cells were not changed | Capacity, reload cost and statistics for the three models unchanged |
+| Four descriptive columns for all 24 models (profile basis, range bands, reload, handling); no rapid-fire column | Added to the active firearm table in `Combat.md`; the 2026-11-30 approval notation and the playtest requirement are carried in a note and in the source record | All 24 rows: first seven columns identical to before; bands equal the F12A class range table; reload equals the feed table; handling equals the one-hand, two-hand and Heavy rules; profile basis matches the (P) marking; capacity equals the source |
+
+No genuine conflict found. The earlier "owner approval pending" statements for O-234 and the "awaiting approval" statements for the firearm columns above are superseded by this record.

@@ -7838,6 +7838,7 @@ The Q and V references identify the checks above. An omitted entry grants no new
 - **Authority** — Authority to evacuate areas or control hazardous materials incidents exists only through a functioning agency.
 - **Specialist training** — Radiological response, weapons of mass destruction or industrial plant safety require separately documented training.
 - **Advantage** — resource familiarity — Recognizing hazardous materials from placards, container types, labels and visible reactions at incident scenes. Identification only where obvious; unknown substances are treated as hazardous until tested.
+- **Approval** — owner-approved 2026-12-17 (OD-20); the profile is the source profile as recovered and verified, unchanged.
 
 #### O-235 · Disaster Relief Coordinator (Q9, V1)
 

@@ -249,3 +249,10 @@ Baseline `5549203`. Sets A and B (215 Core products, 181 Dead Zone IDs) were alr
 - Changed: `Investigation.md` (F15A to F15C restoration as Proposed), Migration Register (D1 to D4, O-234 and firearm packages), Freeze Record, Development Log.
 - Verified: every restored section equals its source after heading references; four firearm columns equal F12A for all 24 models; links in the edited file resolve; no approved text replaced.
 - Outstanding: D1 to D4; firearm naming; O-234 approval; OD-18 source confirmation; Phase 6 deferred. Phase 7 not complete.
+
+## 2026-12-17 — OD-20 owner approvals
+
+- Authorized: owner approvals of 2026-12-17 (10:22), recorded as OD-20.
+- Changed: `Occupations.md` (O-234 approval line), `Combat.md` (four columns, naming note), Development Register, Freeze Record, Migration Register, Development Log.
+- Verified: O-234 block against the source and CDR 4,700; all 24 firearm rows (existing columns unchanged, new columns equal F12A and the source).
+- Outstanding: D1 to D4 (F15A to F15C); OD-18 source confirmation; remaining PP-029 classifications; Phase 6 deferred. Phase 7 not complete.
