@@ -7830,6 +7830,15 @@ The Q and V references identify the checks above. An omitted entry grants no new
 - **Specialist training** — Camp management, protection work or medical relief require separately documented training.
 - **Advantage** — professional contact — A former field coordinator from the aid agency the worker served with, who knows which relief groups still operate in the region. Information and introductions only; no supplies, funding or agency authority.
 
+#### O-234 · Hazardous Materials Technician (Q9, V5)
+
+- **Alternative skills** — Endurance — Hazardous materials technicians working long operations in heavy protective equipment legitimately emphasize endurance.
+- **Experience** — Documented service on a hazardous materials response team with incident and training records.
+- **Credentials** — Hazardous materials technician certification and medical monitoring records recorded separately with expiry.
+- **Authority** — Authority to evacuate areas or control hazardous materials incidents exists only through a functioning agency.
+- **Specialist training** — Radiological response, weapons of mass destruction or industrial plant safety require separately documented training.
+- **Advantage** — resource familiarity — Recognizing hazardous materials from placards, container types, labels and visible reactions at incident scenes. Identification only where obvious; unknown substances are treated as hazardous until tested.
+
 #### O-235 · Disaster Relief Coordinator (Q9, V1)
 
 - **Alternative skills** — Persuasion — Relief coordinators who negotiate donations and calm shelter residents rely on persuasion.
