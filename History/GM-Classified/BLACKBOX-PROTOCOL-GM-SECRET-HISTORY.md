@@ -76,7 +76,7 @@ The earliest work is deliberately unglamorous: redundant records, transport prio
 
 **Dr. Tomas Aranda — logistics and public-health specialist, Philippines.** Participates through allied technical exchanges and advocates for local control, community-level redundancy, and respect for national sovereignty. His contributions demonstrate that continuity planning is not solely an American project. He is not a representative of a secret Philippine national program.
 
-These figures are **fictional**, not people who existed in real history. The identities, biographies, historical roles and disclosure classification of Vale, Ellison, Saye and Aranda are approved (owner decision, 2026-12-14). Approval does not extend to further biography or new historical relationships, which need their own approval.
+These figures are **fictional**, not people who existed in real history. The identities, biographies, historical roles and disclosure classification of Bellamy, Ellison, Saye and Aranda are approved (owner decision, 2026-12-14). Approval does not extend to further biography or new historical relationships, which need their own approval.
 
 ## 3.2 The Blackbox Architecture, 1970–1990
 
