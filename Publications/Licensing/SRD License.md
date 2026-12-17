@@ -13,3 +13,7 @@ The owner reconfirmed CC BY 4.0 as the **sole planned** SRD license. The earlier
 ## Identified licensor — owner declaration 2026-12-17
 
 Designated licensor and attribution rights holder for the proposed Blackbox SRD: **Jason Williams**, personally, subject to verification of underlying rights and third-party contributions. Publisher/imprint: **Cindrix**. Proposed contact: **licensing@blackboxprotocol-ttrpg.com** (not yet verified operational; do not publish as active). In the draft notice above, replace the rights-holder placeholder with Jason Williams when preparing the final owner-review copy; version, year, exact release URL and content scope remain pending. This is not an operative CC BY grant.
+
+## Licensing email confirmation — owner confirmation 2026-12-17
+
+The owner expressly confirms **licensing@blackboxprotocol-ttrpg.com** is a valid, operational licensing and permissions email address. This supersedes earlier statements in this draft that mailbox setup or verification is pending. The address is approved for inclusion in official licensing and permissions notices, subject to the separate owner-controlled publication/release gate. No license is activated by this confirmation.
