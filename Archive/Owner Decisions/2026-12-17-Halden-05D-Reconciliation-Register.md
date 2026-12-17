@@ -11,7 +11,7 @@
 
 ## Cross-reference findings, not silently rewritten
 
-- 05D explicitly names **Judith Ambler** as Institutional Continuity School leader. Do not substitute Judith Vale from summaries. HW-02 contains an Ambler/Vale wording inconsistency in its 2026 passage; inspect before making a substantive identity change. 05D controls the 2026 roster.
+- **Owner-confirmed naming decision:** Judith Ambler is the approved Institutional Continuity School leader; Judith Vale is the superseded name for that same character, not a second person. HW-02's stray 'Vale's tendency' reference was corrected to 'Ambler's tendency'. Preserve source-history provenance where necessary; Eleanor Vale remains a separate named person with no established kinship.
 - HW-02's conclusion still describes 05D-approved director tenures, legal formation dates and the optional 1998 incident as provisional. The new authority notice qualifies this without retroactively changing the original drafting text.
 - `History/GM-Classified/05H-CORPORATE-ORGANIZATION-AND-FACTION-INTEGRATION.md` describes the Halden governance as 'adopted working canon'. Verify all mentions against the 17 December adoption and ensure no separate incompatible governance model is active.
 - `History/GM-Classified/05I-CORPORATE-AND-INSTITUTIONAL-ORGANIZATION-RECORDS.md` recognizes the nonprofit's separation and 2026 institute leadership; compatible with 05D in reviewed passages.
