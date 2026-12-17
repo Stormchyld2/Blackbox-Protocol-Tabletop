@@ -9,3 +9,6 @@ Official Blackbox Protocol publications, Signal Lost and Dead Zone setting expre
 The designated released Blackbox SRD will carry its own explicit license notice; that notice controls the material within its scope. Third-party materials remain governed by their own licenses. Copyright does not confer exclusive rights over abstract game mechanics, ideas, facts or other unprotectable material. Statutory exceptions and platform terms remain applicable.
 
 Before release replace placeholder with verified legal rights holder and contact, verify existing repository licenses and contributor rights, inventory third-party notices, and publish per-file or per-directory scope notices. This draft does not change existing licenses or grant new rights.
+## Owner reaffirmation — 2026-12-17
+
+Keep this proprietary-content notice separate from the proposed CC BY 4.0 SRD license. It reserves protected material **outside the specifically designated SRD**, subject to existing licenses and applicable copyright, trademark and other law. It does not create exclusive rights in ideas, abstract mechanics or facts. Final scope and notice require owner approval before release.
