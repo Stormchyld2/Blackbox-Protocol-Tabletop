@@ -5,7 +5,7 @@ This is the shared paper catalogue. Setting-specific access, prices, supplier re
 
 ## Shared product records for Core and Signal Lost
 
-Consolidated Core and Signal Lost authoring catalogue; not released. No live stock or automatic checkout approval. Use the Signal Lost service and access section by product ID for surviving services. Listed stock is a reference quantity only. A dash means no value was supplied. Amounts are fictional 2026 USD estimates in cents. One product ID may have separate stock at multiple sellers. A record group number points to the shared terms in this file and has no mechanical effect. Retain the original availability codes and see F17D for their interpretation.
+Consolidated Core and Signal Lost authoring catalogue; not released. A listing does not guarantee actual stock or permission to purchase. Use the Signal Lost service and access section by product ID for surviving services. Listed stock is a reference quantity only. A dash means no value was supplied. Amounts are fictional 2026 USD estimates in cents. One product ID may have separate stock at multiple sellers. Retain the original availability codes and see F17D for their interpretation.
 
 ### Retailer key
 
@@ -32,2216 +32,13 @@ The sixteen storefront identities and their published corporate biographies are 
 
 Blackgate Armory is a confirmed storefront identity; the recovered contemporary listing table records its previously omitted reference links. This does not authorize stock or release. The four other corporate-directory entities are not retailer storefronts.
 
-### Shared terms
+### Using the catalogue at the table
 
-#### Group 1
+Read the item's price (cents), mass (ounces), package, availability code and condition directly from its listing. GM approval is an access restriction, not a guaranteed purchase. Reference stock is not current stock. All listed prices and weights in these retained tables are fictional estimates. A dash is unspecified. The [equipment rules](../Rules%20and%20Mechanics/Inventory%20Rules.md) govern actual custody, load, condition and tool adequacy; ordinary merchandise grants no independent bonus. Proposed and review-required values are not approved by listing them.
 
-- **condition** — new
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory kind** — equipment
-- **mechanics** — inherit
-- **price tier** — 1
-- **requires gm approval** — no
-- **shipping class** — parcel
-- **tax class** — general
+Purchase terms are needed only if the campaign uses the applicable price-tier, shipping or optional tax procedures in [Economics and Trade](../Rules%20and%20Mechanics/Economics%20and%20Trade.md); otherwise use the agreed price and actual access and supply. No separate inventory bookkeeping follows from those terms.
 
-#### Group 2
-
-- **condition** — new
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory kind** — equipment
-- **mechanics** — inherit
-- **price tier** — 2
-- **requires gm approval** — no
-- **shipping class** — parcel
-- **tax class** — general
-
-#### Group 3
-
-- **condition** — new
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory kind** — equipment
-- **mechanics** — inherit
-- **price tier** — 3
-- **requires gm approval** — yes
-- **shipping class** — parcel
-- **tax class** — general
-
-#### Group 4
-
-- **condition** — new
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory kind** — equipment
-- **mechanics** — inherit
-- **price tier** — 4
-- **requires gm approval** — yes
-- **shipping class** — parcel
-- **tax class** — general
-
-#### Group 5
-
-- **condition** — new
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory kind** — equipment
-- **mechanics** — inherit
-- **price tier** — 3
-- **requires gm approval** — no
-- **shipping class** — parcel
-- **tax class** — general
-
-#### Group 6
-
-- **condition** — new
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory kind** — equipment
-- **mechanics** — inherit
-- **price tier** — 0
-- **requires gm approval** — no
-- **shipping class** — parcel
-- **tax class** — general
-
-#### Group 7
-
-- **condition** — new
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory kind** — equipment
-- **mechanics** — inherit
-- **price tier** — 1
-- **requires gm approval** — yes
-- **shipping class** — controlled collection
-- **tax class** — general
-
-#### Group 8
-
-- **condition** — new
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory kind** — equipment
-- **mechanics** — inherit
-- **price tier** — 2
-- **requires gm approval** — yes
-- **shipping class** — parcel
-- **tax class** — general
-
-#### Group 9
-
-- **condition** — new
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory kind** — equipment
-- **mechanics** — inherit
-- **price tier** — 3
-- **requires gm approval** — no
-- **shipping class** — heavy parcel
-- **tax class** — general
-
-#### Group 10
-
-- **condition** — new
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory kind** — equipment
-- **mechanics** — inherit
-- **price tier** — 4
-- **requires gm approval** — no
-- **shipping class** — heavy parcel
-- **tax class** — general
-
-#### Group 11
-
-- **condition** — new
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory kind** — equipment
-- **mechanics** — inherit
-- **price tier** — 2
-- **requires gm approval** — no
-- **shipping class** — heavy parcel
-- **tax class** — general
-
-#### Group 12
-
-- **condition** — new
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory kind** — equipment
-- **mechanics** — inherit
-- **price tier** — 3
-- **requires gm approval** — yes
-- **shipping class** — heavy parcel
-- **tax class** — general
-
-#### Group 13
-
-- **condition** — new
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory kind** — equipment
-- **mechanics** — inherit
-- **price tier** — 1
-- **requires gm approval** — yes
-- **shipping class** — parcel
-- **tax class** — general
-
-#### Group 14
-
-- **condition** — new
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory kind** — equipment
-- **mechanics** — inherit
-- **price tier** — 1
-- **requires gm approval** — no
-- **shipping class** — parcel
-- **tax class** — medical
-
-#### Group 15
-
-- **condition** — new
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory kind** — equipment
-- **mechanics** — inherit
-- **price tier** — 0
-- **requires gm approval** — yes
-- **shipping class** — controlled collection
-- **tax class** — general
-
-#### Group 16
-
-- **condition** — new
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory kind** — equipment
-- **mechanics** — inherit
-- **price tier** — 1
-- **requires gm approval** — no
-- **shipping class** — parcel
-- **tax class** — grocery
-
-#### Group 17
-
-- **condition** — new
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory kind** — equipment
-- **mechanics** — inherit
-- **price tier** — 2
-- **requires gm approval** — yes
-- **shipping class** — controlled collection
-- **tax class** — general
-
-#### Group 18
-
-- **condition** — new
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory kind** — equipment
-- **mechanics** — inherit
-- **price tier** — 3
-- **requires gm approval** — yes
-- **shipping class** — controlled collection
-- **tax class** — general
-
-#### Group 19
-
-- **carried load policy** — asset not carried
-- **condition** — new
-- **era availability** — C/C/C
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory kind** — vehicle asset
-- **mechanics** — inherit
-- **price tier** — 2
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — variant profile fit
-- **shipping class** — parcel
-- **tax class** — general
-- **weight basis** — estimated vehicle weight
-
-#### Group 20
-
-- **carried load policy** — asset not carried
-- **condition** — new
-- **era availability** — C/C/C
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory kind** — vehicle asset
-- **mechanics** — inherit
-- **price tier** — 3
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — variant profile fit
-- **shipping class** — parcel
-- **tax class** — general
-- **weight basis** — estimated vehicle weight
-
-#### Group 21
-
-- **carried load policy** — asset not carried
-- **condition** — new
-- **era availability** — C/R/Ra
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory kind** — vehicle asset
-- **mechanics** — inherit
-- **price tier** — 3
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — variant profile fit
-- **shipping class** — heavy parcel
-- **tax class** — general
-- **weight basis** — estimated vehicle weight
-
-#### Group 22
-
-- **carried load policy** — asset not carried
-- **condition** — new
-- **era availability** — C/R/Ra
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory kind** — vehicle asset
-- **mechanics** — inherit
-- **price tier** — 4
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — variant profile fit
-- **shipping class** — heavy parcel
-- **tax class** — general
-- **weight basis** — estimated vehicle weight
-
-#### Group 23
-
-- **carried load policy** — asset not carried
-- **condition** — used
-- **era availability** — C/R/Ra
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory kind** — vehicle asset
-- **mechanics** — inherit
-- **price tier** — 4
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — variant profile fit
-- **shipping class** — freight
-- **tax class** — general
-- **weight basis** — estimated vehicle weight
-
-#### Group 24
-
-- **carried load policy** — asset not carried
-- **condition** — used
-- **era availability** — C/R/Ra
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory kind** — vehicle asset
-- **mechanics** — inherit
-- **price tier** — 5
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — variant profile fit
-- **shipping class** — freight
-- **tax class** — general
-- **weight basis** — estimated vehicle weight
-
-#### Group 25
-
-- **carried load policy** — asset not carried
-- **condition** — used
-- **era availability** — C/R/Ra
-- **estimate** — yes
-- **freight quote required** — yes
-- **inventory kind** — vehicle asset
-- **mechanics** — inherit
-- **price tier** — 5
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — variant profile fit
-- **shipping class** — freight
-- **tax class** — general
-- **weight basis** — estimated vehicle weight
-
-#### Group 26
-
-- **carried load policy** — asset not carried
-- **condition** — new
-- **era availability** — C/R/Ra
-- **estimate** — yes
-- **freight quote required** — yes
-- **inventory kind** — vehicle asset
-- **mechanics** — inherit
-- **price tier** — 4
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — variant profile fit
-- **shipping class** — freight
-- **tax class** — general
-- **weight basis** — estimated vehicle weight
-
-#### Group 27
-
-- **carried load policy** — asset not carried
-- **condition** — new
-- **era availability** — C/R/Ra
-- **estimate** — yes
-- **freight quote required** — yes
-- **inventory kind** — vehicle asset
-- **mechanics** — inherit
-- **price tier** — 5
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — variant profile fit
-- **shipping class** — freight
-- **tax class** — general
-- **weight basis** — estimated vehicle weight
-
-#### Group 28
-
-- **carried load policy** — asset not carried
-- **condition** — new
-- **era availability** — C/C/C
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory kind** — vehicle asset
-- **mechanics** — inherit
-- **price tier** — 3
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — variant profile fit
-- **shipping class** — freight
-- **tax class** — general
-- **weight basis** — estimated vehicle weight
-
-#### Group 29
-
-- **carried load policy** — asset not carried
-- **condition** — new
-- **era availability** — C/C/C
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory kind** — vehicle asset
-- **mechanics** — inherit
-- **price tier** — 4
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — variant profile fit
-- **shipping class** — freight
-- **tax class** — general
-- **weight basis** — estimated vehicle weight
-
-#### Group 30
-
-- **carried load policy** — asset not carried
-- **condition** — new
-- **era availability** — C/R/R
-- **estimate** — yes
-- **freight quote required** — yes
-- **inventory kind** — vehicle asset
-- **mechanics** — inherit
-- **price tier** — 4
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — vehicle profile
-- **shipping class** — freight
-- **tax class** — general
-- **weight basis** — estimated empty weight
-
-#### Group 31
-
-- **condition** — live asset
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory kind** — animal
-- **mechanics** — inherit
-- **price tier** — 4
-- **requires gm approval** — yes
-- **shipping class** — local collection
-- **tax class** — general
-
-#### Group 32
-
-- **condition** — new
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory kind** — equipment
-- **mechanics** — inherit
-- **price tier** — 2
-- **requires gm approval** — no
-- **shipping class** — freight
-- **tax class** — general
-
-#### Group 33
-
-- **condition** — new
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory kind** — equipment
-- **mechanics** — inherit
-- **price tier** — 3
-- **requires gm approval** — no
-- **shipping class** — freight
-- **tax class** — general
-
-#### Group 34
-
-- **condition** — new
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory kind** — equipment
-- **mechanics** — inherit
-- **price tier** — 1
-- **requires gm approval** — no
-- **shipping class** — heavy parcel
-- **tax class** — general
-
-#### Group 35
-
-- **condition** — new
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory kind** — equipment
-- **mechanics** — inherit
-- **price tier** — 0
-- **requires gm approval** — no
-- **shipping class** — parcel
-- **tax class** — grocery
-
-#### Group 36
-
-- **condition** — new
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory kind** — equipment
-- **mechanics** — inherit
-- **price tier** — 2
-- **requires gm approval** — no
-- **shipping class** — parcel
-- **tax class** — medical
-
-#### Group 37
-
-- **condition** — new
-- **durability** — class = durable equipment · condition states = serviceable, worn, damaged, unusable · max durability = — · durability scale = F17 equipment condition; no numerical HP or wear rate authorized · maintenance = Clean and dry after use; inspect handles, edges, joints and fasteners; sharpen or lubricate where applicable · repair rule = Use existing F17 condition, F21 repair and available facilities; no automatic restoration or bonus · failure rule = GM adjudicates loss of function based on existing condition rules · f17 condition states = usable, degraded, unusable · state semantics = serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable
-- **estimate** — yes
-- **freight quote required** — no
-- **functional requirements** — Requires appropriate user skill, safe conditions and any consumables needed
-- **inventory kind** — equipment
-- **maintenance interval** — Inspect before use and after significant wear; apply F17 condition checks rather than invented time-based wear
-- **mechanics** — existing tool-adequacy and condition rules only
-- **price tier** — 1
-- **requires gm approval** — no
-- **shipping class** — parcel
-- **tax class** — general
-
-#### Group 38
-
-- **condition** — new
-- **durability** — class = multi-component kit · condition states = serviceable, worn, damaged, unusable · max durability = — · durability scale = F17 equipment condition; no numerical HP or wear rate authorized · maintenance = Clean and dry after use; inspect handles, edges, joints and fasteners; sharpen or lubricate where applicable · repair rule = Use existing F17 condition, F21 repair and available facilities; no automatic restoration or bonus · failure rule = GM adjudicates loss of function based on existing condition rules · f17 condition states = usable, degraded, unusable · state semantics = serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable
-- **estimate** — yes
-- **freight quote required** — no
-- **functional requirements** — Requires appropriate user skill, safe conditions and any consumables needed
-- **inventory kind** — equipment
-- **maintenance interval** — Inspect before use and after significant wear; apply F17 condition checks rather than invented time-based wear
-- **mechanics** — existing tool-adequacy and condition rules only
-- **price tier** — 1
-- **requires gm approval** — no
-- **shipping class** — parcel
-- **tax class** — general
-
-#### Group 39
-
-- **condition** — new
-- **durability** — class = multi-component kit · condition states = serviceable, worn, damaged, unusable · max durability = — · durability scale = F17 equipment condition; no numerical HP or wear rate authorized · maintenance = Clean and dry after use; inspect handles, edges, joints and fasteners; sharpen or lubricate where applicable · repair rule = Use existing F17 condition, F21 repair and available facilities; no automatic restoration or bonus · failure rule = GM adjudicates loss of function based on existing condition rules · f17 condition states = usable, degraded, unusable · state semantics = serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable
-- **estimate** — yes
-- **freight quote required** — no
-- **functional requirements** — Requires appropriate user skill, safe conditions and any consumables needed
-- **inventory kind** — equipment
-- **maintenance interval** — Inspect before use and after significant wear; apply F17 condition checks rather than invented time-based wear
-- **mechanics** — existing tool-adequacy and condition rules only
-- **price tier** — 2
-- **requires gm approval** — no
-- **shipping class** — parcel
-- **tax class** — general
-
-#### Group 40
-
-- **condition** — new
-- **durability** — class = durable equipment · condition states = serviceable, worn, damaged, unusable · max durability = — · durability scale = F17 equipment condition; no numerical HP or wear rate authorized · maintenance = Clean and dry after use; inspect handles, edges, joints and fasteners; sharpen or lubricate where applicable · repair rule = Use existing F17 condition, F21 repair and available facilities; no automatic restoration or bonus · failure rule = GM adjudicates loss of function based on existing condition rules · f17 condition states = usable, degraded, unusable · state semantics = serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable
-- **estimate** — yes
-- **freight quote required** — no
-- **functional requirements** — Requires appropriate user skill, safe conditions and any consumables needed
-- **inventory kind** — equipment
-- **maintenance interval** — Inspect before use and after significant wear; apply F17 condition checks rather than invented time-based wear
-- **mechanics** — existing tool-adequacy and condition rules only
-- **price tier** — 2
-- **requires gm approval** — no
-- **shipping class** — parcel
-- **tax class** — general
-
-#### Group 41
-
-- **condition** — new
-- **durability** — class = electromechanical · condition states = serviceable, worn, damaged, unusable · max durability = — · durability scale = F17 equipment condition; no numerical HP or wear rate authorized · maintenance = Clean and dry after use; inspect handles, edges, joints and fasteners; sharpen or lubricate where applicable · repair rule = Use existing F17 condition, F21 repair and available facilities; no automatic restoration or bonus · failure rule = GM adjudicates loss of function based on existing condition rules · f17 condition states = usable, degraded, unusable · state semantics = serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable
-- **estimate** — yes
-- **freight quote required** — no
-- **functional requirements** — Requires compatible power source and any specified consumables; do not assume included
-- **inventory kind** — equipment
-- **maintenance interval** — Inspect before use and after significant wear; apply F17 condition checks rather than invented time-based wear
-- **mechanics** — existing tool-adequacy and condition rules only
-- **price tier** — 2
-- **requires gm approval** — no
-- **shipping class** — parcel
-- **tax class** — general
-
-#### Group 42
-
-- **condition** — new
-- **durability** — class = multi-component kit · condition states = serviceable, worn, damaged, unusable · max durability = — · durability scale = F17 equipment condition; no numerical HP or wear rate authorized · maintenance = Clean and dry after use; inspect handles, edges, joints and fasteners; sharpen or lubricate where applicable · repair rule = Use existing F17 condition, F21 repair and available facilities; no automatic restoration or bonus · failure rule = GM adjudicates loss of function based on existing condition rules · f17 condition states = usable, degraded, unusable · state semantics = serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable
-- **estimate** — yes
-- **freight quote required** — no
-- **functional requirements** — Requires compatible power source and any specified consumables; do not assume included
-- **inventory kind** — equipment
-- **maintenance interval** — Inspect before use and after significant wear; apply F17 condition checks rather than invented time-based wear
-- **mechanics** — existing tool-adequacy and condition rules only
-- **price tier** — 2
-- **requires gm approval** — no
-- **shipping class** — parcel
-- **tax class** — general
-
-#### Group 43
-
-- **condition** — new
-- **durability** — class = durable equipment · condition states = serviceable, worn, damaged, unusable · max durability = — · durability scale = F17 equipment condition; no numerical HP or wear rate authorized · maintenance = Clean and dry after use; inspect handles, edges, joints and fasteners; sharpen or lubricate where applicable · repair rule = Use existing F17 condition, F21 repair and available facilities; no automatic restoration or bonus · failure rule = GM adjudicates loss of function based on existing condition rules · f17 condition states = usable, degraded, unusable · state semantics = serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable
-- **estimate** — yes
-- **freight quote required** — no
-- **functional requirements** — Requires compatible power source and any specified consumables; do not assume included
-- **inventory kind** — equipment
-- **maintenance interval** — Inspect before use and after significant wear; apply F17 condition checks rather than invented time-based wear
-- **mechanics** — existing tool-adequacy and condition rules only
-- **price tier** — 2
-- **requires gm approval** — no
-- **shipping class** — parcel
-- **tax class** — general
-
-#### Group 44
-
-- **condition** — new
-- **durability** — class = electromechanical · condition states = serviceable, worn, damaged, unusable · max durability = — · durability scale = F17 equipment condition; no numerical HP or wear rate authorized · maintenance = Clean and dry after use; inspect handles, edges, joints and fasteners; sharpen or lubricate where applicable · repair rule = Use existing F17 condition, F21 repair and available facilities; no automatic restoration or bonus · failure rule = GM adjudicates loss of function based on existing condition rules · f17 condition states = usable, degraded, unusable · state semantics = serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable
-- **estimate** — yes
-- **freight quote required** — no
-- **functional requirements** — Requires appropriate user skill, safe conditions and any consumables needed
-- **inventory kind** — equipment
-- **maintenance interval** — Inspect before use and after significant wear; apply F17 condition checks rather than invented time-based wear
-- **mechanics** — existing tool-adequacy and condition rules only
-- **price tier** — 2
-- **requires gm approval** — no
-- **shipping class** — parcel
-- **tax class** — general
-
-#### Group 45
-
-- **condition** — new
-- **durability** — class = durable equipment · condition states = serviceable, worn, damaged, unusable · max durability = — · durability scale = F17 equipment condition; no numerical HP or wear rate authorized · maintenance = Clean and dry after use; inspect handles, edges, joints and fasteners; sharpen or lubricate where applicable · repair rule = Use existing F17 condition, F21 repair and available facilities; no automatic restoration or bonus · failure rule = GM adjudicates loss of function based on existing condition rules · f17 condition states = usable, degraded, unusable · state semantics = serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable
-- **estimate** — yes
-- **freight quote required** — no
-- **functional requirements** — Requires compatible power source and any specified consumables; do not assume included
-- **inventory kind** — equipment
-- **maintenance interval** — Inspect before use and after significant wear; apply F17 condition checks rather than invented time-based wear
-- **mechanics** — existing tool-adequacy and condition rules only
-- **price tier** — 3
-- **requires gm approval** — no
-- **shipping class** — heavy parcel
-- **tax class** — general
-
-#### Group 46
-
-- **condition** — new
-- **durability** — class = durable equipment · condition states = serviceable, worn, damaged, unusable · max durability = — · durability scale = F17 equipment condition; no numerical HP or wear rate authorized · maintenance = Clean and dry after use; inspect handles, edges, joints and fasteners; sharpen or lubricate where applicable · repair rule = Use existing F17 condition, F21 repair and available facilities; no automatic restoration or bonus · failure rule = GM adjudicates loss of function based on existing condition rules · f17 condition states = usable, degraded, unusable · state semantics = serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable
-- **estimate** — yes
-- **freight quote required** — no
-- **functional requirements** — Requires appropriate user skill, safe conditions and any consumables needed
-- **inventory kind** — equipment
-- **maintenance interval** — Inspect before use and after significant wear; apply F17 condition checks rather than invented time-based wear
-- **mechanics** — existing tool-adequacy and condition rules only
-- **price tier** — 2
-- **requires gm approval** — no
-- **shipping class** — heavy parcel
-- **tax class** — general
-
-#### Group 47
-
-- **condition** — new
-- **durability** — class = electromechanical · condition states = serviceable, worn, damaged, unusable · max durability = — · durability scale = F17 equipment condition; no numerical HP or wear rate authorized · maintenance = Clean and dry after use; inspect handles, edges, joints and fasteners; sharpen or lubricate where applicable · repair rule = Use existing F17 condition, F21 repair and available facilities; no automatic restoration or bonus · failure rule = GM adjudicates loss of function based on existing condition rules · f17 condition states = usable, degraded, unusable · state semantics = serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable
-- **estimate** — yes
-- **freight quote required** — no
-- **functional requirements** — Requires appropriate user skill, safe conditions and any consumables needed
-- **inventory kind** — equipment
-- **maintenance interval** — Inspect before use and after significant wear; apply F17 condition checks rather than invented time-based wear
-- **mechanics** — existing tool-adequacy and condition rules only
-- **price tier** — 1
-- **requires gm approval** — no
-- **shipping class** — parcel
-- **tax class** — general
-
-#### Group 48
-
-- **condition** — new
-- **durability** — class = electromechanical · condition states = serviceable, worn, damaged, unusable · max durability = — · durability scale = F17 equipment condition; no numerical HP or wear rate authorized · maintenance = Clean and dry after use; inspect handles, edges, joints and fasteners; sharpen or lubricate where applicable · repair rule = Use existing F17 condition, F21 repair and available facilities; no automatic restoration or bonus · failure rule = GM adjudicates loss of function based on existing condition rules · f17 condition states = usable, degraded, unusable · state semantics = serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable
-- **estimate** — yes
-- **freight quote required** — no
-- **functional requirements** — Requires compatible power source and any specified consumables; do not assume included
-- **inventory kind** — equipment
-- **maintenance interval** — Inspect before use and after significant wear; apply F17 condition checks rather than invented time-based wear
-- **mechanics** — existing tool-adequacy and condition rules only
-- **price tier** — 1
-- **requires gm approval** — no
-- **shipping class** — parcel
-- **tax class** — general
-
-#### Group 49
-
-- **condition** — new
-- **durability** — class = consumable · condition states = sealed, opened, spent · max durability = — · durability scale = F17 equipment condition; no numerical HP or wear rate authorized · maintenance = Protect from moisture, contamination and expiry; track units consumed · repair rule = Use existing F17 condition, F21 repair and available facilities; no automatic restoration or bonus · failure rule = GM adjudicates loss of function based on existing condition rules · f17 condition states = usable, degraded, unusable · state semantics = sealed/opened/spent describe packaging or remaining contents, not F17 functional condition; spent stock is consumed, not a reusable unusable item
-- **estimate** — yes
-- **freight quote required** — no
-- **functional requirements** — Requires appropriate user skill, safe conditions and any consumables needed
-- **inventory kind** — equipment
-- **maintenance interval** — Inspect before use and after significant wear; apply F17 condition checks rather than invented time-based wear
-- **mechanics** — existing tool-adequacy and condition rules only
-- **price tier** — 1
-- **requires gm approval** — no
-- **shipping class** — parcel
-- **tax class** — general
-
-#### Group 50
-
-- **condition** — new
-- **durability** — class = durable equipment · condition states = serviceable, worn, damaged, unusable · max durability = — · durability scale = F17 equipment condition; no numerical HP or wear rate authorized · maintenance = Clean and dry after use; inspect handles, edges, joints and fasteners; sharpen or lubricate where applicable · repair rule = Use existing F17 condition, F21 repair and available facilities; no automatic restoration or bonus · failure rule = GM adjudicates loss of function based on existing condition rules · f17 condition states = usable, degraded, unusable · state semantics = serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable
-- **estimate** — yes
-- **freight quote required** — no
-- **functional requirements** — Requires appropriate user skill, safe conditions and any consumables needed
-- **inventory kind** — equipment
-- **maintenance interval** — Inspect before use and after significant wear; apply F17 condition checks rather than invented time-based wear
-- **mechanics** — existing tool-adequacy and condition rules only
-- **price tier** — 0
-- **requires gm approval** — no
-- **shipping class** — parcel
-- **tax class** — general
-
-#### Group 51
-
-- **condition** — new
-- **durability** — class = durable equipment · condition states = serviceable, worn, damaged, unusable · max durability = — · durability scale = F17 equipment condition; no numerical HP or wear rate authorized · maintenance = Clean and dry after use; inspect handles, edges, joints and fasteners; sharpen or lubricate where applicable · repair rule = Use existing F17 condition, F21 repair and available facilities; no automatic restoration or bonus · failure rule = GM adjudicates loss of function based on existing condition rules · f17 condition states = usable, degraded, unusable · state semantics = serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory kind** — equipment
-- **mechanics** — inherit existing Core equipment rules
-- **requires gm approval** — no
-- **shipping class** — parcel
-- **tax class** — general
-
-#### Group 52
-
-- **condition** — new
-- **durability** — class = durable equipment · condition states = serviceable, worn, damaged, unusable · max durability = — · durability scale = F17 equipment condition; no numerical HP or wear rate authorized · maintenance = Clean and dry after use; inspect handles, edges, joints and fasteners; sharpen or lubricate where applicable · repair rule = Use existing F17 condition, F21 repair and available facilities; no automatic restoration or bonus · failure rule = GM adjudicates loss of function based on existing condition rules · f17 condition states = usable, degraded, unusable · state semantics = serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory kind** — equipment
-- **mechanics** — inherit existing Core equipment rules
-- **requires gm approval** — yes
-- **shipping class** — parcel
-- **tax class** — general
-
-#### Group 53
-
-- **condition** — new
-- **durability** — class = multi-component kit · condition states = serviceable, worn, damaged, unusable · max durability = — · durability scale = F17 equipment condition; no numerical HP or wear rate authorized · maintenance = Clean and dry after use; inspect handles, edges, joints and fasteners; sharpen or lubricate where applicable · repair rule = Use existing F17 condition, F21 repair and available facilities; no automatic restoration or bonus · failure rule = GM adjudicates loss of function based on existing condition rules · f17 condition states = usable, degraded, unusable · state semantics = serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory kind** — equipment
-- **mechanics** — inherit existing Core equipment rules
-- **requires gm approval** — no
-- **shipping class** — parcel
-- **tax class** — general
-
-#### Group 54
-
-- **condition** — new
-- **durability** — class = multi-component kit · condition states = serviceable, worn, damaged, unusable · max durability = — · durability scale = F17 equipment condition; no numerical HP or wear rate authorized · maintenance = Clean and dry after use; inspect handles, edges, joints and fasteners; sharpen or lubricate where applicable · repair rule = Use existing F17 condition, F21 repair and available facilities; no automatic restoration or bonus · failure rule = GM adjudicates loss of function based on existing condition rules · f17 condition states = usable, degraded, unusable · state semantics = serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory kind** — equipment
-- **mechanics** — inherit existing Core equipment rules
-- **requires gm approval** — yes
-- **shipping class** — parcel
-- **tax class** — general
-
-#### Group 55
-
-- **condition** — new
-- **durability** — class = durable equipment · condition states = serviceable, worn, damaged, unusable · max durability = — · durability scale = F17 equipment condition; no numerical HP or wear rate authorized · maintenance = Clean and dry after use; inspect handles, edges, joints and fasteners; sharpen or lubricate where applicable · repair rule = Use existing F17 condition, F21 repair and available facilities; no automatic restoration or bonus · failure rule = GM adjudicates loss of function based on existing condition rules · f17 condition states = usable, degraded, unusable · state semantics = serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory kind** — equipment
-- **mechanics** — inherit existing Core equipment rules
-- **requires gm approval** — no
-- **shipping class** — heavy parcel
-- **tax class** — general
-
-#### Group 56
-
-- **condition** — new
-- **durability** — class = consumable · condition states = sealed, opened, spent · max durability = — · durability scale = F17 equipment condition; no numerical HP or wear rate authorized · maintenance = Protect from moisture, contamination and expiry; track units consumed · repair rule = Use existing F17 condition, F21 repair and available facilities; no automatic restoration or bonus · failure rule = GM adjudicates loss of function based on existing condition rules · f17 condition states = usable, degraded, unusable · state semantics = sealed/opened/spent describe packaging or remaining contents, not F17 functional condition; spent stock is consumed, not a reusable unusable item
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory kind** — equipment
-- **mechanics** — inherit existing Core equipment rules
-- **requires gm approval** — no
-- **shipping class** — parcel
-- **tax class** — general
-
-#### Group 57
-
-- **condition** — new
-- **durability** — class = electromechanical · condition states = serviceable, worn, damaged, unusable · max durability = — · durability scale = F17 equipment condition; no numerical HP or wear rate authorized · maintenance = Clean and dry after use; inspect handles, edges, joints and fasteners; sharpen or lubricate where applicable · repair rule = Use existing F17 condition, F21 repair and available facilities; no automatic restoration or bonus · failure rule = GM adjudicates loss of function based on existing condition rules · f17 condition states = usable, degraded, unusable · state semantics = serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory kind** — equipment
-- **mechanics** — inherit existing Core equipment rules
-- **requires gm approval** — no
-- **shipping class** — heavy parcel
-- **tax class** — general
-
-#### Group 58
-
-- **condition** — new
-- **durability** — class = electromechanical · condition states = serviceable, worn, damaged, unusable · max durability = — · durability scale = F17 equipment condition; no numerical HP or wear rate authorized · maintenance = Clean and dry after use; inspect handles, edges, joints and fasteners; sharpen or lubricate where applicable · repair rule = Use existing F17 condition, F21 repair and available facilities; no automatic restoration or bonus · failure rule = GM adjudicates loss of function based on existing condition rules · f17 condition states = usable, degraded, unusable · state semantics = serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory kind** — equipment
-- **mechanics** — inherit existing Core equipment rules
-- **requires gm approval** — no
-- **shipping class** — parcel
-- **tax class** — general
-
-#### Group 59
-
-- **condition** — new
-- **durability** — class = multi-component kit · condition states = serviceable, worn, damaged, unusable · max durability = — · durability scale = F17 equipment condition; no numerical HP or wear rate authorized · maintenance = Clean and dry after use; inspect handles, edges, joints and fasteners; sharpen or lubricate where applicable · repair rule = Use existing F17 condition, F21 repair and available facilities; no automatic restoration or bonus · failure rule = GM adjudicates loss of function based on existing condition rules · f17 condition states = usable, degraded, unusable · state semantics = serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory kind** — equipment
-- **mechanics** — inherit existing Core equipment rules
-- **requires gm approval** — yes
-- **shipping class** — heavy parcel
-- **tax class** — general
-
-#### Group 60
-
-- **carried load policy** — asset not carried
-- **condition** — new
-- **durability** — class = durable equipment · condition states = serviceable, worn, damaged, unusable · max durability = — · durability scale = F17 equipment condition; no numerical HP or wear rate authorized · maintenance = Clean and dry after use; inspect handles, edges, joints and fasteners; sharpen or lubricate where applicable · repair rule = Use existing F17 condition, F21 repair and available facilities; no automatic restoration or bonus · failure rule = GM adjudicates loss of function based on existing condition rules · f17 condition states = usable, degraded, unusable · state semantics = serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable
-- **era availability** — C/C/C
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory kind** — vehicle asset
-- **mechanics** — inherit existing Core equipment rules
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — variant profile fit
-- **shipping class** — parcel
-- **tax class** — general
-- **weight basis** — estimated vehicle weight
-
-#### Group 61
-
-- **carried load policy** — asset not carried
-- **condition** — new
-- **durability** — class = durable equipment · condition states = serviceable, worn, damaged, unusable · max durability = — · durability scale = F17 equipment condition; no numerical HP or wear rate authorized · maintenance = Clean and dry after use; inspect handles, edges, joints and fasteners; sharpen or lubricate where applicable · repair rule = Use existing F17 condition, F21 repair and available facilities; no automatic restoration or bonus · failure rule = GM adjudicates loss of function based on existing condition rules · f17 condition states = usable, degraded, unusable · state semantics = serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable
-- **era availability** — C/R/Ra
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory kind** — vehicle asset
-- **mechanics** — inherit existing Core equipment rules
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — variant profile fit
-- **shipping class** — heavy parcel
-- **tax class** — general
-- **weight basis** — estimated vehicle weight
-
-#### Group 62
-
-- **carried load policy** — asset not carried
-- **condition** — new
-- **durability** — class = durable equipment · condition states = serviceable, worn, damaged, unusable · max durability = — · durability scale = F17 equipment condition; no numerical HP or wear rate authorized · maintenance = Clean and dry after use; inspect handles, edges, joints and fasteners; sharpen or lubricate where applicable · repair rule = Use existing F17 condition, F21 repair and available facilities; no automatic restoration or bonus · failure rule = GM adjudicates loss of function based on existing condition rules · f17 condition states = usable, degraded, unusable · state semantics = serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable
-- **era availability** — C/R/Ra
-- **estimate** — yes
-- **freight quote required** — yes
-- **inventory kind** — vehicle asset
-- **mechanics** — inherit existing Core equipment rules
-- **mechanics status** — profile required
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — variant profile fit
-- **shipping class** — freight
-- **tax class** — general
-- **weight basis** — estimated vehicle weight
-
-#### Group 63
-
-- **carried load policy** — asset not carried
-- **condition** — new
-- **durability** — class = durable equipment · condition states = serviceable, worn, damaged, unusable · max durability = — · durability scale = F17 equipment condition; no numerical HP or wear rate authorized · maintenance = Clean and dry after use; inspect handles, edges, joints and fasteners; sharpen or lubricate where applicable · repair rule = Use existing F17 condition, F21 repair and available facilities; no automatic restoration or bonus · failure rule = GM adjudicates loss of function based on existing condition rules · f17 condition states = usable, degraded, unusable · state semantics = serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable
-- **era availability** — C/R/Ra
-- **estimate** — yes
-- **freight quote required** — yes
-- **inventory kind** — vehicle asset
-- **mechanics** — inherit existing Core equipment rules
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — variant profile fit
-- **shipping class** — freight
-- **tax class** — general
-- **weight basis** — estimated vehicle weight
-
-#### Group 64
-
-- **carried load policy** — asset not carried
-- **condition** — new
-- **durability** — class = durable equipment · condition states = serviceable, worn, damaged, unusable · max durability = — · durability scale = F17 equipment condition; no numerical HP or wear rate authorized · maintenance = Clean and dry after use; inspect handles, edges, joints and fasteners; sharpen or lubricate where applicable · repair rule = Use existing F17 condition, F21 repair and available facilities; no automatic restoration or bonus · failure rule = GM adjudicates loss of function based on existing condition rules · f17 condition states = usable, degraded, unusable · state semantics = serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable
-- **era availability** — C/C/C
-- **estimate** — yes
-- **freight quote required** — yes
-- **inventory kind** — vehicle asset
-- **mechanics** — inherit existing Core equipment rules
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — variant profile fit
-- **shipping class** — freight
-- **tax class** — general
-- **weight basis** — estimated vehicle weight
-
-#### Group 65
-
-- **carried load policy** — asset not carried
-- **condition** — new
-- **durability** — class = durable equipment · condition states = serviceable, worn, damaged, unusable · max durability = — · durability scale = F17 equipment condition; no numerical HP or wear rate authorized · maintenance = Clean and dry after use; inspect handles, edges, joints and fasteners; sharpen or lubricate where applicable · repair rule = Use existing F17 condition, F21 repair and available facilities; no automatic restoration or bonus · failure rule = GM adjudicates loss of function based on existing condition rules · f17 condition states = usable, degraded, unusable · state semantics = serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable
-- **era availability** — C/R/R
-- **estimate** — yes
-- **freight quote required** — yes
-- **inventory kind** — vehicle asset
-- **mechanics** — inherit existing Core equipment rules
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — vehicle profile
-- **shipping class** — freight
-- **tax class** — general
-- **weight basis** — estimated empty weight
-
-#### Group 66
-
-- **condition** — new
-- **durability** — class = durable equipment · condition states = serviceable, worn, damaged, unusable · max durability = — · durability scale = F17 equipment condition; no numerical HP or wear rate authorized · maintenance = Clean and dry after use; inspect handles, edges, joints and fasteners; sharpen or lubricate where applicable · repair rule = Use existing F17 condition, F21 repair and available facilities; no automatic restoration or bonus · failure rule = GM adjudicates loss of function based on existing condition rules · f17 condition states = usable, degraded, unusable · state semantics = serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable
-- **estimate** — yes
-- **freight quote required** — yes
-- **inventory kind** — equipment
-- **mechanics** — inherit existing Core equipment rules
-- **requires gm approval** — yes
-- **shipping class** — freight
-- **tax class** — general
-
-#### Group 67
-
-- **condition** — new
-- **durability** — class = multi-component kit · condition states = serviceable, worn, damaged, unusable · max durability = — · durability scale = F17 equipment condition; no numerical HP or wear rate authorized · maintenance = Clean and dry after use; inspect handles, edges, joints and fasteners; sharpen or lubricate where applicable · repair rule = Use existing F17 condition, F21 repair and available facilities; no automatic restoration or bonus · failure rule = GM adjudicates loss of function based on existing condition rules · f17 condition states = usable, degraded, unusable · state semantics = serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory kind** — equipment
-- **mechanics** — inherit existing Core equipment rules
-- **requires gm approval** — no
-- **shipping class** — heavy parcel
-- **tax class** — general
-
-#### Group 68
-
-- **condition** — new
-- **durability** — class = multi-component kit · condition states = serviceable, worn, damaged, unusable · max durability = — · durability scale = F17 equipment condition; no numerical HP or wear rate authorized · maintenance = Clean and dry after use; inspect handles, edges, joints and fasteners; sharpen or lubricate where applicable · repair rule = Use existing F17 condition, F21 repair and available facilities; no automatic restoration or bonus · failure rule = GM adjudicates loss of function based on existing condition rules · f17 condition states = usable, degraded, unusable · state semantics = serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable
-- **estimate** — yes
-- **freight quote required** — yes
-- **inventory kind** — equipment
-- **mechanics** — inherit existing Core equipment rules
-- **requires gm approval** — no
-- **shipping class** — freight
-- **tax class** — general
-
-#### Group 69
-
-- **availability category** — durable general
-- **availability rule** — E-consumer-medical
-- **availability status** — proposed
-- **brand assignment status** — proposed
-- **brand role** — existing canonical brand
-- **carried load policy** — F17 actual custody
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory class** — portable or consumable
-- **inventory kind** — equipment
-- **mechanics** — No independent mechanical bonus; use existing applicable rules and GM adjudication.
-- **mechanics status** — ordinary merchandise
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — era availability, seller stock and access
-- **shipping class** — parcel
-- **status** — proposed
-- **weight basis** — estimated item weight; packaging allowance not separately verified
-
-#### Group 70
-
-- **availability category** — specialist power
-- **availability rule** — E-clinical-specialist
-- **availability status** — proposed
-- **brand assignment status** — proposed
-- **brand role** — existing canonical brand
-- **carried load policy** — F17 actual custody
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory class** — portable or consumable
-- **inventory kind** — equipment
-- **mechanics** — No independent mechanical bonus; use existing applicable rules and GM adjudication.
-- **mechanics status** — ordinary merchandise
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — era availability, seller stock and access
-- **shipping class** — parcel
-- **status** — proposed
-- **weight basis** — estimated item weight; packaging allowance not separately verified
-
-#### Group 71
-
-- **availability category** — specialist power
-- **availability rule** — E-clinical-specialist
-- **availability status** — proposed
-- **brand assignment status** — proposed
-- **brand role** — existing canonical brand
-- **carried load policy** — F17 actual custody
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory class** — bulky equipment
-- **inventory kind** — equipment
-- **mechanics** — No independent mechanical bonus; use existing applicable rules and GM adjudication.
-- **mechanics status** — ordinary merchandise
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — era availability, seller stock and access
-- **shipping class** — heavy parcel
-- **status** — proposed
-- **weight basis** — estimated item weight; packaging allowance not separately verified
-
-#### Group 72
-
-- **availability category** — durable general
-- **availability rule** — E-general
-- **availability status** — proposed
-- **brand assignment status** — proposed
-- **brand role** — existing canonical brand
-- **carried load policy** — F17 actual custody
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory class** — maintenance supply
-- **inventory kind** — equipment
-- **mechanics** — No independent mechanical bonus; use existing applicable rules and GM adjudication.
-- **mechanics status** — ordinary merchandise
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — era availability, seller stock and access
-- **shipping class** — parcel
-- **status** — proposed
-- **weight basis** — estimated item weight; packaging allowance not separately verified
-
-#### Group 73
-
-- **availability category** — durable general
-- **availability rule** — E-durable-food
-- **availability status** — proposed
-- **brand assignment status** — proposed
-- **brand role** — existing canonical brand
-- **carried load policy** — F17 actual custody
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory class** — food consumable
-- **inventory kind** — equipment
-- **mechanics** — No independent mechanical bonus; use existing applicable rules and GM adjudication.
-- **mechanics status** — ordinary merchandise
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — era availability, seller stock and access, explicit resource conversion if used
-- **shipping class** — parcel
-- **status** — proposed
-- **weight basis** — estimated item weight; packaging allowance not separately verified
-
-#### Group 74
-
-- **availability category** — cold chain
-- **availability rule** — E-cold-chain
-- **availability status** — proposed
-- **brand assignment status** — proposed
-- **brand role** — existing canonical brand
-- **carried load policy** — F17 actual custody
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory class** — food consumable
-- **inventory kind** — equipment
-- **mechanics** — No independent mechanical bonus; use existing applicable rules and GM adjudication.
-- **mechanics status** — ordinary merchandise
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — era availability, seller stock and access, explicit resource conversion if used
-- **shipping class** — parcel
-- **status** — proposed
-- **weight basis** — estimated item weight; packaging allowance not separately verified
-
-#### Group 75
-
-- **availability category** — durable general
-- **availability rule** — E-general
-- **availability status** — proposed
-- **brand assignment status** — proposed
-- **brand role** — existing canonical brand
-- **carried load policy** — F17 actual custody
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory class** — bulky equipment
-- **inventory kind** — equipment
-- **mechanics** — No independent mechanical bonus; use existing applicable rules and GM adjudication.
-- **mechanics status** — ordinary merchandise
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — era availability, seller stock and access
-- **shipping class** — heavy parcel
-- **status** — proposed
-- **weight basis** — estimated item weight; packaging allowance not separately verified
-
-#### Group 76
-
-- **availability category** — durable general
-- **availability rule** — E-general
-- **availability status** — proposed
-- **brand assignment status** — proposed
-- **brand role** — existing canonical brand
-- **carried load policy** — F17 actual custody
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory class** — portable or consumable
-- **inventory kind** — equipment
-- **mechanics** — No independent mechanical bonus; use existing applicable rules and GM adjudication.
-- **mechanics status** — ordinary merchandise
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — era availability, seller stock and access
-- **shipping class** — parcel
-- **status** — proposed
-- **weight basis** — estimated item weight; packaging allowance not separately verified
-
-#### Group 77
-
-- **availability category** — durable general
-- **availability rule** — E-general
-- **availability status** — proposed
-- **brand assignment status** — proposed
-- **brand role** — existing canonical brand
-- **carried load policy** — F17 actual custody
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory class** — bulky equipment
-- **inventory kind** — equipment
-- **mechanics** — No independent mechanical bonus; use existing applicable rules and GM adjudication.
-- **mechanics status** — ordinary merchandise
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — era availability, seller stock and access
-- **shipping class** — parcel
-- **status** — proposed
-- **weight basis** — estimated item weight; packaging allowance not separately verified
-
-#### Group 78
-
-- **availability category** — specialist power
-- **availability rule** — E-power
-- **availability status** — proposed
-- **brand assignment status** — proposed
-- **brand role** — existing canonical brand
-- **carried load policy** — F17 actual custody
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory class** — portable or consumable
-- **inventory kind** — equipment
-- **mechanics** — No independent mechanical bonus; use existing applicable rules and GM adjudication.
-- **mechanics status** — ordinary merchandise
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — era availability, seller stock and access
-- **shipping class** — parcel
-- **status** — proposed
-- **weight basis** — estimated item weight; packaging allowance not separately verified
-
-#### Group 79
-
-- **availability category** — specialist power
-- **availability rule** — E-power
-- **availability status** — proposed
-- **brand assignment status** — proposed
-- **brand role** — existing canonical brand
-- **carried load policy** — F17 actual custody
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory class** — bulky equipment
-- **inventory kind** — equipment
-- **mechanics** — No independent mechanical bonus; use existing applicable rules and GM adjudication.
-- **mechanics status** — ordinary merchandise
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — era availability, seller stock and access
-- **shipping class** — parcel
-- **status** — proposed
-- **weight basis** — estimated item weight; packaging allowance not separately verified
-
-#### Group 80
-
-- **availability category** — durable general
-- **availability rule** — E-electrical-tool-consumable
-- **availability status** — proposed
-- **brand assignment status** — proposed
-- **brand role** — existing canonical brand
-- **carried load policy** — F17 actual custody
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory class** — portable or consumable
-- **inventory kind** — equipment
-- **mechanics** — No independent mechanical bonus; use existing applicable rules and GM adjudication.
-- **mechanics status** — ordinary merchandise
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — era availability, seller stock and access
-- **shipping class** — parcel
-- **status** — proposed
-- **weight basis** — estimated item weight; packaging allowance not separately verified
-
-#### Group 81
-
-- **availability category** — facility specialist vehicle
-- **availability rule** — F-facility-default
-- **availability status** — proposed
-- **brand assignment status** — proposed
-- **brand role** — existing canonical brand
-- **carried load policy** — facility stock not installed
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory class** — facility asset
-- **inventory kind** — facility asset
-- **mechanics** — No independent mechanical bonus; use existing applicable rules and GM adjudication.
-- **mechanics status** — ordinary merchandise
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — era availability, seller stock and access, installation and capacity
-- **shipping class** — heavy parcel
-- **status** — proposed
-- **weight basis** — estimated item weight; packaging allowance not separately verified
-
-#### Group 82
-
-- **availability category** — facility specialist vehicle
-- **availability rule** — F-facility-default
-- **availability status** — proposed
-- **brand assignment status** — proposed
-- **brand role** — existing canonical brand
-- **carried load policy** — facility stock not installed
-- **estimate** — yes
-- **freight quote required** — yes
-- **inventory class** — facility asset
-- **inventory kind** — facility asset
-- **mechanics** — No independent mechanical bonus; use existing applicable rules and GM adjudication.
-- **mechanics status** — ordinary merchandise
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — era availability, seller stock and access, installation and capacity
-- **shipping class** — freight
-- **status** — proposed
-- **weight basis** — estimated item weight; packaging allowance not separately verified
-
-#### Group 83
-
-- **availability category** — durable general
-- **availability rule** — FX-bulk-food-exception
-- **availability status** — proposed
-- **brand assignment status** — proposed
-- **brand role** — existing canonical brand
-- **carried load policy** — facility stock not installed
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory class** — facility asset
-- **inventory kind** — facility asset
-- **mechanics** — No independent mechanical bonus; use existing applicable rules and GM adjudication.
-- **mechanics status** — ordinary merchandise
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — era availability, seller stock and access, installation and capacity
-- **shipping class** — heavy parcel
-- **status** — proposed
-- **weight basis** — estimated item weight; packaging allowance not separately verified
-
-#### Group 84
-
-- **availability category** — durable general
-- **availability rule** — FX-bulk-food-exception
-- **availability status** — proposed
-- **brand assignment status** — proposed
-- **brand role** — existing canonical brand
-- **carried load policy** — facility stock not installed
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory class** — facility asset
-- **inventory kind** — facility asset
-- **mechanics** — No independent mechanical bonus; use existing applicable rules and GM adjudication.
-- **mechanics status** — ordinary merchandise
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — era availability, seller stock and access, installation and capacity
-- **shipping class** — parcel
-- **status** — proposed
-- **weight basis** — estimated item weight; packaging allowance not separately verified
-
-#### Group 85
-
-- **availability category** — durable general
-- **availability rule** — E-consumer-medical
-- **availability status** — proposed
-- **brand assignment status** — proposed
-- **brand role** — existing canonical brand
-- **carried load policy** — F17 actual custody
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory class** — bulky equipment
-- **inventory kind** — equipment
-- **mechanics** — No independent mechanical bonus; use existing applicable rules and GM adjudication.
-- **mechanics status** — ordinary merchandise
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — era availability, seller stock and access
-- **shipping class** — parcel
-- **status** — proposed
-- **weight basis** — estimated item weight; packaging allowance not separately verified
-
-#### Group 86
-
-- **availability category** — specialist power
-- **availability rule** — FX-clinical-exception
-- **availability status** — proposed
-- **brand assignment status** — proposed
-- **brand role** — existing canonical brand
-- **carried load policy** — facility stock not installed
-- **estimate** — yes
-- **freight quote required** — yes
-- **inventory class** — facility asset
-- **inventory kind** — facility asset
-- **mechanics** — No independent mechanical bonus; use existing applicable rules and GM adjudication.
-- **mechanics status** — ordinary merchandise
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — era availability, seller stock and access, installation and capacity
-- **shipping class** — freight
-- **status** — proposed
-- **weight basis** — estimated item weight; packaging allowance not separately verified
-
-#### Group 87
-
-- **availability category** — specialist power
-- **availability rule** — FX-clinical-exception
-- **availability status** — proposed
-- **brand assignment status** — proposed
-- **brand role** — existing canonical brand
-- **carried load policy** — facility stock not installed
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory class** — facility asset
-- **inventory kind** — facility asset
-- **mechanics** — No independent mechanical bonus; use existing applicable rules and GM adjudication.
-- **mechanics status** — ordinary merchandise
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — era availability, seller stock and access, installation and capacity
-- **shipping class** — parcel
-- **status** — proposed
-- **weight basis** — estimated item weight; packaging allowance not separately verified
-
-#### Group 88
-
-- **availability category** — durable general
-- **availability rule** — FX-ordinary-furniture-exception
-- **availability status** — proposed
-- **brand assignment status** — proposed
-- **brand role** — existing canonical brand
-- **carried load policy** — facility stock not installed
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory class** — facility asset
-- **inventory kind** — facility asset
-- **mechanics** — No independent mechanical bonus; use existing applicable rules and GM adjudication.
-- **mechanics status** — ordinary merchandise
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — era availability, seller stock and access, installation and capacity
-- **shipping class** — parcel
-- **status** — proposed
-- **weight basis** — estimated item weight; packaging allowance not separately verified
-
-#### Group 89
-
-- **availability category** — specialist power
-- **availability rule** — E-clinical-specialist
-- **availability status** — proposed
-- **brand assignment status** — proposed
-- **brand role** — existing canonical brand
-- **carried load policy** — F17 actual custody
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory class** — bulky equipment
-- **inventory kind** — equipment
-- **mechanics** — No independent mechanical bonus; use existing applicable rules and GM adjudication.
-- **mechanics status** — ordinary merchandise
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — era availability, seller stock and access
-- **shipping class** — parcel
-- **status** — proposed
-- **weight basis** — estimated item weight; packaging allowance not separately verified
-
-#### Group 90
-
-- **availability category** — durable general
-- **availability rule** — E-general
-- **availability status** — proposed
-- **brand assignment status** — proposed
-- **brand role** — existing canonical brand
-- **carried load policy** — F17 actual custody
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory class** — maintenance supply
-- **inventory kind** — equipment
-- **mechanics** — No independent mechanical bonus; use existing applicable rules and GM adjudication.
-- **mechanics status** — ordinary merchandise
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — era availability, seller stock and access
-- **shipping class** — heavy parcel
-- **status** — proposed
-- **weight basis** — estimated item weight; packaging allowance not separately verified
-
-#### Group 91
-
-- **availability category** — durable general
-- **availability rule** — E-durable-food
-- **availability status** — proposed
-- **brand assignment status** — proposed
-- **brand role** — unbranded
-- **carried load policy** — F17 actual custody
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory class** — food consumable
-- **inventory kind** — equipment
-- **mechanics** — No independent mechanical bonus; use existing applicable rules and GM adjudication.
-- **mechanics status** — ordinary merchandise
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — era availability, seller stock and access, explicit resource conversion if used
-- **shipping class** — parcel
-- **status** — proposed
-- **weight basis** — estimated item weight; packaging allowance not separately verified
-
-#### Group 92
-
-- **availability category** — cold chain
-- **availability rule** — E-cold-chain
-- **availability status** — proposed
-- **brand assignment status** — proposed
-- **brand role** — unbranded
-- **carried load policy** — F17 actual custody
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory class** — food consumable
-- **inventory kind** — equipment
-- **mechanics** — No independent mechanical bonus; use existing applicable rules and GM adjudication.
-- **mechanics status** — ordinary merchandise
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — era availability, seller stock and access, explicit resource conversion if used
-- **shipping class** — parcel
-- **status** — proposed
-- **weight basis** — estimated item weight; packaging allowance not separately verified
-
-#### Group 93
-
-- **availability category** — durable general
-- **availability rule** — E-durable-food
-- **availability status** — proposed
-- **brand assignment status** — proposed
-- **brand role** — existing canonical brand
-- **carried load policy** — F17 actual custody
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory class** — food consumable
-- **inventory kind** — equipment
-- **mechanics** — No independent mechanical bonus; use existing applicable rules and GM adjudication.
-- **mechanics status** — ordinary merchandise
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — era availability, seller stock and access, explicit resource conversion if used
-- **shipping class** — parcel
-- **status** — proposed
-- **weight basis** — estimated packaged weight
-
-#### Group 94
-
-- **availability category** — cold chain
-- **availability rule** — E-cold-chain
-- **availability status** — proposed
-- **brand assignment status** — proposed
-- **brand role** — existing canonical brand
-- **carried load policy** — F17 actual custody
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory class** — food consumable
-- **inventory kind** — equipment
-- **mechanics** — No independent mechanical bonus; use existing applicable rules and GM adjudication.
-- **mechanics status** — ordinary merchandise
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — era availability, seller stock and access, explicit resource conversion if used
-- **shipping class** — parcel
-- **status** — proposed
-- **weight basis** — estimated packaged weight
-
-#### Group 95
-
-- **availability category** — durable general
-- **availability rule** — E-general
-- **availability status** — proposed
-- **brand assignment status** — proposed
-- **brand role** — existing canonical brand
-- **carried load policy** — F17 actual custody
-- **estimate** — yes
-- **freight quote required** — yes
-- **inventory class** — bulky equipment
-- **inventory kind** — equipment
-- **mechanics** — No independent mechanical bonus; use existing applicable rules and GM adjudication.
-- **mechanics status** — ordinary merchandise
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — era availability, seller stock and access
-- **shipping class** — freight
-- **status** — proposed
-- **weight basis** — estimated item weight; packaging allowance not separately verified
-
-#### Group 96
-
-- **availability category** — durable general
-- **availability rule** — FX-household-appliance-exception
-- **availability status** — proposed
-- **brand assignment status** — proposed
-- **brand role** — existing canonical brand
-- **carried load policy** — facility stock not installed
-- **estimate** — yes
-- **freight quote required** — yes
-- **inventory class** — facility asset
-- **inventory kind** — facility asset
-- **mechanics** — No independent mechanical bonus; use existing applicable rules and GM adjudication.
-- **mechanics status** — ordinary merchandise
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — era availability, seller stock and access, installation and capacity
-- **shipping class** — freight
-- **status** — proposed
-- **weight basis** — estimated item weight; packaging allowance not separately verified
-
-#### Group 97
-
-- **availability category** — durable general
-- **availability rule** — FX-household-appliance-exception
-- **availability status** — proposed
-- **brand assignment status** — proposed
-- **brand role** — existing canonical brand
-- **carried load policy** — facility stock not installed
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory class** — facility asset
-- **inventory kind** — facility asset
-- **mechanics** — No independent mechanical bonus; use existing applicable rules and GM adjudication.
-- **mechanics status** — ordinary merchandise
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — era availability, seller stock and access, installation and capacity
-- **shipping class** — heavy parcel
-- **status** — proposed
-- **weight basis** — estimated item weight; packaging allowance not separately verified
-
-#### Group 98
-
-- **availability category** — durable general
-- **availability rule** — FX-household-appliance-exception
-- **availability status** — proposed
-- **brand assignment status** — proposed
-- **brand role** — existing canonical brand
-- **carried load policy** — facility stock not installed
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory class** — facility asset
-- **inventory kind** — facility asset
-- **mechanics** — No independent mechanical bonus; use existing applicable rules and GM adjudication.
-- **mechanics status** — ordinary merchandise
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — era availability, seller stock and access, installation and capacity
-- **shipping class** — parcel
-- **status** — proposed
-- **weight basis** — estimated item weight; packaging allowance not separately verified
-
-#### Group 99
-
-- **brand assignment status** — proposed
-- **brand role** — existing canonical brand
-- **carried load policy** — F17 actual custody
-- **era availability** — C/R/Ra
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory class** — portable or consumable
-- **inventory kind** — equipment
-- **mechanics** — inherit
-- **mechanics status** — provisional inheritance
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — seller stock and access, variant capability fit
-- **shipping class** — parcel
-- **status** — proposed
-- **weight basis** — estimated item weight; packaging allowance not separately verified
-
-#### Group 100
-
-- **availability category** — specialist power
-- **availability rule** — FX-power-exception
-- **availability status** — proposed
-- **brand assignment status** — proposed
-- **brand role** — existing canonical brand
-- **carried load policy** — facility stock not installed
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory class** — facility asset
-- **inventory kind** — facility asset
-- **mechanics** — No independent mechanical bonus; use existing applicable rules and GM adjudication.
-- **mechanics status** — ordinary merchandise
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — era availability, seller stock and access, installation and capacity
-- **shipping class** — parcel
-- **status** — proposed
-- **weight basis** — estimated item weight; packaging allowance not separately verified
-
-#### Group 101
-
-- **availability category** — specialist power
-- **availability rule** — FX-power-exception
-- **availability status** — proposed
-- **brand assignment status** — proposed
-- **brand role** — existing canonical brand
-- **carried load policy** — facility stock not installed
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory class** — facility asset
-- **inventory kind** — facility asset
-- **mechanics** — No independent mechanical bonus; use existing applicable rules and GM adjudication.
-- **mechanics status** — ordinary merchandise
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — era availability, seller stock and access, installation and capacity
-- **shipping class** — heavy parcel
-- **status** — proposed
-- **weight basis** — estimated item weight; packaging allowance not separately verified
-
-#### Group 102
-
-- **brand assignment status** — proposed
-- **brand role** — existing canonical brand
-- **carried load policy** — F17 actual custody
-- **era availability** — C/R/Ra
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory class** — bulky equipment
-- **inventory kind** — equipment
-- **mechanics** — inherit
-- **mechanics status** — provisional inheritance
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — seller stock and access, variant capability fit
-- **shipping class** — parcel
-- **status** — proposed
-- **weight basis** — estimated item weight; packaging allowance not separately verified
-
-#### Group 103
-
-- **brand assignment status** — proposed
-- **brand role** — existing canonical brand
-- **carried load policy** — F17 actual custody
-- **era availability** — C/R/Ra
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory class** — bulky equipment
-- **inventory kind** — equipment
-- **mechanics** — inherit
-- **mechanics status** — provisional inheritance
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — seller stock and access, variant capability fit
-- **shipping class** — heavy parcel
-- **status** — proposed
-- **weight basis** — estimated item weight; packaging allowance not separately verified
-
-#### Group 104
-
-- **brand assignment status** — proposed
-- **brand role** — existing canonical brand
-- **carried load policy** — facility stock not installed
-- **era availability** — C/R/Ra
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory class** — facility asset
-- **inventory kind** — facility asset
-- **mechanics** — inherit
-- **mechanics status** — provisional inheritance
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — seller stock and access, installation and capacity, variant capability fit
-- **shipping class** — heavy parcel
-- **status** — proposed
-- **weight basis** — estimated item weight; packaging allowance not separately verified
-
-#### Group 105
-
-- **brand assignment status** — proposed
-- **brand role** — existing canonical brand
-- **carried load policy** — facility stock not installed
-- **era availability** — C/R/Ra
-- **estimate** — yes
-- **freight quote required** — yes
-- **inventory class** — facility asset
-- **inventory kind** — facility asset
-- **mechanics** — inherit
-- **mechanics status** — provisional inheritance
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — seller stock and access, installation and capacity, variant capability fit
-- **shipping class** — freight
-- **status** — proposed
-- **weight basis** — estimated item weight; packaging allowance not separately verified
-
-#### Group 106
-
-- **availability category** — specialist power
-- **availability rule** — FX-power-exception
-- **availability status** — proposed
-- **brand assignment status** — proposed
-- **brand role** — existing canonical brand
-- **carried load policy** — facility stock not installed
-- **estimate** — yes
-- **freight quote required** — yes
-- **inventory class** — facility asset
-- **inventory kind** — facility asset
-- **mechanics** — No independent mechanical bonus; use existing applicable rules and GM adjudication.
-- **mechanics status** — ordinary merchandise
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — era availability, seller stock and access, installation and capacity
-- **shipping class** — freight
-- **status** — proposed
-- **weight basis** — estimated item weight; packaging allowance not separately verified
-
-#### Group 107
-
-- **brand assignment status** — proposed
-- **brand role** — existing canonical brand
-- **carried load policy** — F17 actual custody
-- **era availability** — C/R/Ra
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory class** — portable or consumable
-- **inventory kind** — equipment
-- **mechanics** — inherit
-- **mechanics status** — ordinary merchandise
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — seller stock and access, specialist charger mapping
-- **shipping class** — parcel
-- **status** — proposed
-- **weight basis** — estimated item weight; packaging allowance not separately verified
-
-#### Group 108
-
-- **brand assignment status** — proposed
-- **brand role** — existing canonical brand
-- **carried load policy** — F17 actual custody
-- **era availability** — C/C/R
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory class** — portable or consumable
-- **inventory kind** — equipment
-- **mechanics** — inherit
-- **mechanics status** — provisional inheritance
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — seller stock and access, variant capability fit
-- **shipping class** — parcel
-- **status** — proposed
-- **weight basis** — estimated item weight; packaging allowance not separately verified
-
-#### Group 109
-
-- **brand assignment status** — proposed
-- **brand role** — existing canonical brand
-- **carried load policy** — F17 actual custody
-- **era availability** — R/R/R
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory class** — bulky equipment
-- **inventory kind** — equipment
-- **mechanics** — inherit
-- **mechanics status** — provisional inheritance
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — seller stock and access, variant capability fit
-- **shipping class** — parcel
-- **status** — proposed
-- **weight basis** — estimated item weight; packaging allowance not separately verified
-
-#### Group 110
-
-- **brand assignment status** — proposed
-- **brand role** — existing canonical brand
-- **carried load policy** — F17 actual custody
-- **era availability** — R/R/R
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory class** — bulky equipment
-- **inventory kind** — equipment
-- **mechanics** — inherit
-- **mechanics status** — provisional inheritance
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — seller stock and access, variant capability fit
-- **shipping class** — heavy parcel
-- **status** — proposed
-- **weight basis** — estimated item weight; packaging allowance not separately verified
-
-#### Group 111
-
-- **availability category** — specialist power
-- **availability rule** — E-power
-- **availability status** — proposed
-- **brand assignment status** — proposed
-- **brand role** — existing canonical brand
-- **carried load policy** — F17 actual custody
-- **estimate** — yes
-- **freight quote required** — yes
-- **inventory class** — bulky equipment
-- **inventory kind** — equipment
-- **mechanics** — No independent mechanical bonus; use existing applicable rules and GM adjudication.
-- **mechanics status** — ordinary merchandise
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — era availability, seller stock and access
-- **shipping class** — freight
-- **status** — proposed
-- **weight basis** — estimated item weight; packaging allowance not separately verified
-
-#### Group 112
-
-- **brand assignment status** — proposed
-- **brand role** — existing canonical brand
-- **carried load policy** — asset not carried
-- **condition** — new
-- **era availability** — C/R/Ra
-- **estimate** — yes
-- **freight quote required** — yes
-- **inventory class** — vehicle asset
-- **inventory kind** — vehicle asset
-- **mechanics** — inherit vehicle archetype; model-specific statistics require verification
-- **mechanics status** — provisional inheritance
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — seller stock and access, variant profile fit
-- **shipping class** — freight
-- **status** — proposed
-- **weight basis** — estimated vehicle weight
-
-#### Group 113
-
-- **brand assignment status** — proposed
-- **brand role** — existing canonical brand
-- **carried load policy** — asset not carried
-- **condition** — used
-- **era availability** — C/R/Ra
-- **estimate** — yes
-- **freight quote required** — yes
-- **inventory class** — vehicle asset
-- **inventory kind** — vehicle asset
-- **mechanics** — inherit vehicle archetype; model-specific statistics require verification
-- **mechanics status** — provisional inheritance
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — seller stock and access, variant profile fit
-- **shipping class** — freight
-- **status** — proposed
-- **weight basis** — estimated vehicle weight
-
-#### Group 114
-
-- **availability category** — ordinary vehicle
-- **availability rule** — V-ordinary
-- **availability status** — proposed
-- **brand assignment status** — proposed
-- **brand role** — existing canonical brand
-- **carried load policy** — asset not carried
-- **condition** — new
-- **estimate** — yes
-- **freight quote required** — yes
-- **inventory class** — vehicle asset
-- **inventory kind** — vehicle asset
-- **mechanics** — vehicle asset; GM adjudication pending compatible vehicle profile
-- **mechanics status** — profile required
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — era availability, seller stock and access, vehicle profile
-- **shipping class** — freight
-- **status** — proposed
-- **weight basis** — estimated vehicle weight
-
-#### Group 115
-
-- **availability category** — facility specialist vehicle
-- **availability rule** — V-specialist
-- **availability status** — proposed
-- **brand assignment status** — proposed
-- **brand role** — existing canonical brand
-- **carried load policy** — asset not carried
-- **condition** — new
-- **estimate** — yes
-- **freight quote required** — yes
-- **inventory class** — vehicle asset
-- **inventory kind** — vehicle asset
-- **mechanics** — vehicle asset; GM adjudication pending compatible vehicle profile
-- **mechanics status** — profile required
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — era availability, seller stock and access, vehicle profile
-- **shipping class** — freight
-- **status** — proposed
-- **weight basis** — estimated vehicle weight
-
-#### Group 116
-
-- **availability category** — ordinary vehicle
-- **availability rule** — V-ordinary
-- **availability status** — proposed
-- **brand assignment status** — proposed
-- **brand role** — existing canonical brand
-- **carried load policy** — asset not carried
-- **condition** — used
-- **estimate** — yes
-- **freight quote required** — yes
-- **inventory class** — vehicle asset
-- **inventory kind** — vehicle asset
-- **mechanics** — vehicle asset; GM adjudication pending compatible vehicle profile
-- **mechanics status** — profile required
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — era availability, seller stock and access, vehicle profile
-- **shipping class** — freight
-- **status** — proposed
-- **weight basis** — estimated vehicle weight
-
-#### Group 117
-
-- **brand assignment status** — proposed
-- **brand role** — existing canonical brand
-- **carried load policy** — asset not carried
-- **condition** — new
-- **era availability** — C/R/R
-- **estimate** — yes
-- **freight quote required** — yes
-- **inventory class** — vehicle asset
-- **inventory kind** — vehicle asset
-- **mechanics** — inherit vehicle archetype; model-specific statistics require verification
-- **mechanics status** — provisional inheritance
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — seller stock and access, vehicle profile
-- **shipping class** — freight
-- **status** — proposed
-- **weight basis** — estimated empty weight
-
-#### Group 118
-
-- **availability category** — ordinary vehicle
-- **availability rule** — V-ordinary
-- **availability status** — proposed
-- **brand assignment status** — proposed
-- **brand role** — existing canonical brand
-- **carried load policy** — asset not carried
-- **condition** — new
-- **estimate** — yes
-- **freight quote required** — yes
-- **inventory class** — vehicle asset
-- **inventory kind** — vehicle asset
-- **mechanics** — vehicle asset; GM adjudication pending compatible vehicle profile
-- **mechanics status** — profile required
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — era availability, seller stock and access, vehicle profile
-- **shipping class** — freight
-- **status** — proposed
-- **weight basis** — estimated empty weight
-
-#### Group 119
-
-- **availability category** — facility specialist vehicle
-- **availability rule** — V-specialist
-- **availability status** — proposed
-- **brand assignment status** — proposed
-- **brand role** — existing canonical brand
-- **carried load policy** — asset not carried
-- **condition** — new
-- **estimate** — yes
-- **freight quote required** — yes
-- **inventory class** — vehicle asset
-- **inventory kind** — vehicle asset
-- **mechanics** — vehicle asset; GM adjudication pending compatible vehicle profile
-- **mechanics status** — profile required
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — era availability, seller stock and access, vehicle profile
-- **shipping class** — freight
-- **status** — proposed
-- **weight basis** — estimated empty weight
-
-#### Group 120
-
-- **availability category** — durable general
-- **availability rule** — E-general
-- **availability status** — proposed
-- **brand assignment status** — proposed
-- **brand role** — existing canonical brand
-- **carried load policy** — F17 actual custody
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory class** — food consumable
-- **inventory kind** — equipment
-- **mechanics** — No independent mechanical bonus; use existing applicable rules and GM adjudication.
-- **mechanics status** — ordinary merchandise
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — era availability, seller stock and access, explicit resource conversion if used
-- **shipping class** — parcel
-- **status** — proposed
-- **weight basis** — estimated packaged weight
-
-#### Group 121
-
-- **availability category** — durable general
-- **availability rule** — E-general
-- **availability status** — proposed
-- **brand assignment status** — proposed
-- **brand role** — unbranded
-- **carried load policy** — F17 actual custody
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory class** — food consumable
-- **inventory kind** — equipment
-- **mechanics** — No independent mechanical bonus; use existing applicable rules and GM adjudication.
-- **mechanics status** — ordinary merchandise
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — era availability, seller stock and access, explicit resource conversion if used
-- **shipping class** — parcel
-- **status** — proposed
-- **weight basis** — estimated packaged weight
-
-#### Group 122
-
-- **availability category** — durable general
-- **availability rule** — E-general
-- **availability status** — proposed
-- **brand assignment status** — proposed
-- **brand role** — existing canonical brand
-- **carried load policy** — F17 actual custody
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory class** — food consumable
-- **inventory kind** — equipment
-- **mechanics** — No independent mechanical bonus; use existing applicable rules and GM adjudication.
-- **mechanics status** — ordinary merchandise
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — era availability, seller stock and access, explicit resource conversion if used
-- **shipping class** — heavy parcel
-- **status** — proposed
-- **weight basis** — estimated packaged weight
-
-#### Group 123
-
-- **availability category** — facility specialist vehicle
-- **availability rule** — F-facility-default
-- **availability status** — proposed
-- **brand assignment status** — proposed
-- **brand role** — existing canonical brand
-- **carried load policy** — facility stock not installed
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory class** — facility asset
-- **inventory kind** — facility asset
-- **mechanics** — No independent mechanical bonus; use existing applicable rules and GM adjudication.
-- **mechanics status** — ordinary merchandise
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — era availability, seller stock and access, installation and capacity
-- **shipping class** — parcel
-- **status** — proposed
-- **weight basis** — estimated item weight; packaging allowance not separately verified
-
-#### Group 124
-
-- **brand assignment status** — proposed
-- **brand role** — existing canonical brand
-- **carried load policy** — facility stock not installed
-- **era availability** — C/R/Ra
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory class** — facility asset
-- **inventory kind** — facility asset
-- **mechanics** — inherit
-- **mechanics status** — provisional inheritance
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — seller stock and access, installation and capacity, variant capability fit
-- **shipping class** — parcel
-- **status** — proposed
-- **weight basis** — estimated item weight; packaging allowance not separately verified
-
-#### Group 125
-
-- **brand assignment status** — proposed
-- **brand role** — existing canonical brand
-- **carried load policy** — F17 actual custody
-- **era availability** — C/C/C
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory class** — portable or consumable
-- **inventory kind** — equipment
-- **mechanics** — inherit
-- **mechanics status** — provisional inheritance
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — seller stock and access, variant capability fit
-- **shipping class** — parcel
-- **status** — proposed
-- **weight basis** — estimated item weight; packaging allowance not separately verified
-
-#### Group 126
-
-- **availability category** — durable general
-- **availability rule** — E-general
-- **availability status** — proposed
-- **brand assignment status** — proposed
-- **brand role** — existing canonical brand
-- **carried load policy** — F17 actual custody
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory class** — food consumable
-- **inventory kind** — equipment
-- **mechanics** — No independent mechanical bonus; use existing applicable rules and GM adjudication.
-- **mechanics status** — ordinary merchandise
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — era availability, seller stock and access, explicit resource conversion if used
-- **shipping class** — heavy parcel
-- **status** — proposed
-- **weight basis** — estimated item weight; packaging allowance not separately verified
-
-#### Group 127
-
-- **availability category** — durable general
-- **availability rule** — E-general
-- **availability status** — proposed
-- **brand assignment status** — proposed
-- **brand role** — existing canonical brand
-- **carried load policy** — F17 actual custody
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory class** — food consumable
-- **inventory kind** — equipment
-- **mechanics** — No independent mechanical bonus; use existing applicable rules and GM adjudication.
-- **mechanics status** — ordinary merchandise
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — era availability, seller stock and access, explicit resource conversion if used
-- **shipping class** — parcel
-- **status** — proposed
-- **weight basis** — estimated item weight; packaging allowance not separately verified
-
-#### Group 128
-
-- **availability category** — durable general
-- **availability rule** — E-general
-- **availability status** — proposed
-- **brand assignment status** — proposed
-- **brand role** — unbranded
-- **carried load policy** — F17 actual custody
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory class** — food consumable
-- **inventory kind** — equipment
-- **mechanics** — No independent mechanical bonus; use existing applicable rules and GM adjudication.
-- **mechanics status** — ordinary merchandise
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — era availability, seller stock and access, explicit resource conversion if used
-- **shipping class** — parcel
-- **status** — proposed
-- **weight basis** — estimated item weight; packaging allowance not separately verified
-
-#### Group 129
-
-- **brand assignment status** — proposed
-- **brand role** — existing canonical brand
-- **carried load policy** — F17 actual custody
-- **era availability** — C/C/C
-- **estimate** — yes
-- **freight quote required** — no
-- **inventory class** — food consumable
-- **inventory kind** — equipment
-- **mechanics** — inherit
-- **mechanics status** — provisional inheritance
-- **release status** — review required
-- **requires gm approval** — yes
-- **review** — seller stock and access, explicit resource conversion if used, variant capability fit
-- **shipping class** — parcel
-- **status** — proposed
-- **weight basis** — estimated item weight; packaging allowance not separately verified
-
+For durable equipment and kits with a condition class, apply F17: serviceable is usable; worn or damaged requires GM assessment within degraded or unusable; unusable is unusable. Inspect and maintain as applicable. For consumables, sealed/opened/spent are packaging or remaining-stock states; spent stock is consumed. Protect consumables from moisture, contamination and expiry. Repair and failure follow F17 and [F21](../Rules%20and%20Mechanics/Crafting.md) with appropriate facilities; no numeric durability, fixed wear rate, free restoration or bonus is authorized.
 
 ## Cindrix Market
 
@@ -2249,212 +46,212 @@ Confirm local stock and access. Use the product ID to identify the same item acr
 
 ### SKU-0004 – SKU-0224
 
-| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Group |
-|---|---|---|---|---|---|---|---|
-| SKU-0004 | Northvale Consumer Travel 001 — GMRS handheld radio pair | 10999 | 12 | Two handheld units with batteries | C/R/Ra | 6 | 2 |
-| SKU-0008 | Cindrix Essentials Travel 002 — Amateur handheld radio | 13999 | 10 | Handheld with battery | C/R/Ra | 6 | 2 |
-| SKU-0012 | Morrow Home Console 003 — HF base radio and antenna | 170000 | 240 | Base radio, antenna and power supply | R/R/Ra | 2 | 4 |
-| SKU-0016 | Daymere Goods Console 004 — CB radio (vehicle) | 13999 | 32 | Vehicle radio unit | C/R/Ra | 6 | 2 |
-| SKU-0020 | Alderwick Plus 005 — Smartphone | 80999 | 7 | General-purpose smartphone | C/Ra/U | 3 | 5 |
-| SKU-0024 | Northvale Consumer Expedition 006 — Satellite messenger | 37999 | 4 | service separate | R/Ra/U | 2 | 3 |
-| SKU-0028 | Cindrix Essentials Home reserve 007 — Hand-crank emergency radio | 8399 | 24 | Broadcast receiver with crank and rechargeable battery | C/C/R | 6 | 2 |
-| SKU-0032 | Morrow Home Travel 008 — Antenna and cable kit | 9199 | 16 | General radio antenna and cable | C/R/Ra | 6 | 2 |
-| SKU-0036 | Daymere Goods Case 009 — Signal mirror | 1899 | 2 | Pocket signalling mirror | C/C/C | 12 | 1 |
-| SKU-0040 | Alderwick Pair case 010 — Whistle | 1399 | 1 | Emergency whistle | C/C/C | 12 | 1 |
-| SKU-0048 | Cindrix Essentials Office 012 — Field intercom set | 22999 | 80 | Two-station wired intercom set | R/R/Ra | 2 | 8 |
-| SKU-0052 | Morrow Home Worksite 013 — Portable power station | 55999 | 208 | Portable battery station, approximately 500 Wh | C/R/Ra | 3 | 5 |
-| SKU-0056 | Daymere Goods Field 014 — Solar panel 100 W | 22999 | 144 | Foldable 100 W panel | C/R/Ra | 6 | 2 |
-| SKU-0060 | Alderwick Reserve 015 — Inverter generator | 110000 | 758 | Portable inverter generator, dry weight | C/R/Ra | 3 | 10 |
-| SKU-0072 | Morrow Home Storage case 018 — Rechargeable battery set (AA) | 2299 | 4 | Four rechargeable AA cells | C/R/Ra | 12 | 1 |
-| SKU-0076 | Daymere Goods Emergency 019 — Hand-crank charger | 3699 | 8 | Manual emergency charger | C/C/R | 12 | 1 |
-| SKU-0080 | Alderwick Office 020 — Extension cord and power strip | 6499 | 80 | 50 ft extension cord and power strip | C/R/Ra | 6 | 2 |
-| SKU-0084 | Northvale Consumer Desk 021 — Battery charger (mains) | 3699 | 16 | Four-slot household battery charger | C/R/Ra | 12 | 1 |
-| SKU-0089 | Alderwick Pocket 023 — LED flashlight | 1899 | 6 | Handheld LED light with batteries | C/C/R | 12 | 1 |
-| SKU-0090 | Northvale Consumer Everyday 023 — LED flashlight | 2699 | 6 | Handheld LED light with batteries | C/C/R | 12 | 1 |
-| SKU-0091 | Cindrix Essentials Trail 023 — LED flashlight | 3699 | 6 | Handheld LED light with batteries | C/C/R | 12 | 1 |
-| SKU-0097 | Cindrix Essentials Table 025 — Battery lantern | 2399 | 15 | Portable battery lantern | C/C/R | 12 | 1 |
-| SKU-0098 | Morrow Home Camp 025 — Battery lantern | 3099 | 16 | Portable battery lantern | C/C/R | 12 | 1 |
-| SKU-0099 | Daymere Goods Home 025 — Battery lantern | 3899 | 17 | Portable battery lantern | C/C/R | 12 | 1 |
-| SKU-0101 | Morrow Home Table 026 — Oil lamp | 1799 | 24 | Empty household oil lamp | C/C/C | 12 | 1 |
-| SKU-0102 | Daymere Goods Cabin 026 — Oil lamp | 2399 | 24 | Empty household oil lamp | C/C/C | 12 | 1 |
-| SKU-0103 | Alderwick Hearth 026 — Oil lamp | 3099 | 24 | Empty household oil lamp | C/C/C | 12 | 1 |
-| SKU-0105 | Daymere Goods Plain 027 — Candles (pack) | 625 | 16 | Pack of household candles | C/C/C | 12 | 6 |
-| SKU-0106 | Alderwick Household 027 — Candles (pack) | 850 | 16 | Pack of household candles | C/C/C | 12 | 6 |
-| SKU-0107 | Northvale Consumer Unscented 027 — Candles (pack) | 1099 | 16 | Pack of household candles | C/C/C | 12 | 1 |
-| SKU-0109 | Alderwick Assorted 028 — Chemical light sticks | 950 | 6 | Pack of six chemical lights | C/C/R | 12 | 6 |
-| SKU-0110 | Northvale Consumer Utility 028 — Chemical light sticks | 1199 | 6 | Pack of six chemical lights | C/C/R | 12 | 1 |
-| SKU-0111 | Cindrix Essentials Field 028 — Chemical light sticks | 1599 | 6 | Pack of six chemical lights | C/C/R | 12 | 1 |
-| SKU-0220 | Alderwick Workplace 055 — First aid kit | 6899 | 24 | General household or field first aid kit | C/R/Ra | 6 | 2 |
-| SKU-0224 | Northvale Consumer Workplace 056 — Trauma kit | 16999 | 32 | Packaged trauma supplies | R/R/Ra | 2 | 8 |
+| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Condition | Item type | GM approval | Optional purchase terms | Special notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| SKU-0004 | Northvale Consumer Travel 001 — GMRS handheld radio pair | 10999 | 12 | Two handheld units with batteries | C/R/Ra | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0008 | Cindrix Essentials Travel 002 — Amateur handheld radio | 13999 | 10 | Handheld with battery | C/R/Ra | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0012 | Morrow Home Console 003 — HF base radio and antenna | 170000 | 240 | Base radio, antenna and power supply | R/R/Ra | 2 | new | equipment | Required | Tier 4; parcel; general tax | — |
+| SKU-0016 | Daymere Goods Console 004 — CB radio (vehicle) | 13999 | 32 | Vehicle radio unit | C/R/Ra | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0020 | Alderwick Plus 005 — Smartphone | 80999 | 7 | General-purpose smartphone | C/Ra/U | 3 | new | equipment | Not required | Tier 3; parcel; general tax | — |
+| SKU-0024 | Northvale Consumer Expedition 006 — Satellite messenger | 37999 | 4 | service separate | R/Ra/U | 2 | new | equipment | Required | Tier 3; parcel; general tax | — |
+| SKU-0028 | Cindrix Essentials Home reserve 007 — Hand-crank emergency radio | 8399 | 24 | Broadcast receiver with crank and rechargeable battery | C/C/R | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0032 | Morrow Home Travel 008 — Antenna and cable kit | 9199 | 16 | General radio antenna and cable | C/R/Ra | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0036 | Daymere Goods Case 009 — Signal mirror | 1899 | 2 | Pocket signalling mirror | C/C/C | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0040 | Alderwick Pair case 010 — Whistle | 1399 | 1 | Emergency whistle | C/C/C | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0048 | Cindrix Essentials Office 012 — Field intercom set | 22999 | 80 | Two-station wired intercom set | R/R/Ra | 2 | new | equipment | Required | Tier 2; parcel; general tax | — |
+| SKU-0052 | Morrow Home Worksite 013 — Portable power station | 55999 | 208 | Portable battery station, approximately 500 Wh | C/R/Ra | 3 | new | equipment | Not required | Tier 3; parcel; general tax | — |
+| SKU-0056 | Daymere Goods Field 014 — Solar panel 100 W | 22999 | 144 | Foldable 100 W panel | C/R/Ra | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0060 | Alderwick Reserve 015 — Inverter generator | 110000 | 758 | Portable inverter generator, dry weight | C/R/Ra | 3 | new | equipment | Not required | Tier 4; heavy parcel; general tax | — |
+| SKU-0072 | Morrow Home Storage case 018 — Rechargeable battery set (AA) | 2299 | 4 | Four rechargeable AA cells | C/R/Ra | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0076 | Daymere Goods Emergency 019 — Hand-crank charger | 3699 | 8 | Manual emergency charger | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0080 | Alderwick Office 020 — Extension cord and power strip | 6499 | 80 | 50 ft extension cord and power strip | C/R/Ra | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0084 | Northvale Consumer Desk 021 — Battery charger (mains) | 3699 | 16 | Four-slot household battery charger | C/R/Ra | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0089 | Alderwick Pocket 023 — LED flashlight | 1899 | 6 | Handheld LED light with batteries | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0090 | Northvale Consumer Everyday 023 — LED flashlight | 2699 | 6 | Handheld LED light with batteries | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0091 | Cindrix Essentials Trail 023 — LED flashlight | 3699 | 6 | Handheld LED light with batteries | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0097 | Cindrix Essentials Table 025 — Battery lantern | 2399 | 15 | Portable battery lantern | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0098 | Morrow Home Camp 025 — Battery lantern | 3099 | 16 | Portable battery lantern | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0099 | Daymere Goods Home 025 — Battery lantern | 3899 | 17 | Portable battery lantern | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0101 | Morrow Home Table 026 — Oil lamp | 1799 | 24 | Empty household oil lamp | C/C/C | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0102 | Daymere Goods Cabin 026 — Oil lamp | 2399 | 24 | Empty household oil lamp | C/C/C | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0103 | Alderwick Hearth 026 — Oil lamp | 3099 | 24 | Empty household oil lamp | C/C/C | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0105 | Daymere Goods Plain 027 — Candles (pack) | 625 | 16 | Pack of household candles | C/C/C | 12 | new | equipment | Not required | Tier 0; parcel; general tax | — |
+| SKU-0106 | Alderwick Household 027 — Candles (pack) | 850 | 16 | Pack of household candles | C/C/C | 12 | new | equipment | Not required | Tier 0; parcel; general tax | — |
+| SKU-0107 | Northvale Consumer Unscented 027 — Candles (pack) | 1099 | 16 | Pack of household candles | C/C/C | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0109 | Alderwick Assorted 028 — Chemical light sticks | 950 | 6 | Pack of six chemical lights | C/C/R | 12 | new | equipment | Not required | Tier 0; parcel; general tax | — |
+| SKU-0110 | Northvale Consumer Utility 028 — Chemical light sticks | 1199 | 6 | Pack of six chemical lights | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0111 | Cindrix Essentials Field 028 — Chemical light sticks | 1599 | 6 | Pack of six chemical lights | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0220 | Alderwick Workplace 055 — First aid kit | 6899 | 24 | General household or field first aid kit | C/R/Ra | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0224 | Northvale Consumer Workplace 056 — Trauma kit | 16999 | 32 | Packaged trauma supplies | R/R/Ra | 2 | new | equipment | Required | Tier 2; parcel; general tax | — |
 
 ### SKU-0228 – SKU-0368
 
-| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Group |
-|---|---|---|---|---|---|---|---|
-| SKU-0228 | Cindrix Essentials Clinic 057 — Bandage and dressing set | 2799 | 8 | Assorted dressings | C/R/Ra | 12 | 1 |
-| SKU-0232 | Morrow Home Clinic 058 — Antiseptic and wound-care set | 2799 | 12 | Packaged wound-care supplies | C/R/Ra | 12 | 1 |
-| SKU-0236 | Daymere Goods Clinic 059 — Splint set | 3699 | 8 | Portable splint set | C/R/Ra | 12 | 1 |
-| SKU-0240 | Alderwick Service 060 — Stethoscope and thermometer | 9099 | 8 | Basic assessment instruments | R/R/Ra | 2 | 8 |
-| SKU-0244 | Northvale Consumer Clinic 061 — Pulse oximeter | 4599 | 2 | Battery-powered fingertip instrument | C/R/Ra | 12 | 1 |
-| SKU-0248 | Cindrix Essentials Service 062 — Blood pressure cuff | 5599 | 16 | Manual blood pressure instrument | C/R/Ra | 6 | 2 |
-| SKU-0256 | Daymere Goods Reserve 064 — Common medications (assorted) | 4599 | 8 | Assorted nonprescription supplies | C/R/Ra | 12 | 14 |
-| SKU-0257 | Cindrix Essentials Travel 065 — Hygiene and sanitation kit | 2399 | 32 | Personal hygiene kit | C/R/Ra | 12 | 1 |
-| SKU-0258 | Morrow Home Home 065 — Hygiene and sanitation kit | 3099 | 32 | Personal hygiene kit | C/R/Ra | 12 | 1 |
-| SKU-0259 | Daymere Goods Camp 065 — Hygiene and sanitation kit | 3899 | 32 | Personal hygiene kit | C/R/Ra | 12 | 1 |
-| SKU-0264 | Northvale Consumer Field 066 — Water purification tablets | 1899 | 1 | Packaged water treatment tablets | C/C/R | 12 | 1 |
-| SKU-0268 | Cindrix Essentials Wayfarer 067 — Backpack 40 L | 16999 | 52 | Approximately 40 L backpack | C/C/R | 6 | 2 |
-| SKU-0272 | Morrow Home Horizon 068 — Tent, two person | 49999 | 57 | Two-person three-season tent, packaged | C/C/R | 3 | 5 |
-| SKU-0276 | Daymere Goods Summit 069 — Sleeping bag | 15999 | 52 | General three-season sleeping bag | C/C/R | 6 | 2 |
-| SKU-0280 | Alderwick Rest 070 — Sleeping pad | 9099 | 22 | Single-person sleeping pad | C/C/R | 6 | 2 |
-| SKU-0284 | Northvale Consumer Travel 071 — Water filter (pump or squeeze) | 4599 | 8 | squeeze reference variant | C/C/R | 12 | 1 |
-| SKU-0288 | Cindrix Essentials Travel 072 — Water bottle or bladder | 3199 | 7 | Empty one-quart container | C/C/R | 12 | 1 |
-| SKU-0292 | Morrow Home Reserve 073 — Collapsible water jug | 3299 | 16 | Empty collapsible five-gallon jug | C/C/R | 12 | 1 |
-| SKU-0296 | Daymere Goods Travel 074 — Camp stove | 7299 | 12 | Portable camp stove without fuel | C/R/Ra | 6 | 2 |
-| SKU-0300 | Alderwick Utility 075 — Fuel canisters | 1099 | 13 | Single full camp fuel canister | C/R/Ra | 3 | 7 |
-| SKU-0304 | Northvale Consumer Cabin 076 — Cookset | 7299 | 35 | Compact camp cookware | C/C/R | 6 | 2 |
-| SKU-0308 | Cindrix Essentials Pantry 077 — Emergency food rations (pack) | 3299 | 32 | Packaged emergency ration assortment | C/R/Ra | 12 | 16 |
-| SKU-0312 | Morrow Home Camp 078 — Canned food (case) | 3299 | 192 | Case of twelve standard cans | C/R/Ra | 12 | 16 |
-| SKU-0316 | Daymere Goods Field 079 — Compass | 4599 | 2 | Baseplate compass | C/C/R | 12 | 1 |
-| SKU-0320 | Alderwick Regional 080 — Paper map set (regional) | 2799 | 8 | Regional printed map set | C/C/R | 12 | 1 |
-| SKU-0324 | Northvale Consumer Explorer 081 — Handheld GPS | 31999 | 8 | Battery-powered handheld navigation device | C/Ra/U | 3 | 5 |
-| SKU-0332 | Morrow Home Reserve 083 — Fire starter kit and lighter | 2299 | 4 | Packaged fire-starting supplies | C/C/R | 12 | 1 |
-| SKU-0336 | Daymere Goods Travel 084 — Rain jacket | 13999 | 13 | Packable rain shell | C/C/R | 6 | 2 |
-| SKU-0340 | Alderwick Trek 085 — Hiking boots | 18999 | 52 | Pair of hiking boots | C/C/R | 6 | 2 |
-| SKU-0344 | Northvale Consumer Winter 086 — Winter coat | 22999 | 52 | Insulated winter coat | C/C/R | 6 | 2 |
-| SKU-0348 | Cindrix Essentials Travel 087 — Wool blanket | 9299 | 70 | Full-size wool blanket | C/C/R | 6 | 2 |
-| SKU-0352 | Morrow Home Travel 088 — Fishing kit | 5499 | 16 | Compact fishing tackle kit | C/C/C | 6 | 2 |
-| SKU-0360 | Alderwick Trade 090 — Heavy work clothing | 10999 | 70 | Work shirt and trousers | C/C/R | 6 | 2 |
-| SKU-0364 | Northvale Consumer Utility 091 — Hi-visibility vest | 2299 | 4 | High visibility work vest | C/C/R | 12 | 1 |
-| SKU-0368 | Cindrix Essentials Trade 092 — Hard hat | 4599 | 14 | Industrial hard hat | C/C/R | 12 | 1 |
+| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Condition | Item type | GM approval | Optional purchase terms | Special notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| SKU-0228 | Cindrix Essentials Clinic 057 — Bandage and dressing set | 2799 | 8 | Assorted dressings | C/R/Ra | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0232 | Morrow Home Clinic 058 — Antiseptic and wound-care set | 2799 | 12 | Packaged wound-care supplies | C/R/Ra | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0236 | Daymere Goods Clinic 059 — Splint set | 3699 | 8 | Portable splint set | C/R/Ra | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0240 | Alderwick Service 060 — Stethoscope and thermometer | 9099 | 8 | Basic assessment instruments | R/R/Ra | 2 | new | equipment | Required | Tier 2; parcel; general tax | — |
+| SKU-0244 | Northvale Consumer Clinic 061 — Pulse oximeter | 4599 | 2 | Battery-powered fingertip instrument | C/R/Ra | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0248 | Cindrix Essentials Service 062 — Blood pressure cuff | 5599 | 16 | Manual blood pressure instrument | C/R/Ra | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0256 | Daymere Goods Reserve 064 — Common medications (assorted) | 4599 | 8 | Assorted nonprescription supplies | C/R/Ra | 12 | new | equipment | Not required | Tier 1; parcel; medical tax | — |
+| SKU-0257 | Cindrix Essentials Travel 065 — Hygiene and sanitation kit | 2399 | 32 | Personal hygiene kit | C/R/Ra | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0258 | Morrow Home Home 065 — Hygiene and sanitation kit | 3099 | 32 | Personal hygiene kit | C/R/Ra | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0259 | Daymere Goods Camp 065 — Hygiene and sanitation kit | 3899 | 32 | Personal hygiene kit | C/R/Ra | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0264 | Northvale Consumer Field 066 — Water purification tablets | 1899 | 1 | Packaged water treatment tablets | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0268 | Cindrix Essentials Wayfarer 067 — Backpack 40 L | 16999 | 52 | Approximately 40 L backpack | C/C/R | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0272 | Morrow Home Horizon 068 — Tent, two person | 49999 | 57 | Two-person three-season tent, packaged | C/C/R | 3 | new | equipment | Not required | Tier 3; parcel; general tax | — |
+| SKU-0276 | Daymere Goods Summit 069 — Sleeping bag | 15999 | 52 | General three-season sleeping bag | C/C/R | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0280 | Alderwick Rest 070 — Sleeping pad | 9099 | 22 | Single-person sleeping pad | C/C/R | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0284 | Northvale Consumer Travel 071 — Water filter (pump or squeeze) | 4599 | 8 | squeeze reference variant | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0288 | Cindrix Essentials Travel 072 — Water bottle or bladder | 3199 | 7 | Empty one-quart container | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0292 | Morrow Home Reserve 073 — Collapsible water jug | 3299 | 16 | Empty collapsible five-gallon jug | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0296 | Daymere Goods Travel 074 — Camp stove | 7299 | 12 | Portable camp stove without fuel | C/R/Ra | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0300 | Alderwick Utility 075 — Fuel canisters | 1099 | 13 | Single full camp fuel canister | C/R/Ra | 3 | new | equipment | Required | Tier 1; controlled collection; general tax | — |
+| SKU-0304 | Northvale Consumer Cabin 076 — Cookset | 7299 | 35 | Compact camp cookware | C/C/R | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0308 | Cindrix Essentials Pantry 077 — Emergency food rations (pack) | 3299 | 32 | Packaged emergency ration assortment | C/R/Ra | 12 | new | equipment | Not required | Tier 1; parcel; grocery tax | — |
+| SKU-0312 | Morrow Home Camp 078 — Canned food (case) | 3299 | 192 | Case of twelve standard cans | C/R/Ra | 12 | new | equipment | Not required | Tier 1; parcel; grocery tax | — |
+| SKU-0316 | Daymere Goods Field 079 — Compass | 4599 | 2 | Baseplate compass | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0320 | Alderwick Regional 080 — Paper map set (regional) | 2799 | 8 | Regional printed map set | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0324 | Northvale Consumer Explorer 081 — Handheld GPS | 31999 | 8 | Battery-powered handheld navigation device | C/Ra/U | 3 | new | equipment | Not required | Tier 3; parcel; general tax | — |
+| SKU-0332 | Morrow Home Reserve 083 — Fire starter kit and lighter | 2299 | 4 | Packaged fire-starting supplies | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0336 | Daymere Goods Travel 084 — Rain jacket | 13999 | 13 | Packable rain shell | C/C/R | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0340 | Alderwick Trek 085 — Hiking boots | 18999 | 52 | Pair of hiking boots | C/C/R | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0344 | Northvale Consumer Winter 086 — Winter coat | 22999 | 52 | Insulated winter coat | C/C/R | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0348 | Cindrix Essentials Travel 087 — Wool blanket | 9299 | 70 | Full-size wool blanket | C/C/R | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0352 | Morrow Home Travel 088 — Fishing kit | 5499 | 16 | Compact fishing tackle kit | C/C/C | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0360 | Alderwick Trade 090 — Heavy work clothing | 10999 | 70 | Work shirt and trousers | C/C/R | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0364 | Northvale Consumer Utility 091 — Hi-visibility vest | 2299 | 4 | High visibility work vest | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0368 | Cindrix Essentials Trade 092 — Hard hat | 4599 | 14 | Industrial hard hat | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
 
 ### SKU-0372 – SKU-EQ-013
 
-| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Group |
-|---|---|---|---|---|---|---|---|
-| SKU-0372 | Morrow Home Trade 093 — Safety glasses | 2299 | 2 | Safety eyewear | C/C/R | 12 | 1 |
-| SKU-0376 | Daymere Goods Service 094 — Respirator | 9199 | 16 | Reusable respirator with filters | C/R/Ra | 6 | 2 |
-| SKU-0518 | Alderwick Office 130 — Laptop | 91999 | 64 | General laptop with charger | C/R/Ra | 3 | 5 |
-| SKU-0522 | Northvale Consumer Office 131 — Tablet | 54999 | 20 | General tablet with charger | C/R/Ra | 3 | 5 |
-| SKU-0526 | Cindrix Essentials Archive 132 — External storage drive | 10999 | 8 | Portable external storage drive | C/R/Ra | 6 | 2 |
-| SKU-0530 | Morrow Home Archive 133 — Digital camera | 63999 | 24 | General digital camera with battery | C/R/Ra | 3 | 5 |
-| SKU-0534 | Daymere Goods Archive 134 — Voice recorder | 9199 | 4 | Portable digital voice recorder | C/R/Ra | 6 | 2 |
-| SKU-0538 | Alderwick Service 135 — Evidence collection kit | 17999 | 64 | Packaged evidence collection supplies | R/R/Ra | 2 | 8 |
-| SKU-0542 | Northvale Consumer Service 136 — Fingerprint kit | 13999 | 32 | Fictional forensic supply kit | R/R/Ra | 2 | 8 |
-| SKU-0546 | Cindrix Essentials Inspection 137 — Magnifier and UV light | 5499 | 8 | Hand magnifier and UV inspection light | C/R/Ra | 6 | 2 |
-| SKU-0550 | Morrow Home Office 138 — Notebook and printed forms | 1799 | 17 | Notebook and assorted forms | C/C/C | 12 | 1 |
-| SKU-0554 | Daymere Goods Service 139 — Drone (small) | 63999 | 32 | Generic small camera drone kit | R/Ra/U | 2 | 3 |
-| SKU-0558 | Alderwick Archive 140 — Printed map and evidence board kit | 7299 | 80 | Portable case organization supplies | C/C/C | 6 | 2 |
-| SKU-0559 | Morrow Home Kitchen 141 — Salt or spice supply | 675 | 32 | Packaged salt and spices | C/C/C | 12 | 35 |
-| SKU-0560 | Daymere Goods Pantry 141 — Salt or spice supply | 999 | 32 | Packaged salt and spices | C/C/C | 12 | 35 |
-| SKU-0561 | Alderwick Reserve 141 — Salt or spice supply | 1399 | 32 | Packaged salt and spices | C/C/C | 12 | 16 |
-| SKU-0563 | Daymere Goods Generic A 142 — Tobacco or alcohol (small lot) | 1899 | 32 | Abstract small trade lot | C/C/C | 3 | 7 |
-| SKU-0564 | Alderwick Generic B 142 — Tobacco or alcohol (small lot) | 2699 | 32 | Abstract small trade lot | C/C/C | 3 | 7 |
-| SKU-0565 | Northvale Consumer Generic C 142 — Tobacco or alcohol (small lot) | 3699 | 32 | Abstract small trade lot | C/C/C | 3 | 7 |
-| TL-0115 | Cindrix Essentials household 32-piece tool kit | 3999 | 96 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 38 |
-| TL-0116 | Cindrix Essentials 16 oz homeowner hammer | 1499 | 26 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 37 |
-| TL-0117 | Cindrix Essentials 6-piece basic screwdriver set | 1699 | 24 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 38 |
-| TL-0118 | Cindrix Essentials 16 ft tape measure | 999 | 10 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 50 |
-| TL-0120 | Cindrix Essentials 12 V household drill kit | 6999 | 72 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 41 |
-| TL-0121 | Cindrix Essentials 4 ft step ladder | 6999 | 224 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 40 |
-| TL-0122 | Cindrix Essentials 12-bin hardware organizer | 1999 | 48 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 37 |
-| TL-0123 | Cindrix Essentials picture hanging tool kit | 1499 | 20 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 38 |
-| TL-0124 | Cindrix Essentials home plumbing wrench kit | 3999 | 80 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 38 |
-| SKU-EQ-005 | Smartphone | 52500 | 7 | General-purpose smartphone | C/Ra/U | 3 | 51 |
-| SKU-EQ-006 | Satellite messenger | 32500 | 3.5 | Rechargeable satellite text messenger; service separate | R/Ra/U | 3 | 52 |
-| SKU-EQ-009 | Signal mirror | 1400 | 2 | Pocket signalling mirror | C/C/C | 3 | 51 |
-| SKU-EQ-010 | Whistle | 1000 | 1 | Emergency whistle | C/C/C | 3 | 51 |
-| SKU-EQ-011 | Signal flare kit | 3500 | 16 | Packaged emergency signalling kit | R/R/Ra | 3 | 54 |
-| SKU-EQ-012 | Field intercom set | 16500 | 80 | Two-station wired intercom set | R/R/Ra | 3 | 54 |
-| SKU-EQ-013 | Portable power station | 42500 | 208 | Portable battery station, approximately 500 Wh | C/R/Ra | 3 | 51 |
+| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Condition | Item type | GM approval | Optional purchase terms | Special notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| SKU-0372 | Morrow Home Trade 093 — Safety glasses | 2299 | 2 | Safety eyewear | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0376 | Daymere Goods Service 094 — Respirator | 9199 | 16 | Reusable respirator with filters | C/R/Ra | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0518 | Alderwick Office 130 — Laptop | 91999 | 64 | General laptop with charger | C/R/Ra | 3 | new | equipment | Not required | Tier 3; parcel; general tax | — |
+| SKU-0522 | Northvale Consumer Office 131 — Tablet | 54999 | 20 | General tablet with charger | C/R/Ra | 3 | new | equipment | Not required | Tier 3; parcel; general tax | — |
+| SKU-0526 | Cindrix Essentials Archive 132 — External storage drive | 10999 | 8 | Portable external storage drive | C/R/Ra | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0530 | Morrow Home Archive 133 — Digital camera | 63999 | 24 | General digital camera with battery | C/R/Ra | 3 | new | equipment | Not required | Tier 3; parcel; general tax | — |
+| SKU-0534 | Daymere Goods Archive 134 — Voice recorder | 9199 | 4 | Portable digital voice recorder | C/R/Ra | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0538 | Alderwick Service 135 — Evidence collection kit | 17999 | 64 | Packaged evidence collection supplies | R/R/Ra | 2 | new | equipment | Required | Tier 2; parcel; general tax | — |
+| SKU-0542 | Northvale Consumer Service 136 — Fingerprint kit | 13999 | 32 | Fictional forensic supply kit | R/R/Ra | 2 | new | equipment | Required | Tier 2; parcel; general tax | — |
+| SKU-0546 | Cindrix Essentials Inspection 137 — Magnifier and UV light | 5499 | 8 | Hand magnifier and UV inspection light | C/R/Ra | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0550 | Morrow Home Office 138 — Notebook and printed forms | 1799 | 17 | Notebook and assorted forms | C/C/C | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0554 | Daymere Goods Service 139 — Drone (small) | 63999 | 32 | Generic small camera drone kit | R/Ra/U | 2 | new | equipment | Required | Tier 3; parcel; general tax | — |
+| SKU-0558 | Alderwick Archive 140 — Printed map and evidence board kit | 7299 | 80 | Portable case organization supplies | C/C/C | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0559 | Morrow Home Kitchen 141 — Salt or spice supply | 675 | 32 | Packaged salt and spices | C/C/C | 12 | new | equipment | Not required | Tier 0; parcel; grocery tax | — |
+| SKU-0560 | Daymere Goods Pantry 141 — Salt or spice supply | 999 | 32 | Packaged salt and spices | C/C/C | 12 | new | equipment | Not required | Tier 0; parcel; grocery tax | — |
+| SKU-0561 | Alderwick Reserve 141 — Salt or spice supply | 1399 | 32 | Packaged salt and spices | C/C/C | 12 | new | equipment | Not required | Tier 1; parcel; grocery tax | — |
+| SKU-0563 | Daymere Goods Generic A 142 — Tobacco or alcohol (small lot) | 1899 | 32 | Abstract small trade lot | C/C/C | 3 | new | equipment | Required | Tier 1; controlled collection; general tax | — |
+| SKU-0564 | Alderwick Generic B 142 — Tobacco or alcohol (small lot) | 2699 | 32 | Abstract small trade lot | C/C/C | 3 | new | equipment | Required | Tier 1; controlled collection; general tax | — |
+| SKU-0565 | Northvale Consumer Generic C 142 — Tobacco or alcohol (small lot) | 3699 | 32 | Abstract small trade lot | C/C/C | 3 | new | equipment | Required | Tier 1; controlled collection; general tax | — |
+| TL-0115 | Cindrix Essentials household 32-piece tool kit | 3999 | 96 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 1; parcel; general tax | F17 tool adequacy/condition only; multi-component kit; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0116 | Cindrix Essentials 16 oz homeowner hammer | 1499 | 26 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 1; parcel; general tax | F17 tool adequacy/condition only; durable equipment; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0117 | Cindrix Essentials 6-piece basic screwdriver set | 1699 | 24 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 1; parcel; general tax | F17 tool adequacy/condition only; multi-component kit; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0118 | Cindrix Essentials 16 ft tape measure | 999 | 10 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 0; parcel; general tax | F17 tool adequacy/condition only; durable equipment; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0120 | Cindrix Essentials 12 V household drill kit | 6999 | 72 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 2; parcel; general tax | F17 tool adequacy/condition only; electromechanical; F17 condition; Requires compatible power and specified consumables; Inspect before use and after significant wear |
+| TL-0121 | Cindrix Essentials 4 ft step ladder | 6999 | 224 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 2; parcel; general tax | F17 tool adequacy/condition only; durable equipment; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0122 | Cindrix Essentials 12-bin hardware organizer | 1999 | 48 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 1; parcel; general tax | F17 tool adequacy/condition only; durable equipment; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0123 | Cindrix Essentials picture hanging tool kit | 1499 | 20 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 1; parcel; general tax | F17 tool adequacy/condition only; multi-component kit; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0124 | Cindrix Essentials home plumbing wrench kit | 3999 | 80 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 1; parcel; general tax | F17 tool adequacy/condition only; multi-component kit; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| SKU-EQ-005 | Smartphone | 52500 | 7 | General-purpose smartphone | C/Ra/U | 3 | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-006 | Satellite messenger | 32500 | 3.5 | Rechargeable satellite text messenger; service separate | R/Ra/U | 3 | new | equipment | Required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-009 | Signal mirror | 1400 | 2 | Pocket signalling mirror | C/C/C | 3 | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-010 | Whistle | 1000 | 1 | Emergency whistle | C/C/C | 3 | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-011 | Signal flare kit | 3500 | 16 | Packaged emergency signalling kit | R/R/Ra | 3 | new | equipment | Required | parcel; general tax | multi-component kit; F17 condition |
+| SKU-EQ-012 | Field intercom set | 16500 | 80 | Two-station wired intercom set | R/R/Ra | 3 | new | equipment | Required | parcel; general tax | multi-component kit; F17 condition |
+| SKU-EQ-013 | Portable power station | 42500 | 208 | Portable battery station, approximately 500 Wh | C/R/Ra | 3 | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
 
 ### SKU-EQ-015 – SKU-EQ-072
 
-| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Group |
-|---|---|---|---|---|---|---|---|
-| SKU-EQ-015 | Inverter generator | 85000 | 758 | Portable inverter generator, dry weight | C/R/Ra | 3 | 55 |
-| SKU-EQ-019 | Hand-crank charger | 2750 | 8 | Manual emergency charger | C/C/R | 3 | 51 |
-| SKU-EQ-020 | Extension cord and power strip | 5000 | 80 | 50 ft extension cord and power strip | C/R/Ra | 3 | 51 |
-| SKU-EQ-022 | Wind or micro-hydro kit | 65000 | 560 | Small renewable generation kit; installation materials separate | R/R/R | 3 | 54 |
-| SKU-EQ-023 | LED flashlight | 3250 | 6 | Handheld LED light with batteries | C/C/R | 3 | 51 |
-| SKU-EQ-024 | Headlamp | 2500 | 3.2 | Headlamp with batteries | C/C/R | 3 | 51 |
-| SKU-EQ-026 | Oil lamp | 2750 | 24 | Empty household oil lamp | C/C/C | 3 | 51 |
-| SKU-EQ-027 | Candles (pack) | 1000 | 16 | Pack of household candles | C/C/C | 3 | 51 |
-| SKU-EQ-028 | Chemical light sticks | 1400 | 6 | Pack of six chemical lights | C/C/R | 3 | 51 |
-| SKU-EQ-031 | Hatchet | 4000 | 32 | General camp hatchet | C/C/R | 3 | 51 |
-| SKU-EQ-032 | Felling axe | 6750 | 80 | Full-size axe | C/C/R | 3 | 51 |
-| SKU-EQ-033 | Shovel | 3500 | 64 | Full-size shovel | C/C/R | 3 | 51 |
-| SKU-EQ-035 | Pliers set | 4000 | 32 | Three-piece pliers set | C/C/R | 3 | 53 |
-| SKU-EQ-037 | Screwdriver set | 3250 | 32 | Assorted screwdrivers | C/C/R | 3 | 53 |
-| SKU-EQ-038 | Multimeter | 6000 | 12 | Digital multimeter | C/C/R | 3 | 58 |
-| SKU-EQ-039 | Soldering iron | 3250 | 8 | Electric soldering iron | C/R/Ra | 3 | 51 |
-| SKU-EQ-043 | Bolt cutters | 4750 | 80 | General bolt cutters | C/C/R | 3 | 51 |
-| SKU-EQ-044 | Tape measure and level | 3500 | 32 | Tape measure and spirit level | C/C/R | 3 | 51 |
-| SKU-EQ-046 | Duct tape and zip ties | 1750 | 16 | One tape roll and assorted ties | C/C/R | 3 | 51 |
-| SKU-EQ-047 | Tarpaulin | 2750 | 48 | General utility tarp | C/C/R | 3 | 51 |
-| SKU-EQ-048 | Work gloves | 2000 | 5 | Pair of work gloves | C/C/R | 3 | 51 |
-| SKU-EQ-054 | Welding kit | 52500 | 880 | Portable welding equipment; consumables separate | R/R/Ra | 3 | 59 |
-| SKU-EQ-056 | Trauma kit | 12000 | 32 | Packaged trauma supplies | R/R/Ra | 3 | 54 |
-| SKU-EQ-057 | Bandage and dressing set | 2000 | 8 | Assorted dressings | C/R/Ra | 3 | 56 |
-| SKU-EQ-058 | Antiseptic and wound-care set | 2000 | 12 | Packaged wound-care supplies | C/R/Ra | 3 | 53 |
-| SKU-EQ-059 | Splint set | 2750 | 8 | Portable splint set | C/R/Ra | 3 | 53 |
-| SKU-EQ-060 | Stethoscope and thermometer | 6250 | 8 | Basic assessment instruments | R/R/Ra | 3 | 52 |
-| SKU-EQ-061 | Pulse oximeter | 3500 | 2 | Battery-powered fingertip instrument | C/R/Ra | 3 | 51 |
-| SKU-EQ-062 | Blood pressure cuff | 4250 | 16 | Manual blood pressure instrument | C/R/Ra | 3 | 51 |
-| SKU-EQ-063 | Field surgical kit | 20000 | 32 | Specialist medical instrument kit | R/R/Ra | 3 | 54 |
-| SKU-EQ-064 | Common medications (assorted) | 3250 | 8 | Assorted nonprescription supplies | C/R/Ra | 3 | 51 |
-| SKU-EQ-065 | Hygiene and sanitation kit | 3500 | 32 | Personal hygiene kit | C/R/Ra | 3 | 53 |
-| SKU-EQ-066 | Water purification tablets | 1500 | 1 | Packaged water treatment tablets | C/C/R | 3 | 51 |
-| SKU-EQ-071 | Water filter (pump or squeeze) | 4597 | 8.2 | https://www.rei.com/product/103050/sawyer-squeeze-water-filter-system ; 0.1 micron hollow fiber, two pouches and cleaning accessories; squeeze reference variant | C/C/R | 3 | 51 |
-| SKU-EQ-072 | Water bottle or bladder | 2250 | 6 | Empty one-quart container | C/C/R | 3 | 51 |
+| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Condition | Item type | GM approval | Optional purchase terms | Special notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| SKU-EQ-015 | Inverter generator | 85000 | 758 | Portable inverter generator, dry weight | C/R/Ra | 3 | new | equipment | Not required | heavy parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-019 | Hand-crank charger | 2750 | 8 | Manual emergency charger | C/C/R | 3 | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-020 | Extension cord and power strip | 5000 | 80 | 50 ft extension cord and power strip | C/R/Ra | 3 | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-022 | Wind or micro-hydro kit | 65000 | 560 | Small renewable generation kit; installation materials separate | R/R/R | 3 | new | equipment | Required | parcel; general tax | multi-component kit; F17 condition |
+| SKU-EQ-023 | LED flashlight | 3250 | 6 | Handheld LED light with batteries | C/C/R | 3 | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-024 | Headlamp | 2500 | 3.2 | Headlamp with batteries | C/C/R | 3 | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-026 | Oil lamp | 2750 | 24 | Empty household oil lamp | C/C/C | 3 | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-027 | Candles (pack) | 1000 | 16 | Pack of household candles | C/C/C | 3 | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-028 | Chemical light sticks | 1400 | 6 | Pack of six chemical lights | C/C/R | 3 | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-031 | Hatchet | 4000 | 32 | General camp hatchet | C/C/R | 3 | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-032 | Felling axe | 6750 | 80 | Full-size axe | C/C/R | 3 | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-033 | Shovel | 3500 | 64 | Full-size shovel | C/C/R | 3 | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-035 | Pliers set | 4000 | 32 | Three-piece pliers set | C/C/R | 3 | new | equipment | Not required | parcel; general tax | multi-component kit; F17 condition |
+| SKU-EQ-037 | Screwdriver set | 3250 | 32 | Assorted screwdrivers | C/C/R | 3 | new | equipment | Not required | parcel; general tax | multi-component kit; F17 condition |
+| SKU-EQ-038 | Multimeter | 6000 | 12 | Digital multimeter | C/C/R | 3 | new | equipment | Not required | parcel; general tax | electromechanical; F17 condition |
+| SKU-EQ-039 | Soldering iron | 3250 | 8 | Electric soldering iron | C/R/Ra | 3 | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-043 | Bolt cutters | 4750 | 80 | General bolt cutters | C/C/R | 3 | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-044 | Tape measure and level | 3500 | 32 | Tape measure and spirit level | C/C/R | 3 | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-046 | Duct tape and zip ties | 1750 | 16 | One tape roll and assorted ties | C/C/R | 3 | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-047 | Tarpaulin | 2750 | 48 | General utility tarp | C/C/R | 3 | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-048 | Work gloves | 2000 | 5 | Pair of work gloves | C/C/R | 3 | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-054 | Welding kit | 52500 | 880 | Portable welding equipment; consumables separate | R/R/Ra | 3 | new | equipment | Required | heavy parcel; general tax | multi-component kit; F17 condition |
+| SKU-EQ-056 | Trauma kit | 12000 | 32 | Packaged trauma supplies | R/R/Ra | 3 | new | equipment | Required | parcel; general tax | multi-component kit; F17 condition |
+| SKU-EQ-057 | Bandage and dressing set | 2000 | 8 | Assorted dressings | C/R/Ra | 3 | new | equipment | Not required | parcel; general tax | Consumable: sealed/opened/spent |
+| SKU-EQ-058 | Antiseptic and wound-care set | 2000 | 12 | Packaged wound-care supplies | C/R/Ra | 3 | new | equipment | Not required | parcel; general tax | multi-component kit; F17 condition |
+| SKU-EQ-059 | Splint set | 2750 | 8 | Portable splint set | C/R/Ra | 3 | new | equipment | Not required | parcel; general tax | multi-component kit; F17 condition |
+| SKU-EQ-060 | Stethoscope and thermometer | 6250 | 8 | Basic assessment instruments | R/R/Ra | 3 | new | equipment | Required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-061 | Pulse oximeter | 3500 | 2 | Battery-powered fingertip instrument | C/R/Ra | 3 | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-062 | Blood pressure cuff | 4250 | 16 | Manual blood pressure instrument | C/R/Ra | 3 | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-063 | Field surgical kit | 20000 | 32 | Specialist medical instrument kit | R/R/Ra | 3 | new | equipment | Required | parcel; general tax | multi-component kit; F17 condition |
+| SKU-EQ-064 | Common medications (assorted) | 3250 | 8 | Assorted nonprescription supplies | C/R/Ra | 3 | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-065 | Hygiene and sanitation kit | 3500 | 32 | Personal hygiene kit | C/R/Ra | 3 | new | equipment | Not required | parcel; general tax | multi-component kit; F17 condition |
+| SKU-EQ-066 | Water purification tablets | 1500 | 1 | Packaged water treatment tablets | C/C/R | 3 | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-071 | Water filter (pump or squeeze) | 4597 | 8.2 | https://www.rei.com/product/103050/sawyer-squeeze-water-filter-system ; 0.1 micron hollow fiber, two pouches and cleaning accessories; squeeze reference variant | C/C/R | 3 | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-072 | Water bottle or bladder | 2250 | 6 | Empty one-quart container | C/C/R | 3 | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
 
 ### SKU-EQ-073 – SKU-EQ-140
 
-| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Group |
-|---|---|---|---|---|---|---|---|
-| SKU-EQ-073 | Collapsible water jug | 2500 | 16 | Empty collapsible five-gallon jug | C/C/R | 3 | 51 |
-| SKU-EQ-076 | Cookset | 5250 | 32 | Compact camp cookware | C/C/R | 3 | 53 |
-| SKU-EQ-080 | Paper map set (regional) | 2000 | 8 | Regional printed map set | C/C/R | 3 | 53 |
-| SKU-EQ-083 | Fire starter kit and lighter | 1750 | 4 | Packaged fire-starting supplies | C/C/R | 3 | 53 |
-| SKU-EQ-085 | Hiking boots | 14000 | 48 | Pair of hiking boots | C/C/R | 3 | 51 |
-| SKU-EQ-086 | Winter coat | 16500 | 48 | Insulated winter coat | C/C/R | 3 | 51 |
-| SKU-EQ-087 | Wool blanket | 7000 | 64 | Full-size wool blanket | C/C/R | 3 | 51 |
-| SKU-EQ-088 | Fishing kit | 4000 | 16 | Compact fishing tackle kit | C/C/C | 3 | 53 |
-| SKU-EQ-090 | Heavy work clothing | 8500 | 64 | Work shirt and trousers | C/C/R | 3 | 51 |
-| SKU-EQ-091 | Hi-visibility vest | 1650 | 4 | High visibility work vest | C/C/R | 3 | 51 |
-| SKU-EQ-092 | Hard hat | 3250 | 14 | Industrial hard hat | C/C/R | 3 | 51 |
-| SKU-EQ-093 | Safety glasses | 1650 | 2 | Safety eyewear | C/C/R | 3 | 51 |
-| SKU-EQ-101 | Bow | 20000 | 48 | Generic fictional bow | C/C/C | 3 | 51 |
-| SKU-EQ-108 | Bicycle | 40000 | 480 | General adult bicycle | C/C/C | 3 | 60 |
-| SKU-EQ-109 | Electric bicycle | 135000 | 880 | Adult electric bicycle | C/R/Ra | 3 | 61 |
-| SKU-EQ-110 | Motorcycle | 550000 | 7200 | General used road motorcycle | C/R/Ra | 1 | 62 |
-| SKU-EQ-111 | Passenger car | 1300000 | 51200 | Used passenger car, curb weight | C/R/Ra | 1 | 62 |
-| SKU-EQ-112 | Pickup truck | 2000000 | 80000 | Used pickup, curb weight | C/R/Ra | 3 | 62 |
-| SKU-EQ-113 | Cargo van | 2000000 | 88000 | Used cargo van, curb weight | C/R/Ra | 1 | 62 |
-| SKU-EQ-116 | Rowboat or canoe | 80000 | 1200 | Two-person canoe | C/C/C | 1 | 64 |
-| SKU-EQ-117 | Utility trailer | 200000 | 12000 | Empty utility trailer | C/R/R | 1 | 65 |
-| SKU-EQ-119 | Riding horse and tack | 375000 | 1600 | Horse and tack combined; animal mass not carried inventory | R/C/C | 1 | 66 |
-| SKU-EQ-122 | Fencing kit | 17500 | 960 | Small fencing supply bundle | C/C/C | 3 | 67 |
-| SKU-EQ-123 | Poultry coop kit | 35000 | 1600 | Small poultry shelter kit | C/C/C | 1 | 68 |
-| SKU-EQ-125 | Beehive kit | 17500 | 560 | Empty starter hive equipment | C/C/C | 3 | 53 |
-| SKU-EQ-129 | Fertilizer or compost supply | 1900 | 640 | Bag of soil amendment | C/C/C | 3 | 55 |
-| SKU-EQ-131 | Tablet | 37500 | 20 | General tablet with charger | C/R/Ra | 3 | 51 |
-| SKU-EQ-132 | External storage drive | 8500 | 8 | Portable external storage drive | C/R/Ra | 3 | 51 |
-| SKU-EQ-134 | Voice recorder | 6500 | 4 | Portable digital voice recorder | C/R/Ra | 3 | 51 |
-| SKU-EQ-135 | Evidence collection kit | 13000 | 64 | Packaged evidence collection supplies | R/R/Ra | 3 | 54 |
-| SKU-EQ-136 | Fingerprint kit | 10000 | 32 | Fictional forensic supply kit | R/R/Ra | 3 | 54 |
-| SKU-EQ-137 | Magnifier and UV light | 4000 | 8 | Hand magnifier and UV inspection light | C/R/Ra | 3 | 51 |
-| SKU-EQ-138 | Notebook and printed forms | 1250 | 16 | Notebook and assorted forms | C/C/C | 3 | 51 |
-| SKU-EQ-139 | Drone (small) | 45000 | 32 | Generic small camera drone kit | R/Ra/U | 3 | 52 |
-| SKU-EQ-140 | Printed map and evidence board kit | 5250 | 80 | Portable case organization supplies | C/C/C | 3 | 53 |
+| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Condition | Item type | GM approval | Optional purchase terms | Special notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| SKU-EQ-073 | Collapsible water jug | 2500 | 16 | Empty collapsible five-gallon jug | C/C/R | 3 | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-076 | Cookset | 5250 | 32 | Compact camp cookware | C/C/R | 3 | new | equipment | Not required | parcel; general tax | multi-component kit; F17 condition |
+| SKU-EQ-080 | Paper map set (regional) | 2000 | 8 | Regional printed map set | C/C/R | 3 | new | equipment | Not required | parcel; general tax | multi-component kit; F17 condition |
+| SKU-EQ-083 | Fire starter kit and lighter | 1750 | 4 | Packaged fire-starting supplies | C/C/R | 3 | new | equipment | Not required | parcel; general tax | multi-component kit; F17 condition |
+| SKU-EQ-085 | Hiking boots | 14000 | 48 | Pair of hiking boots | C/C/R | 3 | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-086 | Winter coat | 16500 | 48 | Insulated winter coat | C/C/R | 3 | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-087 | Wool blanket | 7000 | 64 | Full-size wool blanket | C/C/R | 3 | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-088 | Fishing kit | 4000 | 16 | Compact fishing tackle kit | C/C/C | 3 | new | equipment | Not required | parcel; general tax | multi-component kit; F17 condition |
+| SKU-EQ-090 | Heavy work clothing | 8500 | 64 | Work shirt and trousers | C/C/R | 3 | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-091 | Hi-visibility vest | 1650 | 4 | High visibility work vest | C/C/R | 3 | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-092 | Hard hat | 3250 | 14 | Industrial hard hat | C/C/R | 3 | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-093 | Safety glasses | 1650 | 2 | Safety eyewear | C/C/R | 3 | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-101 | Bow | 20000 | 48 | Generic fictional bow | C/C/C | 3 | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-108 | Bicycle | 40000 | 480 | General adult bicycle | C/C/C | 3 | new | vehicle asset; not carried | Required | parcel; general tax | Release review required; Check variant profile fit; durable equipment; F17 condition |
+| SKU-EQ-109 | Electric bicycle | 135000 | 880 | Adult electric bicycle | C/R/Ra | 3 | new | vehicle asset; not carried | Required | heavy parcel; general tax | Release review required; Check variant profile fit; durable equipment; F17 condition |
+| SKU-EQ-110 | Motorcycle | 550000 | 7200 | General used road motorcycle | C/R/Ra | 1 | new | vehicle asset; not carried | Required | freight; general tax; freight quote | Release review required; GM: verify compatible profile; Check variant profile fit; durable equipment; F17 condition |
+| SKU-EQ-111 | Passenger car | 1300000 | 51200 | Used passenger car, curb weight | C/R/Ra | 1 | new | vehicle asset; not carried | Required | freight; general tax; freight quote | Release review required; GM: verify compatible profile; Check variant profile fit; durable equipment; F17 condition |
+| SKU-EQ-112 | Pickup truck | 2000000 | 80000 | Used pickup, curb weight | C/R/Ra | 3 | new | vehicle asset; not carried | Required | freight; general tax; freight quote | Release review required; GM: verify compatible profile; Check variant profile fit; durable equipment; F17 condition |
+| SKU-EQ-113 | Cargo van | 2000000 | 88000 | Used cargo van, curb weight | C/R/Ra | 1 | new | vehicle asset; not carried | Required | freight; general tax; freight quote | Release review required; GM: verify compatible profile; Check variant profile fit; durable equipment; F17 condition |
+| SKU-EQ-116 | Rowboat or canoe | 80000 | 1200 | Two-person canoe | C/C/C | 1 | new | vehicle asset; not carried | Required | freight; general tax; freight quote | Release review required; Check variant profile fit; durable equipment; F17 condition |
+| SKU-EQ-117 | Utility trailer | 200000 | 12000 | Empty utility trailer | C/R/R | 1 | new | vehicle asset; not carried | Required | freight; general tax; freight quote | Release review required; Empty weight; Check vehicle profile; durable equipment; F17 condition |
+| SKU-EQ-119 | Riding horse and tack | 375000 | 1600 | Horse and tack combined; animal mass not carried inventory | R/C/C | 1 | new | equipment | Required | freight; general tax; freight quote | durable equipment; F17 condition |
+| SKU-EQ-122 | Fencing kit | 17500 | 960 | Small fencing supply bundle | C/C/C | 3 | new | equipment | Not required | heavy parcel; general tax | multi-component kit; F17 condition |
+| SKU-EQ-123 | Poultry coop kit | 35000 | 1600 | Small poultry shelter kit | C/C/C | 1 | new | equipment | Not required | freight; general tax; freight quote | multi-component kit; F17 condition |
+| SKU-EQ-125 | Beehive kit | 17500 | 560 | Empty starter hive equipment | C/C/C | 3 | new | equipment | Not required | parcel; general tax | multi-component kit; F17 condition |
+| SKU-EQ-129 | Fertilizer or compost supply | 1900 | 640 | Bag of soil amendment | C/C/C | 3 | new | equipment | Not required | heavy parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-131 | Tablet | 37500 | 20 | General tablet with charger | C/R/Ra | 3 | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-132 | External storage drive | 8500 | 8 | Portable external storage drive | C/R/Ra | 3 | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-134 | Voice recorder | 6500 | 4 | Portable digital voice recorder | C/R/Ra | 3 | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-135 | Evidence collection kit | 13000 | 64 | Packaged evidence collection supplies | R/R/Ra | 3 | new | equipment | Required | parcel; general tax | multi-component kit; F17 condition |
+| SKU-EQ-136 | Fingerprint kit | 10000 | 32 | Fictional forensic supply kit | R/R/Ra | 3 | new | equipment | Required | parcel; general tax | multi-component kit; F17 condition |
+| SKU-EQ-137 | Magnifier and UV light | 4000 | 8 | Hand magnifier and UV inspection light | C/R/Ra | 3 | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-138 | Notebook and printed forms | 1250 | 16 | Notebook and assorted forms | C/C/C | 3 | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-139 | Drone (small) | 45000 | 32 | Generic small camera drone kit | R/Ra/U | 3 | new | equipment | Required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-140 | Printed map and evidence board kit | 5250 | 80 | Portable case organization supplies | C/C/C | 3 | new | equipment | Not required | parcel; general tax | multi-component kit; F17 condition |
 
 ### SKU-EQ-141 – SKU-EQ-144
 
-| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Group |
-|---|---|---|---|---|---|---|---|
-| SKU-EQ-141 | Salt or spice supply | 1250 | 32 | Packaged salt and spices | C/C/C | 3 | 51 |
-| SKU-EQ-142 | Tobacco or alcohol (small lot) | 3250 | 32 | Abstract small trade lot | C/C/C | 3 | 51 |
-| SKU-EQ-143 | Spare parts bundle (generic) | 6000 | 80 | Assorted general repair supplies | C/C/C | 3 | 51 |
-| SKU-EQ-144 | Medicine bundle (assorted) | 6500 | 16 | Abstract assorted medical trade supplies | C/R/Ra | 3 | 51 |
+| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Condition | Item type | GM approval | Optional purchase terms | Special notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| SKU-EQ-141 | Salt or spice supply | 1250 | 32 | Packaged salt and spices | C/C/C | 3 | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-142 | Tobacco or alcohol (small lot) | 3250 | 32 | Abstract small trade lot | C/C/C | 3 | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-143 | Spare parts bundle (generic) | 6000 | 80 | Assorted general repair supplies | C/C/C | 3 | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-144 | Medicine bundle (assorted) | 6500 | 16 | Abstract assorted medical trade supplies | C/R/Ra | 3 | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
 
 
 ## Ironfield Supply
@@ -2463,221 +260,221 @@ Confirm local stock and access. Use the product ID to identify the same item acr
 
 ### SKU-0061 – SKU-0153
 
-| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Group |
-|---|---|---|---|---|---|---|---|
-| SKU-0061 | Forgewell Utility 016 — Fuel can 20 L | 3999 | 128 | Empty five-gallon fuel container | C/R/Ra | 12 | 1 |
-| SKU-0062 | Rivetmere Garage 016 — Fuel can 20 L | 5099 | 128 | Empty five-gallon fuel container | C/R/Ra | 6 | 2 |
-| SKU-0063 | Stonebridge Industrial Farm 016 — Fuel can 20 L | 6299 | 128 | Empty five-gallon fuel container | C/R/Ra | 6 | 2 |
-| SKU-0065 | Rivetmere Basic 017 — Deep-cycle battery | 13999 | 880 | 12 V deep-cycle battery, approximately 100 Ah | C/R/Ra | 6 | 11 |
-| SKU-0066 | Stonebridge Industrial Reserve 017 — Deep-cycle battery | 16999 | 880 | 12 V deep-cycle battery, approximately 100 Ah | C/R/Ra | 6 | 11 |
-| SKU-0067 | Axleford Workshop 017 — Deep-cycle battery | 19999 | 880 | 12 V deep-cycle battery, approximately 100 Ah | C/R/Ra | 6 | 11 |
-| SKU-0088 | Hardline Tools Workshop 022 — Wind or micro-hydro kit | 91999 | 560 | installation materials separate | R/R/R | 2 | 3 |
-| SKU-0113 | Axleford Home 029 — Claw hammer | 1699 | 23 | total weight | C/C/R | 12 | 1 |
-| SKU-0114 | Hardline Tools Workshop 029 — Claw hammer | 2199 | 24 | total weight | C/C/R | 12 | 1 |
-| SKU-0115 | Forgewell Carpenter 029 — Claw hammer | 2799 | 25 | total weight | C/C/R | 12 | 1 |
-| SKU-0117 | Hardline Tools Home 030 — Hand saw | 1699 | 19 | General-purpose hand saw | C/C/R | 12 | 1 |
-| SKU-0118 | Forgewell Garden 030 — Hand saw | 2199 | 20 | General-purpose hand saw | C/C/R | 12 | 1 |
-| SKU-0119 | Rivetmere Workshop 030 — Hand saw | 2799 | 21 | General-purpose hand saw | C/C/R | 12 | 1 |
-| SKU-0121 | Forgewell Camp 031 — Hatchet | 2499 | 32 | General camp hatchet | C/C/R | 12 | 1 |
-| SKU-0122 | Rivetmere Trail 031 — Hatchet | 3399 | 32 | General camp hatchet | C/C/R | 12 | 1 |
-| SKU-0123 | Stonebridge Industrial Cabin 031 — Hatchet | 4499 | 32 | General camp hatchet | C/C/R | 12 | 1 |
-| SKU-0125 | Rivetmere Woodlot 032 — Felling axe | 4299 | 80 | Full-size axe | C/C/R | 12 | 1 |
-| SKU-0126 | Stonebridge Industrial Farm 032 — Felling axe | 5799 | 80 | Full-size axe | C/C/R | 6 | 2 |
-| SKU-0127 | Axleford Cabin 032 — Felling axe | 7599 | 80 | Full-size axe | C/C/R | 6 | 2 |
-| SKU-0129 | Stonebridge Industrial Garden 033 — Shovel | 2399 | 60 | Full-size shovel | C/C/R | 12 | 1 |
-| SKU-0130 | Axleford Utility 033 — Shovel | 3099 | 64 | Full-size shovel | C/C/R | 12 | 1 |
-| SKU-0131 | Hardline Tools Farm 033 — Shovel | 3899 | 67 | Full-size shovel | C/C/R | 12 | 1 |
-| SKU-0137 | Hardline Tools Home 035 — Pliers set | 2499 | 32 | Three-piece pliers set | C/C/R | 12 | 1 |
-| SKU-0138 | Forgewell Garage 035 — Pliers set | 3399 | 32 | Three-piece pliers set | C/C/R | 12 | 1 |
-| SKU-0139 | Rivetmere Workshop 035 — Pliers set | 4499 | 32 | Three-piece pliers set | C/C/R | 12 | 1 |
-| SKU-0141 | Forgewell Home 036 — Wrench and socket set | 5299 | 128 | General mechanic socket and wrench set | C/C/R | 6 | 2 |
-| SKU-0142 | Rivetmere Garage 036 — Wrench and socket set | 7899 | 128 | General mechanic socket and wrench set | C/C/R | 6 | 2 |
-| SKU-0143 | Stonebridge Industrial Mechanic 036 — Wrench and socket set | 10999 | 128 | General mechanic socket and wrench set | C/C/R | 6 | 2 |
-| SKU-0145 | Rivetmere Home 037 — Screwdriver set | 1899 | 32 | Assorted screwdrivers | C/C/R | 12 | 1 |
-| SKU-0146 | Stonebridge Industrial Precision 037 — Screwdriver set | 2699 | 32 | Assorted screwdrivers | C/C/R | 12 | 1 |
-| SKU-0147 | Axleford Workshop 037 — Screwdriver set | 3699 | 32 | Assorted screwdrivers | C/C/R | 12 | 1 |
-| SKU-0149 | Stonebridge Industrial Pocket 038 — Multimeter | 2999 | 12 | Digital multimeter | C/C/R | 12 | 1 |
-| SKU-0150 | Axleford Bench 038 — Multimeter | 4799 | 12 | Digital multimeter | C/C/R | 12 | 1 |
-| SKU-0151 | Hardline Tools Workshop 038 — Multimeter | 6999 | 12 | Digital multimeter | C/C/R | 6 | 2 |
-| SKU-0153 | Axleford Hobby 039 — Soldering iron | 1899 | 8 | Electric soldering iron | C/R/Ra | 12 | 1 |
+| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Condition | Item type | GM approval | Optional purchase terms | Special notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| SKU-0061 | Forgewell Utility 016 — Fuel can 20 L | 3999 | 128 | Empty five-gallon fuel container | C/R/Ra | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0062 | Rivetmere Garage 016 — Fuel can 20 L | 5099 | 128 | Empty five-gallon fuel container | C/R/Ra | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0063 | Stonebridge Industrial Farm 016 — Fuel can 20 L | 6299 | 128 | Empty five-gallon fuel container | C/R/Ra | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0065 | Rivetmere Basic 017 — Deep-cycle battery | 13999 | 880 | 12 V deep-cycle battery, approximately 100 Ah | C/R/Ra | 6 | new | equipment | Not required | Tier 2; heavy parcel; general tax | — |
+| SKU-0066 | Stonebridge Industrial Reserve 017 — Deep-cycle battery | 16999 | 880 | 12 V deep-cycle battery, approximately 100 Ah | C/R/Ra | 6 | new | equipment | Not required | Tier 2; heavy parcel; general tax | — |
+| SKU-0067 | Axleford Workshop 017 — Deep-cycle battery | 19999 | 880 | 12 V deep-cycle battery, approximately 100 Ah | C/R/Ra | 6 | new | equipment | Not required | Tier 2; heavy parcel; general tax | — |
+| SKU-0088 | Hardline Tools Workshop 022 — Wind or micro-hydro kit | 91999 | 560 | installation materials separate | R/R/R | 2 | new | equipment | Required | Tier 3; parcel; general tax | — |
+| SKU-0113 | Axleford Home 029 — Claw hammer | 1699 | 23 | total weight | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0114 | Hardline Tools Workshop 029 — Claw hammer | 2199 | 24 | total weight | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0115 | Forgewell Carpenter 029 — Claw hammer | 2799 | 25 | total weight | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0117 | Hardline Tools Home 030 — Hand saw | 1699 | 19 | General-purpose hand saw | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0118 | Forgewell Garden 030 — Hand saw | 2199 | 20 | General-purpose hand saw | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0119 | Rivetmere Workshop 030 — Hand saw | 2799 | 21 | General-purpose hand saw | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0121 | Forgewell Camp 031 — Hatchet | 2499 | 32 | General camp hatchet | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0122 | Rivetmere Trail 031 — Hatchet | 3399 | 32 | General camp hatchet | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0123 | Stonebridge Industrial Cabin 031 — Hatchet | 4499 | 32 | General camp hatchet | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0125 | Rivetmere Woodlot 032 — Felling axe | 4299 | 80 | Full-size axe | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0126 | Stonebridge Industrial Farm 032 — Felling axe | 5799 | 80 | Full-size axe | C/C/R | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0127 | Axleford Cabin 032 — Felling axe | 7599 | 80 | Full-size axe | C/C/R | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0129 | Stonebridge Industrial Garden 033 — Shovel | 2399 | 60 | Full-size shovel | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0130 | Axleford Utility 033 — Shovel | 3099 | 64 | Full-size shovel | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0131 | Hardline Tools Farm 033 — Shovel | 3899 | 67 | Full-size shovel | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0137 | Hardline Tools Home 035 — Pliers set | 2499 | 32 | Three-piece pliers set | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0138 | Forgewell Garage 035 — Pliers set | 3399 | 32 | Three-piece pliers set | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0139 | Rivetmere Workshop 035 — Pliers set | 4499 | 32 | Three-piece pliers set | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0141 | Forgewell Home 036 — Wrench and socket set | 5299 | 128 | General mechanic socket and wrench set | C/C/R | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0142 | Rivetmere Garage 036 — Wrench and socket set | 7899 | 128 | General mechanic socket and wrench set | C/C/R | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0143 | Stonebridge Industrial Mechanic 036 — Wrench and socket set | 10999 | 128 | General mechanic socket and wrench set | C/C/R | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0145 | Rivetmere Home 037 — Screwdriver set | 1899 | 32 | Assorted screwdrivers | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0146 | Stonebridge Industrial Precision 037 — Screwdriver set | 2699 | 32 | Assorted screwdrivers | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0147 | Axleford Workshop 037 — Screwdriver set | 3699 | 32 | Assorted screwdrivers | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0149 | Stonebridge Industrial Pocket 038 — Multimeter | 2999 | 12 | Digital multimeter | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0150 | Axleford Bench 038 — Multimeter | 4799 | 12 | Digital multimeter | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0151 | Hardline Tools Workshop 038 — Multimeter | 6999 | 12 | Digital multimeter | C/C/R | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0153 | Axleford Hobby 039 — Soldering iron | 1899 | 8 | Electric soldering iron | C/R/Ra | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
 
 ### SKU-0154 – SKU-0211
 
-| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Group |
-|---|---|---|---|---|---|---|---|
-| SKU-0154 | Hardline Tools Bench 039 — Soldering iron | 2699 | 8 | Electric soldering iron | C/R/Ra | 12 | 1 |
-| SKU-0155 | Forgewell Repair 039 — Soldering iron | 3699 | 8 | Electric soldering iron | C/R/Ra | 12 | 1 |
-| SKU-0157 | Hardline Tools Home 040 — Cordless drill | 9399 | 64 | Drill with battery and charger | C/R/Ra | 6 | 2 |
-| SKU-0158 | Forgewell Garage 040 — Cordless drill | 11999 | 64 | Drill with battery and charger | C/R/Ra | 6 | 2 |
-| SKU-0159 | Rivetmere Workshop 040 — Cordless drill | 15999 | 64 | Drill with battery and charger | C/R/Ra | 6 | 2 |
-| SKU-0161 | Forgewell Craft 041 — Hand drill and bits | 3599 | 48 | Manual drill and assorted bits | C/C/R | 12 | 1 |
-| SKU-0162 | Rivetmere Home 041 — Hand drill and bits | 4799 | 48 | Manual drill and assorted bits | C/C/R | 12 | 1 |
-| SKU-0163 | Stonebridge Industrial Workshop 041 — Hand drill and bits | 6199 | 48 | Manual drill and assorted bits | C/C/R | 6 | 2 |
-| SKU-0165 | Rivetmere Garden 042 — Chainsaw | 16999 | 192 | General chainsaw, dry | C/R/Ra | 6 | 2 |
-| SKU-0166 | Stonebridge Industrial Woodlot 042 — Chainsaw | 21999 | 192 | General chainsaw, dry | C/R/Ra | 6 | 2 |
-| SKU-0167 | Axleford Farm 042 — Chainsaw | 27999 | 192 | General chainsaw, dry | C/R/Ra | 3 | 5 |
-| SKU-0169 | Stonebridge Industrial Utility 043 — Bolt cutters | 2999 | 80 | General bolt cutters | C/C/R | 12 | 1 |
-| SKU-0170 | Axleford Workshop 043 — Bolt cutters | 4099 | 80 | General bolt cutters | C/C/R | 12 | 1 |
-| SKU-0171 | Hardline Tools Maintenance 043 — Bolt cutters | 5299 | 80 | General bolt cutters | C/C/R | 6 | 2 |
-| SKU-0173 | Axleford Home 044 — Tape measure and level | 2399 | 32 | Tape measure and spirit level | C/C/R | 12 | 1 |
-| SKU-0174 | Hardline Tools DIY 044 — Tape measure and level | 3099 | 32 | Tape measure and spirit level | C/C/R | 12 | 1 |
-| SKU-0175 | Forgewell Workshop 044 — Tape measure and level | 3899 | 32 | Tape measure and spirit level | C/C/R | 12 | 1 |
-| SKU-0177 | Hardline Tools Utility 045 — Rope 15 m | 1799 | 32 | Approximately 50 ft utility rope | C/C/R | 12 | 1 |
-| SKU-0178 | Forgewell Camp 045 — Rope 15 m | 2399 | 32 | Approximately 50 ft utility rope | C/C/R | 12 | 1 |
-| SKU-0179 | Rivetmere Farm 045 — Rope 15 m | 3099 | 32 | Approximately 50 ft utility rope | C/C/R | 12 | 1 |
-| SKU-0181 | Forgewell Home 046 — Duct tape and zip ties | 1199 | 16 | One tape roll and assorted ties | C/C/R | 12 | 1 |
-| SKU-0182 | Rivetmere Repair 046 — Duct tape and zip ties | 1499 | 16 | One tape roll and assorted ties | C/C/R | 12 | 1 |
-| SKU-0183 | Stonebridge Industrial Garage 046 — Duct tape and zip ties | 1899 | 16 | One tape roll and assorted ties | C/C/R | 12 | 1 |
-| SKU-0185 | Rivetmere Utility 047 — Tarpaulin | 1799 | 45 | General utility tarp | C/C/R | 12 | 1 |
-| SKU-0186 | Stonebridge Industrial Camp 047 — Tarpaulin | 2399 | 48 | General utility tarp | C/C/R | 12 | 1 |
-| SKU-0187 | Axleford Farm 047 — Tarpaulin | 3099 | 50 | General utility tarp | C/C/R | 12 | 1 |
-| SKU-0189 | Stonebridge Industrial Garden 048 — Work gloves | 1199 | 5 | Pair of work gloves | C/C/R | 12 | 1 |
-| SKU-0190 | Axleford Utility 048 — Work gloves | 1699 | 5 | Pair of work gloves | C/C/R | 12 | 1 |
-| SKU-0191 | Hardline Tools Workshop 048 — Work gloves | 2299 | 5 | Pair of work gloves | C/C/R | 12 | 1 |
-| SKU-0201 | Forgewell Pocket 051 — Multitool | 3399 | 8 | General multitool | C/C/R | 12 | 1 |
-| SKU-0202 | Rivetmere Everyday 051 — Multitool | 5099 | 8 | General multitool | C/C/R | 6 | 2 |
-| SKU-0203 | Stonebridge Industrial Travel 051 — Multitool | 7199 | 8 | General multitool | C/C/R | 6 | 2 |
-| SKU-0209 | Stonebridge Industrial Home 053 — Toolbox (full set) | 18999 | 560 | Loaded general mechanic toolbox | C/C/R | 6 | 2 |
-| SKU-0210 | Axleford Garage 053 — Toolbox (full set) | 26999 | 560 | Loaded general mechanic toolbox | C/C/R | 3 | 5 |
-| SKU-0211 | Hardline Tools Workshop 053 — Toolbox (full set) | 36999 | 560 | Loaded general mechanic toolbox | C/C/R | 3 | 5 |
+| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Condition | Item type | GM approval | Optional purchase terms | Special notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| SKU-0154 | Hardline Tools Bench 039 — Soldering iron | 2699 | 8 | Electric soldering iron | C/R/Ra | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0155 | Forgewell Repair 039 — Soldering iron | 3699 | 8 | Electric soldering iron | C/R/Ra | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0157 | Hardline Tools Home 040 — Cordless drill | 9399 | 64 | Drill with battery and charger | C/R/Ra | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0158 | Forgewell Garage 040 — Cordless drill | 11999 | 64 | Drill with battery and charger | C/R/Ra | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0159 | Rivetmere Workshop 040 — Cordless drill | 15999 | 64 | Drill with battery and charger | C/R/Ra | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0161 | Forgewell Craft 041 — Hand drill and bits | 3599 | 48 | Manual drill and assorted bits | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0162 | Rivetmere Home 041 — Hand drill and bits | 4799 | 48 | Manual drill and assorted bits | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0163 | Stonebridge Industrial Workshop 041 — Hand drill and bits | 6199 | 48 | Manual drill and assorted bits | C/C/R | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0165 | Rivetmere Garden 042 — Chainsaw | 16999 | 192 | General chainsaw, dry | C/R/Ra | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0166 | Stonebridge Industrial Woodlot 042 — Chainsaw | 21999 | 192 | General chainsaw, dry | C/R/Ra | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0167 | Axleford Farm 042 — Chainsaw | 27999 | 192 | General chainsaw, dry | C/R/Ra | 3 | new | equipment | Not required | Tier 3; parcel; general tax | — |
+| SKU-0169 | Stonebridge Industrial Utility 043 — Bolt cutters | 2999 | 80 | General bolt cutters | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0170 | Axleford Workshop 043 — Bolt cutters | 4099 | 80 | General bolt cutters | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0171 | Hardline Tools Maintenance 043 — Bolt cutters | 5299 | 80 | General bolt cutters | C/C/R | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0173 | Axleford Home 044 — Tape measure and level | 2399 | 32 | Tape measure and spirit level | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0174 | Hardline Tools DIY 044 — Tape measure and level | 3099 | 32 | Tape measure and spirit level | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0175 | Forgewell Workshop 044 — Tape measure and level | 3899 | 32 | Tape measure and spirit level | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0177 | Hardline Tools Utility 045 — Rope 15 m | 1799 | 32 | Approximately 50 ft utility rope | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0178 | Forgewell Camp 045 — Rope 15 m | 2399 | 32 | Approximately 50 ft utility rope | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0179 | Rivetmere Farm 045 — Rope 15 m | 3099 | 32 | Approximately 50 ft utility rope | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0181 | Forgewell Home 046 — Duct tape and zip ties | 1199 | 16 | One tape roll and assorted ties | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0182 | Rivetmere Repair 046 — Duct tape and zip ties | 1499 | 16 | One tape roll and assorted ties | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0183 | Stonebridge Industrial Garage 046 — Duct tape and zip ties | 1899 | 16 | One tape roll and assorted ties | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0185 | Rivetmere Utility 047 — Tarpaulin | 1799 | 45 | General utility tarp | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0186 | Stonebridge Industrial Camp 047 — Tarpaulin | 2399 | 48 | General utility tarp | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0187 | Axleford Farm 047 — Tarpaulin | 3099 | 50 | General utility tarp | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0189 | Stonebridge Industrial Garden 048 — Work gloves | 1199 | 5 | Pair of work gloves | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0190 | Axleford Utility 048 — Work gloves | 1699 | 5 | Pair of work gloves | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0191 | Hardline Tools Workshop 048 — Work gloves | 2299 | 5 | Pair of work gloves | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0201 | Forgewell Pocket 051 — Multitool | 3399 | 8 | General multitool | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0202 | Rivetmere Everyday 051 — Multitool | 5099 | 8 | General multitool | C/C/R | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0203 | Stonebridge Industrial Travel 051 — Multitool | 7199 | 8 | General multitool | C/C/R | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0209 | Stonebridge Industrial Home 053 — Toolbox (full set) | 18999 | 560 | Loaded general mechanic toolbox | C/C/R | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0210 | Axleford Garage 053 — Toolbox (full set) | 26999 | 560 | Loaded general mechanic toolbox | C/C/R | 3 | new | equipment | Not required | Tier 3; parcel; general tax | — |
+| SKU-0211 | Hardline Tools Workshop 053 — Toolbox (full set) | 36999 | 560 | Loaded general mechanic toolbox | C/C/R | 3 | new | equipment | Not required | Tier 3; parcel; general tax | — |
 
 ### SKU-0213 – SKU-0460
 
-| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Group |
-|---|---|---|---|---|---|---|---|
-| SKU-0213 | Axleford Workshop 054 — Welding kit | 31999 | 880 | consumables separate | R/R/Ra | 2 | 12 |
-| SKU-0214 | Hardline Tools Repair 054 — Welding kit | 43999 | 880 | consumables separate | R/R/Ra | 2 | 12 |
-| SKU-0215 | Forgewell Farm 054 — Welding kit | 59999 | 880 | consumables separate | R/R/Ra | 2 | 12 |
-| SKU-0356 | Rivetmere Homestead 089 — Seed packet set | 2799 | 4 | Assorted vegetable seed packets | C/R/R | 12 | 1 |
-| SKU-0428 | Stonebridge Industrial Town 108 — Bicycle | 24999 | 451 | General adult bicycle | C/C/C | 1 | 19 |
-| SKU-0429 | Axleford Path 108 — Bicycle | 33999 | 480 | General adult bicycle | C/C/C | 1 | 20 |
-| SKU-0430 | Hardline Tools Commuter 108 — Bicycle | 44999 | 499 | General adult bicycle | C/C/C | 1 | 20 |
-| SKU-0432 | Axleford Town 109 — Electric bicycle | 85999 | 880 | Adult electric bicycle | C/R/Ra | 1 | 21 |
-| SKU-0433 | Hardline Tools Path 109 — Electric bicycle | 120000 | 880 | Adult electric bicycle | C/R/Ra | 1 | 22 |
-| SKU-0434 | Forgewell Commuter 109 — Electric bicycle | 150000 | 880 | Adult electric bicycle | C/R/Ra | 1 | 22 |
-| SKU-0436 | Hardline Tools City 110 — Motorcycle | 360000 | 7200 | General used road motorcycle | C/R/Ra | 1 | 23 |
-| SKU-0437 | Forgewell Road 110 — Motorcycle | 480000 | 7200 | General used road motorcycle | C/R/Ra | 1 | 23 |
-| SKU-0438 | Rivetmere Tour 110 — Motorcycle | 620000 | 7200 | General used road motorcycle | C/R/Ra | 1 | 24 |
-| SKU-0439 | Stonebridge Industrial Utility 110 — Motorcycle | 740000 | 7200 | General used road motorcycle | C/R/Ra | 1 | 24 |
-| SKU-0440 | Forgewell City 111 — Passenger car | 770000 | 51200 | Used passenger car, curb weight | C/R/Ra | 1 | 25 |
-| SKU-0441 | Rivetmere Family 111 — Passenger car | 1090000 | 51200 | Used passenger car, curb weight | C/R/Ra | 1 | 25 |
-| SKU-0442 | Stonebridge Industrial Tour 111 — Passenger car | 1480000 | 51200 | Used passenger car, curb weight | C/R/Ra | 1 | 25 |
-| SKU-0443 | Axleford Utility 111 — Passenger car | 1830000 | 51200 | Used passenger car, curb weight | C/R/Ra | 1 | 25 |
-| SKU-0444 | Rivetmere Farm 112 — Pickup truck | 1240000 | 80000 | Used pickup, curb weight | C/R/Ra | 1 | 25 |
-| SKU-0445 | Stonebridge Industrial Utility 112 — Pickup truck | 1700000 | 80000 | Used pickup, curb weight | C/R/Ra | 1 | 25 |
-| SKU-0446 | Axleford Crew 112 — Pickup truck | 2260000 | 80000 | Used pickup, curb weight | C/R/Ra | 1 | 25 |
-| SKU-0447 | Hardline Tools Work 112 — Pickup truck | 2760000 | 80000 | Used pickup, curb weight | C/R/Ra | 1 | 25 |
-| SKU-0448 | Stonebridge Industrial Cargo 113 — Cargo van | 1240000 | 88000 | Used cargo van, curb weight | C/R/Ra | 1 | 25 |
-| SKU-0449 | Axleford Service 113 — Cargo van | 1700000 | 88000 | Used cargo van, curb weight | C/R/Ra | 1 | 25 |
-| SKU-0450 | Hardline Tools Delivery 113 — Cargo van | 2260000 | 88000 | Used cargo van, curb weight | C/R/Ra | 1 | 25 |
-| SKU-0451 | Forgewell Utility 113 — Cargo van | 2760000 | 88000 | Used cargo van, curb weight | C/R/Ra | 1 | 25 |
-| SKU-0452 | Axleford Garden 114 — Farm tractor | 1000000 | 56000 | Used compact farm tractor | C/R/Ra | 1 | 25 |
-| SKU-0453 | Hardline Tools Farm 114 — Farm tractor | 1400000 | 56000 | Used compact farm tractor | C/R/Ra | 1 | 25 |
-| SKU-0454 | Forgewell Utility 114 — Farm tractor | 1870000 | 56000 | Used compact farm tractor | C/R/Ra | 1 | 25 |
-| SKU-0455 | Rivetmere Field 114 — Farm tractor | 2300000 | 56000 | Used compact farm tractor | C/R/Ra | 1 | 25 |
-| SKU-0456 | Hardline Tools Farm 115 — All-terrain vehicle | 360000 | 10400 | General utility ATV | C/R/Ra | 1 | 26 |
-| SKU-0457 | Forgewell Trail 115 — All-terrain vehicle | 480000 | 10400 | General utility ATV | C/R/Ra | 1 | 26 |
-| SKU-0458 | Rivetmere Utility 115 — All-terrain vehicle | 620000 | 10400 | General utility ATV | C/R/Ra | 1 | 27 |
-| SKU-0459 | Stonebridge Industrial Rural 115 — All-terrain vehicle | 740000 | 10400 | General utility ATV | C/R/Ra | 1 | 27 |
-| SKU-0460 | Forgewell Pond 116 — Rowboat or canoe | 49999 | 1200 | Two-person canoe | C/C/C | 1 | 28 |
+| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Condition | Item type | GM approval | Optional purchase terms | Special notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| SKU-0213 | Axleford Workshop 054 — Welding kit | 31999 | 880 | consumables separate | R/R/Ra | 2 | new | equipment | Required | Tier 3; heavy parcel; general tax | — |
+| SKU-0214 | Hardline Tools Repair 054 — Welding kit | 43999 | 880 | consumables separate | R/R/Ra | 2 | new | equipment | Required | Tier 3; heavy parcel; general tax | — |
+| SKU-0215 | Forgewell Farm 054 — Welding kit | 59999 | 880 | consumables separate | R/R/Ra | 2 | new | equipment | Required | Tier 3; heavy parcel; general tax | — |
+| SKU-0356 | Rivetmere Homestead 089 — Seed packet set | 2799 | 4 | Assorted vegetable seed packets | C/R/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0428 | Stonebridge Industrial Town 108 — Bicycle | 24999 | 451 | General adult bicycle | C/C/C | 1 | new | vehicle asset; not carried | Required | Tier 2; parcel; general tax | Release review required; Check variant profile fit |
+| SKU-0429 | Axleford Path 108 — Bicycle | 33999 | 480 | General adult bicycle | C/C/C | 1 | new | vehicle asset; not carried | Required | Tier 3; parcel; general tax | Release review required; Check variant profile fit |
+| SKU-0430 | Hardline Tools Commuter 108 — Bicycle | 44999 | 499 | General adult bicycle | C/C/C | 1 | new | vehicle asset; not carried | Required | Tier 3; parcel; general tax | Release review required; Check variant profile fit |
+| SKU-0432 | Axleford Town 109 — Electric bicycle | 85999 | 880 | Adult electric bicycle | C/R/Ra | 1 | new | vehicle asset; not carried | Required | Tier 3; heavy parcel; general tax | Release review required; Check variant profile fit |
+| SKU-0433 | Hardline Tools Path 109 — Electric bicycle | 120000 | 880 | Adult electric bicycle | C/R/Ra | 1 | new | vehicle asset; not carried | Required | Tier 4; heavy parcel; general tax | Release review required; Check variant profile fit |
+| SKU-0434 | Forgewell Commuter 109 — Electric bicycle | 150000 | 880 | Adult electric bicycle | C/R/Ra | 1 | new | vehicle asset; not carried | Required | Tier 4; heavy parcel; general tax | Release review required; Check variant profile fit |
+| SKU-0436 | Hardline Tools City 110 — Motorcycle | 360000 | 7200 | General used road motorcycle | C/R/Ra | 1 | used | vehicle asset; not carried | Required | Tier 4; freight; general tax | Release review required; Check variant profile fit |
+| SKU-0437 | Forgewell Road 110 — Motorcycle | 480000 | 7200 | General used road motorcycle | C/R/Ra | 1 | used | vehicle asset; not carried | Required | Tier 4; freight; general tax | Release review required; Check variant profile fit |
+| SKU-0438 | Rivetmere Tour 110 — Motorcycle | 620000 | 7200 | General used road motorcycle | C/R/Ra | 1 | used | vehicle asset; not carried | Required | Tier 5; freight; general tax | Release review required; Check variant profile fit |
+| SKU-0439 | Stonebridge Industrial Utility 110 — Motorcycle | 740000 | 7200 | General used road motorcycle | C/R/Ra | 1 | used | vehicle asset; not carried | Required | Tier 5; freight; general tax | Release review required; Check variant profile fit |
+| SKU-0440 | Forgewell City 111 — Passenger car | 770000 | 51200 | Used passenger car, curb weight | C/R/Ra | 1 | used | vehicle asset; not carried | Required | Tier 5; freight; general tax; freight quote | Release review required; Check variant profile fit |
+| SKU-0441 | Rivetmere Family 111 — Passenger car | 1090000 | 51200 | Used passenger car, curb weight | C/R/Ra | 1 | used | vehicle asset; not carried | Required | Tier 5; freight; general tax; freight quote | Release review required; Check variant profile fit |
+| SKU-0442 | Stonebridge Industrial Tour 111 — Passenger car | 1480000 | 51200 | Used passenger car, curb weight | C/R/Ra | 1 | used | vehicle asset; not carried | Required | Tier 5; freight; general tax; freight quote | Release review required; Check variant profile fit |
+| SKU-0443 | Axleford Utility 111 — Passenger car | 1830000 | 51200 | Used passenger car, curb weight | C/R/Ra | 1 | used | vehicle asset; not carried | Required | Tier 5; freight; general tax; freight quote | Release review required; Check variant profile fit |
+| SKU-0444 | Rivetmere Farm 112 — Pickup truck | 1240000 | 80000 | Used pickup, curb weight | C/R/Ra | 1 | used | vehicle asset; not carried | Required | Tier 5; freight; general tax; freight quote | Release review required; Check variant profile fit |
+| SKU-0445 | Stonebridge Industrial Utility 112 — Pickup truck | 1700000 | 80000 | Used pickup, curb weight | C/R/Ra | 1 | used | vehicle asset; not carried | Required | Tier 5; freight; general tax; freight quote | Release review required; Check variant profile fit |
+| SKU-0446 | Axleford Crew 112 — Pickup truck | 2260000 | 80000 | Used pickup, curb weight | C/R/Ra | 1 | used | vehicle asset; not carried | Required | Tier 5; freight; general tax; freight quote | Release review required; Check variant profile fit |
+| SKU-0447 | Hardline Tools Work 112 — Pickup truck | 2760000 | 80000 | Used pickup, curb weight | C/R/Ra | 1 | used | vehicle asset; not carried | Required | Tier 5; freight; general tax; freight quote | Release review required; Check variant profile fit |
+| SKU-0448 | Stonebridge Industrial Cargo 113 — Cargo van | 1240000 | 88000 | Used cargo van, curb weight | C/R/Ra | 1 | used | vehicle asset; not carried | Required | Tier 5; freight; general tax; freight quote | Release review required; Check variant profile fit |
+| SKU-0449 | Axleford Service 113 — Cargo van | 1700000 | 88000 | Used cargo van, curb weight | C/R/Ra | 1 | used | vehicle asset; not carried | Required | Tier 5; freight; general tax; freight quote | Release review required; Check variant profile fit |
+| SKU-0450 | Hardline Tools Delivery 113 — Cargo van | 2260000 | 88000 | Used cargo van, curb weight | C/R/Ra | 1 | used | vehicle asset; not carried | Required | Tier 5; freight; general tax; freight quote | Release review required; Check variant profile fit |
+| SKU-0451 | Forgewell Utility 113 — Cargo van | 2760000 | 88000 | Used cargo van, curb weight | C/R/Ra | 1 | used | vehicle asset; not carried | Required | Tier 5; freight; general tax; freight quote | Release review required; Check variant profile fit |
+| SKU-0452 | Axleford Garden 114 — Farm tractor | 1000000 | 56000 | Used compact farm tractor | C/R/Ra | 1 | used | vehicle asset; not carried | Required | Tier 5; freight; general tax; freight quote | Release review required; Check variant profile fit |
+| SKU-0453 | Hardline Tools Farm 114 — Farm tractor | 1400000 | 56000 | Used compact farm tractor | C/R/Ra | 1 | used | vehicle asset; not carried | Required | Tier 5; freight; general tax; freight quote | Release review required; Check variant profile fit |
+| SKU-0454 | Forgewell Utility 114 — Farm tractor | 1870000 | 56000 | Used compact farm tractor | C/R/Ra | 1 | used | vehicle asset; not carried | Required | Tier 5; freight; general tax; freight quote | Release review required; Check variant profile fit |
+| SKU-0455 | Rivetmere Field 114 — Farm tractor | 2300000 | 56000 | Used compact farm tractor | C/R/Ra | 1 | used | vehicle asset; not carried | Required | Tier 5; freight; general tax; freight quote | Release review required; Check variant profile fit |
+| SKU-0456 | Hardline Tools Farm 115 — All-terrain vehicle | 360000 | 10400 | General utility ATV | C/R/Ra | 1 | new | vehicle asset; not carried | Required | Tier 4; freight; general tax; freight quote | Release review required; Check variant profile fit |
+| SKU-0457 | Forgewell Trail 115 — All-terrain vehicle | 480000 | 10400 | General utility ATV | C/R/Ra | 1 | new | vehicle asset; not carried | Required | Tier 4; freight; general tax; freight quote | Release review required; Check variant profile fit |
+| SKU-0458 | Rivetmere Utility 115 — All-terrain vehicle | 620000 | 10400 | General utility ATV | C/R/Ra | 1 | new | vehicle asset; not carried | Required | Tier 5; freight; general tax; freight quote | Release review required; Check variant profile fit |
+| SKU-0459 | Stonebridge Industrial Rural 115 — All-terrain vehicle | 740000 | 10400 | General utility ATV | C/R/Ra | 1 | new | vehicle asset; not carried | Required | Tier 5; freight; general tax; freight quote | Release review required; Check variant profile fit |
+| SKU-0460 | Forgewell Pond 116 — Rowboat or canoe | 49999 | 1200 | Two-person canoe | C/C/C | 1 | new | vehicle asset; not carried | Required | Tier 3; freight; general tax | Release review required; Check variant profile fit |
 
 ### SKU-0461 – TL-0013
 
-| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Group |
-|---|---|---|---|---|---|---|---|
-| SKU-0461 | Rivetmere Lake 116 — Rowboat or canoe | 67999 | 1200 | Two-person canoe | C/C/C | 1 | 28 |
-| SKU-0462 | Stonebridge Industrial River 116 — Rowboat or canoe | 89999 | 1200 | Two-person canoe | C/C/C | 1 | 28 |
-| SKU-0464 | Rivetmere Garden 117 — Utility trailer | 120000 | 12000 | Empty utility trailer | C/R/R | 1 | 30 |
-| SKU-0465 | Stonebridge Industrial Utility 117 — Utility trailer | 170000 | 12000 | Empty utility trailer | C/R/R | 1 | 30 |
-| SKU-0466 | Axleford Farm 117 — Utility trailer | 230000 | 12000 | Empty utility trailer | C/R/R | 1 | 30 |
-| SKU-0467 | Hardline Tools Cargo 117 — Utility trailer | 280000 | 12000 | Empty utility trailer | C/R/R | 1 | 30 |
-| SKU-0478 | Stonebridge Industrial Homestead 120 — Hand tool set (garden) | 9299 | 128 | Assorted manual garden tools | C/C/C | 6 | 2 |
-| SKU-0482 | Axleford Farm 121 — Irrigation hose and fittings | 7399 | 192 | 50 ft hose and fittings | C/C/C | 6 | 2 |
-| SKU-0486 | Hardline Tools Utility 122 — Fencing kit | 22999 | 960 | Small fencing supply bundle | C/C/C | 6 | 11 |
-| SKU-0490 | Forgewell Homestead 123 — Poultry coop kit | 45999 | 1600 | Small poultry shelter kit | C/C/C | 3 | 33 |
-| SKU-0494 | Rivetmere Utility 124 — Livestock feed (bag) | 3299 | 800 | One bag of livestock feed | C/C/C | 12 | 34 |
-| SKU-0498 | Stonebridge Industrial Homestead 125 — Beehive kit | 22999 | 560 | Empty starter hive equipment | C/C/C | 6 | 2 |
-| SKU-0502 | Axleford Homestead 126 — Food dehydrator | 13999 | 128 | Household electric dehydrator | C/R/Ra | 6 | 2 |
-| SKU-0506 | Hardline Tools Homestead 127 — Canning and preserving kit | 22999 | 320 | Canner and starter jar set | C/C/C | 6 | 2 |
-| SKU-0510 | Forgewell Homestead 128 — Hand grain mill | 17999 | 192 | Manual grain mill | C/C/C | 6 | 2 |
-| SKU-0514 | Rivetmere Homestead 129 — Fertilizer or compost supply | 2699 | 640 | Bag of soil amendment | C/C/C | 12 | 34 |
-| SKU-0566 | Stonebridge Industrial Home 143 — Spare parts bundle (generic) | 2999 | 80 | Assorted general repair supplies | C/C/C | 12 | 1 |
-| SKU-0567 | Axleford Garage 143 — Spare parts bundle (generic) | 4799 | 80 | Assorted general repair supplies | C/C/C | 12 | 1 |
-| SKU-0568 | Hardline Tools Workshop 143 — Spare parts bundle (generic) | 6999 | 80 | Assorted general repair supplies | C/C/C | 6 | 2 |
-| SKU-0573 | Hardline Tools Generic A 145 — Fuel (small lot) | 325 | 104 | One gallon of fuel with lightweight container allowance | C/R/Ra | 3 | 15 |
-| SKU-0574 | Forgewell Generic B 145 — Fuel (small lot) | 400 | 104 | One gallon of fuel with lightweight container allowance | C/R/Ra | 3 | 15 |
-| SKU-0575 | Rivetmere Generic C 145 — Fuel (small lot) | 500 | 104 | One gallon of fuel with lightweight container allowance | C/R/Ra | 3 | 15 |
-| TL-0001 | Hardline Tools 16 oz claw hammer | 2499 | 24 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 37 |
-| TL-0002 | Hardline Tools 24 oz framing hammer | 3899 | 36 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 37 |
-| TL-0003 | Hardline Tools 16 oz ball-peen hammer | 2799 | 26 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 37 |
-| TL-0004 | Hardline Tools 24 oz rubber mallet | 2299 | 30 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 37 |
-| TL-0005 | Hardline Tools 12-piece screwdriver set | 3499 | 42 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 38 |
-| TL-0006 | Hardline Tools 32-piece driver-bit set | 2499 | 18 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 38 |
-| TL-0007 | Hardline Tools 8-inch needle-nose pliers | 1899 | 11 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 37 |
-| TL-0008 | Hardline Tools 8-inch diagonal cutters | 2199 | 12 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 37 |
-| TL-0009 | Hardline Tools 10-inch locking pliers | 2499 | 19 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 37 |
-| TL-0010 | Hardline Tools 10-inch adjustable wrench | 1999 | 17 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 37 |
-| TL-0011 | Hardline Tools 14-piece combination wrench set | 7999 | 80 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 39 |
-| TL-0012 | Hardline Tools 40-piece socket and ratchet set | 6999 | 96 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 39 |
-| TL-0013 | Hardline Tools 1/2-inch torque wrench | 9999 | 64 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 40 |
+| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Condition | Item type | GM approval | Optional purchase terms | Special notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| SKU-0461 | Rivetmere Lake 116 — Rowboat or canoe | 67999 | 1200 | Two-person canoe | C/C/C | 1 | new | vehicle asset; not carried | Required | Tier 3; freight; general tax | Release review required; Check variant profile fit |
+| SKU-0462 | Stonebridge Industrial River 116 — Rowboat or canoe | 89999 | 1200 | Two-person canoe | C/C/C | 1 | new | vehicle asset; not carried | Required | Tier 3; freight; general tax | Release review required; Check variant profile fit |
+| SKU-0464 | Rivetmere Garden 117 — Utility trailer | 120000 | 12000 | Empty utility trailer | C/R/R | 1 | new | vehicle asset; not carried | Required | Tier 4; freight; general tax; freight quote | Release review required; Empty weight; Check vehicle profile |
+| SKU-0465 | Stonebridge Industrial Utility 117 — Utility trailer | 170000 | 12000 | Empty utility trailer | C/R/R | 1 | new | vehicle asset; not carried | Required | Tier 4; freight; general tax; freight quote | Release review required; Empty weight; Check vehicle profile |
+| SKU-0466 | Axleford Farm 117 — Utility trailer | 230000 | 12000 | Empty utility trailer | C/R/R | 1 | new | vehicle asset; not carried | Required | Tier 4; freight; general tax; freight quote | Release review required; Empty weight; Check vehicle profile |
+| SKU-0467 | Hardline Tools Cargo 117 — Utility trailer | 280000 | 12000 | Empty utility trailer | C/R/R | 1 | new | vehicle asset; not carried | Required | Tier 4; freight; general tax; freight quote | Release review required; Empty weight; Check vehicle profile |
+| SKU-0478 | Stonebridge Industrial Homestead 120 — Hand tool set (garden) | 9299 | 128 | Assorted manual garden tools | C/C/C | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0482 | Axleford Farm 121 — Irrigation hose and fittings | 7399 | 192 | 50 ft hose and fittings | C/C/C | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0486 | Hardline Tools Utility 122 — Fencing kit | 22999 | 960 | Small fencing supply bundle | C/C/C | 6 | new | equipment | Not required | Tier 2; heavy parcel; general tax | — |
+| SKU-0490 | Forgewell Homestead 123 — Poultry coop kit | 45999 | 1600 | Small poultry shelter kit | C/C/C | 3 | new | equipment | Not required | Tier 3; freight; general tax | — |
+| SKU-0494 | Rivetmere Utility 124 — Livestock feed (bag) | 3299 | 800 | One bag of livestock feed | C/C/C | 12 | new | equipment | Not required | Tier 1; heavy parcel; general tax | — |
+| SKU-0498 | Stonebridge Industrial Homestead 125 — Beehive kit | 22999 | 560 | Empty starter hive equipment | C/C/C | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0502 | Axleford Homestead 126 — Food dehydrator | 13999 | 128 | Household electric dehydrator | C/R/Ra | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0506 | Hardline Tools Homestead 127 — Canning and preserving kit | 22999 | 320 | Canner and starter jar set | C/C/C | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0510 | Forgewell Homestead 128 — Hand grain mill | 17999 | 192 | Manual grain mill | C/C/C | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0514 | Rivetmere Homestead 129 — Fertilizer or compost supply | 2699 | 640 | Bag of soil amendment | C/C/C | 12 | new | equipment | Not required | Tier 1; heavy parcel; general tax | — |
+| SKU-0566 | Stonebridge Industrial Home 143 — Spare parts bundle (generic) | 2999 | 80 | Assorted general repair supplies | C/C/C | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0567 | Axleford Garage 143 — Spare parts bundle (generic) | 4799 | 80 | Assorted general repair supplies | C/C/C | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0568 | Hardline Tools Workshop 143 — Spare parts bundle (generic) | 6999 | 80 | Assorted general repair supplies | C/C/C | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0573 | Hardline Tools Generic A 145 — Fuel (small lot) | 325 | 104 | One gallon of fuel with lightweight container allowance | C/R/Ra | 3 | new | equipment | Required | Tier 0; controlled collection; general tax | — |
+| SKU-0574 | Forgewell Generic B 145 — Fuel (small lot) | 400 | 104 | One gallon of fuel with lightweight container allowance | C/R/Ra | 3 | new | equipment | Required | Tier 0; controlled collection; general tax | — |
+| SKU-0575 | Rivetmere Generic C 145 — Fuel (small lot) | 500 | 104 | One gallon of fuel with lightweight container allowance | C/R/Ra | 3 | new | equipment | Required | Tier 0; controlled collection; general tax | — |
+| TL-0001 | Hardline Tools 16 oz claw hammer | 2499 | 24 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 1; parcel; general tax | F17 tool adequacy/condition only; durable equipment; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0002 | Hardline Tools 24 oz framing hammer | 3899 | 36 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 1; parcel; general tax | F17 tool adequacy/condition only; durable equipment; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0003 | Hardline Tools 16 oz ball-peen hammer | 2799 | 26 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 1; parcel; general tax | F17 tool adequacy/condition only; durable equipment; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0004 | Hardline Tools 24 oz rubber mallet | 2299 | 30 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 1; parcel; general tax | F17 tool adequacy/condition only; durable equipment; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0005 | Hardline Tools 12-piece screwdriver set | 3499 | 42 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 1; parcel; general tax | F17 tool adequacy/condition only; multi-component kit; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0006 | Hardline Tools 32-piece driver-bit set | 2499 | 18 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 1; parcel; general tax | F17 tool adequacy/condition only; multi-component kit; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0007 | Hardline Tools 8-inch needle-nose pliers | 1899 | 11 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 1; parcel; general tax | F17 tool adequacy/condition only; durable equipment; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0008 | Hardline Tools 8-inch diagonal cutters | 2199 | 12 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 1; parcel; general tax | F17 tool adequacy/condition only; durable equipment; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0009 | Hardline Tools 10-inch locking pliers | 2499 | 19 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 1; parcel; general tax | F17 tool adequacy/condition only; durable equipment; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0010 | Hardline Tools 10-inch adjustable wrench | 1999 | 17 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 1; parcel; general tax | F17 tool adequacy/condition only; durable equipment; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0011 | Hardline Tools 14-piece combination wrench set | 7999 | 80 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 2; parcel; general tax | F17 tool adequacy/condition only; multi-component kit; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0012 | Hardline Tools 40-piece socket and ratchet set | 6999 | 96 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 2; parcel; general tax | F17 tool adequacy/condition only; multi-component kit; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0013 | Hardline Tools 1/2-inch torque wrench | 9999 | 64 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 2; parcel; general tax | F17 tool adequacy/condition only; durable equipment; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
 
 ### TL-0014 – TL-0050
 
-| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Group |
-|---|---|---|---|---|---|---|---|
-| TL-0014 | Hardline Tools 25 ft tape measure | 1799 | 15 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 37 |
-| TL-0015 | Hardline Tools 48-inch box level | 4299 | 44 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 37 |
-| TL-0016 | Hardline Tools 12-inch combination square | 2499 | 16 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 37 |
-| TL-0017 | Hardline Tools 24-inch bar clamp | 2999 | 36 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 37 |
-| TL-0018 | Hardline Tools 6-inch bench vise | 16999 | 320 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 40 |
-| TL-0019 | Hardline Tools 12-inch flat file | 1799 | 13 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 37 |
-| TL-0020 | Hardline Tools 1-inch wood chisel set | 2999 | 28 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 38 |
-| TL-0022 | Hardline Tools 18-inch hand saw | 2999 | 28 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 37 |
-| TL-0023 | Hardline Tools 12-inch hacksaw frame | 2499 | 24 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 37 |
-| TL-0025 | Forgewell 20 V cordless drill kit | 12999 | 96 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 41 |
-| TL-0026 | Forgewell 20 V impact driver kit | 13999 | 88 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 42 |
-| TL-0027 | Forgewell 20 V spare battery pack | 6999 | 26 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 41 |
-| TL-0028 | Forgewell 7-1/4-inch circular saw | 11999 | 160 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 43 |
-| TL-0029 | Forgewell reciprocating saw kit | 14999 | 144 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 44 |
-| TL-0030 | Forgewell 5-inch orbital sander | 6999 | 64 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 43 |
-| TL-0031 | Forgewell 4-1/2-inch angle grinder | 7999 | 96 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 41 |
-| TL-0032 | Forgewell 8-inch bench grinder | 11999 | 320 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 41 |
-| TL-0033 | Forgewell 6-gallon air compressor | 19999 | 512 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 41 |
-| TL-0034 | Forgewell portable welding machine | 44999 | 640 | One retail unit or named set; contents limited to the product description | C/R/Ra | 4 | 45 |
-| TL-0035 | Forgewell welding helmet | 5999 | 32 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 40 |
-| TL-0036 | Forgewell steel welding clamp set | 4999 | 80 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 38 |
-| TL-0037 | Forgewell 48-inch portable workbench | 24999 | 720 | One retail unit or named set; contents limited to the product description | C/R/Ra | 4 | 46 |
-| TL-0038 | Forgewell 10-piece drill-bit set | 2999 | 14 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 47 |
-| TL-0039 | Axleford 2-ton hydraulic floor jack | 14999 | 560 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 40 |
-| TL-0040 | Axleford 3-ton jack stand pair | 6999 | 352 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 40 |
-| TL-0041 | Axleford 4-ton bottle jack | 4999 | 128 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 37 |
-| TL-0042 | Axleford 4-way lug wrench | 2499 | 48 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 37 |
-| TL-0043 | Axleford 12 V tire inflator | 4999 | 80 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 48 |
-| TL-0044 | Axleford tire plug repair kit | 2499 | 16 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 38 |
-| TL-0045 | Axleford portable jump starter | 10999 | 64 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 44 |
-| TL-0046 | Axleford OBD-II diagnostic scanner | 8999 | 24 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 41 |
-| TL-0047 | Axleford automotive funnel set | 1599 | 20 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 38 |
-| TL-0048 | Axleford oil filter wrench set | 2999 | 28 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 38 |
-| TL-0049 | Axleford mechanic creeper | 8999 | 208 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 40 |
-| TL-0050 | Axleford 12-inch breaker bar | 2999 | 32 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 37 |
+| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Condition | Item type | GM approval | Optional purchase terms | Special notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| TL-0014 | Hardline Tools 25 ft tape measure | 1799 | 15 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 1; parcel; general tax | F17 tool adequacy/condition only; durable equipment; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0015 | Hardline Tools 48-inch box level | 4299 | 44 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 1; parcel; general tax | F17 tool adequacy/condition only; durable equipment; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0016 | Hardline Tools 12-inch combination square | 2499 | 16 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 1; parcel; general tax | F17 tool adequacy/condition only; durable equipment; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0017 | Hardline Tools 24-inch bar clamp | 2999 | 36 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 1; parcel; general tax | F17 tool adequacy/condition only; durable equipment; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0018 | Hardline Tools 6-inch bench vise | 16999 | 320 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 2; parcel; general tax | F17 tool adequacy/condition only; durable equipment; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0019 | Hardline Tools 12-inch flat file | 1799 | 13 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 1; parcel; general tax | F17 tool adequacy/condition only; durable equipment; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0020 | Hardline Tools 1-inch wood chisel set | 2999 | 28 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 1; parcel; general tax | F17 tool adequacy/condition only; multi-component kit; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0022 | Hardline Tools 18-inch hand saw | 2999 | 28 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 1; parcel; general tax | F17 tool adequacy/condition only; durable equipment; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0023 | Hardline Tools 12-inch hacksaw frame | 2499 | 24 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 1; parcel; general tax | F17 tool adequacy/condition only; durable equipment; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0025 | Forgewell 20 V cordless drill kit | 12999 | 96 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 2; parcel; general tax | F17 tool adequacy/condition only; electromechanical; F17 condition; Requires compatible power and specified consumables; Inspect before use and after significant wear |
+| TL-0026 | Forgewell 20 V impact driver kit | 13999 | 88 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 2; parcel; general tax | F17 tool adequacy/condition only; multi-component kit; F17 condition; Requires compatible power and specified consumables; Inspect before use and after significant wear |
+| TL-0027 | Forgewell 20 V spare battery pack | 6999 | 26 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 2; parcel; general tax | F17 tool adequacy/condition only; electromechanical; F17 condition; Requires compatible power and specified consumables; Inspect before use and after significant wear |
+| TL-0028 | Forgewell 7-1/4-inch circular saw | 11999 | 160 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 2; parcel; general tax | F17 tool adequacy/condition only; durable equipment; F17 condition; Requires compatible power and specified consumables; Inspect before use and after significant wear |
+| TL-0029 | Forgewell reciprocating saw kit | 14999 | 144 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 2; parcel; general tax | F17 tool adequacy/condition only; electromechanical; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0030 | Forgewell 5-inch orbital sander | 6999 | 64 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 2; parcel; general tax | F17 tool adequacy/condition only; durable equipment; F17 condition; Requires compatible power and specified consumables; Inspect before use and after significant wear |
+| TL-0031 | Forgewell 4-1/2-inch angle grinder | 7999 | 96 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 2; parcel; general tax | F17 tool adequacy/condition only; electromechanical; F17 condition; Requires compatible power and specified consumables; Inspect before use and after significant wear |
+| TL-0032 | Forgewell 8-inch bench grinder | 11999 | 320 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 2; parcel; general tax | F17 tool adequacy/condition only; electromechanical; F17 condition; Requires compatible power and specified consumables; Inspect before use and after significant wear |
+| TL-0033 | Forgewell 6-gallon air compressor | 19999 | 512 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 2; parcel; general tax | F17 tool adequacy/condition only; electromechanical; F17 condition; Requires compatible power and specified consumables; Inspect before use and after significant wear |
+| TL-0034 | Forgewell portable welding machine | 44999 | 640 | One retail unit or named set; contents limited to the product description | C/R/Ra | 4 | new | equipment | Not required | Tier 3; heavy parcel; general tax | F17 tool adequacy/condition only; durable equipment; F17 condition; Requires compatible power and specified consumables; Inspect before use and after significant wear |
+| TL-0035 | Forgewell welding helmet | 5999 | 32 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 2; parcel; general tax | F17 tool adequacy/condition only; durable equipment; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0036 | Forgewell steel welding clamp set | 4999 | 80 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 1; parcel; general tax | F17 tool adequacy/condition only; multi-component kit; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0037 | Forgewell 48-inch portable workbench | 24999 | 720 | One retail unit or named set; contents limited to the product description | C/R/Ra | 4 | new | equipment | Not required | Tier 2; heavy parcel; general tax | F17 tool adequacy/condition only; durable equipment; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0038 | Forgewell 10-piece drill-bit set | 2999 | 14 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 1; parcel; general tax | F17 tool adequacy/condition only; electromechanical; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0039 | Axleford 2-ton hydraulic floor jack | 14999 | 560 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 2; parcel; general tax | F17 tool adequacy/condition only; durable equipment; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0040 | Axleford 3-ton jack stand pair | 6999 | 352 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 2; parcel; general tax | F17 tool adequacy/condition only; durable equipment; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0041 | Axleford 4-ton bottle jack | 4999 | 128 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 1; parcel; general tax | F17 tool adequacy/condition only; durable equipment; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0042 | Axleford 4-way lug wrench | 2499 | 48 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 1; parcel; general tax | F17 tool adequacy/condition only; durable equipment; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0043 | Axleford 12 V tire inflator | 4999 | 80 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 1; parcel; general tax | F17 tool adequacy/condition only; electromechanical; F17 condition; Requires compatible power and specified consumables; Inspect before use and after significant wear |
+| TL-0044 | Axleford tire plug repair kit | 2499 | 16 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 1; parcel; general tax | F17 tool adequacy/condition only; multi-component kit; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0045 | Axleford portable jump starter | 10999 | 64 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 2; parcel; general tax | F17 tool adequacy/condition only; electromechanical; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0046 | Axleford OBD-II diagnostic scanner | 8999 | 24 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 2; parcel; general tax | F17 tool adequacy/condition only; electromechanical; F17 condition; Requires compatible power and specified consumables; Inspect before use and after significant wear |
+| TL-0047 | Axleford automotive funnel set | 1599 | 20 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 1; parcel; general tax | F17 tool adequacy/condition only; multi-component kit; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0048 | Axleford oil filter wrench set | 2999 | 28 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 1; parcel; general tax | F17 tool adequacy/condition only; multi-component kit; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0049 | Axleford mechanic creeper | 8999 | 208 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 2; parcel; general tax | F17 tool adequacy/condition only; durable equipment; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0050 | Axleford 12-inch breaker bar | 2999 | 32 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 1; parcel; general tax | F17 tool adequacy/condition only; durable equipment; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
 
 ### SKU-EQ-016 – SKU-EQ-145
 
-| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Group |
-|---|---|---|---|---|---|---|---|
-| SKU-EQ-016 | Fuel can 20 L | 5750 | 128 | Empty five-gallon fuel container | C/R/Ra | 3 | 56 |
-| SKU-EQ-030 | Hand saw | 2500 | 20 | General-purpose hand saw | C/C/R | 3 | 51 |
-| SKU-EQ-036 | Wrench and socket set | 9500 | 128 | General mechanic socket and wrench set | C/C/R | 3 | 53 |
-| SKU-EQ-040 | Cordless drill | 14000 | 64 | Drill with battery and charger | C/R/Ra | 3 | 58 |
-| SKU-EQ-041 | Hand drill and bits | 5500 | 48 | Manual drill and assorted bits | C/C/R | 3 | 58 |
-| SKU-EQ-042 | Chainsaw | 25000 | 192 | General chainsaw, dry | C/R/Ra | 3 | 51 |
-| SKU-EQ-051 | Multitool | 6250 | 8 | General multitool | C/C/R | 3 | 51 |
-| SKU-EQ-053 | Toolbox (full set) | 32500 | 560 | Loaded general mechanic toolbox | C/C/R | 3 | 53 |
-| SKU-EQ-075 | Fuel canisters | 900 | 13 | Single full camp fuel canister | C/R/Ra | 3 | 56 |
-| SKU-EQ-084 | Rain jacket | 9500 | 12 | Packable rain shell | C/C/R | 3 | 51 |
-| SKU-EQ-115 | All-terrain vehicle | 550000 | 10400 | General utility ATV | C/R/Ra | 1 | 63 |
-| SKU-EQ-145 | Fuel (small lot) | 450 | 104 | One gallon of fuel with lightweight container allowance | C/R/Ra | 3 | 56 |
-| SKU-EQ-146 | Veterinary field kit | 8000 | 60 | Bundled animal-handling and dosing kit (DR-17) | C/C/C | 3 | 53 |
+| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Condition | Item type | GM approval | Optional purchase terms | Special notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| SKU-EQ-016 | Fuel can 20 L | 5750 | 128 | Empty five-gallon fuel container | C/R/Ra | 3 | new | equipment | Not required | parcel; general tax | Consumable: sealed/opened/spent |
+| SKU-EQ-030 | Hand saw | 2500 | 20 | General-purpose hand saw | C/C/R | 3 | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-036 | Wrench and socket set | 9500 | 128 | General mechanic socket and wrench set | C/C/R | 3 | new | equipment | Not required | parcel; general tax | multi-component kit; F17 condition |
+| SKU-EQ-040 | Cordless drill | 14000 | 64 | Drill with battery and charger | C/R/Ra | 3 | new | equipment | Not required | parcel; general tax | electromechanical; F17 condition |
+| SKU-EQ-041 | Hand drill and bits | 5500 | 48 | Manual drill and assorted bits | C/C/R | 3 | new | equipment | Not required | parcel; general tax | electromechanical; F17 condition |
+| SKU-EQ-042 | Chainsaw | 25000 | 192 | General chainsaw, dry | C/R/Ra | 3 | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-051 | Multitool | 6250 | 8 | General multitool | C/C/R | 3 | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-053 | Toolbox (full set) | 32500 | 560 | Loaded general mechanic toolbox | C/C/R | 3 | new | equipment | Not required | parcel; general tax | multi-component kit; F17 condition |
+| SKU-EQ-075 | Fuel canisters | 900 | 13 | Single full camp fuel canister | C/R/Ra | 3 | new | equipment | Not required | parcel; general tax | Consumable: sealed/opened/spent |
+| SKU-EQ-084 | Rain jacket | 9500 | 12 | Packable rain shell | C/C/R | 3 | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-115 | All-terrain vehicle | 550000 | 10400 | General utility ATV | C/R/Ra | 1 | new | vehicle asset; not carried | Required | freight; general tax; freight quote | Release review required; Check variant profile fit; durable equipment; F17 condition |
+| SKU-EQ-145 | Fuel (small lot) | 450 | 104 | One gallon of fuel with lightweight container allowance | C/R/Ra | 3 | new | equipment | Not required | parcel; general tax | Consumable: sealed/opened/spent |
+| SKU-EQ-146 | Veterinary field kit | 8000 | 60 | Bundled animal-handling and dosing kit (DR-17) | C/C/C | 3 | new | equipment | Not required | parcel; general tax | multi-component kit; F17 condition |
 
 
 ## Sentinel Supply Co.
@@ -2686,112 +483,112 @@ Confirm local stock and access. Use the product ID to identify the same item acr
 
 ### SKU-0033 – SKU-0245
 
-| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Group |
-|---|---|---|---|---|---|---|---|
-| SKU-0033 | Fieldhaven Pocket 009 — Signal mirror | 950 | 2 | Pocket signalling mirror | C/C/C | 12 | 6 |
-| SKU-0034 | Vanguard Field Systems Card 009 — Signal mirror | 1199 | 2 | Pocket signalling mirror | C/C/C | 12 | 1 |
-| SKU-0035 | Meridian Field Lanyard 009 — Signal mirror | 1599 | 2 | Pocket signalling mirror | C/C/C | 12 | 1 |
-| SKU-0037 | Vanguard Field Systems Pocket 010 — Whistle | 625 | 1 | Emergency whistle | C/C/C | 12 | 6 |
-| SKU-0038 | Meridian Field Clip 010 — Whistle | 850 | 1 | Emergency whistle | C/C/C | 12 | 6 |
-| SKU-0039 | Bastion Works Lanyard 010 — Whistle | 1099 | 1 | Emergency whistle | C/C/C | 12 | 1 |
-| SKU-0041 | Meridian Field Basic 011 — Signal flare kit | 2399 | 16 | Packaged emergency signalling kit | R/R/Ra | 2 | 7 |
-| SKU-0042 | Bastion Works Standard 011 — Signal flare kit | 3099 | 16 | Packaged emergency signalling kit | R/R/Ra | 2 | 7 |
-| SKU-0043 | Clearwatch Field 011 — Signal flare kit | 3899 | 16 | Packaged emergency signalling kit | R/R/Ra | 2 | 7 |
-| SKU-0044 | Fieldhaven Reserve 011 — Signal flare kit | 4599 | 16 | Packaged emergency signalling kit | R/R/Ra | 2 | 7 |
-| SKU-0045 | Bastion Works Desk 012 — Field intercom set | 9999 | 80 | Two-station wired intercom set | R/R/Ra | 2 | 8 |
-| SKU-0046 | Clearwatch Workshop 012 — Field intercom set | 13999 | 80 | Two-station wired intercom set | R/R/Ra | 2 | 8 |
-| SKU-0047 | Fieldhaven Site 012 — Field intercom set | 18999 | 80 | Two-station wired intercom set | R/R/Ra | 2 | 8 |
-| SKU-0217 | Vanguard Field Systems Home 055 — First aid kit | 3099 | 24 | General household or field first aid kit | C/R/Ra | 12 | 1 |
-| SKU-0218 | Meridian Field Travel 055 — First aid kit | 4299 | 24 | General household or field first aid kit | C/R/Ra | 12 | 1 |
-| SKU-0219 | Bastion Works Field 055 — First aid kit | 5699 | 24 | General household or field first aid kit | C/R/Ra | 6 | 2 |
-| SKU-0221 | Meridian Field Basic 056 — Trauma kit | 7399 | 32 | Packaged trauma supplies | R/R/Ra | 2 | 8 |
-| SKU-0222 | Bastion Works Standard 056 — Trauma kit | 9999 | 32 | Packaged trauma supplies | R/R/Ra | 2 | 8 |
-| SKU-0223 | Clearwatch Field 056 — Trauma kit | 13999 | 32 | Packaged trauma supplies | R/R/Ra | 2 | 8 |
-| SKU-0225 | Bastion Works Home 057 — Bandage and dressing set | 1199 | 8 | Assorted dressings | C/R/Ra | 12 | 1 |
-| SKU-0226 | Clearwatch Travel 057 — Bandage and dressing set | 1699 | 8 | Assorted dressings | C/R/Ra | 12 | 1 |
-| SKU-0227 | Fieldhaven Field 057 — Bandage and dressing set | 2299 | 8 | Assorted dressings | C/R/Ra | 12 | 1 |
-| SKU-0229 | Clearwatch Home 058 — Antiseptic and wound-care set | 1199 | 12 | Packaged wound-care supplies | C/R/Ra | 12 | 1 |
-| SKU-0230 | Fieldhaven Travel 058 — Antiseptic and wound-care set | 1699 | 12 | Packaged wound-care supplies | C/R/Ra | 12 | 1 |
-| SKU-0231 | Vanguard Field Systems Field 058 — Antiseptic and wound-care set | 2299 | 12 | Packaged wound-care supplies | C/R/Ra | 12 | 1 |
-| SKU-0233 | Fieldhaven Compact 059 — Splint set | 1799 | 8 | Portable splint set | C/R/Ra | 12 | 1 |
-| SKU-0234 | Vanguard Field Systems Travel 059 — Splint set | 2399 | 8 | Portable splint set | C/R/Ra | 12 | 1 |
-| SKU-0235 | Meridian Field Field 059 — Splint set | 3099 | 8 | Portable splint set | C/R/Ra | 12 | 1 |
-| SKU-0237 | Vanguard Field Systems Home 060 — Stethoscope and thermometer | 3399 | 8 | Basic assessment instruments | R/R/Ra | 2 | 13 |
-| SKU-0238 | Meridian Field Practice 060 — Stethoscope and thermometer | 5099 | 8 | Basic assessment instruments | R/R/Ra | 2 | 8 |
-| SKU-0239 | Bastion Works Clinic 060 — Stethoscope and thermometer | 7199 | 8 | Basic assessment instruments | R/R/Ra | 2 | 8 |
-| SKU-0241 | Meridian Field Pocket 061 — Pulse oximeter | 2399 | 2 | Battery-powered fingertip instrument | C/R/Ra | 12 | 1 |
-| SKU-0242 | Bastion Works Home 061 — Pulse oximeter | 3099 | 2 | Battery-powered fingertip instrument | C/R/Ra | 12 | 1 |
-| SKU-0243 | Clearwatch Travel 061 — Pulse oximeter | 3899 | 2 | Battery-powered fingertip instrument | C/R/Ra | 12 | 1 |
-| SKU-0245 | Bastion Works Home 062 — Blood pressure cuff | 2899 | 16 | Manual blood pressure instrument | C/R/Ra | 12 | 1 |
+| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Condition | Item type | GM approval | Optional purchase terms | Special notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| SKU-0033 | Fieldhaven Pocket 009 — Signal mirror | 950 | 2 | Pocket signalling mirror | C/C/C | 12 | new | equipment | Not required | Tier 0; parcel; general tax | — |
+| SKU-0034 | Vanguard Field Systems Card 009 — Signal mirror | 1199 | 2 | Pocket signalling mirror | C/C/C | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0035 | Meridian Field Lanyard 009 — Signal mirror | 1599 | 2 | Pocket signalling mirror | C/C/C | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0037 | Vanguard Field Systems Pocket 010 — Whistle | 625 | 1 | Emergency whistle | C/C/C | 12 | new | equipment | Not required | Tier 0; parcel; general tax | — |
+| SKU-0038 | Meridian Field Clip 010 — Whistle | 850 | 1 | Emergency whistle | C/C/C | 12 | new | equipment | Not required | Tier 0; parcel; general tax | — |
+| SKU-0039 | Bastion Works Lanyard 010 — Whistle | 1099 | 1 | Emergency whistle | C/C/C | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0041 | Meridian Field Basic 011 — Signal flare kit | 2399 | 16 | Packaged emergency signalling kit | R/R/Ra | 2 | new | equipment | Required | Tier 1; controlled collection; general tax | — |
+| SKU-0042 | Bastion Works Standard 011 — Signal flare kit | 3099 | 16 | Packaged emergency signalling kit | R/R/Ra | 2 | new | equipment | Required | Tier 1; controlled collection; general tax | — |
+| SKU-0043 | Clearwatch Field 011 — Signal flare kit | 3899 | 16 | Packaged emergency signalling kit | R/R/Ra | 2 | new | equipment | Required | Tier 1; controlled collection; general tax | — |
+| SKU-0044 | Fieldhaven Reserve 011 — Signal flare kit | 4599 | 16 | Packaged emergency signalling kit | R/R/Ra | 2 | new | equipment | Required | Tier 1; controlled collection; general tax | — |
+| SKU-0045 | Bastion Works Desk 012 — Field intercom set | 9999 | 80 | Two-station wired intercom set | R/R/Ra | 2 | new | equipment | Required | Tier 2; parcel; general tax | — |
+| SKU-0046 | Clearwatch Workshop 012 — Field intercom set | 13999 | 80 | Two-station wired intercom set | R/R/Ra | 2 | new | equipment | Required | Tier 2; parcel; general tax | — |
+| SKU-0047 | Fieldhaven Site 012 — Field intercom set | 18999 | 80 | Two-station wired intercom set | R/R/Ra | 2 | new | equipment | Required | Tier 2; parcel; general tax | — |
+| SKU-0217 | Vanguard Field Systems Home 055 — First aid kit | 3099 | 24 | General household or field first aid kit | C/R/Ra | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0218 | Meridian Field Travel 055 — First aid kit | 4299 | 24 | General household or field first aid kit | C/R/Ra | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0219 | Bastion Works Field 055 — First aid kit | 5699 | 24 | General household or field first aid kit | C/R/Ra | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0221 | Meridian Field Basic 056 — Trauma kit | 7399 | 32 | Packaged trauma supplies | R/R/Ra | 2 | new | equipment | Required | Tier 2; parcel; general tax | — |
+| SKU-0222 | Bastion Works Standard 056 — Trauma kit | 9999 | 32 | Packaged trauma supplies | R/R/Ra | 2 | new | equipment | Required | Tier 2; parcel; general tax | — |
+| SKU-0223 | Clearwatch Field 056 — Trauma kit | 13999 | 32 | Packaged trauma supplies | R/R/Ra | 2 | new | equipment | Required | Tier 2; parcel; general tax | — |
+| SKU-0225 | Bastion Works Home 057 — Bandage and dressing set | 1199 | 8 | Assorted dressings | C/R/Ra | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0226 | Clearwatch Travel 057 — Bandage and dressing set | 1699 | 8 | Assorted dressings | C/R/Ra | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0227 | Fieldhaven Field 057 — Bandage and dressing set | 2299 | 8 | Assorted dressings | C/R/Ra | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0229 | Clearwatch Home 058 — Antiseptic and wound-care set | 1199 | 12 | Packaged wound-care supplies | C/R/Ra | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0230 | Fieldhaven Travel 058 — Antiseptic and wound-care set | 1699 | 12 | Packaged wound-care supplies | C/R/Ra | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0231 | Vanguard Field Systems Field 058 — Antiseptic and wound-care set | 2299 | 12 | Packaged wound-care supplies | C/R/Ra | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0233 | Fieldhaven Compact 059 — Splint set | 1799 | 8 | Portable splint set | C/R/Ra | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0234 | Vanguard Field Systems Travel 059 — Splint set | 2399 | 8 | Portable splint set | C/R/Ra | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0235 | Meridian Field Field 059 — Splint set | 3099 | 8 | Portable splint set | C/R/Ra | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0237 | Vanguard Field Systems Home 060 — Stethoscope and thermometer | 3399 | 8 | Basic assessment instruments | R/R/Ra | 2 | new | equipment | Required | Tier 1; parcel; general tax | — |
+| SKU-0238 | Meridian Field Practice 060 — Stethoscope and thermometer | 5099 | 8 | Basic assessment instruments | R/R/Ra | 2 | new | equipment | Required | Tier 2; parcel; general tax | — |
+| SKU-0239 | Bastion Works Clinic 060 — Stethoscope and thermometer | 7199 | 8 | Basic assessment instruments | R/R/Ra | 2 | new | equipment | Required | Tier 2; parcel; general tax | — |
+| SKU-0241 | Meridian Field Pocket 061 — Pulse oximeter | 2399 | 2 | Battery-powered fingertip instrument | C/R/Ra | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0242 | Bastion Works Home 061 — Pulse oximeter | 3099 | 2 | Battery-powered fingertip instrument | C/R/Ra | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0243 | Clearwatch Travel 061 — Pulse oximeter | 3899 | 2 | Battery-powered fingertip instrument | C/R/Ra | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0245 | Bastion Works Home 062 — Blood pressure cuff | 2899 | 16 | Manual blood pressure instrument | C/R/Ra | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
 
 ### SKU-0246 – SKU-0387
 
-| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Group |
-|---|---|---|---|---|---|---|---|
-| SKU-0246 | Clearwatch Travel 062 — Blood pressure cuff | 3699 | 16 | Manual blood pressure instrument | C/R/Ra | 12 | 1 |
-| SKU-0247 | Fieldhaven Clinic 062 — Blood pressure cuff | 4699 | 16 | Manual blood pressure instrument | C/R/Ra | 12 | 1 |
-| SKU-0249 | Clearwatch Basic 063 — Field surgical kit | 11999 | 32 | Specialist medical instrument kit | R/R/Ra | 2 | 8 |
-| SKU-0250 | Fieldhaven Standard 063 — Field surgical kit | 16999 | 32 | Specialist medical instrument kit | R/R/Ra | 2 | 8 |
-| SKU-0251 | Vanguard Field Systems Clinic 063 — Field surgical kit | 22999 | 32 | Specialist medical instrument kit | R/R/Ra | 2 | 8 |
-| SKU-0252 | Meridian Field Professional 063 — Field surgical kit | 27999 | 32 | Specialist medical instrument kit | R/R/Ra | 2 | 3 |
-| SKU-0253 | Fieldhaven Home 064 — Common medications (assorted) | 1899 | 8 | Assorted nonprescription supplies | C/R/Ra | 12 | 14 |
-| SKU-0254 | Vanguard Field Systems Travel 064 — Common medications (assorted) | 2699 | 8 | Assorted nonprescription supplies | C/R/Ra | 12 | 14 |
-| SKU-0255 | Meridian Field Field 064 — Common medications (assorted) | 3699 | 8 | Assorted nonprescription supplies | C/R/Ra | 12 | 14 |
-| SKU-0357 | Vanguard Field Systems Utility 090 — Heavy work clothing | 5799 | 60 | Work shirt and trousers | C/C/R | 6 | 2 |
-| SKU-0358 | Meridian Field Workshop 090 — Heavy work clothing | 7499 | 64 | Work shirt and trousers | C/C/R | 6 | 2 |
-| SKU-0359 | Bastion Works Farm 090 — Heavy work clothing | 9399 | 67 | Work shirt and trousers | C/C/R | 6 | 2 |
-| SKU-0361 | Meridian Field Roadside 091 — Hi-visibility vest | 999 | 4 | High visibility work vest | C/C/R | 12 | 6 |
-| SKU-0362 | Bastion Works Workshop 091 — Hi-visibility vest | 1399 | 4 | High visibility work vest | C/C/R | 12 | 1 |
-| SKU-0363 | Clearwatch Site 091 — Hi-visibility vest | 1899 | 4 | High visibility work vest | C/C/R | 12 | 1 |
-| SKU-0365 | Bastion Works Workshop 092 — Hard hat | 1899 | 14 | Industrial hard hat | C/C/R | 12 | 1 |
-| SKU-0366 | Clearwatch Site 092 — Hard hat | 2699 | 14 | Industrial hard hat | C/C/R | 12 | 1 |
-| SKU-0367 | Fieldhaven Utility 092 — Hard hat | 3699 | 14 | Industrial hard hat | C/C/R | 12 | 1 |
-| SKU-0369 | Clearwatch Home 093 — Safety glasses | 999 | 2 | Safety eyewear | C/C/R | 12 | 6 |
-| SKU-0370 | Fieldhaven Workshop 093 — Safety glasses | 1399 | 2 | Safety eyewear | C/C/R | 12 | 1 |
-| SKU-0371 | Vanguard Field Systems Site 093 — Safety glasses | 1899 | 2 | Safety eyewear | C/C/R | 12 | 1 |
-| SKU-0373 | Fieldhaven Basic 094 — Respirator | 3799 | 16 | Reusable respirator with filters | C/R/Ra | 12 | 1 |
-| SKU-0374 | Vanguard Field Systems Workshop 094 — Respirator | 5499 | 16 | Reusable respirator with filters | C/R/Ra | 6 | 2 |
-| SKU-0375 | Meridian Field Site 094 — Respirator | 7399 | 16 | Reusable respirator with filters | C/R/Ra | 6 | 2 |
-| SKU-0377 | Vanguard Field Systems Basic 095 — Protective vest | 24999 | 128 | Fictional protective vest | R/R/Ra | 2 | 8 |
-| SKU-0378 | Meridian Field Standard 095 — Protective vest | 33999 | 128 | Fictional protective vest | R/R/Ra | 2 | 3 |
-| SKU-0379 | Bastion Works Field 095 — Protective vest | 44999 | 128 | Fictional protective vest | R/R/Ra | 2 | 3 |
-| SKU-0380 | Clearwatch Service 095 — Protective vest | 54999 | 128 | Fictional protective vest | R/R/Ra | 2 | 3 |
-| SKU-0381 | Meridian Field Basic 096 — Rigid helmet | 9999 | 48 | Fictional rigid protective helmet | R/R/Ra | 2 | 8 |
-| SKU-0382 | Bastion Works Standard 096 — Rigid helmet | 13999 | 48 | Fictional rigid protective helmet | R/R/Ra | 2 | 8 |
-| SKU-0383 | Clearwatch Field 096 — Rigid helmet | 18999 | 48 | Fictional rigid protective helmet | R/R/Ra | 2 | 8 |
-| SKU-0384 | Fieldhaven Service 096 — Rigid helmet | 22999 | 48 | Fictional rigid protective helmet | R/R/Ra | 2 | 8 |
-| SKU-0385 | Bastion Works Basic 097 — Protective suit (chemical) | 6799 | 48 | Specialist protective garment | R/R/Ra | 2 | 8 |
-| SKU-0386 | Clearwatch Standard 097 — Protective suit (chemical) | 9999 | 48 | Specialist protective garment | R/R/Ra | 2 | 8 |
-| SKU-0387 | Fieldhaven Field 097 — Protective suit (chemical) | 13999 | 48 | Specialist protective garment | R/R/Ra | 2 | 8 |
+| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Condition | Item type | GM approval | Optional purchase terms | Special notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| SKU-0246 | Clearwatch Travel 062 — Blood pressure cuff | 3699 | 16 | Manual blood pressure instrument | C/R/Ra | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0247 | Fieldhaven Clinic 062 — Blood pressure cuff | 4699 | 16 | Manual blood pressure instrument | C/R/Ra | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0249 | Clearwatch Basic 063 — Field surgical kit | 11999 | 32 | Specialist medical instrument kit | R/R/Ra | 2 | new | equipment | Required | Tier 2; parcel; general tax | — |
+| SKU-0250 | Fieldhaven Standard 063 — Field surgical kit | 16999 | 32 | Specialist medical instrument kit | R/R/Ra | 2 | new | equipment | Required | Tier 2; parcel; general tax | — |
+| SKU-0251 | Vanguard Field Systems Clinic 063 — Field surgical kit | 22999 | 32 | Specialist medical instrument kit | R/R/Ra | 2 | new | equipment | Required | Tier 2; parcel; general tax | — |
+| SKU-0252 | Meridian Field Professional 063 — Field surgical kit | 27999 | 32 | Specialist medical instrument kit | R/R/Ra | 2 | new | equipment | Required | Tier 3; parcel; general tax | — |
+| SKU-0253 | Fieldhaven Home 064 — Common medications (assorted) | 1899 | 8 | Assorted nonprescription supplies | C/R/Ra | 12 | new | equipment | Not required | Tier 1; parcel; medical tax | — |
+| SKU-0254 | Vanguard Field Systems Travel 064 — Common medications (assorted) | 2699 | 8 | Assorted nonprescription supplies | C/R/Ra | 12 | new | equipment | Not required | Tier 1; parcel; medical tax | — |
+| SKU-0255 | Meridian Field Field 064 — Common medications (assorted) | 3699 | 8 | Assorted nonprescription supplies | C/R/Ra | 12 | new | equipment | Not required | Tier 1; parcel; medical tax | — |
+| SKU-0357 | Vanguard Field Systems Utility 090 — Heavy work clothing | 5799 | 60 | Work shirt and trousers | C/C/R | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0358 | Meridian Field Workshop 090 — Heavy work clothing | 7499 | 64 | Work shirt and trousers | C/C/R | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0359 | Bastion Works Farm 090 — Heavy work clothing | 9399 | 67 | Work shirt and trousers | C/C/R | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0361 | Meridian Field Roadside 091 — Hi-visibility vest | 999 | 4 | High visibility work vest | C/C/R | 12 | new | equipment | Not required | Tier 0; parcel; general tax | — |
+| SKU-0362 | Bastion Works Workshop 091 — Hi-visibility vest | 1399 | 4 | High visibility work vest | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0363 | Clearwatch Site 091 — Hi-visibility vest | 1899 | 4 | High visibility work vest | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0365 | Bastion Works Workshop 092 — Hard hat | 1899 | 14 | Industrial hard hat | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0366 | Clearwatch Site 092 — Hard hat | 2699 | 14 | Industrial hard hat | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0367 | Fieldhaven Utility 092 — Hard hat | 3699 | 14 | Industrial hard hat | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0369 | Clearwatch Home 093 — Safety glasses | 999 | 2 | Safety eyewear | C/C/R | 12 | new | equipment | Not required | Tier 0; parcel; general tax | — |
+| SKU-0370 | Fieldhaven Workshop 093 — Safety glasses | 1399 | 2 | Safety eyewear | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0371 | Vanguard Field Systems Site 093 — Safety glasses | 1899 | 2 | Safety eyewear | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0373 | Fieldhaven Basic 094 — Respirator | 3799 | 16 | Reusable respirator with filters | C/R/Ra | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0374 | Vanguard Field Systems Workshop 094 — Respirator | 5499 | 16 | Reusable respirator with filters | C/R/Ra | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0375 | Meridian Field Site 094 — Respirator | 7399 | 16 | Reusable respirator with filters | C/R/Ra | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0377 | Vanguard Field Systems Basic 095 — Protective vest | 24999 | 128 | Fictional protective vest | R/R/Ra | 2 | new | equipment | Required | Tier 2; parcel; general tax | — |
+| SKU-0378 | Meridian Field Standard 095 — Protective vest | 33999 | 128 | Fictional protective vest | R/R/Ra | 2 | new | equipment | Required | Tier 3; parcel; general tax | — |
+| SKU-0379 | Bastion Works Field 095 — Protective vest | 44999 | 128 | Fictional protective vest | R/R/Ra | 2 | new | equipment | Required | Tier 3; parcel; general tax | — |
+| SKU-0380 | Clearwatch Service 095 — Protective vest | 54999 | 128 | Fictional protective vest | R/R/Ra | 2 | new | equipment | Required | Tier 3; parcel; general tax | — |
+| SKU-0381 | Meridian Field Basic 096 — Rigid helmet | 9999 | 48 | Fictional rigid protective helmet | R/R/Ra | 2 | new | equipment | Required | Tier 2; parcel; general tax | — |
+| SKU-0382 | Bastion Works Standard 096 — Rigid helmet | 13999 | 48 | Fictional rigid protective helmet | R/R/Ra | 2 | new | equipment | Required | Tier 2; parcel; general tax | — |
+| SKU-0383 | Clearwatch Field 096 — Rigid helmet | 18999 | 48 | Fictional rigid protective helmet | R/R/Ra | 2 | new | equipment | Required | Tier 2; parcel; general tax | — |
+| SKU-0384 | Fieldhaven Service 096 — Rigid helmet | 22999 | 48 | Fictional rigid protective helmet | R/R/Ra | 2 | new | equipment | Required | Tier 2; parcel; general tax | — |
+| SKU-0385 | Bastion Works Basic 097 — Protective suit (chemical) | 6799 | 48 | Specialist protective garment | R/R/Ra | 2 | new | equipment | Required | Tier 2; parcel; general tax | — |
+| SKU-0386 | Clearwatch Standard 097 — Protective suit (chemical) | 9999 | 48 | Specialist protective garment | R/R/Ra | 2 | new | equipment | Required | Tier 2; parcel; general tax | — |
+| SKU-0387 | Fieldhaven Field 097 — Protective suit (chemical) | 13999 | 48 | Specialist protective garment | R/R/Ra | 2 | new | equipment | Required | Tier 2; parcel; general tax | — |
 
 ### SKU-0388 – SKU-EQ-097
 
-| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Group |
-|---|---|---|---|---|---|---|---|
-| SKU-0388 | Vanguard Field Systems Service 097 — Protective suit (chemical) | 17999 | 48 | Specialist protective garment | R/R/Ra | 2 | 8 |
-| SKU-0400 | Meridian Field Generic A 101 — Bow | 11999 | 48 | Generic fictional bow | C/C/C | 3 | 17 |
-| SKU-0401 | Bastion Works Generic B 101 — Bow | 16999 | 48 | Generic fictional bow | C/C/C | 3 | 17 |
-| SKU-0402 | Clearwatch Generic C 101 — Bow | 22999 | 48 | Generic fictional bow | C/C/C | 3 | 17 |
-| SKU-0403 | Fieldhaven Generic D 101 — Bow | 27999 | 48 | Generic fictional bow | C/C/C | 3 | 18 |
-| SKU-0570 | Fieldhaven Generic A 144 — Medicine bundle (assorted) | 3799 | 16 | Abstract assorted medical trade supplies | C/R/Ra | 12 | 14 |
-| SKU-0571 | Vanguard Field Systems Generic B 144 — Medicine bundle (assorted) | 5499 | 16 | Abstract assorted medical trade supplies | C/R/Ra | 6 | 36 |
-| SKU-0572 | Meridian Field Generic C 144 — Medicine bundle (assorted) | 7399 | 16 | Abstract assorted medical trade supplies | C/R/Ra | 6 | 36 |
-| TL-0093 | Vanguard Field Systems rescue seatbelt cutter | 1999 | 5 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 37 |
-| TL-0094 | Vanguard Field Systems emergency window breaker | 1699 | 7 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 37 |
-| TL-0096 | Vanguard Field Systems 18-inch compact bolt cutters | 4499 | 80 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 37 |
-| TL-0097 | Vanguard Field Systems portable scene light | 12999 | 128 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 41 |
-| TL-0098 | Vanguard Field Systems first-response tool roll | 11999 | 160 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 39 |
-| TL-0099 | Vanguard Field Systems 100 ft barrier tape roll | 1499 | 12 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 49 |
-| TL-0100 | Vanguard Field Systems telescoping inspection mirror | 2999 | 20 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 37 |
-| TL-0101 | Vanguard Field Systems vehicle emergency tool kit | 13999 | 192 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 39 |
-| TL-0102 | Vanguard Field Systems folding rescue shovel | 5499 | 64 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 40 |
-| TL-0103 | Vanguard Field Systems field repair multitool kit | 8999 | 72 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 39 |
-| TL-0104 | Vanguard Field Systems industrial cable shear | 4999 | 48 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 37 |
-| SKU-EQ-055 | First aid kit | 5000 | 24 | General household or field first aid kit | C/R/Ra | 3 | 53 |
-| SKU-EQ-094 | Respirator | 6500 | 16 | Reusable respirator with filters | C/R/Ra | 3 | 51 |
-| SKU-EQ-095 | Protective vest | 40000 | 128 | Fictional protective vest | R/R/Ra | 3 | 52 |
-| SKU-EQ-096 | Rigid helmet | 16500 | 48 | Fictional rigid protective helmet | R/R/Ra | 3 | 52 |
-| SKU-EQ-097 | Protective suit (chemical) | 12500 | 48 | Specialist protective garment | R/R/Ra | 3 | 52 |
+| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Condition | Item type | GM approval | Optional purchase terms | Special notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| SKU-0388 | Vanguard Field Systems Service 097 — Protective suit (chemical) | 17999 | 48 | Specialist protective garment | R/R/Ra | 2 | new | equipment | Required | Tier 2; parcel; general tax | — |
+| SKU-0400 | Meridian Field Generic A 101 — Bow | 11999 | 48 | Generic fictional bow | C/C/C | 3 | new | equipment | Required | Tier 2; controlled collection; general tax | — |
+| SKU-0401 | Bastion Works Generic B 101 — Bow | 16999 | 48 | Generic fictional bow | C/C/C | 3 | new | equipment | Required | Tier 2; controlled collection; general tax | — |
+| SKU-0402 | Clearwatch Generic C 101 — Bow | 22999 | 48 | Generic fictional bow | C/C/C | 3 | new | equipment | Required | Tier 2; controlled collection; general tax | — |
+| SKU-0403 | Fieldhaven Generic D 101 — Bow | 27999 | 48 | Generic fictional bow | C/C/C | 3 | new | equipment | Required | Tier 3; controlled collection; general tax | — |
+| SKU-0570 | Fieldhaven Generic A 144 — Medicine bundle (assorted) | 3799 | 16 | Abstract assorted medical trade supplies | C/R/Ra | 12 | new | equipment | Not required | Tier 1; parcel; medical tax | — |
+| SKU-0571 | Vanguard Field Systems Generic B 144 — Medicine bundle (assorted) | 5499 | 16 | Abstract assorted medical trade supplies | C/R/Ra | 6 | new | equipment | Not required | Tier 2; parcel; medical tax | — |
+| SKU-0572 | Meridian Field Generic C 144 — Medicine bundle (assorted) | 7399 | 16 | Abstract assorted medical trade supplies | C/R/Ra | 6 | new | equipment | Not required | Tier 2; parcel; medical tax | — |
+| TL-0093 | Vanguard Field Systems rescue seatbelt cutter | 1999 | 5 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 1; parcel; general tax | F17 tool adequacy/condition only; durable equipment; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0094 | Vanguard Field Systems emergency window breaker | 1699 | 7 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 1; parcel; general tax | F17 tool adequacy/condition only; durable equipment; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0096 | Vanguard Field Systems 18-inch compact bolt cutters | 4499 | 80 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 1; parcel; general tax | F17 tool adequacy/condition only; durable equipment; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0097 | Vanguard Field Systems portable scene light | 12999 | 128 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 2; parcel; general tax | F17 tool adequacy/condition only; electromechanical; F17 condition; Requires compatible power and specified consumables; Inspect before use and after significant wear |
+| TL-0098 | Vanguard Field Systems first-response tool roll | 11999 | 160 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 2; parcel; general tax | F17 tool adequacy/condition only; multi-component kit; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0099 | Vanguard Field Systems 100 ft barrier tape roll | 1499 | 12 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 1; parcel; general tax | F17 tool adequacy/condition only; Consumable: sealed/opened/spent; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0100 | Vanguard Field Systems telescoping inspection mirror | 2999 | 20 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 1; parcel; general tax | F17 tool adequacy/condition only; durable equipment; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0101 | Vanguard Field Systems vehicle emergency tool kit | 13999 | 192 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 2; parcel; general tax | F17 tool adequacy/condition only; multi-component kit; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0102 | Vanguard Field Systems folding rescue shovel | 5499 | 64 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 2; parcel; general tax | F17 tool adequacy/condition only; durable equipment; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0103 | Vanguard Field Systems field repair multitool kit | 8999 | 72 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 2; parcel; general tax | F17 tool adequacy/condition only; multi-component kit; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0104 | Vanguard Field Systems industrial cable shear | 4999 | 48 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 1; parcel; general tax | F17 tool adequacy/condition only; durable equipment; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| SKU-EQ-055 | First aid kit | 5000 | 24 | General household or field first aid kit | C/R/Ra | 3 | new | equipment | Not required | parcel; general tax | multi-component kit; F17 condition |
+| SKU-EQ-094 | Respirator | 6500 | 16 | Reusable respirator with filters | C/R/Ra | 3 | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-095 | Protective vest | 40000 | 128 | Fictional protective vest | R/R/Ra | 3 | new | equipment | Required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-096 | Rigid helmet | 16500 | 48 | Fictional rigid protective helmet | R/R/Ra | 3 | new | equipment | Required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-097 | Protective suit (chemical) | 12500 | 48 | Specialist protective garment | R/R/Ra | 3 | new | equipment | Required | parcel; general tax | durable equipment; F17 condition |
 
 
 ## CircuitPoint
@@ -2800,129 +597,129 @@ Confirm local stock and access. Use the product ID to identify the same item acr
 
 ### SKU-0001 – SKU-0070
 
-| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Group |
-|---|---|---|---|---|---|---|---|
-| SKU-0001 | Bytehaven Pocket 001 — GMRS handheld radio pair | 4999 | 12 | Two handheld units with batteries | C/R/Ra | 12 | 1 |
-| SKU-0002 | Nexmere Everyday 001 — GMRS handheld radio pair | 6799 | 12 | Two handheld units with batteries | C/R/Ra | 6 | 2 |
-| SKU-0003 | Signalbrook Weathercase 001 — GMRS handheld radio pair | 8999 | 12 | Two handheld units with batteries | C/R/Ra | 6 | 2 |
-| SKU-0005 | Nexmere Compact 002 — Amateur handheld radio | 5299 | 10 | Handheld with battery | C/R/Ra | 6 | 2 |
-| SKU-0006 | Signalbrook Standard 002 — Amateur handheld radio | 7899 | 10 | Handheld with battery | C/R/Ra | 6 | 2 |
-| SKU-0007 | Copperwave Deskcharge 002 — Amateur handheld radio | 10999 | 10 | Handheld with battery | C/R/Ra | 6 | 2 |
-| SKU-0009 | Signalbrook Home station 003 — HF base radio and antenna | 82999 | 240 | Base radio, antenna and power supply | R/R/Ra | 2 | 3 |
-| SKU-0010 | Copperwave Bench station 003 — HF base radio and antenna | 110000 | 240 | Base radio, antenna and power supply | R/R/Ra | 2 | 4 |
-| SKU-0011 | Voltaris Technologies Station bundle 003 — HF base radio and antenna | 140000 | 240 | Base radio, antenna and power supply | R/R/Ra | 2 | 4 |
-| SKU-0013 | Copperwave Dash compact 004 — CB radio (vehicle) | 7099 | 32 | Vehicle radio unit | C/R/Ra | 6 | 2 |
-| SKU-0014 | Voltaris Technologies Dash standard 004 — CB radio (vehicle) | 9199 | 32 | Vehicle radio unit | C/R/Ra | 6 | 2 |
-| SKU-0015 | Bytehaven Cab kit 004 — CB radio (vehicle) | 11999 | 32 | Vehicle radio unit | C/R/Ra | 6 | 2 |
-| SKU-0017 | Voltaris Technologies Essential 005 — Smartphone | 23999 | 7 | General-purpose smartphone | C/Ra/U | 6 | 2 |
-| SKU-0018 | Bytehaven Everyday 005 — Smartphone | 40999 | 7 | General-purpose smartphone | C/Ra/U | 3 | 5 |
-| SKU-0019 | Nexmere Travel 005 — Smartphone | 61999 | 7 | General-purpose smartphone | C/Ra/U | 3 | 5 |
-| SKU-0021 | Bytehaven Pocket 006 — Satellite messenger | 26999 | 4 | service separate | R/Ra/U | 2 | 3 |
-| SKU-0022 | Nexmere Trail 006 — Satellite messenger | 29999 | 4 | service separate | R/Ra/U | 2 | 3 |
-| SKU-0023 | Signalbrook Travel 006 — Satellite messenger | 33999 | 4 | service separate | R/Ra/U | 2 | 3 |
-| SKU-0025 | Nexmere Kitchen 007 — Hand-crank emergency radio | 4599 | 24 | Broadcast receiver with crank and rechargeable battery | C/C/R | 12 | 1 |
-| SKU-0026 | Signalbrook Weather 007 — Hand-crank emergency radio | 5799 | 24 | Broadcast receiver with crank and rechargeable battery | C/C/R | 6 | 2 |
-| SKU-0027 | Copperwave Camp 007 — Hand-crank emergency radio | 7199 | 24 | Broadcast receiver with crank and rechargeable battery | C/C/R | 6 | 2 |
-| SKU-0029 | Signalbrook Basic 008 — Antenna and cable kit | 3799 | 16 | General radio antenna and cable | C/R/Ra | 12 | 1 |
-| SKU-0030 | Copperwave General 008 — Antenna and cable kit | 5499 | 16 | General radio antenna and cable | C/R/Ra | 6 | 2 |
-| SKU-0031 | Voltaris Technologies Replacement 008 — Antenna and cable kit | 7399 | 16 | General radio antenna and cable | C/R/Ra | 6 | 2 |
-| SKU-0049 | Signalbrook Compact 013 — Portable power station | 28999 | 208 | Portable battery station, approximately 500 Wh | C/R/Ra | 3 | 5 |
-| SKU-0050 | Copperwave Home 013 — Portable power station | 36999 | 208 | Portable battery station, approximately 500 Wh | C/R/Ra | 3 | 5 |
-| SKU-0051 | Voltaris Technologies Travel 013 — Portable power station | 46999 | 208 | Portable battery station, approximately 500 Wh | C/R/Ra | 3 | 5 |
-| SKU-0053 | Copperwave Foldaway 014 — Solar panel 100 W | 11999 | 144 | Foldable 100 W panel | C/R/Ra | 6 | 2 |
-| SKU-0054 | Voltaris Technologies Travel 014 — Solar panel 100 W | 14999 | 144 | Foldable 100 W panel | C/R/Ra | 6 | 2 |
-| SKU-0055 | Bytehaven Camp 014 — Solar panel 100 W | 18999 | 144 | Foldable 100 W panel | C/R/Ra | 6 | 2 |
-| SKU-0057 | Voltaris Technologies Compact 015 — Inverter generator | 57999 | 758 | Portable inverter generator, dry weight | C/R/Ra | 3 | 9 |
-| SKU-0058 | Bytehaven Home 015 — Inverter generator | 74999 | 758 | Portable inverter generator, dry weight | C/R/Ra | 3 | 9 |
-| SKU-0059 | Nexmere Workshop 015 — Inverter generator | 93999 | 758 | Portable inverter generator, dry weight | C/R/Ra | 3 | 9 |
-| SKU-0069 | Signalbrook Everyday 018 — Rechargeable battery set (AA) | 1199 | 4 | Four rechargeable AA cells | C/R/Ra | 12 | 1 |
-| SKU-0070 | Copperwave Home 018 — Rechargeable battery set (AA) | 1499 | 4 | Four rechargeable AA cells | C/R/Ra | 12 | 1 |
+| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Condition | Item type | GM approval | Optional purchase terms | Special notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| SKU-0001 | Bytehaven Pocket 001 — GMRS handheld radio pair | 4999 | 12 | Two handheld units with batteries | C/R/Ra | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0002 | Nexmere Everyday 001 — GMRS handheld radio pair | 6799 | 12 | Two handheld units with batteries | C/R/Ra | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0003 | Signalbrook Weathercase 001 — GMRS handheld radio pair | 8999 | 12 | Two handheld units with batteries | C/R/Ra | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0005 | Nexmere Compact 002 — Amateur handheld radio | 5299 | 10 | Handheld with battery | C/R/Ra | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0006 | Signalbrook Standard 002 — Amateur handheld radio | 7899 | 10 | Handheld with battery | C/R/Ra | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0007 | Copperwave Deskcharge 002 — Amateur handheld radio | 10999 | 10 | Handheld with battery | C/R/Ra | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0009 | Signalbrook Home station 003 — HF base radio and antenna | 82999 | 240 | Base radio, antenna and power supply | R/R/Ra | 2 | new | equipment | Required | Tier 3; parcel; general tax | — |
+| SKU-0010 | Copperwave Bench station 003 — HF base radio and antenna | 110000 | 240 | Base radio, antenna and power supply | R/R/Ra | 2 | new | equipment | Required | Tier 4; parcel; general tax | — |
+| SKU-0011 | Voltaris Technologies Station bundle 003 — HF base radio and antenna | 140000 | 240 | Base radio, antenna and power supply | R/R/Ra | 2 | new | equipment | Required | Tier 4; parcel; general tax | — |
+| SKU-0013 | Copperwave Dash compact 004 — CB radio (vehicle) | 7099 | 32 | Vehicle radio unit | C/R/Ra | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0014 | Voltaris Technologies Dash standard 004 — CB radio (vehicle) | 9199 | 32 | Vehicle radio unit | C/R/Ra | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0015 | Bytehaven Cab kit 004 — CB radio (vehicle) | 11999 | 32 | Vehicle radio unit | C/R/Ra | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0017 | Voltaris Technologies Essential 005 — Smartphone | 23999 | 7 | General-purpose smartphone | C/Ra/U | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0018 | Bytehaven Everyday 005 — Smartphone | 40999 | 7 | General-purpose smartphone | C/Ra/U | 3 | new | equipment | Not required | Tier 3; parcel; general tax | — |
+| SKU-0019 | Nexmere Travel 005 — Smartphone | 61999 | 7 | General-purpose smartphone | C/Ra/U | 3 | new | equipment | Not required | Tier 3; parcel; general tax | — |
+| SKU-0021 | Bytehaven Pocket 006 — Satellite messenger | 26999 | 4 | service separate | R/Ra/U | 2 | new | equipment | Required | Tier 3; parcel; general tax | — |
+| SKU-0022 | Nexmere Trail 006 — Satellite messenger | 29999 | 4 | service separate | R/Ra/U | 2 | new | equipment | Required | Tier 3; parcel; general tax | — |
+| SKU-0023 | Signalbrook Travel 006 — Satellite messenger | 33999 | 4 | service separate | R/Ra/U | 2 | new | equipment | Required | Tier 3; parcel; general tax | — |
+| SKU-0025 | Nexmere Kitchen 007 — Hand-crank emergency radio | 4599 | 24 | Broadcast receiver with crank and rechargeable battery | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0026 | Signalbrook Weather 007 — Hand-crank emergency radio | 5799 | 24 | Broadcast receiver with crank and rechargeable battery | C/C/R | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0027 | Copperwave Camp 007 — Hand-crank emergency radio | 7199 | 24 | Broadcast receiver with crank and rechargeable battery | C/C/R | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0029 | Signalbrook Basic 008 — Antenna and cable kit | 3799 | 16 | General radio antenna and cable | C/R/Ra | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0030 | Copperwave General 008 — Antenna and cable kit | 5499 | 16 | General radio antenna and cable | C/R/Ra | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0031 | Voltaris Technologies Replacement 008 — Antenna and cable kit | 7399 | 16 | General radio antenna and cable | C/R/Ra | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0049 | Signalbrook Compact 013 — Portable power station | 28999 | 208 | Portable battery station, approximately 500 Wh | C/R/Ra | 3 | new | equipment | Not required | Tier 3; parcel; general tax | — |
+| SKU-0050 | Copperwave Home 013 — Portable power station | 36999 | 208 | Portable battery station, approximately 500 Wh | C/R/Ra | 3 | new | equipment | Not required | Tier 3; parcel; general tax | — |
+| SKU-0051 | Voltaris Technologies Travel 013 — Portable power station | 46999 | 208 | Portable battery station, approximately 500 Wh | C/R/Ra | 3 | new | equipment | Not required | Tier 3; parcel; general tax | — |
+| SKU-0053 | Copperwave Foldaway 014 — Solar panel 100 W | 11999 | 144 | Foldable 100 W panel | C/R/Ra | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0054 | Voltaris Technologies Travel 014 — Solar panel 100 W | 14999 | 144 | Foldable 100 W panel | C/R/Ra | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0055 | Bytehaven Camp 014 — Solar panel 100 W | 18999 | 144 | Foldable 100 W panel | C/R/Ra | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0057 | Voltaris Technologies Compact 015 — Inverter generator | 57999 | 758 | Portable inverter generator, dry weight | C/R/Ra | 3 | new | equipment | Not required | Tier 3; heavy parcel; general tax | — |
+| SKU-0058 | Bytehaven Home 015 — Inverter generator | 74999 | 758 | Portable inverter generator, dry weight | C/R/Ra | 3 | new | equipment | Not required | Tier 3; heavy parcel; general tax | — |
+| SKU-0059 | Nexmere Workshop 015 — Inverter generator | 93999 | 758 | Portable inverter generator, dry weight | C/R/Ra | 3 | new | equipment | Not required | Tier 3; heavy parcel; general tax | — |
+| SKU-0069 | Signalbrook Everyday 018 — Rechargeable battery set (AA) | 1199 | 4 | Four rechargeable AA cells | C/R/Ra | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0070 | Copperwave Home 018 — Rechargeable battery set (AA) | 1499 | 4 | Four rechargeable AA cells | C/R/Ra | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
 
 ### SKU-0071 – SKU-0547
 
-| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Group |
-|---|---|---|---|---|---|---|---|
-| SKU-0071 | Voltaris Technologies Travel 018 — Rechargeable battery set (AA) | 1899 | 4 | Four rechargeable AA cells | C/R/Ra | 12 | 1 |
-| SKU-0073 | Copperwave Pocket 019 — Hand-crank charger | 1799 | 8 | Manual emergency charger | C/C/R | 12 | 1 |
-| SKU-0074 | Voltaris Technologies Travel 019 — Hand-crank charger | 2399 | 8 | Manual emergency charger | C/C/R | 12 | 1 |
-| SKU-0075 | Bytehaven Camp 019 — Hand-crank charger | 3099 | 8 | Manual emergency charger | C/C/R | 12 | 1 |
-| SKU-0077 | Voltaris Technologies Home 020 — Extension cord and power strip | 3499 | 80 | 50 ft extension cord and power strip | C/R/Ra | 12 | 1 |
-| SKU-0078 | Bytehaven Garage 020 — Extension cord and power strip | 4399 | 80 | 50 ft extension cord and power strip | C/R/Ra | 12 | 1 |
-| SKU-0079 | Nexmere Workshop 020 — Extension cord and power strip | 5499 | 80 | 50 ft extension cord and power strip | C/R/Ra | 6 | 2 |
-| SKU-0081 | Bytehaven Compact 021 — Battery charger (mains) | 1799 | 16 | Four-slot household battery charger | C/R/Ra | 12 | 1 |
-| SKU-0082 | Nexmere Home 021 — Battery charger (mains) | 2399 | 16 | Four-slot household battery charger | C/R/Ra | 12 | 1 |
-| SKU-0083 | Signalbrook Travel 021 — Battery charger (mains) | 3099 | 16 | Four-slot household battery charger | C/R/Ra | 12 | 1 |
-| SKU-0515 | Voltaris Technologies Desk 130 — Laptop | 37999 | 64 | General laptop with charger | C/R/Ra | 3 | 5 |
-| SKU-0516 | Bytehaven Travel 130 — Laptop | 54999 | 64 | General laptop with charger | C/R/Ra | 3 | 5 |
-| SKU-0517 | Nexmere Study 130 — Laptop | 73999 | 64 | General laptop with charger | C/R/Ra | 3 | 5 |
-| SKU-0519 | Bytehaven Pocket 131 — Tablet | 19999 | 20 | General tablet with charger | C/R/Ra | 6 | 2 |
-| SKU-0520 | Nexmere Travel 131 — Tablet | 30999 | 20 | General tablet with charger | C/R/Ra | 3 | 5 |
-| SKU-0521 | Signalbrook Study 131 — Tablet | 42999 | 20 | General tablet with charger | C/R/Ra | 3 | 5 |
-| SKU-0523 | Nexmere Pocket 132 — External storage drive | 5799 | 8 | Portable external storage drive | C/R/Ra | 6 | 2 |
-| SKU-0524 | Signalbrook Desk 132 — External storage drive | 7499 | 8 | Portable external storage drive | C/R/Ra | 6 | 2 |
-| SKU-0525 | Copperwave Travel 132 — External storage drive | 9399 | 8 | Portable external storage drive | C/R/Ra | 6 | 2 |
-| SKU-0527 | Signalbrook Travel 133 — Digital camera | 25999 | 24 | General digital camera with battery | C/R/Ra | 3 | 5 |
-| SKU-0528 | Copperwave Studio 133 — Digital camera | 37999 | 24 | General digital camera with battery | C/R/Ra | 3 | 5 |
-| SKU-0529 | Voltaris Technologies Field 133 — Digital camera | 51999 | 24 | General digital camera with battery | C/R/Ra | 3 | 5 |
-| SKU-0531 | Copperwave Pocket 134 — Voice recorder | 3799 | 4 | Portable digital voice recorder | C/R/Ra | 12 | 1 |
-| SKU-0532 | Voltaris Technologies Desk 134 — Voice recorder | 5499 | 4 | Portable digital voice recorder | C/R/Ra | 6 | 2 |
-| SKU-0533 | Bytehaven Travel 134 — Voice recorder | 7399 | 4 | Portable digital voice recorder | C/R/Ra | 6 | 2 |
-| SKU-0535 | Voltaris Technologies Basic 135 — Evidence collection kit | 7699 | 64 | Packaged evidence collection supplies | R/R/Ra | 2 | 8 |
-| SKU-0536 | Bytehaven Standard 135 — Evidence collection kit | 10999 | 64 | Packaged evidence collection supplies | R/R/Ra | 2 | 8 |
-| SKU-0537 | Nexmere Field 135 — Evidence collection kit | 14999 | 64 | Packaged evidence collection supplies | R/R/Ra | 2 | 8 |
-| SKU-0539 | Bytehaven Basic 136 — Fingerprint kit | 6199 | 32 | Fictional forensic supply kit | R/R/Ra | 2 | 8 |
-| SKU-0540 | Nexmere Standard 136 — Fingerprint kit | 8499 | 32 | Fictional forensic supply kit | R/R/Ra | 2 | 8 |
-| SKU-0541 | Signalbrook Field 136 — Fingerprint kit | 10999 | 32 | Fictional forensic supply kit | R/R/Ra | 2 | 8 |
-| SKU-0543 | Nexmere Desk 137 — Magnifier and UV light | 2499 | 8 | Hand magnifier and UV inspection light | C/R/Ra | 12 | 1 |
-| SKU-0544 | Signalbrook Workshop 137 — Magnifier and UV light | 3399 | 8 | Hand magnifier and UV inspection light | C/R/Ra | 12 | 1 |
-| SKU-0545 | Copperwave Field 137 — Magnifier and UV light | 4499 | 8 | Hand magnifier and UV inspection light | C/R/Ra | 12 | 1 |
-| SKU-0547 | Signalbrook Pocket 138 — Notebook and printed forms | 675 | 15 | Notebook and assorted forms | C/C/C | 12 | 6 |
+| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Condition | Item type | GM approval | Optional purchase terms | Special notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| SKU-0071 | Voltaris Technologies Travel 018 — Rechargeable battery set (AA) | 1899 | 4 | Four rechargeable AA cells | C/R/Ra | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0073 | Copperwave Pocket 019 — Hand-crank charger | 1799 | 8 | Manual emergency charger | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0074 | Voltaris Technologies Travel 019 — Hand-crank charger | 2399 | 8 | Manual emergency charger | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0075 | Bytehaven Camp 019 — Hand-crank charger | 3099 | 8 | Manual emergency charger | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0077 | Voltaris Technologies Home 020 — Extension cord and power strip | 3499 | 80 | 50 ft extension cord and power strip | C/R/Ra | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0078 | Bytehaven Garage 020 — Extension cord and power strip | 4399 | 80 | 50 ft extension cord and power strip | C/R/Ra | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0079 | Nexmere Workshop 020 — Extension cord and power strip | 5499 | 80 | 50 ft extension cord and power strip | C/R/Ra | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0081 | Bytehaven Compact 021 — Battery charger (mains) | 1799 | 16 | Four-slot household battery charger | C/R/Ra | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0082 | Nexmere Home 021 — Battery charger (mains) | 2399 | 16 | Four-slot household battery charger | C/R/Ra | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0083 | Signalbrook Travel 021 — Battery charger (mains) | 3099 | 16 | Four-slot household battery charger | C/R/Ra | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0515 | Voltaris Technologies Desk 130 — Laptop | 37999 | 64 | General laptop with charger | C/R/Ra | 3 | new | equipment | Not required | Tier 3; parcel; general tax | — |
+| SKU-0516 | Bytehaven Travel 130 — Laptop | 54999 | 64 | General laptop with charger | C/R/Ra | 3 | new | equipment | Not required | Tier 3; parcel; general tax | — |
+| SKU-0517 | Nexmere Study 130 — Laptop | 73999 | 64 | General laptop with charger | C/R/Ra | 3 | new | equipment | Not required | Tier 3; parcel; general tax | — |
+| SKU-0519 | Bytehaven Pocket 131 — Tablet | 19999 | 20 | General tablet with charger | C/R/Ra | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0520 | Nexmere Travel 131 — Tablet | 30999 | 20 | General tablet with charger | C/R/Ra | 3 | new | equipment | Not required | Tier 3; parcel; general tax | — |
+| SKU-0521 | Signalbrook Study 131 — Tablet | 42999 | 20 | General tablet with charger | C/R/Ra | 3 | new | equipment | Not required | Tier 3; parcel; general tax | — |
+| SKU-0523 | Nexmere Pocket 132 — External storage drive | 5799 | 8 | Portable external storage drive | C/R/Ra | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0524 | Signalbrook Desk 132 — External storage drive | 7499 | 8 | Portable external storage drive | C/R/Ra | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0525 | Copperwave Travel 132 — External storage drive | 9399 | 8 | Portable external storage drive | C/R/Ra | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0527 | Signalbrook Travel 133 — Digital camera | 25999 | 24 | General digital camera with battery | C/R/Ra | 3 | new | equipment | Not required | Tier 3; parcel; general tax | — |
+| SKU-0528 | Copperwave Studio 133 — Digital camera | 37999 | 24 | General digital camera with battery | C/R/Ra | 3 | new | equipment | Not required | Tier 3; parcel; general tax | — |
+| SKU-0529 | Voltaris Technologies Field 133 — Digital camera | 51999 | 24 | General digital camera with battery | C/R/Ra | 3 | new | equipment | Not required | Tier 3; parcel; general tax | — |
+| SKU-0531 | Copperwave Pocket 134 — Voice recorder | 3799 | 4 | Portable digital voice recorder | C/R/Ra | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0532 | Voltaris Technologies Desk 134 — Voice recorder | 5499 | 4 | Portable digital voice recorder | C/R/Ra | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0533 | Bytehaven Travel 134 — Voice recorder | 7399 | 4 | Portable digital voice recorder | C/R/Ra | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0535 | Voltaris Technologies Basic 135 — Evidence collection kit | 7699 | 64 | Packaged evidence collection supplies | R/R/Ra | 2 | new | equipment | Required | Tier 2; parcel; general tax | — |
+| SKU-0536 | Bytehaven Standard 135 — Evidence collection kit | 10999 | 64 | Packaged evidence collection supplies | R/R/Ra | 2 | new | equipment | Required | Tier 2; parcel; general tax | — |
+| SKU-0537 | Nexmere Field 135 — Evidence collection kit | 14999 | 64 | Packaged evidence collection supplies | R/R/Ra | 2 | new | equipment | Required | Tier 2; parcel; general tax | — |
+| SKU-0539 | Bytehaven Basic 136 — Fingerprint kit | 6199 | 32 | Fictional forensic supply kit | R/R/Ra | 2 | new | equipment | Required | Tier 2; parcel; general tax | — |
+| SKU-0540 | Nexmere Standard 136 — Fingerprint kit | 8499 | 32 | Fictional forensic supply kit | R/R/Ra | 2 | new | equipment | Required | Tier 2; parcel; general tax | — |
+| SKU-0541 | Signalbrook Field 136 — Fingerprint kit | 10999 | 32 | Fictional forensic supply kit | R/R/Ra | 2 | new | equipment | Required | Tier 2; parcel; general tax | — |
+| SKU-0543 | Nexmere Desk 137 — Magnifier and UV light | 2499 | 8 | Hand magnifier and UV inspection light | C/R/Ra | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0544 | Signalbrook Workshop 137 — Magnifier and UV light | 3399 | 8 | Hand magnifier and UV inspection light | C/R/Ra | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0545 | Copperwave Field 137 — Magnifier and UV light | 4499 | 8 | Hand magnifier and UV inspection light | C/R/Ra | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0547 | Signalbrook Pocket 138 — Notebook and printed forms | 675 | 15 | Notebook and assorted forms | C/C/C | 12 | new | equipment | Not required | Tier 0; parcel; general tax | — |
 
 ### SKU-0548 – SKU-EQ-130
 
-| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Group |
-|---|---|---|---|---|---|---|---|
-| SKU-0548 | Copperwave Desk 138 — Notebook and printed forms | 999 | 16 | Notebook and assorted forms | C/C/C | 12 | 6 |
-| SKU-0549 | Voltaris Technologies Field 138 — Notebook and printed forms | 1399 | 17 | Notebook and assorted forms | C/C/C | 12 | 1 |
-| SKU-0551 | Copperwave Basic 139 — Drone (small) | 25999 | 32 | Generic small camera drone kit | R/Ra/U | 2 | 3 |
-| SKU-0552 | Voltaris Technologies Standard 139 — Drone (small) | 37999 | 32 | Generic small camera drone kit | R/Ra/U | 2 | 3 |
-| SKU-0553 | Bytehaven Field 139 — Drone (small) | 51999 | 32 | Generic small camera drone kit | R/Ra/U | 2 | 3 |
-| SKU-0555 | Voltaris Technologies Desk 140 — Printed map and evidence board kit | 3199 | 80 | Portable case organization supplies | C/C/C | 12 | 1 |
-| SKU-0556 | Bytehaven Office 140 — Printed map and evidence board kit | 4399 | 80 | Portable case organization supplies | C/C/C | 12 | 1 |
-| SKU-0557 | Nexmere Field 140 — Printed map and evidence board kit | 5999 | 80 | Portable case organization supplies | C/C/C | 6 | 2 |
-| TL-0079 | Voltaris Technologies 32-bit precision driver kit | 3499 | 20 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 38 |
-| TL-0080 | Voltaris Technologies plastic spudger set | 1299 | 6 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 38 |
-| TL-0081 | Voltaris Technologies 60 W soldering station | 8999 | 64 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 41 |
-| TL-0082 | Voltaris Technologies desoldering pump and braid kit | 2499 | 12 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 38 |
-| TL-0083 | Voltaris Technologies digital multimeter | 5999 | 20 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 44 |
-| TL-0084 | Voltaris Technologies network cable tester | 4999 | 18 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 47 |
-| TL-0085 | Voltaris Technologies wire stripper and cutter | 1999 | 14 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 37 |
-| TL-0086 | Voltaris Technologies ratcheting crimp tool | 3999 | 32 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 37 |
-| TL-0087 | Voltaris Technologies RJ45 termination kit | 6499 | 48 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 39 |
-| TL-0088 | Voltaris Technologies 24-inch ESD work mat | 2999 | 28 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 37 |
-| TL-0089 | Voltaris Technologies LED inspection magnifier | 5999 | 40 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 40 |
-| TL-0090 | Voltaris Technologies small-parts organizer | 2499 | 36 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 37 |
-| TL-0091 | Voltaris Technologies USB power diagnostic meter | 2499 | 5 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 37 |
-| TL-0092 | Voltaris Technologies precision tweezer set | 1599 | 6 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 38 |
-| SKU-EQ-001 | GMRS handheld radio pair | 8000 | 12 | Two handheld units with batteries | C/R/Ra | 3 | 51 |
-| SKU-EQ-002 | Amateur handheld radio | 9500 | 10 | Handheld with battery | C/R/Ra | 3 | 51 |
-| SKU-EQ-003 | HF base radio and antenna | 125000 | 240 | Base radio, antenna and power supply | R/R/Ra | 3 | 52 |
-| SKU-EQ-004 | CB radio (vehicle) | 10500 | 32 | Vehicle radio unit | C/R/Ra | 3 | 51 |
-| SKU-EQ-007 | Hand-crank emergency radio | 6500 | 24 | Broadcast receiver with crank and rechargeable battery | C/C/R | 3 | 51 |
-| SKU-EQ-008 | Antenna and cable kit | 6500 | 16 | General radio antenna and cable | C/R/Ra | 3 | 53 |
-| SKU-EQ-014 | Solar panel 100 W | 17500 | 144 | Foldable 100 W panel | C/R/Ra | 3 | 51 |
-| SKU-EQ-017 | Deep-cycle battery | 18500 | 880 | 12 V deep-cycle battery, approximately 100 Ah | C/R/Ra | 3 | 57 |
-| SKU-EQ-018 | Rechargeable battery set (AA) | 1750 | 4 | Four rechargeable AA cells | C/R/Ra | 3 | 58 |
-| SKU-EQ-021 | Battery charger (mains) | 2750 | 16 | Four-slot household battery charger | C/R/Ra | 3 | 58 |
-| SKU-EQ-025 | Battery lantern | 3500 | 16 | Portable battery lantern | C/C/R | 3 | 58 |
-| SKU-EQ-081 | Handheld GPS | 22500 | 8 | Battery-powered handheld navigation device | C/Ra/U | 3 | 51 |
-| SKU-EQ-130 | Laptop | 65000 | 64 | General laptop with charger | C/R/Ra | 3 | 51 |
+| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Condition | Item type | GM approval | Optional purchase terms | Special notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| SKU-0548 | Copperwave Desk 138 — Notebook and printed forms | 999 | 16 | Notebook and assorted forms | C/C/C | 12 | new | equipment | Not required | Tier 0; parcel; general tax | — |
+| SKU-0549 | Voltaris Technologies Field 138 — Notebook and printed forms | 1399 | 17 | Notebook and assorted forms | C/C/C | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0551 | Copperwave Basic 139 — Drone (small) | 25999 | 32 | Generic small camera drone kit | R/Ra/U | 2 | new | equipment | Required | Tier 3; parcel; general tax | — |
+| SKU-0552 | Voltaris Technologies Standard 139 — Drone (small) | 37999 | 32 | Generic small camera drone kit | R/Ra/U | 2 | new | equipment | Required | Tier 3; parcel; general tax | — |
+| SKU-0553 | Bytehaven Field 139 — Drone (small) | 51999 | 32 | Generic small camera drone kit | R/Ra/U | 2 | new | equipment | Required | Tier 3; parcel; general tax | — |
+| SKU-0555 | Voltaris Technologies Desk 140 — Printed map and evidence board kit | 3199 | 80 | Portable case organization supplies | C/C/C | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0556 | Bytehaven Office 140 — Printed map and evidence board kit | 4399 | 80 | Portable case organization supplies | C/C/C | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0557 | Nexmere Field 140 — Printed map and evidence board kit | 5999 | 80 | Portable case organization supplies | C/C/C | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| TL-0079 | Voltaris Technologies 32-bit precision driver kit | 3499 | 20 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 1; parcel; general tax | F17 tool adequacy/condition only; multi-component kit; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0080 | Voltaris Technologies plastic spudger set | 1299 | 6 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 1; parcel; general tax | F17 tool adequacy/condition only; multi-component kit; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0081 | Voltaris Technologies 60 W soldering station | 8999 | 64 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 2; parcel; general tax | F17 tool adequacy/condition only; electromechanical; F17 condition; Requires compatible power and specified consumables; Inspect before use and after significant wear |
+| TL-0082 | Voltaris Technologies desoldering pump and braid kit | 2499 | 12 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 1; parcel; general tax | F17 tool adequacy/condition only; multi-component kit; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0083 | Voltaris Technologies digital multimeter | 5999 | 20 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 2; parcel; general tax | F17 tool adequacy/condition only; electromechanical; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0084 | Voltaris Technologies network cable tester | 4999 | 18 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 1; parcel; general tax | F17 tool adequacy/condition only; electromechanical; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0085 | Voltaris Technologies wire stripper and cutter | 1999 | 14 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 1; parcel; general tax | F17 tool adequacy/condition only; durable equipment; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0086 | Voltaris Technologies ratcheting crimp tool | 3999 | 32 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 1; parcel; general tax | F17 tool adequacy/condition only; durable equipment; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0087 | Voltaris Technologies RJ45 termination kit | 6499 | 48 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 2; parcel; general tax | F17 tool adequacy/condition only; multi-component kit; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0088 | Voltaris Technologies 24-inch ESD work mat | 2999 | 28 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 1; parcel; general tax | F17 tool adequacy/condition only; durable equipment; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0089 | Voltaris Technologies LED inspection magnifier | 5999 | 40 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 2; parcel; general tax | F17 tool adequacy/condition only; durable equipment; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0090 | Voltaris Technologies small-parts organizer | 2499 | 36 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 1; parcel; general tax | F17 tool adequacy/condition only; durable equipment; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0091 | Voltaris Technologies USB power diagnostic meter | 2499 | 5 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 1; parcel; general tax | F17 tool adequacy/condition only; durable equipment; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0092 | Voltaris Technologies precision tweezer set | 1599 | 6 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 1; parcel; general tax | F17 tool adequacy/condition only; multi-component kit; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| SKU-EQ-001 | GMRS handheld radio pair | 8000 | 12 | Two handheld units with batteries | C/R/Ra | 3 | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-002 | Amateur handheld radio | 9500 | 10 | Handheld with battery | C/R/Ra | 3 | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-003 | HF base radio and antenna | 125000 | 240 | Base radio, antenna and power supply | R/R/Ra | 3 | new | equipment | Required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-004 | CB radio (vehicle) | 10500 | 32 | Vehicle radio unit | C/R/Ra | 3 | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-007 | Hand-crank emergency radio | 6500 | 24 | Broadcast receiver with crank and rechargeable battery | C/C/R | 3 | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-008 | Antenna and cable kit | 6500 | 16 | General radio antenna and cable | C/R/Ra | 3 | new | equipment | Not required | parcel; general tax | multi-component kit; F17 condition |
+| SKU-EQ-014 | Solar panel 100 W | 17500 | 144 | Foldable 100 W panel | C/R/Ra | 3 | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-017 | Deep-cycle battery | 18500 | 880 | 12 V deep-cycle battery, approximately 100 Ah | C/R/Ra | 3 | new | equipment | Not required | heavy parcel; general tax | electromechanical; F17 condition |
+| SKU-EQ-018 | Rechargeable battery set (AA) | 1750 | 4 | Four rechargeable AA cells | C/R/Ra | 3 | new | equipment | Not required | parcel; general tax | electromechanical; F17 condition |
+| SKU-EQ-021 | Battery charger (mains) | 2750 | 16 | Four-slot household battery charger | C/R/Ra | 3 | new | equipment | Not required | parcel; general tax | electromechanical; F17 condition |
+| SKU-EQ-025 | Battery lantern | 3500 | 16 | Portable battery lantern | C/C/R | 3 | new | equipment | Not required | parcel; general tax | electromechanical; F17 condition |
+| SKU-EQ-081 | Handheld GPS | 22500 | 8 | Battery-powered handheld navigation device | C/Ra/U | 3 | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-130 | Laptop | 65000 | 64 | General laptop with charger | C/R/Ra | 3 | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
 
 ### SKU-EQ-133 – SKU-EQ-133
 
-| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Group |
-|---|---|---|---|---|---|---|---|
-| SKU-EQ-133 | Digital camera | 45000 | 24 | General digital camera with battery | C/R/Ra | 3 | 58 |
+| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Condition | Item type | GM approval | Optional purchase terms | Special notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| SKU-EQ-133 | Digital camera | 45000 | 24 | General digital camera with battery | C/R/Ra | 3 | new | equipment | Not required | parcel; general tax | electromechanical; F17 condition |
 
 
 ## Harvest & Homestead
@@ -2931,109 +728,109 @@ Confirm local stock and access. Use the product ID to identify the same item acr
 
 ### SKU-0064 – SKU-0473
 
-| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Group |
-|---|---|---|---|---|---|---|---|
-| SKU-0064 | Sunfield Rural Worksite 016 — Fuel can 20 L | 7499 | 128 | Empty five-gallon fuel container | C/R/Ra | 6 | 2 |
-| SKU-0068 | Hearthroot Utility 017 — Deep-cycle battery | 22999 | 880 | 12 V deep-cycle battery, approximately 100 Ah | C/R/Ra | 6 | 11 |
-| SKU-0085 | Meadowstead Stream 022 — Wind or micro-hydro kit | 37999 | 560 | installation materials separate | R/R/R | 2 | 3 |
-| SKU-0086 | Oakfurrow Breeze 022 — Wind or micro-hydro kit | 54999 | 560 | installation materials separate | R/R/R | 2 | 3 |
-| SKU-0087 | Sunfield Rural Rural 022 — Wind or micro-hydro kit | 73999 | 560 | installation materials separate | R/R/R | 2 | 3 |
-| SKU-0116 | Meadowstead Trade 029 — Claw hammer | 3299 | 26 | total weight | C/C/R | 12 | 1 |
-| SKU-0120 | Oakfurrow Trade 030 — Hand saw | 3299 | 22 | General-purpose hand saw | C/C/R | 12 | 1 |
-| SKU-0124 | Sunfield Rural Utility 031 — Hatchet | 5499 | 32 | General camp hatchet | C/C/R | 6 | 2 |
-| SKU-0128 | Hearthroot Trade 032 — Felling axe | 9199 | 80 | Full-size axe | C/C/R | 6 | 2 |
-| SKU-0132 | Greenacre Works Trade 033 — Shovel | 4599 | 70 | Full-size shovel | C/C/R | 12 | 1 |
-| SKU-0140 | Oakfurrow Trade 035 — Pliers set | 5499 | 32 | Three-piece pliers set | C/C/R | 6 | 2 |
-| SKU-0144 | Sunfield Rural Trade 036 — Wrench and socket set | 13999 | 128 | General mechanic socket and wrench set | C/C/R | 6 | 2 |
-| SKU-0148 | Hearthroot Trade 037 — Screwdriver set | 4599 | 32 | Assorted screwdrivers | C/C/R | 12 | 1 |
-| SKU-0152 | Greenacre Works Service 038 — Multimeter | 8999 | 12 | Digital multimeter | C/C/R | 6 | 2 |
-| SKU-0156 | Meadowstead Workshop 039 — Soldering iron | 4599 | 8 | Electric soldering iron | C/R/Ra | 12 | 1 |
-| SKU-0160 | Oakfurrow Trade 040 — Cordless drill | 18999 | 64 | Drill with battery and charger | C/R/Ra | 6 | 2 |
-| SKU-0164 | Sunfield Rural Trade 041 — Hand drill and bits | 7399 | 48 | Manual drill and assorted bits | C/C/R | 6 | 2 |
-| SKU-0168 | Hearthroot Trade 042 — Chainsaw | 32999 | 192 | General chainsaw, dry | C/R/Ra | 3 | 5 |
-| SKU-0172 | Greenacre Works Trade 043 — Bolt cutters | 6499 | 80 | General bolt cutters | C/C/R | 6 | 2 |
-| SKU-0176 | Meadowstead Trade 044 — Tape measure and level | 4599 | 32 | Tape measure and spirit level | C/C/R | 12 | 1 |
-| SKU-0180 | Oakfurrow Workshop 045 — Rope 15 m | 3699 | 32 | Approximately 50 ft utility rope | C/C/R | 12 | 1 |
-| SKU-0184 | Sunfield Rural Workshop 046 — Duct tape and zip ties | 2299 | 16 | One tape roll and assorted ties | C/C/R | 12 | 1 |
-| SKU-0188 | Hearthroot Worksite 047 — Tarpaulin | 3699 | 52 | General utility tarp | C/C/R | 12 | 1 |
-| SKU-0192 | Greenacre Works Trade 048 — Work gloves | 2799 | 5 | Pair of work gloves | C/C/R | 12 | 1 |
-| SKU-0204 | Sunfield Rural Workshop 051 — Multitool | 9099 | 8 | General multitool | C/C/R | 6 | 2 |
-| SKU-0212 | Greenacre Works Trade 053 — Toolbox (full set) | 45999 | 560 | Loaded general mechanic toolbox | C/C/R | 3 | 5 |
-| SKU-0216 | Meadowstead Trade 054 — Welding kit | 72999 | 880 | consumables separate | R/R/Ra | 2 | 12 |
-| SKU-0353 | Sunfield Rural Kitchen garden 089 — Seed packet set | 1199 | 4 | Assorted vegetable seed packets | C/R/R | 12 | 1 |
-| SKU-0354 | Hearthroot Heirloom 089 — Seed packet set | 1699 | 4 | Assorted vegetable seed packets | C/R/R | 12 | 1 |
-| SKU-0355 | Greenacre Works Seasonal 089 — Seed packet set | 2299 | 4 | Assorted vegetable seed packets | C/R/R | 12 | 1 |
-| SKU-0431 | Greenacre Works Tour 108 — Bicycle | 54999 | 523 | General adult bicycle | C/C/C | 1 | 20 |
-| SKU-0435 | Meadowstead Tour 109 — Electric bicycle | 180000 | 880 | Adult electric bicycle | C/R/Ra | 1 | 22 |
-| SKU-0463 | Sunfield Rural Tour 116 — Rowboat or canoe | 110000 | 1200 | Two-person canoe | C/C/C | 1 | 29 |
-| SKU-0472 | Sunfield Rural Local A 119 — Riding horse and tack | 200000 | 17600 | animal mass not carried inventory | R/C/C | 2 | 31 |
-| SKU-0473 | Hearthroot Local B 119 — Riding horse and tack | 310000 | 17600 | animal mass not carried inventory | R/C/C | 2 | 31 |
+| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Condition | Item type | GM approval | Optional purchase terms | Special notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| SKU-0064 | Sunfield Rural Worksite 016 — Fuel can 20 L | 7499 | 128 | Empty five-gallon fuel container | C/R/Ra | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0068 | Hearthroot Utility 017 — Deep-cycle battery | 22999 | 880 | 12 V deep-cycle battery, approximately 100 Ah | C/R/Ra | 6 | new | equipment | Not required | Tier 2; heavy parcel; general tax | — |
+| SKU-0085 | Meadowstead Stream 022 — Wind or micro-hydro kit | 37999 | 560 | installation materials separate | R/R/R | 2 | new | equipment | Required | Tier 3; parcel; general tax | — |
+| SKU-0086 | Oakfurrow Breeze 022 — Wind or micro-hydro kit | 54999 | 560 | installation materials separate | R/R/R | 2 | new | equipment | Required | Tier 3; parcel; general tax | — |
+| SKU-0087 | Sunfield Rural Rural 022 — Wind or micro-hydro kit | 73999 | 560 | installation materials separate | R/R/R | 2 | new | equipment | Required | Tier 3; parcel; general tax | — |
+| SKU-0116 | Meadowstead Trade 029 — Claw hammer | 3299 | 26 | total weight | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0120 | Oakfurrow Trade 030 — Hand saw | 3299 | 22 | General-purpose hand saw | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0124 | Sunfield Rural Utility 031 — Hatchet | 5499 | 32 | General camp hatchet | C/C/R | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0128 | Hearthroot Trade 032 — Felling axe | 9199 | 80 | Full-size axe | C/C/R | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0132 | Greenacre Works Trade 033 — Shovel | 4599 | 70 | Full-size shovel | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0140 | Oakfurrow Trade 035 — Pliers set | 5499 | 32 | Three-piece pliers set | C/C/R | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0144 | Sunfield Rural Trade 036 — Wrench and socket set | 13999 | 128 | General mechanic socket and wrench set | C/C/R | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0148 | Hearthroot Trade 037 — Screwdriver set | 4599 | 32 | Assorted screwdrivers | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0152 | Greenacre Works Service 038 — Multimeter | 8999 | 12 | Digital multimeter | C/C/R | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0156 | Meadowstead Workshop 039 — Soldering iron | 4599 | 8 | Electric soldering iron | C/R/Ra | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0160 | Oakfurrow Trade 040 — Cordless drill | 18999 | 64 | Drill with battery and charger | C/R/Ra | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0164 | Sunfield Rural Trade 041 — Hand drill and bits | 7399 | 48 | Manual drill and assorted bits | C/C/R | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0168 | Hearthroot Trade 042 — Chainsaw | 32999 | 192 | General chainsaw, dry | C/R/Ra | 3 | new | equipment | Not required | Tier 3; parcel; general tax | — |
+| SKU-0172 | Greenacre Works Trade 043 — Bolt cutters | 6499 | 80 | General bolt cutters | C/C/R | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0176 | Meadowstead Trade 044 — Tape measure and level | 4599 | 32 | Tape measure and spirit level | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0180 | Oakfurrow Workshop 045 — Rope 15 m | 3699 | 32 | Approximately 50 ft utility rope | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0184 | Sunfield Rural Workshop 046 — Duct tape and zip ties | 2299 | 16 | One tape roll and assorted ties | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0188 | Hearthroot Worksite 047 — Tarpaulin | 3699 | 52 | General utility tarp | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0192 | Greenacre Works Trade 048 — Work gloves | 2799 | 5 | Pair of work gloves | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0204 | Sunfield Rural Workshop 051 — Multitool | 9099 | 8 | General multitool | C/C/R | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0212 | Greenacre Works Trade 053 — Toolbox (full set) | 45999 | 560 | Loaded general mechanic toolbox | C/C/R | 3 | new | equipment | Not required | Tier 3; parcel; general tax | — |
+| SKU-0216 | Meadowstead Trade 054 — Welding kit | 72999 | 880 | consumables separate | R/R/Ra | 2 | new | equipment | Required | Tier 3; heavy parcel; general tax | — |
+| SKU-0353 | Sunfield Rural Kitchen garden 089 — Seed packet set | 1199 | 4 | Assorted vegetable seed packets | C/R/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0354 | Hearthroot Heirloom 089 — Seed packet set | 1699 | 4 | Assorted vegetable seed packets | C/R/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0355 | Greenacre Works Seasonal 089 — Seed packet set | 2299 | 4 | Assorted vegetable seed packets | C/R/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0431 | Greenacre Works Tour 108 — Bicycle | 54999 | 523 | General adult bicycle | C/C/C | 1 | new | vehicle asset; not carried | Required | Tier 3; parcel; general tax | Release review required; Check variant profile fit |
+| SKU-0435 | Meadowstead Tour 109 — Electric bicycle | 180000 | 880 | Adult electric bicycle | C/R/Ra | 1 | new | vehicle asset; not carried | Required | Tier 4; heavy parcel; general tax | Release review required; Check variant profile fit |
+| SKU-0463 | Sunfield Rural Tour 116 — Rowboat or canoe | 110000 | 1200 | Two-person canoe | C/C/C | 1 | new | vehicle asset; not carried | Required | Tier 4; freight; general tax | Release review required; Check variant profile fit |
+| SKU-0472 | Sunfield Rural Local A 119 — Riding horse and tack | 200000 | 17600 | animal mass not carried inventory | R/C/C | 2 | live asset | animal | Required | Tier 4; local collection; general tax | — |
+| SKU-0473 | Hearthroot Local B 119 — Riding horse and tack | 310000 | 17600 | animal mass not carried inventory | R/C/C | 2 | live asset | animal | Required | Tier 4; local collection; general tax | — |
 
 ### SKU-0474 – TL-0053
 
-| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Group |
-|---|---|---|---|---|---|---|---|
-| SKU-0474 | Greenacre Works Local C 119 — Riding horse and tack | 430000 | 17600 | animal mass not carried inventory | R/C/C | 2 | 31 |
-| SKU-0475 | Hearthroot Kitchen garden 120 — Hand tool set (garden) | 4699 | 128 | Assorted manual garden tools | C/C/C | 12 | 1 |
-| SKU-0476 | Greenacre Works Raised bed 120 — Hand tool set (garden) | 6099 | 128 | Assorted manual garden tools | C/C/C | 6 | 2 |
-| SKU-0477 | Meadowstead Farm 120 — Hand tool set (garden) | 7799 | 128 | Assorted manual garden tools | C/C/C | 6 | 2 |
-| SKU-0479 | Greenacre Works Garden 121 — Irrigation hose and fittings | 3599 | 192 | 50 ft hose and fittings | C/C/C | 12 | 1 |
-| SKU-0480 | Meadowstead Orchard 121 — Irrigation hose and fittings | 4799 | 192 | 50 ft hose and fittings | C/C/C | 12 | 1 |
-| SKU-0481 | Oakfurrow Yard 121 — Irrigation hose and fittings | 6199 | 192 | 50 ft hose and fittings | C/C/C | 6 | 2 |
-| SKU-0483 | Meadowstead Garden 122 — Fencing kit | 11999 | 960 | Small fencing supply bundle | C/C/C | 6 | 11 |
-| SKU-0484 | Oakfurrow Paddock 122 — Fencing kit | 14999 | 960 | Small fencing supply bundle | C/C/C | 6 | 11 |
-| SKU-0485 | Sunfield Rural Farm 122 — Fencing kit | 18999 | 960 | Small fencing supply bundle | C/C/C | 6 | 11 |
-| SKU-0487 | Oakfurrow Backyard 123 — Poultry coop kit | 23999 | 1600 | Small poultry shelter kit | C/C/C | 6 | 32 |
-| SKU-0488 | Sunfield Rural Orchard 123 — Poultry coop kit | 30999 | 1600 | Small poultry shelter kit | C/C/C | 3 | 33 |
-| SKU-0489 | Hearthroot Farm 123 — Poultry coop kit | 38999 | 1600 | Small poultry shelter kit | C/C/C | 3 | 33 |
-| SKU-0491 | Sunfield Rural Backyard 124 — Livestock feed (bag) | 1699 | 800 | One bag of livestock feed | C/C/C | 12 | 34 |
-| SKU-0492 | Hearthroot Farm 124 — Livestock feed (bag) | 2199 | 800 | One bag of livestock feed | C/C/C | 12 | 34 |
-| SKU-0493 | Greenacre Works Reserve 124 — Livestock feed (bag) | 2799 | 800 | One bag of livestock feed | C/C/C | 12 | 34 |
-| SKU-0495 | Hearthroot Garden 125 — Beehive kit | 11999 | 560 | Empty starter hive equipment | C/C/C | 6 | 2 |
-| SKU-0496 | Greenacre Works Orchard 125 — Beehive kit | 14999 | 560 | Empty starter hive equipment | C/C/C | 6 | 2 |
-| SKU-0497 | Meadowstead Farm 125 — Beehive kit | 18999 | 560 | Empty starter hive equipment | C/C/C | 6 | 2 |
-| SKU-0499 | Greenacre Works Kitchen 126 — Food dehydrator | 6199 | 128 | Household electric dehydrator | C/R/Ra | 6 | 2 |
-| SKU-0500 | Meadowstead Pantry 126 — Food dehydrator | 8499 | 128 | Household electric dehydrator | C/R/Ra | 6 | 2 |
-| SKU-0501 | Oakfurrow Harvest 126 — Food dehydrator | 10999 | 128 | Household electric dehydrator | C/R/Ra | 6 | 2 |
-| SKU-0503 | Meadowstead Kitchen 127 — Canning and preserving kit | 11999 | 320 | Canner and starter jar set | C/C/C | 6 | 2 |
-| SKU-0504 | Oakfurrow Pantry 127 — Canning and preserving kit | 14999 | 320 | Canner and starter jar set | C/C/C | 6 | 2 |
-| SKU-0505 | Sunfield Rural Harvest 127 — Canning and preserving kit | 18999 | 320 | Canner and starter jar set | C/C/C | 6 | 2 |
-| SKU-0507 | Oakfurrow Kitchen 128 — Hand grain mill | 8599 | 192 | Manual grain mill | C/C/C | 6 | 2 |
-| SKU-0508 | Sunfield Rural Pantry 128 — Hand grain mill | 11999 | 192 | Manual grain mill | C/C/C | 6 | 2 |
-| SKU-0509 | Hearthroot Farm 128 — Hand grain mill | 14999 | 192 | Manual grain mill | C/C/C | 6 | 2 |
-| SKU-0511 | Sunfield Rural Garden 129 — Fertilizer or compost supply | 1099 | 640 | Bag of soil amendment | C/C/C | 12 | 34 |
-| SKU-0512 | Hearthroot Orchard 129 — Fertilizer or compost supply | 1599 | 640 | Bag of soil amendment | C/C/C | 12 | 34 |
-| SKU-0513 | Greenacre Works Farm 129 — Fertilizer or compost supply | 2199 | 640 | Bag of soil amendment | C/C/C | 12 | 34 |
-| SKU-0569 | Greenacre Works Trade 143 — Spare parts bundle (generic) | 8999 | 80 | Assorted general repair supplies | C/C/C | 6 | 2 |
-| TL-0051 | Hearthroot round-point shovel | 2999 | 80 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 37 |
-| TL-0052 | Hearthroot square-point spade | 3299 | 72 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 37 |
-| TL-0053 | Hearthroot garden hoe | 2499 | 48 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 37 |
+| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Condition | Item type | GM approval | Optional purchase terms | Special notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| SKU-0474 | Greenacre Works Local C 119 — Riding horse and tack | 430000 | 17600 | animal mass not carried inventory | R/C/C | 2 | live asset | animal | Required | Tier 4; local collection; general tax | — |
+| SKU-0475 | Hearthroot Kitchen garden 120 — Hand tool set (garden) | 4699 | 128 | Assorted manual garden tools | C/C/C | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0476 | Greenacre Works Raised bed 120 — Hand tool set (garden) | 6099 | 128 | Assorted manual garden tools | C/C/C | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0477 | Meadowstead Farm 120 — Hand tool set (garden) | 7799 | 128 | Assorted manual garden tools | C/C/C | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0479 | Greenacre Works Garden 121 — Irrigation hose and fittings | 3599 | 192 | 50 ft hose and fittings | C/C/C | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0480 | Meadowstead Orchard 121 — Irrigation hose and fittings | 4799 | 192 | 50 ft hose and fittings | C/C/C | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0481 | Oakfurrow Yard 121 — Irrigation hose and fittings | 6199 | 192 | 50 ft hose and fittings | C/C/C | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0483 | Meadowstead Garden 122 — Fencing kit | 11999 | 960 | Small fencing supply bundle | C/C/C | 6 | new | equipment | Not required | Tier 2; heavy parcel; general tax | — |
+| SKU-0484 | Oakfurrow Paddock 122 — Fencing kit | 14999 | 960 | Small fencing supply bundle | C/C/C | 6 | new | equipment | Not required | Tier 2; heavy parcel; general tax | — |
+| SKU-0485 | Sunfield Rural Farm 122 — Fencing kit | 18999 | 960 | Small fencing supply bundle | C/C/C | 6 | new | equipment | Not required | Tier 2; heavy parcel; general tax | — |
+| SKU-0487 | Oakfurrow Backyard 123 — Poultry coop kit | 23999 | 1600 | Small poultry shelter kit | C/C/C | 6 | new | equipment | Not required | Tier 2; freight; general tax | — |
+| SKU-0488 | Sunfield Rural Orchard 123 — Poultry coop kit | 30999 | 1600 | Small poultry shelter kit | C/C/C | 3 | new | equipment | Not required | Tier 3; freight; general tax | — |
+| SKU-0489 | Hearthroot Farm 123 — Poultry coop kit | 38999 | 1600 | Small poultry shelter kit | C/C/C | 3 | new | equipment | Not required | Tier 3; freight; general tax | — |
+| SKU-0491 | Sunfield Rural Backyard 124 — Livestock feed (bag) | 1699 | 800 | One bag of livestock feed | C/C/C | 12 | new | equipment | Not required | Tier 1; heavy parcel; general tax | — |
+| SKU-0492 | Hearthroot Farm 124 — Livestock feed (bag) | 2199 | 800 | One bag of livestock feed | C/C/C | 12 | new | equipment | Not required | Tier 1; heavy parcel; general tax | — |
+| SKU-0493 | Greenacre Works Reserve 124 — Livestock feed (bag) | 2799 | 800 | One bag of livestock feed | C/C/C | 12 | new | equipment | Not required | Tier 1; heavy parcel; general tax | — |
+| SKU-0495 | Hearthroot Garden 125 — Beehive kit | 11999 | 560 | Empty starter hive equipment | C/C/C | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0496 | Greenacre Works Orchard 125 — Beehive kit | 14999 | 560 | Empty starter hive equipment | C/C/C | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0497 | Meadowstead Farm 125 — Beehive kit | 18999 | 560 | Empty starter hive equipment | C/C/C | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0499 | Greenacre Works Kitchen 126 — Food dehydrator | 6199 | 128 | Household electric dehydrator | C/R/Ra | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0500 | Meadowstead Pantry 126 — Food dehydrator | 8499 | 128 | Household electric dehydrator | C/R/Ra | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0501 | Oakfurrow Harvest 126 — Food dehydrator | 10999 | 128 | Household electric dehydrator | C/R/Ra | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0503 | Meadowstead Kitchen 127 — Canning and preserving kit | 11999 | 320 | Canner and starter jar set | C/C/C | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0504 | Oakfurrow Pantry 127 — Canning and preserving kit | 14999 | 320 | Canner and starter jar set | C/C/C | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0505 | Sunfield Rural Harvest 127 — Canning and preserving kit | 18999 | 320 | Canner and starter jar set | C/C/C | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0507 | Oakfurrow Kitchen 128 — Hand grain mill | 8599 | 192 | Manual grain mill | C/C/C | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0508 | Sunfield Rural Pantry 128 — Hand grain mill | 11999 | 192 | Manual grain mill | C/C/C | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0509 | Hearthroot Farm 128 — Hand grain mill | 14999 | 192 | Manual grain mill | C/C/C | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0511 | Sunfield Rural Garden 129 — Fertilizer or compost supply | 1099 | 640 | Bag of soil amendment | C/C/C | 12 | new | equipment | Not required | Tier 1; heavy parcel; general tax | — |
+| SKU-0512 | Hearthroot Orchard 129 — Fertilizer or compost supply | 1599 | 640 | Bag of soil amendment | C/C/C | 12 | new | equipment | Not required | Tier 1; heavy parcel; general tax | — |
+| SKU-0513 | Greenacre Works Farm 129 — Fertilizer or compost supply | 2199 | 640 | Bag of soil amendment | C/C/C | 12 | new | equipment | Not required | Tier 1; heavy parcel; general tax | — |
+| SKU-0569 | Greenacre Works Trade 143 — Spare parts bundle (generic) | 8999 | 80 | Assorted general repair supplies | C/C/C | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| TL-0051 | Hearthroot round-point shovel | 2999 | 80 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 1; parcel; general tax | F17 tool adequacy/condition only; durable equipment; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0052 | Hearthroot square-point spade | 3299 | 72 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 1; parcel; general tax | F17 tool adequacy/condition only; durable equipment; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0053 | Hearthroot garden hoe | 2499 | 48 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 1; parcel; general tax | F17 tool adequacy/condition only; durable equipment; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
 
 ### TL-0054 – SKU-EQ-128
 
-| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Group |
-|---|---|---|---|---|---|---|---|
-| TL-0054 | Hearthroot 14-tine bow rake | 2999 | 64 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 37 |
-| TL-0055 | Hearthroot 4-tine digging fork | 3999 | 72 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 37 |
-| TL-0056 | Hearthroot 8-inch pruning shears | 1999 | 10 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 37 |
-| TL-0058 | Hearthroot manual post-hole digger | 6499 | 160 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 40 |
-| TL-0059 | Hearthroot fencing pliers | 2499 | 20 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 37 |
-| TL-0060 | Hearthroot 50 ft irrigation repair kit | 5999 | 128 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 39 |
-| TL-0061 | Hearthroot hand seed spreader | 3999 | 48 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 49 |
-| TL-0062 | Hearthroot soil moisture and pH tester | 2499 | 12 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 47 |
-| TL-0064 | Hearthroot manual grain scoop | 1599 | 24 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 37 |
-| TL-0065 | Hearthroot canning jar lifter and funnel kit | 1999 | 16 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 38 |
-| TL-0066 | Hearthroot 12-inch livestock hoof trimmer | 3999 | 28 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 37 |
-| SKU-EQ-077 | Emergency food rations (pack) | 2500 | 32 | Packaged emergency ration assortment | C/R/Ra | 3 | 51 |
-| SKU-EQ-078 | Canned food (case) | 2500 | 192 | Case of twelve standard cans | C/R/Ra | 3 | 51 |
-| SKU-EQ-089 | Seed packet set | 2000 | 4 | Assorted vegetable seed packets | C/R/R | 3 | 56 |
-| SKU-EQ-114 | Farm tractor | 1650000 | 56000 | Used compact farm tractor | C/R/Ra | 1 | 63 |
-| SKU-EQ-120 | Hand tool set (garden) | 7000 | 128 | Assorted manual garden tools | C/C/C | 3 | 53 |
-| SKU-EQ-121 | Irrigation hose and fittings | 5500 | 192 | 50 ft hose and fittings | C/C/C | 3 | 51 |
-| SKU-EQ-124 | Livestock feed (bag) | 2500 | 800 | One bag of livestock feed | C/C/C | 3 | 55 |
-| SKU-EQ-126 | Food dehydrator | 10000 | 128 | Household electric dehydrator | C/R/Ra | 3 | 51 |
-| SKU-EQ-127 | Canning and preserving kit | 17500 | 320 | Canner and starter jar set | C/C/C | 3 | 53 |
-| SKU-EQ-128 | Hand grain mill | 13500 | 192 | Manual grain mill | C/C/C | 3 | 51 |
+| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Condition | Item type | GM approval | Optional purchase terms | Special notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| TL-0054 | Hearthroot 14-tine bow rake | 2999 | 64 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 1; parcel; general tax | F17 tool adequacy/condition only; durable equipment; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0055 | Hearthroot 4-tine digging fork | 3999 | 72 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 1; parcel; general tax | F17 tool adequacy/condition only; durable equipment; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0056 | Hearthroot 8-inch pruning shears | 1999 | 10 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 1; parcel; general tax | F17 tool adequacy/condition only; durable equipment; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0058 | Hearthroot manual post-hole digger | 6499 | 160 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 2; parcel; general tax | F17 tool adequacy/condition only; durable equipment; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0059 | Hearthroot fencing pliers | 2499 | 20 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 1; parcel; general tax | F17 tool adequacy/condition only; durable equipment; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0060 | Hearthroot 50 ft irrigation repair kit | 5999 | 128 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 2; parcel; general tax | F17 tool adequacy/condition only; multi-component kit; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0061 | Hearthroot hand seed spreader | 3999 | 48 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 1; parcel; general tax | F17 tool adequacy/condition only; Consumable: sealed/opened/spent; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0062 | Hearthroot soil moisture and pH tester | 2499 | 12 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 1; parcel; general tax | F17 tool adequacy/condition only; electromechanical; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0064 | Hearthroot manual grain scoop | 1599 | 24 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 1; parcel; general tax | F17 tool adequacy/condition only; durable equipment; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0065 | Hearthroot canning jar lifter and funnel kit | 1999 | 16 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 1; parcel; general tax | F17 tool adequacy/condition only; multi-component kit; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0066 | Hearthroot 12-inch livestock hoof trimmer | 3999 | 28 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 1; parcel; general tax | F17 tool adequacy/condition only; durable equipment; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| SKU-EQ-077 | Emergency food rations (pack) | 2500 | 32 | Packaged emergency ration assortment | C/R/Ra | 3 | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-078 | Canned food (case) | 2500 | 192 | Case of twelve standard cans | C/R/Ra | 3 | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-089 | Seed packet set | 2000 | 4 | Assorted vegetable seed packets | C/R/R | 3 | new | equipment | Not required | parcel; general tax | Consumable: sealed/opened/spent |
+| SKU-EQ-114 | Farm tractor | 1650000 | 56000 | Used compact farm tractor | C/R/Ra | 1 | new | vehicle asset; not carried | Required | freight; general tax; freight quote | Release review required; Check variant profile fit; durable equipment; F17 condition |
+| SKU-EQ-120 | Hand tool set (garden) | 7000 | 128 | Assorted manual garden tools | C/C/C | 3 | new | equipment | Not required | parcel; general tax | multi-component kit; F17 condition |
+| SKU-EQ-121 | Irrigation hose and fittings | 5500 | 192 | 50 ft hose and fittings | C/C/C | 3 | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-124 | Livestock feed (bag) | 2500 | 800 | One bag of livestock feed | C/C/C | 3 | new | equipment | Not required | heavy parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-126 | Food dehydrator | 10000 | 128 | Household electric dehydrator | C/R/Ra | 3 | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-127 | Canning and preserving kit | 17500 | 320 | Canner and starter jar set | C/C/C | 3 | new | equipment | Not required | parcel; general tax | multi-component kit; F17 condition |
+| SKU-EQ-128 | Hand grain mill | 13500 | 192 | Manual grain mill | C/C/C | 3 | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
 
 
 ## Ridgeline Outfitters
@@ -3042,109 +839,109 @@ Confirm local stock and access. Use the product ID to identify the same item acr
 
 ### SKU-0092 – SKU-0298
 
-| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Group |
-|---|---|---|---|---|---|---|---|
-| SKU-0092 | Pineward Workbeam 023 — LED flashlight | 4599 | 7 | Handheld LED light with batteries | C/C/R | 12 | 1 |
-| SKU-0100 | Summitmere Area 025 — Battery lantern | 4599 | 17 | Portable battery lantern | C/C/R | 12 | 1 |
-| SKU-0104 | Wildfen Utility 026 — Oil lamp | 3699 | 24 | Empty household oil lamp | C/C/C | 12 | 1 |
-| SKU-0108 | Trailforge Reserve 027 — Candles (pack) | 1399 | 16 | Pack of household candles | C/C/C | 12 | 1 |
-| SKU-0112 | Pineward Emergency 028 — Chemical light sticks | 1899 | 6 | Pack of six chemical lights | C/C/R | 12 | 1 |
-| SKU-0260 | Summitmere Workplace 065 — Hygiene and sanitation kit | 4599 | 32 | Personal hygiene kit | C/R/Ra | 12 | 1 |
-| SKU-0261 | Pineward Travel 066 — Water purification tablets | 1099 | 1 | Packaged water treatment tablets | C/C/R | 12 | 1 |
-| SKU-0262 | Cairnwell Camp 066 — Water purification tablets | 1399 | 1 | Packaged water treatment tablets | C/C/R | 12 | 1 |
-| SKU-0263 | Summitmere Reserve 066 — Water purification tablets | 1599 | 1 | Packaged water treatment tablets | C/C/R | 12 | 1 |
-| SKU-0265 | Cairnwell Daytrail 067 — Backpack 40 L | 7399 | 45 | Approximately 40 L backpack | C/C/R | 6 | 2 |
-| SKU-0266 | Summitmere Rambler 067 — Backpack 40 L | 9999 | 48 | Approximately 40 L backpack | C/C/R | 6 | 2 |
-| SKU-0267 | Wildfen Traverse 067 — Backpack 40 L | 13999 | 50 | Approximately 40 L backpack | C/C/R | 6 | 2 |
-| SKU-0269 | Summitmere Meadow 068 — Tent, two person | 14999 | 49 | Two-person three-season tent, packaged | C/C/R | 6 | 2 |
-| SKU-0270 | Wildfen Ridge 068 — Tent, two person | 25999 | 52 | Two-person three-season tent, packaged | C/C/R | 3 | 5 |
-| SKU-0271 | Trailforge Timber 068 — Tent, two person | 37999 | 54 | Two-person three-season tent, packaged | C/C/R | 3 | 5 |
-| SKU-0273 | Wildfen Cabin 069 — Sleeping bag | 6599 | 45 | General three-season sleeping bag | C/C/R | 6 | 2 |
-| SKU-0274 | Trailforge Trail 069 — Sleeping bag | 9599 | 48 | General three-season sleeping bag | C/C/R | 6 | 2 |
-| SKU-0275 | Pineward Ridge 069 — Sleeping bag | 12999 | 50 | General three-season sleeping bag | C/C/R | 6 | 2 |
-| SKU-0277 | Trailforge Rollaway 070 — Sleeping pad | 3399 | 19 | Single-person sleeping pad | C/C/R | 12 | 1 |
-| SKU-0278 | Pineward Camp 070 — Sleeping pad | 5099 | 20 | Single-person sleeping pad | C/C/R | 6 | 2 |
-| SKU-0279 | Cairnwell Trail 070 — Sleeping pad | 7199 | 21 | Single-person sleeping pad | C/C/R | 6 | 2 |
-| SKU-0281 | Pineward Pocket 071 — Water filter (pump or squeeze) | 4599 | 8 | squeeze reference variant | C/C/R | 12 | 1 |
-| SKU-0282 | Cairnwell Trail 071 — Water filter (pump or squeeze) | 4599 | 8 | squeeze reference variant | C/C/R | 12 | 1 |
-| SKU-0283 | Summitmere Camp 071 — Water filter (pump or squeeze) | 4599 | 8 | squeeze reference variant | C/C/R | 12 | 1 |
-| SKU-0285 | Cairnwell Trail 072 — Water bottle or bladder | 1299 | 6 | Empty one-quart container | C/C/R | 12 | 1 |
-| SKU-0286 | Summitmere Everyday 072 — Water bottle or bladder | 1899 | 6 | Empty one-quart container | C/C/R | 12 | 1 |
-| SKU-0287 | Wildfen Camp 072 — Water bottle or bladder | 2599 | 6 | Empty one-quart container | C/C/R | 12 | 1 |
-| SKU-0289 | Summitmere Camp 073 — Collapsible water jug | 1699 | 16 | Empty collapsible five-gallon jug | C/C/R | 12 | 1 |
-| SKU-0290 | Wildfen Cabin 073 — Collapsible water jug | 2199 | 16 | Empty collapsible five-gallon jug | C/C/R | 12 | 1 |
-| SKU-0291 | Trailforge Travel 073 — Collapsible water jug | 2799 | 16 | Empty collapsible five-gallon jug | C/C/R | 12 | 1 |
-| SKU-0293 | Wildfen Trail 074 — Camp stove | 3199 | 12 | Portable camp stove without fuel | C/R/Ra | 12 | 1 |
-| SKU-0294 | Trailforge Camp 074 — Camp stove | 4399 | 12 | Portable camp stove without fuel | C/R/Ra | 12 | 1 |
-| SKU-0295 | Pineward Cabin 074 — Camp stove | 5999 | 12 | Portable camp stove without fuel | C/R/Ra | 6 | 2 |
-| SKU-0297 | Trailforge Camp 075 — Fuel canisters | 675 | 13 | Single full camp fuel canister | C/R/Ra | 3 | 15 |
-| SKU-0298 | Pineward Trail 075 — Fuel canisters | 800 | 13 | Single full camp fuel canister | C/R/Ra | 3 | 15 |
+| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Condition | Item type | GM approval | Optional purchase terms | Special notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| SKU-0092 | Pineward Workbeam 023 — LED flashlight | 4599 | 7 | Handheld LED light with batteries | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0100 | Summitmere Area 025 — Battery lantern | 4599 | 17 | Portable battery lantern | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0104 | Wildfen Utility 026 — Oil lamp | 3699 | 24 | Empty household oil lamp | C/C/C | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0108 | Trailforge Reserve 027 — Candles (pack) | 1399 | 16 | Pack of household candles | C/C/C | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0112 | Pineward Emergency 028 — Chemical light sticks | 1899 | 6 | Pack of six chemical lights | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0260 | Summitmere Workplace 065 — Hygiene and sanitation kit | 4599 | 32 | Personal hygiene kit | C/R/Ra | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0261 | Pineward Travel 066 — Water purification tablets | 1099 | 1 | Packaged water treatment tablets | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0262 | Cairnwell Camp 066 — Water purification tablets | 1399 | 1 | Packaged water treatment tablets | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0263 | Summitmere Reserve 066 — Water purification tablets | 1599 | 1 | Packaged water treatment tablets | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0265 | Cairnwell Daytrail 067 — Backpack 40 L | 7399 | 45 | Approximately 40 L backpack | C/C/R | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0266 | Summitmere Rambler 067 — Backpack 40 L | 9999 | 48 | Approximately 40 L backpack | C/C/R | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0267 | Wildfen Traverse 067 — Backpack 40 L | 13999 | 50 | Approximately 40 L backpack | C/C/R | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0269 | Summitmere Meadow 068 — Tent, two person | 14999 | 49 | Two-person three-season tent, packaged | C/C/R | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0270 | Wildfen Ridge 068 — Tent, two person | 25999 | 52 | Two-person three-season tent, packaged | C/C/R | 3 | new | equipment | Not required | Tier 3; parcel; general tax | — |
+| SKU-0271 | Trailforge Timber 068 — Tent, two person | 37999 | 54 | Two-person three-season tent, packaged | C/C/R | 3 | new | equipment | Not required | Tier 3; parcel; general tax | — |
+| SKU-0273 | Wildfen Cabin 069 — Sleeping bag | 6599 | 45 | General three-season sleeping bag | C/C/R | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0274 | Trailforge Trail 069 — Sleeping bag | 9599 | 48 | General three-season sleeping bag | C/C/R | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0275 | Pineward Ridge 069 — Sleeping bag | 12999 | 50 | General three-season sleeping bag | C/C/R | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0277 | Trailforge Rollaway 070 — Sleeping pad | 3399 | 19 | Single-person sleeping pad | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0278 | Pineward Camp 070 — Sleeping pad | 5099 | 20 | Single-person sleeping pad | C/C/R | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0279 | Cairnwell Trail 070 — Sleeping pad | 7199 | 21 | Single-person sleeping pad | C/C/R | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0281 | Pineward Pocket 071 — Water filter (pump or squeeze) | 4599 | 8 | squeeze reference variant | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0282 | Cairnwell Trail 071 — Water filter (pump or squeeze) | 4599 | 8 | squeeze reference variant | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0283 | Summitmere Camp 071 — Water filter (pump or squeeze) | 4599 | 8 | squeeze reference variant | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0285 | Cairnwell Trail 072 — Water bottle or bladder | 1299 | 6 | Empty one-quart container | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0286 | Summitmere Everyday 072 — Water bottle or bladder | 1899 | 6 | Empty one-quart container | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0287 | Wildfen Camp 072 — Water bottle or bladder | 2599 | 6 | Empty one-quart container | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0289 | Summitmere Camp 073 — Collapsible water jug | 1699 | 16 | Empty collapsible five-gallon jug | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0290 | Wildfen Cabin 073 — Collapsible water jug | 2199 | 16 | Empty collapsible five-gallon jug | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0291 | Trailforge Travel 073 — Collapsible water jug | 2799 | 16 | Empty collapsible five-gallon jug | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0293 | Wildfen Trail 074 — Camp stove | 3199 | 12 | Portable camp stove without fuel | C/R/Ra | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0294 | Trailforge Camp 074 — Camp stove | 4399 | 12 | Portable camp stove without fuel | C/R/Ra | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0295 | Pineward Cabin 074 — Camp stove | 5999 | 12 | Portable camp stove without fuel | C/R/Ra | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0297 | Trailforge Camp 075 — Fuel canisters | 675 | 13 | Single full camp fuel canister | C/R/Ra | 3 | new | equipment | Required | Tier 0; controlled collection; general tax | — |
+| SKU-0298 | Pineward Trail 075 — Fuel canisters | 800 | 13 | Single full camp fuel canister | C/R/Ra | 3 | new | equipment | Required | Tier 0; controlled collection; general tax | — |
 
 ### SKU-0299 – SKU-0349
 
-| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Group |
-|---|---|---|---|---|---|---|---|
-| SKU-0299 | Cairnwell Reserve 075 — Fuel canisters | 975 | 13 | Single full camp fuel canister | C/R/Ra | 3 | 15 |
-| SKU-0301 | Pineward Solo 076 — Cookset | 3199 | 30 | Compact camp cookware | C/C/R | 12 | 1 |
-| SKU-0302 | Cairnwell Camp 076 — Cookset | 4399 | 32 | Compact camp cookware | C/C/R | 12 | 1 |
-| SKU-0303 | Summitmere Trail 076 — Cookset | 5999 | 33 | Compact camp cookware | C/C/R | 6 | 2 |
-| SKU-0305 | Cairnwell Travel 077 — Emergency food rations (pack) | 1699 | 32 | Packaged emergency ration assortment | C/R/Ra | 12 | 16 |
-| SKU-0306 | Summitmere Camp 077 — Emergency food rations (pack) | 2199 | 32 | Packaged emergency ration assortment | C/R/Ra | 12 | 16 |
-| SKU-0307 | Wildfen Reserve 077 — Emergency food rations (pack) | 2799 | 32 | Packaged emergency ration assortment | C/R/Ra | 12 | 16 |
-| SKU-0309 | Summitmere Pantry 078 — Canned food (case) | 1699 | 192 | Case of twelve standard cans | C/R/Ra | 12 | 16 |
-| SKU-0310 | Wildfen Family 078 — Canned food (case) | 2199 | 192 | Case of twelve standard cans | C/R/Ra | 12 | 16 |
-| SKU-0311 | Trailforge Reserve 078 — Canned food (case) | 2799 | 192 | Case of twelve standard cans | C/R/Ra | 12 | 16 |
-| SKU-0313 | Wildfen Trail 079 — Compass | 1899 | 2 | Baseplate compass | C/C/R | 12 | 1 |
-| SKU-0314 | Trailforge Pocket 079 — Compass | 2699 | 2 | Baseplate compass | C/C/R | 12 | 1 |
-| SKU-0315 | Pineward Mapcase 079 — Compass | 3699 | 2 | Baseplate compass | C/C/R | 12 | 1 |
-| SKU-0317 | Trailforge Road 080 — Paper map set (regional) | 1199 | 8 | Regional printed map set | C/C/R | 12 | 1 |
-| SKU-0318 | Pineward Trail 080 — Paper map set (regional) | 1699 | 8 | Regional printed map set | C/C/R | 12 | 1 |
-| SKU-0319 | Cairnwell County 080 — Paper map set (regional) | 2299 | 8 | Regional printed map set | C/C/R | 12 | 1 |
-| SKU-0321 | Pineward Trail 081 — Handheld GPS | 12999 | 8 | Battery-powered handheld navigation device | C/Ra/U | 6 | 2 |
-| SKU-0322 | Cairnwell Travel 081 — Handheld GPS | 18999 | 8 | Battery-powered handheld navigation device | C/Ra/U | 6 | 2 |
-| SKU-0323 | Summitmere Field 081 — Handheld GPS | 25999 | 8 | Battery-powered handheld navigation device | C/Ra/U | 3 | 5 |
-| SKU-0329 | Summitmere Camp 083 — Fire starter kit and lighter | 1199 | 4 | Packaged fire-starting supplies | C/C/R | 12 | 1 |
-| SKU-0330 | Wildfen Trail 083 — Fire starter kit and lighter | 1499 | 4 | Packaged fire-starting supplies | C/C/R | 12 | 1 |
-| SKU-0331 | Trailforge Cabin 083 — Fire starter kit and lighter | 1899 | 4 | Packaged fire-starting supplies | C/C/R | 12 | 1 |
-| SKU-0333 | Wildfen Drizzle 084 — Rain jacket | 5299 | 11 | Packable rain shell | C/C/R | 6 | 2 |
-| SKU-0334 | Trailforge Trail 084 — Rain jacket | 7899 | 12 | Packable rain shell | C/C/R | 6 | 2 |
-| SKU-0335 | Pineward Storm 084 — Rain jacket | 10999 | 12 | Packable rain shell | C/C/R | 6 | 2 |
-| SKU-0337 | Trailforge Trail 085 — Hiking boots | 9399 | 45 | Pair of hiking boots | C/C/R | 6 | 2 |
-| SKU-0338 | Pineward Ridge 085 — Hiking boots | 11999 | 48 | Pair of hiking boots | C/C/R | 6 | 2 |
-| SKU-0339 | Cairnwell Woodland 085 — Hiking boots | 15999 | 50 | Pair of hiking boots | C/C/R | 6 | 2 |
-| SKU-0341 | Pineward Frost 086 — Winter coat | 9999 | 45 | Insulated winter coat | C/C/R | 6 | 2 |
-| SKU-0342 | Cairnwell Cabin 086 — Winter coat | 13999 | 48 | Insulated winter coat | C/C/R | 6 | 2 |
-| SKU-0343 | Summitmere Trail 086 — Winter coat | 18999 | 50 | Insulated winter coat | C/C/R | 6 | 2 |
-| SKU-0345 | Cairnwell Cabin 087 — Wool blanket | 4699 | 60 | Full-size wool blanket | C/C/R | 12 | 1 |
-| SKU-0346 | Summitmere Camp 087 — Wool blanket | 6099 | 64 | Full-size wool blanket | C/C/R | 6 | 2 |
-| SKU-0347 | Wildfen Hearth 087 — Wool blanket | 7799 | 67 | Full-size wool blanket | C/C/R | 6 | 2 |
-| SKU-0349 | Summitmere Pond 088 — Fishing kit | 2499 | 16 | Compact fishing tackle kit | C/C/C | 12 | 1 |
+| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Condition | Item type | GM approval | Optional purchase terms | Special notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| SKU-0299 | Cairnwell Reserve 075 — Fuel canisters | 975 | 13 | Single full camp fuel canister | C/R/Ra | 3 | new | equipment | Required | Tier 0; controlled collection; general tax | — |
+| SKU-0301 | Pineward Solo 076 — Cookset | 3199 | 30 | Compact camp cookware | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0302 | Cairnwell Camp 076 — Cookset | 4399 | 32 | Compact camp cookware | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0303 | Summitmere Trail 076 — Cookset | 5999 | 33 | Compact camp cookware | C/C/R | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0305 | Cairnwell Travel 077 — Emergency food rations (pack) | 1699 | 32 | Packaged emergency ration assortment | C/R/Ra | 12 | new | equipment | Not required | Tier 1; parcel; grocery tax | — |
+| SKU-0306 | Summitmere Camp 077 — Emergency food rations (pack) | 2199 | 32 | Packaged emergency ration assortment | C/R/Ra | 12 | new | equipment | Not required | Tier 1; parcel; grocery tax | — |
+| SKU-0307 | Wildfen Reserve 077 — Emergency food rations (pack) | 2799 | 32 | Packaged emergency ration assortment | C/R/Ra | 12 | new | equipment | Not required | Tier 1; parcel; grocery tax | — |
+| SKU-0309 | Summitmere Pantry 078 — Canned food (case) | 1699 | 192 | Case of twelve standard cans | C/R/Ra | 12 | new | equipment | Not required | Tier 1; parcel; grocery tax | — |
+| SKU-0310 | Wildfen Family 078 — Canned food (case) | 2199 | 192 | Case of twelve standard cans | C/R/Ra | 12 | new | equipment | Not required | Tier 1; parcel; grocery tax | — |
+| SKU-0311 | Trailforge Reserve 078 — Canned food (case) | 2799 | 192 | Case of twelve standard cans | C/R/Ra | 12 | new | equipment | Not required | Tier 1; parcel; grocery tax | — |
+| SKU-0313 | Wildfen Trail 079 — Compass | 1899 | 2 | Baseplate compass | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0314 | Trailforge Pocket 079 — Compass | 2699 | 2 | Baseplate compass | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0315 | Pineward Mapcase 079 — Compass | 3699 | 2 | Baseplate compass | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0317 | Trailforge Road 080 — Paper map set (regional) | 1199 | 8 | Regional printed map set | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0318 | Pineward Trail 080 — Paper map set (regional) | 1699 | 8 | Regional printed map set | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0319 | Cairnwell County 080 — Paper map set (regional) | 2299 | 8 | Regional printed map set | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0321 | Pineward Trail 081 — Handheld GPS | 12999 | 8 | Battery-powered handheld navigation device | C/Ra/U | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0322 | Cairnwell Travel 081 — Handheld GPS | 18999 | 8 | Battery-powered handheld navigation device | C/Ra/U | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0323 | Summitmere Field 081 — Handheld GPS | 25999 | 8 | Battery-powered handheld navigation device | C/Ra/U | 3 | new | equipment | Not required | Tier 3; parcel; general tax | — |
+| SKU-0329 | Summitmere Camp 083 — Fire starter kit and lighter | 1199 | 4 | Packaged fire-starting supplies | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0330 | Wildfen Trail 083 — Fire starter kit and lighter | 1499 | 4 | Packaged fire-starting supplies | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0331 | Trailforge Cabin 083 — Fire starter kit and lighter | 1899 | 4 | Packaged fire-starting supplies | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0333 | Wildfen Drizzle 084 — Rain jacket | 5299 | 11 | Packable rain shell | C/C/R | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0334 | Trailforge Trail 084 — Rain jacket | 7899 | 12 | Packable rain shell | C/C/R | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0335 | Pineward Storm 084 — Rain jacket | 10999 | 12 | Packable rain shell | C/C/R | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0337 | Trailforge Trail 085 — Hiking boots | 9399 | 45 | Pair of hiking boots | C/C/R | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0338 | Pineward Ridge 085 — Hiking boots | 11999 | 48 | Pair of hiking boots | C/C/R | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0339 | Cairnwell Woodland 085 — Hiking boots | 15999 | 50 | Pair of hiking boots | C/C/R | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0341 | Pineward Frost 086 — Winter coat | 9999 | 45 | Insulated winter coat | C/C/R | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0342 | Cairnwell Cabin 086 — Winter coat | 13999 | 48 | Insulated winter coat | C/C/R | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0343 | Summitmere Trail 086 — Winter coat | 18999 | 50 | Insulated winter coat | C/C/R | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0345 | Cairnwell Cabin 087 — Wool blanket | 4699 | 60 | Full-size wool blanket | C/C/R | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0346 | Summitmere Camp 087 — Wool blanket | 6099 | 64 | Full-size wool blanket | C/C/R | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0347 | Wildfen Hearth 087 — Wool blanket | 7799 | 67 | Full-size wool blanket | C/C/R | 6 | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0349 | Summitmere Pond 088 — Fishing kit | 2499 | 16 | Compact fishing tackle kit | C/C/C | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
 
 ### SKU-0350 – SKU-EQ-079
 
-| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Group |
-|---|---|---|---|---|---|---|---|
-| SKU-0350 | Wildfen Creek 088 — Fishing kit | 3399 | 16 | Compact fishing tackle kit | C/C/C | 12 | 1 |
-| SKU-0351 | Trailforge Lake 088 — Fishing kit | 4499 | 16 | Compact fishing tackle kit | C/C/C | 12 | 1 |
-| SKU-0562 | Wildfen Trade 141 — Salt or spice supply | 1799 | 32 | Packaged salt and spices | C/C/C | 12 | 16 |
-| TL-0067 | Trailforge 1-1/2 lb camp hatchet | 3999 | 32 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 37 |
-| TL-0068 | Trailforge 3-1/2 lb felling axe | 7499 | 80 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 40 |
-| TL-0069 | Trailforge 8-inch folding pruning saw | 2999 | 14 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 37 |
-| TL-0070 | Trailforge 21-inch bow saw | 3499 | 30 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 37 |
-| TL-0071 | Trailforge compact entrenching shovel | 3999 | 48 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 37 |
-| TL-0072 | Trailforge outdoor multitool | 5999 | 12 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 40 |
-| TL-0074 | Trailforge field sewing repair kit | 1799 | 10 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 38 |
-| TL-0075 | Trailforge camp cordage repair kit | 2299 | 20 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 38 |
-| TL-0076 | Trailforge hand-crank wood auger | 5499 | 64 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 40 |
-| TL-0077 | Trailforge 24-inch splitting maul | 6499 | 112 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 40 |
-| TL-0078 | Trailforge folding camp tool roll | 3499 | 24 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | 38 |
-| SKU-EQ-045 | Rope 15 m | 2750 | 32 | Approximately 50 ft utility rope | C/C/R | 3 | 51 |
-| SKU-EQ-067 | Backpack 40 L | 12000 | 48 | Approximately 40 L backpack | C/C/R | 3 | 51 |
-| SKU-EQ-068 | Tent, two person | 32500 | 52 | Two-person three-season tent, packaged | C/C/R | 3 | 51 |
-| SKU-EQ-069 | Sleeping bag | 11500 | 48 | General three-season sleeping bag | C/C/R | 3 | 51 |
-| SKU-EQ-070 | Sleeping pad | 6250 | 20 | Single-person sleeping pad | C/C/R | 3 | 51 |
-| SKU-EQ-074 | Camp stove | 5250 | 12 | Portable camp stove without fuel | C/R/Ra | 3 | 51 |
-| SKU-EQ-079 | Compass | 3250 | 2 | Baseplate compass | C/C/R | 3 | 51 |
+| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Condition | Item type | GM approval | Optional purchase terms | Special notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| SKU-0350 | Wildfen Creek 088 — Fishing kit | 3399 | 16 | Compact fishing tackle kit | C/C/C | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0351 | Trailforge Lake 088 — Fishing kit | 4499 | 16 | Compact fishing tackle kit | C/C/C | 12 | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0562 | Wildfen Trade 141 — Salt or spice supply | 1799 | 32 | Packaged salt and spices | C/C/C | 12 | new | equipment | Not required | Tier 1; parcel; grocery tax | — |
+| TL-0067 | Trailforge 1-1/2 lb camp hatchet | 3999 | 32 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 1; parcel; general tax | F17 tool adequacy/condition only; durable equipment; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0068 | Trailforge 3-1/2 lb felling axe | 7499 | 80 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 2; parcel; general tax | F17 tool adequacy/condition only; durable equipment; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0069 | Trailforge 8-inch folding pruning saw | 2999 | 14 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 1; parcel; general tax | F17 tool adequacy/condition only; durable equipment; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0070 | Trailforge 21-inch bow saw | 3499 | 30 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 1; parcel; general tax | F17 tool adequacy/condition only; durable equipment; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0071 | Trailforge compact entrenching shovel | 3999 | 48 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 1; parcel; general tax | F17 tool adequacy/condition only; durable equipment; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0072 | Trailforge outdoor multitool | 5999 | 12 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 2; parcel; general tax | F17 tool adequacy/condition only; durable equipment; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0074 | Trailforge field sewing repair kit | 1799 | 10 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 1; parcel; general tax | F17 tool adequacy/condition only; multi-component kit; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0075 | Trailforge camp cordage repair kit | 2299 | 20 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 1; parcel; general tax | F17 tool adequacy/condition only; multi-component kit; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0076 | Trailforge hand-crank wood auger | 5499 | 64 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 2; parcel; general tax | F17 tool adequacy/condition only; durable equipment; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0077 | Trailforge 24-inch splitting maul | 6499 | 112 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 2; parcel; general tax | F17 tool adequacy/condition only; durable equipment; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| TL-0078 | Trailforge folding camp tool roll | 3499 | 24 | One retail unit or named set; contents limited to the product description | C/R/Ra | 8 | new | equipment | Not required | Tier 1; parcel; general tax | F17 tool adequacy/condition only; multi-component kit; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| SKU-EQ-045 | Rope 15 m | 2750 | 32 | Approximately 50 ft utility rope | C/C/R | 3 | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-067 | Backpack 40 L | 12000 | 48 | Approximately 40 L backpack | C/C/R | 3 | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-068 | Tent, two person | 32500 | 52 | Two-person three-season tent, packaged | C/C/R | 3 | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-069 | Sleeping bag | 11500 | 48 | General three-season sleeping bag | C/C/R | 3 | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-070 | Sleeping pad | 6250 | 20 | Single-person sleeping pad | C/C/R | 3 | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-074 | Camp stove | 5250 | 12 | Portable camp stove without fuel | C/R/Ra | 3 | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-079 | Compass | 3250 | 2 | Baseplate compass | C/C/R | 3 | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
 
 
 ## Vitalis Medical Supply
@@ -3153,179 +950,179 @@ Confirm local stock and access. Use the product ID to identify the same item acr
 
 ### SKU-0218 – EXP-0073
 
-| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Group |
-|---|---|---|---|---|---|---|---|
-| SKU-0218 | Meridian Field Travel 055 — First aid kit | 4299 | 24 | General household or field first aid kit | C/R/Ra | — | 1 |
-| SKU-0219 | Bastion Works Field 055 — First aid kit | 5699 | 24 | General household or field first aid kit | C/R/Ra | — | 2 |
-| SKU-0220 | Alderwick Workplace 055 — First aid kit | 6899 | 24 | General household or field first aid kit | C/R/Ra | — | 2 |
-| SKU-0221 | Meridian Field Basic 056 — Trauma kit | 7399 | 32 | Packaged trauma supplies | R/R/Ra | — | 8 |
-| SKU-0222 | Bastion Works Standard 056 — Trauma kit | 9999 | 32 | Packaged trauma supplies | R/R/Ra | — | 8 |
-| SKU-0223 | Clearwatch Field 056 — Trauma kit | 13999 | 32 | Packaged trauma supplies | R/R/Ra | — | 8 |
-| SKU-0224 | Northvale Consumer Workplace 056 — Trauma kit | 16999 | 32 | Packaged trauma supplies | R/R/Ra | — | 8 |
-| SKU-0225 | Bastion Works Home 057 — Bandage and dressing set | 1199 | 8 | Assorted dressings | C/R/Ra | — | 1 |
-| SKU-0226 | Clearwatch Travel 057 — Bandage and dressing set | 1699 | 8 | Assorted dressings | C/R/Ra | — | 1 |
-| SKU-0227 | Fieldhaven Field 057 — Bandage and dressing set | 2299 | 8 | Assorted dressings | C/R/Ra | — | 1 |
-| SKU-0238 | Meridian Field Practice 060 — Stethoscope and thermometer | 5099 | 8 | Basic assessment instruments | R/R/Ra | — | 8 |
-| SKU-0239 | Bastion Works Clinic 060 — Stethoscope and thermometer | 7199 | 8 | Basic assessment instruments | R/R/Ra | — | 8 |
-| SKU-0240 | Alderwick Service 060 — Stethoscope and thermometer | 9099 | 8 | Basic assessment instruments | R/R/Ra | — | 8 |
-| SKU-EQ-055 | First aid kit | 5000 | 24 | General household or field first aid kit | C/R/Ra | — | 53 |
-| SKU-EQ-056 | Trauma kit | 12000 | 32 | Packaged trauma supplies | R/R/Ra | — | 54 |
-| SKU-EQ-057 | Bandage and dressing set | 2000 | 8 | Assorted dressings | C/R/Ra | — | 56 |
-| SKU-EQ-060 | Stethoscope and thermometer | 6250 | 8 | Basic assessment instruments | R/R/Ra | — | 52 |
-| EXP-0001 | Digital thermometer | 1299 | 3 | 1 digital thermometer | C/C | — | 69 |
-| EXP-0002 | Manual blood pressure cuff | 3499 | 16 | 1 manual blood pressure cuff | C/Ra | — | 70 |
-| EXP-0003 | Examination gloves, box of 100 | 1299 | 16 | 1 box of 100 gloves | C/C | — | 69 |
-| EXP-0004 | Sterile gauze pads, pack of 25 | 899 | 5 | 1 pack of 25 gauze pads | C/C | — | 69 |
-| EXP-0005 | Medical examination light | 11999 | 96 | 1 examination light | C/Ra | — | 70 |
-| EXP-0006 | Patient transfer board | 7999 | 64 | 1 transfer board | C/C | — | 69 |
-| EXP-0007 | Clinical storage cabinet | 24999 | 640 | 1 clinical cabinet | C/Ra | — | 71 |
-| EXP-0008 | Disposable examination gowns, pack of 10 | 1999 | 24 | 1 pack of 10 gowns | C/C | — | 69 |
-| SKU-0261 | Pineward Travel 066 — Water purification tablets | 1099 | 1 | Packaged water treatment tablets | C/C/R | — | 1 |
-| SKU-0262 | Cairnwell Camp 066 — Water purification tablets | 1399 | 1 | Packaged water treatment tablets | C/C/R | — | 1 |
-| SKU-0263 | Summitmere Reserve 066 — Water purification tablets | 1599 | 1 | Packaged water treatment tablets | C/C/R | — | 1 |
-| SKU-0264 | Northvale Consumer Field 066 — Water purification tablets | 1899 | 1 | Packaged water treatment tablets | C/C/R | — | 1 |
-| SKU-EQ-066 | Water purification tablets | 1500 | 1 | Packaged water treatment tablets | C/C/R | — | 51 |
-| SKU-EQ-061 | Pulse oximeter | 3500 | 2 | Battery-powered fingertip instrument | C/R/Ra | — | 51 |
-| EXP-0070 | Digital blood pressure monitor | 4999 | 18 | one upper-arm monitor | C/Ra | — | 70 |
-| EXP-0071 | Stethoscope | 2999 | 7 | one dual-head instrument | C/Ra | — | 70 |
-| EXP-0072 | Penlight | 699 | 2 | one examination light | C/C | — | 69 |
-| EXP-0073 | Reflex hammer | 899 | 4 | one instrument | C/Ra | — | 70 |
+| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Condition | Item type | GM approval | Optional purchase terms | Special notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| SKU-0218 | Meridian Field Travel 055 — First aid kit | 4299 | 24 | General household or field first aid kit | C/R/Ra | — | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0219 | Bastion Works Field 055 — First aid kit | 5699 | 24 | General household or field first aid kit | C/R/Ra | — | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0220 | Alderwick Workplace 055 — First aid kit | 6899 | 24 | General household or field first aid kit | C/R/Ra | — | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0221 | Meridian Field Basic 056 — Trauma kit | 7399 | 32 | Packaged trauma supplies | R/R/Ra | — | new | equipment | Required | Tier 2; parcel; general tax | — |
+| SKU-0222 | Bastion Works Standard 056 — Trauma kit | 9999 | 32 | Packaged trauma supplies | R/R/Ra | — | new | equipment | Required | Tier 2; parcel; general tax | — |
+| SKU-0223 | Clearwatch Field 056 — Trauma kit | 13999 | 32 | Packaged trauma supplies | R/R/Ra | — | new | equipment | Required | Tier 2; parcel; general tax | — |
+| SKU-0224 | Northvale Consumer Workplace 056 — Trauma kit | 16999 | 32 | Packaged trauma supplies | R/R/Ra | — | new | equipment | Required | Tier 2; parcel; general tax | — |
+| SKU-0225 | Bastion Works Home 057 — Bandage and dressing set | 1199 | 8 | Assorted dressings | C/R/Ra | — | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0226 | Clearwatch Travel 057 — Bandage and dressing set | 1699 | 8 | Assorted dressings | C/R/Ra | — | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0227 | Fieldhaven Field 057 — Bandage and dressing set | 2299 | 8 | Assorted dressings | C/R/Ra | — | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0238 | Meridian Field Practice 060 — Stethoscope and thermometer | 5099 | 8 | Basic assessment instruments | R/R/Ra | — | new | equipment | Required | Tier 2; parcel; general tax | — |
+| SKU-0239 | Bastion Works Clinic 060 — Stethoscope and thermometer | 7199 | 8 | Basic assessment instruments | R/R/Ra | — | new | equipment | Required | Tier 2; parcel; general tax | — |
+| SKU-0240 | Alderwick Service 060 — Stethoscope and thermometer | 9099 | 8 | Basic assessment instruments | R/R/Ra | — | new | equipment | Required | Tier 2; parcel; general tax | — |
+| SKU-EQ-055 | First aid kit | 5000 | 24 | General household or field first aid kit | C/R/Ra | — | new | equipment | Not required | parcel; general tax | multi-component kit; F17 condition |
+| SKU-EQ-056 | Trauma kit | 12000 | 32 | Packaged trauma supplies | R/R/Ra | — | new | equipment | Required | parcel; general tax | multi-component kit; F17 condition |
+| SKU-EQ-057 | Bandage and dressing set | 2000 | 8 | Assorted dressings | C/R/Ra | — | new | equipment | Not required | parcel; general tax | Consumable: sealed/opened/spent |
+| SKU-EQ-060 | Stethoscope and thermometer | 6250 | 8 | Basic assessment instruments | R/R/Ra | — | new | equipment | Required | parcel; general tax | durable equipment; F17 condition |
+| EXP-0001 | Digital thermometer | 1299 | 3 | 1 digital thermometer | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0002 | Manual blood pressure cuff | 3499 | 16 | 1 manual blood pressure cuff | C/Ra | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (clinical specialist); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0003 | Examination gloves, box of 100 | 1299 | 16 | 1 box of 100 gloves | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0004 | Sterile gauze pads, pack of 25 | 899 | 5 | 1 pack of 25 gauze pads | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0005 | Medical examination light | 11999 | 96 | 1 examination light | C/Ra | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (clinical specialist); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0006 | Patient transfer board | 7999 | 64 | 1 transfer board | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0007 | Clinical storage cabinet | 24999 | 640 | 1 clinical cabinet | C/Ra | — | — | bulky equipment | Required | heavy parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (clinical specialist); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0008 | Disposable examination gowns, pack of 10 | 1999 | 24 | 1 pack of 10 gowns | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| SKU-0261 | Pineward Travel 066 — Water purification tablets | 1099 | 1 | Packaged water treatment tablets | C/C/R | — | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0262 | Cairnwell Camp 066 — Water purification tablets | 1399 | 1 | Packaged water treatment tablets | C/C/R | — | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0263 | Summitmere Reserve 066 — Water purification tablets | 1599 | 1 | Packaged water treatment tablets | C/C/R | — | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0264 | Northvale Consumer Field 066 — Water purification tablets | 1899 | 1 | Packaged water treatment tablets | C/C/R | — | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-EQ-066 | Water purification tablets | 1500 | 1 | Packaged water treatment tablets | C/C/R | — | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-061 | Pulse oximeter | 3500 | 2 | Battery-powered fingertip instrument | C/R/Ra | — | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
+| EXP-0070 | Digital blood pressure monitor | 4999 | 18 | one upper-arm monitor | C/Ra | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (clinical specialist); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0071 | Stethoscope | 2999 | 7 | one dual-head instrument | C/Ra | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (clinical specialist); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0072 | Penlight | 699 | 2 | one examination light | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0073 | Reflex hammer | 899 | 4 | one instrument | C/Ra | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (clinical specialist); Packaging weight unverified; Check era availability, seller stock and access |
 
 ### EXP-0074 – EXP-0108
 
-| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Group |
-|---|---|---|---|---|---|---|---|
-| EXP-0074 | Clinical scale | 12999 | 160 | one platform scale | C/Ra | — | 70 |
-| EXP-0075 | Height measuring stand | 8999 | 96 | one stand | C/C | — | 69 |
-| EXP-0076 | Peak flow meter | 1999 | 4 | one meter | C/Ra | — | 70 |
-| EXP-0077 | Otoscope | 5999 | 8 | one handheld instrument | C/Ra | — | 70 |
-| EXP-0078 | Vision screening chart | 1299 | 3 | one wall chart | C/Ra | — | 70 |
-| EXP-0079 | Medical tape measure | 499 | 1 | one flexible tape | C/C | — | 69 |
-| EXP-0080 | Noncontact thermometer | 3499 | 6 | one infrared unit | C/C | — | 69 |
-| EXP-0081 | Nonadherent dressing | 1299 | 6 | box of 20 | C/C | — | 69 |
-| EXP-0082 | Transparent film dressing | 1599 | 4 | box of 10 | C/C | — | 69 |
-| EXP-0083 | Hydrocolloid dressing | 1899 | 5 | box of 10 | C/C | — | 69 |
-| EXP-0084 | Elastic compression bandage | 699 | 4 | one 4-inch roll | C/C | — | 69 |
-| EXP-0085 | Medical adhesive tape | 899 | 5 | pack of 4 rolls | C/C | — | 69 |
-| EXP-0086 | Triangular bandage | 499 | 2 | one wrapped bandage | C/C | — | 69 |
-| EXP-0087 | Absorbent abdominal pad | 1299 | 10 | pack of 10 | C/C | — | 69 |
-| EXP-0088 | Saline wound wash | 799 | 9 | one 7-ounce spray | C/C | — | 69 |
-| EXP-0089 | Cotton applicators | 599 | 4 | box of 100 | C/C | — | 69 |
-| EXP-0090 | Finger dressing | 499 | 2 | pack of 10 | C/C | — | 69 |
-| EXP-0091 | Tubular retention net | 1199 | 4 | one roll | C/C | — | 69 |
-| EXP-0092 | Adhesive closure strips | 799 | 1 | pack of 30 | C/C | — | 69 |
-| EXP-0093 | Procedure masks | 899 | 7 | box of 50 | C/C | — | 69 |
-| EXP-0094 | Face shield | 499 | 3 | one reusable shield | C/C | — | 69 |
-| EXP-0095 | Protective eyewear | 999 | 4 | one pair | C/C | — | 69 |
-| EXP-0096 | Disposable shoe covers | 1499 | 16 | box of 100 | C/C | — | 69 |
-| EXP-0097 | Disposable hair covers | 999 | 8 | box of 100 | C/C | — | 69 |
-| EXP-0098 | Hand sanitizer | 699 | 18 | one 16-fluid-ounce bottle | C/C | — | 69 |
-| EXP-0099 | Surface disinfectant wipes | 999 | 24 | one 75-count tub | C/C | — | 69 |
-| EXP-0100 | Biohazard waste bags | 1999 | 32 | pack of 50 | C/Ra | — | 70 |
-| EXP-0101 | Sharps disposal container | 899 | 12 | one 1-quart container | C/Ra | — | 70 |
-| EXP-0102 | Disposable apron | 1299 | 16 | pack of 25 | C/C | — | 69 |
-| EXP-0103 | Instrument cleaning brush | 499 | 2 | one brush | C/C | — | 69 |
-| EXP-0104 | Hand soap dispenser | 1999 | 18 | one wall dispenser | C/C | — | 69 |
-| EXP-0105 | Adjustable walking cane | 2499 | 18 | one cane | C/C | — | 69 |
-| EXP-0106 | Forearm crutches | 6999 | 64 | one pair | C/C | — | 69 |
-| EXP-0107 | Underarm crutches | 4999 | 64 | one pair | C/C | — | 69 |
-| EXP-0108 | Folding walker | 7999 | 104 | one walker | C/C | — | 69 |
+| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Condition | Item type | GM approval | Optional purchase terms | Special notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| EXP-0074 | Clinical scale | 12999 | 160 | one platform scale | C/Ra | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (clinical specialist); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0075 | Height measuring stand | 8999 | 96 | one stand | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0076 | Peak flow meter | 1999 | 4 | one meter | C/Ra | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (clinical specialist); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0077 | Otoscope | 5999 | 8 | one handheld instrument | C/Ra | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (clinical specialist); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0078 | Vision screening chart | 1299 | 3 | one wall chart | C/Ra | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (clinical specialist); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0079 | Medical tape measure | 499 | 1 | one flexible tape | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0080 | Noncontact thermometer | 3499 | 6 | one infrared unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0081 | Nonadherent dressing | 1299 | 6 | box of 20 | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0082 | Transparent film dressing | 1599 | 4 | box of 10 | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0083 | Hydrocolloid dressing | 1899 | 5 | box of 10 | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0084 | Elastic compression bandage | 699 | 4 | one 4-inch roll | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0085 | Medical adhesive tape | 899 | 5 | pack of 4 rolls | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0086 | Triangular bandage | 499 | 2 | one wrapped bandage | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0087 | Absorbent abdominal pad | 1299 | 10 | pack of 10 | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0088 | Saline wound wash | 799 | 9 | one 7-ounce spray | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0089 | Cotton applicators | 599 | 4 | box of 100 | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0090 | Finger dressing | 499 | 2 | pack of 10 | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0091 | Tubular retention net | 1199 | 4 | one roll | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0092 | Adhesive closure strips | 799 | 1 | pack of 30 | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0093 | Procedure masks | 899 | 7 | box of 50 | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0094 | Face shield | 499 | 3 | one reusable shield | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0095 | Protective eyewear | 999 | 4 | one pair | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0096 | Disposable shoe covers | 1499 | 16 | box of 100 | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0097 | Disposable hair covers | 999 | 8 | box of 100 | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0098 | Hand sanitizer | 699 | 18 | one 16-fluid-ounce bottle | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0099 | Surface disinfectant wipes | 999 | 24 | one 75-count tub | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0100 | Biohazard waste bags | 1999 | 32 | pack of 50 | C/Ra | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (clinical specialist); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0101 | Sharps disposal container | 899 | 12 | one 1-quart container | C/Ra | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (clinical specialist); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0102 | Disposable apron | 1299 | 16 | pack of 25 | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0103 | Instrument cleaning brush | 499 | 2 | one brush | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0104 | Hand soap dispenser | 1999 | 18 | one wall dispenser | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0105 | Adjustable walking cane | 2499 | 18 | one cane | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0106 | Forearm crutches | 6999 | 64 | one pair | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0107 | Underarm crutches | 4999 | 64 | one pair | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0108 | Folding walker | 7999 | 104 | one walker | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
 
 ### EXP-0109 – EXP-0144
 
-| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Group |
-|---|---|---|---|---|---|---|---|
-| EXP-0109 | Four-wheel rollator | 15999 | 272 | one rollator | C/C | — | 69 |
-| EXP-0110 | Transport wheelchair | 22999 | 352 | one chair | C/C | — | 85 |
-| EXP-0111 | Manual wheelchair | 32999 | 576 | one chair | C/C | — | 85 |
-| EXP-0112 | Wheelchair cushion | 3999 | 32 | one cushion | C/C | — | 69 |
-| EXP-0113 | Transfer belt | 1999 | 8 | one belt | C/C | — | 69 |
-| EXP-0114 | Bedside commode | 8999 | 224 | one commode | C/C | — | 69 |
-| EXP-0115 | Shower chair | 5999 | 112 | one chair | C/C | — | 69 |
-| EXP-0116 | Raised toilet seat | 3999 | 48 | one seat | C/C | — | 69 |
-| EXP-0117 | Examination table | 64999 | 1760 | one table | C/Ra | — | 86 |
-| EXP-0118 | Rolling examination stool | 8999 | 208 | one stool | C/C | — | 69 |
-| EXP-0119 | Instrument trolley | 14999 | 352 | one cart | C/Ra | — | 87 |
-| EXP-0120 | Privacy screen | 12999 | 256 | one folding screen | C/C | — | 69 |
-| EXP-0121 | IV pole | 6999 | 144 | one stand | C/Ra | — | 70 |
-| EXP-0122 | Overbed table | 11999 | 320 | one table | C/C | — | 88 |
-| EXP-0123 | Bedside locker | 18999 | 480 | one cabinet | C/C | — | 88 |
-| EXP-0124 | Step stool | 3999 | 96 | one nonslip stool | C/C | — | 69 |
-| EXP-0125 | Wall glove dispenser | 1999 | 24 | one holder | C/C | — | 69 |
-| EXP-0126 | Linen hamper | 7999 | 144 | one hamper | C/C | — | 69 |
-| EXP-0127 | Medical supply organizer | 4999 | 80 | one organizer | C/C | — | 69 |
-| EXP-0128 | Patient chair | 19999 | 400 | one chair | C/C | — | 88 |
-| EXP-0129 | Resistance exercise band | 899 | 5 | one medium band | C/C | — | 69 |
-| EXP-0130 | Therapy putty | 999 | 5 | one 4-ounce tub | C/C | — | 69 |
-| EXP-0131 | Hand exercise ball | 699 | 4 | one ball | C/C | — | 69 |
-| EXP-0132 | Balance cushion | 2499 | 32 | one cushion | C/C | — | 69 |
-| EXP-0133 | Foam exercise roller | 1999 | 16 | one roller | C/C | — | 69 |
-| EXP-0134 | Reusable cold pack | 899 | 16 | one pack | C/C | — | 69 |
-| EXP-0135 | Reusable heat pack | 1299 | 24 | one pack | C/C | — | 69 |
-| EXP-0136 | Ankle support sleeve | 1499 | 4 | one sleeve | C/C | — | 69 |
-| EXP-0137 | Wrist support brace | 1999 | 6 | one brace | C/C | — | 69 |
-| EXP-0138 | Knee support sleeve | 2499 | 8 | one sleeve | C/C | — | 69 |
-| EXP-0140 | Finger splint | 699 | 1 | one splint | C/C | — | 69 |
-| EXP-0141 | Disposable bed underpads | 1499 | 32 | pack of 25 | C/C | — | 69 |
-| EXP-0142 | Wash basin | 599 | 8 | one basin | C/C | — | 69 |
-| EXP-0143 | Patient drinking cup | 699 | 4 | one lidded cup | C/C | — | 69 |
-| EXP-0144 | Emesis basin | 499 | 3 | one basin | C/C | — | 69 |
+| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Condition | Item type | GM approval | Optional purchase terms | Special notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| EXP-0109 | Four-wheel rollator | 15999 | 272 | one rollator | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0110 | Transport wheelchair | 22999 | 352 | one chair | C/C | — | — | bulky equipment | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0111 | Manual wheelchair | 32999 | 576 | one chair | C/C | — | — | bulky equipment | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0112 | Wheelchair cushion | 3999 | 32 | one cushion | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0113 | Transfer belt | 1999 | 8 | one belt | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0114 | Bedside commode | 8999 | 224 | one commode | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0115 | Shower chair | 5999 | 112 | one chair | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0116 | Raised toilet seat | 3999 | 48 | one seat | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0117 | Examination table | 64999 | 1760 | one table | C/Ra | — | — | facility asset; not installed | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Availability proposed (clinical exception); Packaging weight unverified; Check era availability, seller stock and access, installation and capacity |
+| EXP-0118 | Rolling examination stool | 8999 | 208 | one stool | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0119 | Instrument trolley | 14999 | 352 | one cart | C/Ra | — | — | facility asset; not installed | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (clinical exception); Packaging weight unverified; Check era availability, seller stock and access, installation and capacity |
+| EXP-0120 | Privacy screen | 12999 | 256 | one folding screen | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0121 | IV pole | 6999 | 144 | one stand | C/Ra | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (clinical specialist); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0122 | Overbed table | 11999 | 320 | one table | C/C | — | — | facility asset; not installed | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (ordinary furniture exception); Packaging weight unverified; Check era availability, seller stock and access, installation and capacity |
+| EXP-0123 | Bedside locker | 18999 | 480 | one cabinet | C/C | — | — | facility asset; not installed | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (ordinary furniture exception); Packaging weight unverified; Check era availability, seller stock and access, installation and capacity |
+| EXP-0124 | Step stool | 3999 | 96 | one nonslip stool | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0125 | Wall glove dispenser | 1999 | 24 | one holder | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0126 | Linen hamper | 7999 | 144 | one hamper | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0127 | Medical supply organizer | 4999 | 80 | one organizer | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0128 | Patient chair | 19999 | 400 | one chair | C/C | — | — | facility asset; not installed | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (ordinary furniture exception); Packaging weight unverified; Check era availability, seller stock and access, installation and capacity |
+| EXP-0129 | Resistance exercise band | 899 | 5 | one medium band | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0130 | Therapy putty | 999 | 5 | one 4-ounce tub | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0131 | Hand exercise ball | 699 | 4 | one ball | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0132 | Balance cushion | 2499 | 32 | one cushion | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0133 | Foam exercise roller | 1999 | 16 | one roller | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0134 | Reusable cold pack | 899 | 16 | one pack | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0135 | Reusable heat pack | 1299 | 24 | one pack | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0136 | Ankle support sleeve | 1499 | 4 | one sleeve | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0137 | Wrist support brace | 1999 | 6 | one brace | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0138 | Knee support sleeve | 2499 | 8 | one sleeve | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0140 | Finger splint | 699 | 1 | one splint | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0141 | Disposable bed underpads | 1499 | 32 | pack of 25 | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0142 | Wash basin | 599 | 8 | one basin | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0143 | Patient drinking cup | 699 | 4 | one lidded cup | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0144 | Emesis basin | 499 | 3 | one basin | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
 
 ### EXP-0145 – EXP-0179
 
-| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Group |
-|---|---|---|---|---|---|---|---|
-| EXP-0145 | Reusable bedpan | 1499 | 16 | one bedpan | C/C | — | 69 |
-| EXP-0146 | Disposable washcloths | 999 | 12 | pack of 50 | C/C | — | 69 |
-| EXP-0147 | Pill organizer | 699 | 4 | one seven-day organizer | C/C | — | 69 |
-| EXP-0148 | Pill splitter | 599 | 2 | one splitter | C/C | — | 69 |
-| EXP-0149 | Pill crusher | 899 | 4 | one crusher | C/C | — | 69 |
-| EXP-0150 | Medical identification bracelet | 999 | 2 | one bracelet | C/C | — | 69 |
-| EXP-0151 | Patient positioning wedge | 3999 | 48 | one foam wedge | C/C | — | 69 |
-| EXP-0152 | Waterproof mattress protector | 2999 | 32 | one twin-size cover | C/C | — | 69 |
-| EXP-0153 | CPR face shield | 499 | 1 | one sealed shield | C/C | — | 69 |
-| EXP-0154 | CPR pocket mask | 1299 | 4 | one mask with case | C/C | — | 69 |
-| EXP-0155 | Emergency blanket | 399 | 2 | one foil blanket | C/C | — | 69 |
-| EXP-0156 | Trauma shears | 899 | 3 | one pair | C/Ra | — | 70 |
-| EXP-0157 | Emergency stretcher | 18999 | 256 | one folding stretcher | C/Ra | — | 70 |
-| EXP-0158 | Rescue litter | 49999 | 480 | one basket litter | C/Ra | — | 89 |
-| EXP-0159 | Emergency eyewash bottle | 1299 | 20 | one 16-fluid-ounce bottle | C/C | — | 69 |
-| EXP-0160 | Instant cold pack | 399 | 6 | one pack | C/C | — | 69 |
-| EXP-0161 | Burn dressing | 999 | 5 | one sealed dressing | C/C | — | 69 |
-| EXP-0162 | First aid cabinet | 8999 | 128 | one empty cabinet | C/C | — | 69 |
-| EXP-0163 | First aid refill pouch | 2499 | 20 | one assorted dressing pouch | C/C | — | 69 |
-| EXP-0164 | Emergency equipment bag | 5999 | 48 | one empty bag | C/C | — | 69 |
-| EXP-0165 | Disposable examination table paper | 1499 | 48 | pack of 3 rolls | C/C | — | 69 |
-| EXP-0166 | Specimen collection cup | 999 | 12 | pack of 25 | C/Ra | — | 70 |
-| EXP-0167 | Disposable measuring cup | 799 | 8 | pack of 50 | C/C | — | 69 |
-| EXP-0168 | Tongue depressors | 699 | 16 | box of 100 | C/C | — | 69 |
-| EXP-0169 | Disposable medicine cups | 699 | 6 | pack of 100 | C/C | — | 69 |
-| EXP-0170 | Medical instrument tray | 1299 | 12 | one stainless tray | C/Ra | — | 70 |
-| EXP-0171 | Dressing forceps | 799 | 2 | one instrument | C/Ra | — | 70 |
-| EXP-0172 | Bandage scissors | 899 | 3 | one pair | C/C | — | 69 |
-| EXP-0173 | Disposable examination drape | 1499 | 24 | pack of 10 | C/C | — | 69 |
-| EXP-0174 | Clinical labels | 699 | 5 | roll of 250 | C/C | — | 69 |
-| EXP-0175 | Patient record clipboard | 999 | 12 | one clipboard | C/C | — | 69 |
-| EXP-0176 | Medical storage bin | 1299 | 16 | one bin | C/C | — | 69 |
-| EXP-0177 | Humidifier | 3999 | 48 | one tabletop unit | C/C | — | 69 |
-| EXP-0178 | Medication lockbox | 2999 | 48 | one locking box | C/C | — | 69 |
-| EXP-0179 | Bed assist rail | 5999 | 96 | one rail | C/C | — | 69 |
+| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Condition | Item type | GM approval | Optional purchase terms | Special notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| EXP-0145 | Reusable bedpan | 1499 | 16 | one bedpan | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0146 | Disposable washcloths | 999 | 12 | pack of 50 | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0147 | Pill organizer | 699 | 4 | one seven-day organizer | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0148 | Pill splitter | 599 | 2 | one splitter | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0149 | Pill crusher | 899 | 4 | one crusher | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0150 | Medical identification bracelet | 999 | 2 | one bracelet | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0151 | Patient positioning wedge | 3999 | 48 | one foam wedge | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0152 | Waterproof mattress protector | 2999 | 32 | one twin-size cover | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0153 | CPR face shield | 499 | 1 | one sealed shield | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0154 | CPR pocket mask | 1299 | 4 | one mask with case | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0155 | Emergency blanket | 399 | 2 | one foil blanket | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0156 | Trauma shears | 899 | 3 | one pair | C/Ra | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (clinical specialist); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0157 | Emergency stretcher | 18999 | 256 | one folding stretcher | C/Ra | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (clinical specialist); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0158 | Rescue litter | 49999 | 480 | one basket litter | C/Ra | — | — | bulky equipment | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (clinical specialist); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0159 | Emergency eyewash bottle | 1299 | 20 | one 16-fluid-ounce bottle | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0160 | Instant cold pack | 399 | 6 | one pack | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0161 | Burn dressing | 999 | 5 | one sealed dressing | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0162 | First aid cabinet | 8999 | 128 | one empty cabinet | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0163 | First aid refill pouch | 2499 | 20 | one assorted dressing pouch | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0164 | Emergency equipment bag | 5999 | 48 | one empty bag | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0165 | Disposable examination table paper | 1499 | 48 | pack of 3 rolls | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0166 | Specimen collection cup | 999 | 12 | pack of 25 | C/Ra | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (clinical specialist); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0167 | Disposable measuring cup | 799 | 8 | pack of 50 | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0168 | Tongue depressors | 699 | 16 | box of 100 | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0169 | Disposable medicine cups | 699 | 6 | pack of 100 | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0170 | Medical instrument tray | 1299 | 12 | one stainless tray | C/Ra | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (clinical specialist); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0171 | Dressing forceps | 799 | 2 | one instrument | C/Ra | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (clinical specialist); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0172 | Bandage scissors | 899 | 3 | one pair | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0173 | Disposable examination drape | 1499 | 24 | pack of 10 | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0174 | Clinical labels | 699 | 5 | roll of 250 | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0175 | Patient record clipboard | 999 | 12 | one clipboard | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0176 | Medical storage bin | 1299 | 16 | one bin | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0177 | Humidifier | 3999 | 48 | one tabletop unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0178 | Medication lockbox | 2999 | 48 | one locking box | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0179 | Bed assist rail | 5999 | 96 | one rail | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
 
 ### EXP-0180 – EXP-0190
 
-| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Group |
-|---|---|---|---|---|---|---|---|
-| EXP-0180 | Reaching aid | 1499 | 12 | one grabber | C/C | — | 69 |
-| EXP-0181 | Sock dressing aid | 1299 | 8 | one aid | C/C | — | 69 |
-| EXP-0182 | Long-handled shoehorn | 899 | 6 | one shoehorn | C/C | — | 69 |
-| EXP-0183 | Non-slip bath mat | 1499 | 24 | one mat | C/C | — | 69 |
-| EXP-0184 | Pill reminder timer | 1299 | 3 | one timer | C/C | — | 69 |
-| EXP-0185 | Medical alert pendant | 3999 | 3 | one local alarm pendant | C/C | — | 69 |
-| EXP-0186 | Reusable protective bib | 999 | 6 | one bib | C/C | — | 69 |
-| EXP-0187 | Adjustable bed tray | 3499 | 80 | one tray | C/C | — | 69 |
-| EXP-0188 | Reading magnifier | 1299 | 5 | one handheld magnifier | C/C | — | 69 |
-| EXP-0189 | Insulated specimen carrier | 3999 | 32 | one carrier | C/Ra | — | 70 |
-| EXP-0190 | Lockable medical transport case | 6999 | 80 | one empty case | C/Ra | — | 70 |
+| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Condition | Item type | GM approval | Optional purchase terms | Special notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| EXP-0180 | Reaching aid | 1499 | 12 | one grabber | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0181 | Sock dressing aid | 1299 | 8 | one aid | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0182 | Long-handled shoehorn | 899 | 6 | one shoehorn | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0183 | Non-slip bath mat | 1499 | 24 | one mat | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0184 | Pill reminder timer | 1299 | 3 | one timer | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0185 | Medical alert pendant | 3999 | 3 | one local alarm pendant | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0186 | Reusable protective bib | 999 | 6 | one bib | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0187 | Adjustable bed tray | 3499 | 80 | one tray | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0188 | Reading magnifier | 1299 | 5 | one handheld magnifier | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (consumer medical); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0189 | Insulated specimen carrier | 3999 | 32 | one carrier | C/Ra | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (clinical specialist); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0190 | Lockable medical transport case | 6999 | 80 | one empty case | C/Ra | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (clinical specialist); Packaging weight unverified; Check era availability, seller stock and access |
 
 
 ## Redline Auto Parts
@@ -3334,210 +1131,210 @@ Confirm local stock and access. Use the product ID to identify the same item acr
 
 ### TL-0040 – EXP-0217
 
-| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Group |
-|---|---|---|---|---|---|---|---|
-| TL-0040 | Axleford 3-ton jack stand pair | 6999 | 352 | One retail unit or named set; contents limited to the product description | C/R/Ra | — | 40 |
-| EXP-0009 | Engine oil, 5 quart jug | 2999 | 156 | 1 jug, 5 US qt | C/C | — | 72 |
-| EXP-0010 | Oil filter | 899 | 12 | 1 oil filter | C/C | — | 72 |
-| EXP-0011 | Cabin air filter | 1899 | 8 | 1 cabin air filter | C/C | — | 72 |
-| EXP-0013 | Coolant, one gallon | 1899 | 144 | 1 jug, 1 US gal | C/C | — | 72 |
-| EXP-0014 | Brake fluid, 12 fl oz | 799 | 14 | 1 bottle, 12 US fl oz | C/C | — | 72 |
-| EXP-0015 | Automotive fuse assortment | 999 | 4 | 1 assorted fuse kit | C/C | — | 72 |
-| EXP-0016 | Rubber floor mat set | 3999 | 96 | 1 vehicle floor mat set | C/C | — | 72 |
-| EXP-0191 | Synthetic engine oil — 0W-20 | 3299 | 154 | 5-quart jug | C/C | — | 72 |
-| EXP-0192 | Synthetic engine oil — 5W-30 | 3699 | 154 | 5-quart jug | C/C | — | 72 |
-| EXP-0193 | Synthetic engine oil — 10W-30 | 4099 | 154 | 5-quart jug | C/C | — | 72 |
-| EXP-0194 | Automatic transmission fluid — Dexron-type | 1099 | 32 | 1-quart bottle | C/C | — | 72 |
-| EXP-0195 | Automatic transmission fluid — Mercon-type | 1199 | 32 | 1-quart bottle | C/C | — | 72 |
-| EXP-0196 | Automatic transmission fluid — Multi-vehicle | 1399 | 32 | 1-quart bottle | C/C | — | 72 |
-| EXP-0197 | Gear oil — 75W-90 | 1499 | 32 | 1-quart bottle | C/C | — | 72 |
-| EXP-0198 | Gear oil — 80W-90 | 1699 | 32 | 1-quart bottle | C/C | — | 72 |
-| EXP-0199 | Gear oil — 75W-140 | 1899 | 32 | 1-quart bottle | C/C | — | 72 |
-| EXP-0200 | Windshield washer fluid — Summer | 499 | 140 | 1-gallon jug | C/C | — | 72 |
-| EXP-0201 | Windshield washer fluid — Winter | 599 | 140 | 1-gallon jug | C/C | — | 72 |
-| EXP-0202 | Power steering fluid — Conventional | 899 | 32 | 1-quart bottle | C/C | — | 72 |
-| EXP-0203 | Power steering fluid — Synthetic | 999 | 32 | 1-quart bottle | C/C | — | 72 |
-| EXP-0204 | Multipurpose grease — Lithium | 799 | 16 | 14-ounce cartridge | C/C | — | 72 |
-| EXP-0205 | Multipurpose grease — Marine | 899 | 16 | 14-ounce cartridge | C/C | — | 72 |
-| EXP-0206 | Engine air filter — Compact | 1999 | 12 | one filter | C/C | — | 72 |
-| EXP-0207 | Engine air filter — Midsize | 2199 | 13 | one filter | C/C | — | 72 |
-| EXP-0208 | Engine air filter — Truck | 2499 | 14 | one filter | C/C | — | 72 |
-| EXP-0209 | Oil filter — Spin-on compact | 899 | 12 | one filter | C/C | — | 72 |
-| EXP-0210 | Oil filter — Spin-on truck | 999 | 13 | one filter | C/C | — | 72 |
-| EXP-0211 | Oil filter — Cartridge | 1099 | 14 | one filter | C/C | — | 72 |
-| EXP-0212 | Cabin filter — Standard particulate | 1799 | 8 | one filter | C/C | — | 72 |
-| EXP-0213 | Cabin filter — Activated carbon | 1999 | 9 | one filter | C/C | — | 72 |
-| EXP-0214 | Cabin filter — High-efficiency | 2199 | 10 | one filter | C/C | — | 72 |
-| EXP-0215 | Fuel filter — Inline gasoline | 2499 | 12 | one filter | C/C | — | 72 |
-| EXP-0216 | Fuel filter — Diesel cartridge | 2799 | 13 | one filter | C/C | — | 72 |
-| EXP-0217 | Spark plug — Copper | 899 | 3 | one plug | C/C | — | 72 |
+| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Condition | Item type | GM approval | Optional purchase terms | Special notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| TL-0040 | Axleford 3-ton jack stand pair | 6999 | 352 | One retail unit or named set; contents limited to the product description | C/R/Ra | — | new | equipment | Not required | Tier 2; parcel; general tax | F17 tool adequacy/condition only; durable equipment; F17 condition; Requires appropriate skill, safe conditions and needed supplies; Inspect before use and after significant wear |
+| EXP-0009 | Engine oil, 5 quart jug | 2999 | 156 | 1 jug, 5 US qt | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0010 | Oil filter | 899 | 12 | 1 oil filter | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0011 | Cabin air filter | 1899 | 8 | 1 cabin air filter | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0013 | Coolant, one gallon | 1899 | 144 | 1 jug, 1 US gal | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0014 | Brake fluid, 12 fl oz | 799 | 14 | 1 bottle, 12 US fl oz | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0015 | Automotive fuse assortment | 999 | 4 | 1 assorted fuse kit | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0016 | Rubber floor mat set | 3999 | 96 | 1 vehicle floor mat set | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0191 | Synthetic engine oil — 0W-20 | 3299 | 154 | 5-quart jug | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0192 | Synthetic engine oil — 5W-30 | 3699 | 154 | 5-quart jug | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0193 | Synthetic engine oil — 10W-30 | 4099 | 154 | 5-quart jug | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0194 | Automatic transmission fluid — Dexron-type | 1099 | 32 | 1-quart bottle | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0195 | Automatic transmission fluid — Mercon-type | 1199 | 32 | 1-quart bottle | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0196 | Automatic transmission fluid — Multi-vehicle | 1399 | 32 | 1-quart bottle | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0197 | Gear oil — 75W-90 | 1499 | 32 | 1-quart bottle | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0198 | Gear oil — 80W-90 | 1699 | 32 | 1-quart bottle | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0199 | Gear oil — 75W-140 | 1899 | 32 | 1-quart bottle | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0200 | Windshield washer fluid — Summer | 499 | 140 | 1-gallon jug | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0201 | Windshield washer fluid — Winter | 599 | 140 | 1-gallon jug | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0202 | Power steering fluid — Conventional | 899 | 32 | 1-quart bottle | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0203 | Power steering fluid — Synthetic | 999 | 32 | 1-quart bottle | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0204 | Multipurpose grease — Lithium | 799 | 16 | 14-ounce cartridge | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0205 | Multipurpose grease — Marine | 899 | 16 | 14-ounce cartridge | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0206 | Engine air filter — Compact | 1999 | 12 | one filter | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0207 | Engine air filter — Midsize | 2199 | 13 | one filter | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0208 | Engine air filter — Truck | 2499 | 14 | one filter | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0209 | Oil filter — Spin-on compact | 899 | 12 | one filter | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0210 | Oil filter — Spin-on truck | 999 | 13 | one filter | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0211 | Oil filter — Cartridge | 1099 | 14 | one filter | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0212 | Cabin filter — Standard particulate | 1799 | 8 | one filter | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0213 | Cabin filter — Activated carbon | 1999 | 9 | one filter | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0214 | Cabin filter — High-efficiency | 2199 | 10 | one filter | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0215 | Fuel filter — Inline gasoline | 2499 | 12 | one filter | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0216 | Fuel filter — Diesel cartridge | 2799 | 13 | one filter | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0217 | Spark plug — Copper | 899 | 3 | one plug | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
 
 ### EXP-0218 – EXP-0252
 
-| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Group |
-|---|---|---|---|---|---|---|---|
-| EXP-0218 | Spark plug — Platinum | 999 | 3 | one plug | C/C | — | 72 |
-| EXP-0219 | Spark plug — Iridium | 1099 | 4 | one plug | C/C | — | 72 |
-| EXP-0220 | Ignition coil — Coil-on-plug | 4999 | 16 | one coil | C/C | — | 72 |
-| EXP-0221 | Ignition coil — Remote coil | 5599 | 18 | one coil | C/C | — | 72 |
-| EXP-0222 | Brake pad set — Compact front | 4499 | 64 | one axle set | C/C | — | 72 |
-| EXP-0223 | Brake pad set — Midsize front | 4999 | 70 | one axle set | C/C | — | 72 |
-| EXP-0224 | Brake pad set — Truck front | 5599 | 77 | one axle set | C/C | — | 72 |
-| EXP-0225 | Brake pad set — Compact rear | 4499 | 64 | one axle set | C/C | — | 72 |
-| EXP-0226 | Brake pad set — Midsize rear | 4999 | 70 | one axle set | C/C | — | 72 |
-| EXP-0227 | Brake pad set — Truck rear | 5599 | 77 | one axle set | C/C | — | 72 |
-| EXP-0228 | Brake rotor — Compact solid | 6999 | 224 | one rotor | C/C | — | 72 |
-| EXP-0229 | Brake rotor — Midsize vented | 7799 | 246 | one rotor | C/C | — | 72 |
-| EXP-0230 | Brake rotor — Truck vented | 8699 | 269 | one rotor | C/C | — | 72 |
-| EXP-0231 | Brake caliper — Compact front | 9999 | 128 | one caliper | C/C | — | 72 |
-| EXP-0232 | Brake caliper — Midsize front | 11199 | 141 | one caliper | C/C | — | 72 |
-| EXP-0233 | Brake caliper — Truck front | 12399 | 154 | one caliper | C/C | — | 72 |
-| EXP-0234 | Brake hose — Front | 1999 | 8 | one hose | C/C | — | 72 |
-| EXP-0235 | Brake hose — Rear | 2199 | 9 | one hose | C/C | — | 72 |
-| EXP-0236 | Brake hardware kit — Disc | 1299 | 8 | one axle kit | C/C | — | 72 |
-| EXP-0237 | Brake hardware kit — Drum | 1499 | 9 | one axle kit | C/C | — | 72 |
-| EXP-0238 | Automotive battery — Group 24 | 13999 | 640 | one battery | C/C | — | 90 |
-| EXP-0239 | Automotive battery — Group 35 | 15699 | 704 | one battery | C/C | — | 90 |
-| EXP-0240 | Automotive battery — Group 48 | 17399 | 768 | one battery | C/C | — | 90 |
-| EXP-0241 | Automotive battery — Group 65 | 13999 | 640 | one battery | C/C | — | 90 |
-| EXP-0242 | Alternator — 90 A | 17999 | 176 | one alternator | C/C | — | 72 |
-| EXP-0243 | Alternator — 120 A | 20199 | 194 | one alternator | C/C | — | 72 |
-| EXP-0244 | Alternator — 160 A | 22299 | 211 | one alternator | C/C | — | 72 |
-| EXP-0245 | Starter motor — Compact | 14999 | 144 | one starter | C/C | — | 72 |
-| EXP-0246 | Starter motor — Midsize | 16799 | 158 | one starter | C/C | — | 72 |
-| EXP-0247 | Starter motor — Truck | 18599 | 173 | one starter | C/C | — | 72 |
-| EXP-0248 | Headlamp bulb — H4 | 1999 | 4 | one bulb | C/C | — | 72 |
-| EXP-0249 | Headlamp bulb — H7 | 2199 | 4 | one bulb | C/C | — | 72 |
-| EXP-0250 | Headlamp bulb — H11 | 2499 | 5 | one bulb | C/C | — | 72 |
-| EXP-0251 | Headlamp bulb — 9005 | 1999 | 4 | one bulb | C/C | — | 72 |
-| EXP-0252 | Automotive relay — 4-pin | 999 | 2 | one relay | C/C | — | 72 |
+| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Condition | Item type | GM approval | Optional purchase terms | Special notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| EXP-0218 | Spark plug — Platinum | 999 | 3 | one plug | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0219 | Spark plug — Iridium | 1099 | 4 | one plug | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0220 | Ignition coil — Coil-on-plug | 4999 | 16 | one coil | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0221 | Ignition coil — Remote coil | 5599 | 18 | one coil | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0222 | Brake pad set — Compact front | 4499 | 64 | one axle set | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0223 | Brake pad set — Midsize front | 4999 | 70 | one axle set | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0224 | Brake pad set — Truck front | 5599 | 77 | one axle set | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0225 | Brake pad set — Compact rear | 4499 | 64 | one axle set | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0226 | Brake pad set — Midsize rear | 4999 | 70 | one axle set | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0227 | Brake pad set — Truck rear | 5599 | 77 | one axle set | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0228 | Brake rotor — Compact solid | 6999 | 224 | one rotor | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0229 | Brake rotor — Midsize vented | 7799 | 246 | one rotor | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0230 | Brake rotor — Truck vented | 8699 | 269 | one rotor | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0231 | Brake caliper — Compact front | 9999 | 128 | one caliper | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0232 | Brake caliper — Midsize front | 11199 | 141 | one caliper | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0233 | Brake caliper — Truck front | 12399 | 154 | one caliper | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0234 | Brake hose — Front | 1999 | 8 | one hose | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0235 | Brake hose — Rear | 2199 | 9 | one hose | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0236 | Brake hardware kit — Disc | 1299 | 8 | one axle kit | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0237 | Brake hardware kit — Drum | 1499 | 9 | one axle kit | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0238 | Automotive battery — Group 24 | 13999 | 640 | one battery | C/C | — | — | maintenance supply | Required | heavy parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0239 | Automotive battery — Group 35 | 15699 | 704 | one battery | C/C | — | — | maintenance supply | Required | heavy parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0240 | Automotive battery — Group 48 | 17399 | 768 | one battery | C/C | — | — | maintenance supply | Required | heavy parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0241 | Automotive battery — Group 65 | 13999 | 640 | one battery | C/C | — | — | maintenance supply | Required | heavy parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0242 | Alternator — 90 A | 17999 | 176 | one alternator | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0243 | Alternator — 120 A | 20199 | 194 | one alternator | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0244 | Alternator — 160 A | 22299 | 211 | one alternator | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0245 | Starter motor — Compact | 14999 | 144 | one starter | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0246 | Starter motor — Midsize | 16799 | 158 | one starter | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0247 | Starter motor — Truck | 18599 | 173 | one starter | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0248 | Headlamp bulb — H4 | 1999 | 4 | one bulb | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0249 | Headlamp bulb — H7 | 2199 | 4 | one bulb | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0250 | Headlamp bulb — H11 | 2499 | 5 | one bulb | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0251 | Headlamp bulb — 9005 | 1999 | 4 | one bulb | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0252 | Automotive relay — 4-pin | 999 | 2 | one relay | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
 
 ### EXP-0253 – EXP-0287
 
-| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Group |
-|---|---|---|---|---|---|---|---|
-| EXP-0253 | Automotive relay — 5-pin | 1099 | 2 | one relay | C/C | — | 72 |
-| EXP-0254 | Battery terminal — Positive | 699 | 4 | one terminal | C/C | — | 72 |
-| EXP-0255 | Battery terminal — Negative | 799 | 4 | one terminal | C/C | — | 72 |
-| EXP-0256 | Radiator — Compact | 15999 | 192 | one radiator | C/C | — | 72 |
-| EXP-0257 | Radiator — Midsize | 17899 | 211 | one radiator | C/C | — | 72 |
-| EXP-0258 | Radiator — Truck | 19799 | 230 | one radiator | C/C | — | 72 |
-| EXP-0259 | Water pump — Compact | 6999 | 48 | one pump | C/C | — | 72 |
-| EXP-0260 | Water pump — Midsize | 7799 | 53 | one pump | C/C | — | 72 |
-| EXP-0261 | Water pump — Truck | 8699 | 58 | one pump | C/C | — | 72 |
-| EXP-0262 | Thermostat — 82 C | 1999 | 6 | one thermostat | C/C | — | 72 |
-| EXP-0263 | Thermostat — 88 C | 2199 | 7 | one thermostat | C/C | — | 72 |
-| EXP-0264 | Thermostat — 92 C | 2499 | 7 | one thermostat | C/C | — | 72 |
-| EXP-0265 | Radiator hose — Upper | 2499 | 16 | one hose | C/C | — | 72 |
-| EXP-0266 | Radiator hose — Lower | 2799 | 18 | one hose | C/C | — | 72 |
-| EXP-0267 | Serpentine belt — Short | 2999 | 10 | one belt | C/C | — | 72 |
-| EXP-0268 | Serpentine belt — Medium | 3399 | 11 | one belt | C/C | — | 72 |
-| EXP-0269 | Serpentine belt — Long | 3699 | 12 | one belt | C/C | — | 72 |
-| EXP-0270 | Radiator cap — 13 psi | 999 | 4 | one cap | C/C | — | 72 |
-| EXP-0271 | Radiator cap — 16 psi | 1099 | 4 | one cap | C/C | — | 72 |
-| EXP-0272 | Shock absorber — Compact rear | 5999 | 80 | one shock | C/C | — | 72 |
-| EXP-0273 | Shock absorber — Midsize rear | 6699 | 88 | one shock | C/C | — | 72 |
-| EXP-0274 | Shock absorber — Truck rear | 7399 | 96 | one shock | C/C | — | 72 |
-| EXP-0275 | Strut assembly — Compact front | 13999 | 256 | one assembly | C/C | — | 72 |
-| EXP-0276 | Strut assembly — Midsize front | 15699 | 282 | one assembly | C/C | — | 72 |
-| EXP-0277 | Strut assembly — Truck front | 17399 | 307 | one assembly | C/C | — | 72 |
-| EXP-0278 | Ball joint — Upper | 3999 | 24 | one joint | C/C | — | 72 |
-| EXP-0279 | Ball joint — Lower | 4499 | 26 | one joint | C/C | — | 72 |
-| EXP-0280 | Tie rod end — Inner | 2999 | 24 | one end | C/C | — | 72 |
-| EXP-0281 | Tie rod end — Outer | 3399 | 26 | one end | C/C | — | 72 |
-| EXP-0282 | Sway bar link — Front | 2499 | 16 | one link | C/C | — | 72 |
-| EXP-0283 | Sway bar link — Rear | 2799 | 18 | one link | C/C | — | 72 |
-| EXP-0284 | Wheel bearing hub — Compact | 9999 | 128 | one hub | C/C | — | 72 |
-| EXP-0285 | Wheel bearing hub — Midsize | 11199 | 141 | one hub | C/C | — | 72 |
-| EXP-0286 | Wheel bearing hub — Truck | 12399 | 154 | one hub | C/C | — | 72 |
-| EXP-0287 | All-season tire — 195/65R15 | 10999 | 320 | one tire | C/C | — | 72 |
+| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Condition | Item type | GM approval | Optional purchase terms | Special notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| EXP-0253 | Automotive relay — 5-pin | 1099 | 2 | one relay | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0254 | Battery terminal — Positive | 699 | 4 | one terminal | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0255 | Battery terminal — Negative | 799 | 4 | one terminal | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0256 | Radiator — Compact | 15999 | 192 | one radiator | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0257 | Radiator — Midsize | 17899 | 211 | one radiator | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0258 | Radiator — Truck | 19799 | 230 | one radiator | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0259 | Water pump — Compact | 6999 | 48 | one pump | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0260 | Water pump — Midsize | 7799 | 53 | one pump | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0261 | Water pump — Truck | 8699 | 58 | one pump | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0262 | Thermostat — 82 C | 1999 | 6 | one thermostat | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0263 | Thermostat — 88 C | 2199 | 7 | one thermostat | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0264 | Thermostat — 92 C | 2499 | 7 | one thermostat | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0265 | Radiator hose — Upper | 2499 | 16 | one hose | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0266 | Radiator hose — Lower | 2799 | 18 | one hose | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0267 | Serpentine belt — Short | 2999 | 10 | one belt | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0268 | Serpentine belt — Medium | 3399 | 11 | one belt | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0269 | Serpentine belt — Long | 3699 | 12 | one belt | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0270 | Radiator cap — 13 psi | 999 | 4 | one cap | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0271 | Radiator cap — 16 psi | 1099 | 4 | one cap | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0272 | Shock absorber — Compact rear | 5999 | 80 | one shock | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0273 | Shock absorber — Midsize rear | 6699 | 88 | one shock | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0274 | Shock absorber — Truck rear | 7399 | 96 | one shock | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0275 | Strut assembly — Compact front | 13999 | 256 | one assembly | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0276 | Strut assembly — Midsize front | 15699 | 282 | one assembly | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0277 | Strut assembly — Truck front | 17399 | 307 | one assembly | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0278 | Ball joint — Upper | 3999 | 24 | one joint | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0279 | Ball joint — Lower | 4499 | 26 | one joint | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0280 | Tie rod end — Inner | 2999 | 24 | one end | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0281 | Tie rod end — Outer | 3399 | 26 | one end | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0282 | Sway bar link — Front | 2499 | 16 | one link | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0283 | Sway bar link — Rear | 2799 | 18 | one link | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0284 | Wheel bearing hub — Compact | 9999 | 128 | one hub | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0285 | Wheel bearing hub — Midsize | 11199 | 141 | one hub | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0286 | Wheel bearing hub — Truck | 12399 | 154 | one hub | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0287 | All-season tire — 195/65R15 | 10999 | 320 | one tire | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
 
 ### EXP-0288 – EXP-0338
 
-| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Group |
-|---|---|---|---|---|---|---|---|
-| EXP-0288 | All-season tire — 205/55R16 | 12299 | 352 | one tire | C/C | — | 72 |
-| EXP-0289 | All-season tire — 225/60R17 | 13599 | 384 | one tire | C/C | — | 72 |
-| EXP-0290 | All-season tire — 235/65R18 | 10999 | 320 | one tire | C/C | — | 72 |
-| EXP-0291 | All-terrain tire — 265/70R16 | 18999 | 560 | one tire | C/C | — | 72 |
-| EXP-0292 | All-terrain tire — 265/70R17 | 21299 | 616 | one tire | C/C | — | 72 |
-| EXP-0293 | All-terrain tire — 275/65R18 | 23599 | 672 | one tire | C/C | — | 90 |
-| EXP-0294 | Steel wheel — 15 inch | 7999 | 320 | one wheel | C/C | — | 72 |
-| EXP-0295 | Steel wheel — 16 inch | 8999 | 352 | one wheel | C/C | — | 72 |
-| EXP-0296 | Steel wheel — 17 inch | 9899 | 384 | one wheel | C/C | — | 72 |
-| EXP-0297 | Valve stem — Standard rubber | 399 | 1 | one stem | C/C | — | 72 |
-| EXP-0298 | Valve stem — High-pressure | 399 | 1 | one stem | C/C | — | 72 |
-| EXP-0299 | Lug nut set — M12x1.5 | 1999 | 16 | set of 20 | C/C | — | 72 |
-| EXP-0300 | Lug nut set — M14x1.5 | 2199 | 18 | set of 20 | C/C | — | 72 |
-| EXP-0301 | Wheel chock — Rubber | 1299 | 24 | one chock | C/C | — | 72 |
-| EXP-0302 | Wheel chock — Plastic | 1499 | 26 | one chock | C/C | — | 72 |
-| EXP-0309 | Side mirror glass — Left | 2499 | 8 | one glass | C/C | — | 72 |
-| EXP-0310 | Side mirror glass — Right | 2799 | 9 | one glass | C/C | — | 72 |
-| EXP-0311 | Mud flap set — Car | 2999 | 32 | pair | C/C | — | 72 |
-| EXP-0312 | Mud flap set — Truck | 3399 | 35 | pair | C/C | — | 72 |
-| EXP-0315 | Vehicle cover — Sedan | 5999 | 96 | one cover | C/C | — | 72 |
-| EXP-0316 | Vehicle cover — SUV | 6699 | 106 | one cover | C/C | — | 72 |
-| EXP-0317 | Vehicle cover — Pickup | 7399 | 115 | one cover | C/C | — | 72 |
-| EXP-0321 | Cargo liner — Sedan | 3999 | 64 | one liner | C/C | — | 72 |
-| EXP-0322 | Cargo liner — SUV | 4499 | 70 | one liner | C/C | — | 72 |
-| EXP-0323 | Cargo liner — Pickup | 4999 | 77 | one liner | C/C | — | 72 |
-| EXP-0326 | Cargo organizer — Compact | 2499 | 32 | one organizer | C/C | — | 72 |
-| EXP-0327 | Cargo organizer — Large | 2799 | 35 | one organizer | C/C | — | 72 |
-| EXP-0331 | Sunshade — Compact | 1299 | 8 | one shade | C/C | — | 72 |
-| EXP-0332 | Sunshade — Full-size | 1499 | 9 | one shade | C/C | — | 72 |
-| EXP-0333 | Floor jack — 2 ton | 11999 | 640 | one jack | C/C | — | 75 |
-| EXP-0334 | Floor jack — 3 ton | 13399 | 704 | one jack | C/C | — | 75 |
-| EXP-0335 | Jack stand set — 2 ton | 4999 | 192 | pair | C/C | — | 76 |
-| EXP-0336 | Jack stand set — 3 ton | 5599 | 211 | pair | C/C | — | 76 |
-| EXP-0337 | Jack stand set — 6 ton | 6199 | 230 | pair | C/C | — | 76 |
-| EXP-0338 | Socket set — Metric | 4999 | 96 | one set | C/C | — | 76 |
+| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Condition | Item type | GM approval | Optional purchase terms | Special notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| EXP-0288 | All-season tire — 205/55R16 | 12299 | 352 | one tire | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0289 | All-season tire — 225/60R17 | 13599 | 384 | one tire | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0290 | All-season tire — 235/65R18 | 10999 | 320 | one tire | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0291 | All-terrain tire — 265/70R16 | 18999 | 560 | one tire | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0292 | All-terrain tire — 265/70R17 | 21299 | 616 | one tire | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0293 | All-terrain tire — 275/65R18 | 23599 | 672 | one tire | C/C | — | — | maintenance supply | Required | heavy parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0294 | Steel wheel — 15 inch | 7999 | 320 | one wheel | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0295 | Steel wheel — 16 inch | 8999 | 352 | one wheel | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0296 | Steel wheel — 17 inch | 9899 | 384 | one wheel | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0297 | Valve stem — Standard rubber | 399 | 1 | one stem | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0298 | Valve stem — High-pressure | 399 | 1 | one stem | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0299 | Lug nut set — M12x1.5 | 1999 | 16 | set of 20 | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0300 | Lug nut set — M14x1.5 | 2199 | 18 | set of 20 | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0301 | Wheel chock — Rubber | 1299 | 24 | one chock | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0302 | Wheel chock — Plastic | 1499 | 26 | one chock | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0309 | Side mirror glass — Left | 2499 | 8 | one glass | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0310 | Side mirror glass — Right | 2799 | 9 | one glass | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0311 | Mud flap set — Car | 2999 | 32 | pair | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0312 | Mud flap set — Truck | 3399 | 35 | pair | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0315 | Vehicle cover — Sedan | 5999 | 96 | one cover | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0316 | Vehicle cover — SUV | 6699 | 106 | one cover | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0317 | Vehicle cover — Pickup | 7399 | 115 | one cover | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0321 | Cargo liner — Sedan | 3999 | 64 | one liner | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0322 | Cargo liner — SUV | 4499 | 70 | one liner | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0323 | Cargo liner — Pickup | 4999 | 77 | one liner | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0326 | Cargo organizer — Compact | 2499 | 32 | one organizer | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0327 | Cargo organizer — Large | 2799 | 35 | one organizer | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0331 | Sunshade — Compact | 1299 | 8 | one shade | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0332 | Sunshade — Full-size | 1499 | 9 | one shade | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0333 | Floor jack — 2 ton | 11999 | 640 | one jack | C/C | — | — | bulky equipment | Required | heavy parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0334 | Floor jack — 3 ton | 13399 | 704 | one jack | C/C | — | — | bulky equipment | Required | heavy parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0335 | Jack stand set — 2 ton | 4999 | 192 | pair | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0336 | Jack stand set — 3 ton | 5599 | 211 | pair | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0337 | Jack stand set — 6 ton | 6199 | 230 | pair | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0338 | Socket set — Metric | 4999 | 96 | one set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
 
 ### EXP-0339 – EXP-0379
 
-| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Group |
-|---|---|---|---|---|---|---|---|
-| EXP-0339 | Socket set — SAE | 5599 | 106 | one set | C/C | — | 76 |
-| EXP-0340 | Torque wrench — 3/8 inch | 5999 | 48 | one wrench | C/C | — | 76 |
-| EXP-0341 | Torque wrench — 1/2 inch | 6699 | 53 | one wrench | C/C | — | 76 |
-| EXP-0342 | Battery charger — 6 A | 6999 | 64 | one charger | C/C | — | 76 |
-| EXP-0343 | Battery charger — 10 A | 7799 | 70 | one charger | C/C | — | 76 |
-| EXP-0344 | Jump starter — Compact | 9999 | 48 | one pack | C/C | — | 76 |
-| EXP-0345 | Jump starter — Heavy-duty | 11199 | 53 | one pack | C/C | — | 76 |
-| EXP-0346 | Tire inflator — 12 V | 3999 | 32 | one inflator | C/C | — | 76 |
-| EXP-0347 | Tire inflator — Rechargeable | 4499 | 35 | one inflator | C/C | — | 76 |
-| EXP-0348 | Fuel pump module — Compact | 12999 | 48 | one module | C/C | — | 72 |
-| EXP-0349 | Fuel pump module — Midsize | 14599 | 53 | one module | C/C | — | 72 |
-| EXP-0350 | Fuel pump module — Truck | 16099 | 58 | one module | C/C | — | 72 |
-| EXP-0351 | Oxygen sensor — Upstream | 5999 | 8 | one sensor | C/C | — | 72 |
-| EXP-0352 | Oxygen sensor — Downstream | 6699 | 9 | one sensor | C/C | — | 72 |
-| EXP-0353 | Exhaust clamp — 2 inch | 999 | 8 | one clamp | C/C | — | 72 |
-| EXP-0354 | Exhaust clamp — 2.5 inch | 1099 | 9 | one clamp | C/C | — | 72 |
-| EXP-0355 | Exhaust clamp — 3 inch | 1199 | 10 | one clamp | C/C | — | 72 |
-| EXP-0356 | Muffler — Compact | 7999 | 160 | one muffler | C/C | — | 72 |
-| EXP-0357 | Muffler — Midsize | 8999 | 176 | one muffler | C/C | — | 72 |
-| EXP-0358 | Muffler — Truck | 9899 | 192 | one muffler | C/C | — | 72 |
-| EXP-0359 | Fuel cap — Threaded | 1499 | 5 | one cap | C/C | — | 72 |
-| EXP-0360 | Fuel cap — Locking | 1699 | 6 | one cap | C/C | — | 72 |
-| EXP-0361 | Car wash concentrate — Standard | 999 | 24 | one bottle | C/C | — | 76 |
-| EXP-0362 | Car wash concentrate — Wash and wax | 1099 | 26 | one bottle | C/C | — | 76 |
-| EXP-0363 | Microfiber towel pack — General | 1299 | 12 | pack of 6 | C/C | — | 76 |
-| EXP-0364 | Microfiber towel pack — Glass | 1499 | 13 | pack of 6 | C/C | — | 76 |
-| EXP-0369 | Glass cleaner — Standard | 699 | 20 | one bottle | C/C | — | 76 |
-| EXP-0370 | Glass cleaner — Ammonia-free | 799 | 22 | one bottle | C/C | — | 76 |
-| EXP-0373 | Oil drain pan | 1499 | 24 | one 8-quart pan | C/C | — | 76 |
-| EXP-0374 | Oil filter wrench | 1299 | 12 | one adjustable wrench | C/C | — | 76 |
-| EXP-0375 | Funnel set | 699 | 6 | set of three | C/C | — | 76 |
-| EXP-0376 | Mechanic creeper | 4999 | 144 | one rolling creeper | C/C | — | 76 |
-| EXP-0377 | Inspection mirror | 899 | 4 | one telescoping mirror | C/C | — | 76 |
-| EXP-0378 | Battery hold-down kit | 1299 | 12 | one kit | C/C | — | 72 |
-| EXP-0379 | Trailer wiring adapter | 1499 | 8 | one adapter | C/C | — | 72 |
+| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Condition | Item type | GM approval | Optional purchase terms | Special notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| EXP-0339 | Socket set — SAE | 5599 | 106 | one set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0340 | Torque wrench — 3/8 inch | 5999 | 48 | one wrench | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0341 | Torque wrench — 1/2 inch | 6699 | 53 | one wrench | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0342 | Battery charger — 6 A | 6999 | 64 | one charger | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0343 | Battery charger — 10 A | 7799 | 70 | one charger | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0344 | Jump starter — Compact | 9999 | 48 | one pack | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0345 | Jump starter — Heavy-duty | 11199 | 53 | one pack | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0346 | Tire inflator — 12 V | 3999 | 32 | one inflator | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0347 | Tire inflator — Rechargeable | 4499 | 35 | one inflator | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0348 | Fuel pump module — Compact | 12999 | 48 | one module | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0349 | Fuel pump module — Midsize | 14599 | 53 | one module | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0350 | Fuel pump module — Truck | 16099 | 58 | one module | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0351 | Oxygen sensor — Upstream | 5999 | 8 | one sensor | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0352 | Oxygen sensor — Downstream | 6699 | 9 | one sensor | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0353 | Exhaust clamp — 2 inch | 999 | 8 | one clamp | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0354 | Exhaust clamp — 2.5 inch | 1099 | 9 | one clamp | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0355 | Exhaust clamp — 3 inch | 1199 | 10 | one clamp | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0356 | Muffler — Compact | 7999 | 160 | one muffler | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0357 | Muffler — Midsize | 8999 | 176 | one muffler | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0358 | Muffler — Truck | 9899 | 192 | one muffler | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0359 | Fuel cap — Threaded | 1499 | 5 | one cap | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0360 | Fuel cap — Locking | 1699 | 6 | one cap | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0361 | Car wash concentrate — Standard | 999 | 24 | one bottle | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0362 | Car wash concentrate — Wash and wax | 1099 | 26 | one bottle | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0363 | Microfiber towel pack — General | 1299 | 12 | pack of 6 | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0364 | Microfiber towel pack — Glass | 1499 | 13 | pack of 6 | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0369 | Glass cleaner — Standard | 699 | 20 | one bottle | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0370 | Glass cleaner — Ammonia-free | 799 | 22 | one bottle | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0373 | Oil drain pan | 1499 | 24 | one 8-quart pan | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0374 | Oil filter wrench | 1299 | 12 | one adjustable wrench | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0375 | Funnel set | 699 | 6 | set of three | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0376 | Mechanic creeper | 4999 | 144 | one rolling creeper | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0377 | Inspection mirror | 899 | 4 | one telescoping mirror | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0378 | Battery hold-down kit | 1299 | 12 | one kit | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0379 | Trailer wiring adapter | 1499 | 8 | one adapter | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
 
 ### EXP-0380 – EXP-0381
 
-| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Group |
-|---|---|---|---|---|---|---|---|
-| EXP-0380 | Reflective warning triangle | 1299 | 16 | one triangle | C/C | — | 72 |
-| EXP-0381 | Trunk cargo net | 1499 | 12 | one net | C/C | — | 72 |
+| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Condition | Item type | GM approval | Optional purchase terms | Special notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| EXP-0380 | Reflective warning triangle | 1299 | 16 | one triangle | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0381 | Trunk cargo net | 1499 | 12 | one net | C/C | — | — | maintenance supply | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
 
 
 ## Freshfield Market
@@ -3546,346 +1343,346 @@ Confirm local stock and access. Use the product ID to identify the same item acr
 
 ### SKU-0305 – EXP-0398
 
-| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Group |
-|---|---|---|---|---|---|---|---|
-| SKU-0305 | Cairnwell Travel 077 — Emergency food rations (pack) | 1699 | 32 | Packaged emergency ration assortment | C/R/Ra | — | 16 |
-| SKU-0306 | Summitmere Camp 077 — Emergency food rations (pack) | 2199 | 32 | Packaged emergency ration assortment | C/R/Ra | — | 16 |
-| SKU-0307 | Wildfen Reserve 077 — Emergency food rations (pack) | 2799 | 32 | Packaged emergency ration assortment | C/R/Ra | — | 16 |
-| SKU-0309 | Summitmere Pantry 078 — Canned food (case) | 1699 | 192 | Case of twelve standard cans | C/R/Ra | — | 16 |
-| SKU-0310 | Wildfen Family 078 — Canned food (case) | 2199 | 192 | Case of twelve standard cans | C/R/Ra | — | 16 |
-| SKU-0312 | Morrow Home Camp 078 — Canned food (case) | 3299 | 192 | Case of twelve standard cans | C/R/Ra | — | 16 |
-| SKU-EQ-077 | Emergency food rations (pack) | 2500 | 32 | Packaged emergency ration assortment | C/R/Ra | — | 51 |
-| SKU-EQ-078 | Canned food (case) | 2500 | 192 | Case of twelve standard cans | C/R/Ra | — | 51 |
-| EXP-0017 | Long grain rice, 5 lb bag | 649 | 81 | 1 bag, 5 lb net | C/C | — | 73 |
-| EXP-0018 | All-purpose flour, 5 lb bag | 449 | 81 | 1 bag, 5 lb net | C/C | — | 73 |
-| EXP-0019 | Rolled oats, 42 oz carton | 499 | 44 | 1 carton, 42 oz net | C/C | — | 73 |
-| EXP-0020 | Canned tomatoes, 14.5 oz | 149 | 17 | 1 can, 14.5 oz net | C/C | — | 73 |
-| EXP-0021 | Dry black beans, 1 lb bag | 199 | 17 | 1 bag, 1 lb net | C/C | — | 73 |
-| EXP-0022 | Whole milk, one gallon | 429 | 138 | 1 jug, 1 US gal | C/Ra | — | 74 |
-| EXP-0023 | Large eggs, dozen | 349 | 26 | 1 carton of 12 eggs | C/Ra | — | 74 |
-| EXP-0024 | Frozen mixed vegetables, 1 lb | 229 | 17 | 1 bag, 1 lb net | C/Ra | — | 74 |
-| EXP-0025 | Chicken breast, 1 lb package | 499 | 17 | 1 package, 1 lb net | C/Ra | — | 74 |
-| EXP-0026 | Apples, 3 lb bag | 499 | 49 | 1 bag, 3 lb net | C/C | — | 73 |
-| EXP-0382 | Bananas — 16 oz | 69 | 16 | 16 oz retail unit | C/C | — | 91 |
-| EXP-0383 | Bananas — 32 oz | 129 | 32 | 32 oz retail unit | C/C | — | 91 |
-| EXP-0384 | Oranges — 16 oz | 149 | 16 | 16 oz retail unit | C/Ra | — | 92 |
-| EXP-0385 | Oranges — 32 oz | 269 | 32 | 32 oz retail unit | C/Ra | — | 92 |
-| EXP-0386 | Pears — 16 oz | 199 | 16 | 16 oz retail unit | C/Ra | — | 92 |
-| EXP-0387 | Pears — 32 oz | 359 | 32 | 32 oz retail unit | C/Ra | — | 92 |
-| EXP-0388 | Peaches — 16 oz | 249 | 16 | 16 oz retail unit | C/Ra | — | 92 |
-| EXP-0389 | Peaches — 32 oz | 449 | 32 | 32 oz retail unit | C/Ra | — | 92 |
-| EXP-0390 | Plums — 16 oz | 229 | 16 | 16 oz retail unit | C/Ra | — | 92 |
-| EXP-0391 | Plums — 32 oz | 419 | 32 | 32 oz retail unit | C/Ra | — | 92 |
-| EXP-0392 | Grapes — 16 oz | 249 | 16 | 16 oz retail unit | C/Ra | — | 92 |
-| EXP-0393 | Grapes — 32 oz | 449 | 32 | 32 oz retail unit | C/Ra | — | 92 |
-| EXP-0394 | Strawberries — 16 oz | 349 | 16 | 16 oz retail unit | C/Ra | — | 92 |
-| EXP-0395 | Strawberries — 32 oz | 649 | 32 | 32 oz retail unit | C/Ra | — | 92 |
-| EXP-0396 | Blueberries — 16 oz | 499 | 16 | 16 oz retail unit | C/Ra | — | 92 |
-| EXP-0397 | Blueberries — 32 oz | 949 | 32 | 32 oz retail unit | C/Ra | — | 92 |
-| EXP-0398 | Raspberries — 16 oz | 599 | 16 | 16 oz retail unit | C/Ra | — | 92 |
+| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Condition | Item type | GM approval | Optional purchase terms | Special notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| SKU-0305 | Cairnwell Travel 077 — Emergency food rations (pack) | 1699 | 32 | Packaged emergency ration assortment | C/R/Ra | — | new | equipment | Not required | Tier 1; parcel; grocery tax | — |
+| SKU-0306 | Summitmere Camp 077 — Emergency food rations (pack) | 2199 | 32 | Packaged emergency ration assortment | C/R/Ra | — | new | equipment | Not required | Tier 1; parcel; grocery tax | — |
+| SKU-0307 | Wildfen Reserve 077 — Emergency food rations (pack) | 2799 | 32 | Packaged emergency ration assortment | C/R/Ra | — | new | equipment | Not required | Tier 1; parcel; grocery tax | — |
+| SKU-0309 | Summitmere Pantry 078 — Canned food (case) | 1699 | 192 | Case of twelve standard cans | C/R/Ra | — | new | equipment | Not required | Tier 1; parcel; grocery tax | — |
+| SKU-0310 | Wildfen Family 078 — Canned food (case) | 2199 | 192 | Case of twelve standard cans | C/R/Ra | — | new | equipment | Not required | Tier 1; parcel; grocery tax | — |
+| SKU-0312 | Morrow Home Camp 078 — Canned food (case) | 3299 | 192 | Case of twelve standard cans | C/R/Ra | — | new | equipment | Not required | Tier 1; parcel; grocery tax | — |
+| SKU-EQ-077 | Emergency food rations (pack) | 2500 | 32 | Packaged emergency ration assortment | C/R/Ra | — | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-078 | Canned food (case) | 2500 | 192 | Case of twelve standard cans | C/R/Ra | — | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
+| EXP-0017 | Long grain rice, 5 lb bag | 649 | 81 | 1 bag, 5 lb net | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0018 | All-purpose flour, 5 lb bag | 449 | 81 | 1 bag, 5 lb net | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0019 | Rolled oats, 42 oz carton | 499 | 44 | 1 carton, 42 oz net | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0020 | Canned tomatoes, 14.5 oz | 149 | 17 | 1 can, 14.5 oz net | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0021 | Dry black beans, 1 lb bag | 199 | 17 | 1 bag, 1 lb net | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0022 | Whole milk, one gallon | 429 | 138 | 1 jug, 1 US gal | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0023 | Large eggs, dozen | 349 | 26 | 1 carton of 12 eggs | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0024 | Frozen mixed vegetables, 1 lb | 229 | 17 | 1 bag, 1 lb net | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0025 | Chicken breast, 1 lb package | 499 | 17 | 1 package, 1 lb net | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0026 | Apples, 3 lb bag | 499 | 49 | 1 bag, 3 lb net | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0382 | Bananas — 16 oz | 69 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0383 | Bananas — 32 oz | 129 | 32 | 32 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0384 | Oranges — 16 oz | 149 | 16 | 16 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0385 | Oranges — 32 oz | 269 | 32 | 32 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0386 | Pears — 16 oz | 199 | 16 | 16 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0387 | Pears — 32 oz | 359 | 32 | 32 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0388 | Peaches — 16 oz | 249 | 16 | 16 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0389 | Peaches — 32 oz | 449 | 32 | 32 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0390 | Plums — 16 oz | 229 | 16 | 16 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0391 | Plums — 32 oz | 419 | 32 | 32 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0392 | Grapes — 16 oz | 249 | 16 | 16 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0393 | Grapes — 32 oz | 449 | 32 | 32 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0394 | Strawberries — 16 oz | 349 | 16 | 16 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0395 | Strawberries — 32 oz | 649 | 32 | 32 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0396 | Blueberries — 16 oz | 499 | 16 | 16 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0397 | Blueberries — 32 oz | 949 | 32 | 32 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0398 | Raspberries — 16 oz | 599 | 16 | 16 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
 
 ### EXP-0399 – EXP-0433
 
-| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Group |
-|---|---|---|---|---|---|---|---|
-| EXP-0399 | Raspberries — 32 oz | 1099 | 32 | 32 oz retail unit | C/Ra | — | 92 |
-| EXP-0400 | Blackberries — 16 oz | 499 | 16 | 16 oz retail unit | C/Ra | — | 92 |
-| EXP-0401 | Blackberries — 32 oz | 949 | 32 | 32 oz retail unit | C/Ra | — | 92 |
-| EXP-0402 | Lemons — 16 oz | 249 | 16 | 16 oz retail unit | C/Ra | — | 92 |
-| EXP-0403 | Lemons — 32 oz | 449 | 32 | 32 oz retail unit | C/Ra | — | 92 |
-| EXP-0404 | Limes — 16 oz | 199 | 16 | 16 oz retail unit | C/Ra | — | 92 |
-| EXP-0405 | Limes — 32 oz | 369 | 32 | 32 oz retail unit | C/Ra | — | 92 |
-| EXP-0406 | Avocados — 16 oz | 299 | 16 | 16 oz retail unit | C/Ra | — | 92 |
-| EXP-0407 | Avocados — 32 oz | 549 | 32 | 32 oz retail unit | C/Ra | — | 92 |
-| EXP-0408 | Tomatoes — 16 oz | 199 | 16 | 16 oz retail unit | C/C | — | 91 |
-| EXP-0409 | Tomatoes — 32 oz | 369 | 32 | 32 oz retail unit | C/C | — | 91 |
-| EXP-0410 | Potatoes — 16 oz | 99 | 16 | 16 oz retail unit | C/C | — | 91 |
-| EXP-0411 | Potatoes — 32 oz | 179 | 32 | 32 oz retail unit | C/C | — | 91 |
-| EXP-0412 | Sweet potatoes — 16 oz | 129 | 16 | 16 oz retail unit | C/C | — | 91 |
-| EXP-0413 | Sweet potatoes — 32 oz | 239 | 32 | 32 oz retail unit | C/C | — | 91 |
-| EXP-0414 | Yellow onions — 16 oz | 99 | 16 | 16 oz retail unit | C/C | — | 91 |
-| EXP-0415 | Yellow onions — 32 oz | 179 | 32 | 32 oz retail unit | C/C | — | 91 |
-| EXP-0416 | Red onions — 16 oz | 149 | 16 | 16 oz retail unit | C/C | — | 91 |
-| EXP-0417 | Red onions — 32 oz | 279 | 32 | 32 oz retail unit | C/C | — | 91 |
-| EXP-0418 | Carrots — 16 oz | 119 | 16 | 16 oz retail unit | C/Ra | — | 92 |
-| EXP-0419 | Carrots — 32 oz | 219 | 32 | 32 oz retail unit | C/Ra | — | 92 |
-| EXP-0420 | Celery — 16 oz | 149 | 16 | 16 oz retail unit | C/Ra | — | 92 |
-| EXP-0421 | Celery — 32 oz | 279 | 32 | 32 oz retail unit | C/Ra | — | 92 |
-| EXP-0422 | Broccoli — 16 oz | 199 | 16 | 16 oz retail unit | C/Ra | — | 92 |
-| EXP-0423 | Broccoli — 32 oz | 379 | 32 | 32 oz retail unit | C/Ra | — | 92 |
-| EXP-0424 | Cauliflower — 16 oz | 249 | 16 | 16 oz retail unit | C/Ra | — | 92 |
-| EXP-0425 | Cauliflower — 32 oz | 449 | 32 | 32 oz retail unit | C/Ra | — | 92 |
-| EXP-0426 | Cucumbers — 16 oz | 149 | 16 | 16 oz retail unit | C/Ra | — | 92 |
-| EXP-0427 | Cucumbers — 32 oz | 269 | 32 | 32 oz retail unit | C/Ra | — | 92 |
-| EXP-0428 | Bell peppers — 16 oz | 299 | 16 | 16 oz retail unit | C/Ra | — | 92 |
-| EXP-0429 | Bell peppers — 32 oz | 549 | 32 | 32 oz retail unit | C/Ra | — | 92 |
-| EXP-0430 | Zucchini — 16 oz | 169 | 16 | 16 oz retail unit | C/Ra | — | 92 |
-| EXP-0431 | Zucchini — 32 oz | 319 | 32 | 32 oz retail unit | C/Ra | — | 92 |
-| EXP-0432 | Green beans — 16 oz | 249 | 16 | 16 oz retail unit | C/Ra | — | 92 |
-| EXP-0433 | Green beans — 32 oz | 469 | 32 | 32 oz retail unit | C/Ra | — | 92 |
+| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Condition | Item type | GM approval | Optional purchase terms | Special notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| EXP-0399 | Raspberries — 32 oz | 1099 | 32 | 32 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0400 | Blackberries — 16 oz | 499 | 16 | 16 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0401 | Blackberries — 32 oz | 949 | 32 | 32 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0402 | Lemons — 16 oz | 249 | 16 | 16 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0403 | Lemons — 32 oz | 449 | 32 | 32 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0404 | Limes — 16 oz | 199 | 16 | 16 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0405 | Limes — 32 oz | 369 | 32 | 32 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0406 | Avocados — 16 oz | 299 | 16 | 16 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0407 | Avocados — 32 oz | 549 | 32 | 32 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0408 | Tomatoes — 16 oz | 199 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0409 | Tomatoes — 32 oz | 369 | 32 | 32 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0410 | Potatoes — 16 oz | 99 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0411 | Potatoes — 32 oz | 179 | 32 | 32 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0412 | Sweet potatoes — 16 oz | 129 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0413 | Sweet potatoes — 32 oz | 239 | 32 | 32 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0414 | Yellow onions — 16 oz | 99 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0415 | Yellow onions — 32 oz | 179 | 32 | 32 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0416 | Red onions — 16 oz | 149 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0417 | Red onions — 32 oz | 279 | 32 | 32 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0418 | Carrots — 16 oz | 119 | 16 | 16 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0419 | Carrots — 32 oz | 219 | 32 | 32 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0420 | Celery — 16 oz | 149 | 16 | 16 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0421 | Celery — 32 oz | 279 | 32 | 32 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0422 | Broccoli — 16 oz | 199 | 16 | 16 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0423 | Broccoli — 32 oz | 379 | 32 | 32 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0424 | Cauliflower — 16 oz | 249 | 16 | 16 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0425 | Cauliflower — 32 oz | 449 | 32 | 32 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0426 | Cucumbers — 16 oz | 149 | 16 | 16 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0427 | Cucumbers — 32 oz | 269 | 32 | 32 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0428 | Bell peppers — 16 oz | 299 | 16 | 16 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0429 | Bell peppers — 32 oz | 549 | 32 | 32 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0430 | Zucchini — 16 oz | 169 | 16 | 16 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0431 | Zucchini — 32 oz | 319 | 32 | 32 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0432 | Green beans — 16 oz | 249 | 16 | 16 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0433 | Green beans — 32 oz | 469 | 32 | 32 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
 
 ### EXP-0434 – EXP-0468
 
-| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Group |
-|---|---|---|---|---|---|---|---|
-| EXP-0434 | Spinach — 16 oz | 349 | 16 | 16 oz retail unit | C/Ra | — | 92 |
-| EXP-0435 | Spinach — 32 oz | 649 | 32 | 32 oz retail unit | C/Ra | — | 92 |
-| EXP-0436 | Romaine lettuce — 16 oz | 299 | 16 | 16 oz retail unit | C/Ra | — | 92 |
-| EXP-0437 | Romaine lettuce — 32 oz | 549 | 32 | 32 oz retail unit | C/Ra | — | 92 |
-| EXP-0438 | Cabbage — 16 oz | 89 | 16 | 16 oz retail unit | C/Ra | — | 92 |
-| EXP-0439 | Cabbage — 32 oz | 169 | 32 | 32 oz retail unit | C/Ra | — | 92 |
-| EXP-0440 | Mushrooms — 16 oz | 399 | 16 | 16 oz retail unit | C/Ra | — | 92 |
-| EXP-0441 | Mushrooms — 32 oz | 749 | 32 | 32 oz retail unit | C/Ra | — | 92 |
-| EXP-0442 | Jasmine rice — 16 oz | 249 | 16 | 16 oz retail unit | C/C | — | 73 |
-| EXP-0443 | Jasmine rice — 32 oz | 449 | 32 | 32 oz retail unit | C/C | — | 73 |
-| EXP-0444 | Brown rice — 16 oz | 279 | 16 | 16 oz retail unit | C/C | — | 73 |
-| EXP-0445 | Brown rice — 32 oz | 479 | 32 | 32 oz retail unit | C/C | — | 73 |
-| EXP-0446 | Basmati rice — 16 oz | 309 | 16 | 16 oz retail unit | C/C | — | 73 |
-| EXP-0447 | Basmati rice — 32 oz | 509 | 32 | 32 oz retail unit | C/C | — | 73 |
-| EXP-0448 | Pinto beans — 16 oz | 339 | 16 | 16 oz retail unit | C/C | — | 73 |
-| EXP-0449 | Pinto beans — 32 oz | 539 | 32 | 32 oz retail unit | C/C | — | 73 |
-| EXP-0450 | Kidney beans — 16 oz | 249 | 16 | 16 oz retail unit | C/C | — | 73 |
-| EXP-0451 | Kidney beans — 32 oz | 449 | 32 | 32 oz retail unit | C/C | — | 73 |
-| EXP-0452 | Lentils — 16 oz | 279 | 16 | 16 oz retail unit | C/C | — | 73 |
-| EXP-0453 | Lentils — 32 oz | 479 | 32 | 32 oz retail unit | C/C | — | 73 |
-| EXP-0454 | Split peas — 16 oz | 309 | 16 | 16 oz retail unit | C/C | — | 73 |
-| EXP-0455 | Split peas — 32 oz | 509 | 32 | 32 oz retail unit | C/C | — | 73 |
-| EXP-0456 | Chickpeas — 16 oz | 339 | 16 | 16 oz retail unit | C/C | — | 73 |
-| EXP-0457 | Chickpeas — 32 oz | 539 | 32 | 32 oz retail unit | C/C | — | 73 |
-| EXP-0458 | Spaghetti — 16 oz | 249 | 16 | 16 oz retail unit | C/C | — | 73 |
-| EXP-0459 | Spaghetti — 32 oz | 449 | 32 | 32 oz retail unit | C/C | — | 73 |
-| EXP-0460 | Penne — 16 oz | 279 | 16 | 16 oz retail unit | C/C | — | 73 |
-| EXP-0461 | Penne — 32 oz | 479 | 32 | 32 oz retail unit | C/C | — | 73 |
-| EXP-0462 | Elbow macaroni — 16 oz | 309 | 16 | 16 oz retail unit | C/C | — | 73 |
-| EXP-0463 | Elbow macaroni — 32 oz | 509 | 32 | 32 oz retail unit | C/C | — | 73 |
-| EXP-0464 | Egg noodles — 16 oz | 339 | 16 | 16 oz retail unit | C/C | — | 73 |
-| EXP-0465 | Egg noodles — 32 oz | 539 | 32 | 32 oz retail unit | C/C | — | 73 |
-| EXP-0466 | Cornmeal — 16 oz | 249 | 16 | 16 oz retail unit | C/C | — | 73 |
-| EXP-0467 | Cornmeal — 32 oz | 449 | 32 | 32 oz retail unit | C/C | — | 73 |
-| EXP-0468 | Bread flour — 16 oz | 279 | 16 | 16 oz retail unit | C/C | — | 73 |
+| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Condition | Item type | GM approval | Optional purchase terms | Special notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| EXP-0434 | Spinach — 16 oz | 349 | 16 | 16 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0435 | Spinach — 32 oz | 649 | 32 | 32 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0436 | Romaine lettuce — 16 oz | 299 | 16 | 16 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0437 | Romaine lettuce — 32 oz | 549 | 32 | 32 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0438 | Cabbage — 16 oz | 89 | 16 | 16 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0439 | Cabbage — 32 oz | 169 | 32 | 32 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0440 | Mushrooms — 16 oz | 399 | 16 | 16 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0441 | Mushrooms — 32 oz | 749 | 32 | 32 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0442 | Jasmine rice — 16 oz | 249 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0443 | Jasmine rice — 32 oz | 449 | 32 | 32 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0444 | Brown rice — 16 oz | 279 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0445 | Brown rice — 32 oz | 479 | 32 | 32 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0446 | Basmati rice — 16 oz | 309 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0447 | Basmati rice — 32 oz | 509 | 32 | 32 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0448 | Pinto beans — 16 oz | 339 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0449 | Pinto beans — 32 oz | 539 | 32 | 32 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0450 | Kidney beans — 16 oz | 249 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0451 | Kidney beans — 32 oz | 449 | 32 | 32 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0452 | Lentils — 16 oz | 279 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0453 | Lentils — 32 oz | 479 | 32 | 32 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0454 | Split peas — 16 oz | 309 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0455 | Split peas — 32 oz | 509 | 32 | 32 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0456 | Chickpeas — 16 oz | 339 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0457 | Chickpeas — 32 oz | 539 | 32 | 32 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0458 | Spaghetti — 16 oz | 249 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0459 | Spaghetti — 32 oz | 449 | 32 | 32 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0460 | Penne — 16 oz | 279 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0461 | Penne — 32 oz | 479 | 32 | 32 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0462 | Elbow macaroni — 16 oz | 309 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0463 | Elbow macaroni — 32 oz | 509 | 32 | 32 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0464 | Egg noodles — 16 oz | 339 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0465 | Egg noodles — 32 oz | 539 | 32 | 32 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0466 | Cornmeal — 16 oz | 249 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0467 | Cornmeal — 32 oz | 449 | 32 | 32 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0468 | Bread flour — 16 oz | 279 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
 
 ### EXP-0469 – EXP-0503
 
-| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Group |
-|---|---|---|---|---|---|---|---|
-| EXP-0469 | Bread flour — 32 oz | 479 | 32 | 32 oz retail unit | C/C | — | 73 |
-| EXP-0470 | Whole wheat flour — 16 oz | 309 | 16 | 16 oz retail unit | C/C | — | 73 |
-| EXP-0471 | Whole wheat flour — 32 oz | 509 | 32 | 32 oz retail unit | C/C | — | 73 |
-| EXP-0472 | Granulated sugar — 16 oz | 339 | 16 | 16 oz retail unit | C/C | — | 73 |
-| EXP-0473 | Granulated sugar — 32 oz | 539 | 32 | 32 oz retail unit | C/C | — | 73 |
-| EXP-0474 | Brown sugar — 16 oz | 249 | 16 | 16 oz retail unit | C/C | — | 73 |
-| EXP-0475 | Brown sugar — 32 oz | 449 | 32 | 32 oz retail unit | C/C | — | 73 |
-| EXP-0476 | Pearled barley — 16 oz | 279 | 16 | 16 oz retail unit | C/C | — | 73 |
-| EXP-0477 | Pearled barley — 32 oz | 479 | 32 | 32 oz retail unit | C/C | — | 73 |
-| EXP-0478 | Quinoa — 16 oz | 309 | 16 | 16 oz retail unit | C/C | — | 73 |
-| EXP-0479 | Quinoa — 32 oz | 509 | 32 | 32 oz retail unit | C/C | — | 73 |
-| EXP-0480 | Couscous — 16 oz | 339 | 16 | 16 oz retail unit | C/C | — | 73 |
-| EXP-0481 | Couscous — 32 oz | 539 | 32 | 32 oz retail unit | C/C | — | 73 |
-| EXP-0482 | Sweet corn — 15 oz | 179 | 17 | 1 sealed can, 15 oz net each | C/C | — | 93 |
-| EXP-0483 | Sweet corn — 2 × 15 oz | 329 | 34 | 2 sealed cans, 15 oz net each | C/C | — | 93 |
-| EXP-0484 | Green peas — 15 oz | 209 | 17 | 1 sealed can, 15 oz net each | C/C | — | 93 |
-| EXP-0485 | Green peas — 2 × 15 oz | 359 | 34 | 2 sealed cans, 15 oz net each | C/C | — | 93 |
-| EXP-0486 | Cut green beans — 15 oz | 239 | 17 | 1 sealed can, 15 oz net each | C/C | — | 93 |
-| EXP-0487 | Cut green beans — 2 × 15 oz | 389 | 34 | 2 sealed cans, 15 oz net each | C/C | — | 93 |
-| EXP-0488 | Sliced carrots — 15 oz | 269 | 17 | 1 sealed can, 15 oz net each | C/C | — | 93 |
-| EXP-0489 | Sliced carrots — 2 × 15 oz | 419 | 34 | 2 sealed cans, 15 oz net each | C/C | — | 93 |
-| EXP-0490 | Diced potatoes — 15 oz | 179 | 17 | 1 sealed can, 15 oz net each | C/C | — | 93 |
-| EXP-0491 | Diced potatoes — 2 × 15 oz | 329 | 34 | 2 sealed cans, 15 oz net each | C/C | — | 93 |
-| EXP-0492 | Black beans — 15 oz | 209 | 17 | 1 sealed can, 15 oz net each | C/C | — | 93 |
-| EXP-0493 | Black beans — 2 × 15 oz | 359 | 34 | 2 sealed cans, 15 oz net each | C/C | — | 93 |
-| EXP-0494 | Pinto beans — 15 oz | 239 | 17 | 1 sealed can, 15 oz net each | C/C | — | 93 |
-| EXP-0495 | Pinto beans — 2 × 15 oz | 389 | 34 | 2 sealed cans, 15 oz net each | C/C | — | 93 |
-| EXP-0496 | Chickpeas — 15 oz | 269 | 17 | 1 sealed can, 15 oz net each | C/C | — | 93 |
-| EXP-0497 | Chickpeas — 2 × 15 oz | 419 | 34 | 2 sealed cans, 15 oz net each | C/C | — | 93 |
-| EXP-0498 | Tomato sauce — 15 oz | 179 | 17 | 1 sealed can, 15 oz net each | C/C | — | 93 |
-| EXP-0499 | Tomato sauce — 2 × 15 oz | 329 | 34 | 2 sealed cans, 15 oz net each | C/C | — | 93 |
-| EXP-0500 | Crushed tomatoes — 15 oz | 209 | 17 | 1 sealed can, 15 oz net each | C/C | — | 93 |
-| EXP-0501 | Crushed tomatoes — 2 × 15 oz | 359 | 34 | 2 sealed cans, 15 oz net each | C/C | — | 93 |
-| EXP-0502 | Tomato paste — 6 oz | 149 | 8 | 1 sealed can, 6 oz net each | C/C | — | 93 |
-| EXP-0503 | Tomato paste — 2 × 6 oz | 298 | 16 | 2 sealed cans, 6 oz net each | C/C | — | 93 |
+| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Condition | Item type | GM approval | Optional purchase terms | Special notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| EXP-0469 | Bread flour — 32 oz | 479 | 32 | 32 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0470 | Whole wheat flour — 16 oz | 309 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0471 | Whole wheat flour — 32 oz | 509 | 32 | 32 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0472 | Granulated sugar — 16 oz | 339 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0473 | Granulated sugar — 32 oz | 539 | 32 | 32 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0474 | Brown sugar — 16 oz | 249 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0475 | Brown sugar — 32 oz | 449 | 32 | 32 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0476 | Pearled barley — 16 oz | 279 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0477 | Pearled barley — 32 oz | 479 | 32 | 32 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0478 | Quinoa — 16 oz | 309 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0479 | Quinoa — 32 oz | 509 | 32 | 32 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0480 | Couscous — 16 oz | 339 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0481 | Couscous — 32 oz | 539 | 32 | 32 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0482 | Sweet corn — 15 oz | 179 | 17 | 1 sealed can, 15 oz net each | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0483 | Sweet corn — 2 × 15 oz | 329 | 34 | 2 sealed cans, 15 oz net each | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0484 | Green peas — 15 oz | 209 | 17 | 1 sealed can, 15 oz net each | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0485 | Green peas — 2 × 15 oz | 359 | 34 | 2 sealed cans, 15 oz net each | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0486 | Cut green beans — 15 oz | 239 | 17 | 1 sealed can, 15 oz net each | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0487 | Cut green beans — 2 × 15 oz | 389 | 34 | 2 sealed cans, 15 oz net each | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0488 | Sliced carrots — 15 oz | 269 | 17 | 1 sealed can, 15 oz net each | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0489 | Sliced carrots — 2 × 15 oz | 419 | 34 | 2 sealed cans, 15 oz net each | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0490 | Diced potatoes — 15 oz | 179 | 17 | 1 sealed can, 15 oz net each | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0491 | Diced potatoes — 2 × 15 oz | 329 | 34 | 2 sealed cans, 15 oz net each | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0492 | Black beans — 15 oz | 209 | 17 | 1 sealed can, 15 oz net each | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0493 | Black beans — 2 × 15 oz | 359 | 34 | 2 sealed cans, 15 oz net each | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0494 | Pinto beans — 15 oz | 239 | 17 | 1 sealed can, 15 oz net each | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0495 | Pinto beans — 2 × 15 oz | 389 | 34 | 2 sealed cans, 15 oz net each | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0496 | Chickpeas — 15 oz | 269 | 17 | 1 sealed can, 15 oz net each | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0497 | Chickpeas — 2 × 15 oz | 419 | 34 | 2 sealed cans, 15 oz net each | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0498 | Tomato sauce — 15 oz | 179 | 17 | 1 sealed can, 15 oz net each | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0499 | Tomato sauce — 2 × 15 oz | 329 | 34 | 2 sealed cans, 15 oz net each | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0500 | Crushed tomatoes — 15 oz | 209 | 17 | 1 sealed can, 15 oz net each | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0501 | Crushed tomatoes — 2 × 15 oz | 359 | 34 | 2 sealed cans, 15 oz net each | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0502 | Tomato paste — 6 oz | 149 | 8 | 1 sealed can, 6 oz net each | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0503 | Tomato paste — 2 × 6 oz | 298 | 16 | 2 sealed cans, 6 oz net each | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
 
 ### EXP-0504 – EXP-0538
 
-| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Group |
-|---|---|---|---|---|---|---|---|
-| EXP-0504 | Peaches — 15 oz | 269 | 17 | 1 sealed can, 15 oz net each | C/Ra | — | 94 |
-| EXP-0505 | Peaches — 2 × 15 oz | 419 | 34 | 2 sealed cans, 15 oz net each | C/Ra | — | 94 |
-| EXP-0506 | Pears — 15 oz | 179 | 17 | 1 sealed can, 15 oz net each | C/Ra | — | 94 |
-| EXP-0507 | Pears — 2 × 15 oz | 329 | 34 | 2 sealed cans, 15 oz net each | C/Ra | — | 94 |
-| EXP-0508 | Pineapple chunks — 15 oz | 209 | 17 | 1 sealed can, 15 oz net each | C/C | — | 93 |
-| EXP-0509 | Pineapple chunks — 2 × 15 oz | 359 | 34 | 2 sealed cans, 15 oz net each | C/C | — | 93 |
-| EXP-0510 | Applesauce — 15 oz | 239 | 17 | 1 sealed can, 15 oz net each | C/C | — | 93 |
-| EXP-0511 | Applesauce — 2 × 15 oz | 389 | 34 | 2 sealed cans, 15 oz net each | C/C | — | 93 |
-| EXP-0512 | Chicken noodle soup — 15 oz | 269 | 17 | 1 sealed can, 15 oz net each | C/C | — | 93 |
-| EXP-0513 | Chicken noodle soup — 2 × 15 oz | 419 | 34 | 2 sealed cans, 15 oz net each | C/C | — | 93 |
-| EXP-0514 | Tomato soup — 15 oz | 179 | 17 | 1 sealed can, 15 oz net each | C/C | — | 93 |
-| EXP-0515 | Tomato soup — 2 × 15 oz | 329 | 34 | 2 sealed cans, 15 oz net each | C/C | — | 93 |
-| EXP-0516 | Vegetable soup — 15 oz | 209 | 17 | 1 sealed can, 15 oz net each | C/C | — | 93 |
-| EXP-0517 | Vegetable soup — 2 × 15 oz | 359 | 34 | 2 sealed cans, 15 oz net each | C/C | — | 93 |
-| EXP-0518 | Beef stew — 15 oz | 239 | 17 | 1 sealed can, 15 oz net each | C/C | — | 93 |
-| EXP-0519 | Beef stew — 2 × 15 oz | 389 | 34 | 2 sealed cans, 15 oz net each | C/C | — | 93 |
-| EXP-0520 | Chicken and rice soup — 15 oz | 269 | 17 | 1 sealed can, 15 oz net each | C/C | — | 93 |
-| EXP-0521 | Chicken and rice soup — 2 × 15 oz | 419 | 34 | 2 sealed cans, 15 oz net each | C/C | — | 93 |
-| EXP-0522 | Pumpkin puree — 15 oz | 179 | 17 | 1 sealed can, 15 oz net each | C/C | — | 93 |
-| EXP-0523 | Pumpkin puree — 2 × 15 oz | 329 | 34 | 2 sealed cans, 15 oz net each | C/C | — | 93 |
-| EXP-0524 | Coconut milk — 13.5 oz | 209 | 16 | 1 sealed can, 13.5 oz net each | C/C | — | 93 |
-| EXP-0525 | Coconut milk — 2 × 13.5 oz | 359 | 31 | 2 sealed cans, 13.5 oz net each | C/C | — | 93 |
-| EXP-0526 | Mushrooms — 15 oz | 239 | 17 | 1 sealed can, 15 oz net each | C/Ra | — | 94 |
-| EXP-0527 | Mushrooms — 2 × 15 oz | 389 | 34 | 2 sealed cans, 15 oz net each | C/Ra | — | 94 |
-| EXP-0528 | Sliced olives — 15 oz | 269 | 17 | 1 sealed can, 15 oz net each | C/C | — | 93 |
-| EXP-0529 | Sliced olives — 2 × 15 oz | 419 | 34 | 2 sealed cans, 15 oz net each | C/C | — | 93 |
-| EXP-0530 | Pickled beets — 15 oz | 179 | 17 | 1 sealed can, 15 oz net each | C/C | — | 93 |
-| EXP-0531 | Pickled beets — 2 × 15 oz | 329 | 34 | 2 sealed cans, 15 oz net each | C/C | — | 93 |
-| EXP-0532 | Broccoli florets — 16 oz | 399 | 16 | 16 oz retail unit | C/C | — | 73 |
-| EXP-0533 | Broccoli florets — 32 oz | 699 | 32 | 32 oz retail unit | C/Ra | — | 74 |
-| EXP-0534 | Cauliflower florets — 16 oz | 429 | 16 | 16 oz retail unit | C/C | — | 73 |
-| EXP-0535 | Cauliflower florets — 32 oz | 729 | 32 | 32 oz retail unit | C/Ra | — | 74 |
-| EXP-0536 | Green peas — 16 oz | 459 | 16 | 16 oz retail unit | C/C | — | 73 |
-| EXP-0537 | Green peas — 32 oz | 759 | 32 | 32 oz retail unit | C/C | — | 73 |
-| EXP-0538 | Sweet corn — 16 oz | 489 | 16 | 16 oz retail unit | C/C | — | 73 |
+| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Condition | Item type | GM approval | Optional purchase terms | Special notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| EXP-0504 | Peaches — 15 oz | 269 | 17 | 1 sealed can, 15 oz net each | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0505 | Peaches — 2 × 15 oz | 419 | 34 | 2 sealed cans, 15 oz net each | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0506 | Pears — 15 oz | 179 | 17 | 1 sealed can, 15 oz net each | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0507 | Pears — 2 × 15 oz | 329 | 34 | 2 sealed cans, 15 oz net each | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0508 | Pineapple chunks — 15 oz | 209 | 17 | 1 sealed can, 15 oz net each | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0509 | Pineapple chunks — 2 × 15 oz | 359 | 34 | 2 sealed cans, 15 oz net each | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0510 | Applesauce — 15 oz | 239 | 17 | 1 sealed can, 15 oz net each | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0511 | Applesauce — 2 × 15 oz | 389 | 34 | 2 sealed cans, 15 oz net each | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0512 | Chicken noodle soup — 15 oz | 269 | 17 | 1 sealed can, 15 oz net each | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0513 | Chicken noodle soup — 2 × 15 oz | 419 | 34 | 2 sealed cans, 15 oz net each | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0514 | Tomato soup — 15 oz | 179 | 17 | 1 sealed can, 15 oz net each | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0515 | Tomato soup — 2 × 15 oz | 329 | 34 | 2 sealed cans, 15 oz net each | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0516 | Vegetable soup — 15 oz | 209 | 17 | 1 sealed can, 15 oz net each | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0517 | Vegetable soup — 2 × 15 oz | 359 | 34 | 2 sealed cans, 15 oz net each | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0518 | Beef stew — 15 oz | 239 | 17 | 1 sealed can, 15 oz net each | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0519 | Beef stew — 2 × 15 oz | 389 | 34 | 2 sealed cans, 15 oz net each | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0520 | Chicken and rice soup — 15 oz | 269 | 17 | 1 sealed can, 15 oz net each | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0521 | Chicken and rice soup — 2 × 15 oz | 419 | 34 | 2 sealed cans, 15 oz net each | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0522 | Pumpkin puree — 15 oz | 179 | 17 | 1 sealed can, 15 oz net each | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0523 | Pumpkin puree — 2 × 15 oz | 329 | 34 | 2 sealed cans, 15 oz net each | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0524 | Coconut milk — 13.5 oz | 209 | 16 | 1 sealed can, 13.5 oz net each | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0525 | Coconut milk — 2 × 13.5 oz | 359 | 31 | 2 sealed cans, 13.5 oz net each | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0526 | Mushrooms — 15 oz | 239 | 17 | 1 sealed can, 15 oz net each | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0527 | Mushrooms — 2 × 15 oz | 389 | 34 | 2 sealed cans, 15 oz net each | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0528 | Sliced olives — 15 oz | 269 | 17 | 1 sealed can, 15 oz net each | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0529 | Sliced olives — 2 × 15 oz | 419 | 34 | 2 sealed cans, 15 oz net each | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0530 | Pickled beets — 15 oz | 179 | 17 | 1 sealed can, 15 oz net each | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0531 | Pickled beets — 2 × 15 oz | 329 | 34 | 2 sealed cans, 15 oz net each | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0532 | Broccoli florets — 16 oz | 399 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0533 | Broccoli florets — 32 oz | 699 | 32 | 32 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0534 | Cauliflower florets — 16 oz | 429 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0535 | Cauliflower florets — 32 oz | 729 | 32 | 32 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0536 | Green peas — 16 oz | 459 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0537 | Green peas — 32 oz | 759 | 32 | 32 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0538 | Sweet corn — 16 oz | 489 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
 
 ### EXP-0539 – EXP-0573
 
-| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Group |
-|---|---|---|---|---|---|---|---|
-| EXP-0539 | Sweet corn — 32 oz | 789 | 32 | 32 oz retail unit | C/C | — | 73 |
-| EXP-0540 | Chopped spinach — 16 oz | 399 | 16 | 16 oz retail unit | C/C | — | 73 |
-| EXP-0541 | Chopped spinach — 32 oz | 699 | 32 | 32 oz retail unit | C/Ra | — | 74 |
-| EXP-0542 | French fries — 16 oz | 429 | 16 | 16 oz retail unit | C/C | — | 73 |
-| EXP-0543 | French fries — 32 oz | 729 | 32 | 32 oz retail unit | C/Ra | — | 74 |
-| EXP-0544 | Hash browns — 16 oz | 459 | 16 | 16 oz retail unit | C/C | — | 73 |
-| EXP-0545 | Hash browns — 32 oz | 759 | 32 | 32 oz retail unit | C/Ra | — | 74 |
-| EXP-0546 | Mixed berries — 16 oz | 489 | 16 | 16 oz retail unit | C/C | — | 73 |
-| EXP-0547 | Mixed berries — 32 oz | 789 | 32 | 32 oz retail unit | C/Ra | — | 74 |
-| EXP-0548 | Frozen blueberries — 16 oz | 399 | 16 | 16 oz retail unit | C/C | — | 73 |
-| EXP-0549 | Frozen blueberries — 32 oz | 699 | 32 | 32 oz retail unit | C/Ra | — | 74 |
-| EXP-0550 | Frozen strawberries — 16 oz | 429 | 16 | 16 oz retail unit | C/C | — | 73 |
-| EXP-0551 | Frozen strawberries — 32 oz | 729 | 32 | 32 oz retail unit | C/Ra | — | 74 |
-| EXP-0552 | Mango chunks — 16 oz | 459 | 16 | 16 oz retail unit | C/C | — | 73 |
-| EXP-0553 | Mango chunks — 32 oz | 759 | 32 | 32 oz retail unit | C/Ra | — | 74 |
-| EXP-0554 | Cheese pizza — 16 oz | 489 | 16 | 16 oz retail unit | C/C | — | 73 |
-| EXP-0555 | Cheese pizza — 32 oz | 789 | 32 | 32 oz retail unit | C/Ra | — | 74 |
-| EXP-0556 | Pepperoni pizza — 16 oz | 399 | 16 | 16 oz retail unit | C/C | — | 73 |
-| EXP-0557 | Pepperoni pizza — 32 oz | 699 | 32 | 32 oz retail unit | C/Ra | — | 74 |
-| EXP-0558 | Vegetable lasagna — 16 oz | 429 | 16 | 16 oz retail unit | C/C | — | 73 |
-| EXP-0559 | Vegetable lasagna — 32 oz | 729 | 32 | 32 oz retail unit | C/Ra | — | 74 |
-| EXP-0560 | Chicken pot pie — 16 oz | 459 | 16 | 16 oz retail unit | C/C | — | 73 |
-| EXP-0561 | Chicken pot pie — 32 oz | 759 | 32 | 32 oz retail unit | C/Ra | — | 74 |
-| EXP-0562 | Ground beef — 16 oz | 599 | 16 | 16 oz retail unit | C/C | — | 91 |
-| EXP-0563 | Ground beef — 32 oz | 1149 | 32 | 32 oz retail unit | C/Ra | — | 92 |
-| EXP-0564 | Beef stew meat — 16 oz | 749 | 16 | 16 oz retail unit | C/C | — | 91 |
-| EXP-0565 | Beef stew meat — 32 oz | 1449 | 32 | 32 oz retail unit | C/Ra | — | 92 |
-| EXP-0566 | Sirloin steak — 16 oz | 1099 | 16 | 16 oz retail unit | C/C | — | 91 |
-| EXP-0567 | Sirloin steak — 32 oz | 2099 | 32 | 32 oz retail unit | C/Ra | — | 92 |
-| EXP-0568 | Pork chops — 16 oz | 399 | 16 | 16 oz retail unit | C/C | — | 91 |
-| EXP-0569 | Pork chops — 32 oz | 749 | 32 | 32 oz retail unit | C/Ra | — | 92 |
-| EXP-0570 | Pork tenderloin — 16 oz | 499 | 16 | 16 oz retail unit | C/C | — | 91 |
-| EXP-0571 | Pork tenderloin — 32 oz | 949 | 32 | 32 oz retail unit | C/Ra | — | 92 |
-| EXP-0572 | Ground pork — 16 oz | 399 | 16 | 16 oz retail unit | C/C | — | 91 |
-| EXP-0573 | Ground pork — 32 oz | 749 | 32 | 32 oz retail unit | C/Ra | — | 92 |
+| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Condition | Item type | GM approval | Optional purchase terms | Special notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| EXP-0539 | Sweet corn — 32 oz | 789 | 32 | 32 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0540 | Chopped spinach — 16 oz | 399 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0541 | Chopped spinach — 32 oz | 699 | 32 | 32 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0542 | French fries — 16 oz | 429 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0543 | French fries — 32 oz | 729 | 32 | 32 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0544 | Hash browns — 16 oz | 459 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0545 | Hash browns — 32 oz | 759 | 32 | 32 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0546 | Mixed berries — 16 oz | 489 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0547 | Mixed berries — 32 oz | 789 | 32 | 32 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0548 | Frozen blueberries — 16 oz | 399 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0549 | Frozen blueberries — 32 oz | 699 | 32 | 32 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0550 | Frozen strawberries — 16 oz | 429 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0551 | Frozen strawberries — 32 oz | 729 | 32 | 32 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0552 | Mango chunks — 16 oz | 459 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0553 | Mango chunks — 32 oz | 759 | 32 | 32 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0554 | Cheese pizza — 16 oz | 489 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0555 | Cheese pizza — 32 oz | 789 | 32 | 32 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0556 | Pepperoni pizza — 16 oz | 399 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0557 | Pepperoni pizza — 32 oz | 699 | 32 | 32 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0558 | Vegetable lasagna — 16 oz | 429 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0559 | Vegetable lasagna — 32 oz | 729 | 32 | 32 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0560 | Chicken pot pie — 16 oz | 459 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0561 | Chicken pot pie — 32 oz | 759 | 32 | 32 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0562 | Ground beef — 16 oz | 599 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0563 | Ground beef — 32 oz | 1149 | 32 | 32 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0564 | Beef stew meat — 16 oz | 749 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0565 | Beef stew meat — 32 oz | 1449 | 32 | 32 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0566 | Sirloin steak — 16 oz | 1099 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0567 | Sirloin steak — 32 oz | 2099 | 32 | 32 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0568 | Pork chops — 16 oz | 399 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0569 | Pork chops — 32 oz | 749 | 32 | 32 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0570 | Pork tenderloin — 16 oz | 499 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0571 | Pork tenderloin — 32 oz | 949 | 32 | 32 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0572 | Ground pork — 16 oz | 399 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0573 | Ground pork — 32 oz | 749 | 32 | 32 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
 
 ### EXP-0574 – EXP-0608
 
-| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Group |
-|---|---|---|---|---|---|---|---|
-| EXP-0574 | Chicken thighs — 16 oz | 299 | 16 | 16 oz retail unit | C/C | — | 91 |
-| EXP-0575 | Chicken thighs — 32 oz | 549 | 32 | 32 oz retail unit | C/Ra | — | 92 |
-| EXP-0576 | Chicken drumsticks — 16 oz | 199 | 16 | 16 oz retail unit | C/C | — | 91 |
-| EXP-0577 | Chicken drumsticks — 32 oz | 379 | 32 | 32 oz retail unit | C/Ra | — | 92 |
-| EXP-0578 | Ground turkey — 16 oz | 449 | 16 | 16 oz retail unit | C/C | — | 91 |
-| EXP-0579 | Ground turkey — 32 oz | 849 | 32 | 32 oz retail unit | C/Ra | — | 92 |
-| EXP-0580 | Turkey breast — 16 oz | 649 | 16 | 16 oz retail unit | C/C | — | 91 |
-| EXP-0581 | Turkey breast — 32 oz | 1249 | 32 | 32 oz retail unit | C/Ra | — | 92 |
-| EXP-0582 | Salmon fillets — 16 oz | 1099 | 16 | 16 oz retail unit | C/C | — | 91 |
-| EXP-0583 | Salmon fillets — 32 oz | 2099 | 32 | 32 oz retail unit | C/Ra | — | 92 |
-| EXP-0584 | Tilapia fillets — 16 oz | 599 | 16 | 16 oz retail unit | C/C | — | 91 |
-| EXP-0585 | Tilapia fillets — 32 oz | 1149 | 32 | 32 oz retail unit | C/Ra | — | 92 |
-| EXP-0586 | Cod fillets — 16 oz | 899 | 16 | 16 oz retail unit | C/C | — | 91 |
-| EXP-0587 | Cod fillets — 32 oz | 1699 | 32 | 32 oz retail unit | C/Ra | — | 92 |
-| EXP-0588 | Raw shrimp — 16 oz | 999 | 16 | 16 oz retail unit | C/C | — | 91 |
-| EXP-0589 | Raw shrimp — 32 oz | 1899 | 32 | 32 oz retail unit | C/Ra | — | 92 |
-| EXP-0590 | Breakfast sausage — 16 oz | 499 | 16 | 16 oz retail unit | C/C | — | 91 |
-| EXP-0591 | Breakfast sausage — 32 oz | 949 | 32 | 32 oz retail unit | C/Ra | — | 92 |
-| EXP-0592 | Reduced-fat milk — 8 fl oz | 119 | 9 | 8 fl oz retail unit | C/Ra | — | 74 |
-| EXP-0593 | Reduced-fat milk — 16 fl oz | 199 | 18 | 16 fl oz retail unit | C/Ra | — | 74 |
-| EXP-0594 | Skim milk — 8 fl oz | 119 | 9 | 8 fl oz retail unit | C/Ra | — | 74 |
-| EXP-0595 | Skim milk — 16 fl oz | 199 | 18 | 16 fl oz retail unit | C/Ra | — | 74 |
-| EXP-0596 | Plain yogurt — 8 oz | 359 | 8 | 8 oz retail unit | C/Ra | — | 74 |
-| EXP-0597 | Plain yogurt — 16 oz | 559 | 16 | 16 oz retail unit | C/C | — | 73 |
-| EXP-0598 | Vanilla yogurt — 8 oz | 389 | 8 | 8 oz retail unit | C/Ra | — | 74 |
-| EXP-0599 | Vanilla yogurt — 16 oz | 589 | 16 | 16 oz retail unit | C/C | — | 73 |
-| EXP-0600 | Greek yogurt — 8 oz | 299 | 8 | 8 oz retail unit | C/Ra | — | 74 |
-| EXP-0601 | Greek yogurt — 16 oz | 499 | 16 | 16 oz retail unit | C/C | — | 73 |
-| EXP-0602 | Cottage cheese — 8 oz | 329 | 8 | 8 oz retail unit | C/Ra | — | 74 |
-| EXP-0603 | Cottage cheese — 16 oz | 529 | 16 | 16 oz retail unit | C/C | — | 73 |
-| EXP-0604 | Sour cream — 8 oz | 359 | 8 | 8 oz retail unit | C/Ra | — | 74 |
-| EXP-0605 | Sour cream — 16 oz | 559 | 16 | 16 oz retail unit | C/C | — | 73 |
-| EXP-0606 | Cheddar cheese — 8 oz | 389 | 8 | 8 oz retail unit | C/Ra | — | 74 |
-| EXP-0607 | Cheddar cheese — 16 oz | 589 | 16 | 16 oz retail unit | C/C | — | 73 |
-| EXP-0608 | Mozzarella cheese — 8 oz | 299 | 8 | 8 oz retail unit | C/Ra | — | 74 |
+| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Condition | Item type | GM approval | Optional purchase terms | Special notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| EXP-0574 | Chicken thighs — 16 oz | 299 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0575 | Chicken thighs — 32 oz | 549 | 32 | 32 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0576 | Chicken drumsticks — 16 oz | 199 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0577 | Chicken drumsticks — 32 oz | 379 | 32 | 32 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0578 | Ground turkey — 16 oz | 449 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0579 | Ground turkey — 32 oz | 849 | 32 | 32 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0580 | Turkey breast — 16 oz | 649 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0581 | Turkey breast — 32 oz | 1249 | 32 | 32 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0582 | Salmon fillets — 16 oz | 1099 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0583 | Salmon fillets — 32 oz | 2099 | 32 | 32 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0584 | Tilapia fillets — 16 oz | 599 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0585 | Tilapia fillets — 32 oz | 1149 | 32 | 32 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0586 | Cod fillets — 16 oz | 899 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0587 | Cod fillets — 32 oz | 1699 | 32 | 32 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0588 | Raw shrimp — 16 oz | 999 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0589 | Raw shrimp — 32 oz | 1899 | 32 | 32 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0590 | Breakfast sausage — 16 oz | 499 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0591 | Breakfast sausage — 32 oz | 949 | 32 | 32 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-0592 | Reduced-fat milk — 8 fl oz | 119 | 9 | 8 fl oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0593 | Reduced-fat milk — 16 fl oz | 199 | 18 | 16 fl oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0594 | Skim milk — 8 fl oz | 119 | 9 | 8 fl oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0595 | Skim milk — 16 fl oz | 199 | 18 | 16 fl oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0596 | Plain yogurt — 8 oz | 359 | 8 | 8 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0597 | Plain yogurt — 16 oz | 559 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0598 | Vanilla yogurt — 8 oz | 389 | 8 | 8 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0599 | Vanilla yogurt — 16 oz | 589 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0600 | Greek yogurt — 8 oz | 299 | 8 | 8 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0601 | Greek yogurt — 16 oz | 499 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0602 | Cottage cheese — 8 oz | 329 | 8 | 8 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0603 | Cottage cheese — 16 oz | 529 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0604 | Sour cream — 8 oz | 359 | 8 | 8 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0605 | Sour cream — 16 oz | 559 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0606 | Cheddar cheese — 8 oz | 389 | 8 | 8 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0607 | Cheddar cheese — 16 oz | 589 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0608 | Mozzarella cheese — 8 oz | 299 | 8 | 8 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
 
 ### EXP-0609 – EXP-0643
 
-| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Group |
-|---|---|---|---|---|---|---|---|
-| EXP-0609 | Mozzarella cheese — 16 oz | 499 | 16 | 16 oz retail unit | C/C | — | 73 |
-| EXP-0610 | Monterey Jack cheese — 8 oz | 329 | 8 | 8 oz retail unit | C/Ra | — | 74 |
-| EXP-0611 | Monterey Jack cheese — 16 oz | 529 | 16 | 16 oz retail unit | C/C | — | 73 |
-| EXP-0612 | Cream cheese — 8 oz | 359 | 8 | 8 oz retail unit | C/Ra | — | 74 |
-| EXP-0613 | Cream cheese — 16 oz | 559 | 16 | 16 oz retail unit | C/C | — | 73 |
-| EXP-0614 | Salted butter — 8 oz | 389 | 8 | 8 oz retail unit | C/Ra | — | 74 |
-| EXP-0615 | Salted butter — 16 oz | 589 | 16 | 16 oz retail unit | C/C | — | 73 |
-| EXP-0616 | Unsalted butter — 8 oz | 299 | 8 | 8 oz retail unit | C/Ra | — | 74 |
-| EXP-0617 | Unsalted butter — 16 oz | 499 | 16 | 16 oz retail unit | C/C | — | 73 |
-| EXP-0618 | Heavy cream — 8 fl oz | 249 | 9 | 8 fl oz retail unit | C/Ra | — | 74 |
-| EXP-0619 | Heavy cream — 16 fl oz | 449 | 18 | 16 fl oz retail unit | C/Ra | — | 74 |
-| EXP-0620 | Buttermilk — 8 fl oz | 149 | 9 | 8 fl oz retail unit | C/Ra | — | 74 |
-| EXP-0621 | Buttermilk — 16 fl oz | 269 | 18 | 16 fl oz retail unit | C/Ra | — | 74 |
-| EXP-0622 | White sandwich bread — 8 oz | 249 | 8 | 8 oz retail unit | C/C | — | 73 |
-| EXP-0623 | White sandwich bread — 16 oz | 449 | 16 | 16 oz retail unit | C/C | — | 73 |
-| EXP-0624 | Whole wheat sandwich bread — 8 oz | 279 | 8 | 8 oz retail unit | C/C | — | 73 |
-| EXP-0625 | Whole wheat sandwich bread — 16 oz | 479 | 16 | 16 oz retail unit | C/C | — | 73 |
-| EXP-0626 | Multigrain bread — 8 oz | 309 | 8 | 8 oz retail unit | C/C | — | 73 |
-| EXP-0627 | Multigrain bread — 16 oz | 509 | 16 | 16 oz retail unit | C/C | — | 73 |
-| EXP-0628 | Rye bread — 8 oz | 339 | 8 | 8 oz retail unit | C/C | — | 73 |
-| EXP-0629 | Rye bread — 16 oz | 539 | 16 | 16 oz retail unit | C/C | — | 73 |
-| EXP-0630 | Sourdough bread — 8 oz | 249 | 8 | 8 oz retail unit | C/C | — | 73 |
-| EXP-0631 | Sourdough bread — 16 oz | 449 | 16 | 16 oz retail unit | C/C | — | 73 |
-| EXP-0632 | Hamburger buns — 8 oz | 279 | 8 | 8 oz retail unit | C/C | — | 73 |
-| EXP-0633 | Hamburger buns — 16 oz | 479 | 16 | 16 oz retail unit | C/C | — | 73 |
-| EXP-0634 | Hot dog buns — 8 oz | 309 | 8 | 8 oz retail unit | C/C | — | 73 |
-| EXP-0635 | Hot dog buns — 16 oz | 509 | 16 | 16 oz retail unit | C/C | — | 73 |
-| EXP-0636 | Dinner rolls — 8 oz | 339 | 8 | 8 oz retail unit | C/C | — | 73 |
-| EXP-0637 | Dinner rolls — 16 oz | 539 | 16 | 16 oz retail unit | C/C | — | 73 |
-| EXP-0638 | Flour tortillas — 8 oz | 249 | 8 | 8 oz retail unit | C/C | — | 73 |
-| EXP-0639 | Flour tortillas — 16 oz | 449 | 16 | 16 oz retail unit | C/C | — | 73 |
-| EXP-0640 | Corn tortillas — 8 oz | 279 | 8 | 8 oz retail unit | C/C | — | 73 |
-| EXP-0641 | Corn tortillas — 16 oz | 479 | 16 | 16 oz retail unit | C/C | — | 73 |
-| EXP-0642 | Apple juice — 16 fl oz | 199 | 17 | 16 fl oz retail unit | C/C | — | 73 |
-| EXP-0643 | Apple juice — 32 fl oz | 349 | 34 | 32 fl oz retail unit | C/C | — | 73 |
+| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Condition | Item type | GM approval | Optional purchase terms | Special notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| EXP-0609 | Mozzarella cheese — 16 oz | 499 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0610 | Monterey Jack cheese — 8 oz | 329 | 8 | 8 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0611 | Monterey Jack cheese — 16 oz | 529 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0612 | Cream cheese — 8 oz | 359 | 8 | 8 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0613 | Cream cheese — 16 oz | 559 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0614 | Salted butter — 8 oz | 389 | 8 | 8 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0615 | Salted butter — 16 oz | 589 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0616 | Unsalted butter — 8 oz | 299 | 8 | 8 oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0617 | Unsalted butter — 16 oz | 499 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0618 | Heavy cream — 8 fl oz | 249 | 9 | 8 fl oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0619 | Heavy cream — 16 fl oz | 449 | 18 | 16 fl oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0620 | Buttermilk — 8 fl oz | 149 | 9 | 8 fl oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0621 | Buttermilk — 16 fl oz | 269 | 18 | 16 fl oz retail unit | C/Ra | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (cold chain); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0622 | White sandwich bread — 8 oz | 249 | 8 | 8 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0623 | White sandwich bread — 16 oz | 449 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0624 | Whole wheat sandwich bread — 8 oz | 279 | 8 | 8 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0625 | Whole wheat sandwich bread — 16 oz | 479 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0626 | Multigrain bread — 8 oz | 309 | 8 | 8 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0627 | Multigrain bread — 16 oz | 509 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0628 | Rye bread — 8 oz | 339 | 8 | 8 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0629 | Rye bread — 16 oz | 539 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0630 | Sourdough bread — 8 oz | 249 | 8 | 8 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0631 | Sourdough bread — 16 oz | 449 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0632 | Hamburger buns — 8 oz | 279 | 8 | 8 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0633 | Hamburger buns — 16 oz | 479 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0634 | Hot dog buns — 8 oz | 309 | 8 | 8 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0635 | Hot dog buns — 16 oz | 509 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0636 | Dinner rolls — 8 oz | 339 | 8 | 8 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0637 | Dinner rolls — 16 oz | 539 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0638 | Flour tortillas — 8 oz | 249 | 8 | 8 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0639 | Flour tortillas — 16 oz | 449 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0640 | Corn tortillas — 8 oz | 279 | 8 | 8 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0641 | Corn tortillas — 16 oz | 479 | 16 | 16 oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0642 | Apple juice — 16 fl oz | 199 | 17 | 16 fl oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0643 | Apple juice — 32 fl oz | 349 | 34 | 32 fl oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
 
 ### EXP-0644 – EXP-0661
 
-| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Group |
-|---|---|---|---|---|---|---|---|
-| EXP-0644 | Orange juice — 16 fl oz | 229 | 17 | 16 fl oz retail unit | C/C | — | 73 |
-| EXP-0645 | Orange juice — 32 fl oz | 379 | 34 | 32 fl oz retail unit | C/C | — | 73 |
-| EXP-0646 | Cranberry juice — 16 fl oz | 259 | 17 | 16 fl oz retail unit | C/C | — | 73 |
-| EXP-0647 | Cranberry juice — 32 fl oz | 409 | 34 | 32 fl oz retail unit | C/C | — | 73 |
-| EXP-0648 | Grape juice — 16 fl oz | 289 | 17 | 16 fl oz retail unit | C/C | — | 73 |
-| EXP-0649 | Grape juice — 32 fl oz | 439 | 34 | 32 fl oz retail unit | C/C | — | 73 |
-| EXP-0650 | Bottled water — 16 fl oz | 99 | 17 | 16 fl oz retail unit | C/C | — | 73 |
-| EXP-0651 | Bottled water — 32 fl oz | 149 | 34 | 32 fl oz retail unit | C/C | — | 73 |
-| EXP-0652 | Sparkling water — 16 fl oz | 229 | 17 | 16 fl oz retail unit | C/C | — | 73 |
-| EXP-0653 | Sparkling water — 32 fl oz | 379 | 34 | 32 fl oz retail unit | C/C | — | 73 |
-| EXP-0654 | Lemonade — 16 fl oz | 259 | 17 | 16 fl oz retail unit | C/C | — | 73 |
-| EXP-0655 | Lemonade — 32 fl oz | 409 | 34 | 32 fl oz retail unit | C/C | — | 73 |
-| EXP-0656 | Iced tea — 16 fl oz | 289 | 17 | 16 fl oz retail unit | C/C | — | 73 |
-| EXP-0657 | Iced tea — 32 fl oz | 439 | 34 | 32 fl oz retail unit | C/C | — | 73 |
-| EXP-0658 | Cola — 16 fl oz | 199 | 17 | 16 fl oz retail unit | C/C | — | 73 |
-| EXP-0659 | Cola — 32 fl oz | 349 | 34 | 32 fl oz retail unit | C/C | — | 73 |
-| EXP-0660 | Ginger ale — 16 fl oz | 229 | 17 | 16 fl oz retail unit | C/C | — | 73 |
-| EXP-0661 | Ginger ale — 32 fl oz | 379 | 34 | 32 fl oz retail unit | C/C | — | 73 |
+| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Condition | Item type | GM approval | Optional purchase terms | Special notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| EXP-0644 | Orange juice — 16 fl oz | 229 | 17 | 16 fl oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0645 | Orange juice — 32 fl oz | 379 | 34 | 32 fl oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0646 | Cranberry juice — 16 fl oz | 259 | 17 | 16 fl oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0647 | Cranberry juice — 32 fl oz | 409 | 34 | 32 fl oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0648 | Grape juice — 16 fl oz | 289 | 17 | 16 fl oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0649 | Grape juice — 32 fl oz | 439 | 34 | 32 fl oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0650 | Bottled water — 16 fl oz | 99 | 17 | 16 fl oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0651 | Bottled water — 32 fl oz | 149 | 34 | 32 fl oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0652 | Sparkling water — 16 fl oz | 229 | 17 | 16 fl oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0653 | Sparkling water — 32 fl oz | 379 | 34 | 32 fl oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0654 | Lemonade — 16 fl oz | 259 | 17 | 16 fl oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0655 | Lemonade — 32 fl oz | 409 | 34 | 32 fl oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0656 | Iced tea — 16 fl oz | 289 | 17 | 16 fl oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0657 | Iced tea — 32 fl oz | 439 | 34 | 32 fl oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0658 | Cola — 16 fl oz | 199 | 17 | 16 fl oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0659 | Cola — 32 fl oz | 349 | 34 | 32 fl oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0660 | Ginger ale — 16 fl oz | 229 | 17 | 16 fl oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-0661 | Ginger ale — 32 fl oz | 379 | 34 | 32 fl oz retail unit | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (durable food); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
 
 
 ## Haven Home
@@ -3894,129 +1691,129 @@ Confirm local stock and access. Use the product ID to identify the same item acr
 
 ### EXP-0027 – EXP-0730
 
-| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Group |
-|---|---|---|---|---|---|---|---|
-| EXP-0027 | Twin mattress | 19999 | 640 | 1 twin mattress | C/C | — | 75 |
-| EXP-0032 | Cotton sheet set | 3999 | 64 | 1 cotton sheet set | C/C | — | 76 |
-| EXP-0033 | Bath towel | 999 | 18 | 1 bath towel | C/C | — | 76 |
-| EXP-0034 | Electric kettle | 2999 | 40 | 1 electric kettle | C/C | — | 76 |
-| EXP-0035 | Compact refrigerator | 21999 | 720 | 1 compact refrigerator | C/C | — | 75 |
-| EXP-0036 | Vacuum cleaner | 12999 | 192 | 1 vacuum cleaner | C/C | — | 76 |
-| EXP-0682 | Bed frame — Twin | 14999 | 800 | one unit | C/C | — | 75 |
-| EXP-0683 | Bed frame — Queen | 18699 | 1000 | one unit | C/C | — | 75 |
-| EXP-0684 | Mattress — Twin | 24999 | 960 | one unit | C/C | — | 75 |
-| EXP-0685 | Mattress — Queen | 31199 | 1200 | one unit | C/C | — | 95 |
-| EXP-0692 | Mattress protector — Twin | 2499 | 32 | one unit | C/C | — | 76 |
-| EXP-0693 | Mattress protector — Queen | 3099 | 40 | one unit | C/C | — | 76 |
-| EXP-0694 | Sheet set — Twin | 2999 | 48 | one retail set | C/C | — | 76 |
-| EXP-0695 | Sheet set — Queen | 3699 | 60 | one retail set | C/C | — | 76 |
-| EXP-0696 | Comforter — Twin | 4999 | 80 | one unit | C/C | — | 76 |
-| EXP-0697 | Comforter — Queen | 6199 | 100 | one unit | C/C | — | 76 |
-| EXP-0698 | Pillow — Soft | 1999 | 24 | one unit | C/C | — | 76 |
-| EXP-0699 | Pillow — Firm | 2499 | 30 | one unit | C/C | — | 76 |
-| EXP-0700 | Blanket — Fleece | 2999 | 48 | one unit | C/C | — | 76 |
-| EXP-0701 | Blanket — Cotton | 3699 | 60 | one unit | C/C | — | 76 |
-| EXP-0712 | Folding table — 4 ft | 6999 | 480 | one unit | C/C | — | 77 |
-| EXP-0713 | Folding table — 6 ft | 8699 | 600 | one unit | C/C | — | 77 |
-| EXP-0714 | Folding chair — Steel | 2499 | 144 | one unit | C/C | — | 76 |
-| EXP-0715 | Folding chair — Padded | 3099 | 180 | one unit | C/C | — | 76 |
-| EXP-0720 | Serving cart — Two tier | 7999 | 320 | one unit | C/C | — | 77 |
-| EXP-0721 | Serving cart — Three tier | 9999 | 400 | one unit | C/C | — | 77 |
-| EXP-0722 | Refrigerator — Top freezer | 69999 | 2400 | one unit | C/C | — | 96 |
-| EXP-0723 | Refrigerator — Bottom freezer | 87499 | 3000 | one unit | C/C | — | 96 |
-| EXP-0724 | Chest freezer — 5 cu ft | 29999 | 960 | one unit | C/C | — | 97 |
-| EXP-0725 | Chest freezer — 7 cu ft | 37499 | 1200 | one unit | C/C | — | 96 |
-| EXP-0726 | Electric range — Coil top | 59999 | 2240 | one unit | C/C | — | 96 |
-| EXP-0727 | Electric range — Smooth top | 74999 | 2800 | one unit | C/C | — | 96 |
-| EXP-0728 | Dishwasher — Portable | 44999 | 1120 | one unit | C/C | — | 96 |
-| EXP-0729 | Dishwasher — Built-in | 56199 | 1400 | one unit | C/C | — | 96 |
-| EXP-0730 | Washing machine — Top load | 49999 | 2400 | one unit | C/C | — | 96 |
+| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Condition | Item type | GM approval | Optional purchase terms | Special notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| EXP-0027 | Twin mattress | 19999 | 640 | 1 twin mattress | C/C | — | — | bulky equipment | Required | heavy parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0032 | Cotton sheet set | 3999 | 64 | 1 cotton sheet set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0033 | Bath towel | 999 | 18 | 1 bath towel | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0034 | Electric kettle | 2999 | 40 | 1 electric kettle | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0035 | Compact refrigerator | 21999 | 720 | 1 compact refrigerator | C/C | — | — | bulky equipment | Required | heavy parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0036 | Vacuum cleaner | 12999 | 192 | 1 vacuum cleaner | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0682 | Bed frame — Twin | 14999 | 800 | one unit | C/C | — | — | bulky equipment | Required | heavy parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0683 | Bed frame — Queen | 18699 | 1000 | one unit | C/C | — | — | bulky equipment | Required | heavy parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0684 | Mattress — Twin | 24999 | 960 | one unit | C/C | — | — | bulky equipment | Required | heavy parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0685 | Mattress — Queen | 31199 | 1200 | one unit | C/C | — | — | bulky equipment | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0692 | Mattress protector — Twin | 2499 | 32 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0693 | Mattress protector — Queen | 3099 | 40 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0694 | Sheet set — Twin | 2999 | 48 | one retail set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0695 | Sheet set — Queen | 3699 | 60 | one retail set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0696 | Comforter — Twin | 4999 | 80 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0697 | Comforter — Queen | 6199 | 100 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0698 | Pillow — Soft | 1999 | 24 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0699 | Pillow — Firm | 2499 | 30 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0700 | Blanket — Fleece | 2999 | 48 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0701 | Blanket — Cotton | 3699 | 60 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0712 | Folding table — 4 ft | 6999 | 480 | one unit | C/C | — | — | bulky equipment | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0713 | Folding table — 6 ft | 8699 | 600 | one unit | C/C | — | — | bulky equipment | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0714 | Folding chair — Steel | 2499 | 144 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0715 | Folding chair — Padded | 3099 | 180 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0720 | Serving cart — Two tier | 7999 | 320 | one unit | C/C | — | — | bulky equipment | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0721 | Serving cart — Three tier | 9999 | 400 | one unit | C/C | — | — | bulky equipment | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0722 | Refrigerator — Top freezer | 69999 | 2400 | one unit | C/C | — | — | facility asset; not installed | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Availability proposed (household appliance exception); Packaging weight unverified; Check era availability, seller stock and access, installation and capacity |
+| EXP-0723 | Refrigerator — Bottom freezer | 87499 | 3000 | one unit | C/C | — | — | facility asset; not installed | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Availability proposed (household appliance exception); Packaging weight unverified; Check era availability, seller stock and access, installation and capacity |
+| EXP-0724 | Chest freezer — 5 cu ft | 29999 | 960 | one unit | C/C | — | — | facility asset; not installed | Required | heavy parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (household appliance exception); Packaging weight unverified; Check era availability, seller stock and access, installation and capacity |
+| EXP-0725 | Chest freezer — 7 cu ft | 37499 | 1200 | one unit | C/C | — | — | facility asset; not installed | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Availability proposed (household appliance exception); Packaging weight unverified; Check era availability, seller stock and access, installation and capacity |
+| EXP-0726 | Electric range — Coil top | 59999 | 2240 | one unit | C/C | — | — | facility asset; not installed | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Availability proposed (household appliance exception); Packaging weight unverified; Check era availability, seller stock and access, installation and capacity |
+| EXP-0727 | Electric range — Smooth top | 74999 | 2800 | one unit | C/C | — | — | facility asset; not installed | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Availability proposed (household appliance exception); Packaging weight unverified; Check era availability, seller stock and access, installation and capacity |
+| EXP-0728 | Dishwasher — Portable | 44999 | 1120 | one unit | C/C | — | — | facility asset; not installed | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Availability proposed (household appliance exception); Packaging weight unverified; Check era availability, seller stock and access, installation and capacity |
+| EXP-0729 | Dishwasher — Built-in | 56199 | 1400 | one unit | C/C | — | — | facility asset; not installed | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Availability proposed (household appliance exception); Packaging weight unverified; Check era availability, seller stock and access, installation and capacity |
+| EXP-0730 | Washing machine — Top load | 49999 | 2400 | one unit | C/C | — | — | facility asset; not installed | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Availability proposed (household appliance exception); Packaging weight unverified; Check era availability, seller stock and access, installation and capacity |
 
 ### EXP-0731 – EXP-0775
 
-| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Group |
-|---|---|---|---|---|---|---|---|
-| EXP-0731 | Washing machine — Front load | 62499 | 3000 | one unit | C/C | — | 96 |
-| EXP-0732 | Clothes dryer — Vented | 44999 | 1920 | one unit | C/C | — | 96 |
-| EXP-0733 | Clothes dryer — Condenser | 56199 | 2400 | one unit | C/C | — | 96 |
-| EXP-0734 | Microwave oven — Compact | 8999 | 480 | one unit | C/C | — | 98 |
-| EXP-0735 | Microwave oven — Family size | 11199 | 600 | one unit | C/C | — | 98 |
-| EXP-0736 | Window air conditioner — 5000 BTU | 22999 | 720 | one unit | C/C | — | 97 |
-| EXP-0737 | Window air conditioner — 8000 BTU | 28699 | 900 | one unit | C/C | — | 97 |
-| EXP-0738 | Dehumidifier — Small room | 17999 | 640 | one unit | C/C | — | 97 |
-| EXP-0739 | Dehumidifier — Large room | 22499 | 800 | one unit | C/C | — | 97 |
-| EXP-0740 | Vacuum cleaner — Upright | 11999 | 192 | one unit | C/C | — | 76 |
-| EXP-0741 | Vacuum cleaner — Canister | 14999 | 240 | one unit | C/C | — | 76 |
-| EXP-0744 | Electric kettle — 1 L | 2999 | 32 | one unit | C/C | — | 76 |
-| EXP-0745 | Electric kettle — 1.7 L | 3699 | 40 | one unit | C/C | — | 76 |
-| EXP-0748 | Blender — Personal | 4999 | 80 | one unit | C/C | — | 76 |
-| EXP-0749 | Blender — Countertop | 6199 | 100 | one unit | C/C | — | 76 |
-| EXP-0750 | Food processor — Mini | 6999 | 96 | one unit | C/C | — | 76 |
-| EXP-0751 | Food processor — Full size | 8699 | 120 | one unit | C/C | — | 76 |
-| EXP-0752 | Slow cooker — 3 quart | 3999 | 96 | one unit | C/C | — | 76 |
-| EXP-0753 | Slow cooker — 6 quart | 4999 | 120 | one unit | C/C | — | 76 |
-| EXP-0754 | Rice cooker — Three cup | 3999 | 80 | one unit | C/C | — | 76 |
-| EXP-0755 | Rice cooker — Six cup | 4999 | 100 | one unit | C/C | — | 76 |
-| EXP-0760 | Electric griddle — Compact | 3999 | 80 | one unit | C/C | — | 76 |
-| EXP-0761 | Electric griddle — Large | 4999 | 100 | one unit | C/C | — | 76 |
-| EXP-0762 | Saucepan — 2 quart | 2499 | 40 | one unit | C/C | — | 76 |
-| EXP-0763 | Saucepan — 3 quart | 3099 | 50 | one unit | C/C | — | 76 |
-| EXP-0764 | Frying pan — 8 inch | 2999 | 48 | one unit | C/C | — | 76 |
-| EXP-0765 | Frying pan — 12 inch | 3699 | 60 | one unit | C/C | — | 76 |
-| EXP-0766 | Stockpot — 8 quart | 4999 | 80 | one unit | C/C | — | 76 |
-| EXP-0767 | Stockpot — 12 quart | 6199 | 100 | one unit | C/C | — | 76 |
-| EXP-0768 | Baking sheet — Half sheet | 1499 | 24 | one unit | C/C | — | 76 |
-| EXP-0769 | Baking sheet — Quarter sheet | 1899 | 30 | one unit | C/C | — | 76 |
-| EXP-0770 | Cutting board — Plastic | 1499 | 24 | one unit | C/C | — | 76 |
-| EXP-0771 | Cutting board — Bamboo | 1899 | 30 | one unit | C/C | — | 76 |
-| EXP-0774 | Mixing bowl set — Steel | 2499 | 48 | one retail set | C/C | — | 76 |
-| EXP-0775 | Mixing bowl set — Glass | 3099 | 60 | one retail set | C/C | — | 76 |
+| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Condition | Item type | GM approval | Optional purchase terms | Special notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| EXP-0731 | Washing machine — Front load | 62499 | 3000 | one unit | C/C | — | — | facility asset; not installed | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Availability proposed (household appliance exception); Packaging weight unverified; Check era availability, seller stock and access, installation and capacity |
+| EXP-0732 | Clothes dryer — Vented | 44999 | 1920 | one unit | C/C | — | — | facility asset; not installed | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Availability proposed (household appliance exception); Packaging weight unverified; Check era availability, seller stock and access, installation and capacity |
+| EXP-0733 | Clothes dryer — Condenser | 56199 | 2400 | one unit | C/C | — | — | facility asset; not installed | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Availability proposed (household appliance exception); Packaging weight unverified; Check era availability, seller stock and access, installation and capacity |
+| EXP-0734 | Microwave oven — Compact | 8999 | 480 | one unit | C/C | — | — | facility asset; not installed | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (household appliance exception); Packaging weight unverified; Check era availability, seller stock and access, installation and capacity |
+| EXP-0735 | Microwave oven — Family size | 11199 | 600 | one unit | C/C | — | — | facility asset; not installed | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (household appliance exception); Packaging weight unverified; Check era availability, seller stock and access, installation and capacity |
+| EXP-0736 | Window air conditioner — 5000 BTU | 22999 | 720 | one unit | C/C | — | — | facility asset; not installed | Required | heavy parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (household appliance exception); Packaging weight unverified; Check era availability, seller stock and access, installation and capacity |
+| EXP-0737 | Window air conditioner — 8000 BTU | 28699 | 900 | one unit | C/C | — | — | facility asset; not installed | Required | heavy parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (household appliance exception); Packaging weight unverified; Check era availability, seller stock and access, installation and capacity |
+| EXP-0738 | Dehumidifier — Small room | 17999 | 640 | one unit | C/C | — | — | facility asset; not installed | Required | heavy parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (household appliance exception); Packaging weight unverified; Check era availability, seller stock and access, installation and capacity |
+| EXP-0739 | Dehumidifier — Large room | 22499 | 800 | one unit | C/C | — | — | facility asset; not installed | Required | heavy parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (household appliance exception); Packaging weight unverified; Check era availability, seller stock and access, installation and capacity |
+| EXP-0740 | Vacuum cleaner — Upright | 11999 | 192 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0741 | Vacuum cleaner — Canister | 14999 | 240 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0744 | Electric kettle — 1 L | 2999 | 32 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0745 | Electric kettle — 1.7 L | 3699 | 40 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0748 | Blender — Personal | 4999 | 80 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0749 | Blender — Countertop | 6199 | 100 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0750 | Food processor — Mini | 6999 | 96 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0751 | Food processor — Full size | 8699 | 120 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0752 | Slow cooker — 3 quart | 3999 | 96 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0753 | Slow cooker — 6 quart | 4999 | 120 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0754 | Rice cooker — Three cup | 3999 | 80 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0755 | Rice cooker — Six cup | 4999 | 100 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0760 | Electric griddle — Compact | 3999 | 80 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0761 | Electric griddle — Large | 4999 | 100 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0762 | Saucepan — 2 quart | 2499 | 40 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0763 | Saucepan — 3 quart | 3099 | 50 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0764 | Frying pan — 8 inch | 2999 | 48 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0765 | Frying pan — 12 inch | 3699 | 60 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0766 | Stockpot — 8 quart | 4999 | 80 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0767 | Stockpot — 12 quart | 6199 | 100 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0768 | Baking sheet — Half sheet | 1499 | 24 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0769 | Baking sheet — Quarter sheet | 1899 | 30 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0770 | Cutting board — Plastic | 1499 | 24 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0771 | Cutting board — Bamboo | 1899 | 30 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0774 | Mixing bowl set — Steel | 2499 | 48 | one retail set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0775 | Mixing bowl set — Glass | 3099 | 60 | one retail set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
 
 ### EXP-0776 – EXP-0846
 
-| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Group |
-|---|---|---|---|---|---|---|---|
-| EXP-0776 | Food storage container set — Plastic | 1999 | 32 | one retail set | C/C | — | 76 |
-| EXP-0777 | Food storage container set — Glass | 2499 | 40 | one retail set | C/C | — | 76 |
-| EXP-0782 | Bath towel — Cotton | 1299 | 20 | one unit | C/C | — | 76 |
-| EXP-0783 | Bath towel — Quick dry | 1599 | 25 | one unit | C/C | — | 76 |
-| EXP-0784 | Hand towel — Cotton | 699 | 8 | one unit | C/C | — | 76 |
-| EXP-0785 | Hand towel — Quick dry | 899 | 10 | one unit | C/C | — | 76 |
-| EXP-0790 | Laundry basket — Plastic | 1499 | 32 | one unit | C/C | — | 76 |
-| EXP-0791 | Laundry basket — Woven | 1899 | 40 | one unit | C/C | — | 76 |
-| EXP-0792 | Laundry hamper — Single | 2499 | 48 | one unit | C/C | — | 76 |
-| EXP-0793 | Laundry hamper — Double | 3099 | 60 | one unit | C/C | — | 76 |
-| EXP-0798 | Drying rack — Folding | 2999 | 64 | one unit | C/C | — | 76 |
-| EXP-0799 | Drying rack — Expandable | 3699 | 80 | one unit | C/C | — | 76 |
-| EXP-0802 | Broom — Indoor | 1299 | 24 | one unit | C/C | — | 76 |
-| EXP-0803 | Broom — Outdoor | 1599 | 30 | one unit | C/C | — | 76 |
-| EXP-0804 | Mop — Flat | 1999 | 32 | one unit | C/C | — | 76 |
-| EXP-0805 | Mop — String | 2499 | 40 | one unit | C/C | — | 76 |
-| EXP-0806 | Cleaning bucket — 10 quart | 999 | 16 | one unit | C/C | — | 76 |
-| EXP-0807 | Cleaning bucket — 14 quart | 1199 | 20 | one unit | C/C | — | 76 |
-| EXP-0808 | Trash can — Kitchen | 2499 | 64 | one unit | C/C | — | 76 |
-| EXP-0809 | Trash can — Bathroom | 3099 | 80 | one unit | C/C | — | 76 |
-| EXP-0810 | Storage tote — 18 gallon | 1499 | 48 | one unit | C/C | — | 76 |
-| EXP-0811 | Storage tote — 27 gallon | 1899 | 60 | one unit | C/C | — | 76 |
-| EXP-0816 | Shelving unit — Plastic | 6999 | 320 | one unit | C/C | — | 77 |
-| EXP-0817 | Shelving unit — Steel | 8699 | 400 | one unit | C/C | — | 77 |
-| EXP-0820 | Cleaning cloth pack — Microfiber | 899 | 8 | one retail set | C/C | — | 76 |
-| EXP-0821 | Cleaning cloth pack — Cotton | 1099 | 10 | one retail set | C/C | — | 76 |
-| EXP-0822 | Desk fan — 8 inch | 2499 | 48 | one unit | C/C | — | 76 |
-| EXP-0823 | Desk fan — 12 inch | 3099 | 60 | one unit | C/C | — | 76 |
-| EXP-0824 | Pedestal fan — 16 inch | 3999 | 112 | one unit | C/C | — | 76 |
-| EXP-0825 | Pedestal fan — 18 inch | 4999 | 140 | one unit | C/C | — | 76 |
-| EXP-0826 | Space heater — Ceramic | 3999 | 64 | one unit | C/C | — | 76 |
-| EXP-0827 | Space heater — Oil-filled | 4999 | 80 | one unit | C/C | — | 76 |
-| EXP-0828 | Air purifier — Small room | 8999 | 128 | one unit | C/C | — | 76 |
-| EXP-0829 | Air purifier — Medium room | 11199 | 160 | one unit | C/C | — | 76 |
-| EXP-0846 | Filing cabinet — Two drawer | 7999 | 480 | one unit | C/C | — | 77 |
+| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Condition | Item type | GM approval | Optional purchase terms | Special notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| EXP-0776 | Food storage container set — Plastic | 1999 | 32 | one retail set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0777 | Food storage container set — Glass | 2499 | 40 | one retail set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0782 | Bath towel — Cotton | 1299 | 20 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0783 | Bath towel — Quick dry | 1599 | 25 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0784 | Hand towel — Cotton | 699 | 8 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0785 | Hand towel — Quick dry | 899 | 10 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0790 | Laundry basket — Plastic | 1499 | 32 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0791 | Laundry basket — Woven | 1899 | 40 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0792 | Laundry hamper — Single | 2499 | 48 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0793 | Laundry hamper — Double | 3099 | 60 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0798 | Drying rack — Folding | 2999 | 64 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0799 | Drying rack — Expandable | 3699 | 80 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0802 | Broom — Indoor | 1299 | 24 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0803 | Broom — Outdoor | 1599 | 30 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0804 | Mop — Flat | 1999 | 32 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0805 | Mop — String | 2499 | 40 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0806 | Cleaning bucket — 10 quart | 999 | 16 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0807 | Cleaning bucket — 14 quart | 1199 | 20 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0808 | Trash can — Kitchen | 2499 | 64 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0809 | Trash can — Bathroom | 3099 | 80 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0810 | Storage tote — 18 gallon | 1499 | 48 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0811 | Storage tote — 27 gallon | 1899 | 60 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0816 | Shelving unit — Plastic | 6999 | 320 | one unit | C/C | — | — | bulky equipment | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0817 | Shelving unit — Steel | 8699 | 400 | one unit | C/C | — | — | bulky equipment | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0820 | Cleaning cloth pack — Microfiber | 899 | 8 | one retail set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0821 | Cleaning cloth pack — Cotton | 1099 | 10 | one retail set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0822 | Desk fan — 8 inch | 2499 | 48 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0823 | Desk fan — 12 inch | 3099 | 60 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0824 | Pedestal fan — 16 inch | 3999 | 112 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0825 | Pedestal fan — 18 inch | 4999 | 140 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0826 | Space heater — Ceramic | 3999 | 64 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0827 | Space heater — Oil-filled | 4999 | 80 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0828 | Air purifier — Small room | 8999 | 128 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0829 | Air purifier — Medium room | 11199 | 160 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0846 | Filing cabinet — Two drawer | 7999 | 480 | one unit | C/C | — | — | bulky equipment | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
 
 ### EXP-0847 – EXP-0847
 
-| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Group |
-|---|---|---|---|---|---|---|---|
-| EXP-0847 | Filing cabinet — Three drawer | 9999 | 600 | one unit | C/C | — | 77 |
+| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Condition | Item type | GM approval | Optional purchase terms | Special notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| EXP-0847 | Filing cabinet — Three drawer | 9999 | 600 | one unit | C/C | — | — | bulky equipment | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
 
 
 ## Stride Athletics
@@ -4025,160 +1822,160 @@ Confirm local stock and access. Use the product ID to identify the same item acr
 
 ### SKU-0428 – EXP-0870
 
-| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Group |
-|---|---|---|---|---|---|---|---|
-| SKU-0428 | Stonebridge Industrial Town 108 — Bicycle | 24999 | 451 | General adult bicycle | C/C/C | — | 19 |
-| SKU-0429 | Axleford Path 108 — Bicycle | 33999 | 480 | General adult bicycle | C/C/C | — | 20 |
-| SKU-0431 | Greenacre Works Tour 108 — Bicycle | 54999 | 523 | General adult bicycle | C/C/C | — | 20 |
-| SKU-0432 | Axleford Town 109 — Electric bicycle | 85999 | 880 | Adult electric bicycle | C/R/Ra | — | 21 |
-| SKU-0434 | Forgewell Commuter 109 — Electric bicycle | 150000 | 880 | Adult electric bicycle | C/R/Ra | — | 22 |
-| SKU-0435 | Meadowstead Tour 109 — Electric bicycle | 180000 | 880 | Adult electric bicycle | C/R/Ra | — | 22 |
-| SKU-EQ-108 | Bicycle | 40000 | 480 | General adult bicycle | C/C/C | — | 60 |
-| SKU-EQ-109 | Electric bicycle | 135000 | 880 | Adult electric bicycle | C/R/Ra | — | 61 |
-| EXP-0037 | Yoga mat | 2499 | 40 | 1 yoga mat | C/C | — | 76 |
-| EXP-0038 | Resistance band set | 1999 | 16 | 1 resistance band set | C/C | — | 76 |
-| EXP-0039 | Jump rope | 999 | 6 | 1 jump rope | C/C | — | 76 |
-| EXP-0040 | 10 lb dumbbell | 1999 | 160 | 1 dumbbell, 10 lb nominal | C/C | — | 76 |
-| EXP-0041 | Basketball | 2499 | 22 | 1 basketball | C/C | — | 76 |
-| EXP-0042 | Soccer ball | 2299 | 15 | 1 soccer ball | C/C | — | 76 |
-| EXP-0043 | Exercise bench | 11999 | 480 | 1 exercise bench | C/C | — | 77 |
-| EXP-0044 | Training shoes, pair | 6999 | 28 | 1 pair of training shoes | C/C | — | 76 |
-| EXP-0852 | Dumbbell — 20 lb | 3999 | 320 | one unit | C/C | — | 77 |
-| EXP-0853 | Dumbbell — 35 lb | 4799 | 384 | one unit | C/C | — | 77 |
-| EXP-0854 | Kettlebell — 20 lb | 3999 | 320 | one unit | C/C | — | 77 |
-| EXP-0855 | Kettlebell — 35 lb | 4799 | 384 | one unit | C/C | — | 77 |
-| EXP-0856 | Resistance band set — Light | 2499 | 24 | one retail set | C/C | — | 76 |
-| EXP-0857 | Resistance band set — Heavy | 2999 | 29 | one retail set | C/C | — | 76 |
-| EXP-0858 | Weighted vest — 20 lb | 6999 | 320 | one unit | C/C | — | 77 |
-| EXP-0859 | Weighted vest — 40 lb | 8399 | 384 | one unit | C/C | — | 77 |
-| EXP-0860 | Pull-up bar — Doorway | 3999 | 96 | one unit | C/C | — | 76 |
-| EXP-0861 | Pull-up bar — Wall-mounted | 4799 | 115 | one unit | C/C | — | 76 |
-| EXP-0862 | Jump rope — Speed | 1299 | 8 | one unit | C/C | — | 76 |
-| EXP-0863 | Jump rope — Weighted | 1599 | 10 | one unit | C/C | — | 76 |
-| EXP-0864 | Exercise mat — Standard | 2499 | 48 | one unit | C/C | — | 76 |
-| EXP-0865 | Exercise mat — Thick | 2999 | 58 | one unit | C/C | — | 76 |
-| EXP-0866 | Training sandbag — 40 lb capacity | 3999 | 32 | one unit | C/C | — | 76 |
-| EXP-0867 | Training sandbag — 80 lb capacity | 4799 | 38 | one unit | C/C | — | 76 |
-| EXP-0868 | Medicine ball — 10 lb | 2999 | 160 | one unit | C/C | — | 76 |
-| EXP-0869 | Medicine ball — 15 lb | 3599 | 192 | one unit | C/C | — | 76 |
-| EXP-0870 | Exercise bench — Flat | 12999 | 480 | one unit | C/C | — | 77 |
+| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Condition | Item type | GM approval | Optional purchase terms | Special notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| SKU-0428 | Stonebridge Industrial Town 108 — Bicycle | 24999 | 451 | General adult bicycle | C/C/C | — | new | vehicle asset; not carried | Required | Tier 2; parcel; general tax | Release review required; Check variant profile fit |
+| SKU-0429 | Axleford Path 108 — Bicycle | 33999 | 480 | General adult bicycle | C/C/C | — | new | vehicle asset; not carried | Required | Tier 3; parcel; general tax | Release review required; Check variant profile fit |
+| SKU-0431 | Greenacre Works Tour 108 — Bicycle | 54999 | 523 | General adult bicycle | C/C/C | — | new | vehicle asset; not carried | Required | Tier 3; parcel; general tax | Release review required; Check variant profile fit |
+| SKU-0432 | Axleford Town 109 — Electric bicycle | 85999 | 880 | Adult electric bicycle | C/R/Ra | — | new | vehicle asset; not carried | Required | Tier 3; heavy parcel; general tax | Release review required; Check variant profile fit |
+| SKU-0434 | Forgewell Commuter 109 — Electric bicycle | 150000 | 880 | Adult electric bicycle | C/R/Ra | — | new | vehicle asset; not carried | Required | Tier 4; heavy parcel; general tax | Release review required; Check variant profile fit |
+| SKU-0435 | Meadowstead Tour 109 — Electric bicycle | 180000 | 880 | Adult electric bicycle | C/R/Ra | — | new | vehicle asset; not carried | Required | Tier 4; heavy parcel; general tax | Release review required; Check variant profile fit |
+| SKU-EQ-108 | Bicycle | 40000 | 480 | General adult bicycle | C/C/C | — | new | vehicle asset; not carried | Required | parcel; general tax | Release review required; Check variant profile fit; durable equipment; F17 condition |
+| SKU-EQ-109 | Electric bicycle | 135000 | 880 | Adult electric bicycle | C/R/Ra | — | new | vehicle asset; not carried | Required | heavy parcel; general tax | Release review required; Check variant profile fit; durable equipment; F17 condition |
+| EXP-0037 | Yoga mat | 2499 | 40 | 1 yoga mat | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0038 | Resistance band set | 1999 | 16 | 1 resistance band set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0039 | Jump rope | 999 | 6 | 1 jump rope | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0040 | 10 lb dumbbell | 1999 | 160 | 1 dumbbell, 10 lb nominal | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0041 | Basketball | 2499 | 22 | 1 basketball | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0042 | Soccer ball | 2299 | 15 | 1 soccer ball | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0043 | Exercise bench | 11999 | 480 | 1 exercise bench | C/C | — | — | bulky equipment | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0044 | Training shoes, pair | 6999 | 28 | 1 pair of training shoes | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0852 | Dumbbell — 20 lb | 3999 | 320 | one unit | C/C | — | — | bulky equipment | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0853 | Dumbbell — 35 lb | 4799 | 384 | one unit | C/C | — | — | bulky equipment | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0854 | Kettlebell — 20 lb | 3999 | 320 | one unit | C/C | — | — | bulky equipment | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0855 | Kettlebell — 35 lb | 4799 | 384 | one unit | C/C | — | — | bulky equipment | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0856 | Resistance band set — Light | 2499 | 24 | one retail set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0857 | Resistance band set — Heavy | 2999 | 29 | one retail set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0858 | Weighted vest — 20 lb | 6999 | 320 | one unit | C/C | — | — | bulky equipment | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0859 | Weighted vest — 40 lb | 8399 | 384 | one unit | C/C | — | — | bulky equipment | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0860 | Pull-up bar — Doorway | 3999 | 96 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0861 | Pull-up bar — Wall-mounted | 4799 | 115 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0862 | Jump rope — Speed | 1299 | 8 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0863 | Jump rope — Weighted | 1599 | 10 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0864 | Exercise mat — Standard | 2499 | 48 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0865 | Exercise mat — Thick | 2999 | 58 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0866 | Training sandbag — 40 lb capacity | 3999 | 32 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0867 | Training sandbag — 80 lb capacity | 4799 | 38 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0868 | Medicine ball — 10 lb | 2999 | 160 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0869 | Medicine ball — 15 lb | 3599 | 192 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0870 | Exercise bench — Flat | 12999 | 480 | one unit | C/C | — | — | bulky equipment | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
 
 ### EXP-0871 – EXP-0912
 
-| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Group |
-|---|---|---|---|---|---|---|---|
-| EXP-0871 | Exercise bench — Adjustable | 15599 | 576 | one unit | C/C | — | 77 |
-| EXP-0872 | Barbell — Standard | 9999 | 560 | one unit | C/C | — | 77 |
-| EXP-0873 | Barbell — Olympic | 11999 | 672 | one unit | C/C | — | 75 |
-| EXP-0874 | Weight plate pair — 10 lb each | 4999 | 320 | one retail set | C/C | — | 77 |
-| EXP-0875 | Weight plate pair — 25 lb each | 5999 | 384 | one retail set | C/C | — | 77 |
-| EXP-0876 | Running shoes — Road | 6999 | 24 | one unit | C/C | — | 76 |
-| EXP-0877 | Running shoes — Trail | 8399 | 29 | one unit | C/C | — | 76 |
-| EXP-0878 | Hydration vest — 1 L | 4999 | 16 | one unit | C/C | — | 76 |
-| EXP-0879 | Hydration vest — 2 L | 5999 | 19 | one unit | C/C | — | 76 |
-| EXP-0880 | Running belt — Single pocket | 1999 | 6 | one unit | C/C | — | 76 |
-| EXP-0881 | Running belt — Multi-pocket | 2399 | 7 | one unit | C/C | — | 76 |
-| EXP-0882 | Sports watch — Timer | 5999 | 3 | one unit | C/C | — | 76 |
-| EXP-0883 | Sports watch — GPS | 7199 | 4 | one unit | C/C | — | 76 |
-| EXP-0886 | Reflective vest — Mesh | 1499 | 6 | one unit | C/C | — | 76 |
-| EXP-0887 | Reflective vest — Weather resistant | 1799 | 7 | one unit | C/C | — | 76 |
-| EXP-0890 | Hydration bottle — 500 mL | 1299 | 8 | one unit | C/C | — | 76 |
-| EXP-0891 | Hydration bottle — 1 L | 1599 | 10 | one unit | C/C | — | 76 |
-| EXP-0894 | Running jacket — Wind resistant | 4999 | 16 | one unit | C/C | — | 76 |
-| EXP-0895 | Running jacket — Rain resistant | 5999 | 19 | one unit | C/C | — | 76 |
-| EXP-0896 | Boxing gloves — 12 oz pair | 3999 | 24 | one unit | C/C | — | 76 |
-| EXP-0897 | Boxing gloves — 16 oz pair | 4799 | 29 | one unit | C/C | — | 76 |
-| EXP-0898 | Training headguard — Open face | 3999 | 16 | one unit | C/C | — | 76 |
-| EXP-0899 | Training headguard — Full cheek | 4799 | 19 | one unit | C/C | — | 76 |
-| EXP-0900 | Mouthguard — Single layer | 999 | 2 | one unit | C/C | — | 76 |
-| EXP-0901 | Mouthguard — Dual layer | 1199 | 2 | one unit | C/C | — | 76 |
-| EXP-0902 | Shin guards — Slip-on | 2999 | 16 | one unit | C/C | — | 76 |
-| EXP-0904 | Knee pads — Soft shell | 2499 | 12 | one unit | C/C | — | 76 |
-| EXP-0905 | Knee pads — Hard shell | 2999 | 14 | one unit | C/C | — | 76 |
-| EXP-0906 | Elbow pads — Soft shell | 1999 | 10 | one unit | C/C | — | 76 |
-| EXP-0907 | Elbow pads — Hard shell | 2399 | 12 | one unit | C/C | — | 76 |
-| EXP-0908 | Sports helmet — Cycling | 4999 | 20 | one unit | C/C | — | 76 |
-| EXP-0909 | Sports helmet — Skating | 5999 | 24 | one unit | C/C | — | 76 |
-| EXP-0910 | Athletic support brace — Ankle | 1999 | 6 | one unit | C/C | — | 76 |
-| EXP-0911 | Athletic support brace — Wrist | 2399 | 7 | one unit | C/C | — | 76 |
-| EXP-0912 | Training gloves — Fingerless | 1999 | 8 | one unit | C/C | — | 76 |
+| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Condition | Item type | GM approval | Optional purchase terms | Special notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| EXP-0871 | Exercise bench — Adjustable | 15599 | 576 | one unit | C/C | — | — | bulky equipment | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0872 | Barbell — Standard | 9999 | 560 | one unit | C/C | — | — | bulky equipment | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0873 | Barbell — Olympic | 11999 | 672 | one unit | C/C | — | — | bulky equipment | Required | heavy parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0874 | Weight plate pair — 10 lb each | 4999 | 320 | one retail set | C/C | — | — | bulky equipment | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0875 | Weight plate pair — 25 lb each | 5999 | 384 | one retail set | C/C | — | — | bulky equipment | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0876 | Running shoes — Road | 6999 | 24 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0877 | Running shoes — Trail | 8399 | 29 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0878 | Hydration vest — 1 L | 4999 | 16 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0879 | Hydration vest — 2 L | 5999 | 19 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0880 | Running belt — Single pocket | 1999 | 6 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0881 | Running belt — Multi-pocket | 2399 | 7 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0882 | Sports watch — Timer | 5999 | 3 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0883 | Sports watch — GPS | 7199 | 4 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0886 | Reflective vest — Mesh | 1499 | 6 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0887 | Reflective vest — Weather resistant | 1799 | 7 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0890 | Hydration bottle — 500 mL | 1299 | 8 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0891 | Hydration bottle — 1 L | 1599 | 10 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0894 | Running jacket — Wind resistant | 4999 | 16 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0895 | Running jacket — Rain resistant | 5999 | 19 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0896 | Boxing gloves — 12 oz pair | 3999 | 24 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0897 | Boxing gloves — 16 oz pair | 4799 | 29 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0898 | Training headguard — Open face | 3999 | 16 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0899 | Training headguard — Full cheek | 4799 | 19 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0900 | Mouthguard — Single layer | 999 | 2 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0901 | Mouthguard — Dual layer | 1199 | 2 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0902 | Shin guards — Slip-on | 2999 | 16 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0904 | Knee pads — Soft shell | 2499 | 12 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0905 | Knee pads — Hard shell | 2999 | 14 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0906 | Elbow pads — Soft shell | 1999 | 10 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0907 | Elbow pads — Hard shell | 2399 | 12 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0908 | Sports helmet — Cycling | 4999 | 20 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0909 | Sports helmet — Skating | 5999 | 24 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0910 | Athletic support brace — Ankle | 1999 | 6 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0911 | Athletic support brace — Wrist | 2399 | 7 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0912 | Training gloves — Fingerless | 1999 | 8 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
 
 ### EXP-0913 – EXP-0947
 
-| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Group |
-|---|---|---|---|---|---|---|---|
-| EXP-0913 | Training gloves — Full finger | 2399 | 10 | one unit | C/C | — | 76 |
-| EXP-0914 | Sports eyewear — Clear | 2499 | 4 | one unit | C/C | — | 76 |
-| EXP-0915 | Sports eyewear — Tinted | 2999 | 5 | one unit | C/C | — | 76 |
-| EXP-0916 | Bicycle — Hybrid | 39999 | 480 | one unit | C/C | — | 77 |
-| EXP-0917 | Bicycle — Mountain | 47999 | 576 | one unit | C/C | — | 77 |
-| EXP-0918 | Bicycle pump — Hand | 2499 | 16 | one unit | C/C | — | 76 |
-| EXP-0919 | Bicycle pump — Floor | 2999 | 19 | one unit | C/C | — | 76 |
-| EXP-0920 | Bicycle repair kit — Road | 1999 | 12 | one retail set | C/C | — | 76 |
-| EXP-0921 | Bicycle repair kit — Trail | 2399 | 14 | one retail set | C/C | — | 76 |
-| EXP-0922 | Bicycle lock — Cable | 2999 | 32 | one unit | C/C | — | 76 |
-| EXP-0923 | Bicycle lock — U-lock | 3599 | 38 | one unit | C/C | — | 76 |
-| EXP-0924 | Bicycle light set — Battery | 2499 | 8 | one retail set | C/C | — | 76 |
-| EXP-0925 | Bicycle light set — Rechargeable | 2999 | 10 | one retail set | C/C | — | 76 |
-| EXP-0926 | Bicycle inner tube — 26 inch | 999 | 8 | one unit | C/C | — | 76 |
-| EXP-0927 | Bicycle inner tube — 700C | 1199 | 10 | one unit | C/C | — | 76 |
-| EXP-0928 | Bicycle tire — Road | 2999 | 24 | one unit | C/C | — | 76 |
-| EXP-0929 | Bicycle tire — Trail | 3599 | 29 | one unit | C/C | — | 76 |
-| EXP-0930 | Bicycle cargo rack — Front | 3999 | 48 | one unit | C/C | — | 76 |
-| EXP-0931 | Bicycle cargo rack — Rear | 4799 | 58 | one unit | C/C | — | 76 |
-| EXP-0932 | Bicycle pannier — Single | 4999 | 32 | one unit | C/C | — | 76 |
-| EXP-0933 | Bicycle pannier — Pair | 5999 | 38 | one unit | C/C | — | 76 |
-| EXP-0934 | Cycling multitool — Compact | 1999 | 8 | one unit | C/C | — | 76 |
-| EXP-0935 | Cycling multitool — Extended | 2399 | 10 | one unit | C/C | — | 76 |
-| EXP-0936 | Trekking pole pair — Aluminum | 3999 | 24 | one retail set | C/C | — | 76 |
-| EXP-0937 | Trekking pole pair — Carbon fiber | 4799 | 29 | one retail set | C/C | — | 76 |
-| EXP-0938 | Daypack — 15 L | 3999 | 24 | one unit | C/C | — | 76 |
-| EXP-0939 | Daypack — 25 L | 4799 | 29 | one unit | C/C | — | 76 |
-| EXP-0940 | Dry bag — 10 L | 1999 | 8 | one unit | C/C | — | 76 |
-| EXP-0941 | Dry bag — 20 L | 2399 | 10 | one unit | C/C | — | 76 |
-| EXP-0942 | Swim goggles — Clear | 1499 | 4 | one unit | C/C | — | 76 |
-| EXP-0943 | Swim goggles — Tinted | 1799 | 5 | one unit | C/C | — | 76 |
-| EXP-0944 | Swim fins — Short | 2999 | 32 | one unit | C/C | — | 76 |
-| EXP-0945 | Swim fins — Long | 3599 | 38 | one unit | C/C | — | 76 |
-| EXP-0946 | Personal flotation vest — Adult small | 4999 | 32 | one unit | C/C | — | 76 |
-| EXP-0947 | Personal flotation vest — Adult large | 5999 | 38 | one unit | C/C | — | 76 |
+| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Condition | Item type | GM approval | Optional purchase terms | Special notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| EXP-0913 | Training gloves — Full finger | 2399 | 10 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0914 | Sports eyewear — Clear | 2499 | 4 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0915 | Sports eyewear — Tinted | 2999 | 5 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0916 | Bicycle — Hybrid | 39999 | 480 | one unit | C/C | — | — | bulky equipment | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0917 | Bicycle — Mountain | 47999 | 576 | one unit | C/C | — | — | bulky equipment | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0918 | Bicycle pump — Hand | 2499 | 16 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0919 | Bicycle pump — Floor | 2999 | 19 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0920 | Bicycle repair kit — Road | 1999 | 12 | one retail set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0921 | Bicycle repair kit — Trail | 2399 | 14 | one retail set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0922 | Bicycle lock — Cable | 2999 | 32 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0923 | Bicycle lock — U-lock | 3599 | 38 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0924 | Bicycle light set — Battery | 2499 | 8 | one retail set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0925 | Bicycle light set — Rechargeable | 2999 | 10 | one retail set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0926 | Bicycle inner tube — 26 inch | 999 | 8 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0927 | Bicycle inner tube — 700C | 1199 | 10 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0928 | Bicycle tire — Road | 2999 | 24 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0929 | Bicycle tire — Trail | 3599 | 29 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0930 | Bicycle cargo rack — Front | 3999 | 48 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0931 | Bicycle cargo rack — Rear | 4799 | 58 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0932 | Bicycle pannier — Single | 4999 | 32 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0933 | Bicycle pannier — Pair | 5999 | 38 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0934 | Cycling multitool — Compact | 1999 | 8 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0935 | Cycling multitool — Extended | 2399 | 10 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0936 | Trekking pole pair — Aluminum | 3999 | 24 | one retail set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0937 | Trekking pole pair — Carbon fiber | 4799 | 29 | one retail set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0938 | Daypack — 15 L | 3999 | 24 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0939 | Daypack — 25 L | 4799 | 29 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0940 | Dry bag — 10 L | 1999 | 8 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0941 | Dry bag — 20 L | 2399 | 10 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0942 | Swim goggles — Clear | 1499 | 4 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0943 | Swim goggles — Tinted | 1799 | 5 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0944 | Swim fins — Short | 2999 | 32 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0945 | Swim fins — Long | 3599 | 38 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0946 | Personal flotation vest — Adult small | 4999 | 32 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0947 | Personal flotation vest — Adult large | 5999 | 38 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
 
 ### EXP-0948 – EXP-0983
 
-| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Group |
-|---|---|---|---|---|---|---|---|
-| EXP-0948 | Paddle — Kayak | 3999 | 40 | one unit | C/C | — | 76 |
-| EXP-0949 | Paddle — Canoe | 4799 | 48 | one unit | C/C | — | 76 |
-| EXP-0950 | Recreational kayak — Sit-on-top | 39999 | 640 | one unit | C/C | — | 75 |
-| EXP-0951 | Recreational kayak — Sit-in | 47999 | 768 | one unit | C/C | — | 75 |
-| EXP-0952 | Sports duffel — 30 L | 2999 | 24 | one unit | C/C | — | 76 |
-| EXP-0953 | Sports duffel — 60 L | 3599 | 29 | one unit | C/C | — | 76 |
-| EXP-0954 | Waterproof phone pouch — Standard | 999 | 3 | one unit | C/C | — | 76 |
-| EXP-0955 | Waterproof phone pouch — Large | 1199 | 4 | one unit | C/C | — | 76 |
-| EXP-0956 | Foam roller — Smooth | 1999 | 16 | one unit | C/C | — | 76 |
-| EXP-0957 | Foam roller — Textured | 2399 | 19 | one unit | C/C | — | 76 |
-| EXP-0958 | Massage ball — Single | 999 | 5 | one unit | C/C | — | 76 |
-| EXP-0959 | Massage ball — Double | 1199 | 6 | one unit | C/C | — | 76 |
-| EXP-0962 | Cold therapy wrap — Knee | 1999 | 16 | one unit | C/C | — | 76 |
-| EXP-0963 | Cold therapy wrap — Shoulder | 2399 | 19 | one unit | C/C | — | 76 |
-| EXP-0964 | Athletic tape — Rigid | 899 | 6 | one unit | C/C | — | 76 |
-| EXP-0965 | Athletic tape — Elastic | 1099 | 7 | one unit | C/C | — | 76 |
-| EXP-0966 | Compression sleeve pair — Calf | 1999 | 8 | one retail set | C/C | — | 76 |
-| EXP-0967 | Compression sleeve pair — Arm | 2399 | 10 | one retail set | C/C | — | 76 |
-| EXP-0970 | Training cone set — 10 piece | 1499 | 24 | one retail set | C/C | — | 76 |
-| EXP-0971 | Training cone set — 20 piece | 1799 | 29 | one retail set | C/C | — | 76 |
-| EXP-0972 | Agility ladder — 10 ft | 2499 | 24 | one unit | C/C | — | 76 |
-| EXP-0973 | Agility ladder — 20 ft | 2999 | 29 | one unit | C/C | — | 76 |
-| EXP-0974 | Stopwatch — Basic | 1499 | 3 | one unit | C/C | — | 76 |
-| EXP-0975 | Stopwatch — Lap memory | 1799 | 4 | one unit | C/C | — | 76 |
-| EXP-0976 | Whistle — Pealess | 699 | 2 | one unit | C/C | — | 76 |
-| EXP-0977 | Whistle — Traditional | 799 | 2 | one unit | C/C | — | 76 |
-| EXP-0978 | Equipment carry bag — Mesh | 2999 | 24 | one unit | C/C | — | 76 |
-| EXP-0979 | Equipment carry bag — Heavy canvas | 3599 | 29 | one unit | C/C | — | 76 |
-| EXP-0980 | Balance board — Round | 3999 | 80 | one unit | C/C | — | 76 |
-| EXP-0981 | Balance board — Rocker | 4799 | 96 | one unit | C/C | — | 76 |
-| EXP-0982 | Grip trainer — Adjustable | 1499 | 8 | one unit | C/C | — | 76 |
-| EXP-0983 | Grip trainer — Fixed | 1799 | 10 | one unit | C/C | — | 76 |
+| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Condition | Item type | GM approval | Optional purchase terms | Special notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| EXP-0948 | Paddle — Kayak | 3999 | 40 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0949 | Paddle — Canoe | 4799 | 48 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0950 | Recreational kayak — Sit-on-top | 39999 | 640 | one unit | C/C | — | — | bulky equipment | Required | heavy parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0951 | Recreational kayak — Sit-in | 47999 | 768 | one unit | C/C | — | — | bulky equipment | Required | heavy parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0952 | Sports duffel — 30 L | 2999 | 24 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0953 | Sports duffel — 60 L | 3599 | 29 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0954 | Waterproof phone pouch — Standard | 999 | 3 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0955 | Waterproof phone pouch — Large | 1199 | 4 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0956 | Foam roller — Smooth | 1999 | 16 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0957 | Foam roller — Textured | 2399 | 19 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0958 | Massage ball — Single | 999 | 5 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0959 | Massage ball — Double | 1199 | 6 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0962 | Cold therapy wrap — Knee | 1999 | 16 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0963 | Cold therapy wrap — Shoulder | 2399 | 19 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0964 | Athletic tape — Rigid | 899 | 6 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0965 | Athletic tape — Elastic | 1099 | 7 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0966 | Compression sleeve pair — Calf | 1999 | 8 | one retail set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0967 | Compression sleeve pair — Arm | 2399 | 10 | one retail set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0970 | Training cone set — 10 piece | 1499 | 24 | one retail set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0971 | Training cone set — 20 piece | 1799 | 29 | one retail set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0972 | Agility ladder — 10 ft | 2499 | 24 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0973 | Agility ladder — 20 ft | 2999 | 29 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0974 | Stopwatch — Basic | 1499 | 3 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0975 | Stopwatch — Lap memory | 1799 | 4 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0976 | Whistle — Pealess | 699 | 2 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0977 | Whistle — Traditional | 799 | 2 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0978 | Equipment carry bag — Mesh | 2999 | 24 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0979 | Equipment carry bag — Heavy canvas | 3599 | 29 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0980 | Balance board — Round | 3999 | 80 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0981 | Balance board — Rocker | 4799 | 96 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0982 | Grip trainer — Adjustable | 1499 | 8 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0983 | Grip trainer — Fixed | 1799 | 10 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
 
 
 ## OfficePoint
@@ -4187,158 +1984,158 @@ Confirm local stock and access. Use the product ID to identify the same item acr
 
 ### SKU-0516 – EXP-0997
 
-| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Group |
-|---|---|---|---|---|---|---|---|
-| SKU-0516 | Bytehaven Travel 130 — Laptop | 54999 | 64 | General laptop with charger | C/R/Ra | — | 5 |
-| SKU-0517 | Nexmere Study 130 — Laptop | 73999 | 64 | General laptop with charger | C/R/Ra | — | 5 |
-| SKU-0518 | Alderwick Office 130 — Laptop | 91999 | 64 | General laptop with charger | C/R/Ra | — | 5 |
-| SKU-0519 | Bytehaven Pocket 131 — Tablet | 19999 | 20 | General tablet with charger | C/R/Ra | — | 2 |
-| SKU-0520 | Nexmere Travel 131 — Tablet | 30999 | 20 | General tablet with charger | C/R/Ra | — | 5 |
-| SKU-0521 | Signalbrook Study 131 — Tablet | 42999 | 20 | General tablet with charger | C/R/Ra | — | 5 |
-| SKU-0522 | Northvale Consumer Office 131 — Tablet | 54999 | 20 | General tablet with charger | C/R/Ra | — | 5 |
-| SKU-0547 | Signalbrook Pocket 138 — Notebook and printed forms | 675 | 15 | Notebook and assorted forms | C/C/C | — | 6 |
-| SKU-0548 | Copperwave Desk 138 — Notebook and printed forms | 999 | 16 | Notebook and assorted forms | C/C/C | — | 6 |
-| SKU-0550 | Morrow Home Office 138 — Notebook and printed forms | 1799 | 17 | Notebook and assorted forms | C/C/C | — | 1 |
-| SKU-EQ-130 | Laptop | 65000 | 64 | General laptop with charger | C/R/Ra | — | 51 |
-| SKU-EQ-131 | Tablet | 37500 | 20 | General tablet with charger | C/R/Ra | — | 51 |
-| SKU-EQ-138 | Notebook and printed forms | 1250 | 16 | Notebook and assorted forms | C/C/C | — | 51 |
-| EXP-0045 | Copy paper, 500 sheets | 699 | 80 | 1 ream, 500 sheets | C/C | — | 76 |
-| EXP-0046 | Ballpoint pens, pack of 12 | 499 | 4 | 1 pack of 12 pens | C/C | — | 76 |
-| EXP-0047 | Letter-size file folders, pack of 25 | 899 | 20 | 1 pack of 25 file folders | C/C | — | 76 |
-| EXP-0048 | Desktop stapler | 899 | 10 | 1 desktop stapler | C/C | — | 76 |
-| EXP-0049 | Office chair | 12999 | 480 | 1 office chair | C/C | — | 77 |
-| EXP-0050 | Writing desk | 14999 | 800 | 1 writing desk | C/C | — | 75 |
-| EXP-0051 | Document shredder | 7999 | 160 | 1 document shredder | C/C | — | 76 |
-| EXP-0052 | Whiteboard, 24 x 36 in | 3999 | 96 | 1 whiteboard, 24 x 36 in | C/C | — | 76 |
-| EXP-0984 | Field notebook — Pocket | 599 | 6 | one unit | C/C | — | 76 |
-| EXP-0985 | Field notebook — Water-resistant | 699 | 7 | one unit | C/C | — | 76 |
-| EXP-0986 | Bound ledger — 100 pages | 1299 | 20 | one unit | C/C | — | 76 |
-| EXP-0987 | Bound ledger — 200 pages | 1599 | 24 | one unit | C/C | — | 76 |
-| EXP-0988 | Clipboard — Standard | 799 | 12 | one unit | C/C | — | 76 |
-| EXP-0989 | Clipboard — Storage compartment | 999 | 14 | one unit | C/C | — | 76 |
-| EXP-0990 | Ballpoint pen pack — Black 10-pack | 499 | 3 | one stated retail pack | C/C | — | 76 |
-| EXP-0991 | Ballpoint pen pack — Blue 10-pack | 599 | 4 | one stated retail pack | C/C | — | 76 |
-| EXP-0992 | Permanent marker pack — Fine 4-pack | 699 | 4 | one stated retail pack | C/C | — | 76 |
-| EXP-0993 | Permanent marker pack — Broad 4-pack | 799 | 5 | one stated retail pack | C/C | — | 76 |
-| EXP-0994 | Mechanical pencil set — 0.5 mm | 699 | 3 | one stated retail pack | C/C | — | 76 |
-| EXP-0995 | Mechanical pencil set — 0.7 mm | 799 | 4 | one stated retail pack | C/C | — | 76 |
-| EXP-0996 | Graph paper pad — Letter | 599 | 12 | one unit | C/C | — | 76 |
-| EXP-0997 | Graph paper pad — Legal | 699 | 14 | one unit | C/C | — | 76 |
+| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Condition | Item type | GM approval | Optional purchase terms | Special notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| SKU-0516 | Bytehaven Travel 130 — Laptop | 54999 | 64 | General laptop with charger | C/R/Ra | — | new | equipment | Not required | Tier 3; parcel; general tax | — |
+| SKU-0517 | Nexmere Study 130 — Laptop | 73999 | 64 | General laptop with charger | C/R/Ra | — | new | equipment | Not required | Tier 3; parcel; general tax | — |
+| SKU-0518 | Alderwick Office 130 — Laptop | 91999 | 64 | General laptop with charger | C/R/Ra | — | new | equipment | Not required | Tier 3; parcel; general tax | — |
+| SKU-0519 | Bytehaven Pocket 131 — Tablet | 19999 | 20 | General tablet with charger | C/R/Ra | — | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0520 | Nexmere Travel 131 — Tablet | 30999 | 20 | General tablet with charger | C/R/Ra | — | new | equipment | Not required | Tier 3; parcel; general tax | — |
+| SKU-0521 | Signalbrook Study 131 — Tablet | 42999 | 20 | General tablet with charger | C/R/Ra | — | new | equipment | Not required | Tier 3; parcel; general tax | — |
+| SKU-0522 | Northvale Consumer Office 131 — Tablet | 54999 | 20 | General tablet with charger | C/R/Ra | — | new | equipment | Not required | Tier 3; parcel; general tax | — |
+| SKU-0547 | Signalbrook Pocket 138 — Notebook and printed forms | 675 | 15 | Notebook and assorted forms | C/C/C | — | new | equipment | Not required | Tier 0; parcel; general tax | — |
+| SKU-0548 | Copperwave Desk 138 — Notebook and printed forms | 999 | 16 | Notebook and assorted forms | C/C/C | — | new | equipment | Not required | Tier 0; parcel; general tax | — |
+| SKU-0550 | Morrow Home Office 138 — Notebook and printed forms | 1799 | 17 | Notebook and assorted forms | C/C/C | — | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-EQ-130 | Laptop | 65000 | 64 | General laptop with charger | C/R/Ra | — | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-131 | Tablet | 37500 | 20 | General tablet with charger | C/R/Ra | — | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-138 | Notebook and printed forms | 1250 | 16 | Notebook and assorted forms | C/C/C | — | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
+| EXP-0045 | Copy paper, 500 sheets | 699 | 80 | 1 ream, 500 sheets | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0046 | Ballpoint pens, pack of 12 | 499 | 4 | 1 pack of 12 pens | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0047 | Letter-size file folders, pack of 25 | 899 | 20 | 1 pack of 25 file folders | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0048 | Desktop stapler | 899 | 10 | 1 desktop stapler | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0049 | Office chair | 12999 | 480 | 1 office chair | C/C | — | — | bulky equipment | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0050 | Writing desk | 14999 | 800 | 1 writing desk | C/C | — | — | bulky equipment | Required | heavy parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0051 | Document shredder | 7999 | 160 | 1 document shredder | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0052 | Whiteboard, 24 x 36 in | 3999 | 96 | 1 whiteboard, 24 x 36 in | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0984 | Field notebook — Pocket | 599 | 6 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0985 | Field notebook — Water-resistant | 699 | 7 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0986 | Bound ledger — 100 pages | 1299 | 20 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0987 | Bound ledger — 200 pages | 1599 | 24 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0988 | Clipboard — Standard | 799 | 12 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0989 | Clipboard — Storage compartment | 999 | 14 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0990 | Ballpoint pen pack — Black 10-pack | 499 | 3 | one stated retail pack | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0991 | Ballpoint pen pack — Blue 10-pack | 599 | 4 | one stated retail pack | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0992 | Permanent marker pack — Fine 4-pack | 699 | 4 | one stated retail pack | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0993 | Permanent marker pack — Broad 4-pack | 799 | 5 | one stated retail pack | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0994 | Mechanical pencil set — 0.5 mm | 699 | 3 | one stated retail pack | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0995 | Mechanical pencil set — 0.7 mm | 799 | 4 | one stated retail pack | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0996 | Graph paper pad — Letter | 599 | 12 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0997 | Graph paper pad — Legal | 699 | 14 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
 
 ### EXP-0998 – EXP-1032
 
-| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Group |
-|---|---|---|---|---|---|---|---|
-| EXP-0998 | Index card pack — 3×5 inch | 399 | 8 | one stated retail pack | C/C | — | 76 |
-| EXP-0999 | Index card pack — 4×6 inch | 499 | 10 | one stated retail pack | C/C | — | 76 |
-| EXP-1000 | Document envelope pack — Letter 25-pack | 899 | 12 | one stated retail pack | C/C | — | 76 |
-| EXP-1001 | Document envelope pack — Legal 25-pack | 1099 | 14 | one stated retail pack | C/C | — | 76 |
-| EXP-1002 | Carbonless receipt book — Duplicate | 699 | 8 | one unit | C/C | — | 76 |
-| EXP-1003 | Carbonless receipt book — Triplicate | 799 | 10 | one unit | C/C | — | 76 |
-| EXP-1004 | Document archive box — Letter | 999 | 24 | one unit | C/C | — | 76 |
-| EXP-1005 | Document archive box — Legal | 1199 | 29 | one unit | C/C | — | 76 |
-| EXP-1006 | File folder pack — Letter 25-pack | 1299 | 24 | one stated retail pack | C/C | — | 76 |
-| EXP-1007 | File folder pack — Legal 25-pack | 1599 | 29 | one stated retail pack | C/C | — | 76 |
-| EXP-1008 | Ring binder — 1 inch | 699 | 16 | one unit | C/C | — | 76 |
-| EXP-1009 | Ring binder — 3 inch | 799 | 19 | one unit | C/C | — | 76 |
-| EXP-1010 | Document sleeve pack — 25-pack | 899 | 8 | one stated retail pack | C/C | — | 76 |
-| EXP-1011 | Document sleeve pack — 50-pack | 1099 | 10 | one stated retail pack | C/C | — | 76 |
-| EXP-1012 | Tamper-evident document bag — Small 10-pack | 1299 | 8 | one unit | C/C | — | 76 |
-| EXP-1013 | Tamper-evident document bag — Large 10-pack | 1599 | 10 | one unit | C/C | — | 76 |
-| EXP-1014 | Numbered inventory tag pack — 50-pack | 999 | 6 | one stated retail pack | C/C | — | 76 |
-| EXP-1015 | Numbered inventory tag pack — 100-pack | 1199 | 7 | one stated retail pack | C/C | — | 76 |
-| EXP-1016 | Evidence label roll — 100 labels | 999 | 5 | one unit | C/C | — | 76 |
-| EXP-1017 | Evidence label roll — 250 labels | 1199 | 6 | one unit | C/C | — | 76 |
-| EXP-1018 | Lockable document case — Letter | 3999 | 64 | one unit | C/C | — | 76 |
-| EXP-1019 | Lockable document case — Legal | 4799 | 77 | one unit | C/C | — | 76 |
-| EXP-1020 | Fire-resistant document pouch — Letter | 2499 | 16 | one unit | C/C | — | 76 |
-| EXP-1021 | Fire-resistant document pouch — Legal | 2999 | 19 | one unit | C/C | — | 76 |
-| EXP-1022 | Portable file organizer — 13 pockets | 1999 | 32 | one unit | C/C | — | 76 |
-| EXP-1023 | Portable file organizer — 26 pockets | 2399 | 38 | one unit | C/C | — | 76 |
-| EXP-1024 | Laser printer — Monochrome | 14999 | 288 | one unit | C/C | — | 76 |
-| EXP-1025 | Laser printer — Duplex monochrome | 17999 | 346 | one unit | C/C | — | 77 |
-| EXP-1026 | Inkjet printer — Basic color | 8999 | 176 | one unit | C/C | — | 76 |
-| EXP-1027 | Inkjet printer — Multifunction | 10799 | 211 | one unit | C/C | — | 76 |
-| EXP-1028 | Document scanner — Portable | 12999 | 64 | one unit | C/C | — | 76 |
-| EXP-1029 | Document scanner — Sheet-fed | 15599 | 77 | one unit | C/C | — | 76 |
-| EXP-1030 | Printer paper ream — Letter 500 sheets | 699 | 80 | one unit | C/C | — | 76 |
-| EXP-1031 | Printer paper ream — Legal 500 sheets | 799 | 96 | one unit | C/C | — | 76 |
-| EXP-1032 | Laser toner cartridge — Standard yield | 4999 | 24 | one unit | C/C | — | 76 |
+| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Condition | Item type | GM approval | Optional purchase terms | Special notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| EXP-0998 | Index card pack — 3×5 inch | 399 | 8 | one stated retail pack | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0999 | Index card pack — 4×6 inch | 499 | 10 | one stated retail pack | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1000 | Document envelope pack — Letter 25-pack | 899 | 12 | one stated retail pack | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1001 | Document envelope pack — Legal 25-pack | 1099 | 14 | one stated retail pack | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1002 | Carbonless receipt book — Duplicate | 699 | 8 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1003 | Carbonless receipt book — Triplicate | 799 | 10 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1004 | Document archive box — Letter | 999 | 24 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1005 | Document archive box — Legal | 1199 | 29 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1006 | File folder pack — Letter 25-pack | 1299 | 24 | one stated retail pack | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1007 | File folder pack — Legal 25-pack | 1599 | 29 | one stated retail pack | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1008 | Ring binder — 1 inch | 699 | 16 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1009 | Ring binder — 3 inch | 799 | 19 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1010 | Document sleeve pack — 25-pack | 899 | 8 | one stated retail pack | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1011 | Document sleeve pack — 50-pack | 1099 | 10 | one stated retail pack | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1012 | Tamper-evident document bag — Small 10-pack | 1299 | 8 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1013 | Tamper-evident document bag — Large 10-pack | 1599 | 10 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1014 | Numbered inventory tag pack — 50-pack | 999 | 6 | one stated retail pack | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1015 | Numbered inventory tag pack — 100-pack | 1199 | 7 | one stated retail pack | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1016 | Evidence label roll — 100 labels | 999 | 5 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1017 | Evidence label roll — 250 labels | 1199 | 6 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1018 | Lockable document case — Letter | 3999 | 64 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1019 | Lockable document case — Legal | 4799 | 77 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1020 | Fire-resistant document pouch — Letter | 2499 | 16 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1021 | Fire-resistant document pouch — Legal | 2999 | 19 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1022 | Portable file organizer — 13 pockets | 1999 | 32 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1023 | Portable file organizer — 26 pockets | 2399 | 38 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1024 | Laser printer — Monochrome | 14999 | 288 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1025 | Laser printer — Duplex monochrome | 17999 | 346 | one unit | C/C | — | — | bulky equipment | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1026 | Inkjet printer — Basic color | 8999 | 176 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1027 | Inkjet printer — Multifunction | 10799 | 211 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1028 | Document scanner — Portable | 12999 | 64 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1029 | Document scanner — Sheet-fed | 15599 | 77 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1030 | Printer paper ream — Letter 500 sheets | 699 | 80 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1031 | Printer paper ream — Legal 500 sheets | 799 | 96 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1032 | Laser toner cartridge — Standard yield | 4999 | 24 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
 
 ### EXP-1033 – EXP-1067
 
-| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Group |
-|---|---|---|---|---|---|---|---|
-| EXP-1033 | Laser toner cartridge — High yield | 5999 | 29 | one unit | C/C | — | 76 |
-| EXP-1034 | Ink cartridge set — Black | 3999 | 8 | one stated retail pack | C/C | — | 76 |
-| EXP-1035 | Ink cartridge set — Color | 4799 | 10 | one stated retail pack | C/C | — | 76 |
-| EXP-1036 | Thermal label printer — Desktop | 6999 | 40 | one unit | C/C | — | 76 |
-| EXP-1037 | Thermal label printer — Portable | 8399 | 48 | one unit | C/C | — | 76 |
-| EXP-1038 | Thermal label roll — Address | 999 | 8 | one unit | C/C | — | 76 |
-| EXP-1039 | Thermal label roll — Inventory | 1199 | 10 | one unit | C/C | — | 76 |
-| EXP-1040 | Laminator — 9 inch | 3999 | 48 | one unit | C/C | — | 76 |
-| EXP-1041 | Laminator — 12 inch | 4799 | 58 | one unit | C/C | — | 76 |
-| EXP-1042 | Laminating pouch pack — Letter 25-pack | 1299 | 16 | one stated retail pack | C/C | — | 76 |
-| EXP-1043 | Laminating pouch pack — Legal 25-pack | 1599 | 19 | one stated retail pack | C/C | — | 76 |
-| EXP-1044 | Cash box — Small | 2499 | 48 | one unit | C/C | — | 76 |
-| EXP-1045 | Cash box — Large | 2999 | 58 | one unit | C/C | — | 76 |
-| EXP-1046 | Receipt printer — USB | 8999 | 48 | one unit | C/C | — | 76 |
-| EXP-1047 | Receipt printer — Network | 10799 | 58 | one unit | C/C | — | 76 |
-| EXP-1048 | Barcode reader — Wired | 4999 | 12 | one unit | C/C | — | 76 |
-| EXP-1049 | Barcode reader — Wireless | 5999 | 14 | one unit | C/C | — | 76 |
-| EXP-1050 | Desktop calculator — Basic | 1299 | 8 | one unit | C/C | — | 76 |
-| EXP-1051 | Desktop calculator — Printing | 1599 | 10 | one unit | C/C | — | 76 |
-| EXP-1052 | Shipping scale — 25 lb capacity | 3999 | 48 | one unit | C/C | — | 76 |
-| EXP-1053 | Shipping scale — 100 lb capacity | 4799 | 58 | one unit | C/C | — | 76 |
-| EXP-1054 | Packing tape dispenser — Handheld | 1299 | 16 | one stated retail pack | C/C | — | 76 |
-| EXP-1055 | Packing tape dispenser — Desktop | 1599 | 19 | one stated retail pack | C/C | — | 76 |
-| EXP-1056 | Shipping label pack — 100 labels | 1299 | 12 | one stated retail pack | C/C | — | 76 |
-| EXP-1057 | Shipping label pack — 250 labels | 1599 | 14 | one stated retail pack | C/C | — | 76 |
-| EXP-1058 | Padded mailing envelope pack — Small 10-pack | 999 | 12 | one stated retail pack | C/C | — | 76 |
-| EXP-1059 | Padded mailing envelope pack — Large 10-pack | 1199 | 14 | one stated retail pack | C/C | — | 76 |
-| EXP-1060 | Corrugated shipping carton pack — Small 10-pack | 1999 | 80 | one stated retail pack | C/C | — | 76 |
-| EXP-1061 | Corrugated shipping carton pack — Medium 10-pack | 2399 | 96 | one stated retail pack | C/C | — | 76 |
-| EXP-1062 | Inventory count sheet pad — 50 sheets | 699 | 12 | one unit | C/C | — | 76 |
-| EXP-1063 | Inventory count sheet pad — 100 sheets | 799 | 14 | one unit | C/C | — | 76 |
-| EXP-1064 | Desk telephone — Corded | 2999 | 32 | one unit | C/C | — | 76 |
-| EXP-1065 | Desk telephone — Cordless | 3599 | 38 | one unit | C/C | — | 76 |
-| EXP-1066 | USB headset — Single ear | 2999 | 8 | one stated retail pack | C/C | — | 76 |
-| EXP-1067 | USB headset — Dual ear | 3599 | 10 | one stated retail pack | C/C | — | 76 |
+| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Condition | Item type | GM approval | Optional purchase terms | Special notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| EXP-1033 | Laser toner cartridge — High yield | 5999 | 29 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1034 | Ink cartridge set — Black | 3999 | 8 | one stated retail pack | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1035 | Ink cartridge set — Color | 4799 | 10 | one stated retail pack | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1036 | Thermal label printer — Desktop | 6999 | 40 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1037 | Thermal label printer — Portable | 8399 | 48 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1038 | Thermal label roll — Address | 999 | 8 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1039 | Thermal label roll — Inventory | 1199 | 10 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1040 | Laminator — 9 inch | 3999 | 48 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1041 | Laminator — 12 inch | 4799 | 58 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1042 | Laminating pouch pack — Letter 25-pack | 1299 | 16 | one stated retail pack | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1043 | Laminating pouch pack — Legal 25-pack | 1599 | 19 | one stated retail pack | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1044 | Cash box — Small | 2499 | 48 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1045 | Cash box — Large | 2999 | 58 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1046 | Receipt printer — USB | 8999 | 48 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1047 | Receipt printer — Network | 10799 | 58 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1048 | Barcode reader — Wired | 4999 | 12 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1049 | Barcode reader — Wireless | 5999 | 14 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1050 | Desktop calculator — Basic | 1299 | 8 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1051 | Desktop calculator — Printing | 1599 | 10 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1052 | Shipping scale — 25 lb capacity | 3999 | 48 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1053 | Shipping scale — 100 lb capacity | 4799 | 58 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1054 | Packing tape dispenser — Handheld | 1299 | 16 | one stated retail pack | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1055 | Packing tape dispenser — Desktop | 1599 | 19 | one stated retail pack | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1056 | Shipping label pack — 100 labels | 1299 | 12 | one stated retail pack | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1057 | Shipping label pack — 250 labels | 1599 | 14 | one stated retail pack | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1058 | Padded mailing envelope pack — Small 10-pack | 999 | 12 | one stated retail pack | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1059 | Padded mailing envelope pack — Large 10-pack | 1199 | 14 | one stated retail pack | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1060 | Corrugated shipping carton pack — Small 10-pack | 1999 | 80 | one stated retail pack | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1061 | Corrugated shipping carton pack — Medium 10-pack | 2399 | 96 | one stated retail pack | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1062 | Inventory count sheet pad — 50 sheets | 699 | 12 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1063 | Inventory count sheet pad — 100 sheets | 799 | 14 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1064 | Desk telephone — Corded | 2999 | 32 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1065 | Desk telephone — Cordless | 3599 | 38 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1066 | USB headset — Single ear | 2999 | 8 | one stated retail pack | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1067 | USB headset — Dual ear | 3599 | 10 | one stated retail pack | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
 
 ### EXP-1068 – EXP-1105
 
-| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Group |
-|---|---|---|---|---|---|---|---|
-| EXP-1068 | Conference speakerphone — USB | 6999 | 16 | one unit | C/C | — | 76 |
-| EXP-1069 | Conference speakerphone — Bluetooth | 8399 | 19 | one unit | C/C | — | 76 |
-| EXP-1070 | Webcam — 720p | 3999 | 8 | one unit | C/C | — | 76 |
-| EXP-1071 | Webcam — 1080p | 4799 | 10 | one unit | C/C | — | 76 |
-| EXP-1074 | Portable whiteboard — 18×24 inch | 3999 | 64 | one unit | C/C | — | 76 |
-| EXP-1075 | Portable whiteboard — 24×36 inch | 4799 | 77 | one unit | C/C | — | 76 |
-| EXP-1076 | Dry erase marker set — 4-pack | 899 | 5 | one stated retail pack | C/C | — | 76 |
-| EXP-1077 | Dry erase marker set — 8-pack | 1099 | 6 | one stated retail pack | C/C | — | 76 |
-| EXP-1082 | Desktop microphone — USB | 3999 | 16 | one unit | C/C | — | 76 |
-| EXP-1083 | Desktop microphone — USB with stand | 4799 | 19 | one unit | C/C | — | 76 |
-| EXP-1084 | Paper shredder — Cross-cut | 5999 | 160 | one unit | C/C | — | 76 |
-| EXP-1085 | Paper shredder — Micro-cut | 7199 | 192 | one unit | C/C | — | 76 |
-| EXP-1086 | Stapler — Standard | 999 | 12 | one unit | C/C | — | 76 |
-| EXP-1087 | Stapler — Heavy duty | 1199 | 14 | one unit | C/C | — | 76 |
-| EXP-1088 | Staple pack — Standard 5000 | 499 | 6 | one stated retail pack | C/C | — | 76 |
-| EXP-1089 | Staple pack — Heavy duty 1000 | 599 | 7 | one stated retail pack | C/C | — | 76 |
-| EXP-1090 | Hole punch — Two-hole | 1299 | 16 | one unit | C/C | — | 76 |
-| EXP-1091 | Hole punch — Three-hole | 1599 | 19 | one unit | C/C | — | 76 |
-| EXP-1092 | Scissors — 7 inch | 699 | 4 | one unit | C/C | — | 76 |
-| EXP-1093 | Scissors — 9 inch | 799 | 5 | one unit | C/C | — | 76 |
-| EXP-1094 | Paper trimmer — 12 inch | 2499 | 32 | one unit | C/C | — | 76 |
-| EXP-1095 | Paper trimmer — 15 inch | 2999 | 38 | one unit | C/C | — | 76 |
-| EXP-1098 | Date stamp — Manual | 1499 | 5 | one unit | C/C | — | 76 |
-| EXP-1099 | Date stamp — Self-inking | 1799 | 6 | one unit | C/C | — | 76 |
-| EXP-1100 | Desktop tape dispenser — Standard | 899 | 16 | one unit | C/C | — | 76 |
-| EXP-1101 | Desktop tape dispenser — Weighted | 1099 | 19 | one unit | C/C | — | 76 |
-| EXP-1102 | Document magnifier — Handheld | 1299 | 6 | one unit | C/C | — | 76 |
-| EXP-1103 | Document magnifier — Page size | 1599 | 7 | one unit | C/C | — | 76 |
-| EXP-1104 | Portable power strip — 4 outlet | 1999 | 16 | one unit | C/R/Ra | — | 99 |
-| EXP-1105 | Portable power strip — 6 outlet | 2399 | 19 | one unit | C/R/Ra | — | 99 |
+| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Condition | Item type | GM approval | Optional purchase terms | Special notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| EXP-1068 | Conference speakerphone — USB | 6999 | 16 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1069 | Conference speakerphone — Bluetooth | 8399 | 19 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1070 | Webcam — 720p | 3999 | 8 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1071 | Webcam — 1080p | 4799 | 10 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1074 | Portable whiteboard — 18×24 inch | 3999 | 64 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1075 | Portable whiteboard — 24×36 inch | 4799 | 77 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1076 | Dry erase marker set — 4-pack | 899 | 5 | one stated retail pack | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1077 | Dry erase marker set — 8-pack | 1099 | 6 | one stated retail pack | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1082 | Desktop microphone — USB | 3999 | 16 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1083 | Desktop microphone — USB with stand | 4799 | 19 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1084 | Paper shredder — Cross-cut | 5999 | 160 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1085 | Paper shredder — Micro-cut | 7199 | 192 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1086 | Stapler — Standard | 999 | 12 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1087 | Stapler — Heavy duty | 1199 | 14 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1088 | Staple pack — Standard 5000 | 499 | 6 | one stated retail pack | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1089 | Staple pack — Heavy duty 1000 | 599 | 7 | one stated retail pack | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1090 | Hole punch — Two-hole | 1299 | 16 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1091 | Hole punch — Three-hole | 1599 | 19 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1092 | Scissors — 7 inch | 699 | 4 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1093 | Scissors — 9 inch | 799 | 5 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1094 | Paper trimmer — 12 inch | 2499 | 32 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1095 | Paper trimmer — 15 inch | 2999 | 38 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1098 | Date stamp — Manual | 1499 | 5 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1099 | Date stamp — Self-inking | 1799 | 6 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1100 | Desktop tape dispenser — Standard | 899 | 16 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1101 | Desktop tape dispenser — Weighted | 1099 | 19 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1102 | Document magnifier — Handheld | 1299 | 6 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1103 | Document magnifier — Page size | 1599 | 7 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1104 | Portable power strip — 4 outlet | 1999 | 16 | one unit | C/R/Ra | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Packaging weight unverified; Check seller stock and access, variant capability fit |
+| EXP-1105 | Portable power strip — 6 outlet | 2399 | 19 | one unit | C/R/Ra | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Packaging weight unverified; Check seller stock and access, variant capability fit |
 
 
 ## Gridline Energy
@@ -4347,115 +2144,115 @@ Confirm local stock and access. Use the product ID to identify the same item acr
 
 ### SKU-0049 – EXP-1122
 
-| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Group |
-|---|---|---|---|---|---|---|---|
-| SKU-0049 | Signalbrook Compact 013 — Portable power station | 28999 | 208 | Portable battery station, approximately 500 Wh | C/R/Ra | — | 5 |
-| SKU-0050 | Copperwave Home 013 — Portable power station | 36999 | 208 | Portable battery station, approximately 500 Wh | C/R/Ra | — | 5 |
-| SKU-0052 | Morrow Home Worksite 013 — Portable power station | 55999 | 208 | Portable battery station, approximately 500 Wh | C/R/Ra | — | 5 |
-| SKU-0053 | Copperwave Foldaway 014 — Solar panel 100 W | 11999 | 144 | Foldable 100 W panel | C/R/Ra | — | 2 |
-| SKU-0055 | Bytehaven Camp 014 — Solar panel 100 W | 18999 | 144 | Foldable 100 W panel | C/R/Ra | — | 2 |
-| SKU-0056 | Daymere Goods Field 014 — Solar panel 100 W | 22999 | 144 | Foldable 100 W panel | C/R/Ra | — | 2 |
-| SKU-0058 | Bytehaven Home 015 — Inverter generator | 74999 | 758 | Portable inverter generator, dry weight | C/R/Ra | — | 9 |
-| SKU-0059 | Nexmere Workshop 015 — Inverter generator | 93999 | 758 | Portable inverter generator, dry weight | C/R/Ra | — | 9 |
-| SKU-0060 | Alderwick Reserve 015 — Inverter generator | 110000 | 758 | Portable inverter generator, dry weight | C/R/Ra | — | 10 |
-| SKU-EQ-013 | Portable power station | 42500 | 208 | Portable battery station, approximately 500 Wh | C/R/Ra | — | 51 |
-| SKU-EQ-014 | Solar panel 100 W | 17500 | 144 | Foldable 100 W panel | C/R/Ra | — | 51 |
-| SKU-EQ-015 | Inverter generator | 85000 | 758 | Portable inverter generator, dry weight | C/R/Ra | — | 55 |
-| EXP-0053 | Solar charge controller | 4999 | 24 | 1 solar charge controller | C/Ra | — | 78 |
-| EXP-0054 | Portable solar panel stand | 3999 | 64 | 1 portable solar panel stand | C/Ra | — | 78 |
-| EXP-0055 | Battery storage cabinet | 19999 | 480 | 1 battery storage cabinet | C/Ra | — | 79 |
-| EXP-0056 | Electrical cable organizer | 1299 | 12 | 1 cable organizer | C/C | — | 80 |
-| EXP-0057 | Power monitoring meter | 2499 | 8 | 1 power monitoring meter | C/Ra | — | 78 |
-| EXP-0058 | Weatherproof equipment enclosure | 5999 | 80 | 1 weatherproof enclosure | C/Ra | — | 78 |
-| EXP-1106 | Rigid solar panel — 100 W | 8999 | 256 | one unit | C/R/Ra | — | 99 |
-| EXP-1107 | Rigid solar panel — 200 W | 15999 | 416 | one unit | C/Ra | — | 100 |
-| EXP-1108 | Rigid solar panel — 400 W | 27999 | 768 | one unit | C/Ra | — | 101 |
-| EXP-1109 | Folding solar panel — 60 W | 9999 | 96 | one unit | C/Ra | — | 78 |
-| EXP-1110 | Folding solar panel — 120 W | 19999 | 176 | one unit | C/Ra | — | 78 |
-| EXP-1111 | Folding solar panel — 200 W | 29999 | 256 | one unit | C/Ra | — | 78 |
-| EXP-1112 | Roof mounting rail kit — Two panels | 8999 | 192 | one stated retail set | C/Ra | — | 78 |
-| EXP-1113 | Ground mounting frame — Four panels | 24999 | 640 | one unit | C/Ra | — | 101 |
-| EXP-1114 | Solar extension cable pair — 10 ft | 1999 | 16 | one stated retail set | C/Ra | — | 78 |
-| EXP-1115 | Solar extension cable pair — 30 ft | 3999 | 48 | one stated retail set | C/Ra | — | 78 |
-| EXP-1116 | Solar connector pair — Weather-resistant | 899 | 2 | one stated retail set | C/Ra | — | 78 |
-| EXP-1117 | Solar combiner enclosure — Four inputs | 7999 | 48 | one unit | C/Ra | — | 78 |
-| EXP-1118 | AGM deep-cycle battery — 12 V 35 Ah | 9999 | 384 | one unit | C/R/Ra | — | 102 |
-| EXP-1119 | AGM deep-cycle battery — 12 V 100 Ah | 22999 | 1024 | one unit | C/R/Ra | — | 103 |
-| EXP-1120 | LiFePO4 battery — 12 V 50 Ah | 24999 | 224 | one unit | C/R/Ra | — | 99 |
-| EXP-1121 | LiFePO4 battery — 12 V 100 Ah | 44999 | 416 | one unit | C/R/Ra | — | 102 |
-| EXP-1122 | LiFePO4 battery — 24 V 100 Ah | 89999 | 832 | one unit | C/R/Ra | — | 103 |
+| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Condition | Item type | GM approval | Optional purchase terms | Special notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| SKU-0049 | Signalbrook Compact 013 — Portable power station | 28999 | 208 | Portable battery station, approximately 500 Wh | C/R/Ra | — | new | equipment | Not required | Tier 3; parcel; general tax | — |
+| SKU-0050 | Copperwave Home 013 — Portable power station | 36999 | 208 | Portable battery station, approximately 500 Wh | C/R/Ra | — | new | equipment | Not required | Tier 3; parcel; general tax | — |
+| SKU-0052 | Morrow Home Worksite 013 — Portable power station | 55999 | 208 | Portable battery station, approximately 500 Wh | C/R/Ra | — | new | equipment | Not required | Tier 3; parcel; general tax | — |
+| SKU-0053 | Copperwave Foldaway 014 — Solar panel 100 W | 11999 | 144 | Foldable 100 W panel | C/R/Ra | — | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0055 | Bytehaven Camp 014 — Solar panel 100 W | 18999 | 144 | Foldable 100 W panel | C/R/Ra | — | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0056 | Daymere Goods Field 014 — Solar panel 100 W | 22999 | 144 | Foldable 100 W panel | C/R/Ra | — | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0058 | Bytehaven Home 015 — Inverter generator | 74999 | 758 | Portable inverter generator, dry weight | C/R/Ra | — | new | equipment | Not required | Tier 3; heavy parcel; general tax | — |
+| SKU-0059 | Nexmere Workshop 015 — Inverter generator | 93999 | 758 | Portable inverter generator, dry weight | C/R/Ra | — | new | equipment | Not required | Tier 3; heavy parcel; general tax | — |
+| SKU-0060 | Alderwick Reserve 015 — Inverter generator | 110000 | 758 | Portable inverter generator, dry weight | C/R/Ra | — | new | equipment | Not required | Tier 4; heavy parcel; general tax | — |
+| SKU-EQ-013 | Portable power station | 42500 | 208 | Portable battery station, approximately 500 Wh | C/R/Ra | — | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-014 | Solar panel 100 W | 17500 | 144 | Foldable 100 W panel | C/R/Ra | — | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
+| SKU-EQ-015 | Inverter generator | 85000 | 758 | Portable inverter generator, dry weight | C/R/Ra | — | new | equipment | Not required | heavy parcel; general tax | durable equipment; F17 condition |
+| EXP-0053 | Solar charge controller | 4999 | 24 | 1 solar charge controller | C/Ra | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (power equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0054 | Portable solar panel stand | 3999 | 64 | 1 portable solar panel stand | C/Ra | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (power equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0055 | Battery storage cabinet | 19999 | 480 | 1 battery storage cabinet | C/Ra | — | — | bulky equipment | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (power equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0056 | Electrical cable organizer | 1299 | 12 | 1 cable organizer | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (electrical tool consumables); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0057 | Power monitoring meter | 2499 | 8 | 1 power monitoring meter | C/Ra | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (power equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0058 | Weatherproof equipment enclosure | 5999 | 80 | 1 weatherproof enclosure | C/Ra | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (power equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1106 | Rigid solar panel — 100 W | 8999 | 256 | one unit | C/R/Ra | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Packaging weight unverified; Check seller stock and access, variant capability fit |
+| EXP-1107 | Rigid solar panel — 200 W | 15999 | 416 | one unit | C/Ra | — | — | facility asset; not installed | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (power exception); Packaging weight unverified; Check era availability, seller stock and access, installation and capacity |
+| EXP-1108 | Rigid solar panel — 400 W | 27999 | 768 | one unit | C/Ra | — | — | facility asset; not installed | Required | heavy parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (power exception); Packaging weight unverified; Check era availability, seller stock and access, installation and capacity |
+| EXP-1109 | Folding solar panel — 60 W | 9999 | 96 | one unit | C/Ra | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (power equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1110 | Folding solar panel — 120 W | 19999 | 176 | one unit | C/Ra | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (power equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1111 | Folding solar panel — 200 W | 29999 | 256 | one unit | C/Ra | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (power equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1112 | Roof mounting rail kit — Two panels | 8999 | 192 | one stated retail set | C/Ra | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (power equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1113 | Ground mounting frame — Four panels | 24999 | 640 | one unit | C/Ra | — | — | facility asset; not installed | Required | heavy parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (power exception); Packaging weight unverified; Check era availability, seller stock and access, installation and capacity |
+| EXP-1114 | Solar extension cable pair — 10 ft | 1999 | 16 | one stated retail set | C/Ra | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (power equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1115 | Solar extension cable pair — 30 ft | 3999 | 48 | one stated retail set | C/Ra | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (power equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1116 | Solar connector pair — Weather-resistant | 899 | 2 | one stated retail set | C/Ra | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (power equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1117 | Solar combiner enclosure — Four inputs | 7999 | 48 | one unit | C/Ra | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (power equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1118 | AGM deep-cycle battery — 12 V 35 Ah | 9999 | 384 | one unit | C/R/Ra | — | — | bulky equipment | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Packaging weight unverified; Check seller stock and access, variant capability fit |
+| EXP-1119 | AGM deep-cycle battery — 12 V 100 Ah | 22999 | 1024 | one unit | C/R/Ra | — | — | bulky equipment | Required | heavy parcel | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Packaging weight unverified; Check seller stock and access, variant capability fit |
+| EXP-1120 | LiFePO4 battery — 12 V 50 Ah | 24999 | 224 | one unit | C/R/Ra | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Packaging weight unverified; Check seller stock and access, variant capability fit |
+| EXP-1121 | LiFePO4 battery — 12 V 100 Ah | 44999 | 416 | one unit | C/R/Ra | — | — | bulky equipment | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Packaging weight unverified; Check seller stock and access, variant capability fit |
+| EXP-1122 | LiFePO4 battery — 24 V 100 Ah | 89999 | 832 | one unit | C/R/Ra | — | — | bulky equipment | Required | heavy parcel | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Packaging weight unverified; Check seller stock and access, variant capability fit |
 
 ### EXP-1123 – EXP-1157
 
-| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Group |
-|---|---|---|---|---|---|---|---|
-| EXP-1123 | Portable power station — 300 Wh | 24999 | 128 | one unit | C/R/Ra | — | 99 |
-| EXP-1124 | Portable power station — 1000 Wh | 79999 | 384 | one unit | C/R/Ra | — | 102 |
-| EXP-1125 | Portable power station — 2000 Wh | 149999 | 640 | one unit | C/R/Ra | — | 103 |
-| EXP-1126 | Battery monitor — Shunt display | 5999 | 12 | one unit | C/Ra | — | 78 |
-| EXP-1127 | Battery disconnect switch — DC rated | 2999 | 12 | one unit | C/Ra | — | 78 |
-| EXP-1128 | Battery terminal cover set — Insulated pair | 899 | 3 | one stated retail set | C/C | — | 80 |
-| EXP-1129 | Battery carrying box — Group 24 | 1999 | 32 | one unit | C/Ra | — | 78 |
-| EXP-1130 | Portable inverter generator — 2000 W | 54999 | 768 | one unit | C/R/Ra | — | 104 |
-| EXP-1131 | Portable inverter generator — 3500 W | 89999 | 1440 | one unit | C/R/Ra | — | 105 |
-| EXP-1132 | Portable dual-fuel generator — 4500 W | 79999 | 1600 | one unit | C/Ra | — | 106 |
-| EXP-1133 | Portable dual-fuel generator — 7500 W | 119999 | 3200 | one unit | C/Ra | — | 106 |
-| EXP-1134 | Diesel generator — 5000 W | 249999 | 4800 | one unit | C/Ra | — | 106 |
-| EXP-1135 | Standby generator — 10 kW | 349999 | 5600 | one unit | C/Ra | — | 106 |
-| EXP-1136 | Generator wheel kit — Universal fitment pending | 6999 | 128 | one stated retail set | C/Ra | — | 78 |
-| EXP-1137 | Generator weather cover — Small | 2999 | 24 | one unit | C/Ra | — | 78 |
-| EXP-1138 | Generator weather cover — Large | 4999 | 48 | one unit | C/Ra | — | 78 |
-| EXP-1139 | Generator maintenance kit — Oil and filter service | 3999 | 48 | one stated retail set | C/Ra | — | 78 |
-| EXP-1140 | Pure sine wave inverter — 300 W | 6999 | 40 | one unit | C/Ra | — | 78 |
-| EXP-1141 | Pure sine wave inverter — 1000 W | 19999 | 128 | one unit | C/Ra | — | 78 |
-| EXP-1142 | Pure sine wave inverter — 2000 W | 34999 | 224 | one unit | C/Ra | — | 78 |
-| EXP-1143 | MPPT charge controller — 20 A | 7999 | 24 | one unit | C/Ra | — | 78 |
-| EXP-1144 | MPPT charge controller — 40 A | 14999 | 48 | one unit | C/Ra | — | 78 |
-| EXP-1145 | MPPT charge controller — 60 A | 24999 | 80 | one unit | C/Ra | — | 78 |
-| EXP-1146 | AC battery charger — 12 V 10 A | 6999 | 40 | one unit | C/R/Ra | — | 107 |
-| EXP-1147 | AC battery charger — 12 V 30 A | 15999 | 96 | one unit | C/R/Ra | — | 107 |
-| EXP-1148 | DC-to-DC charger — 12 V 20 A | 12999 | 48 | one unit | C/Ra | — | 78 |
-| EXP-1149 | DC-to-DC charger — 12 V 40 A | 22999 | 80 | one unit | C/Ra | — | 78 |
-| EXP-1150 | USB charging hub — 60 W | 2999 | 12 | one unit | C/C | — | 80 |
-| EXP-1151 | USB charging hub — 100 W | 4999 | 16 | one unit | C/C | — | 80 |
-| EXP-1152 | Uninterruptible power supply — 600 VA | 7999 | 144 | one unit | C/Ra | — | 78 |
-| EXP-1153 | Uninterruptible power supply — 1500 VA | 19999 | 384 | one unit | C/Ra | — | 100 |
-| EXP-1154 | Surge protector — Six outlets | 2499 | 20 | one unit | C/C | — | 80 |
-| EXP-1155 | Outdoor extension cord — 25 ft 12 AWG | 3999 | 64 | one unit | C/R/Ra | — | 99 |
-| EXP-1156 | Outdoor extension cord — 50 ft 12 AWG | 6999 | 128 | one unit | C/R/Ra | — | 99 |
-| EXP-1157 | Outdoor extension cord — 100 ft 12 AWG | 11999 | 256 | one unit | C/R/Ra | — | 99 |
+| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Condition | Item type | GM approval | Optional purchase terms | Special notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| EXP-1123 | Portable power station — 300 Wh | 24999 | 128 | one unit | C/R/Ra | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Packaging weight unverified; Check seller stock and access, variant capability fit |
+| EXP-1124 | Portable power station — 1000 Wh | 79999 | 384 | one unit | C/R/Ra | — | — | bulky equipment | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Packaging weight unverified; Check seller stock and access, variant capability fit |
+| EXP-1125 | Portable power station — 2000 Wh | 149999 | 640 | one unit | C/R/Ra | — | — | bulky equipment | Required | heavy parcel | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Packaging weight unverified; Check seller stock and access, variant capability fit |
+| EXP-1126 | Battery monitor — Shunt display | 5999 | 12 | one unit | C/Ra | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (power equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1127 | Battery disconnect switch — DC rated | 2999 | 12 | one unit | C/Ra | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (power equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1128 | Battery terminal cover set — Insulated pair | 899 | 3 | one stated retail set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (electrical tool consumables); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1129 | Battery carrying box — Group 24 | 1999 | 32 | one unit | C/Ra | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (power equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1130 | Portable inverter generator — 2000 W | 54999 | 768 | one unit | C/R/Ra | — | — | facility asset; not installed | Required | heavy parcel | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Packaging weight unverified; Check seller stock and access, installation and capacity, variant capability fit |
+| EXP-1131 | Portable inverter generator — 3500 W | 89999 | 1440 | one unit | C/R/Ra | — | — | facility asset; not installed | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Packaging weight unverified; Check seller stock and access, installation and capacity, variant capability fit |
+| EXP-1132 | Portable dual-fuel generator — 4500 W | 79999 | 1600 | one unit | C/Ra | — | — | facility asset; not installed | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Availability proposed (power exception); Packaging weight unverified; Check era availability, seller stock and access, installation and capacity |
+| EXP-1133 | Portable dual-fuel generator — 7500 W | 119999 | 3200 | one unit | C/Ra | — | — | facility asset; not installed | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Availability proposed (power exception); Packaging weight unverified; Check era availability, seller stock and access, installation and capacity |
+| EXP-1134 | Diesel generator — 5000 W | 249999 | 4800 | one unit | C/Ra | — | — | facility asset; not installed | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Availability proposed (power exception); Packaging weight unverified; Check era availability, seller stock and access, installation and capacity |
+| EXP-1135 | Standby generator — 10 kW | 349999 | 5600 | one unit | C/Ra | — | — | facility asset; not installed | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Availability proposed (power exception); Packaging weight unverified; Check era availability, seller stock and access, installation and capacity |
+| EXP-1136 | Generator wheel kit — Universal fitment pending | 6999 | 128 | one stated retail set | C/Ra | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (power equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1137 | Generator weather cover — Small | 2999 | 24 | one unit | C/Ra | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (power equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1138 | Generator weather cover — Large | 4999 | 48 | one unit | C/Ra | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (power equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1139 | Generator maintenance kit — Oil and filter service | 3999 | 48 | one stated retail set | C/Ra | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (power equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1140 | Pure sine wave inverter — 300 W | 6999 | 40 | one unit | C/Ra | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (power equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1141 | Pure sine wave inverter — 1000 W | 19999 | 128 | one unit | C/Ra | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (power equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1142 | Pure sine wave inverter — 2000 W | 34999 | 224 | one unit | C/Ra | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (power equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1143 | MPPT charge controller — 20 A | 7999 | 24 | one unit | C/Ra | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (power equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1144 | MPPT charge controller — 40 A | 14999 | 48 | one unit | C/Ra | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (power equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1145 | MPPT charge controller — 60 A | 24999 | 80 | one unit | C/Ra | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (power equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1146 | AC battery charger — 12 V 10 A | 6999 | 40 | one unit | C/R/Ra | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Packaging weight unverified; Check seller stock and access, specialist charger mapping |
+| EXP-1147 | AC battery charger — 12 V 30 A | 15999 | 96 | one unit | C/R/Ra | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Packaging weight unverified; Check seller stock and access, specialist charger mapping |
+| EXP-1148 | DC-to-DC charger — 12 V 20 A | 12999 | 48 | one unit | C/Ra | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (power equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1149 | DC-to-DC charger — 12 V 40 A | 22999 | 80 | one unit | C/Ra | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (power equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1150 | USB charging hub — 60 W | 2999 | 12 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (electrical tool consumables); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1151 | USB charging hub — 100 W | 4999 | 16 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (electrical tool consumables); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1152 | Uninterruptible power supply — 600 VA | 7999 | 144 | one unit | C/Ra | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (power equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1153 | Uninterruptible power supply — 1500 VA | 19999 | 384 | one unit | C/Ra | — | — | facility asset; not installed | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (power exception); Packaging weight unverified; Check era availability, seller stock and access, installation and capacity |
+| EXP-1154 | Surge protector — Six outlets | 2499 | 20 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (electrical tool consumables); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1155 | Outdoor extension cord — 25 ft 12 AWG | 3999 | 64 | one unit | C/R/Ra | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Packaging weight unverified; Check seller stock and access, variant capability fit |
+| EXP-1156 | Outdoor extension cord — 50 ft 12 AWG | 6999 | 128 | one unit | C/R/Ra | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Packaging weight unverified; Check seller stock and access, variant capability fit |
+| EXP-1157 | Outdoor extension cord — 100 ft 12 AWG | 11999 | 256 | one unit | C/R/Ra | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Packaging weight unverified; Check seller stock and access, variant capability fit |
 
 ### EXP-1158 – EXP-1184
 
-| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Group |
-|---|---|---|---|---|---|---|---|
-| EXP-1158 | Portable distribution box — Weather-resistant | 14999 | 160 | one unit | C/Ra | — | 78 |
-| EXP-1159 | Manual transfer switch — 30 A | 24999 | 144 | one unit | C/Ra | — | 78 |
-| EXP-1160 | Generator inlet box — 30 A | 5999 | 32 | one unit | C/Ra | — | 78 |
-| EXP-1161 | DC fuse block — Six circuits | 2999 | 12 | one unit | C/Ra | — | 78 |
-| EXP-1162 | DC fuse block — Twelve circuits | 4999 | 20 | one unit | C/Ra | — | 78 |
-| EXP-1163 | DC busbar pair — 100 A | 2999 | 16 | one stated retail set | C/Ra | — | 78 |
-| EXP-1164 | DC busbar pair — 250 A | 5999 | 32 | one stated retail set | C/Ra | — | 78 |
-| EXP-1165 | Digital multimeter — General electrical | 3999 | 12 | one unit | C/C/R | — | 108 |
-| EXP-1166 | Clamp meter — AC/DC | 8999 | 20 | one unit | C/Ra | — | 78 |
-| EXP-1167 | Plug-in energy meter — 120 V | 2499 | 8 | one unit | C/Ra | — | 78 |
-| EXP-1168 | Outlet tester — GFCI test | 1499 | 4 | one unit | C/C | — | 80 |
-| EXP-1169 | Noncontact voltage tester — Pocket | 1999 | 3 | one unit | C/C | — | 80 |
-| EXP-1170 | Insulated screwdriver set — Six pieces | 3999 | 24 | one stated retail set | C/C/R | — | 108 |
-| EXP-1171 | Cable crimper — Terminal type | 4999 | 32 | one unit | C/C | — | 80 |
-| EXP-1172 | Wire stripper — Adjustable | 1999 | 12 | one unit | C/C | — | 80 |
-| EXP-1173 | Heat-shrink assortment — 100 pieces | 1299 | 8 | one stated retail set | C/C | — | 80 |
-| EXP-1174 | Electrical tape pack — Six rolls | 1499 | 16 | one stated retail set | C/C | — | 80 |
-| EXP-1175 | Cable lug assortment — Copper | 2999 | 24 | one stated retail set | C/C | — | 80 |
-| EXP-1176 | Weatherproof cable gland pack — Ten pieces | 1999 | 12 | one stated retail set | C/C | — | 80 |
-| EXP-1177 | Small wind turbine kit — 400 W rated | 49999 | 384 | one stated retail set | R/R/R | — | 109 |
-| EXP-1178 | Small wind turbine kit — 1000 W rated | 119999 | 960 | one stated retail set | R/R/R | — | 110 |
-| EXP-1179 | Wind turbine mounting mast — 20 ft sectional | 39999 | 1280 | one unit | C/Ra | — | 111 |
-| EXP-1180 | Micro-hydro generator — 300 W rated | 59999 | 480 | one unit | R/R/R | — | 109 |
-| EXP-1181 | Micro-hydro generator — 1000 W rated | 149999 | 960 | one unit | R/R/R | — | 110 |
-| EXP-1182 | Hand-crank USB charger — Portable | 3999 | 16 | one unit | C/C/R | — | 108 |
-| EXP-1183 | Pedal generator — 100 W rated | 39999 | 480 | one unit | C/Ra | — | 79 |
-| EXP-1184 | Solar rechargeable work light — Portable | 3999 | 24 | one unit | C/C | — | 80 |
+| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Condition | Item type | GM approval | Optional purchase terms | Special notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| EXP-1158 | Portable distribution box — Weather-resistant | 14999 | 160 | one unit | C/Ra | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (power equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1159 | Manual transfer switch — 30 A | 24999 | 144 | one unit | C/Ra | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (power equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1160 | Generator inlet box — 30 A | 5999 | 32 | one unit | C/Ra | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (power equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1161 | DC fuse block — Six circuits | 2999 | 12 | one unit | C/Ra | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (power equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1162 | DC fuse block — Twelve circuits | 4999 | 20 | one unit | C/Ra | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (power equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1163 | DC busbar pair — 100 A | 2999 | 16 | one stated retail set | C/Ra | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (power equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1164 | DC busbar pair — 250 A | 5999 | 32 | one stated retail set | C/Ra | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (power equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1165 | Digital multimeter — General electrical | 3999 | 12 | one unit | C/C/R | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Packaging weight unverified; Check seller stock and access, variant capability fit |
+| EXP-1166 | Clamp meter — AC/DC | 8999 | 20 | one unit | C/Ra | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (power equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1167 | Plug-in energy meter — 120 V | 2499 | 8 | one unit | C/Ra | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (power equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1168 | Outlet tester — GFCI test | 1499 | 4 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (electrical tool consumables); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1169 | Noncontact voltage tester — Pocket | 1999 | 3 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (electrical tool consumables); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1170 | Insulated screwdriver set — Six pieces | 3999 | 24 | one stated retail set | C/C/R | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Packaging weight unverified; Check seller stock and access, variant capability fit |
+| EXP-1171 | Cable crimper — Terminal type | 4999 | 32 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (electrical tool consumables); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1172 | Wire stripper — Adjustable | 1999 | 12 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (electrical tool consumables); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1173 | Heat-shrink assortment — 100 pieces | 1299 | 8 | one stated retail set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (electrical tool consumables); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1174 | Electrical tape pack — Six rolls | 1499 | 16 | one stated retail set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (electrical tool consumables); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1175 | Cable lug assortment — Copper | 2999 | 24 | one stated retail set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (electrical tool consumables); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1176 | Weatherproof cable gland pack — Ten pieces | 1999 | 12 | one stated retail set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (electrical tool consumables); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1177 | Small wind turbine kit — 400 W rated | 49999 | 384 | one stated retail set | R/R/R | — | — | bulky equipment | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Packaging weight unverified; Check seller stock and access, variant capability fit |
+| EXP-1178 | Small wind turbine kit — 1000 W rated | 119999 | 960 | one stated retail set | R/R/R | — | — | bulky equipment | Required | heavy parcel | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Packaging weight unverified; Check seller stock and access, variant capability fit |
+| EXP-1179 | Wind turbine mounting mast — 20 ft sectional | 39999 | 1280 | one unit | C/Ra | — | — | bulky equipment | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Availability proposed (power equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1180 | Micro-hydro generator — 300 W rated | 59999 | 480 | one unit | R/R/R | — | — | bulky equipment | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Packaging weight unverified; Check seller stock and access, variant capability fit |
+| EXP-1181 | Micro-hydro generator — 1000 W rated | 149999 | 960 | one unit | R/R/R | — | — | bulky equipment | Required | heavy parcel | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Packaging weight unverified; Check seller stock and access, variant capability fit |
+| EXP-1182 | Hand-crank USB charger — Portable | 3999 | 16 | one unit | C/C/R | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Packaging weight unverified; Check seller stock and access, variant capability fit |
+| EXP-1183 | Pedal generator — 100 W rated | 39999 | 480 | one unit | C/Ra | — | — | bulky equipment | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (power equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1184 | Solar rechargeable work light — Portable | 3999 | 24 | one unit | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (electrical tool consumables); Packaging weight unverified; Check era availability, seller stock and access |
 
 
 ## Motorway Direct
@@ -4464,115 +2261,115 @@ Confirm local stock and access. Use the product ID to identify the same item acr
 
 ### SKU-0437 – EXP-1202
 
-| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Group |
-|---|---|---|---|---|---|---|---|
-| SKU-0437 | Forgewell Road 110 — Motorcycle | 480000 | 7200 | General used road motorcycle | C/R/Ra | — | 23 |
-| SKU-0438 | Rivetmere Tour 110 — Motorcycle | 620000 | 7200 | General used road motorcycle | C/R/Ra | — | 24 |
-| SKU-0439 | Stonebridge Industrial Utility 110 — Motorcycle | 740000 | 7200 | General used road motorcycle | C/R/Ra | — | 24 |
-| SKU-0440 | Forgewell City 111 — Passenger car | 770000 | 51200 | Used passenger car, curb weight | C/R/Ra | — | 25 |
-| SKU-0441 | Rivetmere Family 111 — Passenger car | 1090000 | 51200 | Used passenger car, curb weight | C/R/Ra | — | 25 |
-| SKU-0442 | Stonebridge Industrial Tour 111 — Passenger car | 1480000 | 51200 | Used passenger car, curb weight | C/R/Ra | — | 25 |
-| SKU-0443 | Axleford Utility 111 — Passenger car | 1830000 | 51200 | Used passenger car, curb weight | C/R/Ra | — | 25 |
-| SKU-0444 | Rivetmere Farm 112 — Pickup truck | 1240000 | 80000 | Used pickup, curb weight | C/R/Ra | — | 25 |
-| SKU-0445 | Stonebridge Industrial Utility 112 — Pickup truck | 1700000 | 80000 | Used pickup, curb weight | C/R/Ra | — | 25 |
-| SKU-0446 | Axleford Crew 112 — Pickup truck | 2260000 | 80000 | Used pickup, curb weight | C/R/Ra | — | 25 |
-| SKU-0448 | Stonebridge Industrial Cargo 113 — Cargo van | 1240000 | 88000 | Used cargo van, curb weight | C/R/Ra | — | 25 |
-| SKU-0449 | Axleford Service 113 — Cargo van | 1700000 | 88000 | Used cargo van, curb weight | C/R/Ra | — | 25 |
-| SKU-0451 | Forgewell Utility 113 — Cargo van | 2760000 | 88000 | Used cargo van, curb weight | C/R/Ra | — | 25 |
-| SKU-EQ-110 | Motorcycle | 550000 | 7200 | General used road motorcycle | C/R/Ra | — | 62 |
-| SKU-EQ-111 | Passenger car | 1300000 | 51200 | Used passenger car, curb weight | C/R/Ra | — | 62 |
-| SKU-EQ-112 | Pickup truck | 2000000 | 80000 | Used pickup, curb weight | C/R/Ra | — | 62 |
-| SKU-EQ-113 | Cargo van | 2000000 | 88000 | Used cargo van, curb weight | C/R/Ra | — | 62 |
-| EXP-1185 | Economy hatchback | 1850000 | 41600 | one vehicle or trailer | C/R/Ra | — | 112 |
-| EXP-1186 | Compact sedan | 2200000 | 46400 | one vehicle or trailer | C/R/Ra | — | 112 |
-| EXP-1187 | Midsize sedan | 2800000 | 54400 | one vehicle or trailer | C/R/Ra | — | 112 |
-| EXP-1188 | Full-size sedan | 3600000 | 62400 | one vehicle or trailer | C/R/Ra | — | 112 |
-| EXP-1189 | Hybrid hatchback | 2800000 | 51200 | one vehicle or trailer | C/R/Ra | — | 112 |
-| EXP-1190 | Hybrid sedan | 3200000 | 56000 | one vehicle or trailer | C/R/Ra | — | 112 |
-| EXP-1191 | Electric compact car | 3400000 | 59200 | one vehicle or trailer | C/R/Ra | — | 112 |
-| EXP-1192 | Station wagon | 3200000 | 57600 | one vehicle or trailer | C/R/Ra | — | 112 |
-| EXP-1193 | Compact crossover | 2900000 | 56000 | one vehicle or trailer | C/R/Ra | — | 112 |
-| EXP-1194 | Three-row crossover | 4200000 | 70400 | one vehicle or trailer | C/R/Ra | — | 112 |
-| EXP-1195 | Passenger minivan | 3800000 | 72000 | one vehicle or trailer | C/R/Ra | — | 112 |
-| EXP-1196 | Accessible minivan | 5900000 | 78400 | one vehicle or trailer | C/R/Ra | — | 112 |
-| EXP-1197 | Used economy hatchback | 650000 | 41600 | one vehicle or trailer | C/R/Ra | — | 113 |
-| EXP-1198 | Used midsize sedan | 950000 | 54400 | one vehicle or trailer | C/R/Ra | — | 113 |
-| EXP-1199 | Used passenger minivan | 1200000 | 72000 | one vehicle or trailer | C/R/Ra | — | 113 |
-| EXP-1200 | Used station wagon | 850000 | 57600 | one vehicle or trailer | C/R/Ra | — | 113 |
-| EXP-1201 | Compact pickup 2WD | 2700000 | 62400 | one vehicle or trailer | C/R/Ra | — | 112 |
-| EXP-1202 | Compact pickup 4WD | 3200000 | 67200 | one vehicle or trailer | C/R/Ra | — | 112 |
+| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Condition | Item type | GM approval | Optional purchase terms | Special notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| SKU-0437 | Forgewell Road 110 — Motorcycle | 480000 | 7200 | General used road motorcycle | C/R/Ra | — | used | vehicle asset; not carried | Required | Tier 4; freight; general tax | Release review required; Check variant profile fit |
+| SKU-0438 | Rivetmere Tour 110 — Motorcycle | 620000 | 7200 | General used road motorcycle | C/R/Ra | — | used | vehicle asset; not carried | Required | Tier 5; freight; general tax | Release review required; Check variant profile fit |
+| SKU-0439 | Stonebridge Industrial Utility 110 — Motorcycle | 740000 | 7200 | General used road motorcycle | C/R/Ra | — | used | vehicle asset; not carried | Required | Tier 5; freight; general tax | Release review required; Check variant profile fit |
+| SKU-0440 | Forgewell City 111 — Passenger car | 770000 | 51200 | Used passenger car, curb weight | C/R/Ra | — | used | vehicle asset; not carried | Required | Tier 5; freight; general tax; freight quote | Release review required; Check variant profile fit |
+| SKU-0441 | Rivetmere Family 111 — Passenger car | 1090000 | 51200 | Used passenger car, curb weight | C/R/Ra | — | used | vehicle asset; not carried | Required | Tier 5; freight; general tax; freight quote | Release review required; Check variant profile fit |
+| SKU-0442 | Stonebridge Industrial Tour 111 — Passenger car | 1480000 | 51200 | Used passenger car, curb weight | C/R/Ra | — | used | vehicle asset; not carried | Required | Tier 5; freight; general tax; freight quote | Release review required; Check variant profile fit |
+| SKU-0443 | Axleford Utility 111 — Passenger car | 1830000 | 51200 | Used passenger car, curb weight | C/R/Ra | — | used | vehicle asset; not carried | Required | Tier 5; freight; general tax; freight quote | Release review required; Check variant profile fit |
+| SKU-0444 | Rivetmere Farm 112 — Pickup truck | 1240000 | 80000 | Used pickup, curb weight | C/R/Ra | — | used | vehicle asset; not carried | Required | Tier 5; freight; general tax; freight quote | Release review required; Check variant profile fit |
+| SKU-0445 | Stonebridge Industrial Utility 112 — Pickup truck | 1700000 | 80000 | Used pickup, curb weight | C/R/Ra | — | used | vehicle asset; not carried | Required | Tier 5; freight; general tax; freight quote | Release review required; Check variant profile fit |
+| SKU-0446 | Axleford Crew 112 — Pickup truck | 2260000 | 80000 | Used pickup, curb weight | C/R/Ra | — | used | vehicle asset; not carried | Required | Tier 5; freight; general tax; freight quote | Release review required; Check variant profile fit |
+| SKU-0448 | Stonebridge Industrial Cargo 113 — Cargo van | 1240000 | 88000 | Used cargo van, curb weight | C/R/Ra | — | used | vehicle asset; not carried | Required | Tier 5; freight; general tax; freight quote | Release review required; Check variant profile fit |
+| SKU-0449 | Axleford Service 113 — Cargo van | 1700000 | 88000 | Used cargo van, curb weight | C/R/Ra | — | used | vehicle asset; not carried | Required | Tier 5; freight; general tax; freight quote | Release review required; Check variant profile fit |
+| SKU-0451 | Forgewell Utility 113 — Cargo van | 2760000 | 88000 | Used cargo van, curb weight | C/R/Ra | — | used | vehicle asset; not carried | Required | Tier 5; freight; general tax; freight quote | Release review required; Check variant profile fit |
+| SKU-EQ-110 | Motorcycle | 550000 | 7200 | General used road motorcycle | C/R/Ra | — | new | vehicle asset; not carried | Required | freight; general tax; freight quote | Release review required; GM: verify compatible profile; Check variant profile fit; durable equipment; F17 condition |
+| SKU-EQ-111 | Passenger car | 1300000 | 51200 | Used passenger car, curb weight | C/R/Ra | — | new | vehicle asset; not carried | Required | freight; general tax; freight quote | Release review required; GM: verify compatible profile; Check variant profile fit; durable equipment; F17 condition |
+| SKU-EQ-112 | Pickup truck | 2000000 | 80000 | Used pickup, curb weight | C/R/Ra | — | new | vehicle asset; not carried | Required | freight; general tax; freight quote | Release review required; GM: verify compatible profile; Check variant profile fit; durable equipment; F17 condition |
+| SKU-EQ-113 | Cargo van | 2000000 | 88000 | Used cargo van, curb weight | C/R/Ra | — | new | vehicle asset; not carried | Required | freight; general tax; freight quote | Release review required; GM: verify compatible profile; Check variant profile fit; durable equipment; F17 condition |
+| EXP-1185 | Economy hatchback | 1850000 | 41600 | one vehicle or trailer | C/R/Ra | — | new | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Vehicle archetype; verify model profile; Check seller stock and access, variant profile fit |
+| EXP-1186 | Compact sedan | 2200000 | 46400 | one vehicle or trailer | C/R/Ra | — | new | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Vehicle archetype; verify model profile; Check seller stock and access, variant profile fit |
+| EXP-1187 | Midsize sedan | 2800000 | 54400 | one vehicle or trailer | C/R/Ra | — | new | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Vehicle archetype; verify model profile; Check seller stock and access, variant profile fit |
+| EXP-1188 | Full-size sedan | 3600000 | 62400 | one vehicle or trailer | C/R/Ra | — | new | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Vehicle archetype; verify model profile; Check seller stock and access, variant profile fit |
+| EXP-1189 | Hybrid hatchback | 2800000 | 51200 | one vehicle or trailer | C/R/Ra | — | new | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Vehicle archetype; verify model profile; Check seller stock and access, variant profile fit |
+| EXP-1190 | Hybrid sedan | 3200000 | 56000 | one vehicle or trailer | C/R/Ra | — | new | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Vehicle archetype; verify model profile; Check seller stock and access, variant profile fit |
+| EXP-1191 | Electric compact car | 3400000 | 59200 | one vehicle or trailer | C/R/Ra | — | new | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Vehicle archetype; verify model profile; Check seller stock and access, variant profile fit |
+| EXP-1192 | Station wagon | 3200000 | 57600 | one vehicle or trailer | C/R/Ra | — | new | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Vehicle archetype; verify model profile; Check seller stock and access, variant profile fit |
+| EXP-1193 | Compact crossover | 2900000 | 56000 | one vehicle or trailer | C/R/Ra | — | new | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Vehicle archetype; verify model profile; Check seller stock and access, variant profile fit |
+| EXP-1194 | Three-row crossover | 4200000 | 70400 | one vehicle or trailer | C/R/Ra | — | new | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Vehicle archetype; verify model profile; Check seller stock and access, variant profile fit |
+| EXP-1195 | Passenger minivan | 3800000 | 72000 | one vehicle or trailer | C/R/Ra | — | new | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Vehicle archetype; verify model profile; Check seller stock and access, variant profile fit |
+| EXP-1196 | Accessible minivan | 5900000 | 78400 | one vehicle or trailer | C/R/Ra | — | new | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Vehicle archetype; verify model profile; Check seller stock and access, variant profile fit |
+| EXP-1197 | Used economy hatchback | 650000 | 41600 | one vehicle or trailer | C/R/Ra | — | used | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Vehicle archetype; verify model profile; Check seller stock and access, variant profile fit |
+| EXP-1198 | Used midsize sedan | 950000 | 54400 | one vehicle or trailer | C/R/Ra | — | used | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Vehicle archetype; verify model profile; Check seller stock and access, variant profile fit |
+| EXP-1199 | Used passenger minivan | 1200000 | 72000 | one vehicle or trailer | C/R/Ra | — | used | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Vehicle archetype; verify model profile; Check seller stock and access, variant profile fit |
+| EXP-1200 | Used station wagon | 850000 | 57600 | one vehicle or trailer | C/R/Ra | — | used | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Vehicle archetype; verify model profile; Check seller stock and access, variant profile fit |
+| EXP-1201 | Compact pickup 2WD | 2700000 | 62400 | one vehicle or trailer | C/R/Ra | — | new | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Vehicle archetype; verify model profile; Check seller stock and access, variant profile fit |
+| EXP-1202 | Compact pickup 4WD | 3200000 | 67200 | one vehicle or trailer | C/R/Ra | — | new | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Vehicle archetype; verify model profile; Check seller stock and access, variant profile fit |
 
 ### EXP-1203 – EXP-1237
 
-| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Group |
-|---|---|---|---|---|---|---|---|
-| EXP-1203 | Midsize pickup 4WD | 3800000 | 72000 | one vehicle or trailer | C/R/Ra | — | 112 |
-| EXP-1204 | Full-size pickup 2WD | 3900000 | 76800 | one vehicle or trailer | C/R/Ra | — | 112 |
-| EXP-1205 | Full-size pickup 4WD | 4700000 | 83200 | one vehicle or trailer | C/R/Ra | — | 112 |
-| EXP-1206 | Heavy-duty pickup diesel | 6500000 | 116800 | one vehicle or trailer | C/R/Ra | — | 112 |
-| EXP-1207 | Crew-cab work pickup | 4900000 | 86400 | one vehicle or trailer | C/R/Ra | — | 112 |
-| EXP-1208 | Flatbed work pickup | 5200000 | 91200 | one vehicle or trailer | C/R/Ra | — | 112 |
-| EXP-1209 | Utility service-body pickup | 5900000 | 99200 | one vehicle or trailer | C/R/Ra | — | 112 |
-| EXP-1210 | Off-road utility SUV | 4500000 | 76800 | one vehicle or trailer | C/R/Ra | — | 112 |
-| EXP-1211 | Used compact pickup | 1100000 | 62400 | one vehicle or trailer | C/R/Ra | — | 113 |
-| EXP-1212 | Used full-size pickup | 1600000 | 80000 | one vehicle or trailer | C/R/Ra | — | 113 |
-| EXP-1213 | Used off-road SUV | 1500000 | 76800 | one vehicle or trailer | C/R/Ra | — | 113 |
-| EXP-1214 | Farm utility vehicle | 1400000 | 27200 | one vehicle or trailer | C/R/Ra | — | 112 |
-| EXP-1215 | Four-seat utility side-by-side | 1900000 | 33600 | one vehicle or trailer | C/R/Ra | — | 112 |
-| EXP-1216 | All-terrain quad | 850000 | 12000 | one vehicle or trailer | C/R/Ra | — | 112 |
-| EXP-1217 | Urban scooter 125 cc | 320000 | 4000 | one vehicle or trailer | C/R/Ra | — | 112 |
-| EXP-1218 | Commuter motorcycle 250 cc | 450000 | 5440 | one vehicle or trailer | C/R/Ra | — | 112 |
-| EXP-1219 | Standard motorcycle 500 cc | 690000 | 6720 | one vehicle or trailer | C/R/Ra | — | 112 |
-| EXP-1220 | Touring motorcycle | 1800000 | 12480 | one vehicle or trailer | C/R/Ra | — | 112 |
-| EXP-1221 | Dual-sport motorcycle 250 cc | 580000 | 4960 | one vehicle or trailer | C/R/Ra | — | 112 |
-| EXP-1222 | Adventure motorcycle 650 cc | 950000 | 7520 | one vehicle or trailer | C/R/Ra | — | 112 |
-| EXP-1223 | Off-road trail motorcycle | 520000 | 4000 | one vehicle or trailer | C/R/Ra | — | 112 |
-| EXP-1224 | Electric commuter motorcycle | 790000 | 5120 | one vehicle or trailer | C/R/Ra | — | 112 |
-| EXP-1225 | Used commuter motorcycle | 220000 | 5440 | one vehicle or trailer | C/R/Ra | — | 113 |
-| EXP-1226 | Used dual-sport motorcycle | 320000 | 4960 | one vehicle or trailer | C/R/Ra | — | 113 |
-| EXP-1227 | Compact delivery van | 2900000 | 56000 | one vehicle or trailer | C/R/Ra | — | 112 |
-| EXP-1228 | Standard cargo van | 4200000 | 78400 | one vehicle or trailer | C/R/Ra | — | 112 |
-| EXP-1229 | High-roof cargo van | 5100000 | 91200 | one vehicle or trailer | C/R/Ra | — | 112 |
-| EXP-1230 | Extended cargo van | 5500000 | 99200 | one vehicle or trailer | C/R/Ra | — | 112 |
-| EXP-1231 | Refrigerated delivery van | 6800000 | 104000 | one vehicle or trailer | C/R/Ra | — | 112 |
-| EXP-1232 | Mobile workshop van | 6200000 | 97600 | one vehicle or trailer | C/R/Ra | — | 112 |
-| EXP-1233 | Passenger shuttle van | 5200000 | 100800 | one vehicle or trailer | C/R/Ra | — | 112 |
-| EXP-1234 | Electric delivery van | 5900000 | 96000 | one vehicle or trailer | C/R/Ra | — | 112 |
-| EXP-1235 | Used compact delivery van | 1200000 | 56000 | one vehicle or trailer | C/R/Ra | — | 113 |
-| EXP-1236 | Used standard cargo van | 1800000 | 78400 | one vehicle or trailer | C/R/Ra | — | 113 |
-| EXP-1237 | Used high-roof cargo van | 2400000 | 91200 | one vehicle or trailer | C/R/Ra | — | 113 |
+| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Condition | Item type | GM approval | Optional purchase terms | Special notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| EXP-1203 | Midsize pickup 4WD | 3800000 | 72000 | one vehicle or trailer | C/R/Ra | — | new | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Vehicle archetype; verify model profile; Check seller stock and access, variant profile fit |
+| EXP-1204 | Full-size pickup 2WD | 3900000 | 76800 | one vehicle or trailer | C/R/Ra | — | new | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Vehicle archetype; verify model profile; Check seller stock and access, variant profile fit |
+| EXP-1205 | Full-size pickup 4WD | 4700000 | 83200 | one vehicle or trailer | C/R/Ra | — | new | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Vehicle archetype; verify model profile; Check seller stock and access, variant profile fit |
+| EXP-1206 | Heavy-duty pickup diesel | 6500000 | 116800 | one vehicle or trailer | C/R/Ra | — | new | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Vehicle archetype; verify model profile; Check seller stock and access, variant profile fit |
+| EXP-1207 | Crew-cab work pickup | 4900000 | 86400 | one vehicle or trailer | C/R/Ra | — | new | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Vehicle archetype; verify model profile; Check seller stock and access, variant profile fit |
+| EXP-1208 | Flatbed work pickup | 5200000 | 91200 | one vehicle or trailer | C/R/Ra | — | new | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Vehicle archetype; verify model profile; Check seller stock and access, variant profile fit |
+| EXP-1209 | Utility service-body pickup | 5900000 | 99200 | one vehicle or trailer | C/R/Ra | — | new | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Vehicle archetype; verify model profile; Check seller stock and access, variant profile fit |
+| EXP-1210 | Off-road utility SUV | 4500000 | 76800 | one vehicle or trailer | C/R/Ra | — | new | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Vehicle archetype; verify model profile; Check seller stock and access, variant profile fit |
+| EXP-1211 | Used compact pickup | 1100000 | 62400 | one vehicle or trailer | C/R/Ra | — | used | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Vehicle archetype; verify model profile; Check seller stock and access, variant profile fit |
+| EXP-1212 | Used full-size pickup | 1600000 | 80000 | one vehicle or trailer | C/R/Ra | — | used | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Vehicle archetype; verify model profile; Check seller stock and access, variant profile fit |
+| EXP-1213 | Used off-road SUV | 1500000 | 76800 | one vehicle or trailer | C/R/Ra | — | used | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Vehicle archetype; verify model profile; Check seller stock and access, variant profile fit |
+| EXP-1214 | Farm utility vehicle | 1400000 | 27200 | one vehicle or trailer | C/R/Ra | — | new | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Vehicle archetype; verify model profile; Check seller stock and access, variant profile fit |
+| EXP-1215 | Four-seat utility side-by-side | 1900000 | 33600 | one vehicle or trailer | C/R/Ra | — | new | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Vehicle archetype; verify model profile; Check seller stock and access, variant profile fit |
+| EXP-1216 | All-terrain quad | 850000 | 12000 | one vehicle or trailer | C/R/Ra | — | new | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Vehicle archetype; verify model profile; Check seller stock and access, variant profile fit |
+| EXP-1217 | Urban scooter 125 cc | 320000 | 4000 | one vehicle or trailer | C/R/Ra | — | new | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Vehicle archetype; verify model profile; Check seller stock and access, variant profile fit |
+| EXP-1218 | Commuter motorcycle 250 cc | 450000 | 5440 | one vehicle or trailer | C/R/Ra | — | new | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Vehicle archetype; verify model profile; Check seller stock and access, variant profile fit |
+| EXP-1219 | Standard motorcycle 500 cc | 690000 | 6720 | one vehicle or trailer | C/R/Ra | — | new | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Vehicle archetype; verify model profile; Check seller stock and access, variant profile fit |
+| EXP-1220 | Touring motorcycle | 1800000 | 12480 | one vehicle or trailer | C/R/Ra | — | new | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Vehicle archetype; verify model profile; Check seller stock and access, variant profile fit |
+| EXP-1221 | Dual-sport motorcycle 250 cc | 580000 | 4960 | one vehicle or trailer | C/R/Ra | — | new | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Vehicle archetype; verify model profile; Check seller stock and access, variant profile fit |
+| EXP-1222 | Adventure motorcycle 650 cc | 950000 | 7520 | one vehicle or trailer | C/R/Ra | — | new | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Vehicle archetype; verify model profile; Check seller stock and access, variant profile fit |
+| EXP-1223 | Off-road trail motorcycle | 520000 | 4000 | one vehicle or trailer | C/R/Ra | — | new | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Vehicle archetype; verify model profile; Check seller stock and access, variant profile fit |
+| EXP-1224 | Electric commuter motorcycle | 790000 | 5120 | one vehicle or trailer | C/R/Ra | — | new | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Vehicle archetype; verify model profile; Check seller stock and access, variant profile fit |
+| EXP-1225 | Used commuter motorcycle | 220000 | 5440 | one vehicle or trailer | C/R/Ra | — | used | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Vehicle archetype; verify model profile; Check seller stock and access, variant profile fit |
+| EXP-1226 | Used dual-sport motorcycle | 320000 | 4960 | one vehicle or trailer | C/R/Ra | — | used | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Vehicle archetype; verify model profile; Check seller stock and access, variant profile fit |
+| EXP-1227 | Compact delivery van | 2900000 | 56000 | one vehicle or trailer | C/R/Ra | — | new | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Vehicle archetype; verify model profile; Check seller stock and access, variant profile fit |
+| EXP-1228 | Standard cargo van | 4200000 | 78400 | one vehicle or trailer | C/R/Ra | — | new | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Vehicle archetype; verify model profile; Check seller stock and access, variant profile fit |
+| EXP-1229 | High-roof cargo van | 5100000 | 91200 | one vehicle or trailer | C/R/Ra | — | new | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Vehicle archetype; verify model profile; Check seller stock and access, variant profile fit |
+| EXP-1230 | Extended cargo van | 5500000 | 99200 | one vehicle or trailer | C/R/Ra | — | new | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Vehicle archetype; verify model profile; Check seller stock and access, variant profile fit |
+| EXP-1231 | Refrigerated delivery van | 6800000 | 104000 | one vehicle or trailer | C/R/Ra | — | new | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Vehicle archetype; verify model profile; Check seller stock and access, variant profile fit |
+| EXP-1232 | Mobile workshop van | 6200000 | 97600 | one vehicle or trailer | C/R/Ra | — | new | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Vehicle archetype; verify model profile; Check seller stock and access, variant profile fit |
+| EXP-1233 | Passenger shuttle van | 5200000 | 100800 | one vehicle or trailer | C/R/Ra | — | new | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Vehicle archetype; verify model profile; Check seller stock and access, variant profile fit |
+| EXP-1234 | Electric delivery van | 5900000 | 96000 | one vehicle or trailer | C/R/Ra | — | new | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Vehicle archetype; verify model profile; Check seller stock and access, variant profile fit |
+| EXP-1235 | Used compact delivery van | 1200000 | 56000 | one vehicle or trailer | C/R/Ra | — | used | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Vehicle archetype; verify model profile; Check seller stock and access, variant profile fit |
+| EXP-1236 | Used standard cargo van | 1800000 | 78400 | one vehicle or trailer | C/R/Ra | — | used | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Vehicle archetype; verify model profile; Check seller stock and access, variant profile fit |
+| EXP-1237 | Used high-roof cargo van | 2400000 | 91200 | one vehicle or trailer | C/R/Ra | — | used | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Vehicle archetype; verify model profile; Check seller stock and access, variant profile fit |
 
 ### EXP-1238 – EXP-1264
 
-| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Group |
-|---|---|---|---|---|---|---|---|
-| EXP-1238 | Wheelchair transport van | 6500000 | 104000 | one vehicle or trailer | C/R/Ra | — | 112 |
-| EXP-1239 | Light box truck | 5800000 | 136000 | one vehicle or trailer | C/Ra | — | 114 |
-| EXP-1240 | Medium box truck | 8500000 | 200000 | one vehicle or trailer | C/Ra | — | 114 |
-| EXP-1241 | Refrigerated box truck | 11000000 | 240000 | one vehicle or trailer | R/Ra | — | 115 |
-| EXP-1242 | Flatbed delivery truck | 7800000 | 184000 | one vehicle or trailer | C/Ra | — | 114 |
-| EXP-1243 | Stake-bed truck | 7200000 | 168000 | one vehicle or trailer | C/Ra | — | 114 |
-| EXP-1244 | Dump truck | 11500000 | 336000 | one vehicle or trailer | R/Ra | — | 115 |
-| EXP-1245 | Rollback recovery truck | 10500000 | 248000 | one vehicle or trailer | R/Ra | — | 115 |
-| EXP-1246 | Heavy tractor unit | 15500000 | 304000 | one vehicle or trailer | R/Ra | — | 115 |
-| EXP-1247 | Used light box truck | 2800000 | 136000 | one vehicle or trailer | C/Ra | — | 116 |
-| EXP-1248 | Used flatbed truck | 3500000 | 184000 | one vehicle or trailer | C/Ra | — | 116 |
-| EXP-1249 | Open utility trailer 5×8 ft | 180000 | 10400 | one vehicle or trailer | C/R/R | — | 117 |
-| EXP-1250 | Open utility trailer 6×12 ft | 320000 | 17600 | one vehicle or trailer | C/R/R | — | 117 |
-| EXP-1251 | Enclosed cargo trailer 6×12 ft | 650000 | 28800 | one vehicle or trailer | C/Ra | — | 118 |
-| EXP-1252 | Enclosed cargo trailer 7×16 ft | 980000 | 41600 | one vehicle or trailer | C/Ra | — | 118 |
-| EXP-1253 | Vehicle transport trailer | 620000 | 35200 | one vehicle or trailer | C/Ra | — | 118 |
-| EXP-1254 | Equipment flatbed trailer | 850000 | 51200 | one vehicle or trailer | C/Ra | — | 118 |
-| EXP-1255 | Livestock trailer | 1250000 | 60800 | one vehicle or trailer | C/Ra | — | 118 |
-| EXP-1256 | Refrigerated cargo trailer | 2600000 | 67200 | one vehicle or trailer | R/Ra | — | 119 |
-| EXP-1257 | Mobile generator trailer chassis | 750000 | 38400 | one vehicle or trailer | R/Ra | — | 119 |
-| EXP-1258 | Water tank trailer | 950000 | 46400 | one vehicle or trailer | C/Ra | — | 118 |
-| EXP-1259 | Patient transport ambulance | 12500000 | 152000 | one vehicle or trailer | R/Ra | — | 115 |
-| EXP-1260 | Rescue support truck | 14500000 | 200000 | one vehicle or trailer | R/Ra | — | 115 |
-| EXP-1261 | Fire service brush truck | 16000000 | 224000 | one vehicle or trailer | R/Ra | — | 115 |
-| EXP-1262 | Road maintenance service truck | 9800000 | 176000 | one vehicle or trailer | R/Ra | — | 115 |
-| EXP-1263 | Mobile command van | 11500000 | 124800 | one vehicle or trailer | R/Ra | — | 115 |
-| EXP-1264 | Mobile medical clinic van | 14500000 | 168000 | one vehicle or trailer | R/Ra | — | 115 |
+| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Condition | Item type | GM approval | Optional purchase terms | Special notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| EXP-1238 | Wheelchair transport van | 6500000 | 104000 | one vehicle or trailer | C/R/Ra | — | new | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Vehicle archetype; verify model profile; Check seller stock and access, variant profile fit |
+| EXP-1239 | Light box truck | 5800000 | 136000 | one vehicle or trailer | C/Ra | — | new | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Availability proposed (ordinary vehicle); GM: verify compatible profile; Check era availability, seller stock and access, vehicle profile |
+| EXP-1240 | Medium box truck | 8500000 | 200000 | one vehicle or trailer | C/Ra | — | new | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Availability proposed (ordinary vehicle); GM: verify compatible profile; Check era availability, seller stock and access, vehicle profile |
+| EXP-1241 | Refrigerated box truck | 11000000 | 240000 | one vehicle or trailer | R/Ra | — | new | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Availability proposed (specialist vehicle); GM: verify compatible profile; Check era availability, seller stock and access, vehicle profile |
+| EXP-1242 | Flatbed delivery truck | 7800000 | 184000 | one vehicle or trailer | C/Ra | — | new | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Availability proposed (ordinary vehicle); GM: verify compatible profile; Check era availability, seller stock and access, vehicle profile |
+| EXP-1243 | Stake-bed truck | 7200000 | 168000 | one vehicle or trailer | C/Ra | — | new | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Availability proposed (ordinary vehicle); GM: verify compatible profile; Check era availability, seller stock and access, vehicle profile |
+| EXP-1244 | Dump truck | 11500000 | 336000 | one vehicle or trailer | R/Ra | — | new | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Availability proposed (specialist vehicle); GM: verify compatible profile; Check era availability, seller stock and access, vehicle profile |
+| EXP-1245 | Rollback recovery truck | 10500000 | 248000 | one vehicle or trailer | R/Ra | — | new | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Availability proposed (specialist vehicle); GM: verify compatible profile; Check era availability, seller stock and access, vehicle profile |
+| EXP-1246 | Heavy tractor unit | 15500000 | 304000 | one vehicle or trailer | R/Ra | — | new | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Availability proposed (specialist vehicle); GM: verify compatible profile; Check era availability, seller stock and access, vehicle profile |
+| EXP-1247 | Used light box truck | 2800000 | 136000 | one vehicle or trailer | C/Ra | — | used | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Availability proposed (ordinary vehicle); GM: verify compatible profile; Check era availability, seller stock and access, vehicle profile |
+| EXP-1248 | Used flatbed truck | 3500000 | 184000 | one vehicle or trailer | C/Ra | — | used | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Availability proposed (ordinary vehicle); GM: verify compatible profile; Check era availability, seller stock and access, vehicle profile |
+| EXP-1249 | Open utility trailer 5×8 ft | 180000 | 10400 | one vehicle or trailer | C/R/R | — | new | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Vehicle archetype; verify model profile; Empty weight; Check seller stock and access, vehicle profile |
+| EXP-1250 | Open utility trailer 6×12 ft | 320000 | 17600 | one vehicle or trailer | C/R/R | — | new | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Vehicle archetype; verify model profile; Empty weight; Check seller stock and access, vehicle profile |
+| EXP-1251 | Enclosed cargo trailer 6×12 ft | 650000 | 28800 | one vehicle or trailer | C/Ra | — | new | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Availability proposed (ordinary vehicle); GM: verify compatible profile; Empty weight; Check era availability, seller stock and access, vehicle profile |
+| EXP-1252 | Enclosed cargo trailer 7×16 ft | 980000 | 41600 | one vehicle or trailer | C/Ra | — | new | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Availability proposed (ordinary vehicle); GM: verify compatible profile; Empty weight; Check era availability, seller stock and access, vehicle profile |
+| EXP-1253 | Vehicle transport trailer | 620000 | 35200 | one vehicle or trailer | C/Ra | — | new | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Availability proposed (ordinary vehicle); GM: verify compatible profile; Empty weight; Check era availability, seller stock and access, vehicle profile |
+| EXP-1254 | Equipment flatbed trailer | 850000 | 51200 | one vehicle or trailer | C/Ra | — | new | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Availability proposed (ordinary vehicle); GM: verify compatible profile; Empty weight; Check era availability, seller stock and access, vehicle profile |
+| EXP-1255 | Livestock trailer | 1250000 | 60800 | one vehicle or trailer | C/Ra | — | new | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Availability proposed (ordinary vehicle); GM: verify compatible profile; Empty weight; Check era availability, seller stock and access, vehicle profile |
+| EXP-1256 | Refrigerated cargo trailer | 2600000 | 67200 | one vehicle or trailer | R/Ra | — | new | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Availability proposed (specialist vehicle); GM: verify compatible profile; Empty weight; Check era availability, seller stock and access, vehicle profile |
+| EXP-1257 | Mobile generator trailer chassis | 750000 | 38400 | one vehicle or trailer | R/Ra | — | new | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Availability proposed (specialist vehicle); GM: verify compatible profile; Empty weight; Check era availability, seller stock and access, vehicle profile |
+| EXP-1258 | Water tank trailer | 950000 | 46400 | one vehicle or trailer | C/Ra | — | new | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Availability proposed (ordinary vehicle); GM: verify compatible profile; Empty weight; Check era availability, seller stock and access, vehicle profile |
+| EXP-1259 | Patient transport ambulance | 12500000 | 152000 | one vehicle or trailer | R/Ra | — | new | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Availability proposed (specialist vehicle); GM: verify compatible profile; Check era availability, seller stock and access, vehicle profile |
+| EXP-1260 | Rescue support truck | 14500000 | 200000 | one vehicle or trailer | R/Ra | — | new | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Availability proposed (specialist vehicle); GM: verify compatible profile; Check era availability, seller stock and access, vehicle profile |
+| EXP-1261 | Fire service brush truck | 16000000 | 224000 | one vehicle or trailer | R/Ra | — | new | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Availability proposed (specialist vehicle); GM: verify compatible profile; Check era availability, seller stock and access, vehicle profile |
+| EXP-1262 | Road maintenance service truck | 9800000 | 176000 | one vehicle or trailer | R/Ra | — | new | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Availability proposed (specialist vehicle); GM: verify compatible profile; Check era availability, seller stock and access, vehicle profile |
+| EXP-1263 | Mobile command van | 11500000 | 124800 | one vehicle or trailer | R/Ra | — | new | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Availability proposed (specialist vehicle); GM: verify compatible profile; Check era availability, seller stock and access, vehicle profile |
+| EXP-1264 | Mobile medical clinic van | 14500000 | 168000 | one vehicle or trailer | R/Ra | — | new | vehicle asset; not carried | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Availability proposed (specialist vehicle); GM: verify compatible profile; Check era availability, seller stock and access, vehicle profile |
 
 
 ## Meridian Foodservice Supply
@@ -4581,232 +2378,232 @@ Confirm local stock and access. Use the product ID to identify the same item acr
 
 ### SKU-0293 – EXP-1285
 
-| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Group |
-|---|---|---|---|---|---|---|---|
-| SKU-0293 | Wildfen Trail 074 — Camp stove | 3199 | 12 | Portable camp stove without fuel | C/R/Ra | — | 1 |
-| SKU-0295 | Pineward Cabin 074 — Camp stove | 5999 | 12 | Portable camp stove without fuel | C/R/Ra | — | 2 |
-| SKU-0296 | Daymere Goods Travel 074 — Camp stove | 7299 | 12 | Portable camp stove without fuel | C/R/Ra | — | 2 |
-| SKU-EQ-074 | Camp stove | 5250 | 12 | Portable camp stove without fuel | C/R/Ra | — | 51 |
-| EXP-0059 | Commercial stockpot, 20 qt | 8999 | 128 | 1 stockpot, 20 US qt capacity | C/C | — | 76 |
-| EXP-0060 | Stainless prep table | 24999 | 960 | 1 stainless prep table | R/Ra | — | 81 |
-| EXP-0061 | Commercial reach-in refrigerator | 249999 | 4800 | 1 reach-in refrigerator | R/Ra | — | 82 |
-| EXP-0062 | Commercial convection oven | 329999 | 6400 | 1 convection oven | R/Ra | — | 82 |
-| EXP-0063 | Food storage container, 12 qt | 2499 | 24 | 1 container, 12 US qt capacity | C/C | — | 76 |
-| EXP-0064 | Sheet pan, full size | 1999 | 40 | 1 full-size sheet pan | C/C | — | 76 |
-| EXP-0065 | Commercial stand mixer | 89999 | 960 | 1 commercial stand mixer | R/Ra | — | 81 |
-| EXP-0066 | Bulk bread flour, 50 lb | 2999 | 803 | 1 bag, 50 lb net | C/C | — | 83 |
-| EXP-0067 | Bulk vegetable oil, 35 lb | 4499 | 576 | 1 container, 35 lb net | C/C | — | 84 |
-| EXP-0068 | Commercial dish rack | 2999 | 64 | 1 commercial dish rack | C/C | — | 76 |
-| EXP-1265 | Long grain rice — 10 lb | 1050 | 162 | one 10 lb bulk package | C/C | — | 120 |
-| EXP-1266 | Long grain rice — 25 lb | 2625 | 403 | one 25 lb bulk package | C/C | — | 120 |
-| EXP-1267 | Brown rice — 10 lb | 1350 | 162 | one 10 lb bulk package | C/C | — | 121 |
-| EXP-1268 | Brown rice — 25 lb | 3375 | 403 | one 25 lb bulk package | C/C | — | 120 |
-| EXP-1269 | Pinto beans — 10 lb | 1250 | 162 | one 10 lb bulk package | C/C | — | 120 |
-| EXP-1270 | Pinto beans — 25 lb | 3125 | 403 | one 25 lb bulk package | C/C | — | 120 |
-| EXP-1271 | Black beans — 10 lb | 1350 | 162 | one 10 lb bulk package | C/C | — | 121 |
-| EXP-1272 | Black beans — 25 lb | 3375 | 403 | one 25 lb bulk package | C/C | — | 120 |
-| EXP-1273 | Lentils — 10 lb | 1450 | 162 | one 10 lb bulk package | C/C | — | 120 |
-| EXP-1274 | Lentils — 25 lb | 3625 | 403 | one 25 lb bulk package | C/C | — | 120 |
-| EXP-1275 | Chickpeas — 10 lb | 1450 | 162 | one 10 lb bulk package | C/C | — | 121 |
-| EXP-1276 | Chickpeas — 25 lb | 3625 | 403 | one 25 lb bulk package | C/C | — | 120 |
-| EXP-1277 | Rolled oats — 10 lb | 1250 | 162 | one 10 lb bulk package | C/C | — | 120 |
-| EXP-1278 | Rolled oats — 25 lb | 3125 | 403 | one 25 lb bulk package | C/C | — | 120 |
-| EXP-1279 | All-purpose flour — 10 lb | 750 | 162 | one 10 lb bulk package | C/C | — | 121 |
-| EXP-1280 | All-purpose flour — 25 lb | 1875 | 403 | one 25 lb bulk package | C/C | — | 120 |
-| EXP-1281 | Whole wheat flour — 10 lb | 950 | 162 | one 10 lb bulk package | C/C | — | 120 |
-| EXP-1282 | Whole wheat flour — 25 lb | 2375 | 403 | one 25 lb bulk package | C/C | — | 120 |
-| EXP-1283 | Cornmeal — 10 lb | 950 | 162 | one 10 lb bulk package | C/C | — | 121 |
-| EXP-1284 | Cornmeal — 25 lb | 2375 | 403 | one 25 lb bulk package | C/C | — | 120 |
-| EXP-1285 | Granulated sugar — 10 lb | 850 | 162 | one 10 lb bulk package | C/C | — | 120 |
+| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Condition | Item type | GM approval | Optional purchase terms | Special notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| SKU-0293 | Wildfen Trail 074 — Camp stove | 3199 | 12 | Portable camp stove without fuel | C/R/Ra | — | new | equipment | Not required | Tier 1; parcel; general tax | — |
+| SKU-0295 | Pineward Cabin 074 — Camp stove | 5999 | 12 | Portable camp stove without fuel | C/R/Ra | — | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-0296 | Daymere Goods Travel 074 — Camp stove | 7299 | 12 | Portable camp stove without fuel | C/R/Ra | — | new | equipment | Not required | Tier 2; parcel; general tax | — |
+| SKU-EQ-074 | Camp stove | 5250 | 12 | Portable camp stove without fuel | C/R/Ra | — | new | equipment | Not required | parcel; general tax | durable equipment; F17 condition |
+| EXP-0059 | Commercial stockpot, 20 qt | 8999 | 128 | 1 stockpot, 20 US qt capacity | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0060 | Stainless prep table | 24999 | 960 | 1 stainless prep table | R/Ra | — | — | facility asset; not installed | Required | heavy parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (facility default); Packaging weight unverified; Check era availability, seller stock and access, installation and capacity |
+| EXP-0061 | Commercial reach-in refrigerator | 249999 | 4800 | 1 reach-in refrigerator | R/Ra | — | — | facility asset; not installed | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Availability proposed (facility default); Packaging weight unverified; Check era availability, seller stock and access, installation and capacity |
+| EXP-0062 | Commercial convection oven | 329999 | 6400 | 1 convection oven | R/Ra | — | — | facility asset; not installed | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Availability proposed (facility default); Packaging weight unverified; Check era availability, seller stock and access, installation and capacity |
+| EXP-0063 | Food storage container, 12 qt | 2499 | 24 | 1 container, 12 US qt capacity | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0064 | Sheet pan, full size | 1999 | 40 | 1 full-size sheet pan | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-0065 | Commercial stand mixer | 89999 | 960 | 1 commercial stand mixer | R/Ra | — | — | facility asset; not installed | Required | heavy parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (facility default); Packaging weight unverified; Check era availability, seller stock and access, installation and capacity |
+| EXP-0066 | Bulk bread flour, 50 lb | 2999 | 803 | 1 bag, 50 lb net | C/C | — | — | facility asset; not installed | Required | heavy parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (bulk food exception); Packaging weight unverified; Check era availability, seller stock and access, installation and capacity |
+| EXP-0067 | Bulk vegetable oil, 35 lb | 4499 | 576 | 1 container, 35 lb net | C/C | — | — | facility asset; not installed | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (bulk food exception); Packaging weight unverified; Check era availability, seller stock and access, installation and capacity |
+| EXP-0068 | Commercial dish rack | 2999 | 64 | 1 commercial dish rack | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1265 | Long grain rice — 10 lb | 1050 | 162 | one 10 lb bulk package | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-1266 | Long grain rice — 25 lb | 2625 | 403 | one 25 lb bulk package | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-1267 | Brown rice — 10 lb | 1350 | 162 | one 10 lb bulk package | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-1268 | Brown rice — 25 lb | 3375 | 403 | one 25 lb bulk package | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-1269 | Pinto beans — 10 lb | 1250 | 162 | one 10 lb bulk package | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-1270 | Pinto beans — 25 lb | 3125 | 403 | one 25 lb bulk package | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-1271 | Black beans — 10 lb | 1350 | 162 | one 10 lb bulk package | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-1272 | Black beans — 25 lb | 3375 | 403 | one 25 lb bulk package | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-1273 | Lentils — 10 lb | 1450 | 162 | one 10 lb bulk package | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-1274 | Lentils — 25 lb | 3625 | 403 | one 25 lb bulk package | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-1275 | Chickpeas — 10 lb | 1450 | 162 | one 10 lb bulk package | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-1276 | Chickpeas — 25 lb | 3625 | 403 | one 25 lb bulk package | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-1277 | Rolled oats — 10 lb | 1250 | 162 | one 10 lb bulk package | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-1278 | Rolled oats — 25 lb | 3125 | 403 | one 25 lb bulk package | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-1279 | All-purpose flour — 10 lb | 750 | 162 | one 10 lb bulk package | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-1280 | All-purpose flour — 25 lb | 1875 | 403 | one 25 lb bulk package | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-1281 | Whole wheat flour — 10 lb | 950 | 162 | one 10 lb bulk package | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-1282 | Whole wheat flour — 25 lb | 2375 | 403 | one 25 lb bulk package | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-1283 | Cornmeal — 10 lb | 950 | 162 | one 10 lb bulk package | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-1284 | Cornmeal — 25 lb | 2375 | 403 | one 25 lb bulk package | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-1285 | Granulated sugar — 10 lb | 850 | 162 | one 10 lb bulk package | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
 
 ### EXP-1286 – EXP-1320
 
-| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Group |
-|---|---|---|---|---|---|---|---|
-| EXP-1286 | Granulated sugar — 25 lb | 2125 | 403 | one 25 lb bulk package | C/C | — | 120 |
-| EXP-1287 | Brown sugar — 10 lb | 1100 | 162 | one 10 lb bulk package | C/C | — | 121 |
-| EXP-1288 | Brown sugar — 25 lb | 2750 | 403 | one 25 lb bulk package | C/C | — | 120 |
-| EXP-1289 | Table salt — 10 lb | 550 | 162 | one 10 lb bulk package | C/C | — | 120 |
-| EXP-1290 | Table salt — 25 lb | 1375 | 403 | one 25 lb bulk package | C/C | — | 120 |
-| EXP-1291 | Dry spaghetti — 10 lb | 1400 | 162 | one 10 lb bulk package | C/C | — | 121 |
-| EXP-1292 | Dry spaghetti — 25 lb | 3500 | 403 | one 25 lb bulk package | C/C | — | 120 |
-| EXP-1293 | Elbow macaroni — 10 lb | 1400 | 162 | one 10 lb bulk package | C/C | — | 120 |
-| EXP-1294 | Elbow macaroni — 25 lb | 3500 | 403 | one 25 lb bulk package | C/C | — | 120 |
-| EXP-1295 | Pearled barley — 10 lb | 1300 | 162 | one 10 lb bulk package | C/C | — | 121 |
-| EXP-1296 | Pearled barley — 25 lb | 3250 | 403 | one 25 lb bulk package | C/C | — | 120 |
-| EXP-1297 | Dry split peas — 10 lb | 1200 | 162 | one 10 lb bulk package | C/C | — | 120 |
-| EXP-1298 | Dry split peas — 25 lb | 3000 | 403 | one 25 lb bulk package | C/C | — | 120 |
-| EXP-1299 | Powdered milk — 10 lb | 4500 | 162 | one 10 lb bulk package | C/C | — | 121 |
-| EXP-1300 | Powdered milk — 25 lb | 11250 | 403 | one 25 lb bulk package | C/C | — | 120 |
-| EXP-1301 | Potato flakes — 10 lb | 3200 | 162 | one 10 lb bulk package | C/C | — | 120 |
-| EXP-1302 | Potato flakes — 25 lb | 8000 | 403 | one 25 lb bulk package | C/C | — | 120 |
-| EXP-1303 | Dry soup mix — 10 lb | 3800 | 162 | one 10 lb bulk package | C/C | — | 121 |
-| EXP-1304 | Dry soup mix — 25 lb | 9500 | 403 | one 25 lb bulk package | C/C | — | 120 |
-| EXP-1305 | Baking powder — 10 lb | 3500 | 162 | one 10 lb bulk package | C/C | — | 120 |
-| EXP-1306 | Baking powder — 25 lb | 8750 | 403 | one 25 lb bulk package | C/C | — | 120 |
-| EXP-1307 | Baking soda — 10 lb | 1250 | 162 | one 10 lb bulk package | C/C | — | 121 |
-| EXP-1308 | Baking soda — 25 lb | 3125 | 403 | one 25 lb bulk package | C/C | — | 120 |
-| EXP-1309 | Cornstarch — 10 lb | 1600 | 162 | one 10 lb bulk package | C/C | — | 120 |
-| EXP-1310 | Cornstarch — 25 lb | 4000 | 403 | one 25 lb bulk package | C/C | — | 120 |
-| EXP-1311 | Dry yeast — 10 lb | 8500 | 162 | one 10 lb bulk package | C/C | — | 121 |
-| EXP-1312 | Dry yeast — 25 lb | 21250 | 403 | one 25 lb bulk package | C/C | — | 120 |
-| EXP-1313 | Textured vegetable protein — 10 lb | 3500 | 162 | one 10 lb bulk package | C/C | — | 120 |
-| EXP-1314 | Textured vegetable protein — 25 lb | 8750 | 403 | one 25 lb bulk package | C/C | — | 120 |
-| EXP-1315 | Diced tomatoes — case of 3 institutional cans | 2100 | 342 | case of 3 institutional cans, 106 oz net each | C/C | — | 121 |
-| EXP-1316 | Diced tomatoes — case of 6 institutional cans | 4200 | 684 | case of 6 institutional cans, 106 oz net each | C/C | — | 122 |
-| EXP-1317 | Tomato sauce — case of 3 institutional cans | 1800 | 342 | case of 3 institutional cans, 106 oz net each | C/C | — | 120 |
-| EXP-1318 | Tomato sauce — case of 6 institutional cans | 3600 | 684 | case of 6 institutional cans, 106 oz net each | C/C | — | 122 |
-| EXP-1319 | Tomato paste — case of 3 institutional cans | 2700 | 312 | case of 3 institutional cans, 96 oz net each | C/C | — | 121 |
-| EXP-1320 | Tomato paste — case of 6 institutional cans | 5400 | 624 | case of 6 institutional cans, 96 oz net each | C/C | — | 120 |
+| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Condition | Item type | GM approval | Optional purchase terms | Special notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| EXP-1286 | Granulated sugar — 25 lb | 2125 | 403 | one 25 lb bulk package | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-1287 | Brown sugar — 10 lb | 1100 | 162 | one 10 lb bulk package | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-1288 | Brown sugar — 25 lb | 2750 | 403 | one 25 lb bulk package | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-1289 | Table salt — 10 lb | 550 | 162 | one 10 lb bulk package | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-1290 | Table salt — 25 lb | 1375 | 403 | one 25 lb bulk package | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-1291 | Dry spaghetti — 10 lb | 1400 | 162 | one 10 lb bulk package | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-1292 | Dry spaghetti — 25 lb | 3500 | 403 | one 25 lb bulk package | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-1293 | Elbow macaroni — 10 lb | 1400 | 162 | one 10 lb bulk package | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-1294 | Elbow macaroni — 25 lb | 3500 | 403 | one 25 lb bulk package | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-1295 | Pearled barley — 10 lb | 1300 | 162 | one 10 lb bulk package | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-1296 | Pearled barley — 25 lb | 3250 | 403 | one 25 lb bulk package | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-1297 | Dry split peas — 10 lb | 1200 | 162 | one 10 lb bulk package | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-1298 | Dry split peas — 25 lb | 3000 | 403 | one 25 lb bulk package | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-1299 | Powdered milk — 10 lb | 4500 | 162 | one 10 lb bulk package | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-1300 | Powdered milk — 25 lb | 11250 | 403 | one 25 lb bulk package | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-1301 | Potato flakes — 10 lb | 3200 | 162 | one 10 lb bulk package | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-1302 | Potato flakes — 25 lb | 8000 | 403 | one 25 lb bulk package | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-1303 | Dry soup mix — 10 lb | 3800 | 162 | one 10 lb bulk package | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-1304 | Dry soup mix — 25 lb | 9500 | 403 | one 25 lb bulk package | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-1305 | Baking powder — 10 lb | 3500 | 162 | one 10 lb bulk package | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-1306 | Baking powder — 25 lb | 8750 | 403 | one 25 lb bulk package | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-1307 | Baking soda — 10 lb | 1250 | 162 | one 10 lb bulk package | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-1308 | Baking soda — 25 lb | 3125 | 403 | one 25 lb bulk package | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-1309 | Cornstarch — 10 lb | 1600 | 162 | one 10 lb bulk package | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-1310 | Cornstarch — 25 lb | 4000 | 403 | one 25 lb bulk package | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-1311 | Dry yeast — 10 lb | 8500 | 162 | one 10 lb bulk package | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-1312 | Dry yeast — 25 lb | 21250 | 403 | one 25 lb bulk package | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-1313 | Textured vegetable protein — 10 lb | 3500 | 162 | one 10 lb bulk package | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-1314 | Textured vegetable protein — 25 lb | 8750 | 403 | one 25 lb bulk package | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-1315 | Diced tomatoes — case of 3 institutional cans | 2100 | 342 | case of 3 institutional cans, 106 oz net each | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-1316 | Diced tomatoes — case of 6 institutional cans | 4200 | 684 | case of 6 institutional cans, 106 oz net each | C/C | — | — | food consumable | Required | heavy parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-1317 | Tomato sauce — case of 3 institutional cans | 1800 | 342 | case of 3 institutional cans, 106 oz net each | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-1318 | Tomato sauce — case of 6 institutional cans | 3600 | 684 | case of 6 institutional cans, 106 oz net each | C/C | — | — | food consumable | Required | heavy parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-1319 | Tomato paste — case of 3 institutional cans | 2700 | 312 | case of 3 institutional cans, 96 oz net each | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-1320 | Tomato paste — case of 6 institutional cans | 5400 | 624 | case of 6 institutional cans, 96 oz net each | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
 
 ### EXP-1321 – EXP-1355
 
-| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Group |
-|---|---|---|---|---|---|---|---|
-| EXP-1321 | Sweet corn — case of 3 institutional cans | 2100 | 342 | case of 3 institutional cans, 106 oz net each | C/C | — | 120 |
-| EXP-1322 | Sweet corn — case of 6 institutional cans | 4200 | 684 | case of 6 institutional cans, 106 oz net each | C/C | — | 122 |
-| EXP-1323 | Green beans — case of 3 institutional cans | 2100 | 342 | case of 3 institutional cans, 106 oz net each | C/C | — | 121 |
-| EXP-1324 | Green beans — case of 6 institutional cans | 4200 | 684 | case of 6 institutional cans, 106 oz net each | C/C | — | 122 |
-| EXP-1325 | Peas — case of 3 institutional cans | 2400 | 342 | case of 3 institutional cans, 106 oz net each | C/C | — | 120 |
-| EXP-1326 | Peas — case of 6 institutional cans | 4800 | 684 | case of 6 institutional cans, 106 oz net each | C/C | — | 122 |
-| EXP-1327 | Carrots — case of 3 institutional cans | 2100 | 342 | case of 3 institutional cans, 106 oz net each | C/C | — | 121 |
-| EXP-1328 | Carrots — case of 6 institutional cans | 4200 | 684 | case of 6 institutional cans, 106 oz net each | C/C | — | 122 |
-| EXP-1329 | Pinto beans — case of 3 institutional cans | 2400 | 342 | case of 3 institutional cans, 106 oz net each | C/C | — | 120 |
-| EXP-1330 | Pinto beans — case of 6 institutional cans | 4800 | 684 | case of 6 institutional cans, 106 oz net each | C/C | — | 122 |
-| EXP-1331 | Black beans — case of 3 institutional cans | 2400 | 342 | case of 3 institutional cans, 106 oz net each | C/C | — | 121 |
-| EXP-1332 | Black beans — case of 6 institutional cans | 4800 | 684 | case of 6 institutional cans, 106 oz net each | C/C | — | 122 |
-| EXP-1333 | Chickpeas — case of 3 institutional cans | 2400 | 342 | case of 3 institutional cans, 106 oz net each | C/C | — | 120 |
-| EXP-1334 | Chickpeas — case of 6 institutional cans | 4800 | 684 | case of 6 institutional cans, 106 oz net each | C/C | — | 122 |
-| EXP-1335 | Peaches — case of 3 institutional cans | 3000 | 342 | case of 3 institutional cans, 106 oz net each | C/C | — | 121 |
-| EXP-1336 | Peaches — case of 6 institutional cans | 6000 | 684 | case of 6 institutional cans, 106 oz net each | C/C | — | 122 |
-| EXP-1337 | Pears — case of 3 institutional cans | 3000 | 342 | case of 3 institutional cans, 106 oz net each | C/C | — | 120 |
-| EXP-1338 | Pears — case of 6 institutional cans | 6000 | 684 | case of 6 institutional cans, 106 oz net each | C/C | — | 122 |
-| EXP-1339 | Pineapple — case of 3 institutional cans | 3300 | 342 | case of 3 institutional cans, 106 oz net each | C/C | — | 121 |
-| EXP-1340 | Pineapple — case of 6 institutional cans | 6600 | 684 | case of 6 institutional cans, 106 oz net each | C/C | — | 122 |
-| EXP-1341 | Applesauce — case of 3 institutional cans | 2400 | 342 | case of 3 institutional cans, 106 oz net each | C/C | — | 120 |
-| EXP-1342 | Applesauce — case of 6 institutional cans | 4800 | 684 | case of 6 institutional cans, 106 oz net each | C/C | — | 122 |
-| EXP-1343 | Chicken broth — case of 3 institutional cans | 1800 | 342 | case of 3 institutional cans, 106 oz net each | C/C | — | 121 |
-| EXP-1344 | Chicken broth — case of 6 institutional cans | 3600 | 684 | case of 6 institutional cans, 106 oz net each | C/C | — | 122 |
-| EXP-1345 | Beef broth — case of 3 institutional cans | 2100 | 342 | case of 3 institutional cans, 106 oz net each | C/C | — | 120 |
-| EXP-1346 | Beef broth — case of 6 institutional cans | 4200 | 684 | case of 6 institutional cans, 106 oz net each | C/C | — | 122 |
-| EXP-1347 | Vegetable broth — case of 3 institutional cans | 1800 | 342 | case of 3 institutional cans, 106 oz net each | C/C | — | 121 |
-| EXP-1348 | Vegetable broth — case of 6 institutional cans | 3600 | 684 | case of 6 institutional cans, 106 oz net each | C/C | — | 122 |
-| EXP-1349 | Coconut milk — case of 3 institutional cans | 3600 | 312 | case of 3 institutional cans, 96 oz net each | C/C | — | 120 |
-| EXP-1350 | Coconut milk — case of 6 institutional cans | 7200 | 624 | case of 6 institutional cans, 96 oz net each | C/C | — | 120 |
-| EXP-1351 | Pumpkin puree — case of 3 institutional cans | 2700 | 342 | case of 3 institutional cans, 106 oz net each | C/C | — | 121 |
-| EXP-1352 | Pumpkin puree — case of 6 institutional cans | 5400 | 684 | case of 6 institutional cans, 106 oz net each | C/C | — | 122 |
-| EXP-1353 | Sliced mushrooms — case of 3 institutional cans | 3600 | 342 | case of 3 institutional cans, 106 oz net each | C/C | — | 120 |
-| EXP-1354 | Sliced mushrooms — case of 6 institutional cans | 7200 | 684 | case of 6 institutional cans, 106 oz net each | C/C | — | 122 |
-| EXP-1355 | Commercial gas range, six burner | 249999 | 4800 | one stated retail unit or set | R/Ra | — | 82 |
+| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Condition | Item type | GM approval | Optional purchase terms | Special notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| EXP-1321 | Sweet corn — case of 3 institutional cans | 2100 | 342 | case of 3 institutional cans, 106 oz net each | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-1322 | Sweet corn — case of 6 institutional cans | 4200 | 684 | case of 6 institutional cans, 106 oz net each | C/C | — | — | food consumable | Required | heavy parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-1323 | Green beans — case of 3 institutional cans | 2100 | 342 | case of 3 institutional cans, 106 oz net each | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-1324 | Green beans — case of 6 institutional cans | 4200 | 684 | case of 6 institutional cans, 106 oz net each | C/C | — | — | food consumable | Required | heavy parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-1325 | Peas — case of 3 institutional cans | 2400 | 342 | case of 3 institutional cans, 106 oz net each | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-1326 | Peas — case of 6 institutional cans | 4800 | 684 | case of 6 institutional cans, 106 oz net each | C/C | — | — | food consumable | Required | heavy parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-1327 | Carrots — case of 3 institutional cans | 2100 | 342 | case of 3 institutional cans, 106 oz net each | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-1328 | Carrots — case of 6 institutional cans | 4200 | 684 | case of 6 institutional cans, 106 oz net each | C/C | — | — | food consumable | Required | heavy parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-1329 | Pinto beans — case of 3 institutional cans | 2400 | 342 | case of 3 institutional cans, 106 oz net each | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-1330 | Pinto beans — case of 6 institutional cans | 4800 | 684 | case of 6 institutional cans, 106 oz net each | C/C | — | — | food consumable | Required | heavy parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-1331 | Black beans — case of 3 institutional cans | 2400 | 342 | case of 3 institutional cans, 106 oz net each | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-1332 | Black beans — case of 6 institutional cans | 4800 | 684 | case of 6 institutional cans, 106 oz net each | C/C | — | — | food consumable | Required | heavy parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-1333 | Chickpeas — case of 3 institutional cans | 2400 | 342 | case of 3 institutional cans, 106 oz net each | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-1334 | Chickpeas — case of 6 institutional cans | 4800 | 684 | case of 6 institutional cans, 106 oz net each | C/C | — | — | food consumable | Required | heavy parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-1335 | Peaches — case of 3 institutional cans | 3000 | 342 | case of 3 institutional cans, 106 oz net each | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-1336 | Peaches — case of 6 institutional cans | 6000 | 684 | case of 6 institutional cans, 106 oz net each | C/C | — | — | food consumable | Required | heavy parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-1337 | Pears — case of 3 institutional cans | 3000 | 342 | case of 3 institutional cans, 106 oz net each | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-1338 | Pears — case of 6 institutional cans | 6000 | 684 | case of 6 institutional cans, 106 oz net each | C/C | — | — | food consumable | Required | heavy parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-1339 | Pineapple — case of 3 institutional cans | 3300 | 342 | case of 3 institutional cans, 106 oz net each | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-1340 | Pineapple — case of 6 institutional cans | 6600 | 684 | case of 6 institutional cans, 106 oz net each | C/C | — | — | food consumable | Required | heavy parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-1341 | Applesauce — case of 3 institutional cans | 2400 | 342 | case of 3 institutional cans, 106 oz net each | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-1342 | Applesauce — case of 6 institutional cans | 4800 | 684 | case of 6 institutional cans, 106 oz net each | C/C | — | — | food consumable | Required | heavy parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-1343 | Chicken broth — case of 3 institutional cans | 1800 | 342 | case of 3 institutional cans, 106 oz net each | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-1344 | Chicken broth — case of 6 institutional cans | 3600 | 684 | case of 6 institutional cans, 106 oz net each | C/C | — | — | food consumable | Required | heavy parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-1345 | Beef broth — case of 3 institutional cans | 2100 | 342 | case of 3 institutional cans, 106 oz net each | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-1346 | Beef broth — case of 6 institutional cans | 4200 | 684 | case of 6 institutional cans, 106 oz net each | C/C | — | — | food consumable | Required | heavy parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-1347 | Vegetable broth — case of 3 institutional cans | 1800 | 342 | case of 3 institutional cans, 106 oz net each | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-1348 | Vegetable broth — case of 6 institutional cans | 3600 | 684 | case of 6 institutional cans, 106 oz net each | C/C | — | — | food consumable | Required | heavy parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-1349 | Coconut milk — case of 3 institutional cans | 3600 | 312 | case of 3 institutional cans, 96 oz net each | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-1350 | Coconut milk — case of 6 institutional cans | 7200 | 624 | case of 6 institutional cans, 96 oz net each | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-1351 | Pumpkin puree — case of 3 institutional cans | 2700 | 342 | case of 3 institutional cans, 106 oz net each | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-1352 | Pumpkin puree — case of 6 institutional cans | 5400 | 684 | case of 6 institutional cans, 106 oz net each | C/C | — | — | food consumable | Required | heavy parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-1353 | Sliced mushrooms — case of 3 institutional cans | 3600 | 342 | case of 3 institutional cans, 106 oz net each | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-1354 | Sliced mushrooms — case of 6 institutional cans | 7200 | 684 | case of 6 institutional cans, 106 oz net each | C/C | — | — | food consumable | Required | heavy parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaged weight; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-1355 | Commercial gas range, six burner | 249999 | 4800 | one stated retail unit or set | R/Ra | — | — | facility asset; not installed | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Availability proposed (facility default); Packaging weight unverified; Check era availability, seller stock and access, installation and capacity |
 
 ### EXP-1356 – EXP-1390
 
-| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Group |
-|---|---|---|---|---|---|---|---|
-| EXP-1356 | Commercial electric range, four burner | 199999 | 4000 | one stated retail unit or set | R/Ra | — | 82 |
-| EXP-1357 | Countertop induction cooktop | 24999 | 224 | one stated retail unit or set | C/C | — | 76 |
-| EXP-1358 | Commercial flat-top griddle | 89999 | 1600 | one stated retail unit or set | R/Ra | — | 82 |
-| EXP-1359 | Commercial charbroiler | 119999 | 1920 | one stated retail unit or set | R/Ra | — | 82 |
-| EXP-1360 | Commercial countertop fryer | 39999 | 640 | one stated retail unit or set | R/Ra | — | 81 |
-| EXP-1361 | Commercial steam kettle | 599999 | 4800 | one stated retail unit or set | R/Ra | — | 82 |
-| EXP-1362 | Commercial tilting skillet | 699999 | 5600 | one stated retail unit or set | R/Ra | — | 82 |
-| EXP-1363 | Commercial rice cooker | 19999 | 320 | one stated retail unit or set | R/Ra | — | 123 |
-| EXP-1364 | Commercial food steamer | 69999 | 960 | one stated retail unit or set | R/Ra | — | 81 |
-| EXP-1365 | Commercial pressure cooker, 23 qt | 18999 | 240 | one stated retail unit or set | C/C | — | 76 |
-| EXP-1366 | Portable propane cooking burner | 8999 | 192 | one stated retail unit or set | C/C | — | 76 |
-| EXP-1367 | Commercial hot plate | 14999 | 240 | one stated retail unit or set | C/C | — | 76 |
-| EXP-1368 | Commercial soup warmer | 12999 | 192 | one stated retail unit or set | C/C | — | 76 |
-| EXP-1369 | Commercial holding cabinet | 149999 | 2400 | one stated retail unit or set | R/Ra | — | 82 |
-| EXP-1370 | Commercial food processor | 69999 | 640 | one stated retail unit or set | R/Ra | — | 81 |
-| EXP-1371 | Commercial immersion blender | 29999 | 144 | one stated retail unit or set | C/C | — | 76 |
-| EXP-1372 | Commercial countertop blender | 39999 | 240 | one stated retail unit or set | C/C | — | 76 |
-| EXP-1373 | Commercial meat grinder | 59999 | 640 | one stated retail unit or set | R/Ra | — | 81 |
-| EXP-1374 | Commercial vegetable slicer | 24999 | 320 | one stated retail unit or set | R/Ra | — | 123 |
-| EXP-1375 | Commercial dough sheeter | 149999 | 1920 | one stated retail unit or set | R/Ra | — | 82 |
-| EXP-1376 | Commercial digital portion scale | 8999 | 64 | one stated retail unit or set | C/C | — | 76 |
-| EXP-1377 | Platform receiving scale | 24999 | 320 | one stated retail unit or set | R/Ra | — | 123 |
-| EXP-1378 | Stainless cutting board rack | 6999 | 96 | one stated retail unit or set | C/C | — | 76 |
-| EXP-1379 | Color-coded cutting board set | 7999 | 160 | one stated retail unit or set | C/C | — | 76 |
-| EXP-1380 | Commercial mixing bowl set | 8999 | 160 | one stated retail unit or set | C/C | — | 76 |
-| EXP-1381 | Commercial colander, 16 qt | 4999 | 64 | one stated retail unit or set | C/C | — | 76 |
-| EXP-1382 | Commercial food mill | 6999 | 96 | one stated retail unit or set | C/C | — | 76 |
-| EXP-1383 | Commercial potato masher | 2499 | 24 | one stated retail unit or set | C/C | — | 76 |
-| EXP-1384 | Commercial dough scraper set | 1999 | 12 | one stated retail unit or set | C/C | — | 76 |
-| EXP-1385 | Stockpot, 40 qt | 12999 | 240 | one stated retail unit or set | C/C | — | 76 |
-| EXP-1386 | Stockpot, 80 qt | 24999 | 480 | one stated retail unit or set | C/C | — | 77 |
-| EXP-1387 | Brazier, 20 qt | 14999 | 240 | one stated retail unit or set | C/C | — | 76 |
-| EXP-1388 | Saucepan, 8 qt | 5999 | 96 | one stated retail unit or set | C/C | — | 76 |
-| EXP-1389 | Frying pan, 14 inch | 4999 | 64 | one stated retail unit or set | C/C | — | 76 |
-| EXP-1390 | Cast iron skillet, 12 inch | 3999 | 128 | one stated retail unit or set | C/C | — | 76 |
+| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Condition | Item type | GM approval | Optional purchase terms | Special notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| EXP-1356 | Commercial electric range, four burner | 199999 | 4000 | one stated retail unit or set | R/Ra | — | — | facility asset; not installed | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Availability proposed (facility default); Packaging weight unverified; Check era availability, seller stock and access, installation and capacity |
+| EXP-1357 | Countertop induction cooktop | 24999 | 224 | one stated retail unit or set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1358 | Commercial flat-top griddle | 89999 | 1600 | one stated retail unit or set | R/Ra | — | — | facility asset; not installed | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Availability proposed (facility default); Packaging weight unverified; Check era availability, seller stock and access, installation and capacity |
+| EXP-1359 | Commercial charbroiler | 119999 | 1920 | one stated retail unit or set | R/Ra | — | — | facility asset; not installed | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Availability proposed (facility default); Packaging weight unverified; Check era availability, seller stock and access, installation and capacity |
+| EXP-1360 | Commercial countertop fryer | 39999 | 640 | one stated retail unit or set | R/Ra | — | — | facility asset; not installed | Required | heavy parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (facility default); Packaging weight unverified; Check era availability, seller stock and access, installation and capacity |
+| EXP-1361 | Commercial steam kettle | 599999 | 4800 | one stated retail unit or set | R/Ra | — | — | facility asset; not installed | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Availability proposed (facility default); Packaging weight unverified; Check era availability, seller stock and access, installation and capacity |
+| EXP-1362 | Commercial tilting skillet | 699999 | 5600 | one stated retail unit or set | R/Ra | — | — | facility asset; not installed | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Availability proposed (facility default); Packaging weight unverified; Check era availability, seller stock and access, installation and capacity |
+| EXP-1363 | Commercial rice cooker | 19999 | 320 | one stated retail unit or set | R/Ra | — | — | facility asset; not installed | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (facility default); Packaging weight unverified; Check era availability, seller stock and access, installation and capacity |
+| EXP-1364 | Commercial food steamer | 69999 | 960 | one stated retail unit or set | R/Ra | — | — | facility asset; not installed | Required | heavy parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (facility default); Packaging weight unverified; Check era availability, seller stock and access, installation and capacity |
+| EXP-1365 | Commercial pressure cooker, 23 qt | 18999 | 240 | one stated retail unit or set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1366 | Portable propane cooking burner | 8999 | 192 | one stated retail unit or set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1367 | Commercial hot plate | 14999 | 240 | one stated retail unit or set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1368 | Commercial soup warmer | 12999 | 192 | one stated retail unit or set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1369 | Commercial holding cabinet | 149999 | 2400 | one stated retail unit or set | R/Ra | — | — | facility asset; not installed | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Availability proposed (facility default); Packaging weight unverified; Check era availability, seller stock and access, installation and capacity |
+| EXP-1370 | Commercial food processor | 69999 | 640 | one stated retail unit or set | R/Ra | — | — | facility asset; not installed | Required | heavy parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (facility default); Packaging weight unverified; Check era availability, seller stock and access, installation and capacity |
+| EXP-1371 | Commercial immersion blender | 29999 | 144 | one stated retail unit or set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1372 | Commercial countertop blender | 39999 | 240 | one stated retail unit or set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1373 | Commercial meat grinder | 59999 | 640 | one stated retail unit or set | R/Ra | — | — | facility asset; not installed | Required | heavy parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (facility default); Packaging weight unverified; Check era availability, seller stock and access, installation and capacity |
+| EXP-1374 | Commercial vegetable slicer | 24999 | 320 | one stated retail unit or set | R/Ra | — | — | facility asset; not installed | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (facility default); Packaging weight unverified; Check era availability, seller stock and access, installation and capacity |
+| EXP-1375 | Commercial dough sheeter | 149999 | 1920 | one stated retail unit or set | R/Ra | — | — | facility asset; not installed | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Availability proposed (facility default); Packaging weight unverified; Check era availability, seller stock and access, installation and capacity |
+| EXP-1376 | Commercial digital portion scale | 8999 | 64 | one stated retail unit or set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1377 | Platform receiving scale | 24999 | 320 | one stated retail unit or set | R/Ra | — | — | facility asset; not installed | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (facility default); Packaging weight unverified; Check era availability, seller stock and access, installation and capacity |
+| EXP-1378 | Stainless cutting board rack | 6999 | 96 | one stated retail unit or set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1379 | Color-coded cutting board set | 7999 | 160 | one stated retail unit or set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1380 | Commercial mixing bowl set | 8999 | 160 | one stated retail unit or set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1381 | Commercial colander, 16 qt | 4999 | 64 | one stated retail unit or set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1382 | Commercial food mill | 6999 | 96 | one stated retail unit or set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1383 | Commercial potato masher | 2499 | 24 | one stated retail unit or set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1384 | Commercial dough scraper set | 1999 | 12 | one stated retail unit or set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1385 | Stockpot, 40 qt | 12999 | 240 | one stated retail unit or set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1386 | Stockpot, 80 qt | 24999 | 480 | one stated retail unit or set | C/C | — | — | bulky equipment | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1387 | Brazier, 20 qt | 14999 | 240 | one stated retail unit or set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1388 | Saucepan, 8 qt | 5999 | 96 | one stated retail unit or set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1389 | Frying pan, 14 inch | 4999 | 64 | one stated retail unit or set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1390 | Cast iron skillet, 12 inch | 3999 | 128 | one stated retail unit or set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
 
 ### EXP-1391 – EXP-1425
 
-| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Group |
-|---|---|---|---|---|---|---|---|
-| EXP-1391 | Dutch oven, 8 qt | 8999 | 240 | one stated retail unit or set | C/C | — | 76 |
-| EXP-1392 | Full-size hotel pan, 4 inch deep | 2999 | 48 | one stated retail unit or set | C/C | — | 76 |
-| EXP-1393 | Half-size hotel pan, 4 inch deep | 1999 | 32 | one stated retail unit or set | C/C | — | 76 |
-| EXP-1394 | Hotel pan lid, full size | 1499 | 24 | one stated retail unit or set | C/C | — | 76 |
-| EXP-1395 | Commercial roasting pan | 6999 | 112 | one stated retail unit or set | C/C | — | 76 |
-| EXP-1396 | Commercial wire cooling rack | 1999 | 24 | one stated retail unit or set | C/C | — | 76 |
-| EXP-1397 | Commercial ladle set | 2999 | 32 | one stated retail unit or set | C/C | — | 76 |
-| EXP-1398 | Commercial serving tong set | 2499 | 24 | one stated retail unit or set | C/C | — | 76 |
-| EXP-1399 | Commercial whisk set | 2499 | 20 | one stated retail unit or set | C/C | — | 76 |
-| EXP-1400 | Commercial reach-in freezer | 249999 | 4800 | one stated retail unit or set | R/Ra | — | 82 |
-| EXP-1401 | Commercial chest freezer | 99999 | 2400 | one stated retail unit or set | R/Ra | — | 82 |
-| EXP-1402 | Undercounter refrigerator | 129999 | 1920 | one stated retail unit or set | R/Ra | — | 82 |
-| EXP-1403 | Walk-in cooler kit | 899999 | 16000 | one stated retail unit or set | R/Ra | — | 82 |
-| EXP-1404 | Commercial ice machine | 199999 | 2400 | one stated retail unit or set | R/Ra | — | 82 |
-| EXP-1405 | Insulated food transport carrier | 24999 | 320 | one stated retail unit or set | R/Ra | — | 123 |
-| EXP-1406 | Insulated beverage dispenser, 5 gal | 12999 | 160 | one stated retail unit or set | C/C | — | 76 |
-| EXP-1407 | Commercial vacuum sealer | 59999 | 640 | one stated retail unit or set | R/Ra | — | 81 |
-| EXP-1408 | Vacuum sealing bag roll pack | 3999 | 64 | one stated retail unit or set | C/C | — | 76 |
-| EXP-1409 | Commercial food dehydrator | 39999 | 480 | one stated retail unit or set | C/R/Ra | — | 124 |
-| EXP-1410 | Pressure canner, 16 qt | 14999 | 192 | one stated retail unit or set | C/C/C | — | 125 |
-| EXP-1411 | Canning jar case, 12 pint jars | 2499 | 160 | one stated retail unit or set | C/C | — | 76 |
-| EXP-1412 | Canning lid pack, 24 count | 999 | 8 | one stated retail unit or set | C/C | — | 76 |
-| EXP-1413 | Refrigerator temperature logger | 5999 | 6 | one stated retail unit or set | C/C | — | 76 |
-| EXP-1414 | Commercial probe thermometer | 3999 | 5 | one stated retail unit or set | C/C | — | 76 |
-| EXP-1415 | Three-compartment sink | 89999 | 1920 | one stated retail unit or set | C/C | — | 95 |
-| EXP-1416 | Handwashing station | 39999 | 640 | one stated retail unit or set | C/C | — | 75 |
-| EXP-1417 | Portable handwashing station | 24999 | 480 | one stated retail unit or set | C/C | — | 77 |
-| EXP-1418 | Commercial undercounter dishwasher | 299999 | 3200 | one stated retail unit or set | C/C | — | 95 |
-| EXP-1419 | Dishwashing detergent, 5 gal | 6999 | 720 | one stated retail unit or set | C/C | — | 75 |
-| EXP-1420 | Food-contact sanitizer concentrate, 1 gal | 2999 | 144 | one stated retail unit or set | C/C | — | 76 |
-| EXP-1421 | Sanitizer test strip pack | 1499 | 3 | one stated retail unit or set | C/C | — | 76 |
-| EXP-1422 | Commercial degreaser, 1 gal | 1999 | 144 | one stated retail unit or set | C/C | — | 76 |
-| EXP-1423 | Disposable foodservice gloves, 100 count | 999 | 16 | one stated retail unit or set | C/C | — | 76 |
-| EXP-1424 | Disposable hairnet pack, 100 count | 899 | 8 | one stated retail unit or set | C/C | — | 76 |
-| EXP-1425 | Washable kitchen apron | 1499 | 12 | one stated retail unit or set | C/C | — | 76 |
+| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Condition | Item type | GM approval | Optional purchase terms | Special notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| EXP-1391 | Dutch oven, 8 qt | 8999 | 240 | one stated retail unit or set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1392 | Full-size hotel pan, 4 inch deep | 2999 | 48 | one stated retail unit or set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1393 | Half-size hotel pan, 4 inch deep | 1999 | 32 | one stated retail unit or set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1394 | Hotel pan lid, full size | 1499 | 24 | one stated retail unit or set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1395 | Commercial roasting pan | 6999 | 112 | one stated retail unit or set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1396 | Commercial wire cooling rack | 1999 | 24 | one stated retail unit or set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1397 | Commercial ladle set | 2999 | 32 | one stated retail unit or set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1398 | Commercial serving tong set | 2499 | 24 | one stated retail unit or set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1399 | Commercial whisk set | 2499 | 20 | one stated retail unit or set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1400 | Commercial reach-in freezer | 249999 | 4800 | one stated retail unit or set | R/Ra | — | — | facility asset; not installed | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Availability proposed (facility default); Packaging weight unverified; Check era availability, seller stock and access, installation and capacity |
+| EXP-1401 | Commercial chest freezer | 99999 | 2400 | one stated retail unit or set | R/Ra | — | — | facility asset; not installed | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Availability proposed (facility default); Packaging weight unverified; Check era availability, seller stock and access, installation and capacity |
+| EXP-1402 | Undercounter refrigerator | 129999 | 1920 | one stated retail unit or set | R/Ra | — | — | facility asset; not installed | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Availability proposed (facility default); Packaging weight unverified; Check era availability, seller stock and access, installation and capacity |
+| EXP-1403 | Walk-in cooler kit | 899999 | 16000 | one stated retail unit or set | R/Ra | — | — | facility asset; not installed | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Availability proposed (facility default); Packaging weight unverified; Check era availability, seller stock and access, installation and capacity |
+| EXP-1404 | Commercial ice machine | 199999 | 2400 | one stated retail unit or set | R/Ra | — | — | facility asset; not installed | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Availability proposed (facility default); Packaging weight unverified; Check era availability, seller stock and access, installation and capacity |
+| EXP-1405 | Insulated food transport carrier | 24999 | 320 | one stated retail unit or set | R/Ra | — | — | facility asset; not installed | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (facility default); Packaging weight unverified; Check era availability, seller stock and access, installation and capacity |
+| EXP-1406 | Insulated beverage dispenser, 5 gal | 12999 | 160 | one stated retail unit or set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1407 | Commercial vacuum sealer | 59999 | 640 | one stated retail unit or set | R/Ra | — | — | facility asset; not installed | Required | heavy parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (facility default); Packaging weight unverified; Check era availability, seller stock and access, installation and capacity |
+| EXP-1408 | Vacuum sealing bag roll pack | 3999 | 64 | one stated retail unit or set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1409 | Commercial food dehydrator | 39999 | 480 | one stated retail unit or set | C/R/Ra | — | — | facility asset; not installed | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Packaging weight unverified; Check seller stock and access, installation and capacity, variant capability fit |
+| EXP-1410 | Pressure canner, 16 qt | 14999 | 192 | one stated retail unit or set | C/C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Packaging weight unverified; Check seller stock and access, variant capability fit |
+| EXP-1411 | Canning jar case, 12 pint jars | 2499 | 160 | one stated retail unit or set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1412 | Canning lid pack, 24 count | 999 | 8 | one stated retail unit or set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1413 | Refrigerator temperature logger | 5999 | 6 | one stated retail unit or set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1414 | Commercial probe thermometer | 3999 | 5 | one stated retail unit or set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1415 | Three-compartment sink | 89999 | 1920 | one stated retail unit or set | C/C | — | — | bulky equipment | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1416 | Handwashing station | 39999 | 640 | one stated retail unit or set | C/C | — | — | bulky equipment | Required | heavy parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1417 | Portable handwashing station | 24999 | 480 | one stated retail unit or set | C/C | — | — | bulky equipment | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1418 | Commercial undercounter dishwasher | 299999 | 3200 | one stated retail unit or set | C/C | — | — | bulky equipment | Required | freight; freight quote | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1419 | Dishwashing detergent, 5 gal | 6999 | 720 | one stated retail unit or set | C/C | — | — | bulky equipment | Required | heavy parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1420 | Food-contact sanitizer concentrate, 1 gal | 2999 | 144 | one stated retail unit or set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1421 | Sanitizer test strip pack | 1499 | 3 | one stated retail unit or set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1422 | Commercial degreaser, 1 gal | 1999 | 144 | one stated retail unit or set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1423 | Disposable foodservice gloves, 100 count | 999 | 16 | one stated retail unit or set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1424 | Disposable hairnet pack, 100 count | 899 | 8 | one stated retail unit or set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1425 | Washable kitchen apron | 1499 | 12 | one stated retail unit or set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
 
 ### EXP-1426 – EXP-1449
 
-| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Group |
-|---|---|---|---|---|---|---|---|
-| EXP-1426 | Heat-resistant oven mitt pair | 2499 | 16 | one stated retail unit or set | C/C | — | 76 |
-| EXP-1427 | Cut-resistant kitchen glove | 1999 | 4 | one stated retail unit or set | C/C | — | 76 |
-| EXP-1428 | Commercial floor squeegee | 2999 | 48 | one stated retail unit or set | C/C | — | 76 |
-| EXP-1429 | Commercial mop bucket and wringer | 7999 | 160 | one stated retail unit or set | C/C | — | 76 |
-| EXP-1430 | Food-grade storage bucket, 5 gal | 1299 | 40 | one stated retail unit or set | C/C | — | 76 |
-| EXP-1431 | Food-grade bucket lid | 499 | 8 | one stated retail unit or set | C/C | — | 76 |
-| EXP-1432 | Ingredient storage bin, 25 gal | 14999 | 192 | one stated retail unit or set | C/C | — | 76 |
-| EXP-1433 | Ingredient storage bin, 40 gal | 19999 | 256 | one stated retail unit or set | C/C | — | 76 |
-| EXP-1434 | Food storage container, 22 qt | 3999 | 48 | one stated retail unit or set | C/C | — | 76 |
-| EXP-1435 | Commercial wire shelving unit | 19999 | 640 | one stated retail unit or set | C/C | — | 75 |
-| EXP-1436 | Dunnage rack | 9999 | 240 | one stated retail unit or set | C/C | — | 76 |
-| EXP-1437 | Sheet pan transport rack | 19999 | 480 | one stated retail unit or set | C/C | — | 77 |
-| EXP-1438 | Commercial utility cart | 14999 | 480 | one stated retail unit or set | C/C | — | 77 |
-| EXP-1439 | Insulated delivery bag | 4999 | 48 | one stated retail unit or set | C/C | — | 76 |
-| EXP-1440 | Disposable meal container case, 100 count | 3999 | 96 | one stated retail unit or set | C/C | — | 76 |
-| EXP-1441 | Disposable cup case, 500 count | 4999 | 160 | one stated retail unit or set | C/C | — | 76 |
-| EXP-1442 | Disposable cutlery case, 500 count | 2999 | 96 | one stated retail unit or set | C/C | — | 76 |
-| EXP-1443 | Aluminum foil roll, 500 ft | 3999 | 80 | one stated retail unit or set | C/C | — | 76 |
-| EXP-1444 | Foodservice plastic wrap roll, 1000 ft | 2999 | 64 | one stated retail unit or set | C/C | — | 76 |
-| EXP-1445 | Bulk cooking oil, 5 gal | 4999 | 640 | one stated bulk package | C/C | — | 126 |
-| EXP-1446 | Bulk white vinegar, 4 gallon case | 1999 | 556 | one stated bulk package | C/C | — | 127 |
-| EXP-1447 | Bulk soy sauce, 1 gal | 1799 | 160 | one stated bulk package | C/C | — | 128 |
-| EXP-1448 | Bulk ground black pepper, 1 lb | 1699 | 17 | one stated bulk package | C/C/C | — | 129 |
-| EXP-1449 | Bulk iodized salt, 25 lb | 1399 | 403 | one stated bulk package | C/C/C | — | 129 |
+| Product ID | Name | Cents | Oz | Package | Era code | Ref. stock | Condition | Item type | GM approval | Optional purchase terms | Special notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| EXP-1426 | Heat-resistant oven mitt pair | 2499 | 16 | one stated retail unit or set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1427 | Cut-resistant kitchen glove | 1999 | 4 | one stated retail unit or set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1428 | Commercial floor squeegee | 2999 | 48 | one stated retail unit or set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1429 | Commercial mop bucket and wringer | 7999 | 160 | one stated retail unit or set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1430 | Food-grade storage bucket, 5 gal | 1299 | 40 | one stated retail unit or set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1431 | Food-grade bucket lid | 499 | 8 | one stated retail unit or set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1432 | Ingredient storage bin, 25 gal | 14999 | 192 | one stated retail unit or set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1433 | Ingredient storage bin, 40 gal | 19999 | 256 | one stated retail unit or set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1434 | Food storage container, 22 qt | 3999 | 48 | one stated retail unit or set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1435 | Commercial wire shelving unit | 19999 | 640 | one stated retail unit or set | C/C | — | — | bulky equipment | Required | heavy parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1436 | Dunnage rack | 9999 | 240 | one stated retail unit or set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1437 | Sheet pan transport rack | 19999 | 480 | one stated retail unit or set | C/C | — | — | bulky equipment | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1438 | Commercial utility cart | 14999 | 480 | one stated retail unit or set | C/C | — | — | bulky equipment | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1439 | Insulated delivery bag | 4999 | 48 | one stated retail unit or set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1440 | Disposable meal container case, 100 count | 3999 | 96 | one stated retail unit or set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1441 | Disposable cup case, 500 count | 4999 | 160 | one stated retail unit or set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1442 | Disposable cutlery case, 500 count | 2999 | 96 | one stated retail unit or set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1443 | Aluminum foil roll, 500 ft | 3999 | 80 | one stated retail unit or set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1444 | Foodservice plastic wrap roll, 1000 ft | 2999 | 64 | one stated retail unit or set | C/C | — | — | portable or consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access |
+| EXP-1445 | Bulk cooking oil, 5 gal | 4999 | 640 | one stated bulk package | C/C | — | — | food consumable | Required | heavy parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-1446 | Bulk white vinegar, 4 gallon case | 1999 | 556 | one stated bulk package | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used |
+| EXP-1447 | Bulk soy sauce, 1 gal | 1799 | 160 | one stated bulk package | C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Availability proposed (general equipment); Packaging weight unverified; Check era availability, seller stock and access, explicit resource conversion if used; Unbranded |
+| EXP-1448 | Bulk ground black pepper, 1 lb | 1699 | 17 | one stated bulk package | C/C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Packaging weight unverified; Check seller stock and access, explicit resource conversion if used, variant capability fit |
+| EXP-1449 | Bulk iodized salt, 25 lb | 1399 | 403 | one stated bulk package | C/C/C | — | — | food consumable | Required | parcel | Proposed product; Release review required; Brand attribution proposed; Inherited mechanics provisional; Packaging weight unverified; Check seller stock and access, explicit resource conversion if used, variant capability fit |
 
 
 ## Product descriptions and specifications
