@@ -163,3 +163,4 @@ Task: recover ME-01, ME-02 and AM-P records per owner directive. Original `c7802
 - FMJ and JHP storefront variants and per-variant stock/fit commentary not restored.
 - Blackbox SRD draft still reconciled to revision 2026-12-16.
 - Windows, GUI and paper play not tested; the mechanical migration is not declared complete.
+Commit for the changes above: `070296ffb7d7eba58c7b952f7551281fe595115f` (remote `main` matched at read-back).
