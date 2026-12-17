@@ -138,7 +138,7 @@ Check against canonical creation (F07); do not rebuild the sheet here.
 - [ ] Three NPCs with motive, one capability and one way out: ______________________
 - [ ] Locations that matter and what is in each: ______________________
 - [ ] Likely difficulties chosen from the R03 ladder (0 standard, −10 challenging, −20 difficult): ______________________
-- [ ] Opposition from NPC archetypes ([NPCs](NPCs.md), GM-05): tier ______ no challenge rating needed; judge danger with [GM-02](Game%20Master%20Rules.md#gm-02--encounter-danger-proposed) (Proposed)
+- [ ] Opposition from NPC archetypes ([NPCs](NPCs.md), GM-05): tier ______ no challenge rating needed; judge danger with [GM-02](Game%20Master%20Rules.md#gm-02--encounter-danger) (Proposed)
 - [ ] If the players go elsewhere: fallback ______________________
 - [ ] Standard actions card and difficulty ladder to hand (F11A, GM-01)
 
