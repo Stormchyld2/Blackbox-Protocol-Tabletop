@@ -209,6 +209,8 @@ A contractor operating a Blackbox-related information service extends monitoring
 
 **Nadia Serrano**, a fictional technical auditor, preserves access logs and submits them through both protected reporting channels and, after those channels fail to produce timely action, to independent investigators. She believes the violations are serious. She does not know the full history of Looking Glass or Continuity Zero.
 
+**GM-only disclosure boundary:** Serrano audited the contractor operating the Blackbox-related information service described in §8.1. Her public biography identifies the Harrowgate contractor and her auditing and whistleblowing role, but does not identify its classified Blackbox lineage. Her evidence of unlawful monitoring does not establish that she knows the 1991 Initiative's history or the wider Protocol architecture.
+
 A journalist, **Elias Ward**, publishes a carefully corroborated series. Some later imitators fabricate “Harrowgate documents” to attract attention. This gives GMs a fair distinction between reliable reporting and opportunistic disinformation.
 
 ## 8.3 The consequences
