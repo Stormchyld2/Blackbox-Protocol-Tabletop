@@ -16,3 +16,7 @@ Keep this proprietary-content notice separate from the proposed CC BY 4.0 SRD li
 ## Rights-holder identification — owner declaration 2026-12-17
 
 For forthcoming publication-specific notices, the owner identifies **Jason Williams** personally as legal rights holder and **Cindrix** as publishing imprint. The earlier placeholder in the historical draft above is superseded for drafting purposes. Intended rights/permissions contact: **licensing@blackboxprotocol-ttrpg.com**, pending mailbox verification. Copyright ownership of commissioned, contributed or third-party assets must still be substantiated individually; this declaration does not transfer their rights or activate a license.
+
+## Licensing email confirmation — owner confirmation 2026-12-17
+
+The owner expressly confirms **licensing@blackboxprotocol-ttrpg.com** is a valid, operational licensing and permissions email address. This supersedes earlier statements in this draft that mailbox setup or verification is pending. The address is approved for inclusion in official licensing and permissions notices, subject to the separate owner-controlled publication/release gate. No license is activated by this confirmation.
