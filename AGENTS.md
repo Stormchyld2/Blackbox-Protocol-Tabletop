@@ -33,3 +33,8 @@ Preserve complete procedures, identifiers, tables, numbers, approvals, era diffe
 - At package closure transfer live obligations first. Consolidate verification evidence and archive it. Retire temporary handoffs after preserving unique content. Keep historical logs in [migration history](Archive/Migration%20History/), outside active instructions. Archived directions cannot restart work.
 - Keep administrative material out of gameplay directories unless operationally required. Check authority, dependencies, audience and provenance before retiring or archiving superseded assets. Preserve unique content, unresolved obligations, current aids and structured data. Never change mechanics during administrative cleanup.
 - Maintain internal links and anchors after moves. Check affected references, GM boundaries, protected files and the scoped diff. Confirm clean local and remote main after authorized publication.
+
+## Mandatory Development Log
+
+- Every AI agent performing authorized development must append a dated entry to the single root [Development Log](Development%20Log.md). Record the authorized task, actual changes, exact file paths, commit SHA, verification results, and outstanding work or blockers. Distinguish planned, attempted, committed, and verified work. Never claim completion without reading back and checking destination contents.
+- Record unsuccessful or incomplete development attempts accurately. Do not invent retrospective evidence. The log records execution, not controlling decisions; retain the Development Register as the decision authority. This owner-authorized root log is an exception to the prohibition on separate execution journals. Log-only maintenance does not require recursive log entries.
