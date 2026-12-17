@@ -36,6 +36,20 @@ The United States receives detailed initial coverage, but the setting must suppo
 These dates are approved metadata, **not authorization to write the future eras' lore in Core documents**.
 The Core Player's Handbook describes a functioning but unsettled world, without revealing a destined collapse. The Core GM Handbook may conclude with classified, uncertain warning signs late in Core; no fixed cause or inevitability is established. Core campaigns can continue independently.
 
+## Working documents and publication status
+- `World/Setting/CORE-WORLD-AND-CAMPAIGN-FOUNDATION.md`: committed world/campaign proposals; Briar Hollow and other locations, recurring NPCs, mystery frameworks, campaign paths and three-session outline. New named individuals and scenarios are **proposed**, not automatically locked canon.
+- `World/Setting/CORPORATE-AND-RETAIL-GUIDE.md`: existing corporate identities; Cindrix, Veydran and Vantrell Group are not intrinsically evil.
+- **Complete manuscripts imported and verified:** `History/Core/BLACKBOX-PROTOCOL-ALTERNATE-HISTORY.md` (player-safe historical source) and `History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md` (GM-only classified historical source). These are full drafts, not summaries; preserve their complete contents and use the reconciliation notes for unresolved editorial boundaries.
+- Marketplace catalogue and game rules are separate workstreams; this file does not amend mechanics or imply software implementation.
+
+## Integration work remaining
+1. **DONE:** Import both complete historical manuscripts and verify their contents against the source files; remaining work is editorial cross-validation and book integration.
+2. Reconcile proposed named historical events, faction leaders and mysteries with current canon; remove any premature future-era lore.
+3. Expand Briar Hollow into a location guide and convert the three-session outline into a playable adventure with handouts and adjudication references.
+4. Develop player-facing Core gazetteer and separate GM-only revelations.
+5. Review branch changes and open PRs before merging to `main`; commit status is not merge status.
+
+
 ## Documentation policy — comprehensive, additive, and source-preserving (approved)
 **This file is a decision register, not a substitute for any manuscript, guide, or source document.** Blackbox Protocol is to be developed as a comprehensive tabletop role-playing game publishing library. Do not replace substantive history, mechanics, setting lore, or campaign content with short summaries, compressed master documents, outlines, or a single consolidated narrative. Maintain full-length, purpose-specific documents with all established detail intact.
 
