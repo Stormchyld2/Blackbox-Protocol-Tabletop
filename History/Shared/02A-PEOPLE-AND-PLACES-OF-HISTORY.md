@@ -56,7 +56,7 @@ These people appear in the setting exactly as they appear in history. Fictional 
 
 ## Part II — The Blackbox-era public figures
 
-These are the people most associated in the public mind with the Blackbox legacy and its scandals. Between them they cover the main public episodes: Port Meridian, Harrowgate, the oversight reforms and the long argument about custody of records.
+These are public figures associated with documented controversies over emergency contracting, oversight and records custody. A few investigators have encountered unexplained references to “Blackbox,” but no publicly substantiated account connects these episodes to a common secret program; society at large does not know the Blackbox lineage. Between them they cover the main public episodes: Port Meridian, Harrowgate, the oversight reforms and the long argument about custody of records.
 
 ### Nadia Serrano — the Harrowgate whistleblower
 
@@ -163,7 +163,7 @@ These are the people most associated in the public mind with the Blackbox legacy
 
 **What people say.** Colleagues regard her as rigorous and impatient with easy answers. Contractors sometimes find her findings inconvenient.
 
-**What the record shows.** Published research, conference keynotes and advisory reports. She has publicly criticised some Blackbox-derived systems for rigidity during the 2020 pandemic while crediting others with real successes.
+**What the record shows.** Published research, conference keynotes and advisory reports. She has publicly criticised some emergency-logistics systems for rigidity during the 2020 pandemic while crediting others with real successes. Their undisclosed origins are not part of her public analysis.
 
 **Relationships.** Has co-authored with **Yuki Tanabe**. Has cited **Sofia Valdez**'s county-level work.
 
@@ -235,7 +235,7 @@ These are the people most associated in the public mind with the Blackbox legacy
 **Born:** 1964. **Home region:** Rural west-central Texas.
 **Affiliations:** Founder and recognised leader of Heritage Ranch.
 
-**Career.** A former military logistics officer, Mercer bought an existing 135-acre working cattle ranch in 2008 expressly to build a survivalist compound. He planned residences, storage, workshops and preparedness infrastructure from the start, and kept the cattle operation as a source of both food and income. The community he built emphasises faith, work, practical skills, local charity and voluntary participation.
+**Career.** A former military logistics officer, Mercer founded Heritage Ranch in 2008 as a preparedness community emphasising faith, work, practical skills, local charity and voluntary participation. The full founding circumstances, cattle operation, development and public chronology are recorded in the Heritage Ranch location history below.
 
 **What people say.** Admirers call him a serious community builder who helps his neighbours. Critics point to the ranch's social isolation and the concentration of authority around him and his family.
 
@@ -499,7 +499,7 @@ These names belong to public history, but they are **designations, not settled m
 - 2000–2003 records-access litigation.
 - 2024 Rusk testimony at Greybridge.
 **Sources:** Union archives; shipping manifests; litigation records; redacted review summaries.
-**At the table:** The best-documented public entry point to the Blackbox legacy.
+**At the table:** A well-documented public entry point to disputes over emergency contracting and records custody. Any connection to the classified Blackbox lineage is GM-only, not established public knowledge.
 
 ### Harrowgate
 
@@ -588,23 +588,16 @@ These names belong to public history, but they are **designations, not settled m
 
 ### Heritage Ranch, Texas
 
-**Status:** Fictional compound in a fictional county. **Era:** Founded 2008; Core state described here.
-**Map reference:** None. Rural west-central Texas, broadly between the real cities of Abilene and San Angelo. No real county is assigned.
-**Founding parcel:** An existing **135-acre working cattle ranch**, bought by Elias Mercer in 2008 expressly to build a survivalist compound. The cattle provide food self-reliance and income to fund construction and operations.
-**Physical features in 2026:** A timber entrance sign reading **HERITAGE RANCH**; cattle pasture and handling facilities; residences; a meeting and worship hall; maintenance workshops; food storage; gardens and fields; security and communications infrastructure added over time. Footprints and capacities need a separate map. Land use must stay credible: 135 acres cannot support a county's population.
-**Governance:** A private community under applicable law. Elias is the recognised founder; Nathan oversees security and logistics; Rebecca leads teaching, worship and administration.
+**Status:** Fictional compound in **Red Willow County**, a fictional county in west-central Texas. **Era:** Founded 2008; Core state described here.
+**Map reference:** Red Willow County, broadly between the real cities of Abilene and San Angelo; exact coordinates and road network remain unspecified. This fictional county is not an alias for any real Texas county.
+**Land-use constraint:** The original ranch parcel is 135 acres and cannot support a county's population. Facility footprints and capacities require a separate map.
+**Governance:** A private community subject to applicable law, with Elias Mercer as founder, Nathan overseeing security and logistics, and Rebecca overseeing teaching, worship and administration.
 **Economic role:** Cattle, food production, workshops, local purchases and paid local work, preparedness instruction.
 **Named residents:** Elias, Nathan and Rebecca Mercer; members and families.
-**Neighbours:** Independent farms and **Caleb Voss**'s cooperative; **Pastor Miriam Cole**'s congregation; county offices and **Sofia Valdez**; volunteers; small businesses.
-**Historical incidents:**
-- 2008 founding.
-- 2012–2015 expansion; storm assistance to neighbours.
-- 2016–2019 road and boundary dispute.
-- 2020–2022 pandemic help and recruitment debate.
-- 2024 regional preparedness forum.
-- 2025 access and membership controversy.
+**Neighbours:** Independent farms and **Caleb Voss**'s cooperative; **Pastor Miriam Cole**'s congregation; Red Willow County offices and **Sofia Valdez**; volunteers; small businesses.
 **Sources:** County filings; local press; forum recordings; Cole's relief logs; cooperative minutes.
 **At the table:** Attend a workshop, report on a zoning hearing, mediate a farm-access dispute, investigate an allegation responsibly or join a relief effort. Players need not oppose the ranch.
+**Historical chronology and incidents:** See the complete 2008–2026 public history immediately below.
 
 #### Heritage Ranch: public history, 2008–2026
 
@@ -648,7 +641,7 @@ Heritage Ranch is a real, functioning place within the fictional setting: neithe
 
 A visitor might find productive farms, generous hospitality, capable volunteers, anxious families, rigid expectations, and genuine disagreements. Players may work with, investigate, join, oppose, or ignore the ranch. The historical record offers reasons for curiosity but does not dictate a campaign outcome.
 
-A location dossier should still define the fictional county, road network, neighbouring towns and landholdings.
+A location dossier should still define Red Willow County's road network, neighbouring towns and landholdings; the county name is established here, but its exact map boundaries remain undesignated.
 
 
 
@@ -687,7 +680,7 @@ A location dossier should still define the fictional county, road network, neigh
 
 **Approved additions:** Brussels and Geneva incident placements; Rina Mercado's Manila base; London as a venue for lawful Vantrell Group financing; Kenyan participation in the Sovereignty Reviews; Port Meridian's physical description; Calder County's alert-system history, flood and Tanabe training; Aldane storm and grant dispute; Hollis Gap dam history and nine-day closure; "dependencies" notes.
 
-**Firewall checks:** No coordinates, no real county for Heritage or Briar Hollow, no jurisdiction for Harrowgate or Greybridge, no later-era states.
+**Firewall checks:** No coordinates; Red Willow County is fictional and Briar Hollow's county remains unnamed; no jurisdiction for Harrowgate or Greybridge; no later-era states. Blackbox lineage remains GM-classified, with only unverified whispers in public circulation.
 
 
 ---
