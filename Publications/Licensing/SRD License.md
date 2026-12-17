@@ -1,0 +1,8 @@
+# Exact license selection — CC BY 4.0 International
+
+Migration source: [original SRD-LICENSE.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Development/Licensing/SRD-LICENSE.md) (blob `6b9c0a186fd85d08c78ccae81e7a6dfa628997ff`). Restored 2026-12-16; original status retained. No license or release is activated by this recovery.
+Selected legal instrument: Creative Commons Attribution 4.0 International Public License, unmodified. Official controlling legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+License identifier CC-BY-4.0. Do not substitute summary or add restrictions. On effective publication attach notice only to designated SRD version:
+“Blackbox Protocol System Reference Document [version] © [year] [verified rights holder], licensed under Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/). Source: [canonical release URL].”
+Attribution example: “Adapted from Blackbox Protocol System Reference Document [version], by [rights holder], [source URL], CC BY 4.0. Changes: [description].”
+License permits sharing and adaptation including commercial use, subject to legal code; irrevocable for compliant recipients. No trademark grant or endorsement. Other material excluded unless expressly licensed. This file selects exact instrument, not an effective grant; placeholders and legal review must be resolved before release. Existing repository licenses unaffected.
