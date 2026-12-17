@@ -1,0 +1,169 @@
+# Blackbox Protocol System Reference Document
+
+**Version 0.2 — pre-release review draft.** Reconciled to the tabletop rules revision 2026-12-16, using [main at 57047ae](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/tree/57047ae382fa2758a1546050cf6edfdecb81d8a4). This is a derivative publication reference; the linked owning rules control. Existing delegated, provisional and playtest classifications remain in force. This document is not a license grant or released SRD. Only the material explicitly designated in a separately approved release will be licensed. See [SRD Scope](SRD%20Scope.md) and [F30](F30%20-%20Licensing%20and%20Intellectual%20Property.md).
+
+Version 0.1 is superseded, not retained as a second rules reference. Its provenance is the prior tabletop commit linked above and the [original source](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Development/Licensing/BLACKBOX-SRD.md). This revision does not change the frozen game rules.
+
+## SRD-01 Resolution
+
+Sources: [R01–R06](../../Rules%20and%20Mechanics/Resolution.md), [Skills](../../Rules%20and%20Mechanics/Skills.md), [Combat](../../Rules%20and%20Mechanics/Combat.md).
+
+The GM states intent, feasibility and stakes and selects the relevant skill or raw effective attribute. Routine actions succeed without dice; impossible actions cannot be rolled. For uncertain possible actions roll D100 (1–100). Choose one inherent difficulty, apply distinct contextual modifiers once, then clamp the target T to 1–99.
+
+| Difficulty | Modifier |
+|---|---:|
+| Very easy | +30 |
+| Easy | +20 |
+| Favorable | +10 |
+| Standard | 0 |
+| Challenging | −10 |
+| Difficult | −20 |
+| Severe | −30 |
+| Extreme | −40 |
+
+Natural 01 is critical success and 100 critical failure. Otherwise, at or below floor(T/5) is exceptional; at or below floor(T/2) strong; at or below T standard; above T failure. Apply the highest applicable category. Opposed checks compare category then signed margin (target minus roll); exact tie preserves the status quo; if both fail neither achieves the action unless explicitly a relative-only contest. One lead rolls; up to two materially contributing helpers grant +5 each, maximum +10. Resolve independently risky contributions separately, without a duplicate bonus. Example: skill 60, difficult −20 and one helper +5 gives 45; roll 20 is strong.
+
+Judge feasibility before capping penalties. If combined raw injury, stress and condition penalties are worse than −40, or the fiction makes the task impossible, no roll. In Quick Start, Casual and Standard cap their combined penalty at −30 (highest relevant injury once, highest stress band once, applicable conditions); Advanced and Simulation do not use that cap. Custom follows its selected modules. Difficulty is separate; bonuses and final clamp follow.
+
+Retries require changed circumstances or meaningful declared cost. Optional push once on a failed noncritical check when feasible; declare extra risk and retain incurred consequences. No push for irreversible events or unchanged opposed checks, additional combat action, or free extended interval. Extended tasks declare requirements, lead, interval, deadline, consequences and target progress (defaults 3/6/10). Critical/exceptional/strong/standard add 4/3/2/1; failure 0; critical failure 0 plus the declared setback (normally one lost progress, minimum zero, or equivalent cost). Each interval consumes time/resources once; routine work may grant one progress without rolling. Stop/resume retains progress unless justified deterioration. No overflow benefit unless specified.
+
+Optional independent circumstance D20 (R04): declare before the check when separate uncertainty matters. 1–3 major complication, 4–7 minor, 8–17 neutral, 18–20 opportunity. Respect the primary result. Separately, a GM chance roll addresses probability only when no ability or established procedure applies: declare an integer D20 target, with each face representing 5%; event occurs at or below target (2/5/10/15/18 for 10/25/50/75/90%). No modifiers or automatic critical effects. No Luck attribute or spendable Luck.
+
+## SRD-02 Attributes and skills
+
+Sources: [F07.2 Attributes](../../Rules%20and%20Mechanics/Attributes.md), [Character Creation](../../Rules%20and%20Mechanics/Character%20Creation.md#canonical-reconciliation--controlling-rules-references), [Occupational Attribute Development](../../Rules%20and%20Mechanics/Occupational%20Attribute%20Development.md), [Skills](../../Rules%20and%20Mechanics/Skills.md).
+
+Seven attributes: STR strength, CON constitution, DEX dexterity, INT intelligence, PER perception, WIL willpower, PRE presence. Record permanent Base and net temporary signed Modifier; effective attribute = Base + Modifier. Situational check modifiers do not change Base or Modifier unless their rule explicitly alters an attribute. Natural ceiling after creation 100.
+
+Native creation: choose backgrounds first, then exactly one generation method for a subtotal of 345:
+- Point allocation: start at 30 each (210); spend 135 additional points. May reclaim up to 15 per initial score, at 1:1, never below 15; spend reclaimed points elsewhere. Leave room for primary award.
+- Standard Array: assign 65, 60, 55, 50, 45, 40, 30 once each.
+- Random Generation: roll 2D20 + 30 three times, recording original dice; pair each result with its complement to 100. Add 45 as seventh entry. Assign each entry once including duplicates; no selective rerolls, reclamation or mixing methods.
+
+Add the full approved primary occupation row of five permanent points once (maximum three in one attribute); secondaries add zero attribute points. Custom primary uses a single approved closest occupational reference for this award, not mixed rows; unmatched cases pending. Final total 350, each Base at least 15 plus its protected primary award, at most 80. Optional starting age trade up to five points: ages 18–29 from INT/PER/WIL/PRE into STR/CON/DEX; ages 50+ reverse; ages 30–49 none. Preserve total and protected limits. No re-award at career change or transition.
+
+Derived values use effective attributes, with floors as shown:
+
+| Statistic | Formula |
+|---|---|
+| Health maximum | max(1, floor((STR+CON)/10)) for living characters |
+| Stamina | floor((CON+WIL)/2) |
+| Resilience (not spendable) | floor((WIL+CON)/2) |
+| Initiative stat | floor((DEX+PER)/2) |
+| Movement index | floor((STR+DEX+CON)/3) |
+| Carrying reference | STR × 1.10231 lb, rounded down to ounce; before Athletics adjustment |
+| Recovery index | floor((2×CON+WIL)/3) |
+
+Recalculate after changes; clamp current pools to changed maxima, never refill by recalculation. Stress starts at zero unless agreed history.
+
+General skills: underlying base floor(governing attribute Base/2). Add learned points. Governing attributes:
+- STR: Athletics.
+- CON: Endurance, Survival.
+- DEX: Close Combat, Firearms, Archery, Stealth, Vehicle Operation, Crafting.
+- PER: Search, Surveillance, Streetwise, Navigation, Scavenging.
+- INT: Forensics, Research, Electronics, Mechanics, Computing, Science, Communications, Medicine, Construction, Agriculture, Animal Husbandry, Resource Management.
+- PRE: Persuasion, Intimidation, Leadership, Deception.
+
+Task target = underlying learned skill + floor(effective applicable attribute/2) − floor(default governing Base/2) + highest applicable competency bonus + difficulty + assistance + distinct modifiers − applicable adaptation deficit. Respect the penalty order in SRD-01 and clamp 1–99. Raw checks use full effective attribute, not learned skill or competency bonus. Choose by task, not higher available number.
+
+## SRD-03 Character creation and advancement
+
+Sources: [F07 and canonical reconciliation](../../Rules%20and%20Mechanics/Character%20Creation.md), [F08](../../Rules%20and%20Mechanics/Occupations.md), [F10 and F10B](../../Rules%20and%20Mechanics/Advancement%20and%20Training.md). Specific occupational packages and catalogue entries excluded.
+
+Classless; no mandatory party role or occupation minimum. Establish campaign configuration, identity and background, primary and permitted secondary backgrounds, attributes, derived statistics and skill bases, occupational and personal skill allocations, competency grants/purchases, specializations/qualifications, resources, and validation. Record approved exceptions. Custom or unemployed characters use documented GM-approved background allocation, not an automatic professional package.
+
+| Native starting environment | Primary skill points (five ordered grants) | Secondaries | Personal skill pool | Competency points |
+|---|---|---|---:|---:|
+| Contemporary | 100 (30/25/20/15/10) | None | 100 | 10 |
+| Crisis | 80 (25/20/15/10/10) | One, 20 (10/5/5) | 100 | 15 |
+| Reconstruction | 60 (20/15/10/10/5) | Two, 20 each (10/5/5) | 100 | 20 |
+
+The primary allocation is fixed; at most one listed alternative may replace one ordered primary skill with documented relevance and GM approval, preserving its points. Combined occupational cap 30 per skill; redistribute excess among relevant skills in increments of five. Secondaries distribute 10/5/5 among three distinct relevant skills. Personal pool maximum 20 per skill (one skill may receive 25 at age 50+); underlying creation ceiling 85, advancement 99. Reallocate excess; do not convert pools. Descriptive specialization tags have no independent bonus or cost; established competency relationships use ordinary competency rules. Ownership, access, professional credentials and expertise are separate; no duplicate secondary starting kit. Record only authorized funds, equipment and qualifications.
+
+General advancement: one mark per skill per meaningful scenario or distinct completed 40 active hours of relevant nonroutine practice with stakes or feedback; partial hours carry forward. Roll D100 strictly above current underlying skill; on success roll D20: 1–5 +1, 6–10 +2, 11–15 +3, 16–20 +4, capped 99. Failure spends mark; 100 succeeds below 99. No modifiers; resolve marks oldest first.
+
+Attribute advancement: one eligible nominated attribute per month, at least 30 in-world days and 20 active hours of relevant documented development with GM approval, without duplicated credit. Roll D100 strictly above Base for +1 capped 100. Consecutive-month nomination allowed. At a shared close resolve skill marks before attribute check, then recalculate derived stats and skill bases and write ledger. Failed checkpoint evidence reuse and detailed ledger provisions retain their proposed status under F10B. No automatic advance or pool refill.
+
+Adaptation deficit 0–25 in five-point bands, only largest relevant deficit applies; no automatic native deficit or stacking era defaults. Distinct accepted milestone removes up to five, normally eight active hours plus demonstration or GM-approved equivalent meaningful field experience. No double credit or fresh creation budgets on transition. Keep earned learning and record actual access and changed capacity.
+
+## SRD-04 Generic competencies
+
+Sources: [F09 Skills](../../Rules%20and%20Mechanics/Skills.md), [Competencies — approved progression](../../Rules%20and%20Mechanics/Competencies.md#approved-training-progression-and-active-days-2026-11-26), [F10 learning](../../Rules%20and%20Mechanics/Advancement%20and%20Training.md#open-learning-and-competency-advancement--approved-reconciliation), [Assessment Approval R-01.1–R-01.3](../../Rules%20and%20Mechanics/Competency%20Assessment%20Approval.md). Named competency and occupation catalogues excluded.
+
+Levels 0–5; complexity c=1–7. M(0)=0, M(L)=2^(L−1) for L≥1; personal creation purchase from occupational level O to L costs c×(M(L)−M(O)). Occupational grants require justified history and prerequisite closure; duplicate grants use highest level. Personal IV/V require documented history and GM approval; unspent creation competency points expire. Bonus B(L)=5×max(0,L−1): I/II/III/IV/V = 0/+5/+10/+15/+20; use highest relevant bonus once, never stack or permanently increase general skill.
+
+CDR = sum of 100×c×(2^L−1) across unique acquired competencies. Incremental award at level L = 100×c×2^(L−1). Award only once on approved completion. CDR is not spendable, not a task modifier and never an eligibility threshold for an individual competency project. It determines extra concurrent learning slots only.
+
+| CDR (inclusive) | Extra slots |
+|---:|---:|
+| 0 | 0 |
+| 10,000 | 1 |
+| 25,000 | 2 |
+| 50,000 | 3 |
+| 100,000 | 4 |
+| 200,000 | 5 |
+| 400,000 | 6 |
+
+Use only the highest attained threshold, not the sum. Base active learning slots 2/3/4 in contemporary/crisis/reconstruction; career retraining subset 1/1/2 within total capacity, not extra slots. Only active and assessment-pending projects occupy slots. Pause releases slot and retains eligible hours.
+
+| Complexity | Level I | II | III | IV | V | Total effective hours |
+|---:|---:|---:|---:|---:|---:|---:|
+| 1 | 4 | 8 | 16 | 32 | 64 | 124 |
+| 2 | 8 | 16 | 32 | 64 | 128 | 248 |
+| 3 | 16 | 32 | 64 | 128 | 256 | 496 |
+| 4 | 40 | 80 | 160 | 320 | 640 | 1240 |
+| 5 | 80 | 160 | 320 | 640 | 1280 | 2480 |
+| 6 | 50 | 100 | 200 | 400 | 1600 | 2350 |
+| 7 | 90 | 180 | 360 | 720 | 2880 | 4230 |
+
+Values are incremental effective hours, not calendar time. Credit one mode per actual qualifying hour: study 1.00×; supervised practical 1.25×; documented relevant field application 1.50×; qualified mentored practical 1.75×; exceptional preapproved intensive supervised learning 2.00×. The latter requires qualified supervision, resources, measurable objectives, evidence and GM approval. Modes never stack; no surplus-prerequisite discounts in any mode. Mandatory actual elapsed supervised or credential durations remain non-discountable. Hours permit assessment, not automatic proficiency.
+
+Workflow: identify next sequential level; verify supporting prerequisites or documented target-specific GM-approved equivalency, access, resources, supervision and slot; credit exclusive qualifying time; check assessment eligibility and required evidence; adjudicate fictional assessment; on approval record new level and incremental CDR, mark complete and release slot. Missing mandatory evidence stays pending or paused; failed assessment retains eligible hours and requires corrective practice. Equivalency satisfies only the recorded prerequisite, not an awarded competency, CDR, hours, bonus or general waiver. Professional authority and credentials remain separate. Use the common rubric: I understanding purpose and limits; II routine application with guidance; III independent representative task; IV complex scenario with justified decisions; V consistent expert performance with alternatives. Preserve individual assessment requirements; no extra universal certification roll.
+
+Example: complexity 4, level III → IV needs 320 effective hours; actual 160 qualifying hours at approved 2.00×, subject to requirements and assessment. CDR rises from 2,800 to 6,000 on approved completion (+3,200). Neither total bars the project. At 25,000 total CDR a contemporary character has 4 slots (2+2), not 5.
+
+## SRD-05 Time and encounters
+
+Sources: [F11](../../Rules%20and%20Mechanics/Time%20and%20Actions.md), [F12](../../Rules%20and%20Mechanics/Combat.md). Equipment and named catalogue statistics excluded.
+
+One shared in-world clock; concurrent activity does not multiply elapsed time, exclusive labor cannot overlap. Declare duration/resources, resolve uncertainty and advance to next meaningful interruption or due event. Resolve due events before continuing. A round is six seconds. Each participant gets one main action, movement allowance and reaction; main may become a second movement, never extra reaction. Unused actions expire; no banking. Mobile walking allowance max(1,floor(movement index/5)) metres, immobile zero.
+
+Initiative score = D20 + floor((Initiative−50)/10), once per encounter, descending. If effective attribute changes, recalculate modifier but keep die. No critical initiative results. Quick option use Initiative stat as score. Ties: higher Initiative stat, higher effective PER, then simultaneous adjudication if still tied. Initiative conversion values require playtest. Surprise, delay/ready and joining remain provisional under F11; delay/ready is Advanced-optional. Surprise applies round one only, losing main, movement and reaction; if all or none surprised no surprise effect. For joiners roll initiative on entry; act this round only if their place is still ahead in the turn order, otherwise next round. See F11 for full optional delay and ready procedure.
+
+Abstract range engaged/near/far/out of reach; feasibility from fictional equipment and circumstances. Aware defender with reaction may declare opposed DEX evasion or appropriate Close Combat before dice; attacker must succeed and strictly win. No eligible reaction means ordinary check. Distinct partial/substantial cover −10/−20; complete obstruction prevents direct attack. Harm: single D20 quarter-bands 1–5/6–10/11–15/16–20 = 1/2/3/4; Low/Moderate/High/Extreme profile +0/+1/+2/+3; standard/strong/exceptional/critical success +0/+1/+2/+3. Subtract applicable stacked protection once, capped at 3. Penetrating harm max(0,base+profile+degree−protection); no minimum damage. Environmental harm uses same base and profile without degree bonus unless specified. Genuinely noninjurious exertion affects stamina, not automatic HP damage.
+
+## SRD-06 Conditions
+
+Sources: [F13](../../Rules%20and%20Mechanics/Injuries%20and%20Recovery.md), [F12B](../../Rules%20and%20Mechanics/Combat.md), [F14](../../Rules%20and%20Mechanics/Psychology.md), [F28B](../../Rules%20and%20Mechanics/Optional%20Rules.md).
+
+HP bounded 0–maximum. Penetrating harm before HP clamp: 0 none, 1 minor, 2–3 moderate, 4–6 severe, 7+ critical. Highest directly relevant injury penalty 0/−10/−20/−30 or infeasible. No duplicate attribute impairment. Apply SRD-01 stacked penalty order.
+
+Zero HP incapacitates; stable characters remain conscious, unstable unconscious. Severe/critical injury or established ongoing life-threatening condition makes a zero-HP character unstable. Three deterioration boxes by default; Forgiving four, Unforgiving two. Mark one at end of each subsequent unresolved unstable round, not initial depletion round. At limit resolve selected mortality alternative or death under Standard. Eligible trained character spends main action and suitable supplies on Medicine check; success stabilizes, ordinary failure uses action/resources, critical failure also adds box. A trauma kit used for an attempt is consumed regardless of outcome; ordinary daily-care first aid kit is not a stabilization supply. Stabilization halts deterioration, does not restore HP, consciousness or readiness; new actual harm can reopen instability. An unconscious character regains consciousness when stabilized and at least one hour has passed, or when HP rises above zero, whichever comes first; remains incapacitated at zero. Stable incapacitated characters cannot take ordinary actions but can speak a few words and perceive their surroundings. Non-injury unconsciousness follows the source duration, not a separate harm rule. An adjacent character may spend a main action to wake a character put to sleep or stunned by a non-injury cause; use exposure rules if drug or poison is involved; unstable unconscious characters require stabilization first. These consciousness rules are owner-approved 2026-12-15, playtest not yet verified.
+
+Stable eligible rest per 24h restores 1 HP if recovery index <60, otherwise 2. One qualified care assessment per 24h adds 1 on strong or better with adequate resources, maximum 3, clamped to maximum HP; no recovery while unstable. Minimum eligible rest for injury severity minor/moderate/severe/critical: 1/3/7/14 days. End injury penalty only when both HP has returned to maximum and its minimum rest elapsed; persistent unresolved conditions require appropriate reassessment. Quiet eligible rest restores max(1,floor(maximum stamina/4)) per hour, capped; adequate eight-hour sleep restores remaining if eligible, no duplicate for same interval. Zero stamina prevents strenuous actions, no automatic HP loss.
+
+Stress 0–100. Distinct pressure event intensity 5/10/20, WIL check: strong or better +0; standard +floor(intensity/2); failure +intensity; critical failure +intensity+5. Thresholds strained max(1,ceil(resilience/2)), pressured max(1,resilience), overwhelmed max(1,min(100,resilience+25)); highest applicable penalty −5/−10/−20 on materially affected tasks only. Player chooses response. Safe eligible quiet hour reduces 5; adequate eight-hour sleep reduces 20 instead, consensual successful support additional 5 once per day. No recovery during acute threat; no duplicate awards. Advanced persistent conditions require player/GM agreement and review. All injuries, care and pressure rules are fictional game abstractions.
+
+## SRD-07 Generic world procedures
+
+Sources: [F15 Investigation](../../Rules%20and%20Mechanics/Investigation.md), [F16 Social Interaction](../../Rules%20and%20Mechanics/Social%20Interaction.md), [F17 Inventory](../../Rules%20and%20Mechanics/Inventory%20Rules.md), [F18 Trade](../../Rules%20and%20Mechanics/Economics%20and%20Trade.md), [F19 Travel](../../Rules%20and%20Mechanics/Travel%20and%20Environment.md), [F20 Survival](../../Rules%20and%20Mechanics/Survival.md), [F21 Crafting](../../Rules%20and%20Mechanics/Crafting.md), [F22 Construction](../../Rules%20and%20Mechanics/Construction.md), [F22F Facilities](../../Rules%20and%20Mechanics/Property%20and%20Facilities.md), [F24 World Simulation](../../Rules%20and%20Mechanics/World%20Simulation.md).
+
+- Evidence: record ID, source, observation/discovery dates, provenance, status, visibility, custody and links. At least two independent discovery routes per essential conclusion (delegated minimum), preferably three. Reveal obvious accessible evidence without roll. Distinguish observation, inference, rumor and verification; failed check may cost detail/time/reliability, not erase obvious clues.
+- Social: separate trust, reputation, affiliation, obligations and actual authority. Success achieves feasible declared outcome, never mind control or hidden truth. Scoped standing −10 to +10, starts 0; evidenced events ±1/2/3 for minor/significant/major, GM adjudicated once, not a default modifier.
+- Inventory: record ID, owner, custodian, location, quantity/unit, condition, access. Transfer subtracts from source and adds to destination once; reservations reduce available stock, not physical stock. No negative stock; Standard counts items, Advanced/Simulation track mass/load. Count carried containers and contents once. F17A controls Athletics adjustment and load bands.
+- Trade: quote quantity × unit price with explicit fees; verify accepted means, funds, stock and consent; transfer once or not at all. No universal exchange rate. Record both barter legs; no generic forced equivalence.
+- Travel: route distance, feasible speed, stops, terrain, access and hazards; use actual elapsed time, no mandatory per-mile check. F19 owns speeds/exertion; declare consequential exposure interval before resolving hazards.
+- Resources: opening + received + produced − consumed − lost − transferred; validate units and nonnegative balances. Record shortages and apply owning deprivation procedure, not an invented automatic injury rate.
+- Projects: declare inputs, tools, capacity, prerequisites, labor and minimum elapsed duration, assessment and failure outcomes. Reserve inputs; consume at declared stages; credit labor once; progress min(1,credited labor/required labor). Completion requires all gates, not hours alone. One consequential D100 when uncertain, routine work without roll; quality/rework follows owning F21 procedure. Named recipe, material and specific construction tables excluded.
+- Facilities: installed capacity is not actual service; approved framework capacity=min(installed, staffing-supported, input-supported); delivered=min(demand,capacity). The detailed F22F defaults remain Proposed. Track staffing, inputs and access; shortages may reduce service to zero.
+- World events: one clock, distinct event IDs, prerequisites, approved effects, before/after and visibility; resolve due events once before advancing. Block/reschedule unmet prerequisites; no automatic forced transition or collapse.
+
+## SRD-08 Creator templates
+
+Sources: [F27–F28](../../Rules%20and%20Mechanics/Optional%20Rules.md#f27-homebrew-and-extensibility), [F26](../../Game%20Master/Campaign%20Management.md).
+
+Content record: stable namespaced ID, version, name, author, description, rules references, requirements, inputs, procedure, outcomes, example, dependencies, license and attribution. Collection: ID, version, compatible rules range, dependencies, conflicts, content, assets, attribution and campaign configuration. Layers core/settings/supplements/homebrew/campaign overrides; explicit replacement references and GM-approved precedence, preserve official source and campaign history. Adventure template: premise, audience, tone/boundaries, locations, actors, objectives, clues, obstacles, alternative approaches, consequences, handouts and continuation. Keep GM-only truth separate. Optional modules declare dependencies and incompatibilities and do not replace shared core unless explicitly compatible. Presets select detail, not independent mechanics. No compulsory plot or mandatory role. All gameplay abstractions are fictional, not professional instruction.
+
+## Release boundary
+
+No full occupation or competency catalogue, proprietary setting lore, named factions/characters, official adventures, artwork, maps, logos, trade dress, proprietary expression outside the designated material or software source is included. This editorial reconciliation is limited to the existing eight-section draft and does not authorize a final scope expansion. Final extraction/coverage review, rights and attribution audit, verified rights holder, legal review, playtest and separate owner release approval remain required. No CC BY 4.0 activation.
