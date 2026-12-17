@@ -491,3 +491,36 @@ Use engaged, near, far and out-of-reach bands. Set the initial band from the fic
 **Vehicle pursuit timing.** For a contested pursuit, each driver commits their main action to pursuit or evasion on their own turn. Resolve the opposed pursuit check once, when the second driver commits, using the conditions and modifiers in effect at that moment. Resolve intervening passenger actions and other legal events normally. If the pursuit ends before the second commitment, do not roll. This includes a vehicle becoming disabled or a driver abandoning the pursuit. A spent main action is never refunded. This contest costs each driver one main action and grants no extra action, movement allowance or reaction. Use the contact rule in F12B for automatic outcomes.
 
 Apply ordinary terrain, assistance, movement and feasibility rules. An overwhelmingly faster participant may make pursuit routine or impossible without rolling. If the quarry breaks line of sight at far, they may attempt an ordinary opposed Stealth versus Search or applicable perception check to escape. Do not add a chase-specific speed bonus, stamina cost per round, obstacle die or progress track. Longer pursuit uses the existing time, fatigue and travel rules. A chase causes **no automatic damage**; collisions or falls, if they occur, use the D20 environmental harm procedure.
+
+---
+
+## Per-model firearm statistics (source record, inactive)
+
+**Source record, not an active rule.** Recovered verbatim 2026-12-17 under OD-19 from `Mechanics/Combat-and-Health/FIREARM-COMBAT-STATS.json` in `Stormchyld2/Blackbox-Protocol` at `c7802a9`. The source status reads: "Approved by Jason 2026-11-30, playtest required; see Mechanics/Combat-and-Health/F12A-Weapons-Ranges-and-Armor.md. Source of truth for the rule text is that file; this JSON is the machine-readable copy checked by tests/f12a-weapons-reference.test.mjs." These are fictional game statistics for the 24 listed models: class, harm profile, range-band modifiers, capacity, feed, reload cost, rapid-fire tag and handling. They contain no real ballistic, dimensional or manufacturing data. The active firearm entries and range table above already carry every value in this record (see the compatibility note in the Migration Register); this record keeps the source's per-model band tuples, profile basis, reload wording and handling text.
+
+| ID | Model | Class | Profile | Profile basis | Bands engaged / near / far | Capacity | Feed | Reload | Rapid fire | Handling |
+|---|---|---|---|---|---|---:|---|---|---|---|
+| FW-001 | Alder V9 | Handgun | High | Canon class default | +0 / +0 / -20 | 17 | magazine | Movement (ready magazine) / main action (loose) | press | One-handed |
+| FW-002 | Alder C9 | Handgun | High | Canon class default | +0 / +0 / -20 | 12 | magazine | Movement (ready magazine) / main action (loose) | press | One-handed |
+| FW-003 | Hartwell M38 | Handgun | High | Canon class default | +0 / +0 / -20 | 6 | cylinder | Main action (loose) / movement (speedloader AX-012 if it fits) | none | One-handed |
+| FW-004 | Hartwell M357 | Handgun | High | Canon class default | +0 / +0 / -20 | 6 | cylinder | Main action (loose) / movement (speedloader AX-012 if it fits) | none | One-handed |
+| FW-005 | Vesper H45 | Handgun | High | Canon class default | +0 / +0 / -20 | 8 | magazine | Movement (ready magazine) / main action (loose) | press | One-handed |
+| FW-006 | Rook AR-15 | Rifle | Extreme | Canon class default | -10 / +0 / +0 | 20 | magazine | Movement (ready magazine) / main action (loose) | full | Two-handed |
+| FW-007 | Rook Patrol | Rifle | Extreme | Canon class default | -10 / +0 / +0 | 30 | magazine | Movement (ready magazine) / main action (loose) | full | Two-handed |
+| FW-008 | Northfield P308 | Rifle | Extreme | Canon class default | -10 / +0 / +0 | 10 | magazine | Movement (ready magazine) / main action (loose) | full | Two-handed |
+| FW-009 | Northfield Trail | Rifle | Extreme | Canon class default | -10 / +0 / +0 | 5 | internal | Main action | none | Two-handed |
+| FW-010 | Hartwell Timber | Rifle | Extreme | Canon class default | -10 / +0 / +0 | 6 | tubular | Main action | none | Two-handed |
+| FW-011 | Alder Field .22 | Light rifle | High | Approved exception | -10 / +0 / -10 | 10 | magazine | Movement (ready magazine) / main action (loose) | none | Two-handed |
+| FW-012 | Vesper DMR | Rifle | Extreme | Canon class default | -10 / +0 / +0 | 10 | magazine | Movement (ready magazine) / main action (loose) | full | Two-handed |
+| FW-013 | Marshland Twelve | Shotgun | Extreme | Canon class default | +0 / +0 / -30 | 5 | tubular | Main action | none | Two-handed |
+| FW-014 | Marshland Sixteen | Shotgun | Extreme | Canon class default | +0 / +0 / -30 | 2 | chambers | Movement | none | Two-handed |
+| FW-015 | Marshland Twenty | Shotgun | Extreme | Canon class default | +0 / +0 / -30 | 4 | tubular | Main action | press | Two-handed |
+| FW-016 | Rook Breacher | Shotgun | Extreme | Canon class default | +0 / +0 / -30 | 6 | tubular | Main action | none | Two-handed |
+| FW-017 | Vesper K9 | SMG/PDW | High | Approved exception | +0 / +0 / -20 | 20 | magazine | Movement (ready magazine) / main action (loose) | full | Two-handed |
+| FW-018 | Vesper S9 | SMG/PDW | High | Approved exception | +0 / +0 / -20 | 30 | magazine | Movement (ready magazine) / main action (loose) | full | Two-handed |
+| FW-019 | Alder PDW | SMG/PDW | High | Approved exception | +0 / +0 / -10 | 20 | magazine | Movement (ready magazine) / main action (loose) | full | Two-handed |
+| FW-020 | Northfield Summit | Heavy rifle | Extreme | Canon class default | -20 / +0 / +0 | 5 | magazine | Movement (ready magazine) / main action (loose) | none | Two-handed; Heavy (-10 unless braced) |
+| FW-021 | Hartwell Wayfarer | Light rifle | High | Approved exception | -10 / +0 / -10 | 1 | single | Movement | none | Two-handed |
+| FW-022 | Hartwell Ember | Muzzleloader | Extreme | Canon class default | -10 / +0 / -10 | 1 | single charge | Two main actions | none | Two-handed |
+| FW-023 | Rook SAW | Support | Extreme | Canon class default | -20 / +0 / +0 | 100 | belt | Main action (new belt box) | full | Two-handed; Heavy (-20 unless braced) |
+| FW-024 | Rook GPMG | Support | Extreme | Canon class default | -20 / +0 / +0 | 100 | belt | Main action (new belt box) | full | Two-handed; Heavy (-20 unless braced) |
