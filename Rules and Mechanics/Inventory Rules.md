@@ -1,6 +1,6 @@
 # Inventory Rules
 
-Source approval and playtest status retained. Item records belong in the three era inventory files, not here. Item-specific restricted-equipment examples were not transferred and are not part of these rules. The inventory files and rules in this vault are authoritative; earlier catalogues are provenance only.
+Source approval and playtest status retained. Product records belong in the consolidated Equipment Catalogue, not here. Operational restricted-equipment examples are not part of these rules; recovered fictional item records retain their access classifications. The inventory catalogue and rules in this vault are authoritative; earlier catalogues are provenance only.
 
 Source: [Rules/World-Systems/F17-Equipment-and-Inventory.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Rules/World-Systems/F17-Equipment-and-Inventory.md) · blob `5d6a2f62d1e4197e9d1c53dcd7e872a06c223471`.
 
@@ -119,7 +119,7 @@ Source: [Rules/World-Systems/F17B-Dead-Zone-Campaign-Date-Applicability.md](http
 
 # F17B Dead Zone campaign-date applicability
 
-**Status:** Proposed (P), 2026-12-07, under the creator's decision to keep one authoritative Dead Zone catalogue ([Dead Zone Inventory](../Inventory/Dead%20Zone%20Inventory.md), reference baseline 2051) with campaign-date applicability. Gaps: `Development/Audits/DZ-CHRONOLOGY-GAPS-2026-12-07.md`.
+**Status:** Proposed (P), 2026-12-07, under the creator's decision to keep one authoritative Dead Zone catalogue ([Dead Zone Inventory](../Inventory/Equipment%20Catalogue.md#2051-local-goods-and-master-inventory-links), reference baseline 2051) with campaign-date applicability. Gaps: `Development/Audits/DZ-CHRONOLOGY-GAPS-2026-12-07.md`.
 
 **Rule.** The Dead Zone begins in 2046. A campaign set in 2046 to 2050 uses the same catalogue as a campaign in 2051, **filtered by the campaign year**. The 2051 reference never makes every product, manufacturer, supplier or settlement retroactively available. Availability codes (F17D) and every other rule are unchanged; this rule only decides what exists yet.
 
@@ -242,7 +242,7 @@ Source: [Rules/World-Systems/F17D-Availability-Codes-and-Era-Access.md](https://
 
 **Status:** authoritative rule reference. Created 2026-12-06 under the owner ruling of the same date. The text below is copied verbatim from `World/Equipment-and-Commerce/EQUIPMENT-CATALOGUE.md` (where it was written 2026-11-25); no rule has changed. It is the rule owner for the availability codes (C, R, Ra, U), their order (Blackbox Protocol / Signal Lost / Dead Zone) and the per-era access procedure.
 
-**Where the records are.** The equipment archetypes and EQ identifiers are in [Equipment archetype reference](#equipment-archetype-reference--partial) in this file; that reference holds no product pricing or stock. The authoritative inventory catalogues are [Core Inventory](../Inventory/Core%20Inventory.md), [Signal Lost Inventory](../Inventory/Signal%20Lost%20Inventory.md) and [Dead Zone Inventory](../Inventory/Dead%20Zone%20Inventory.md); their per-item availability codes are read with this section. Dead Zone campaign-date applicability (F17B, Proposed) never changes a code. Signal Lost market states and purchase limits are in [Economics and Trade](Economics%20and%20Trade.md) (F18C, Proposed).
+**Where the records are.** The equipment archetypes and EQ identifiers are in [Equipment archetype reference](#equipment-archetype-reference) in this file; that reference holds no product pricing or stock. The authoritative paper [Equipment Catalogue](../Inventory/Equipment%20Catalogue.md) has shared product identities, separate Signal Lost access and separate Dead Zone reference prices and suppliers; their per-item availability codes are read with this section. Dead Zone campaign-date applicability (F17B, Proposed) never changes a code. Signal Lost market states and purchase limits are in [Economics and Trade](Economics%20and%20Trade.md) (F18C, Proposed).
 
 ## Availability codes
 C Common, R Restricted (needs a licence, credential, contact or seller), Ra Rare, U Unavailable. Order is Blackbox Protocol era / Signal Lost / Dead Zone. Defaults are per category; overrides are per item. All provisional until playtested.
@@ -723,7 +723,7 @@ Start with the F07 personal list after shared-access corrections. Add only the e
 | EQ-094 | SKU-0373 through SKU-0376 | SKU-EQ-094 |
 | EQ-135 | SKU-0535 through SKU-0538 | No matching legacy link |
 
-Read the exact ID in [Core](../Inventory/Core%20Inventory.md), the [Signal Lost overlay](../Inventory/Signal%20Lost%20Inventory.md) or the separate [Dead Zone inventory](../Inventory/Dead%20Zone%20Inventory.md) as applicable. F17D access, GM review, date and local restrictions still govern. A shared ID does not carry current availability or price across eras.
+Read the exact ID in [Core](../Inventory/Equipment%20Catalogue.md#shared-product-records-for-core-and-signal-lost), the [Signal Lost overlay](../Inventory/Equipment%20Catalogue.md#signal-lost-service-and-access) or the separate [Dead Zone inventory](../Inventory/Equipment%20Catalogue.md#2051-local-goods-and-master-inventory-links) as applicable. F17D access, GM review, date and local restrictions still govern. A shared ID does not carry current availability or price across eras.
 
 Record the item once with its location and supported mass. A planning total cannot establish a particular model, grant contents or prove a project prerequisite. On a partial lookup identify the missing field beside the item. Leave any dependent exact load, use or valuation unresolved unless supported independently. Preserve documented kit entitlement and shared access. Never charge starting funds for the same grant.
 
@@ -841,11 +841,11 @@ Keep these records separate. The older proposal and the DR-17 bundle use the sam
 
 ---
 
-## Equipment archetype reference — partial
+## Equipment archetype reference
 
 Status: **Initial catalogue approved 2026-11-25; all 145 game-reference entries populated using approved representative estimates and retained verified data.** Publication and cross-system validation remain pending.
 
-This section covers a subset of the initial list. Archetype ranges are reference estimates. Product pricing and stock use the era inventories. See F17D for access and availability, and the separate EQ-146 records for the bundled kit.
+This section includes all 146 archetype identifiers, including the later EQ-146 bundle. Archetype ranges are reference estimates. Product pricing and stock use the era inventories. See F17D for access and availability, and the separate EQ-146 records for the bundled kit.
 
 ## Estimation policy (approved 2026-11-25)
 Representative fictional equipment weights, contemporary USD price bands and descriptive specifications may be estimated rather than individually sourced. Estimates are explicitly labelled and are not verified retail observations. This supersedes the earlier mandatory sourcing rule for game-reference values; verified research may be retained separately. Gameplay statistics and availability remain unchanged.
@@ -1053,6 +1053,38 @@ Required skill (typical): Resource Management. Default availability C/C/C.
 
 ---
 
+### Recovered equipment archetypes
+
+Source: [approved archetype reference](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/World/Equipment-and-Commerce/EQUIPMENT-CATALOGUE.md). These fictional reference estimates do not create product listings, live stock or new mechanical statistics; apply later controlling rules and kit custody decisions.
+
+| ID | Item | Gameplay notes | Avail. BP/SL/DZ | Weight (lb/oz) | Price range (USD) | Source / date |
+|---|---|---|---|---|---|---|
+| EQ-028 | Chemical light sticks | one-use, safe | C/C/R | 6 oz | $8–$20 | Game-reference estimate, 2026-11-25; Pack of six chemical lights |
+| EQ-029 | Claw hammer | Section 4.2: improvised harm Moderate profile if used as weapon | C/C/R | 1 lb 8 oz | $15–$35 | Game-reference estimate, 2026-11-25; General-purpose claw hammer; total weight |
+| EQ-031 | Hatchet | Use applicable fictional equipment, access and action rules; no new combat or task modifier. | C/C/R | 2 lb | $20–$60 | Game-reference estimate, 2026-11-25; source archetype record. |
+| EQ-032 | Felling axe | Use applicable fictional equipment, access and action rules; no new combat or task modifier. | C/C/R | 5 lb | $35–$100 | Game-reference estimate, 2026-11-25; source archetype record. |
+| EQ-034 | Crowbar | Use applicable fictional equipment, access and action rules; no new combat or task modifier. | C/C/R | 3 lb | $15–$40 | Game-reference estimate, 2026-11-25; source archetype record. |
+| EQ-049 | Machete | Use applicable fictional equipment, access and action rules; no new combat or task modifier. | C/C/R | 1 lb 8 oz | $20–$50 | Game-reference estimate, 2026-11-25; source archetype record. |
+| EQ-050 | Utility knife | Use applicable fictional equipment, access and action rules; no new combat or task modifier. | C/C/R | 5 oz | $8–$25 | Game-reference estimate, 2026-11-25; source archetype record. |
+| EQ-052 | Lock pick set | Use applicable fictional equipment, access and action rules; no new combat or task modifier. | R/C/C | 4 oz | $20–$60 | Game-reference estimate, 2026-11-25; source archetype record. |
+| EQ-053 | Toolbox (full set) | removes improvised-tools penalty for most Mechanics work | C/C/R | 35 lb | $150–$500 | Game-reference estimate, 2026-11-25; Loaded general mechanic toolbox |
+| EQ-082 | Binoculars | Surveillance, Search | C/C/R | 1 lb 8 oz | $50–$200 | Game-reference estimate, 2026-11-25; General outdoor binoculars |
+| EQ-094 | Respirator | protects against covered airborne hazards; filters are supplies | C/R/Ra | 1 lb | $30–$100 | Game-reference estimate, 2026-11-25; Reusable respirator with filters |
+| EQ-097 | Protective suit (chemical) | specialist hazard protection | R/R/Ra | 3 lb | $50–$200 | Game-reference estimate, 2026-11-25; Specialist protective garment |
+| EQ-098 | Improvised weapon | Use applicable fictional equipment, access and action rules; no new combat or task modifier. | C/C/C | 2 lb | $0–$20 | Game-reference estimate, 2026-11-25; source archetype record. |
+| EQ-099 | Baton or club | Use applicable fictional equipment, access and action rules; no new combat or task modifier. | C/C/C | 2 lb | $10–$40 | Game-reference estimate, 2026-11-25; source archetype record. |
+| EQ-100 | Heavy hand weapon | Use applicable fictional equipment, access and action rules; no new combat or task modifier. | R/C/C | 5 lb | $30–$100 | Game-reference estimate, 2026-11-25; source archetype record. |
+| EQ-101 | Bow | Use applicable fictional equipment, access and action rules; no new combat or task modifier. | C/C/C | 3 lb | $100–$300 | Game-reference estimate, 2026-11-25; source archetype record. |
+| EQ-102 | Crossbow | Use applicable fictional equipment, access and action rules; no new combat or task modifier. | C/C/C | 7 lb | $150–$400 | Game-reference estimate, 2026-11-25; source archetype record. |
+| EQ-103 | Handgun | Use applicable fictional equipment, access and action rules; no new combat or task modifier. | R/R/Ra | 2 lb | $300–$700 | Game-reference estimate, 2026-11-25; source archetype record. |
+| EQ-104 | Long gun (hunting) | Use applicable fictional equipment, access and action rules; no new combat or task modifier. | R/R/Ra | 8 lb | $400–$900 | Game-reference estimate, 2026-11-25; source archetype record. |
+| EQ-105 | Ammunition box | Use applicable fictional equipment, access and action rules; no new combat or task modifier. | R/R/Ra | 1 lb | $15–$50 | Game-reference estimate, 2026-11-25; source archetype record. |
+| EQ-106 | Weapon maintenance kit | Use applicable fictional equipment, access and action rules; no new combat or task modifier. | R/R/Ra | 1 lb | $15–$40 | Game-reference estimate, 2026-11-25; source archetype record. |
+| EQ-107 | Holster or sling | Use applicable fictional equipment, access and action rules; no new combat or task modifier. | R/C/C | 8 oz | $20–$60 | Game-reference estimate, 2026-11-25; source archetype record. |
+| EQ-118 | Hand cart or wheelbarrow | — | C/C/C | 35 lb | $60–$150 | Game-reference estimate, 2026-11-25; Empty wheelbarrow |
+| EQ-135 | Evidence collection kit | Forensics procedures | R/R/Ra | 4 lb | $60–$200 | Game-reference estimate, 2026-11-25; Packaged evidence collection supplies |
+| EQ-136 | Fingerprint kit | Forensics | R/R/Ra | 2 lb | $50–$150 | Game-reference estimate, 2026-11-25; Fictional forensic supply kit |
+
 ## Equipment Compendium — reference boundaries
 
 **Status:** Approved publication concept; **working 145-item game-reference catalogue and Core equipment draft exist**, but the Equipment Compendium is not a finished, playtest-certified manuscript.
@@ -1084,6 +1116,6 @@ Some occupation kits list an item that has no row of its own. The values below a
 
 **EQ-082** is Binoculars: the Criminal and Outdoorsman family packages in [Character Creation](Character%20Creation.md) name it where their kit records list the ID.
 
-**EQ-118** is shared equipment available only through GM access. Kit totals give it no carried mass or price; record actual values if a character takes custody of one.
+**EQ-118** is shared equipment available only through GM access. Kit totals give it no carried mass or price; the restored archetype values are reference estimates, not an automatic carried item or price. Record actual values if a character takes custody of one.
 
 **Player visibility (Proposed).** Where sources disagree about whether a price or sales channel is GM-only, the GM keeps it private until a character learns it in play. This changes no price or availability.

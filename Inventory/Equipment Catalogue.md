@@ -1,8 +1,11 @@
-# Core Inventory
+# Equipment Catalogue
+
+This is the shared paper catalogue. Setting-specific access, prices, supplier records and local or legacy classes remain distinct; an era transition does not create a new product identity. The original source masters are linked in the recovered sections. No product release or live stock is implied.
+
 
 ## Shared product records for Core and Signal Lost
 
-Consolidated Core and Signal Lost authoring catalogue; not released. No live stock or automatic checkout approval. This is a partial paper reference. Consult the Signal Lost inventory by product ID for surviving services. Listed stock is a reference quantity only. A dash means no value was supplied. Amounts are fictional 2026 USD estimates in cents. One product ID may have separate stock at multiple sellers. A record group number points to the shared terms in this file and has no mechanical effect. Retain the original availability codes and see F17D for their interpretation.
+Consolidated Core and Signal Lost authoring catalogue; not released. No live stock or automatic checkout approval. Use the Signal Lost service and access section by product ID for surviving services. Listed stock is a reference quantity only. A dash means no value was supplied. Amounts are fictional 2026 USD estimates in cents. One product ID may have separate stock at multiple sellers. A record group number points to the shared terms in this file and has no mechanical effect. Retain the original availability codes and see F17D for their interpretation.
 
 ### Retailer key
 
@@ -27,7 +30,7 @@ The sixteen storefront identities and their published corporate biographies are 
 | motorway-direct | Motorway Direct | [Published history](https://github.com/Stormchyld2/blackboxprotocol-ttrpg/blob/7ce2eb160d1492769ef0e1eaacccc2e64307fad6/world/core/corporations/motorway-direct.md) |
 | meridian-foodservice-supply | Meridian Foodservice Supply | [Published history](https://github.com/Stormchyld2/blackboxprotocol-ttrpg/blob/7ce2eb160d1492769ef0e1eaacccc2e64307fad6/world/core/corporations/meridian-foodservice-supply.md) |
 
-Blackgate Armory is a confirmed storefront identity; its omitted product listings remain subject to Finding 004 catalogue recovery. This directory correction does not restore or authorize any listing. The four other corporate-directory entities are not retailer storefronts.
+Blackgate Armory is a confirmed storefront identity; the recovered contemporary listing table records its previously omitted reference links. This does not authorize stock or release. The four other corporate-directory entities are not retailer storefronts.
 
 ### Shared terms
 
@@ -7573,3 +7576,7881 @@ Confirm local stock and access. Use the product ID to identify the same item acr
 | CT-008 | EQ-128 | duplicate of the catalogued hand grain mill (EQ-128); same purpose, one canonical id |
 | CT-009 | EXP-1376 | functional equivalent: the catalogued commercial digital portion scale measures food mass for preparation; EXP-1052 (shipping scale) is an acceptable alternate |
 | CT-013 | TL-0064 · EXP-1430 | set decomposed into catalogued items: manual grain scoop (TL-0064) and food-grade 5 gal bucket (EXP-1430) |
+
+---
+
+## Recovered contemporary equipment records
+
+These fictional game-reference identities were absent from the retained tables. Source: [consolidated inventory master](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/World/Equipment-and-Commerce/CORE-INVENTORY-CATALOGUE.json), blob `63b82a3880bbf67edaf39915110e631823aff0d3`. Owner authorized recovery in Finding 004. A price is a fictional reference estimate in cents, not a real-world offer. The reference-only status, review requirement and unknown values are not lifted. These recovered records are GM-only pending disclosure review; no stock or automatic availability is established. General equipment capabilities use the current approved rules; no operational specifications, compatibility matrices or real-world instructions are restored.
+
+**GM ONLY — BEGIN**
+
+| Product ID | Name | Fictional brand | Model | Archetype | Cents | Oz | Package | Era code | Condition | Type | GM approval | Estimate |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| EXP-0012 | Windshield wiper blade | Axleford | — | — | 1799 | 10 | 1 wiper blade | C/C | — | equipment | Yes | Yes |
+| EXP-0139 | Arm sling | Fieldhaven | — | — | 1299 | 5 | one sling | C/C | — | equipment | Yes | Yes |
+| EXP-0303 | Wiper blade — 16 inch | Stonebridge Industrial | — | — | 1499 | 8 | one blade | C/C | — | equipment | Yes | Yes |
+| EXP-0304 | Wiper blade — 18 inch | Axleford | — | — | 1699 | 9 | one blade | C/C | — | equipment | Yes | Yes |
+| EXP-0305 | Wiper blade — 20 inch | Forgewell | — | — | 1899 | 10 | one blade | C/C | — | equipment | Yes | Yes |
+| EXP-0306 | Wiper blade — 22 inch | Rivetmere | — | — | 1499 | 8 | one blade | C/C | — | equipment | Yes | Yes |
+| EXP-0307 | Wiper blade — 24 inch | Stonebridge Industrial | — | — | 1699 | 9 | one blade | C/C | — | equipment | Yes | Yes |
+| EXP-0308 | Wiper blade — 26 inch | Axleford | — | — | 1899 | 10 | one blade | C/C | — | equipment | Yes | Yes |
+| EXP-0328 | Tie-down strap — 6 foot | Axleford | — | — | 999 | 12 | one strap | C/C | — | equipment | Yes | Yes |
+| EXP-0329 | Tie-down strap — 12 foot | Forgewell | — | — | 1099 | 13 | one strap | C/C | — | equipment | Yes | Yes |
+| EXP-0330 | Tie-down strap — 16 foot | Rivetmere | — | — | 1199 | 14 | one strap | C/C | — | equipment | Yes | Yes |
+| EXP-0772 | Kitchen knife set — Three piece | Daymere Goods | — | — | 3999 | 48 | one retail set | C/C | — | equipment | Yes | Yes |
+| EXP-0773 | Kitchen knife set — Five piece | Morrow Home | — | — | 4999 | 60 | one retail set | C/C | — | equipment | Yes | Yes |
+| EXP-0903 | Shin guards — Strap | Pineward | — | — | 3599 | 19 | one unit | C/C | — | equipment | Yes | Yes |
+| EXP-0960 | Stretch strap — Standard | Cairnwell | — | — | 1299 | 4 | one unit | C/C | — | equipment | Yes | Yes |
+| EXP-0961 | Stretch strap — Looped | Cairnwell | — | — | 1599 | 5 | one unit | C/C | — | equipment | Yes | Yes |
+| EXP-1078 | Bulletin board — Cork | Signalbrook | — | — | 2499 | 48 | one unit | C/C | — | equipment | Yes | Yes |
+| EXP-1079 | Bulletin board — Fabric | Nexmere | — | — | 2999 | 58 | one unit | C/C | — | equipment | Yes | Yes |
+| SKU-0093 | Northvale Consumer Compact 024 — Headlamp | Northvale Consumer | Compact 024 | EQ-024 | 1699 | 3 | Headlamp with batteries | C/C/R | new | equipment | No | Yes |
+| SKU-0094 | Cindrix Essentials Trail 024 — Headlamp | Cindrix Essentials | Trail 024 | EQ-024 | 2199 | 3 | Headlamp with batteries | C/C/R | new | equipment | No | Yes |
+| SKU-0095 | Morrow Home Camp 024 — Headlamp | Morrow Home | Camp 024 | EQ-024 | 2799 | 3 | Headlamp with batteries | C/C/R | new | equipment | No | Yes |
+| SKU-0096 | Cairnwell Worklight 024 — Headlamp | Cairnwell | Worklight 024 | EQ-024 | 3299 | 3 | Headlamp with batteries | C/C/R | new | equipment | No | Yes |
+| SKU-0133 | Axleford Home 034 — Crowbar | Axleford | Home 034 | EQ-034 | 1799 | 48 | General pry bar | C/C/R | new | equipment | No | Yes |
+| SKU-0134 | Hardline Tools Workshop 034 — Crowbar | Hardline Tools | Workshop 034 | EQ-034 | 2399 | 48 | General pry bar | C/C/R | new | equipment | No | Yes |
+| SKU-0135 | Forgewell Utility 034 — Crowbar | Forgewell | Utility 034 | EQ-034 | 3099 | 48 | General pry bar | C/C/R | new | equipment | No | Yes |
+| SKU-0136 | Meadowstead Trade 034 — Crowbar | Meadowstead | Trade 034 | EQ-034 | 3699 | 48 | General pry bar | C/C/R | new | equipment | No | Yes |
+| SKU-0193 | Axleford Garden 049 — Machete | Axleford | Garden 049 | EQ-049 | 2399 | 24 | General brush-clearing tool | C/C/R | new | equipment | No | Yes |
+| SKU-0194 | Hardline Tools Brush 049 — Machete | Hardline Tools | Brush 049 | EQ-049 | 3099 | 24 | General brush-clearing tool | C/C/R | new | equipment | No | Yes |
+| SKU-0195 | Forgewell Farm 049 — Machete | Forgewell | Farm 049 | EQ-049 | 3899 | 24 | General brush-clearing tool | C/C/R | new | equipment | No | Yes |
+| SKU-0196 | Meadowstead Utility 049 — Machete | Meadowstead | Utility 049 | EQ-049 | 4599 | 24 | General brush-clearing tool | C/C/R | new | equipment | No | Yes |
+| SKU-0197 | Hardline Tools Craft 050 — Utility knife | Hardline Tools | Craft 050 | EQ-050 | 999 | 5 | Utility knife | C/C/R | new | equipment | No | Yes |
+| SKU-0198 | Forgewell Home 050 — Utility knife | Forgewell | Home 050 | EQ-050 | 1399 | 5 | Utility knife | C/C/R | new | equipment | No | Yes |
+| SKU-0199 | Rivetmere Workshop 050 — Utility knife | Rivetmere | Workshop 050 | EQ-050 | 1899 | 5 | Utility knife | C/C/R | new | equipment | No | Yes |
+| SKU-0200 | Oakfurrow Trade 050 — Utility knife | Oakfurrow | Trade 050 | EQ-050 | 2299 | 5 | Utility knife | C/C/R | new | equipment | No | Yes |
+| SKU-0205 | Rivetmere Basic 052 — Lock pick set | Rivetmere | Basic 052 | EQ-052 | 2499 | 4 | Compact specialist tool set | R/C/C | new | equipment | Yes | Yes |
+| SKU-0206 | Stonebridge Industrial Standard 052 — Lock pick set | Stonebridge Industrial | Standard 052 | EQ-052 | 3399 | 4 | Compact specialist tool set | R/C/C | new | equipment | Yes | Yes |
+| SKU-0207 | Axleford Service 052 — Lock pick set | Axleford | Service 052 | EQ-052 | 4499 | 4 | Compact specialist tool set | R/C/C | new | equipment | Yes | Yes |
+| SKU-0208 | Hardline Tools Professional 052 — Lock pick set | Hardline Tools | Professional 052 | EQ-052 | 5499 | 4 | Compact specialist tool set | R/C/C | new | equipment | Yes | Yes |
+| SKU-0325 | Cairnwell Trail 082 — Binoculars | Cairnwell | Trail 082 | EQ-082 | 6799 | 24 | General outdoor binoculars | C/C/R | new | equipment | No | Yes |
+| SKU-0326 | Summitmere Nature 082 — Binoculars | Summitmere | Nature 082 | EQ-082 | 9999 | 24 | General outdoor binoculars | C/C/R | new | equipment | No | Yes |
+| SKU-0327 | Wildfen Travel 082 — Binoculars | Wildfen | Travel 082 | EQ-082 | 13999 | 24 | General outdoor binoculars | C/C/R | new | equipment | No | Yes |
+| SKU-0328 | Cindrix Essentials Field 082 — Binoculars | Cindrix Essentials | Field 082 | EQ-082 | 17999 | 24 | General outdoor binoculars | C/C/R | new | equipment | No | Yes |
+| SKU-0389 | Clearwatch Generic A 098 — Improvised weapon | Clearwatch | Generic A 098 | EQ-098 | 250 | 32 | Abstract improvised item | C/C/C | salvaged | equipment | Yes | Yes |
+| SKU-0390 | Fieldhaven Generic B 098 — Improvised weapon | Fieldhaven | Generic B 098 | EQ-098 | 700 | 32 | Abstract improvised item | C/C/C | salvaged | equipment | Yes | Yes |
+| SKU-0391 | Vanguard Field Systems Generic C 098 — Improvised weapon | Vanguard Field Systems | Generic C 098 | EQ-098 | 1299 | 32 | Abstract improvised item | C/C/C | salvaged | equipment | Yes | Yes |
+| SKU-0392 | Fieldhaven Generic A 099 — Baton or club | Fieldhaven | Generic A 099 | EQ-099 | 1399 | 32 | Generic fictional club | C/C/C | new | equipment | Yes | Yes |
+| SKU-0393 | Vanguard Field Systems Generic B 099 — Baton or club | Vanguard Field Systems | Generic B 099 | EQ-099 | 2099 | 32 | Generic fictional club | C/C/C | new | equipment | Yes | Yes |
+| SKU-0394 | Meridian Field Generic C 099 — Baton or club | Meridian Field | Generic C 099 | EQ-099 | 2899 | 32 | Generic fictional club | C/C/C | new | equipment | Yes | Yes |
+| SKU-0395 | Bastion Works Generic D 099 — Baton or club | Bastion Works | Generic D 099 | EQ-099 | 3599 | 32 | Generic fictional club | C/C/C | new | equipment | Yes | Yes |
+| SKU-0396 | Vanguard Field Systems Generic A 100 — Heavy hand weapon | Vanguard Field Systems | Generic A 100 | EQ-100 | 3799 | 80 | Generic fictional heavy hand weapon | R/C/C | new | equipment | Yes | Yes |
+| SKU-0397 | Meridian Field Generic B 100 — Heavy hand weapon | Meridian Field | Generic B 100 | EQ-100 | 5499 | 80 | Generic fictional heavy hand weapon | R/C/C | new | equipment | Yes | Yes |
+| SKU-0398 | Bastion Works Generic C 100 — Heavy hand weapon | Bastion Works | Generic C 100 | EQ-100 | 7399 | 80 | Generic fictional heavy hand weapon | R/C/C | new | equipment | Yes | Yes |
+| SKU-0399 | Clearwatch Generic D 100 — Heavy hand weapon | Clearwatch | Generic D 100 | EQ-100 | 9199 | 80 | Generic fictional heavy hand weapon | R/C/C | new | equipment | Yes | Yes |
+| SKU-0404 | Bastion Works Generic A 102 — Crossbow | Bastion Works | Generic A 102 | EQ-102 | 17999 | 112 | Generic fictional crossbow | C/C/C | new | equipment | Yes | Yes |
+| SKU-0405 | Clearwatch Generic B 102 — Crossbow | Clearwatch | Generic B 102 | EQ-102 | 23999 | 112 | Generic fictional crossbow | C/C/C | new | equipment | Yes | Yes |
+| SKU-0406 | Fieldhaven Generic C 102 — Crossbow | Fieldhaven | Generic C 102 | EQ-102 | 30999 | 112 | Generic fictional crossbow | C/C/C | new | equipment | Yes | Yes |
+| SKU-0407 | Vanguard Field Systems Generic D 102 — Crossbow | Vanguard Field Systems | Generic D 102 | EQ-102 | 36999 | 112 | Generic fictional crossbow | C/C/C | new | equipment | Yes | Yes |
+| SKU-0408 | Clearwatch Generic A 103 — Handgun | Clearwatch | Generic A 103 | EQ-103 | 34999 | 32 | Fictional generic game category | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-0409 | Fieldhaven Generic B 103 — Handgun | Fieldhaven | Generic B 103 | EQ-103 | 43999 | 32 | Fictional generic game category | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-0410 | Vanguard Field Systems Generic C 103 — Handgun | Vanguard Field Systems | Generic C 103 | EQ-103 | 54999 | 32 | Fictional generic game category | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-0411 | Meridian Field Generic D 103 — Handgun | Meridian Field | Generic D 103 | EQ-103 | 64999 | 32 | Fictional generic game category | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-0412 | Fieldhaven Generic A 104 — Long gun (hunting) | Fieldhaven | Generic A 104 | EQ-104 | 45999 | 128 | Fictional generic game category | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-0413 | Vanguard Field Systems Generic B 104 — Long gun (hunting) | Vanguard Field Systems | Generic B 104 | EQ-104 | 57999 | 128 | Fictional generic game category | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-0414 | Meridian Field Generic C 104 — Long gun (hunting) | Meridian Field | Generic C 104 | EQ-104 | 71999 | 128 | Fictional generic game category | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-0415 | Bastion Works Generic D 104 — Long gun (hunting) | Bastion Works | Generic D 104 | EQ-104 | 83999 | 128 | Fictional generic game category | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-0416 | Vanguard Field Systems Generic A 105 — Ammunition box | Vanguard Field Systems | Generic A 105 | EQ-105 | 1899 | 16 | no real cartridge specification | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-0417 | Meridian Field Generic B 105 — Ammunition box | Meridian Field | Generic B 105 | EQ-105 | 2699 | 16 | no real cartridge specification | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-0418 | Bastion Works Generic C 105 — Ammunition box | Bastion Works | Generic C 105 | EQ-105 | 3699 | 16 | no real cartridge specification | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-0419 | Clearwatch Generic D 105 — Ammunition box | Clearwatch | Generic D 105 | EQ-105 | 4599 | 16 | no real cartridge specification | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-0420 | Meridian Field Generic A 106 — Weapon maintenance kit | Meridian Field | Generic A 106 | EQ-106 | 1799 | 16 | Abstract maintenance supply kit | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-0421 | Bastion Works Generic B 106 — Weapon maintenance kit | Bastion Works | Generic B 106 | EQ-106 | 2399 | 16 | Abstract maintenance supply kit | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-0422 | Clearwatch Generic C 106 — Weapon maintenance kit | Clearwatch | Generic C 106 | EQ-106 | 3099 | 16 | Abstract maintenance supply kit | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-0423 | Fieldhaven Generic D 106 — Weapon maintenance kit | Fieldhaven | Generic D 106 | EQ-106 | 3699 | 16 | Abstract maintenance supply kit | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-0424 | Bastion Works Generic A 107 — Holster or sling | Bastion Works | Generic A 107 | EQ-107 | 2499 | 8 | Generic fictional carrying accessory | R/C/C | new | equipment | Yes | Yes |
+| SKU-0425 | Clearwatch Generic B 107 — Holster or sling | Clearwatch | Generic B 107 | EQ-107 | 3399 | 8 | Generic fictional carrying accessory | R/C/C | new | equipment | Yes | Yes |
+| SKU-0426 | Fieldhaven Generic C 107 — Holster or sling | Fieldhaven | Generic C 107 | EQ-107 | 4499 | 8 | Generic fictional carrying accessory | R/C/C | new | equipment | Yes | Yes |
+| SKU-0427 | Vanguard Field Systems Generic D 107 — Holster or sling | Vanguard Field Systems | Generic D 107 | EQ-107 | 5499 | 8 | Generic fictional carrying accessory | R/C/C | new | equipment | Yes | Yes |
+| SKU-0468 | Oakfurrow Garden 118 — Hand cart or wheelbarrow | Oakfurrow | Garden 118 | EQ-118 | 7099 | 526 | Empty wheelbarrow | C/C/C | new | equipment | No | Yes |
+| SKU-0469 | Sunfield Rural Yard 118 — Hand cart or wheelbarrow | Sunfield Rural | Yard 118 | EQ-118 | 9199 | 560 | Empty wheelbarrow | C/C/C | new | equipment | No | Yes |
+| SKU-0470 | Hearthroot Farm 118 — Hand cart or wheelbarrow | Hearthroot | Farm 118 | EQ-118 | 11999 | 582 | Empty wheelbarrow | C/C/C | new | equipment | No | Yes |
+| SKU-0471 | Forgewell Utility 118 — Hand cart or wheelbarrow | Forgewell | Utility 118 | EQ-118 | 13999 | 610 | Empty wheelbarrow | C/C/C | new | equipment | No | Yes |
+| SKU-AM-C01 | Blackgate Standard Loads 9×19mm | Unbranded fictional reference | AM-C01 | — | 2100 | 27.2 | 50-count ammunition pack | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-AM-C02 | Blackgate Standard Loads .38 Special | Unbranded fictional reference | AM-C02 | — | 3300 | 32 | 50-count ammunition pack | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-AM-C03 | Blackgate Standard Loads .357 Magnum | Unbranded fictional reference | AM-C03 | — | 4150 | 38.4 | 50-count ammunition pack | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-AM-C04 | Blackgate Standard Loads .45 ACP | Unbranded fictional reference | AM-C04 | — | 3600 | 40 | 50-count ammunition pack | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-AM-C05 | Blackgate Standard Loads 5.56×45mm | Unbranded fictional reference | AM-C05 | — | 1450 | 11.2 | 20-count ammunition pack | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-AM-C06 | Blackgate Standard Loads .308 Winchester | Unbranded fictional reference | AM-C06 | — | 2900 | 20.8 | 20-count ammunition pack | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-AM-C07 | Blackgate Standard Loads .30-30 Winchester | Unbranded fictional reference | AM-C07 | — | 3100 | 19.2 | 20-count ammunition pack | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-AM-C08 | Blackgate Standard Loads .22 LR | Unbranded fictional reference | AM-C08 | — | 900 | 8 | 50-count ammunition pack | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-AM-C09 | Blackgate Standard Loads 6.5 Creedmoor | Unbranded fictional reference | AM-C09 | — | 3800 | 20.8 | 20-count ammunition pack | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-AM-C10 | Blackgate Standard Loads 12-gauge shells | Unbranded fictional reference | AM-C10 | — | 2200 | 41.6 | 25-count ammunition pack | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-AM-C11 | Blackgate Standard Loads 16-gauge shells | Unbranded fictional reference | AM-C11 | — | 2750 | 38.4 | 25-count ammunition pack | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-AM-C12 | Blackgate Standard Loads 20-gauge shells | Unbranded fictional reference | AM-C12 | — | 2100 | 33.6 | 25-count ammunition pack | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-AM-C13 | Blackgate Standard Loads 5.7×28mm | Unbranded fictional reference | AM-C13 | — | 4850 | 19.2 | 50-count ammunition pack | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-AM-C14 | Blackgate Standard Loads .338 Northfield Magnum | Unbranded fictional reference | AM-C14 | — | 12750 | 35.2 | 20-count ammunition pack | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-AM-C15 | Blackgate Standard Loads .50-caliber black-powder muzzleloader charges/projectiles | Unbranded fictional reference | AM-C15 | — | 3750 | 32 | 20 shot-equivalent supply units-count ammunition pack | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-AM-C16 | Blackgate Standard Loads 5.56mm linked ammunition | Unbranded fictional reference | AM-C16 | — | 8500 | 52.8 | 100-count ammunition pack | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-AM-C17 | Blackgate Standard Loads 7.62×51mm linked ammunition | Unbranded fictional reference | AM-C17 | — | 16000 | 100.8 | 100-count ammunition pack | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-AX-001 | Rook Shortbox | Unbranded fictional reference | AX-001 | — | 1850 | 4 | One listed item or explicitly described pack | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-AX-002 | Rook Fieldbox | Unbranded fictional reference | AX-002 | — | 2050 | 4.8 | One listed item or explicitly described pack | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-AX-003 | Rook Longbox | Unbranded fictional reference | AX-003 | — | 2500 | 5.6 | One listed item or explicitly described pack | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-AX-004 | Northfield Ten | Unbranded fictional reference | AX-004 | — | 5500 | 7.2 | One listed item or explicitly described pack | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-AX-005 | Vesper D-Ten | Unbranded fictional reference | AX-005 | — | 5750 | 7.2 | One listed item or explicitly described pack | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-AX-006 | Alder V-Seventeen | Unbranded fictional reference | AX-006 | — | 3250 | 3.2 | One listed item or explicitly described pack | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-AX-007 | Alder C-Twelve | Unbranded fictional reference | AX-007 | — | 3250 | 2.7 | One listed item or explicitly described pack | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-AX-008 | Vesper H-Eight | Unbranded fictional reference | AX-008 | — | 4000 | 3.5 | One listed item or explicitly described pack | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-AX-009 | Vesper K-Twenty | Unbranded fictional reference | AX-009 | — | 4750 | 4.5 | One listed item or explicitly described pack | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-AX-010 | Vesper S-Thirty | Unbranded fictional reference | AX-010 | — | 5750 | 6.4 | One listed item or explicitly described pack | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-AX-011 | Alder PD-Twenty | Unbranded fictional reference | AX-011 | — | 5000 | 4 | One listed item or explicitly described pack | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-AX-012 | Hartwell QuickSix | Unbranded fictional reference | AX-012 | — | 1750 | 1.6 | One listed item or explicitly described pack | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-AX-013 | Hartwell FlexSix | Unbranded fictional reference | AX-013 | — | 1400 | 0.8 | One listed item or explicitly described pack | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-AX-014 | Rook Beltcase | Unbranded fictional reference | AX-014 | — | 7500 | 19.2 | One listed item or explicitly described pack | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-AX-015 | Northfield Summit Five | Unbranded fictional reference | AX-015 | — | 8000 | 8 | One listed item or explicitly described pack | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-AX-016 | Alder Rim Ten | Unbranded fictional reference | AX-016 | — | 2900 | 2.4 | One listed item or explicitly described pack | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-AX-017 | Vesper EmberDot | Unbranded fictional reference | AX-017 | — | 19500 | 6.4 | One listed item or explicitly described pack | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-AX-018 | Vesper Halo | Unbranded fictional reference | AX-018 | — | 45000 | 11.2 | One listed item or explicitly described pack | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-AX-019 | Northfield Prism Four | Unbranded fictional reference | AX-019 | — | 50000 | 14.4 | One listed item or explicitly described pack | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-AX-020 | Northfield Range Six | Unbranded fictional reference | AX-020 | — | 52500 | 19.2 | One listed item or explicitly described pack | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-AX-021 | Hartwell Hunt Nine | Unbranded fictional reference | AX-021 | — | 28500 | 14.4 | One listed item or explicitly described pack | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-AX-022 | Northfield Summit Glass | Unbranded fictional reference | AX-022 | — | 115000 | 32 | One listed item or explicitly described pack | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-AX-023 | Alder Foldback | Unbranded fictional reference | AX-023 | — | 8000 | 4 | One listed item or explicitly described pack | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-AX-024 | Hartwell Openpost | Unbranded fictional reference | AX-024 | — | 5500 | 3.2 | One listed item or explicitly described pack | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-AX-025 | Rook Straightgrip | Unbranded fictional reference | AX-025 | — | 3500 | 4 | One listed item or explicitly described pack | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-AX-026 | Rook Anglegrip | Unbranded fictional reference | AX-026 | — | 3250 | 3.2 | One listed item or explicitly described pack | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-AX-027 | Rook Handstop | Unbranded fictional reference | AX-027 | — | 2350 | 1.9 | One listed item or explicitly described pack | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-AX-028 | Vesper Beam | Unbranded fictional reference | AX-028 | — | 19000 | 4 | One listed item or explicitly described pack | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-AX-029 | Vesper Nightbeam | Unbranded fictional reference | AX-029 | — | 77500 | 8.8 | One listed item or explicitly described pack | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-AX-030 | Alder Lantern | Unbranded fictional reference | AX-030 | — | 14000 | 5.6 | One listed item or explicitly described pack | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-AX-031 | Alder Combo | Unbranded fictional reference | AX-031 | — | 29000 | 8.8 | One listed item or explicitly described pack | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-AX-032 | Northfield Rest | Unbranded fictional reference | AX-032 | — | 11750 | 12.8 | One listed item or explicitly described pack | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-AX-033 | Hartwell Carryline | Unbranded fictional reference | AX-033 | — | 4500 | 5.6 | One listed item or explicitly described pack | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-AX-034 | Rook Swiftline | Unbranded fictional reference | AX-034 | — | 6500 | 6.4 | One listed item or explicitly described pack | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-AX-035 | Northfield Cheekpad | Unbranded fictional reference | AX-035 | — | 5750 | 4 | One listed item or explicitly described pack | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-AX-036 | Rook Fieldstock | Unbranded fictional reference | AX-036 | — | 14000 | 11.2 | One listed item or explicitly described pack | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-AX-037 | Rook Guardrail | Unbranded fictional reference | AX-037 | — | 19500 | 12.8 | One listed item or explicitly described pack | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-AX-038 | Alder Softgrip | Unbranded fictional reference | AX-038 | — | 4250 | 3.2 | One listed item or explicitly described pack | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-AX-039 | Vesper Quietcase | Unbranded fictional reference | AX-039 | — | 14750 | 72 | One listed item or explicitly described pack | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-AX-040 | Hartwell Carepack | Unbranded fictional reference | AX-040 | — | 5750 | 16 | One listed item or explicitly described pack | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-AX-041 | Vesper Cellpack | Unbranded fictional reference | AX-041 | — | 1900 | 2.4 | One listed item or explicitly described pack | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-AX-042 | Northfield Glassguard | Unbranded fictional reference | AX-042 | — | 2850 | 1.6 | One listed item or explicitly described pack | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-AX-043 | Rook Railadapter | Unbranded fictional reference | AX-043 | — | 4000 | 3.2 | One listed item or explicitly described pack | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-AX-044 | Hartwell Shellkeeper | Unbranded fictional reference | AX-044 | — | 3500 | 4 | One listed item or explicitly described pack | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-EQ-029 | Claw hammer | Unbranded fictional reference | EQ-029 | EQ-029 | 2500 | 24 | General-purpose claw hammer; total weight | C/C/R | new | equipment | No | Yes |
+| SKU-EQ-034 | Crowbar | Unbranded fictional reference | EQ-034 | EQ-034 | 2750 | 48 | General pry bar | C/C/R | new | equipment | No | Yes |
+| SKU-EQ-049 | Machete | Unbranded fictional reference | EQ-049 | EQ-049 | 3500 | 24 | General brush-clearing tool | C/C/R | new | equipment | No | Yes |
+| SKU-EQ-050 | Utility knife | Unbranded fictional reference | EQ-050 | EQ-050 | 1650 | 5 | Utility knife | C/C/R | new | equipment | No | Yes |
+| SKU-EQ-052 | Lock pick set | Unbranded fictional reference | EQ-052 | EQ-052 | 4000 | 4 | Compact specialist tool set | R/C/C | new | equipment | Yes | Yes |
+| SKU-EQ-082 | Binoculars | Unbranded fictional reference | EQ-082 | EQ-082 | 12500 | 24 | General outdoor binoculars | C/C/R | new | equipment | No | Yes |
+| SKU-EQ-098 | Improvised weapon | Unbranded fictional reference | EQ-098 | EQ-098 | 1000 | 32 | Abstract improvised item | C/C/C | new | equipment | No | Yes |
+| SKU-EQ-099 | Baton or club | Unbranded fictional reference | EQ-099 | EQ-099 | 2500 | 32 | Generic fictional club | C/C/C | new | equipment | No | Yes |
+| SKU-EQ-100 | Heavy hand weapon | Unbranded fictional reference | EQ-100 | EQ-100 | 6500 | 80 | Generic fictional heavy hand weapon | R/C/C | new | equipment | Yes | Yes |
+| SKU-EQ-102 | Crossbow | Unbranded fictional reference | EQ-102 | EQ-102 | 27500 | 112 | Generic fictional crossbow | C/C/C | new | equipment | No | Yes |
+| SKU-EQ-103 | Handgun | Unbranded fictional reference | EQ-103 | EQ-103 | 50000 | 32 | Fictional generic game category | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-EQ-104 | Long gun (hunting) | Unbranded fictional reference | EQ-104 | EQ-104 | 65000 | 128 | Fictional generic game category | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-EQ-105 | Ammunition box | Unbranded fictional reference | EQ-105 | EQ-105 | 3250 | 16 | Abstract game supply unit; no real cartridge specification | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-EQ-106 | Weapon maintenance kit | Unbranded fictional reference | EQ-106 | EQ-106 | 2750 | 16 | Abstract maintenance supply kit | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-EQ-107 | Holster or sling | Unbranded fictional reference | EQ-107 | EQ-107 | 4000 | 8 | Generic fictional carrying accessory | R/C/C | new | equipment | Yes | Yes |
+| SKU-EQ-118 | Hand cart or wheelbarrow | Unbranded fictional reference | EQ-118 | EQ-118 | 10500 | 560 | Empty wheelbarrow | C/C/C | new | equipment | No | Yes |
+| SKU-FW-001 | Alder V9 | Unbranded fictional reference | FW-001 | — | 57500 | 25.6 | Detachable 17-round included feed, empty; no loose ammunition | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-FW-002 | Alder C9 | Unbranded fictional reference | FW-002 | — | 52500 | 20.8 | Detachable 12-round included feed, empty; no loose ammunition | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-FW-003 | Hartwell M38 | Unbranded fictional reference | FW-003 | — | 55000 | 28.8 | 6-round cylinder included feed, empty; no loose ammunition | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-FW-004 | Hartwell M357 | Unbranded fictional reference | FW-004 | — | 72500 | 38.4 | 6-round cylinder included feed, empty; no loose ammunition | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-FW-005 | Vesper H45 | Unbranded fictional reference | FW-005 | — | 75000 | 36.8 | Detachable 8-round included feed, empty; no loose ammunition | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-FW-006 | Rook AR-15 | Unbranded fictional reference | FW-006 | — | 92500 | 108.8 | Detachable 20-round **included** included feed, empty; no loose ammunition | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-FW-007 | Rook Patrol | Unbranded fictional reference | FW-007 | — | 110000 | 113.6 | Detachable 30-round included feed, empty; no loose ammunition | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-FW-008 | Northfield P308 | Unbranded fictional reference | FW-008 | — | 190000 | 156.8 | Detachable 10-round included feed, empty; no loose ammunition | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-FW-009 | Northfield Trail | Unbranded fictional reference | FW-009 | — | 70000 | 115.2 | Internal 5-round included feed, empty; no loose ammunition | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-FW-010 | Hartwell Timber | Unbranded fictional reference | FW-010 | — | 90000 | 112 | Tubular 6-round included feed, empty; no loose ammunition | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-FW-011 | Alder Field .22 | Unbranded fictional reference | FW-011 | — | 40000 | 83.2 | Detachable 10-round included feed, empty; no loose ammunition | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-FW-012 | Vesper DMR | Unbranded fictional reference | FW-012 | — | 210000 | 163.2 | Detachable 10-round included feed, empty; no loose ammunition | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-FW-013 | Marshland Twelve | Unbranded fictional reference | FW-013 | — | 52500 | 116.8 | Tubular 5-round included feed, empty; no loose ammunition | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-FW-014 | Marshland Sixteen | Unbranded fictional reference | FW-014 | — | 70000 | 104 | Two chambers included feed, empty; no loose ammunition | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-FW-015 | Marshland Twenty | Unbranded fictional reference | FW-015 | — | 82500 | 108.8 | Tubular 4-round included feed, empty; no loose ammunition | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-FW-016 | Rook Breacher | Unbranded fictional reference | FW-016 | — | 95000 | 124.8 | Tubular 6-round included feed, empty; no loose ammunition | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-FW-017 | Vesper K9 | Unbranded fictional reference | FW-017 | — | 230000 | 88 | Detachable 20-round included feed, empty; no loose ammunition | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-FW-018 | Vesper S9 | Unbranded fictional reference | FW-018 | — | 275000 | 107.2 | Detachable 30-round included feed, empty; no loose ammunition | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-FW-019 | Alder PDW | Unbranded fictional reference | FW-019 | — | 260000 | 72 | Detachable 20-round included feed, empty; no loose ammunition | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-FW-020 | Northfield Summit | Unbranded fictional reference | FW-020 | — | 375000 | 216 | Detachable 5-round included feed, empty; no loose ammunition | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-FW-021 | Hartwell Wayfarer | Unbranded fictional reference | FW-021 | — | 29000 | 60.8 | Single chamber included feed, empty; no loose ammunition | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-FW-022 | Hartwell Ember | Unbranded fictional reference | FW-022 | — | 52500 | 120 | Single charge included feed, empty; no loose ammunition | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-FW-023 | Rook SAW | Unbranded fictional reference | FW-023 | — | 900000 | 272 | Belt-fed; 100-load box included feed, empty; no loose ammunition | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-FW-024 | Rook GPMG | Unbranded fictional reference | FW-024 | — | 1350000 | 384 | Belt-fed; 100-load box included feed, empty; no loose ammunition | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-KN-001 | Hartwell Trailpoint | Unbranded fictional reference | KN-001 | — | 7250 | 8 | One listed item or explicitly described pack | C/R/R | new | equipment | No | Yes |
+| SKU-KN-002 | Hartwell Skinner | Unbranded fictional reference | KN-002 | — | 6000 | 6 | One listed item or explicitly described pack | C/R/R | new | equipment | No | Yes |
+| SKU-KN-003 | Alder Ridgefold | Unbranded fictional reference | KN-003 | — | 5500 | 4 | One listed item or explicitly described pack | C/R/R | new | equipment | No | Yes |
+| SKU-KN-004 | Alder Lockfold | Unbranded fictional reference | KN-004 | — | 6750 | 5 | One listed item or explicitly described pack | C/R/R | new | equipment | No | Yes |
+| SKU-KN-005 | Rook Sentinel | Unbranded fictional reference | KN-005 | — | 14000 | 11 | One listed item or explicitly described pack | C/R/Ra | new | equipment | No | Yes |
+| SKU-KN-006 | Rook Covert | Unbranded fictional reference | KN-006 | — | 9500 | 5 | One listed item or explicitly described pack | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-KN-007 | Northfield Bushcraft | Unbranded fictional reference | KN-007 | — | 10750 | 10 | One listed item or explicitly described pack | C/R/R | new | equipment | No | Yes |
+| SKU-KN-008 | Northfield Campcleaver | Unbranded fictional reference | KN-008 | — | 9500 | 18 | One listed item or explicitly described pack | C/R/R | new | equipment | No | Yes |
+| SKU-KN-009 | Marshland Fillet | Unbranded fictional reference | KN-009 | — | 4400 | 4 | One listed item or explicitly described pack | C/R/R | new | equipment | No | Yes |
+| SKU-KN-010 | Marshland Rescue | Unbranded fictional reference | KN-010 | — | 6500 | 5 | One listed item or explicitly described pack | C/R/R | new | equipment | No | Yes |
+| SKU-KN-011 | Vesper Rescuefold | Unbranded fictional reference | KN-011 | — | 7250 | 6 | One listed item or explicitly described pack | C/R/R | new | equipment | No | Yes |
+| SKU-KN-012 | Hartwell Boning | Unbranded fictional reference | KN-012 | — | 4900 | 5 | One listed item or explicitly described pack | C/R/R | new | equipment | No | Yes |
+| SKU-KN-013 | Hartwell Chef | Unbranded fictional reference | KN-013 | — | 9000 | 8 | One listed item or explicitly described pack | C/R/R | new | equipment | No | Yes |
+| SKU-KN-014 | Alder Pockettool | Unbranded fictional reference | KN-014 | — | 3350 | 3 | One listed item or explicitly described pack | C/R/R | new | equipment | No | Yes |
+| SKU-KN-015 | Rook Fieldbayonet | Unbranded fictional reference | KN-015 | — | 12750 | 13 | One listed item or explicitly described pack | R/R/Ra | new | equipment | Yes | Yes |
+| SKU-KN-016 | Northfield Brushblade | Unbranded fictional reference | KN-016 | — | 7750 | 28 | One listed item or explicitly described pack | C/R/R | new | equipment | No | Yes |
+| TL-0021 | Hardline Tools 24-inch pry bar | Hardline Tools | Hand-021 | — | 2799 | 48 | One retail unit or named set; contents limited to the product description | C/R/Ra | new | equipment | No | Yes |
+| TL-0024 | Hardline Tools 6-inch utility knife | Hardline Tools | Hand-024 | — | 1599 | 8 | One retail unit or named set; contents limited to the product description | C/R/Ra | new | equipment | No | Yes |
+| TL-0057 | Hearthroot 28-inch bypass loppers | Hearthroot | Farm-057 | — | 3499 | 48 | One retail unit or named set; contents limited to the product description | C/R/Ra | new | equipment | No | Yes |
+| TL-0063 | Hearthroot 6-cubic-foot wheelbarrow | Hearthroot | Farm-063 | — | 13999 | 480 | One retail unit or named set; contents limited to the product description | C/R/Ra | new | equipment | No | Yes |
+| TL-0073 | Trailforge camp knife sharpening kit | Trailforge | Outdoor-073 | — | 2999 | 16 | One retail unit or named set; contents limited to the product description | C/R/Ra | new | equipment | No | Yes |
+| TL-0095 | Vanguard Field Systems 24-inch rescue pry bar | Vanguard Field Systems | Emergency-095 | — | 4999 | 64 | One retail unit or named set; contents limited to the product description | C/R/Ra | new | equipment | No | Yes |
+| TL-0105 | Hartwell universal cleaning rod kit | Hartwell | Firearm-105 | — | 3499 | 24 | One retail unit or named set; contents limited to the product description | C/R/Ra | new | equipment | No | Yes |
+| TL-0106 | Hartwell caliber brush assortment | Hartwell | Firearm-106 | — | 2499 | 12 | One retail unit or named set; contents limited to the product description | C/R/Ra | new | equipment | No | Yes |
+| TL-0107 | Hartwell bore-cleaning patch pack | Hartwell | Firearm-107 | — | 999 | 5 | One retail unit or named set; contents limited to the product description | C/R/Ra | new | equipment | No | Yes |
+| TL-0108 | Hartwell padded firearm bench vise | Hartwell | Firearm-108 | — | 9999 | 160 | One retail unit or named set; contents limited to the product description | C/R/Ra | new | equipment | No | Yes |
+| TL-0109 | Hartwell 36-inch protective bench mat | Hartwell | Firearm-109 | — | 3499 | 28 | One retail unit or named set; contents limited to the product description | C/R/Ra | new | equipment | No | Yes |
+| TL-0110 | Hartwell non-marring punch set | Hartwell | Firearm-110 | — | 2999 | 24 | One retail unit or named set; contents limited to the product description | C/R/Ra | new | equipment | No | Yes |
+| TL-0111 | Hartwell precision gunsmith driver set | Hartwell | Firearm-111 | — | 5999 | 40 | One retail unit or named set; contents limited to the product description | C/R/Ra | new | equipment | No | Yes |
+| TL-0112 | Hartwell flexible inspection light | Hartwell | Firearm-112 | — | 2499 | 12 | One retail unit or named set; contents limited to the product description | C/R/Ra | new | equipment | No | Yes |
+| TL-0113 | Hartwell lockable maintenance tool case | Hartwell | Firearm-113 | — | 8999 | 112 | One retail unit or named set; contents limited to the product description | C/R/Ra | new | equipment | No | Yes |
+| TL-0114 | Hartwell silicone cleaning cloth pack | Hartwell | Firearm-114 | — | 1299 | 6 | One retail unit or named set; contents limited to the product description | C/R/Ra | new | equipment | No | Yes |
+| TL-0119 | Cindrix Essentials compact utility knife | Cindrix Essentials | Homeowner-119 | — | 899 | 5 | One retail unit or named set; contents limited to the product description | C/R/Ra | new | equipment | No | Yes |
+
+### Recovered product rules and status
+
+| Product ID | Mechanical reference | Price range (cents) | Net oz | Weight basis | Carried load policy | Availability status | Review / release status | Vehicle reference status |
+|---|---|---|---|---|---|---|---|---|
+| EXP-0012 | No independent mechanical bonus; use existing applicable rules and GM adjudication. | — | — | estimated item weight; packaging allowance not separately verified | F17_actual_custody | proposed | proposed; review_required; ordinary_merchandise | — |
+| EXP-0139 | No independent mechanical bonus; use existing applicable rules and GM adjudication. | — | — | estimated item weight; packaging allowance not separately verified | F17_actual_custody | proposed | proposed; review_required; ordinary_merchandise | — |
+| EXP-0303 | No independent mechanical bonus; use existing applicable rules and GM adjudication. | — | — | estimated item weight; packaging allowance not separately verified | F17_actual_custody | proposed | proposed; review_required; ordinary_merchandise | — |
+| EXP-0304 | No independent mechanical bonus; use existing applicable rules and GM adjudication. | — | — | estimated item weight; packaging allowance not separately verified | F17_actual_custody | proposed | proposed; review_required; ordinary_merchandise | — |
+| EXP-0305 | No independent mechanical bonus; use existing applicable rules and GM adjudication. | — | — | estimated item weight; packaging allowance not separately verified | F17_actual_custody | proposed | proposed; review_required; ordinary_merchandise | — |
+| EXP-0306 | No independent mechanical bonus; use existing applicable rules and GM adjudication. | — | — | estimated item weight; packaging allowance not separately verified | F17_actual_custody | proposed | proposed; review_required; ordinary_merchandise | — |
+| EXP-0307 | No independent mechanical bonus; use existing applicable rules and GM adjudication. | — | — | estimated item weight; packaging allowance not separately verified | F17_actual_custody | proposed | proposed; review_required; ordinary_merchandise | — |
+| EXP-0308 | No independent mechanical bonus; use existing applicable rules and GM adjudication. | — | — | estimated item weight; packaging allowance not separately verified | F17_actual_custody | proposed | proposed; review_required; ordinary_merchandise | — |
+| EXP-0328 | No independent mechanical bonus; use existing applicable rules and GM adjudication. | — | — | estimated item weight; packaging allowance not separately verified | F17_actual_custody | proposed | proposed; review_required; ordinary_merchandise | — |
+| EXP-0329 | No independent mechanical bonus; use existing applicable rules and GM adjudication. | — | — | estimated item weight; packaging allowance not separately verified | F17_actual_custody | proposed | proposed; review_required; ordinary_merchandise | — |
+| EXP-0330 | No independent mechanical bonus; use existing applicable rules and GM adjudication. | — | — | estimated item weight; packaging allowance not separately verified | F17_actual_custody | proposed | proposed; review_required; ordinary_merchandise | — |
+| EXP-0772 | No independent mechanical bonus; use existing applicable rules and GM adjudication. | — | — | estimated item weight; packaging allowance not separately verified | F17_actual_custody | proposed | proposed; review_required; ordinary_merchandise | — |
+| EXP-0773 | No independent mechanical bonus; use existing applicable rules and GM adjudication. | — | — | estimated item weight; packaging allowance not separately verified | F17_actual_custody | proposed | proposed; review_required; ordinary_merchandise | — |
+| EXP-0903 | No independent mechanical bonus; use existing applicable rules and GM adjudication. | — | — | estimated item weight; packaging allowance not separately verified | F17_actual_custody | proposed | proposed; review_required; ordinary_merchandise | — |
+| EXP-0960 | No independent mechanical bonus; use existing applicable rules and GM adjudication. | — | — | estimated item weight; packaging allowance not separately verified | F17_actual_custody | proposed | proposed; review_required; ordinary_merchandise | — |
+| EXP-0961 | No independent mechanical bonus; use existing applicable rules and GM adjudication. | — | — | estimated item weight; packaging allowance not separately verified | F17_actual_custody | proposed | proposed; review_required; ordinary_merchandise | — |
+| EXP-1078 | No independent mechanical bonus; use existing applicable rules and GM adjudication. | — | — | estimated item weight; packaging allowance not separately verified | F17_actual_custody | proposed | proposed; review_required; ordinary_merchandise | — |
+| EXP-1079 | No independent mechanical bonus; use existing applicable rules and GM adjudication. | — | — | estimated item weight; packaging allowance not separately verified | F17_actual_custody | proposed | proposed; review_required; ordinary_merchandise | — |
+| SKU-0093 | inherit | — | — | — | — | — | — | — |
+| SKU-0094 | inherit | — | — | — | — | — | — | — |
+| SKU-0095 | inherit | — | — | — | — | — | — | — |
+| SKU-0096 | inherit | — | — | — | — | — | — | — |
+| SKU-0133 | inherit | — | — | — | — | — | — | — |
+| SKU-0134 | inherit | — | — | — | — | — | — | — |
+| SKU-0135 | inherit | — | — | — | — | — | — | — |
+| SKU-0136 | inherit | — | — | — | — | — | — | — |
+| SKU-0193 | inherit | — | — | — | — | — | — | — |
+| SKU-0194 | inherit | — | — | — | — | — | — | — |
+| SKU-0195 | inherit | — | — | — | — | — | — | — |
+| SKU-0196 | inherit | — | — | — | — | — | — | — |
+| SKU-0197 | inherit | — | — | — | — | — | — | — |
+| SKU-0198 | inherit | — | — | — | — | — | — | — |
+| SKU-0199 | inherit | — | — | — | — | — | — | — |
+| SKU-0200 | inherit | — | — | — | — | — | — | — |
+| SKU-0205 | inherit | — | — | — | — | — | — | — |
+| SKU-0206 | inherit | — | — | — | — | — | — | — |
+| SKU-0207 | inherit | — | — | — | — | — | — | — |
+| SKU-0208 | inherit | — | — | — | — | — | — | — |
+| SKU-0325 | inherit | — | — | — | — | — | — | — |
+| SKU-0326 | inherit | — | — | — | — | — | — | — |
+| SKU-0327 | inherit | — | — | — | — | — | — | — |
+| SKU-0328 | inherit | — | — | — | — | — | — | — |
+| SKU-0389 | inherit | — | — | — | — | — | — | — |
+| SKU-0390 | inherit | — | — | — | — | — | — | — |
+| SKU-0391 | inherit | — | — | — | — | — | — | — |
+| SKU-0392 | inherit | — | — | — | — | — | — | — |
+| SKU-0393 | inherit | — | — | — | — | — | — | — |
+| SKU-0394 | inherit | — | — | — | — | — | — | — |
+| SKU-0395 | inherit | — | — | — | — | — | — | — |
+| SKU-0396 | inherit | — | — | — | — | — | — | — |
+| SKU-0397 | inherit | — | — | — | — | — | — | — |
+| SKU-0398 | inherit | — | — | — | — | — | — | — |
+| SKU-0399 | inherit | — | — | — | — | — | — | — |
+| SKU-0404 | inherit | — | — | — | — | — | — | — |
+| SKU-0405 | inherit | — | — | — | — | — | — | — |
+| SKU-0406 | inherit | — | — | — | — | — | — | — |
+| SKU-0407 | inherit | — | — | — | — | — | — | — |
+| SKU-0408 | inherit | — | — | — | — | — | — | — |
+| SKU-0409 | inherit | — | — | — | — | — | — | — |
+| SKU-0410 | inherit | — | — | — | — | — | — | — |
+| SKU-0411 | inherit | — | — | — | — | — | — | — |
+| SKU-0412 | inherit | — | — | — | — | — | — | — |
+| SKU-0413 | inherit | — | — | — | — | — | — | — |
+| SKU-0414 | inherit | — | — | — | — | — | — | — |
+| SKU-0415 | inherit | — | — | — | — | — | — | — |
+| SKU-0416 | inherit | — | — | — | — | — | — | — |
+| SKU-0417 | inherit | — | — | — | — | — | — | — |
+| SKU-0418 | inherit | — | — | — | — | — | — | — |
+| SKU-0419 | inherit | — | — | — | — | — | — | — |
+| SKU-0420 | inherit | — | — | — | — | — | — | — |
+| SKU-0421 | inherit | — | — | — | — | — | — | — |
+| SKU-0422 | inherit | — | — | — | — | — | — | — |
+| SKU-0423 | inherit | — | — | — | — | — | — | — |
+| SKU-0424 | inherit | — | — | — | — | — | — | — |
+| SKU-0425 | inherit | — | — | — | — | — | — | — |
+| SKU-0426 | inherit | — | — | — | — | — | — | — |
+| SKU-0427 | inherit | — | — | — | — | — | — | — |
+| SKU-0468 | inherit | — | — | — | — | — | — | — |
+| SKU-0469 | inherit | — | — | — | — | — | — | — |
+| SKU-0470 | inherit | — | — | — | — | — | — | — |
+| SKU-0471 | inherit | — | — | — | — | — | — | — |
+| SKU-AM-C01 | inherit existing Core equipment rules | low: 1400; high: 2800 | — | — | — | — | — | — |
+| SKU-AM-C02 | inherit existing Core equipment rules | low: 2300; high: 4300 | — | — | — | — | — | — |
+| SKU-AM-C03 | inherit existing Core equipment rules | low: 2800; high: 5500 | — | — | — | — | — | — |
+| SKU-AM-C04 | inherit existing Core equipment rules | low: 2400; high: 4800 | — | — | — | — | — | — |
+| SKU-AM-C05 | inherit existing Core equipment rules | low: 1000; high: 1900 | — | — | — | — | — | — |
+| SKU-AM-C06 | inherit existing Core equipment rules | low: 1900; high: 3900 | — | — | — | — | — | — |
+| SKU-AM-C07 | inherit existing Core equipment rules | low: 2000; high: 4200 | — | — | — | — | — | — |
+| SKU-AM-C08 | inherit existing Core equipment rules | low: 500; high: 1300 | — | — | — | — | — | — |
+| SKU-AM-C09 | inherit existing Core equipment rules | low: 2400; high: 5200 | — | — | — | — | — | — |
+| SKU-AM-C10 | inherit existing Core equipment rules | low: 1200; high: 3200 | — | — | — | — | — | — |
+| SKU-AM-C11 | inherit existing Core equipment rules | low: 1700; high: 3800 | — | — | — | — | — | — |
+| SKU-AM-C12 | inherit existing Core equipment rules | low: 1200; high: 3000 | — | — | — | — | — | — |
+| SKU-AM-C13 | inherit existing Core equipment rules | low: 3200; high: 6500 | — | — | — | — | — | — |
+| SKU-AM-C14 | inherit existing Core equipment rules | low: 8500; high: 17000 | — | — | — | — | — | — |
+| SKU-AM-C15 | inherit existing Core equipment rules | low: 2000; high: 5500 | — | — | — | — | — | — |
+| SKU-AM-C16 | inherit existing Core equipment rules | low: 5500; high: 11500 | — | — | — | — | — | — |
+| SKU-AM-C17 | inherit existing Core equipment rules | low: 10000; high: 22000 | — | — | — | — | — | — |
+| SKU-AX-001 | inherit existing Core equipment rules | low: 1200; high: 2500 | — | — | — | — | — | — |
+| SKU-AX-002 | inherit existing Core equipment rules | low: 1300; high: 2800 | — | — | — | — | — | — |
+| SKU-AX-003 | inherit existing Core equipment rules | low: 1500; high: 3500 | — | — | — | — | — | — |
+| SKU-AX-004 | inherit existing Core equipment rules | low: 3500; high: 7500 | — | — | — | — | — | — |
+| SKU-AX-005 | inherit existing Core equipment rules | low: 3500; high: 8000 | — | — | — | — | — | — |
+| SKU-AX-006 | inherit existing Core equipment rules | low: 2000; high: 4500 | — | — | — | — | — | — |
+| SKU-AX-007 | inherit existing Core equipment rules | low: 2000; high: 4500 | — | — | — | — | — | — |
+| SKU-AX-008 | inherit existing Core equipment rules | low: 2500; high: 5500 | — | — | — | — | — | — |
+| SKU-AX-009 | inherit existing Core equipment rules | low: 3000; high: 6500 | — | — | — | — | — | — |
+| SKU-AX-010 | inherit existing Core equipment rules | low: 3500; high: 8000 | — | — | — | — | — | — |
+| SKU-AX-011 | inherit existing Core equipment rules | low: 3000; high: 7000 | — | — | — | — | — | — |
+| SKU-AX-012 | inherit existing Core equipment rules | low: 1000; high: 2500 | — | — | — | — | — | — |
+| SKU-AX-013 | inherit existing Core equipment rules | low: 800; high: 2000 | — | — | — | — | — | — |
+| SKU-AX-014 | inherit existing Core equipment rules | low: 4000; high: 11000 | — | — | — | — | — | — |
+| SKU-AX-015 | inherit existing Core equipment rules | low: 5000; high: 11000 | — | — | — | — | — | — |
+| SKU-AX-016 | inherit existing Core equipment rules | low: 1800; high: 4000 | — | — | — | — | — | — |
+| SKU-AX-017 | inherit existing Core equipment rules | low: 9000; high: 30000 | — | — | — | — | — | — |
+| SKU-AX-018 | inherit existing Core equipment rules | low: 25000; high: 65000 | — | — | — | — | — | — |
+| SKU-AX-019 | inherit existing Core equipment rules | low: 25000; high: 75000 | — | — | — | — | — | — |
+| SKU-AX-020 | inherit existing Core equipment rules | low: 25000; high: 80000 | — | — | — | — | — | — |
+| SKU-AX-021 | inherit existing Core equipment rules | low: 12000; high: 45000 | — | — | — | — | — | — |
+| SKU-AX-022 | inherit existing Core equipment rules | low: 50000; high: 180000 | — | — | — | — | — | — |
+| SKU-AX-023 | inherit existing Core equipment rules | low: 4000; high: 12000 | — | — | — | — | — | — |
+| SKU-AX-024 | inherit existing Core equipment rules | low: 2500; high: 8500 | — | — | — | — | — | — |
+| SKU-AX-025 | inherit existing Core equipment rules | low: 1500; high: 5500 | — | — | — | — | — | — |
+| SKU-AX-026 | inherit existing Core equipment rules | low: 1500; high: 5000 | — | — | — | — | — | — |
+| SKU-AX-027 | inherit existing Core equipment rules | low: 1200; high: 3500 | — | — | — | — | — | — |
+| SKU-AX-028 | inherit existing Core equipment rules | low: 8000; high: 30000 | — | — | — | — | — | — |
+| SKU-AX-029 | inherit existing Core equipment rules | low: 35000; high: 120000 | — | — | — | — | — | — |
+| SKU-AX-030 | inherit existing Core equipment rules | low: 6000; high: 22000 | — | — | — | — | — | — |
+| SKU-AX-031 | inherit existing Core equipment rules | low: 13000; high: 45000 | — | — | — | — | — | — |
+| SKU-AX-032 | inherit existing Core equipment rules | low: 5500; high: 18000 | — | — | — | — | — | — |
+| SKU-AX-033 | inherit existing Core equipment rules | low: 2000; high: 7000 | — | — | — | — | — | — |
+| SKU-AX-034 | inherit existing Core equipment rules | low: 3000; high: 10000 | — | — | — | — | — | — |
+| SKU-AX-035 | inherit existing Core equipment rules | low: 2500; high: 9000 | — | — | — | — | — | — |
+| SKU-AX-036 | inherit existing Core equipment rules | low: 6000; high: 22000 | — | — | — | — | — | — |
+| SKU-AX-037 | inherit existing Core equipment rules | low: 9000; high: 30000 | — | — | — | — | — | — |
+| SKU-AX-038 | inherit existing Core equipment rules | low: 2000; high: 6500 | — | — | — | — | — | — |
+| SKU-AX-039 | inherit existing Core equipment rules | low: 6500; high: 23000 | — | — | — | — | — | — |
+| SKU-AX-040 | inherit existing Core equipment rules | low: 2500; high: 9000 | — | — | — | — | — | — |
+| SKU-AX-041 | inherit existing Core equipment rules | low: 800; high: 3000 | — | — | — | — | — | — |
+| SKU-AX-042 | inherit existing Core equipment rules | low: 1200; high: 4500 | — | — | — | — | — | — |
+| SKU-AX-043 | inherit existing Core equipment rules | low: 1500; high: 6500 | — | — | — | — | — | — |
+| SKU-AX-044 | inherit existing Core equipment rules | low: 1500; high: 5500 | — | — | — | — | — | — |
+| SKU-EQ-029 | inherit existing Core equipment rules | low: 1500; high: 3500 | — | — | — | — | — | — |
+| SKU-EQ-034 | inherit existing Core equipment rules | low: 1500; high: 4000 | — | — | — | — | — | — |
+| SKU-EQ-049 | inherit existing Core equipment rules | low: 2000; high: 5000 | — | — | — | — | — | — |
+| SKU-EQ-050 | inherit existing Core equipment rules | low: 800; high: 2500 | — | — | — | — | — | — |
+| SKU-EQ-052 | inherit existing Core equipment rules | low: 2000; high: 6000 | — | — | — | — | — | — |
+| SKU-EQ-082 | inherit existing Core equipment rules | low: 5000; high: 20000 | — | — | — | — | — | — |
+| SKU-EQ-098 | inherit existing Core equipment rules | low: 0; high: 2000 | — | — | — | — | — | — |
+| SKU-EQ-099 | inherit existing Core equipment rules | low: 1000; high: 4000 | — | — | — | — | — | — |
+| SKU-EQ-100 | inherit existing Core equipment rules | low: 3000; high: 10000 | — | — | — | — | — | — |
+| SKU-EQ-102 | inherit existing Core equipment rules | low: 15000; high: 40000 | — | — | — | — | — | — |
+| SKU-EQ-103 | inherit existing Core equipment rules | low: 30000; high: 70000 | — | — | — | — | — | — |
+| SKU-EQ-104 | inherit existing Core equipment rules | low: 40000; high: 90000 | — | — | — | — | — | — |
+| SKU-EQ-105 | inherit existing Core equipment rules | low: 1500; high: 5000 | — | — | — | — | — | — |
+| SKU-EQ-106 | inherit existing Core equipment rules | low: 1500; high: 4000 | — | — | — | — | — | — |
+| SKU-EQ-107 | inherit existing Core equipment rules | low: 2000; high: 6000 | — | — | — | — | — | — |
+| SKU-EQ-118 | inherit existing Core equipment rules | low: 6000; high: 15000 | — | — | — | — | — | — |
+| SKU-FW-001 | inherit existing Core equipment rules | low: 45000; high: 70000 | — | — | — | — | — | — |
+| SKU-FW-002 | inherit existing Core equipment rules | low: 40000; high: 65000 | — | — | — | — | — | — |
+| SKU-FW-003 | inherit existing Core equipment rules | low: 40000; high: 70000 | — | — | — | — | — | — |
+| SKU-FW-004 | inherit existing Core equipment rules | low: 55000; high: 90000 | — | — | — | — | — | — |
+| SKU-FW-005 | inherit existing Core equipment rules | low: 55000; high: 95000 | — | — | — | — | — | — |
+| SKU-FW-006 | inherit existing Core equipment rules | low: 65000; high: 120000 | — | — | — | — | — | — |
+| SKU-FW-007 | inherit existing Core equipment rules | low: 80000; high: 140000 | — | — | — | — | — | — |
+| SKU-FW-008 | inherit existing Core equipment rules | low: 130000; high: 250000 | — | — | — | — | — | — |
+| SKU-FW-009 | inherit existing Core equipment rules | low: 45000; high: 95000 | — | — | — | — | — | — |
+| SKU-FW-010 | inherit existing Core equipment rules | low: 65000; high: 115000 | — | — | — | — | — | — |
+| SKU-FW-011 | inherit existing Core equipment rules | low: 25000; high: 55000 | — | — | — | — | — | — |
+| SKU-FW-012 | inherit existing Core equipment rules | low: 140000; high: 280000 | — | — | — | — | — | — |
+| SKU-FW-013 | inherit existing Core equipment rules | low: 35000; high: 70000 | — | — | — | — | — | — |
+| SKU-FW-014 | inherit existing Core equipment rules | low: 45000; high: 95000 | — | — | — | — | — | — |
+| SKU-FW-015 | inherit existing Core equipment rules | low: 55000; high: 110000 | — | — | — | — | — | — |
+| SKU-FW-016 | inherit existing Core equipment rules | low: 65000; high: 125000 | — | — | — | — | — | — |
+| SKU-FW-017 | inherit existing Core equipment rules | low: 160000; high: 300000 | — | — | — | — | — | — |
+| SKU-FW-018 | inherit existing Core equipment rules | low: 190000; high: 360000 | — | — | — | — | — | — |
+| SKU-FW-019 | inherit existing Core equipment rules | low: 180000; high: 340000 | — | — | — | — | — | — |
+| SKU-FW-020 | inherit existing Core equipment rules | low: 250000; high: 500000 | — | — | — | — | — | — |
+| SKU-FW-021 | inherit existing Core equipment rules | low: 18000; high: 40000 | — | — | — | — | — | — |
+| SKU-FW-022 | inherit existing Core equipment rules | low: 30000; high: 75000 | — | — | — | — | — | — |
+| SKU-FW-023 | inherit existing Core equipment rules | low: 600000; high: 1200000 | — | — | — | — | — | — |
+| SKU-FW-024 | inherit existing Core equipment rules | low: 900000; high: 1800000 | — | — | — | — | — | — |
+| SKU-KN-001 | inherit existing Core equipment rules | low: 3500; high: 11000 | — | — | — | — | — | — |
+| SKU-KN-002 | inherit existing Core equipment rules | low: 2500; high: 9500 | — | — | — | — | — | — |
+| SKU-KN-003 | inherit existing Core equipment rules | low: 2500; high: 8500 | — | — | — | — | — | — |
+| SKU-KN-004 | inherit existing Core equipment rules | low: 3000; high: 10500 | — | — | — | — | — | — |
+| SKU-KN-005 | inherit existing Core equipment rules | low: 7000; high: 21000 | — | — | — | — | — | — |
+| SKU-KN-006 | inherit existing Core equipment rules | low: 4500; high: 14500 | — | — | — | — | — | — |
+| SKU-KN-007 | inherit existing Core equipment rules | low: 5000; high: 16500 | — | — | — | — | — | — |
+| SKU-KN-008 | inherit existing Core equipment rules | low: 4500; high: 14500 | — | — | — | — | — | — |
+| SKU-KN-009 | inherit existing Core equipment rules | low: 1800; high: 7000 | — | — | — | — | — | — |
+| SKU-KN-010 | inherit existing Core equipment rules | low: 2500; high: 10500 | — | — | — | — | — | — |
+| SKU-KN-011 | inherit existing Core equipment rules | low: 3000; high: 11500 | — | — | — | — | — | — |
+| SKU-KN-012 | inherit existing Core equipment rules | low: 1800; high: 8000 | — | — | — | — | — | — |
+| SKU-KN-013 | inherit existing Core equipment rules | low: 3000; high: 15000 | — | — | — | — | — | — |
+| SKU-KN-014 | inherit existing Core equipment rules | low: 1200; high: 5500 | — | — | — | — | — | — |
+| SKU-KN-015 | inherit existing Core equipment rules | low: 6500; high: 19000 | — | — | — | — | — | — |
+| SKU-KN-016 | inherit existing Core equipment rules | low: 3500; high: 12000 | — | — | — | — | — | — |
+| TL-0021 | existing tool-adequacy and condition rules only | — | — | — | — | — | — | — |
+| TL-0024 | existing tool-adequacy and condition rules only | — | — | — | — | — | — | — |
+| TL-0057 | existing tool-adequacy and condition rules only | — | — | — | — | — | — | — |
+| TL-0063 | existing tool-adequacy and condition rules only | — | — | — | — | — | — | — |
+| TL-0073 | existing tool-adequacy and condition rules only | — | — | — | — | — | — | — |
+| TL-0095 | existing tool-adequacy and condition rules only | — | — | — | — | — | — | — |
+| TL-0105 | existing tool-adequacy and condition rules only | — | — | — | — | — | — | — |
+| TL-0106 | existing tool-adequacy and condition rules only | — | — | — | — | — | — | — |
+| TL-0107 | existing tool-adequacy and condition rules only | — | — | — | — | — | — | — |
+| TL-0108 | existing tool-adequacy and condition rules only | — | — | — | — | — | — | — |
+| TL-0109 | existing tool-adequacy and condition rules only | — | — | — | — | — | — | — |
+| TL-0110 | existing tool-adequacy and condition rules only | — | — | — | — | — | — | — |
+| TL-0111 | existing tool-adequacy and condition rules only | — | — | — | — | — | — | — |
+| TL-0112 | existing tool-adequacy and condition rules only | — | — | — | — | — | — | — |
+| TL-0113 | existing tool-adequacy and condition rules only | — | — | — | — | — | — | — |
+| TL-0114 | existing tool-adequacy and condition rules only | — | — | — | — | — | — | — |
+| TL-0119 | existing tool-adequacy and condition rules only | — | — | — | — | — | — | — |
+
+### Recovered product cross-references and condition records
+
+The following source fields retain the abstract equipment classifications and condition-state metadata. Use F17 for actual condition, maintenance, repair and failure effects; source-specific compatibility and operational instructions are not migrated. A dash is unknown or not supplied.
+
+| Product ID | Supporting catalogue ID | Department / category | Source price tier | Availability category | Freight quote required | Source review flags |
+|---|---|---|---|---|---|---|
+| SKU-0093 | — | — | 1 | — | No | — |
+| SKU-0094 | — | — | 1 | — | No | — |
+| SKU-0095 | — | — | 1 | — | No | — |
+| SKU-0096 | — | — | 1 | — | No | — |
+| SKU-0133 | — | — | 1 | — | No | — |
+| SKU-0134 | — | — | 1 | — | No | — |
+| SKU-0135 | — | — | 1 | — | No | — |
+| SKU-0136 | — | — | 1 | — | No | — |
+| SKU-0193 | — | — | 1 | — | No | — |
+| SKU-0194 | — | — | 1 | — | No | — |
+| SKU-0195 | — | — | 1 | — | No | — |
+| SKU-0196 | — | — | 1 | — | No | — |
+| SKU-0197 | — | — | 0 | — | No | — |
+| SKU-0198 | — | — | 1 | — | No | — |
+| SKU-0199 | — | — | 1 | — | No | — |
+| SKU-0200 | — | — | 1 | — | No | — |
+| SKU-0205 | — | — | 1 | — | No | — |
+| SKU-0206 | — | — | 1 | — | No | — |
+| SKU-0207 | — | — | 1 | — | No | — |
+| SKU-0208 | — | — | 2 | — | No | — |
+| SKU-0325 | — | — | 2 | — | No | — |
+| SKU-0326 | — | — | 2 | — | No | — |
+| SKU-0327 | — | — | 2 | — | No | — |
+| SKU-0328 | — | — | 2 | — | No | — |
+| SKU-0389 | — | — | 0 | — | No | — |
+| SKU-0390 | — | — | 0 | — | No | — |
+| SKU-0391 | — | — | 1 | — | No | — |
+| SKU-0392 | — | — | 1 | — | No | — |
+| SKU-0393 | — | — | 1 | — | No | — |
+| SKU-0394 | — | — | 1 | — | No | — |
+| SKU-0395 | — | — | 1 | — | No | — |
+| SKU-0396 | — | — | 1 | — | No | — |
+| SKU-0397 | — | — | 2 | — | No | — |
+| SKU-0398 | — | — | 2 | — | No | — |
+| SKU-0399 | — | — | 2 | — | No | — |
+| SKU-0404 | — | — | 2 | — | No | — |
+| SKU-0405 | — | — | 2 | — | No | — |
+| SKU-0406 | — | — | 3 | — | No | — |
+| SKU-0407 | — | — | 3 | — | No | — |
+| SKU-0408 | — | — | 3 | — | No | — |
+| SKU-0409 | — | — | 3 | — | No | — |
+| SKU-0410 | — | — | 3 | — | No | — |
+| SKU-0411 | — | — | 3 | — | No | — |
+| SKU-0412 | — | — | 3 | — | No | — |
+| SKU-0413 | — | — | 3 | — | No | — |
+| SKU-0414 | — | — | 3 | — | No | — |
+| SKU-0415 | — | — | 3 | — | No | — |
+| SKU-0416 | — | — | 1 | — | No | — |
+| SKU-0417 | — | — | 1 | — | No | — |
+| SKU-0418 | — | — | 1 | — | No | — |
+| SKU-0419 | — | — | 1 | — | No | — |
+| SKU-0420 | — | — | 1 | — | No | — |
+| SKU-0421 | — | — | 1 | — | No | — |
+| SKU-0422 | — | — | 1 | — | No | — |
+| SKU-0423 | — | — | 1 | — | No | — |
+| SKU-0424 | — | — | 1 | — | No | — |
+| SKU-0425 | — | — | 1 | — | No | — |
+| SKU-0426 | — | — | 1 | — | No | — |
+| SKU-0427 | — | — | 2 | — | No | — |
+| SKU-0468 | — | — | 2 | — | No | — |
+| SKU-0469 | — | — | 2 | — | No | — |
+| SKU-0470 | — | — | 2 | — | No | — |
+| SKU-0471 | — | — | 2 | — | No | — |
+| TL-0021 | — | Hand Tools | 1 | — | No | — |
+| TL-0024 | — | Hand Tools | 1 | — | No | — |
+| TL-0057 | — | Farm & Garden | 1 | — | No | — |
+| TL-0063 | — | Farm & Garden | 2 | — | No | — |
+| TL-0073 | — | Outdoor & Off-grid | 1 | — | No | — |
+| TL-0095 | — | Emergency & Field | 1 | — | No | — |
+| TL-0105 | — | Firearm Care & Bench | 1 | — | No | — |
+| TL-0106 | — | Firearm Care & Bench | 1 | — | No | — |
+| TL-0107 | — | Firearm Care & Bench | 0 | — | No | — |
+| TL-0108 | — | Firearm Care & Bench | 2 | — | No | — |
+| TL-0109 | — | Firearm Care & Bench | 1 | — | No | — |
+| TL-0110 | — | Firearm Care & Bench | 1 | — | No | — |
+| TL-0111 | — | Firearm Care & Bench | 2 | — | No | — |
+| TL-0112 | — | Firearm Care & Bench | 1 | — | No | — |
+| TL-0113 | — | Firearm Care & Bench | 2 | — | No | — |
+| TL-0114 | — | Firearm Care & Bench | 1 | — | No | — |
+| TL-0119 | — | Homeowner Basics | 0 | — | No | — |
+| SKU-EQ-029 | EQ-029 | general equipment | — | — | No | — |
+| SKU-EQ-034 | EQ-034 | general equipment | — | — | No | — |
+| SKU-EQ-049 | EQ-049 | general equipment | — | — | No | — |
+| SKU-EQ-050 | EQ-050 | general equipment | — | — | No | — |
+| SKU-EQ-052 | EQ-052 | general equipment | — | — | No | — |
+| SKU-EQ-082 | EQ-082 | general equipment | — | — | No | — |
+| SKU-EQ-098 | EQ-098 | general equipment | — | — | No | — |
+| SKU-EQ-099 | EQ-099 | general equipment | — | — | No | — |
+| SKU-EQ-100 | EQ-100 | general equipment | — | — | No | — |
+| SKU-EQ-102 | EQ-102 | general equipment | — | — | No | — |
+| SKU-EQ-103 | EQ-103 | general equipment | — | — | No | — |
+| SKU-EQ-104 | EQ-104 | general equipment | — | — | No | — |
+| SKU-EQ-105 | EQ-105 | general equipment | — | — | No | — |
+| SKU-EQ-106 | EQ-106 | general equipment | — | — | No | — |
+| SKU-EQ-107 | EQ-107 | general equipment | — | — | No | — |
+| SKU-EQ-118 | EQ-118 | general equipment | — | — | No | — |
+| SKU-FW-001 | FW-001 | firearms | — | — | No | — |
+| SKU-FW-002 | FW-002 | firearms | — | — | No | — |
+| SKU-FW-003 | FW-003 | firearms | — | — | No | — |
+| SKU-FW-004 | FW-004 | firearms | — | — | No | — |
+| SKU-FW-005 | FW-005 | firearms | — | — | No | — |
+| SKU-FW-006 | FW-006 | firearms | — | — | No | — |
+| SKU-FW-007 | FW-007 | firearms | — | — | No | — |
+| SKU-FW-008 | FW-008 | firearms | — | — | No | — |
+| SKU-FW-009 | FW-009 | firearms | — | — | No | — |
+| SKU-FW-010 | FW-010 | firearms | — | — | No | — |
+| SKU-FW-011 | FW-011 | firearms | — | — | No | — |
+| SKU-FW-012 | FW-012 | firearms | — | — | No | — |
+| SKU-FW-013 | FW-013 | firearms | — | — | No | — |
+| SKU-FW-014 | FW-014 | firearms | — | — | No | — |
+| SKU-FW-015 | FW-015 | firearms | — | — | No | — |
+| SKU-FW-016 | FW-016 | firearms | — | — | No | — |
+| SKU-FW-017 | FW-017 | firearms | — | — | No | — |
+| SKU-FW-018 | FW-018 | firearms | — | — | No | — |
+| SKU-FW-019 | FW-019 | firearms | — | — | No | — |
+| SKU-FW-020 | FW-020 | firearms | — | — | No | — |
+| SKU-FW-021 | FW-021 | firearms | — | — | No | — |
+| SKU-FW-022 | FW-022 | firearms | — | — | No | — |
+| SKU-FW-023 | FW-023 | firearms | — | — | No | — |
+| SKU-FW-024 | FW-024 | firearms | — | — | No | — |
+| SKU-AX-001 | AX-001 | firearm accessories | — | — | No | — |
+| SKU-AX-002 | AX-002 | firearm accessories | — | — | No | — |
+| SKU-AX-003 | AX-003 | firearm accessories | — | — | No | — |
+| SKU-AX-004 | AX-004 | firearm accessories | — | — | No | — |
+| SKU-AX-005 | AX-005 | firearm accessories | — | — | No | — |
+| SKU-AX-006 | AX-006 | firearm accessories | — | — | No | — |
+| SKU-AX-007 | AX-007 | firearm accessories | — | — | No | — |
+| SKU-AX-008 | AX-008 | firearm accessories | — | — | No | — |
+| SKU-AX-009 | AX-009 | firearm accessories | — | — | No | — |
+| SKU-AX-010 | AX-010 | firearm accessories | — | — | No | — |
+| SKU-AX-011 | AX-011 | firearm accessories | — | — | No | — |
+| SKU-AX-012 | AX-012 | firearm accessories | — | — | No | — |
+| SKU-AX-013 | AX-013 | firearm accessories | — | — | No | — |
+| SKU-AX-014 | AX-014 | firearm accessories | — | — | No | — |
+| SKU-AX-015 | AX-015 | firearm accessories | — | — | No | — |
+| SKU-AX-016 | AX-016 | firearm accessories | — | — | No | — |
+| SKU-AX-017 | AX-017 | firearm accessories | — | — | No | — |
+| SKU-AX-018 | AX-018 | firearm accessories | — | — | No | — |
+| SKU-AX-019 | AX-019 | firearm accessories | — | — | No | — |
+| SKU-AX-020 | AX-020 | firearm accessories | — | — | No | — |
+| SKU-AX-021 | AX-021 | firearm accessories | — | — | No | — |
+| SKU-AX-022 | AX-022 | firearm accessories | — | — | No | — |
+| SKU-AX-023 | AX-023 | firearm accessories | — | — | No | — |
+| SKU-AX-024 | AX-024 | firearm accessories | — | — | No | — |
+| SKU-AX-025 | AX-025 | firearm accessories | — | — | No | — |
+| SKU-AX-026 | AX-026 | firearm accessories | — | — | No | — |
+| SKU-AX-027 | AX-027 | firearm accessories | — | — | No | — |
+| SKU-AX-028 | AX-028 | firearm accessories | — | — | No | — |
+| SKU-AX-029 | AX-029 | firearm accessories | — | — | No | — |
+| SKU-AX-030 | AX-030 | firearm accessories | — | — | No | — |
+| SKU-AX-031 | AX-031 | firearm accessories | — | — | No | — |
+| SKU-AX-032 | AX-032 | firearm accessories | — | — | No | — |
+| SKU-AX-033 | AX-033 | firearm accessories | — | — | No | — |
+| SKU-AX-034 | AX-034 | firearm accessories | — | — | No | — |
+| SKU-AX-035 | AX-035 | firearm accessories | — | — | No | — |
+| SKU-AX-036 | AX-036 | firearm accessories | — | — | No | — |
+| SKU-AX-037 | AX-037 | firearm accessories | — | — | No | — |
+| SKU-AX-038 | AX-038 | firearm accessories | — | — | No | — |
+| SKU-AX-039 | AX-039 | firearm accessories | — | — | No | — |
+| SKU-AX-040 | AX-040 | firearm accessories | — | — | No | — |
+| SKU-AX-041 | AX-041 | firearm accessories | — | — | No | — |
+| SKU-AX-042 | AX-042 | firearm accessories | — | — | No | — |
+| SKU-AX-043 | AX-043 | firearm accessories | — | — | No | — |
+| SKU-AX-044 | AX-044 | firearm accessories | — | — | No | — |
+| SKU-AM-C01 | AM-C01 | ammunition | — | — | No | — |
+| SKU-AM-C02 | AM-C02 | ammunition | — | — | No | — |
+| SKU-AM-C03 | AM-C03 | ammunition | — | — | No | — |
+| SKU-AM-C04 | AM-C04 | ammunition | — | — | No | — |
+| SKU-AM-C05 | AM-C05 | ammunition | — | — | No | — |
+| SKU-AM-C06 | AM-C06 | ammunition | — | — | No | — |
+| SKU-AM-C07 | AM-C07 | ammunition | — | — | No | — |
+| SKU-AM-C08 | AM-C08 | ammunition | — | — | No | — |
+| SKU-AM-C09 | AM-C09 | ammunition | — | — | No | — |
+| SKU-AM-C10 | AM-C10 | ammunition | — | — | No | — |
+| SKU-AM-C11 | AM-C11 | ammunition | — | — | No | — |
+| SKU-AM-C12 | AM-C12 | ammunition | — | — | No | — |
+| SKU-AM-C13 | AM-C13 | ammunition | — | — | No | — |
+| SKU-AM-C14 | AM-C14 | ammunition | — | — | No | — |
+| SKU-AM-C15 | AM-C15 | ammunition | — | — | No | — |
+| SKU-AM-C16 | AM-C16 | ammunition | — | — | No | — |
+| SKU-AM-C17 | AM-C17 | ammunition | — | — | No | — |
+| SKU-KN-001 | KN-001 | knives and edged tools | — | — | No | — |
+| SKU-KN-002 | KN-002 | knives and edged tools | — | — | No | — |
+| SKU-KN-003 | KN-003 | knives and edged tools | — | — | No | — |
+| SKU-KN-004 | KN-004 | knives and edged tools | — | — | No | — |
+| SKU-KN-005 | KN-005 | knives and edged tools | — | — | No | — |
+| SKU-KN-006 | KN-006 | knives and edged tools | — | — | No | — |
+| SKU-KN-007 | KN-007 | knives and edged tools | — | — | No | — |
+| SKU-KN-008 | KN-008 | knives and edged tools | — | — | No | — |
+| SKU-KN-009 | KN-009 | knives and edged tools | — | — | No | — |
+| SKU-KN-010 | KN-010 | knives and edged tools | — | — | No | — |
+| SKU-KN-011 | KN-011 | knives and edged tools | — | — | No | — |
+| SKU-KN-012 | KN-012 | knives and edged tools | — | — | No | — |
+| SKU-KN-013 | KN-013 | knives and edged tools | — | — | No | — |
+| SKU-KN-014 | KN-014 | knives and edged tools | — | — | No | — |
+| SKU-KN-015 | KN-015 | knives and edged tools | — | — | No | — |
+| SKU-KN-016 | KN-016 | knives and edged tools | — | — | No | — |
+| EXP-0012 | — | Vehicle maintenance | — | durable_general | No | era_availability, seller_stock_and_access |
+| EXP-0139 | — | Rehabilitation | — | durable_general | No | era_availability, seller_stock_and_access |
+| EXP-0303 | — | Exterior and visibility | — | durable_general | No | era_availability, seller_stock_and_access |
+| EXP-0304 | — | Exterior and visibility | — | durable_general | No | era_availability, seller_stock_and_access |
+| EXP-0305 | — | Exterior and visibility | — | durable_general | No | era_availability, seller_stock_and_access |
+| EXP-0306 | — | Exterior and visibility | — | durable_general | No | era_availability, seller_stock_and_access |
+| EXP-0307 | — | Exterior and visibility | — | durable_general | No | era_availability, seller_stock_and_access |
+| EXP-0308 | — | Exterior and visibility | — | durable_general | No | era_availability, seller_stock_and_access |
+| EXP-0328 | — | Interior and cargo | — | durable_general | No | era_availability, seller_stock_and_access |
+| EXP-0329 | — | Interior and cargo | — | durable_general | No | era_availability, seller_stock_and_access |
+| EXP-0330 | — | Interior and cargo | — | durable_general | No | era_availability, seller_stock_and_access |
+| EXP-0772 | — | Kitchenware | — | durable_general | No | era_availability, seller_stock_and_access |
+| EXP-0773 | — | Kitchenware | — | durable_general | No | era_availability, seller_stock_and_access |
+| EXP-0903 | — | Protection | — | durable_general | No | era_availability, seller_stock_and_access |
+| EXP-0960 | — | Recovery and field fitness | — | durable_general | No | era_availability, seller_stock_and_access |
+| EXP-0961 | — | Recovery and field fitness | — | durable_general | No | era_availability, seller_stock_and_access |
+| EXP-1078 | — | Communications and presentation | — | durable_general | No | era_availability, seller_stock_and_access |
+| EXP-1079 | — | Communications and presentation | — | durable_general | No | era_availability, seller_stock_and_access |
+
+| Product ID | Condition class | Source states | Maximum durability | Scale | F17 condition states | State semantics |
+|---|---|---|---|---|---|---|
+| TL-0021 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| TL-0024 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| TL-0057 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| TL-0063 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| TL-0073 | multi-component kit | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| TL-0095 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| TL-0105 | multi-component kit | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| TL-0106 | multi-component kit | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| TL-0107 | consumable | sealed, opened, spent | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | sealed/opened/spent describe packaging or remaining contents, not F17 functional condition; spent stock is consumed, not a reusable unusable item |
+| TL-0108 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| TL-0109 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| TL-0110 | multi-component kit | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| TL-0111 | multi-component kit | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| TL-0112 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| TL-0113 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| TL-0114 | consumable | sealed, opened, spent | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | sealed/opened/spent describe packaging or remaining contents, not F17 functional condition; spent stock is consumed, not a reusable unusable item |
+| TL-0119 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-EQ-029 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-EQ-034 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-EQ-049 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-EQ-050 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-EQ-052 | multi-component kit | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-EQ-082 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-EQ-098 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-EQ-099 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-EQ-100 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-EQ-102 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-EQ-103 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-EQ-104 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-EQ-105 | consumable | sealed, opened, spent | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | sealed/opened/spent describe packaging or remaining contents, not F17 functional condition; spent stock is consumed, not a reusable unusable item |
+| SKU-EQ-106 | multi-component kit | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-EQ-107 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-EQ-118 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-FW-001 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-FW-002 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-FW-003 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-FW-004 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-FW-005 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-FW-006 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-FW-007 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-FW-008 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-FW-009 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-FW-010 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-FW-011 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-FW-012 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-FW-013 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-FW-014 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-FW-015 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-FW-016 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-FW-017 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-FW-018 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-FW-019 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-FW-020 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-FW-021 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-FW-022 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-FW-023 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-FW-024 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-AX-001 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-AX-002 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-AX-003 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-AX-004 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-AX-005 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-AX-006 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-AX-007 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-AX-008 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-AX-009 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-AX-010 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-AX-011 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-AX-012 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-AX-013 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-AX-014 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-AX-015 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-AX-016 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-AX-017 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-AX-018 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-AX-019 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-AX-020 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-AX-021 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-AX-022 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-AX-023 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-AX-024 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-AX-025 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-AX-026 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-AX-027 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-AX-028 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-AX-029 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-AX-030 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-AX-031 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-AX-032 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-AX-033 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-AX-034 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-AX-035 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-AX-036 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-AX-037 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-AX-038 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-AX-039 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-AX-040 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-AX-041 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-AX-042 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-AX-043 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-AX-044 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-AM-C01 | consumable | sealed, opened, spent | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | sealed/opened/spent describe packaging or remaining contents, not F17 functional condition; spent stock is consumed, not a reusable unusable item |
+| SKU-AM-C02 | consumable | sealed, opened, spent | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | sealed/opened/spent describe packaging or remaining contents, not F17 functional condition; spent stock is consumed, not a reusable unusable item |
+| SKU-AM-C03 | consumable | sealed, opened, spent | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | sealed/opened/spent describe packaging or remaining contents, not F17 functional condition; spent stock is consumed, not a reusable unusable item |
+| SKU-AM-C04 | consumable | sealed, opened, spent | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | sealed/opened/spent describe packaging or remaining contents, not F17 functional condition; spent stock is consumed, not a reusable unusable item |
+| SKU-AM-C05 | consumable | sealed, opened, spent | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | sealed/opened/spent describe packaging or remaining contents, not F17 functional condition; spent stock is consumed, not a reusable unusable item |
+| SKU-AM-C06 | consumable | sealed, opened, spent | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | sealed/opened/spent describe packaging or remaining contents, not F17 functional condition; spent stock is consumed, not a reusable unusable item |
+| SKU-AM-C07 | consumable | sealed, opened, spent | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | sealed/opened/spent describe packaging or remaining contents, not F17 functional condition; spent stock is consumed, not a reusable unusable item |
+| SKU-AM-C08 | consumable | sealed, opened, spent | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | sealed/opened/spent describe packaging or remaining contents, not F17 functional condition; spent stock is consumed, not a reusable unusable item |
+| SKU-AM-C09 | consumable | sealed, opened, spent | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | sealed/opened/spent describe packaging or remaining contents, not F17 functional condition; spent stock is consumed, not a reusable unusable item |
+| SKU-AM-C10 | consumable | sealed, opened, spent | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | sealed/opened/spent describe packaging or remaining contents, not F17 functional condition; spent stock is consumed, not a reusable unusable item |
+| SKU-AM-C11 | consumable | sealed, opened, spent | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | sealed/opened/spent describe packaging or remaining contents, not F17 functional condition; spent stock is consumed, not a reusable unusable item |
+| SKU-AM-C12 | consumable | sealed, opened, spent | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | sealed/opened/spent describe packaging or remaining contents, not F17 functional condition; spent stock is consumed, not a reusable unusable item |
+| SKU-AM-C13 | consumable | sealed, opened, spent | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | sealed/opened/spent describe packaging or remaining contents, not F17 functional condition; spent stock is consumed, not a reusable unusable item |
+| SKU-AM-C14 | consumable | sealed, opened, spent | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | sealed/opened/spent describe packaging or remaining contents, not F17 functional condition; spent stock is consumed, not a reusable unusable item |
+| SKU-AM-C15 | consumable | sealed, opened, spent | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | sealed/opened/spent describe packaging or remaining contents, not F17 functional condition; spent stock is consumed, not a reusable unusable item |
+| SKU-AM-C16 | consumable | sealed, opened, spent | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | sealed/opened/spent describe packaging or remaining contents, not F17 functional condition; spent stock is consumed, not a reusable unusable item |
+| SKU-AM-C17 | consumable | sealed, opened, spent | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | sealed/opened/spent describe packaging or remaining contents, not F17 functional condition; spent stock is consumed, not a reusable unusable item |
+| SKU-KN-001 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-KN-002 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-KN-003 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-KN-004 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-KN-005 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-KN-006 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-KN-007 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-KN-008 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-KN-009 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-KN-010 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-KN-011 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-KN-012 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-KN-013 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-KN-014 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-KN-015 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+| SKU-KN-016 | durable equipment | serviceable, worn, damaged, unusable | — | F17 equipment condition; no numerical HP or wear rate authorized | usable, degraded, unusable | serviceable maps to usable; worn and damaged require GM assessment within degraded or unusable; unusable maps to unusable |
+
+### Recovered contemporary retailer and Signal Lost access links
+
+| Retailer ID | Product ID | Era availability | Reference stock | Contemporary access | Signal Lost access | Dead Zone access (source marker only) | Listing status | Brand review |
+|---|---|---|---|---|---|---|---|---|
+| cindrix-market | SKU-0093 | C/C/R | 12 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| cindrix-market | SKU-0094 | C/C/R | 12 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| cindrix-market | SKU-0095 | C/C/R | 12 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| ridgeline-outfitters | SKU-0096 | C/C/R | 12 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| ironfield-supply | SKU-0133 | C/C/R | 12 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| ironfield-supply | SKU-0134 | C/C/R | 12 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| ironfield-supply | SKU-0135 | C/C/R | 12 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| harvest-homestead | SKU-0136 | C/C/R | 12 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| ironfield-supply | SKU-0193 | C/C/R | 12 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| ironfield-supply | SKU-0194 | C/C/R | 12 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| ironfield-supply | SKU-0195 | C/C/R | 12 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| harvest-homestead | SKU-0196 | C/C/R | 12 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| ironfield-supply | SKU-0197 | C/C/R | 12 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| ironfield-supply | SKU-0198 | C/C/R | 12 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| ironfield-supply | SKU-0199 | C/C/R | 12 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| harvest-homestead | SKU-0200 | C/C/R | 12 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| ironfield-supply | SKU-0205 | R/C/C | 2 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| ironfield-supply | SKU-0206 | R/C/C | 2 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| ironfield-supply | SKU-0207 | R/C/C | 2 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| ironfield-supply | SKU-0208 | R/C/C | 2 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| ridgeline-outfitters | SKU-0325 | C/C/R | 6 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| ridgeline-outfitters | SKU-0326 | C/C/R | 6 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| ridgeline-outfitters | SKU-0327 | C/C/R | 6 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| cindrix-market | SKU-0328 | C/C/R | 6 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| sentinel-supply-co | SKU-0389 | C/C/C | 0 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| sentinel-supply-co | SKU-0390 | C/C/C | 0 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| sentinel-supply-co | SKU-0391 | C/C/C | 0 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| sentinel-supply-co | SKU-0392 | C/C/C | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| sentinel-supply-co | SKU-0393 | C/C/C | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| sentinel-supply-co | SKU-0394 | C/C/C | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| sentinel-supply-co | SKU-0395 | C/C/C | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| sentinel-supply-co | SKU-0396 | R/C/C | 2 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| sentinel-supply-co | SKU-0397 | R/C/C | 2 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| sentinel-supply-co | SKU-0398 | R/C/C | 2 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| sentinel-supply-co | SKU-0399 | R/C/C | 2 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| sentinel-supply-co | SKU-0404 | C/C/C | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| sentinel-supply-co | SKU-0405 | C/C/C | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| sentinel-supply-co | SKU-0406 | C/C/C | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| sentinel-supply-co | SKU-0407 | C/C/C | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| sentinel-supply-co | SKU-0408 | R/R/Ra | 2 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| sentinel-supply-co | SKU-0409 | R/R/Ra | 2 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| sentinel-supply-co | SKU-0410 | R/R/Ra | 2 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| sentinel-supply-co | SKU-0411 | R/R/Ra | 2 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| sentinel-supply-co | SKU-0412 | R/R/Ra | 2 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| sentinel-supply-co | SKU-0413 | R/R/Ra | 2 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| sentinel-supply-co | SKU-0414 | R/R/Ra | 2 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| sentinel-supply-co | SKU-0415 | R/R/Ra | 2 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| sentinel-supply-co | SKU-0416 | R/R/Ra | 2 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| sentinel-supply-co | SKU-0417 | R/R/Ra | 2 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| sentinel-supply-co | SKU-0418 | R/R/Ra | 2 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| sentinel-supply-co | SKU-0419 | R/R/Ra | 2 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| sentinel-supply-co | SKU-0420 | R/R/Ra | 2 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| sentinel-supply-co | SKU-0421 | R/R/Ra | 2 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| sentinel-supply-co | SKU-0422 | R/R/Ra | 2 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| sentinel-supply-co | SKU-0423 | R/R/Ra | 2 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| sentinel-supply-co | SKU-0424 | R/C/C | 2 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| sentinel-supply-co | SKU-0425 | R/C/C | 2 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| sentinel-supply-co | SKU-0426 | R/C/C | 2 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| sentinel-supply-co | SKU-0427 | R/C/C | 2 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| harvest-homestead | SKU-0468 | C/C/C | 6 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| harvest-homestead | SKU-0469 | C/C/C | 6 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| harvest-homestead | SKU-0470 | C/C/C | 6 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| ironfield-supply | SKU-0471 | C/C/C | 6 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| ironfield-supply | TL-0021 | C/R/Ra | 8 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| ironfield-supply | TL-0024 | C/R/Ra | 8 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| harvest-homestead | TL-0057 | C/R/Ra | 8 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| harvest-homestead | TL-0063 | C/R/Ra | 8 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| ridgeline-outfitters | TL-0073 | C/R/Ra | 8 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| sentinel-supply-co | TL-0095 | C/R/Ra | 8 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | TL-0105 | C/R/Ra | 8 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | TL-0106 | C/R/Ra | 8 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | TL-0107 | C/R/Ra | 8 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | TL-0108 | C/R/Ra | 8 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | TL-0109 | C/R/Ra | 8 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | TL-0110 | C/R/Ra | 8 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | TL-0111 | C/R/Ra | 8 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | TL-0112 | C/R/Ra | 8 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | TL-0113 | C/R/Ra | 8 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | TL-0114 | C/R/Ra | 8 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| cindrix-market | TL-0119 | C/R/Ra | 8 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| ironfield-supply | SKU-EQ-029 | C/C/R | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| cindrix-market | SKU-EQ-034 | C/C/R | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| ridgeline-outfitters | SKU-EQ-049 | C/C/R | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| cindrix-market | SKU-EQ-050 | C/C/R | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| cindrix-market | SKU-EQ-052 | R/C/C | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| cindrix-market | SKU-EQ-082 | C/C/R | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| cindrix-market | SKU-EQ-098 | C/C/C | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| cindrix-market | SKU-EQ-099 | C/C/C | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| cindrix-market | SKU-EQ-100 | R/C/C | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| cindrix-market | SKU-EQ-102 | C/C/C | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| cindrix-market | SKU-EQ-103 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| cindrix-market | SKU-EQ-104 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| cindrix-market | SKU-EQ-105 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| cindrix-market | SKU-EQ-106 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| cindrix-market | SKU-EQ-107 | R/C/C | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| cindrix-market | SKU-EQ-118 | C/C/C | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-FW-001 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-FW-002 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-FW-003 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-FW-004 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-FW-005 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-FW-006 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-FW-007 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-FW-008 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-FW-009 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-FW-010 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-FW-011 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-FW-012 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-FW-013 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-FW-014 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-FW-015 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-FW-016 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-FW-017 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-FW-018 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-FW-019 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-FW-020 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-FW-021 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-FW-022 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-FW-023 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-FW-024 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-AX-001 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-AX-002 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-AX-003 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-AX-004 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-AX-005 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-AX-006 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-AX-007 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-AX-008 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-AX-009 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-AX-010 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-AX-011 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-AX-012 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-AX-013 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-AX-014 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-AX-015 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-AX-016 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-AX-017 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-AX-018 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-AX-019 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-AX-020 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-AX-021 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-AX-022 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-AX-023 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-AX-024 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-AX-025 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-AX-026 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-AX-027 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-AX-028 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-AX-029 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-AX-030 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-AX-031 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-AX-032 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-AX-033 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-AX-034 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-AX-035 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-AX-036 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-AX-037 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-AX-038 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-AX-039 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-AX-040 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-AX-041 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-AX-042 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-AX-043 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-AX-044 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-AM-C01 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-AM-C02 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-AM-C03 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-AM-C04 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-AM-C05 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-AM-C06 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-AM-C07 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-AM-C08 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-AM-C09 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-AM-C10 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-AM-C11 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-AM-C12 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-AM-C13 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-AM-C14 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-AM-C15 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-AM-C16 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-AM-C17 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-KN-001 | C/R/R | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-KN-002 | C/R/R | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-KN-003 | C/R/R | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-KN-004 | C/R/R | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-KN-005 | C/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-KN-006 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-KN-007 | C/R/R | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-KN-008 | C/R/R | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-KN-009 | C/R/R | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-KN-010 | C/R/R | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-KN-011 | C/R/R | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-KN-012 | C/R/R | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-KN-013 | C/R/R | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-KN-014 | C/R/R | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-KN-015 | R/R/Ra | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| blackgate-armory | SKU-KN-016 | C/R/R | 3 | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| redline-auto-parts | EXP-0012 | C/C | — | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| vitalis-medical-supply | EXP-0139 | C/C | — | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| redline-auto-parts | EXP-0303 | C/C | — | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| redline-auto-parts | EXP-0304 | C/C | — | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| redline-auto-parts | EXP-0305 | C/C | — | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| redline-auto-parts | EXP-0306 | C/C | — | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| redline-auto-parts | EXP-0307 | C/C | — | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| redline-auto-parts | EXP-0308 | C/C | — | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| redline-auto-parts | EXP-0328 | C/C | — | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| redline-auto-parts | EXP-0329 | C/C | — | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| redline-auto-parts | EXP-0330 | C/C | — | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| haven-home | EXP-0772 | C/C | — | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| haven-home | EXP-0773 | C/C | — | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| stride-athletics | EXP-0903 | C/C | — | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| stride-athletics | EXP-0960 | C/C | — | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| stride-athletics | EXP-0961 | C/C | — | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| officepoint | EXP-1078 | C/C | — | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+| officepoint | EXP-1079 | C/C | — | confirm_local_stock_and_access | confirm_surviving_service_and_access | archive_only_not_supplier_inventory | reference_only | No |
+
+**GM ONLY — END**
+
+---
+
+## Signal Lost service and access
+
+Use the shared product ID for package, reference price, weight, terms and product identity. Confirm surviving service and access before any purchase. Reference quantities do not establish current stock. No automatic transfer to Dead Zone suppliers. A dash means no value was supplied. The consolidated source marks release pending. The retained service table is supplemented by the recovered contemporary retailer and Signal Lost access links above. The following category defaults are proposed pending verification.
+
+| Category | Core / Signal Lost | Basis |
+|---|---|---|
+| cold chain | C/Ra | Refrigerated or frozen at retail: obtainable in Core, but in Signal Lost only from a specific source with working refrigeration. |
+| durable general | C/C | Shelf-stable food, ordinary durable goods and consumer equipment: obtainable through ordinary channels in both eras. |
+| specialist power | C/Ra | Specialist, clinical or power equipment: ordinary in Core, in Signal Lost needs a specific source. |
+| facility specialist vehicle | R/Ra | Installed or commercial facility assets and specialist-body vehicles: authorization, allocation or an approved contact in Core (F17D restricted); a specific source in Signal Lost. |
+| ordinary vehicle | C/Ra | Ordinary road vehicles and trailers: sold commercially in Core; in Signal Lost only from a specific source. |
+
+### Cindrix Market
+
+#### SKU-0004 – SKU-0224
+
+| Product ID | Full era code | Signal Lost | Reference stock |
+|---|---|---|---|
+| SKU-0004 | C/R/Ra | R | 6 |
+| SKU-0008 | C/R/Ra | R | 6 |
+| SKU-0012 | R/R/Ra | R | 2 |
+| SKU-0016 | C/R/Ra | R | 6 |
+| SKU-0020 | C/Ra/U | Ra | 3 |
+| SKU-0024 | R/Ra/U | Ra | 2 |
+| SKU-0028 | C/C/R | C | 6 |
+| SKU-0032 | C/R/Ra | R | 6 |
+| SKU-0036 | C/C/C | C | 12 |
+| SKU-0040 | C/C/C | C | 12 |
+| SKU-0048 | R/R/Ra | R | 2 |
+| SKU-0052 | C/R/Ra | R | 3 |
+| SKU-0056 | C/R/Ra | R | 6 |
+| SKU-0060 | C/R/Ra | R | 3 |
+| SKU-0072 | C/R/Ra | R | 12 |
+| SKU-0076 | C/C/R | C | 12 |
+| SKU-0080 | C/R/Ra | R | 6 |
+| SKU-0084 | C/R/Ra | R | 12 |
+| SKU-0089 | C/C/R | C | 12 |
+| SKU-0090 | C/C/R | C | 12 |
+| SKU-0091 | C/C/R | C | 12 |
+| SKU-0097 | C/C/R | C | 12 |
+| SKU-0098 | C/C/R | C | 12 |
+| SKU-0099 | C/C/R | C | 12 |
+| SKU-0101 | C/C/C | C | 12 |
+| SKU-0102 | C/C/C | C | 12 |
+| SKU-0103 | C/C/C | C | 12 |
+| SKU-0105 | C/C/C | C | 12 |
+| SKU-0106 | C/C/C | C | 12 |
+| SKU-0107 | C/C/C | C | 12 |
+| SKU-0109 | C/C/R | C | 12 |
+| SKU-0110 | C/C/R | C | 12 |
+| SKU-0111 | C/C/R | C | 12 |
+| SKU-0220 | C/R/Ra | R | 6 |
+| SKU-0224 | R/R/Ra | R | 2 |
+
+#### SKU-0228 – SKU-0368
+
+| Product ID | Full era code | Signal Lost | Reference stock |
+|---|---|---|---|
+| SKU-0228 | C/R/Ra | R | 12 |
+| SKU-0232 | C/R/Ra | R | 12 |
+| SKU-0236 | C/R/Ra | R | 12 |
+| SKU-0240 | R/R/Ra | R | 2 |
+| SKU-0244 | C/R/Ra | R | 12 |
+| SKU-0248 | C/R/Ra | R | 6 |
+| SKU-0256 | C/R/Ra | R | 12 |
+| SKU-0257 | C/R/Ra | R | 12 |
+| SKU-0258 | C/R/Ra | R | 12 |
+| SKU-0259 | C/R/Ra | R | 12 |
+| SKU-0264 | C/C/R | C | 12 |
+| SKU-0268 | C/C/R | C | 6 |
+| SKU-0272 | C/C/R | C | 3 |
+| SKU-0276 | C/C/R | C | 6 |
+| SKU-0280 | C/C/R | C | 6 |
+| SKU-0284 | C/C/R | C | 12 |
+| SKU-0288 | C/C/R | C | 12 |
+| SKU-0292 | C/C/R | C | 12 |
+| SKU-0296 | C/R/Ra | R | 6 |
+| SKU-0300 | C/R/Ra | R | 3 |
+| SKU-0304 | C/C/R | C | 6 |
+| SKU-0308 | C/R/Ra | R | 12 |
+| SKU-0312 | C/R/Ra | R | 12 |
+| SKU-0316 | C/C/R | C | 12 |
+| SKU-0320 | C/C/R | C | 12 |
+| SKU-0324 | C/Ra/U | Ra | 3 |
+| SKU-0332 | C/C/R | C | 12 |
+| SKU-0336 | C/C/R | C | 6 |
+| SKU-0340 | C/C/R | C | 6 |
+| SKU-0344 | C/C/R | C | 6 |
+| SKU-0348 | C/C/R | C | 6 |
+| SKU-0352 | C/C/C | C | 6 |
+| SKU-0360 | C/C/R | C | 6 |
+| SKU-0364 | C/C/R | C | 12 |
+| SKU-0368 | C/C/R | C | 12 |
+
+#### SKU-0372 – SKU-EQ-013
+
+| Product ID | Full era code | Signal Lost | Reference stock |
+|---|---|---|---|
+| SKU-0372 | C/C/R | C | 12 |
+| SKU-0376 | C/R/Ra | R | 6 |
+| SKU-0518 | C/R/Ra | R | 3 |
+| SKU-0522 | C/R/Ra | R | 3 |
+| SKU-0526 | C/R/Ra | R | 6 |
+| SKU-0530 | C/R/Ra | R | 3 |
+| SKU-0534 | C/R/Ra | R | 6 |
+| SKU-0538 | R/R/Ra | R | 2 |
+| SKU-0542 | R/R/Ra | R | 2 |
+| SKU-0546 | C/R/Ra | R | 6 |
+| SKU-0550 | C/C/C | C | 12 |
+| SKU-0554 | R/Ra/U | Ra | 2 |
+| SKU-0558 | C/C/C | C | 6 |
+| SKU-0559 | C/C/C | C | 12 |
+| SKU-0560 | C/C/C | C | 12 |
+| SKU-0561 | C/C/C | C | 12 |
+| SKU-0563 | C/C/C | C | 3 |
+| SKU-0564 | C/C/C | C | 3 |
+| SKU-0565 | C/C/C | C | 3 |
+| TL-0115 | C/R/Ra | R | 8 |
+| TL-0116 | C/R/Ra | R | 8 |
+| TL-0117 | C/R/Ra | R | 8 |
+| TL-0118 | C/R/Ra | R | 8 |
+| TL-0120 | C/R/Ra | R | 8 |
+| TL-0121 | C/R/Ra | R | 8 |
+| TL-0122 | C/R/Ra | R | 8 |
+| TL-0123 | C/R/Ra | R | 8 |
+| TL-0124 | C/R/Ra | R | 8 |
+| SKU-EQ-005 | C/Ra/U | Ra | 3 |
+| SKU-EQ-006 | R/Ra/U | Ra | 3 |
+| SKU-EQ-009 | C/C/C | C | 3 |
+| SKU-EQ-010 | C/C/C | C | 3 |
+| SKU-EQ-011 | R/R/Ra | R | 3 |
+| SKU-EQ-012 | R/R/Ra | R | 3 |
+| SKU-EQ-013 | C/R/Ra | R | 3 |
+
+#### SKU-EQ-015 – SKU-EQ-072
+
+| Product ID | Full era code | Signal Lost | Reference stock |
+|---|---|---|---|
+| SKU-EQ-015 | C/R/Ra | R | 3 |
+| SKU-EQ-019 | C/C/R | C | 3 |
+| SKU-EQ-020 | C/R/Ra | R | 3 |
+| SKU-EQ-022 | R/R/R | R | 3 |
+| SKU-EQ-023 | C/C/R | C | 3 |
+| SKU-EQ-024 | C/C/R | C | 3 |
+| SKU-EQ-026 | C/C/C | C | 3 |
+| SKU-EQ-027 | C/C/C | C | 3 |
+| SKU-EQ-028 | C/C/R | C | 3 |
+| SKU-EQ-031 | C/C/R | C | 3 |
+| SKU-EQ-032 | C/C/R | C | 3 |
+| SKU-EQ-033 | C/C/R | C | 3 |
+| SKU-EQ-035 | C/C/R | C | 3 |
+| SKU-EQ-037 | C/C/R | C | 3 |
+| SKU-EQ-038 | C/C/R | C | 3 |
+| SKU-EQ-039 | C/R/Ra | R | 3 |
+| SKU-EQ-043 | C/C/R | C | 3 |
+| SKU-EQ-044 | C/C/R | C | 3 |
+| SKU-EQ-046 | C/C/R | C | 3 |
+| SKU-EQ-047 | C/C/R | C | 3 |
+| SKU-EQ-048 | C/C/R | C | 3 |
+| SKU-EQ-054 | R/R/Ra | R | 3 |
+| SKU-EQ-056 | R/R/Ra | R | 3 |
+| SKU-EQ-057 | C/R/Ra | R | 3 |
+| SKU-EQ-058 | C/R/Ra | R | 3 |
+| SKU-EQ-059 | C/R/Ra | R | 3 |
+| SKU-EQ-060 | R/R/Ra | R | 3 |
+| SKU-EQ-061 | C/R/Ra | R | 3 |
+| SKU-EQ-062 | C/R/Ra | R | 3 |
+| SKU-EQ-063 | R/R/Ra | R | 3 |
+| SKU-EQ-064 | C/R/Ra | R | 3 |
+| SKU-EQ-065 | C/R/Ra | R | 3 |
+| SKU-EQ-066 | C/C/R | C | 3 |
+| SKU-EQ-071 | C/C/R | C | 3 |
+| SKU-EQ-072 | C/C/R | C | 3 |
+
+#### SKU-EQ-073 – SKU-EQ-140
+
+| Product ID | Full era code | Signal Lost | Reference stock |
+|---|---|---|---|
+| SKU-EQ-073 | C/C/R | C | 3 |
+| SKU-EQ-076 | C/C/R | C | 3 |
+| SKU-EQ-080 | C/C/R | C | 3 |
+| SKU-EQ-083 | C/C/R | C | 3 |
+| SKU-EQ-085 | C/C/R | C | 3 |
+| SKU-EQ-086 | C/C/R | C | 3 |
+| SKU-EQ-087 | C/C/R | C | 3 |
+| SKU-EQ-088 | C/C/C | C | 3 |
+| SKU-EQ-090 | C/C/R | C | 3 |
+| SKU-EQ-091 | C/C/R | C | 3 |
+| SKU-EQ-092 | C/C/R | C | 3 |
+| SKU-EQ-093 | C/C/R | C | 3 |
+| SKU-EQ-101 | C/C/C | C | 3 |
+| SKU-EQ-108 | C/C/C | C | 3 |
+| SKU-EQ-109 | C/R/Ra | R | 3 |
+| SKU-EQ-110 | C/R/Ra | R | 1 |
+| SKU-EQ-111 | C/R/Ra | R | 1 |
+| SKU-EQ-112 | C/R/Ra | R | 3 |
+| SKU-EQ-113 | C/R/Ra | R | 1 |
+| SKU-EQ-116 | C/C/C | C | 1 |
+| SKU-EQ-117 | C/R/R | R | 1 |
+| SKU-EQ-119 | R/C/C | C | 1 |
+| SKU-EQ-122 | C/C/C | C | 3 |
+| SKU-EQ-123 | C/C/C | C | 1 |
+| SKU-EQ-125 | C/C/C | C | 3 |
+| SKU-EQ-129 | C/C/C | C | 3 |
+| SKU-EQ-131 | C/R/Ra | R | 3 |
+| SKU-EQ-132 | C/R/Ra | R | 3 |
+| SKU-EQ-134 | C/R/Ra | R | 3 |
+| SKU-EQ-135 | R/R/Ra | R | 3 |
+| SKU-EQ-136 | R/R/Ra | R | 3 |
+| SKU-EQ-137 | C/R/Ra | R | 3 |
+| SKU-EQ-138 | C/C/C | C | 3 |
+| SKU-EQ-139 | R/Ra/U | Ra | 3 |
+| SKU-EQ-140 | C/C/C | C | 3 |
+
+#### SKU-EQ-141 – SKU-EQ-144
+
+| Product ID | Full era code | Signal Lost | Reference stock |
+|---|---|---|---|
+| SKU-EQ-141 | C/C/C | C | 3 |
+| SKU-EQ-142 | C/C/C | C | 3 |
+| SKU-EQ-143 | C/C/C | C | 3 |
+| SKU-EQ-144 | C/R/Ra | R | 3 |
+
+
+### Ironfield Supply
+
+#### SKU-0061 – SKU-0153
+
+| Product ID | Full era code | Signal Lost | Reference stock |
+|---|---|---|---|
+| SKU-0061 | C/R/Ra | R | 12 |
+| SKU-0062 | C/R/Ra | R | 6 |
+| SKU-0063 | C/R/Ra | R | 6 |
+| SKU-0065 | C/R/Ra | R | 6 |
+| SKU-0066 | C/R/Ra | R | 6 |
+| SKU-0067 | C/R/Ra | R | 6 |
+| SKU-0088 | R/R/R | R | 2 |
+| SKU-0113 | C/C/R | C | 12 |
+| SKU-0114 | C/C/R | C | 12 |
+| SKU-0115 | C/C/R | C | 12 |
+| SKU-0117 | C/C/R | C | 12 |
+| SKU-0118 | C/C/R | C | 12 |
+| SKU-0119 | C/C/R | C | 12 |
+| SKU-0121 | C/C/R | C | 12 |
+| SKU-0122 | C/C/R | C | 12 |
+| SKU-0123 | C/C/R | C | 12 |
+| SKU-0125 | C/C/R | C | 12 |
+| SKU-0126 | C/C/R | C | 6 |
+| SKU-0127 | C/C/R | C | 6 |
+| SKU-0129 | C/C/R | C | 12 |
+| SKU-0130 | C/C/R | C | 12 |
+| SKU-0131 | C/C/R | C | 12 |
+| SKU-0137 | C/C/R | C | 12 |
+| SKU-0138 | C/C/R | C | 12 |
+| SKU-0139 | C/C/R | C | 12 |
+| SKU-0141 | C/C/R | C | 6 |
+| SKU-0142 | C/C/R | C | 6 |
+| SKU-0143 | C/C/R | C | 6 |
+| SKU-0145 | C/C/R | C | 12 |
+| SKU-0146 | C/C/R | C | 12 |
+| SKU-0147 | C/C/R | C | 12 |
+| SKU-0149 | C/C/R | C | 12 |
+| SKU-0150 | C/C/R | C | 12 |
+| SKU-0151 | C/C/R | C | 6 |
+| SKU-0153 | C/R/Ra | R | 12 |
+
+#### SKU-0154 – SKU-0211
+
+| Product ID | Full era code | Signal Lost | Reference stock |
+|---|---|---|---|
+| SKU-0154 | C/R/Ra | R | 12 |
+| SKU-0155 | C/R/Ra | R | 12 |
+| SKU-0157 | C/R/Ra | R | 6 |
+| SKU-0158 | C/R/Ra | R | 6 |
+| SKU-0159 | C/R/Ra | R | 6 |
+| SKU-0161 | C/C/R | C | 12 |
+| SKU-0162 | C/C/R | C | 12 |
+| SKU-0163 | C/C/R | C | 6 |
+| SKU-0165 | C/R/Ra | R | 6 |
+| SKU-0166 | C/R/Ra | R | 6 |
+| SKU-0167 | C/R/Ra | R | 3 |
+| SKU-0169 | C/C/R | C | 12 |
+| SKU-0170 | C/C/R | C | 12 |
+| SKU-0171 | C/C/R | C | 6 |
+| SKU-0173 | C/C/R | C | 12 |
+| SKU-0174 | C/C/R | C | 12 |
+| SKU-0175 | C/C/R | C | 12 |
+| SKU-0177 | C/C/R | C | 12 |
+| SKU-0178 | C/C/R | C | 12 |
+| SKU-0179 | C/C/R | C | 12 |
+| SKU-0181 | C/C/R | C | 12 |
+| SKU-0182 | C/C/R | C | 12 |
+| SKU-0183 | C/C/R | C | 12 |
+| SKU-0185 | C/C/R | C | 12 |
+| SKU-0186 | C/C/R | C | 12 |
+| SKU-0187 | C/C/R | C | 12 |
+| SKU-0189 | C/C/R | C | 12 |
+| SKU-0190 | C/C/R | C | 12 |
+| SKU-0191 | C/C/R | C | 12 |
+| SKU-0201 | C/C/R | C | 12 |
+| SKU-0202 | C/C/R | C | 6 |
+| SKU-0203 | C/C/R | C | 6 |
+| SKU-0209 | C/C/R | C | 6 |
+| SKU-0210 | C/C/R | C | 3 |
+| SKU-0211 | C/C/R | C | 3 |
+
+#### SKU-0213 – SKU-0460
+
+| Product ID | Full era code | Signal Lost | Reference stock |
+|---|---|---|---|
+| SKU-0213 | R/R/Ra | R | 2 |
+| SKU-0214 | R/R/Ra | R | 2 |
+| SKU-0215 | R/R/Ra | R | 2 |
+| SKU-0356 | C/R/R | R | 12 |
+| SKU-0428 | C/C/C | C | 1 |
+| SKU-0429 | C/C/C | C | 1 |
+| SKU-0430 | C/C/C | C | 1 |
+| SKU-0432 | C/R/Ra | R | 1 |
+| SKU-0433 | C/R/Ra | R | 1 |
+| SKU-0434 | C/R/Ra | R | 1 |
+| SKU-0436 | C/R/Ra | R | 1 |
+| SKU-0437 | C/R/Ra | R | 1 |
+| SKU-0438 | C/R/Ra | R | 1 |
+| SKU-0439 | C/R/Ra | R | 1 |
+| SKU-0440 | C/R/Ra | R | 1 |
+| SKU-0441 | C/R/Ra | R | 1 |
+| SKU-0442 | C/R/Ra | R | 1 |
+| SKU-0443 | C/R/Ra | R | 1 |
+| SKU-0444 | C/R/Ra | R | 1 |
+| SKU-0445 | C/R/Ra | R | 1 |
+| SKU-0446 | C/R/Ra | R | 1 |
+| SKU-0447 | C/R/Ra | R | 1 |
+| SKU-0448 | C/R/Ra | R | 1 |
+| SKU-0449 | C/R/Ra | R | 1 |
+| SKU-0450 | C/R/Ra | R | 1 |
+| SKU-0451 | C/R/Ra | R | 1 |
+| SKU-0452 | C/R/Ra | R | 1 |
+| SKU-0453 | C/R/Ra | R | 1 |
+| SKU-0454 | C/R/Ra | R | 1 |
+| SKU-0455 | C/R/Ra | R | 1 |
+| SKU-0456 | C/R/Ra | R | 1 |
+| SKU-0457 | C/R/Ra | R | 1 |
+| SKU-0458 | C/R/Ra | R | 1 |
+| SKU-0459 | C/R/Ra | R | 1 |
+| SKU-0460 | C/C/C | C | 1 |
+
+#### SKU-0461 – TL-0013
+
+| Product ID | Full era code | Signal Lost | Reference stock |
+|---|---|---|---|
+| SKU-0461 | C/C/C | C | 1 |
+| SKU-0462 | C/C/C | C | 1 |
+| SKU-0464 | C/R/R | R | 1 |
+| SKU-0465 | C/R/R | R | 1 |
+| SKU-0466 | C/R/R | R | 1 |
+| SKU-0467 | C/R/R | R | 1 |
+| SKU-0478 | C/C/C | C | 6 |
+| SKU-0482 | C/C/C | C | 6 |
+| SKU-0486 | C/C/C | C | 6 |
+| SKU-0490 | C/C/C | C | 3 |
+| SKU-0494 | C/C/C | C | 12 |
+| SKU-0498 | C/C/C | C | 6 |
+| SKU-0502 | C/R/Ra | R | 6 |
+| SKU-0506 | C/C/C | C | 6 |
+| SKU-0510 | C/C/C | C | 6 |
+| SKU-0514 | C/C/C | C | 12 |
+| SKU-0566 | C/C/C | C | 12 |
+| SKU-0567 | C/C/C | C | 12 |
+| SKU-0568 | C/C/C | C | 6 |
+| SKU-0573 | C/R/Ra | R | 3 |
+| SKU-0574 | C/R/Ra | R | 3 |
+| SKU-0575 | C/R/Ra | R | 3 |
+| TL-0001 | C/R/Ra | R | 8 |
+| TL-0002 | C/R/Ra | R | 8 |
+| TL-0003 | C/R/Ra | R | 8 |
+| TL-0004 | C/R/Ra | R | 8 |
+| TL-0005 | C/R/Ra | R | 8 |
+| TL-0006 | C/R/Ra | R | 8 |
+| TL-0007 | C/R/Ra | R | 8 |
+| TL-0008 | C/R/Ra | R | 8 |
+| TL-0009 | C/R/Ra | R | 8 |
+| TL-0010 | C/R/Ra | R | 8 |
+| TL-0011 | C/R/Ra | R | 8 |
+| TL-0012 | C/R/Ra | R | 8 |
+| TL-0013 | C/R/Ra | R | 8 |
+
+#### TL-0014 – TL-0050
+
+| Product ID | Full era code | Signal Lost | Reference stock |
+|---|---|---|---|
+| TL-0014 | C/R/Ra | R | 8 |
+| TL-0015 | C/R/Ra | R | 8 |
+| TL-0016 | C/R/Ra | R | 8 |
+| TL-0017 | C/R/Ra | R | 8 |
+| TL-0018 | C/R/Ra | R | 8 |
+| TL-0019 | C/R/Ra | R | 8 |
+| TL-0020 | C/R/Ra | R | 8 |
+| TL-0022 | C/R/Ra | R | 8 |
+| TL-0023 | C/R/Ra | R | 8 |
+| TL-0025 | C/R/Ra | R | 8 |
+| TL-0026 | C/R/Ra | R | 8 |
+| TL-0027 | C/R/Ra | R | 8 |
+| TL-0028 | C/R/Ra | R | 8 |
+| TL-0029 | C/R/Ra | R | 8 |
+| TL-0030 | C/R/Ra | R | 8 |
+| TL-0031 | C/R/Ra | R | 8 |
+| TL-0032 | C/R/Ra | R | 8 |
+| TL-0033 | C/R/Ra | R | 8 |
+| TL-0034 | C/R/Ra | R | 4 |
+| TL-0035 | C/R/Ra | R | 8 |
+| TL-0036 | C/R/Ra | R | 8 |
+| TL-0037 | C/R/Ra | R | 4 |
+| TL-0038 | C/R/Ra | R | 8 |
+| TL-0039 | C/R/Ra | R | 8 |
+| TL-0040 | C/R/Ra | R | 8 |
+| TL-0041 | C/R/Ra | R | 8 |
+| TL-0042 | C/R/Ra | R | 8 |
+| TL-0043 | C/R/Ra | R | 8 |
+| TL-0044 | C/R/Ra | R | 8 |
+| TL-0045 | C/R/Ra | R | 8 |
+| TL-0046 | C/R/Ra | R | 8 |
+| TL-0047 | C/R/Ra | R | 8 |
+| TL-0048 | C/R/Ra | R | 8 |
+| TL-0049 | C/R/Ra | R | 8 |
+| TL-0050 | C/R/Ra | R | 8 |
+
+#### SKU-EQ-016 – SKU-EQ-145
+
+| Product ID | Full era code | Signal Lost | Reference stock |
+|---|---|---|---|
+| SKU-EQ-016 | C/R/Ra | R | 3 |
+| SKU-EQ-030 | C/C/R | C | 3 |
+| SKU-EQ-036 | C/C/R | C | 3 |
+| SKU-EQ-040 | C/R/Ra | R | 3 |
+| SKU-EQ-041 | C/C/R | C | 3 |
+| SKU-EQ-042 | C/R/Ra | R | 3 |
+| SKU-EQ-051 | C/C/R | C | 3 |
+| SKU-EQ-053 | C/C/R | C | 3 |
+| SKU-EQ-075 | C/R/Ra | R | 3 |
+| SKU-EQ-084 | C/C/R | C | 3 |
+| SKU-EQ-115 | C/R/Ra | R | 1 |
+| SKU-EQ-145 | C/R/Ra | R | 3 |
+| SKU-EQ-146 | C/C/C | C | 3 |
+
+
+### Sentinel Supply Co.
+
+#### SKU-0033 – SKU-0245
+
+| Product ID | Full era code | Signal Lost | Reference stock |
+|---|---|---|---|
+| SKU-0033 | C/C/C | C | 12 |
+| SKU-0034 | C/C/C | C | 12 |
+| SKU-0035 | C/C/C | C | 12 |
+| SKU-0037 | C/C/C | C | 12 |
+| SKU-0038 | C/C/C | C | 12 |
+| SKU-0039 | C/C/C | C | 12 |
+| SKU-0041 | R/R/Ra | R | 2 |
+| SKU-0042 | R/R/Ra | R | 2 |
+| SKU-0043 | R/R/Ra | R | 2 |
+| SKU-0044 | R/R/Ra | R | 2 |
+| SKU-0045 | R/R/Ra | R | 2 |
+| SKU-0046 | R/R/Ra | R | 2 |
+| SKU-0047 | R/R/Ra | R | 2 |
+| SKU-0217 | C/R/Ra | R | 12 |
+| SKU-0218 | C/R/Ra | R | 12 |
+| SKU-0219 | C/R/Ra | R | 6 |
+| SKU-0221 | R/R/Ra | R | 2 |
+| SKU-0222 | R/R/Ra | R | 2 |
+| SKU-0223 | R/R/Ra | R | 2 |
+| SKU-0225 | C/R/Ra | R | 12 |
+| SKU-0226 | C/R/Ra | R | 12 |
+| SKU-0227 | C/R/Ra | R | 12 |
+| SKU-0229 | C/R/Ra | R | 12 |
+| SKU-0230 | C/R/Ra | R | 12 |
+| SKU-0231 | C/R/Ra | R | 12 |
+| SKU-0233 | C/R/Ra | R | 12 |
+| SKU-0234 | C/R/Ra | R | 12 |
+| SKU-0235 | C/R/Ra | R | 12 |
+| SKU-0237 | R/R/Ra | R | 2 |
+| SKU-0238 | R/R/Ra | R | 2 |
+| SKU-0239 | R/R/Ra | R | 2 |
+| SKU-0241 | C/R/Ra | R | 12 |
+| SKU-0242 | C/R/Ra | R | 12 |
+| SKU-0243 | C/R/Ra | R | 12 |
+| SKU-0245 | C/R/Ra | R | 12 |
+
+#### SKU-0246 – SKU-0387
+
+| Product ID | Full era code | Signal Lost | Reference stock |
+|---|---|---|---|
+| SKU-0246 | C/R/Ra | R | 12 |
+| SKU-0247 | C/R/Ra | R | 12 |
+| SKU-0249 | R/R/Ra | R | 2 |
+| SKU-0250 | R/R/Ra | R | 2 |
+| SKU-0251 | R/R/Ra | R | 2 |
+| SKU-0252 | R/R/Ra | R | 2 |
+| SKU-0253 | C/R/Ra | R | 12 |
+| SKU-0254 | C/R/Ra | R | 12 |
+| SKU-0255 | C/R/Ra | R | 12 |
+| SKU-0357 | C/C/R | C | 6 |
+| SKU-0358 | C/C/R | C | 6 |
+| SKU-0359 | C/C/R | C | 6 |
+| SKU-0361 | C/C/R | C | 12 |
+| SKU-0362 | C/C/R | C | 12 |
+| SKU-0363 | C/C/R | C | 12 |
+| SKU-0365 | C/C/R | C | 12 |
+| SKU-0366 | C/C/R | C | 12 |
+| SKU-0367 | C/C/R | C | 12 |
+| SKU-0369 | C/C/R | C | 12 |
+| SKU-0370 | C/C/R | C | 12 |
+| SKU-0371 | C/C/R | C | 12 |
+| SKU-0373 | C/R/Ra | R | 12 |
+| SKU-0374 | C/R/Ra | R | 6 |
+| SKU-0375 | C/R/Ra | R | 6 |
+| SKU-0377 | R/R/Ra | R | 2 |
+| SKU-0378 | R/R/Ra | R | 2 |
+| SKU-0379 | R/R/Ra | R | 2 |
+| SKU-0380 | R/R/Ra | R | 2 |
+| SKU-0381 | R/R/Ra | R | 2 |
+| SKU-0382 | R/R/Ra | R | 2 |
+| SKU-0383 | R/R/Ra | R | 2 |
+| SKU-0384 | R/R/Ra | R | 2 |
+| SKU-0385 | R/R/Ra | R | 2 |
+| SKU-0386 | R/R/Ra | R | 2 |
+| SKU-0387 | R/R/Ra | R | 2 |
+
+#### SKU-0388 – SKU-EQ-097
+
+| Product ID | Full era code | Signal Lost | Reference stock |
+|---|---|---|---|
+| SKU-0388 | R/R/Ra | R | 2 |
+| SKU-0400 | C/C/C | C | 3 |
+| SKU-0401 | C/C/C | C | 3 |
+| SKU-0402 | C/C/C | C | 3 |
+| SKU-0403 | C/C/C | C | 3 |
+| SKU-0570 | C/R/Ra | R | 12 |
+| SKU-0571 | C/R/Ra | R | 6 |
+| SKU-0572 | C/R/Ra | R | 6 |
+| TL-0093 | C/R/Ra | R | 8 |
+| TL-0094 | C/R/Ra | R | 8 |
+| TL-0096 | C/R/Ra | R | 8 |
+| TL-0097 | C/R/Ra | R | 8 |
+| TL-0098 | C/R/Ra | R | 8 |
+| TL-0099 | C/R/Ra | R | 8 |
+| TL-0100 | C/R/Ra | R | 8 |
+| TL-0101 | C/R/Ra | R | 8 |
+| TL-0102 | C/R/Ra | R | 8 |
+| TL-0103 | C/R/Ra | R | 8 |
+| TL-0104 | C/R/Ra | R | 8 |
+| SKU-EQ-055 | C/R/Ra | R | 3 |
+| SKU-EQ-094 | C/R/Ra | R | 3 |
+| SKU-EQ-095 | R/R/Ra | R | 3 |
+| SKU-EQ-096 | R/R/Ra | R | 3 |
+| SKU-EQ-097 | R/R/Ra | R | 3 |
+
+
+### CircuitPoint
+
+#### SKU-0001 – SKU-0070
+
+| Product ID | Full era code | Signal Lost | Reference stock |
+|---|---|---|---|
+| SKU-0001 | C/R/Ra | R | 12 |
+| SKU-0002 | C/R/Ra | R | 6 |
+| SKU-0003 | C/R/Ra | R | 6 |
+| SKU-0005 | C/R/Ra | R | 6 |
+| SKU-0006 | C/R/Ra | R | 6 |
+| SKU-0007 | C/R/Ra | R | 6 |
+| SKU-0009 | R/R/Ra | R | 2 |
+| SKU-0010 | R/R/Ra | R | 2 |
+| SKU-0011 | R/R/Ra | R | 2 |
+| SKU-0013 | C/R/Ra | R | 6 |
+| SKU-0014 | C/R/Ra | R | 6 |
+| SKU-0015 | C/R/Ra | R | 6 |
+| SKU-0017 | C/Ra/U | Ra | 6 |
+| SKU-0018 | C/Ra/U | Ra | 3 |
+| SKU-0019 | C/Ra/U | Ra | 3 |
+| SKU-0021 | R/Ra/U | Ra | 2 |
+| SKU-0022 | R/Ra/U | Ra | 2 |
+| SKU-0023 | R/Ra/U | Ra | 2 |
+| SKU-0025 | C/C/R | C | 12 |
+| SKU-0026 | C/C/R | C | 6 |
+| SKU-0027 | C/C/R | C | 6 |
+| SKU-0029 | C/R/Ra | R | 12 |
+| SKU-0030 | C/R/Ra | R | 6 |
+| SKU-0031 | C/R/Ra | R | 6 |
+| SKU-0049 | C/R/Ra | R | 3 |
+| SKU-0050 | C/R/Ra | R | 3 |
+| SKU-0051 | C/R/Ra | R | 3 |
+| SKU-0053 | C/R/Ra | R | 6 |
+| SKU-0054 | C/R/Ra | R | 6 |
+| SKU-0055 | C/R/Ra | R | 6 |
+| SKU-0057 | C/R/Ra | R | 3 |
+| SKU-0058 | C/R/Ra | R | 3 |
+| SKU-0059 | C/R/Ra | R | 3 |
+| SKU-0069 | C/R/Ra | R | 12 |
+| SKU-0070 | C/R/Ra | R | 12 |
+
+#### SKU-0071 – SKU-0547
+
+| Product ID | Full era code | Signal Lost | Reference stock |
+|---|---|---|---|
+| SKU-0071 | C/R/Ra | R | 12 |
+| SKU-0073 | C/C/R | C | 12 |
+| SKU-0074 | C/C/R | C | 12 |
+| SKU-0075 | C/C/R | C | 12 |
+| SKU-0077 | C/R/Ra | R | 12 |
+| SKU-0078 | C/R/Ra | R | 12 |
+| SKU-0079 | C/R/Ra | R | 6 |
+| SKU-0081 | C/R/Ra | R | 12 |
+| SKU-0082 | C/R/Ra | R | 12 |
+| SKU-0083 | C/R/Ra | R | 12 |
+| SKU-0515 | C/R/Ra | R | 3 |
+| SKU-0516 | C/R/Ra | R | 3 |
+| SKU-0517 | C/R/Ra | R | 3 |
+| SKU-0519 | C/R/Ra | R | 6 |
+| SKU-0520 | C/R/Ra | R | 3 |
+| SKU-0521 | C/R/Ra | R | 3 |
+| SKU-0523 | C/R/Ra | R | 6 |
+| SKU-0524 | C/R/Ra | R | 6 |
+| SKU-0525 | C/R/Ra | R | 6 |
+| SKU-0527 | C/R/Ra | R | 3 |
+| SKU-0528 | C/R/Ra | R | 3 |
+| SKU-0529 | C/R/Ra | R | 3 |
+| SKU-0531 | C/R/Ra | R | 12 |
+| SKU-0532 | C/R/Ra | R | 6 |
+| SKU-0533 | C/R/Ra | R | 6 |
+| SKU-0535 | R/R/Ra | R | 2 |
+| SKU-0536 | R/R/Ra | R | 2 |
+| SKU-0537 | R/R/Ra | R | 2 |
+| SKU-0539 | R/R/Ra | R | 2 |
+| SKU-0540 | R/R/Ra | R | 2 |
+| SKU-0541 | R/R/Ra | R | 2 |
+| SKU-0543 | C/R/Ra | R | 12 |
+| SKU-0544 | C/R/Ra | R | 12 |
+| SKU-0545 | C/R/Ra | R | 12 |
+| SKU-0547 | C/C/C | C | 12 |
+
+#### SKU-0548 – SKU-EQ-130
+
+| Product ID | Full era code | Signal Lost | Reference stock |
+|---|---|---|---|
+| SKU-0548 | C/C/C | C | 12 |
+| SKU-0549 | C/C/C | C | 12 |
+| SKU-0551 | R/Ra/U | Ra | 2 |
+| SKU-0552 | R/Ra/U | Ra | 2 |
+| SKU-0553 | R/Ra/U | Ra | 2 |
+| SKU-0555 | C/C/C | C | 12 |
+| SKU-0556 | C/C/C | C | 12 |
+| SKU-0557 | C/C/C | C | 6 |
+| TL-0079 | C/R/Ra | R | 8 |
+| TL-0080 | C/R/Ra | R | 8 |
+| TL-0081 | C/R/Ra | R | 8 |
+| TL-0082 | C/R/Ra | R | 8 |
+| TL-0083 | C/R/Ra | R | 8 |
+| TL-0084 | C/R/Ra | R | 8 |
+| TL-0085 | C/R/Ra | R | 8 |
+| TL-0086 | C/R/Ra | R | 8 |
+| TL-0087 | C/R/Ra | R | 8 |
+| TL-0088 | C/R/Ra | R | 8 |
+| TL-0089 | C/R/Ra | R | 8 |
+| TL-0090 | C/R/Ra | R | 8 |
+| TL-0091 | C/R/Ra | R | 8 |
+| TL-0092 | C/R/Ra | R | 8 |
+| SKU-EQ-001 | C/R/Ra | R | 3 |
+| SKU-EQ-002 | C/R/Ra | R | 3 |
+| SKU-EQ-003 | R/R/Ra | R | 3 |
+| SKU-EQ-004 | C/R/Ra | R | 3 |
+| SKU-EQ-007 | C/C/R | C | 3 |
+| SKU-EQ-008 | C/R/Ra | R | 3 |
+| SKU-EQ-014 | C/R/Ra | R | 3 |
+| SKU-EQ-017 | C/R/Ra | R | 3 |
+| SKU-EQ-018 | C/R/Ra | R | 3 |
+| SKU-EQ-021 | C/R/Ra | R | 3 |
+| SKU-EQ-025 | C/C/R | C | 3 |
+| SKU-EQ-081 | C/Ra/U | Ra | 3 |
+| SKU-EQ-130 | C/R/Ra | R | 3 |
+
+#### SKU-EQ-133 – SKU-EQ-133
+
+| Product ID | Full era code | Signal Lost | Reference stock |
+|---|---|---|---|
+| SKU-EQ-133 | C/R/Ra | R | 3 |
+
+
+### Harvest & Homestead
+
+#### SKU-0064 – SKU-0473
+
+| Product ID | Full era code | Signal Lost | Reference stock |
+|---|---|---|---|
+| SKU-0064 | C/R/Ra | R | 6 |
+| SKU-0068 | C/R/Ra | R | 6 |
+| SKU-0085 | R/R/R | R | 2 |
+| SKU-0086 | R/R/R | R | 2 |
+| SKU-0087 | R/R/R | R | 2 |
+| SKU-0116 | C/C/R | C | 12 |
+| SKU-0120 | C/C/R | C | 12 |
+| SKU-0124 | C/C/R | C | 6 |
+| SKU-0128 | C/C/R | C | 6 |
+| SKU-0132 | C/C/R | C | 12 |
+| SKU-0140 | C/C/R | C | 6 |
+| SKU-0144 | C/C/R | C | 6 |
+| SKU-0148 | C/C/R | C | 12 |
+| SKU-0152 | C/C/R | C | 6 |
+| SKU-0156 | C/R/Ra | R | 12 |
+| SKU-0160 | C/R/Ra | R | 6 |
+| SKU-0164 | C/C/R | C | 6 |
+| SKU-0168 | C/R/Ra | R | 3 |
+| SKU-0172 | C/C/R | C | 6 |
+| SKU-0176 | C/C/R | C | 12 |
+| SKU-0180 | C/C/R | C | 12 |
+| SKU-0184 | C/C/R | C | 12 |
+| SKU-0188 | C/C/R | C | 12 |
+| SKU-0192 | C/C/R | C | 12 |
+| SKU-0204 | C/C/R | C | 6 |
+| SKU-0212 | C/C/R | C | 3 |
+| SKU-0216 | R/R/Ra | R | 2 |
+| SKU-0353 | C/R/R | R | 12 |
+| SKU-0354 | C/R/R | R | 12 |
+| SKU-0355 | C/R/R | R | 12 |
+| SKU-0431 | C/C/C | C | 1 |
+| SKU-0435 | C/R/Ra | R | 1 |
+| SKU-0463 | C/C/C | C | 1 |
+| SKU-0472 | R/C/C | C | 2 |
+| SKU-0473 | R/C/C | C | 2 |
+
+#### SKU-0474 – TL-0053
+
+| Product ID | Full era code | Signal Lost | Reference stock |
+|---|---|---|---|
+| SKU-0474 | R/C/C | C | 2 |
+| SKU-0475 | C/C/C | C | 12 |
+| SKU-0476 | C/C/C | C | 6 |
+| SKU-0477 | C/C/C | C | 6 |
+| SKU-0479 | C/C/C | C | 12 |
+| SKU-0480 | C/C/C | C | 12 |
+| SKU-0481 | C/C/C | C | 6 |
+| SKU-0483 | C/C/C | C | 6 |
+| SKU-0484 | C/C/C | C | 6 |
+| SKU-0485 | C/C/C | C | 6 |
+| SKU-0487 | C/C/C | C | 6 |
+| SKU-0488 | C/C/C | C | 3 |
+| SKU-0489 | C/C/C | C | 3 |
+| SKU-0491 | C/C/C | C | 12 |
+| SKU-0492 | C/C/C | C | 12 |
+| SKU-0493 | C/C/C | C | 12 |
+| SKU-0495 | C/C/C | C | 6 |
+| SKU-0496 | C/C/C | C | 6 |
+| SKU-0497 | C/C/C | C | 6 |
+| SKU-0499 | C/R/Ra | R | 6 |
+| SKU-0500 | C/R/Ra | R | 6 |
+| SKU-0501 | C/R/Ra | R | 6 |
+| SKU-0503 | C/C/C | C | 6 |
+| SKU-0504 | C/C/C | C | 6 |
+| SKU-0505 | C/C/C | C | 6 |
+| SKU-0507 | C/C/C | C | 6 |
+| SKU-0508 | C/C/C | C | 6 |
+| SKU-0509 | C/C/C | C | 6 |
+| SKU-0511 | C/C/C | C | 12 |
+| SKU-0512 | C/C/C | C | 12 |
+| SKU-0513 | C/C/C | C | 12 |
+| SKU-0569 | C/C/C | C | 6 |
+| TL-0051 | C/R/Ra | R | 8 |
+| TL-0052 | C/R/Ra | R | 8 |
+| TL-0053 | C/R/Ra | R | 8 |
+
+#### TL-0054 – SKU-EQ-128
+
+| Product ID | Full era code | Signal Lost | Reference stock |
+|---|---|---|---|
+| TL-0054 | C/R/Ra | R | 8 |
+| TL-0055 | C/R/Ra | R | 8 |
+| TL-0056 | C/R/Ra | R | 8 |
+| TL-0058 | C/R/Ra | R | 8 |
+| TL-0059 | C/R/Ra | R | 8 |
+| TL-0060 | C/R/Ra | R | 8 |
+| TL-0061 | C/R/Ra | R | 8 |
+| TL-0062 | C/R/Ra | R | 8 |
+| TL-0064 | C/R/Ra | R | 8 |
+| TL-0065 | C/R/Ra | R | 8 |
+| TL-0066 | C/R/Ra | R | 8 |
+| SKU-EQ-077 | C/R/Ra | R | 3 |
+| SKU-EQ-078 | C/R/Ra | R | 3 |
+| SKU-EQ-089 | C/R/R | R | 3 |
+| SKU-EQ-114 | C/R/Ra | R | 1 |
+| SKU-EQ-120 | C/C/C | C | 3 |
+| SKU-EQ-121 | C/C/C | C | 3 |
+| SKU-EQ-124 | C/C/C | C | 3 |
+| SKU-EQ-126 | C/R/Ra | R | 3 |
+| SKU-EQ-127 | C/C/C | C | 3 |
+| SKU-EQ-128 | C/C/C | C | 3 |
+
+
+### Ridgeline Outfitters
+
+#### SKU-0092 – SKU-0298
+
+| Product ID | Full era code | Signal Lost | Reference stock |
+|---|---|---|---|
+| SKU-0092 | C/C/R | C | 12 |
+| SKU-0100 | C/C/R | C | 12 |
+| SKU-0104 | C/C/C | C | 12 |
+| SKU-0108 | C/C/C | C | 12 |
+| SKU-0112 | C/C/R | C | 12 |
+| SKU-0260 | C/R/Ra | R | 12 |
+| SKU-0261 | C/C/R | C | 12 |
+| SKU-0262 | C/C/R | C | 12 |
+| SKU-0263 | C/C/R | C | 12 |
+| SKU-0265 | C/C/R | C | 6 |
+| SKU-0266 | C/C/R | C | 6 |
+| SKU-0267 | C/C/R | C | 6 |
+| SKU-0269 | C/C/R | C | 6 |
+| SKU-0270 | C/C/R | C | 3 |
+| SKU-0271 | C/C/R | C | 3 |
+| SKU-0273 | C/C/R | C | 6 |
+| SKU-0274 | C/C/R | C | 6 |
+| SKU-0275 | C/C/R | C | 6 |
+| SKU-0277 | C/C/R | C | 12 |
+| SKU-0278 | C/C/R | C | 6 |
+| SKU-0279 | C/C/R | C | 6 |
+| SKU-0281 | C/C/R | C | 12 |
+| SKU-0282 | C/C/R | C | 12 |
+| SKU-0283 | C/C/R | C | 12 |
+| SKU-0285 | C/C/R | C | 12 |
+| SKU-0286 | C/C/R | C | 12 |
+| SKU-0287 | C/C/R | C | 12 |
+| SKU-0289 | C/C/R | C | 12 |
+| SKU-0290 | C/C/R | C | 12 |
+| SKU-0291 | C/C/R | C | 12 |
+| SKU-0293 | C/R/Ra | R | 12 |
+| SKU-0294 | C/R/Ra | R | 12 |
+| SKU-0295 | C/R/Ra | R | 6 |
+| SKU-0297 | C/R/Ra | R | 3 |
+| SKU-0298 | C/R/Ra | R | 3 |
+
+#### SKU-0299 – SKU-0349
+
+| Product ID | Full era code | Signal Lost | Reference stock |
+|---|---|---|---|
+| SKU-0299 | C/R/Ra | R | 3 |
+| SKU-0301 | C/C/R | C | 12 |
+| SKU-0302 | C/C/R | C | 12 |
+| SKU-0303 | C/C/R | C | 6 |
+| SKU-0305 | C/R/Ra | R | 12 |
+| SKU-0306 | C/R/Ra | R | 12 |
+| SKU-0307 | C/R/Ra | R | 12 |
+| SKU-0309 | C/R/Ra | R | 12 |
+| SKU-0310 | C/R/Ra | R | 12 |
+| SKU-0311 | C/R/Ra | R | 12 |
+| SKU-0313 | C/C/R | C | 12 |
+| SKU-0314 | C/C/R | C | 12 |
+| SKU-0315 | C/C/R | C | 12 |
+| SKU-0317 | C/C/R | C | 12 |
+| SKU-0318 | C/C/R | C | 12 |
+| SKU-0319 | C/C/R | C | 12 |
+| SKU-0321 | C/Ra/U | Ra | 6 |
+| SKU-0322 | C/Ra/U | Ra | 6 |
+| SKU-0323 | C/Ra/U | Ra | 3 |
+| SKU-0329 | C/C/R | C | 12 |
+| SKU-0330 | C/C/R | C | 12 |
+| SKU-0331 | C/C/R | C | 12 |
+| SKU-0333 | C/C/R | C | 6 |
+| SKU-0334 | C/C/R | C | 6 |
+| SKU-0335 | C/C/R | C | 6 |
+| SKU-0337 | C/C/R | C | 6 |
+| SKU-0338 | C/C/R | C | 6 |
+| SKU-0339 | C/C/R | C | 6 |
+| SKU-0341 | C/C/R | C | 6 |
+| SKU-0342 | C/C/R | C | 6 |
+| SKU-0343 | C/C/R | C | 6 |
+| SKU-0345 | C/C/R | C | 12 |
+| SKU-0346 | C/C/R | C | 6 |
+| SKU-0347 | C/C/R | C | 6 |
+| SKU-0349 | C/C/C | C | 12 |
+
+#### SKU-0350 – SKU-EQ-079
+
+| Product ID | Full era code | Signal Lost | Reference stock |
+|---|---|---|---|
+| SKU-0350 | C/C/C | C | 12 |
+| SKU-0351 | C/C/C | C | 12 |
+| SKU-0562 | C/C/C | C | 12 |
+| TL-0067 | C/R/Ra | R | 8 |
+| TL-0068 | C/R/Ra | R | 8 |
+| TL-0069 | C/R/Ra | R | 8 |
+| TL-0070 | C/R/Ra | R | 8 |
+| TL-0071 | C/R/Ra | R | 8 |
+| TL-0072 | C/R/Ra | R | 8 |
+| TL-0074 | C/R/Ra | R | 8 |
+| TL-0075 | C/R/Ra | R | 8 |
+| TL-0076 | C/R/Ra | R | 8 |
+| TL-0077 | C/R/Ra | R | 8 |
+| TL-0078 | C/R/Ra | R | 8 |
+| SKU-EQ-045 | C/C/R | C | 3 |
+| SKU-EQ-067 | C/C/R | C | 3 |
+| SKU-EQ-068 | C/C/R | C | 3 |
+| SKU-EQ-069 | C/C/R | C | 3 |
+| SKU-EQ-070 | C/C/R | C | 3 |
+| SKU-EQ-074 | C/R/Ra | R | 3 |
+| SKU-EQ-079 | C/C/R | C | 3 |
+
+
+### Vitalis Medical Supply
+
+#### SKU-0218 – EXP-0073
+
+| Product ID | Full era code | Signal Lost | Reference stock |
+|---|---|---|---|
+| SKU-0218 | C/R/Ra | R | — |
+| SKU-0219 | C/R/Ra | R | — |
+| SKU-0220 | C/R/Ra | R | — |
+| SKU-0221 | R/R/Ra | R | — |
+| SKU-0222 | R/R/Ra | R | — |
+| SKU-0223 | R/R/Ra | R | — |
+| SKU-0224 | R/R/Ra | R | — |
+| SKU-0225 | C/R/Ra | R | — |
+| SKU-0226 | C/R/Ra | R | — |
+| SKU-0227 | C/R/Ra | R | — |
+| SKU-0238 | R/R/Ra | R | — |
+| SKU-0239 | R/R/Ra | R | — |
+| SKU-0240 | R/R/Ra | R | — |
+| SKU-EQ-055 | C/R/Ra | R | — |
+| SKU-EQ-056 | R/R/Ra | R | — |
+| SKU-EQ-057 | C/R/Ra | R | — |
+| SKU-EQ-060 | R/R/Ra | R | — |
+| EXP-0001 | C/C | C | — |
+| EXP-0002 | C/Ra | Ra | — |
+| EXP-0003 | C/C | C | — |
+| EXP-0004 | C/C | C | — |
+| EXP-0005 | C/Ra | Ra | — |
+| EXP-0006 | C/C | C | — |
+| EXP-0007 | C/Ra | Ra | — |
+| EXP-0008 | C/C | C | — |
+| SKU-0261 | C/C/R | C | — |
+| SKU-0262 | C/C/R | C | — |
+| SKU-0263 | C/C/R | C | — |
+| SKU-0264 | C/C/R | C | — |
+| SKU-EQ-066 | C/C/R | C | — |
+| SKU-EQ-061 | C/R/Ra | R | — |
+| EXP-0070 | C/Ra | Ra | — |
+| EXP-0071 | C/Ra | Ra | — |
+| EXP-0072 | C/C | C | — |
+| EXP-0073 | C/Ra | Ra | — |
+
+#### EXP-0074 – EXP-0108
+
+| Product ID | Full era code | Signal Lost | Reference stock |
+|---|---|---|---|
+| EXP-0074 | C/Ra | Ra | — |
+| EXP-0075 | C/C | C | — |
+| EXP-0076 | C/Ra | Ra | — |
+| EXP-0077 | C/Ra | Ra | — |
+| EXP-0078 | C/Ra | Ra | — |
+| EXP-0079 | C/C | C | — |
+| EXP-0080 | C/C | C | — |
+| EXP-0081 | C/C | C | — |
+| EXP-0082 | C/C | C | — |
+| EXP-0083 | C/C | C | — |
+| EXP-0084 | C/C | C | — |
+| EXP-0085 | C/C | C | — |
+| EXP-0086 | C/C | C | — |
+| EXP-0087 | C/C | C | — |
+| EXP-0088 | C/C | C | — |
+| EXP-0089 | C/C | C | — |
+| EXP-0090 | C/C | C | — |
+| EXP-0091 | C/C | C | — |
+| EXP-0092 | C/C | C | — |
+| EXP-0093 | C/C | C | — |
+| EXP-0094 | C/C | C | — |
+| EXP-0095 | C/C | C | — |
+| EXP-0096 | C/C | C | — |
+| EXP-0097 | C/C | C | — |
+| EXP-0098 | C/C | C | — |
+| EXP-0099 | C/C | C | — |
+| EXP-0100 | C/Ra | Ra | — |
+| EXP-0101 | C/Ra | Ra | — |
+| EXP-0102 | C/C | C | — |
+| EXP-0103 | C/C | C | — |
+| EXP-0104 | C/C | C | — |
+| EXP-0105 | C/C | C | — |
+| EXP-0106 | C/C | C | — |
+| EXP-0107 | C/C | C | — |
+| EXP-0108 | C/C | C | — |
+
+#### EXP-0109 – EXP-0144
+
+| Product ID | Full era code | Signal Lost | Reference stock |
+|---|---|---|---|
+| EXP-0109 | C/C | C | — |
+| EXP-0110 | C/C | C | — |
+| EXP-0111 | C/C | C | — |
+| EXP-0112 | C/C | C | — |
+| EXP-0113 | C/C | C | — |
+| EXP-0114 | C/C | C | — |
+| EXP-0115 | C/C | C | — |
+| EXP-0116 | C/C | C | — |
+| EXP-0117 | C/Ra | Ra | — |
+| EXP-0118 | C/C | C | — |
+| EXP-0119 | C/Ra | Ra | — |
+| EXP-0120 | C/C | C | — |
+| EXP-0121 | C/Ra | Ra | — |
+| EXP-0122 | C/C | C | — |
+| EXP-0123 | C/C | C | — |
+| EXP-0124 | C/C | C | — |
+| EXP-0125 | C/C | C | — |
+| EXP-0126 | C/C | C | — |
+| EXP-0127 | C/C | C | — |
+| EXP-0128 | C/C | C | — |
+| EXP-0129 | C/C | C | — |
+| EXP-0130 | C/C | C | — |
+| EXP-0131 | C/C | C | — |
+| EXP-0132 | C/C | C | — |
+| EXP-0133 | C/C | C | — |
+| EXP-0134 | C/C | C | — |
+| EXP-0135 | C/C | C | — |
+| EXP-0136 | C/C | C | — |
+| EXP-0137 | C/C | C | — |
+| EXP-0138 | C/C | C | — |
+| EXP-0140 | C/C | C | — |
+| EXP-0141 | C/C | C | — |
+| EXP-0142 | C/C | C | — |
+| EXP-0143 | C/C | C | — |
+| EXP-0144 | C/C | C | — |
+
+#### EXP-0145 – EXP-0179
+
+| Product ID | Full era code | Signal Lost | Reference stock |
+|---|---|---|---|
+| EXP-0145 | C/C | C | — |
+| EXP-0146 | C/C | C | — |
+| EXP-0147 | C/C | C | — |
+| EXP-0148 | C/C | C | — |
+| EXP-0149 | C/C | C | — |
+| EXP-0150 | C/C | C | — |
+| EXP-0151 | C/C | C | — |
+| EXP-0152 | C/C | C | — |
+| EXP-0153 | C/C | C | — |
+| EXP-0154 | C/C | C | — |
+| EXP-0155 | C/C | C | — |
+| EXP-0156 | C/Ra | Ra | — |
+| EXP-0157 | C/Ra | Ra | — |
+| EXP-0158 | C/Ra | Ra | — |
+| EXP-0159 | C/C | C | — |
+| EXP-0160 | C/C | C | — |
+| EXP-0161 | C/C | C | — |
+| EXP-0162 | C/C | C | — |
+| EXP-0163 | C/C | C | — |
+| EXP-0164 | C/C | C | — |
+| EXP-0165 | C/C | C | — |
+| EXP-0166 | C/Ra | Ra | — |
+| EXP-0167 | C/C | C | — |
+| EXP-0168 | C/C | C | — |
+| EXP-0169 | C/C | C | — |
+| EXP-0170 | C/Ra | Ra | — |
+| EXP-0171 | C/Ra | Ra | — |
+| EXP-0172 | C/C | C | — |
+| EXP-0173 | C/C | C | — |
+| EXP-0174 | C/C | C | — |
+| EXP-0175 | C/C | C | — |
+| EXP-0176 | C/C | C | — |
+| EXP-0177 | C/C | C | — |
+| EXP-0178 | C/C | C | — |
+| EXP-0179 | C/C | C | — |
+
+#### EXP-0180 – EXP-0190
+
+| Product ID | Full era code | Signal Lost | Reference stock |
+|---|---|---|---|
+| EXP-0180 | C/C | C | — |
+| EXP-0181 | C/C | C | — |
+| EXP-0182 | C/C | C | — |
+| EXP-0183 | C/C | C | — |
+| EXP-0184 | C/C | C | — |
+| EXP-0185 | C/C | C | — |
+| EXP-0186 | C/C | C | — |
+| EXP-0187 | C/C | C | — |
+| EXP-0188 | C/C | C | — |
+| EXP-0189 | C/Ra | Ra | — |
+| EXP-0190 | C/Ra | Ra | — |
+
+
+### Redline Auto Parts
+
+#### TL-0040 – EXP-0217
+
+| Product ID | Full era code | Signal Lost | Reference stock |
+|---|---|---|---|
+| TL-0040 | C/R/Ra | R | — |
+| EXP-0009 | C/C | C | — |
+| EXP-0010 | C/C | C | — |
+| EXP-0011 | C/C | C | — |
+| EXP-0013 | C/C | C | — |
+| EXP-0014 | C/C | C | — |
+| EXP-0015 | C/C | C | — |
+| EXP-0016 | C/C | C | — |
+| EXP-0191 | C/C | C | — |
+| EXP-0192 | C/C | C | — |
+| EXP-0193 | C/C | C | — |
+| EXP-0194 | C/C | C | — |
+| EXP-0195 | C/C | C | — |
+| EXP-0196 | C/C | C | — |
+| EXP-0197 | C/C | C | — |
+| EXP-0198 | C/C | C | — |
+| EXP-0199 | C/C | C | — |
+| EXP-0200 | C/C | C | — |
+| EXP-0201 | C/C | C | — |
+| EXP-0202 | C/C | C | — |
+| EXP-0203 | C/C | C | — |
+| EXP-0204 | C/C | C | — |
+| EXP-0205 | C/C | C | — |
+| EXP-0206 | C/C | C | — |
+| EXP-0207 | C/C | C | — |
+| EXP-0208 | C/C | C | — |
+| EXP-0209 | C/C | C | — |
+| EXP-0210 | C/C | C | — |
+| EXP-0211 | C/C | C | — |
+| EXP-0212 | C/C | C | — |
+| EXP-0213 | C/C | C | — |
+| EXP-0214 | C/C | C | — |
+| EXP-0215 | C/C | C | — |
+| EXP-0216 | C/C | C | — |
+| EXP-0217 | C/C | C | — |
+
+#### EXP-0218 – EXP-0252
+
+| Product ID | Full era code | Signal Lost | Reference stock |
+|---|---|---|---|
+| EXP-0218 | C/C | C | — |
+| EXP-0219 | C/C | C | — |
+| EXP-0220 | C/C | C | — |
+| EXP-0221 | C/C | C | — |
+| EXP-0222 | C/C | C | — |
+| EXP-0223 | C/C | C | — |
+| EXP-0224 | C/C | C | — |
+| EXP-0225 | C/C | C | — |
+| EXP-0226 | C/C | C | — |
+| EXP-0227 | C/C | C | — |
+| EXP-0228 | C/C | C | — |
+| EXP-0229 | C/C | C | — |
+| EXP-0230 | C/C | C | — |
+| EXP-0231 | C/C | C | — |
+| EXP-0232 | C/C | C | — |
+| EXP-0233 | C/C | C | — |
+| EXP-0234 | C/C | C | — |
+| EXP-0235 | C/C | C | — |
+| EXP-0236 | C/C | C | — |
+| EXP-0237 | C/C | C | — |
+| EXP-0238 | C/C | C | — |
+| EXP-0239 | C/C | C | — |
+| EXP-0240 | C/C | C | — |
+| EXP-0241 | C/C | C | — |
+| EXP-0242 | C/C | C | — |
+| EXP-0243 | C/C | C | — |
+| EXP-0244 | C/C | C | — |
+| EXP-0245 | C/C | C | — |
+| EXP-0246 | C/C | C | — |
+| EXP-0247 | C/C | C | — |
+| EXP-0248 | C/C | C | — |
+| EXP-0249 | C/C | C | — |
+| EXP-0250 | C/C | C | — |
+| EXP-0251 | C/C | C | — |
+| EXP-0252 | C/C | C | — |
+
+#### EXP-0253 – EXP-0287
+
+| Product ID | Full era code | Signal Lost | Reference stock |
+|---|---|---|---|
+| EXP-0253 | C/C | C | — |
+| EXP-0254 | C/C | C | — |
+| EXP-0255 | C/C | C | — |
+| EXP-0256 | C/C | C | — |
+| EXP-0257 | C/C | C | — |
+| EXP-0258 | C/C | C | — |
+| EXP-0259 | C/C | C | — |
+| EXP-0260 | C/C | C | — |
+| EXP-0261 | C/C | C | — |
+| EXP-0262 | C/C | C | — |
+| EXP-0263 | C/C | C | — |
+| EXP-0264 | C/C | C | — |
+| EXP-0265 | C/C | C | — |
+| EXP-0266 | C/C | C | — |
+| EXP-0267 | C/C | C | — |
+| EXP-0268 | C/C | C | — |
+| EXP-0269 | C/C | C | — |
+| EXP-0270 | C/C | C | — |
+| EXP-0271 | C/C | C | — |
+| EXP-0272 | C/C | C | — |
+| EXP-0273 | C/C | C | — |
+| EXP-0274 | C/C | C | — |
+| EXP-0275 | C/C | C | — |
+| EXP-0276 | C/C | C | — |
+| EXP-0277 | C/C | C | — |
+| EXP-0278 | C/C | C | — |
+| EXP-0279 | C/C | C | — |
+| EXP-0280 | C/C | C | — |
+| EXP-0281 | C/C | C | — |
+| EXP-0282 | C/C | C | — |
+| EXP-0283 | C/C | C | — |
+| EXP-0284 | C/C | C | — |
+| EXP-0285 | C/C | C | — |
+| EXP-0286 | C/C | C | — |
+| EXP-0287 | C/C | C | — |
+
+#### EXP-0288 – EXP-0338
+
+| Product ID | Full era code | Signal Lost | Reference stock |
+|---|---|---|---|
+| EXP-0288 | C/C | C | — |
+| EXP-0289 | C/C | C | — |
+| EXP-0290 | C/C | C | — |
+| EXP-0291 | C/C | C | — |
+| EXP-0292 | C/C | C | — |
+| EXP-0293 | C/C | C | — |
+| EXP-0294 | C/C | C | — |
+| EXP-0295 | C/C | C | — |
+| EXP-0296 | C/C | C | — |
+| EXP-0297 | C/C | C | — |
+| EXP-0298 | C/C | C | — |
+| EXP-0299 | C/C | C | — |
+| EXP-0300 | C/C | C | — |
+| EXP-0301 | C/C | C | — |
+| EXP-0302 | C/C | C | — |
+| EXP-0309 | C/C | C | — |
+| EXP-0310 | C/C | C | — |
+| EXP-0311 | C/C | C | — |
+| EXP-0312 | C/C | C | — |
+| EXP-0315 | C/C | C | — |
+| EXP-0316 | C/C | C | — |
+| EXP-0317 | C/C | C | — |
+| EXP-0321 | C/C | C | — |
+| EXP-0322 | C/C | C | — |
+| EXP-0323 | C/C | C | — |
+| EXP-0326 | C/C | C | — |
+| EXP-0327 | C/C | C | — |
+| EXP-0331 | C/C | C | — |
+| EXP-0332 | C/C | C | — |
+| EXP-0333 | C/C | C | — |
+| EXP-0334 | C/C | C | — |
+| EXP-0335 | C/C | C | — |
+| EXP-0336 | C/C | C | — |
+| EXP-0337 | C/C | C | — |
+| EXP-0338 | C/C | C | — |
+
+#### EXP-0339 – EXP-0379
+
+| Product ID | Full era code | Signal Lost | Reference stock |
+|---|---|---|---|
+| EXP-0339 | C/C | C | — |
+| EXP-0340 | C/C | C | — |
+| EXP-0341 | C/C | C | — |
+| EXP-0342 | C/C | C | — |
+| EXP-0343 | C/C | C | — |
+| EXP-0344 | C/C | C | — |
+| EXP-0345 | C/C | C | — |
+| EXP-0346 | C/C | C | — |
+| EXP-0347 | C/C | C | — |
+| EXP-0348 | C/C | C | — |
+| EXP-0349 | C/C | C | — |
+| EXP-0350 | C/C | C | — |
+| EXP-0351 | C/C | C | — |
+| EXP-0352 | C/C | C | — |
+| EXP-0353 | C/C | C | — |
+| EXP-0354 | C/C | C | — |
+| EXP-0355 | C/C | C | — |
+| EXP-0356 | C/C | C | — |
+| EXP-0357 | C/C | C | — |
+| EXP-0358 | C/C | C | — |
+| EXP-0359 | C/C | C | — |
+| EXP-0360 | C/C | C | — |
+| EXP-0361 | C/C | C | — |
+| EXP-0362 | C/C | C | — |
+| EXP-0363 | C/C | C | — |
+| EXP-0364 | C/C | C | — |
+| EXP-0369 | C/C | C | — |
+| EXP-0370 | C/C | C | — |
+| EXP-0373 | C/C | C | — |
+| EXP-0374 | C/C | C | — |
+| EXP-0375 | C/C | C | — |
+| EXP-0376 | C/C | C | — |
+| EXP-0377 | C/C | C | — |
+| EXP-0378 | C/C | C | — |
+| EXP-0379 | C/C | C | — |
+
+#### EXP-0380 – EXP-0381
+
+| Product ID | Full era code | Signal Lost | Reference stock |
+|---|---|---|---|
+| EXP-0380 | C/C | C | — |
+| EXP-0381 | C/C | C | — |
+
+
+### Freshfield Market
+
+#### SKU-0305 – EXP-0398
+
+| Product ID | Full era code | Signal Lost | Reference stock |
+|---|---|---|---|
+| SKU-0305 | C/R/Ra | R | — |
+| SKU-0306 | C/R/Ra | R | — |
+| SKU-0307 | C/R/Ra | R | — |
+| SKU-0309 | C/R/Ra | R | — |
+| SKU-0310 | C/R/Ra | R | — |
+| SKU-0312 | C/R/Ra | R | — |
+| SKU-EQ-077 | C/R/Ra | R | — |
+| SKU-EQ-078 | C/R/Ra | R | — |
+| EXP-0017 | C/C | C | — |
+| EXP-0018 | C/C | C | — |
+| EXP-0019 | C/C | C | — |
+| EXP-0020 | C/C | C | — |
+| EXP-0021 | C/C | C | — |
+| EXP-0022 | C/Ra | Ra | — |
+| EXP-0023 | C/Ra | Ra | — |
+| EXP-0024 | C/Ra | Ra | — |
+| EXP-0025 | C/Ra | Ra | — |
+| EXP-0026 | C/C | C | — |
+| EXP-0382 | C/C | C | — |
+| EXP-0383 | C/C | C | — |
+| EXP-0384 | C/Ra | Ra | — |
+| EXP-0385 | C/Ra | Ra | — |
+| EXP-0386 | C/Ra | Ra | — |
+| EXP-0387 | C/Ra | Ra | — |
+| EXP-0388 | C/Ra | Ra | — |
+| EXP-0389 | C/Ra | Ra | — |
+| EXP-0390 | C/Ra | Ra | — |
+| EXP-0391 | C/Ra | Ra | — |
+| EXP-0392 | C/Ra | Ra | — |
+| EXP-0393 | C/Ra | Ra | — |
+| EXP-0394 | C/Ra | Ra | — |
+| EXP-0395 | C/Ra | Ra | — |
+| EXP-0396 | C/Ra | Ra | — |
+| EXP-0397 | C/Ra | Ra | — |
+| EXP-0398 | C/Ra | Ra | — |
+
+#### EXP-0399 – EXP-0433
+
+| Product ID | Full era code | Signal Lost | Reference stock |
+|---|---|---|---|
+| EXP-0399 | C/Ra | Ra | — |
+| EXP-0400 | C/Ra | Ra | — |
+| EXP-0401 | C/Ra | Ra | — |
+| EXP-0402 | C/Ra | Ra | — |
+| EXP-0403 | C/Ra | Ra | — |
+| EXP-0404 | C/Ra | Ra | — |
+| EXP-0405 | C/Ra | Ra | — |
+| EXP-0406 | C/Ra | Ra | — |
+| EXP-0407 | C/Ra | Ra | — |
+| EXP-0408 | C/C | C | — |
+| EXP-0409 | C/C | C | — |
+| EXP-0410 | C/C | C | — |
+| EXP-0411 | C/C | C | — |
+| EXP-0412 | C/C | C | — |
+| EXP-0413 | C/C | C | — |
+| EXP-0414 | C/C | C | — |
+| EXP-0415 | C/C | C | — |
+| EXP-0416 | C/C | C | — |
+| EXP-0417 | C/C | C | — |
+| EXP-0418 | C/Ra | Ra | — |
+| EXP-0419 | C/Ra | Ra | — |
+| EXP-0420 | C/Ra | Ra | — |
+| EXP-0421 | C/Ra | Ra | — |
+| EXP-0422 | C/Ra | Ra | — |
+| EXP-0423 | C/Ra | Ra | — |
+| EXP-0424 | C/Ra | Ra | — |
+| EXP-0425 | C/Ra | Ra | — |
+| EXP-0426 | C/Ra | Ra | — |
+| EXP-0427 | C/Ra | Ra | — |
+| EXP-0428 | C/Ra | Ra | — |
+| EXP-0429 | C/Ra | Ra | — |
+| EXP-0430 | C/Ra | Ra | — |
+| EXP-0431 | C/Ra | Ra | — |
+| EXP-0432 | C/Ra | Ra | — |
+| EXP-0433 | C/Ra | Ra | — |
+
+#### EXP-0434 – EXP-0468
+
+| Product ID | Full era code | Signal Lost | Reference stock |
+|---|---|---|---|
+| EXP-0434 | C/Ra | Ra | — |
+| EXP-0435 | C/Ra | Ra | — |
+| EXP-0436 | C/Ra | Ra | — |
+| EXP-0437 | C/Ra | Ra | — |
+| EXP-0438 | C/Ra | Ra | — |
+| EXP-0439 | C/Ra | Ra | — |
+| EXP-0440 | C/Ra | Ra | — |
+| EXP-0441 | C/Ra | Ra | — |
+| EXP-0442 | C/C | C | — |
+| EXP-0443 | C/C | C | — |
+| EXP-0444 | C/C | C | — |
+| EXP-0445 | C/C | C | — |
+| EXP-0446 | C/C | C | — |
+| EXP-0447 | C/C | C | — |
+| EXP-0448 | C/C | C | — |
+| EXP-0449 | C/C | C | — |
+| EXP-0450 | C/C | C | — |
+| EXP-0451 | C/C | C | — |
+| EXP-0452 | C/C | C | — |
+| EXP-0453 | C/C | C | — |
+| EXP-0454 | C/C | C | — |
+| EXP-0455 | C/C | C | — |
+| EXP-0456 | C/C | C | — |
+| EXP-0457 | C/C | C | — |
+| EXP-0458 | C/C | C | — |
+| EXP-0459 | C/C | C | — |
+| EXP-0460 | C/C | C | — |
+| EXP-0461 | C/C | C | — |
+| EXP-0462 | C/C | C | — |
+| EXP-0463 | C/C | C | — |
+| EXP-0464 | C/C | C | — |
+| EXP-0465 | C/C | C | — |
+| EXP-0466 | C/C | C | — |
+| EXP-0467 | C/C | C | — |
+| EXP-0468 | C/C | C | — |
+
+#### EXP-0469 – EXP-0503
+
+| Product ID | Full era code | Signal Lost | Reference stock |
+|---|---|---|---|
+| EXP-0469 | C/C | C | — |
+| EXP-0470 | C/C | C | — |
+| EXP-0471 | C/C | C | — |
+| EXP-0472 | C/C | C | — |
+| EXP-0473 | C/C | C | — |
+| EXP-0474 | C/C | C | — |
+| EXP-0475 | C/C | C | — |
+| EXP-0476 | C/C | C | — |
+| EXP-0477 | C/C | C | — |
+| EXP-0478 | C/C | C | — |
+| EXP-0479 | C/C | C | — |
+| EXP-0480 | C/C | C | — |
+| EXP-0481 | C/C | C | — |
+| EXP-0482 | C/C | C | — |
+| EXP-0483 | C/C | C | — |
+| EXP-0484 | C/C | C | — |
+| EXP-0485 | C/C | C | — |
+| EXP-0486 | C/C | C | — |
+| EXP-0487 | C/C | C | — |
+| EXP-0488 | C/C | C | — |
+| EXP-0489 | C/C | C | — |
+| EXP-0490 | C/C | C | — |
+| EXP-0491 | C/C | C | — |
+| EXP-0492 | C/C | C | — |
+| EXP-0493 | C/C | C | — |
+| EXP-0494 | C/C | C | — |
+| EXP-0495 | C/C | C | — |
+| EXP-0496 | C/C | C | — |
+| EXP-0497 | C/C | C | — |
+| EXP-0498 | C/C | C | — |
+| EXP-0499 | C/C | C | — |
+| EXP-0500 | C/C | C | — |
+| EXP-0501 | C/C | C | — |
+| EXP-0502 | C/C | C | — |
+| EXP-0503 | C/C | C | — |
+
+#### EXP-0504 – EXP-0538
+
+| Product ID | Full era code | Signal Lost | Reference stock |
+|---|---|---|---|
+| EXP-0504 | C/Ra | Ra | — |
+| EXP-0505 | C/Ra | Ra | — |
+| EXP-0506 | C/Ra | Ra | — |
+| EXP-0507 | C/Ra | Ra | — |
+| EXP-0508 | C/C | C | — |
+| EXP-0509 | C/C | C | — |
+| EXP-0510 | C/C | C | — |
+| EXP-0511 | C/C | C | — |
+| EXP-0512 | C/C | C | — |
+| EXP-0513 | C/C | C | — |
+| EXP-0514 | C/C | C | — |
+| EXP-0515 | C/C | C | — |
+| EXP-0516 | C/C | C | — |
+| EXP-0517 | C/C | C | — |
+| EXP-0518 | C/C | C | — |
+| EXP-0519 | C/C | C | — |
+| EXP-0520 | C/C | C | — |
+| EXP-0521 | C/C | C | — |
+| EXP-0522 | C/C | C | — |
+| EXP-0523 | C/C | C | — |
+| EXP-0524 | C/C | C | — |
+| EXP-0525 | C/C | C | — |
+| EXP-0526 | C/Ra | Ra | — |
+| EXP-0527 | C/Ra | Ra | — |
+| EXP-0528 | C/C | C | — |
+| EXP-0529 | C/C | C | — |
+| EXP-0530 | C/C | C | — |
+| EXP-0531 | C/C | C | — |
+| EXP-0532 | C/C | C | — |
+| EXP-0533 | C/Ra | Ra | — |
+| EXP-0534 | C/C | C | — |
+| EXP-0535 | C/Ra | Ra | — |
+| EXP-0536 | C/C | C | — |
+| EXP-0537 | C/C | C | — |
+| EXP-0538 | C/C | C | — |
+
+#### EXP-0539 – EXP-0573
+
+| Product ID | Full era code | Signal Lost | Reference stock |
+|---|---|---|---|
+| EXP-0539 | C/C | C | — |
+| EXP-0540 | C/C | C | — |
+| EXP-0541 | C/Ra | Ra | — |
+| EXP-0542 | C/C | C | — |
+| EXP-0543 | C/Ra | Ra | — |
+| EXP-0544 | C/C | C | — |
+| EXP-0545 | C/Ra | Ra | — |
+| EXP-0546 | C/C | C | — |
+| EXP-0547 | C/Ra | Ra | — |
+| EXP-0548 | C/C | C | — |
+| EXP-0549 | C/Ra | Ra | — |
+| EXP-0550 | C/C | C | — |
+| EXP-0551 | C/Ra | Ra | — |
+| EXP-0552 | C/C | C | — |
+| EXP-0553 | C/Ra | Ra | — |
+| EXP-0554 | C/C | C | — |
+| EXP-0555 | C/Ra | Ra | — |
+| EXP-0556 | C/C | C | — |
+| EXP-0557 | C/Ra | Ra | — |
+| EXP-0558 | C/C | C | — |
+| EXP-0559 | C/Ra | Ra | — |
+| EXP-0560 | C/C | C | — |
+| EXP-0561 | C/Ra | Ra | — |
+| EXP-0562 | C/C | C | — |
+| EXP-0563 | C/Ra | Ra | — |
+| EXP-0564 | C/C | C | — |
+| EXP-0565 | C/Ra | Ra | — |
+| EXP-0566 | C/C | C | — |
+| EXP-0567 | C/Ra | Ra | — |
+| EXP-0568 | C/C | C | — |
+| EXP-0569 | C/Ra | Ra | — |
+| EXP-0570 | C/C | C | — |
+| EXP-0571 | C/Ra | Ra | — |
+| EXP-0572 | C/C | C | — |
+| EXP-0573 | C/Ra | Ra | — |
+
+#### EXP-0574 – EXP-0608
+
+| Product ID | Full era code | Signal Lost | Reference stock |
+|---|---|---|---|
+| EXP-0574 | C/C | C | — |
+| EXP-0575 | C/Ra | Ra | — |
+| EXP-0576 | C/C | C | — |
+| EXP-0577 | C/Ra | Ra | — |
+| EXP-0578 | C/C | C | — |
+| EXP-0579 | C/Ra | Ra | — |
+| EXP-0580 | C/C | C | — |
+| EXP-0581 | C/Ra | Ra | — |
+| EXP-0582 | C/C | C | — |
+| EXP-0583 | C/Ra | Ra | — |
+| EXP-0584 | C/C | C | — |
+| EXP-0585 | C/Ra | Ra | — |
+| EXP-0586 | C/C | C | — |
+| EXP-0587 | C/Ra | Ra | — |
+| EXP-0588 | C/C | C | — |
+| EXP-0589 | C/Ra | Ra | — |
+| EXP-0590 | C/C | C | — |
+| EXP-0591 | C/Ra | Ra | — |
+| EXP-0592 | C/Ra | Ra | — |
+| EXP-0593 | C/Ra | Ra | — |
+| EXP-0594 | C/Ra | Ra | — |
+| EXP-0595 | C/Ra | Ra | — |
+| EXP-0596 | C/Ra | Ra | — |
+| EXP-0597 | C/C | C | — |
+| EXP-0598 | C/Ra | Ra | — |
+| EXP-0599 | C/C | C | — |
+| EXP-0600 | C/Ra | Ra | — |
+| EXP-0601 | C/C | C | — |
+| EXP-0602 | C/Ra | Ra | — |
+| EXP-0603 | C/C | C | — |
+| EXP-0604 | C/Ra | Ra | — |
+| EXP-0605 | C/C | C | — |
+| EXP-0606 | C/Ra | Ra | — |
+| EXP-0607 | C/C | C | — |
+| EXP-0608 | C/Ra | Ra | — |
+
+#### EXP-0609 – EXP-0643
+
+| Product ID | Full era code | Signal Lost | Reference stock |
+|---|---|---|---|
+| EXP-0609 | C/C | C | — |
+| EXP-0610 | C/Ra | Ra | — |
+| EXP-0611 | C/C | C | — |
+| EXP-0612 | C/Ra | Ra | — |
+| EXP-0613 | C/C | C | — |
+| EXP-0614 | C/Ra | Ra | — |
+| EXP-0615 | C/C | C | — |
+| EXP-0616 | C/Ra | Ra | — |
+| EXP-0617 | C/C | C | — |
+| EXP-0618 | C/Ra | Ra | — |
+| EXP-0619 | C/Ra | Ra | — |
+| EXP-0620 | C/Ra | Ra | — |
+| EXP-0621 | C/Ra | Ra | — |
+| EXP-0622 | C/C | C | — |
+| EXP-0623 | C/C | C | — |
+| EXP-0624 | C/C | C | — |
+| EXP-0625 | C/C | C | — |
+| EXP-0626 | C/C | C | — |
+| EXP-0627 | C/C | C | — |
+| EXP-0628 | C/C | C | — |
+| EXP-0629 | C/C | C | — |
+| EXP-0630 | C/C | C | — |
+| EXP-0631 | C/C | C | — |
+| EXP-0632 | C/C | C | — |
+| EXP-0633 | C/C | C | — |
+| EXP-0634 | C/C | C | — |
+| EXP-0635 | C/C | C | — |
+| EXP-0636 | C/C | C | — |
+| EXP-0637 | C/C | C | — |
+| EXP-0638 | C/C | C | — |
+| EXP-0639 | C/C | C | — |
+| EXP-0640 | C/C | C | — |
+| EXP-0641 | C/C | C | — |
+| EXP-0642 | C/C | C | — |
+| EXP-0643 | C/C | C | — |
+
+#### EXP-0644 – EXP-0661
+
+| Product ID | Full era code | Signal Lost | Reference stock |
+|---|---|---|---|
+| EXP-0644 | C/C | C | — |
+| EXP-0645 | C/C | C | — |
+| EXP-0646 | C/C | C | — |
+| EXP-0647 | C/C | C | — |
+| EXP-0648 | C/C | C | — |
+| EXP-0649 | C/C | C | — |
+| EXP-0650 | C/C | C | — |
+| EXP-0651 | C/C | C | — |
+| EXP-0652 | C/C | C | — |
+| EXP-0653 | C/C | C | — |
+| EXP-0654 | C/C | C | — |
+| EXP-0655 | C/C | C | — |
+| EXP-0656 | C/C | C | — |
+| EXP-0657 | C/C | C | — |
+| EXP-0658 | C/C | C | — |
+| EXP-0659 | C/C | C | — |
+| EXP-0660 | C/C | C | — |
+| EXP-0661 | C/C | C | — |
+
+
+### Haven Home
+
+#### EXP-0027 – EXP-0730
+
+| Product ID | Full era code | Signal Lost | Reference stock |
+|---|---|---|---|
+| EXP-0027 | C/C | C | — |
+| EXP-0032 | C/C | C | — |
+| EXP-0033 | C/C | C | — |
+| EXP-0034 | C/C | C | — |
+| EXP-0035 | C/C | C | — |
+| EXP-0036 | C/C | C | — |
+| EXP-0682 | C/C | C | — |
+| EXP-0683 | C/C | C | — |
+| EXP-0684 | C/C | C | — |
+| EXP-0685 | C/C | C | — |
+| EXP-0692 | C/C | C | — |
+| EXP-0693 | C/C | C | — |
+| EXP-0694 | C/C | C | — |
+| EXP-0695 | C/C | C | — |
+| EXP-0696 | C/C | C | — |
+| EXP-0697 | C/C | C | — |
+| EXP-0698 | C/C | C | — |
+| EXP-0699 | C/C | C | — |
+| EXP-0700 | C/C | C | — |
+| EXP-0701 | C/C | C | — |
+| EXP-0712 | C/C | C | — |
+| EXP-0713 | C/C | C | — |
+| EXP-0714 | C/C | C | — |
+| EXP-0715 | C/C | C | — |
+| EXP-0720 | C/C | C | — |
+| EXP-0721 | C/C | C | — |
+| EXP-0722 | C/C | C | — |
+| EXP-0723 | C/C | C | — |
+| EXP-0724 | C/C | C | — |
+| EXP-0725 | C/C | C | — |
+| EXP-0726 | C/C | C | — |
+| EXP-0727 | C/C | C | — |
+| EXP-0728 | C/C | C | — |
+| EXP-0729 | C/C | C | — |
+| EXP-0730 | C/C | C | — |
+
+#### EXP-0731 – EXP-0775
+
+| Product ID | Full era code | Signal Lost | Reference stock |
+|---|---|---|---|
+| EXP-0731 | C/C | C | — |
+| EXP-0732 | C/C | C | — |
+| EXP-0733 | C/C | C | — |
+| EXP-0734 | C/C | C | — |
+| EXP-0735 | C/C | C | — |
+| EXP-0736 | C/C | C | — |
+| EXP-0737 | C/C | C | — |
+| EXP-0738 | C/C | C | — |
+| EXP-0739 | C/C | C | — |
+| EXP-0740 | C/C | C | — |
+| EXP-0741 | C/C | C | — |
+| EXP-0744 | C/C | C | — |
+| EXP-0745 | C/C | C | — |
+| EXP-0748 | C/C | C | — |
+| EXP-0749 | C/C | C | — |
+| EXP-0750 | C/C | C | — |
+| EXP-0751 | C/C | C | — |
+| EXP-0752 | C/C | C | — |
+| EXP-0753 | C/C | C | — |
+| EXP-0754 | C/C | C | — |
+| EXP-0755 | C/C | C | — |
+| EXP-0760 | C/C | C | — |
+| EXP-0761 | C/C | C | — |
+| EXP-0762 | C/C | C | — |
+| EXP-0763 | C/C | C | — |
+| EXP-0764 | C/C | C | — |
+| EXP-0765 | C/C | C | — |
+| EXP-0766 | C/C | C | — |
+| EXP-0767 | C/C | C | — |
+| EXP-0768 | C/C | C | — |
+| EXP-0769 | C/C | C | — |
+| EXP-0770 | C/C | C | — |
+| EXP-0771 | C/C | C | — |
+| EXP-0774 | C/C | C | — |
+| EXP-0775 | C/C | C | — |
+
+#### EXP-0776 – EXP-0846
+
+| Product ID | Full era code | Signal Lost | Reference stock |
+|---|---|---|---|
+| EXP-0776 | C/C | C | — |
+| EXP-0777 | C/C | C | — |
+| EXP-0782 | C/C | C | — |
+| EXP-0783 | C/C | C | — |
+| EXP-0784 | C/C | C | — |
+| EXP-0785 | C/C | C | — |
+| EXP-0790 | C/C | C | — |
+| EXP-0791 | C/C | C | — |
+| EXP-0792 | C/C | C | — |
+| EXP-0793 | C/C | C | — |
+| EXP-0798 | C/C | C | — |
+| EXP-0799 | C/C | C | — |
+| EXP-0802 | C/C | C | — |
+| EXP-0803 | C/C | C | — |
+| EXP-0804 | C/C | C | — |
+| EXP-0805 | C/C | C | — |
+| EXP-0806 | C/C | C | — |
+| EXP-0807 | C/C | C | — |
+| EXP-0808 | C/C | C | — |
+| EXP-0809 | C/C | C | — |
+| EXP-0810 | C/C | C | — |
+| EXP-0811 | C/C | C | — |
+| EXP-0816 | C/C | C | — |
+| EXP-0817 | C/C | C | — |
+| EXP-0820 | C/C | C | — |
+| EXP-0821 | C/C | C | — |
+| EXP-0822 | C/C | C | — |
+| EXP-0823 | C/C | C | — |
+| EXP-0824 | C/C | C | — |
+| EXP-0825 | C/C | C | — |
+| EXP-0826 | C/C | C | — |
+| EXP-0827 | C/C | C | — |
+| EXP-0828 | C/C | C | — |
+| EXP-0829 | C/C | C | — |
+| EXP-0846 | C/C | C | — |
+
+#### EXP-0847 – EXP-0847
+
+| Product ID | Full era code | Signal Lost | Reference stock |
+|---|---|---|---|
+| EXP-0847 | C/C | C | — |
+
+
+### Stride Athletics
+
+#### SKU-0428 – EXP-0870
+
+| Product ID | Full era code | Signal Lost | Reference stock |
+|---|---|---|---|
+| SKU-0428 | C/C/C | C | — |
+| SKU-0429 | C/C/C | C | — |
+| SKU-0431 | C/C/C | C | — |
+| SKU-0432 | C/R/Ra | R | — |
+| SKU-0434 | C/R/Ra | R | — |
+| SKU-0435 | C/R/Ra | R | — |
+| SKU-EQ-108 | C/C/C | C | — |
+| SKU-EQ-109 | C/R/Ra | R | — |
+| EXP-0037 | C/C | C | — |
+| EXP-0038 | C/C | C | — |
+| EXP-0039 | C/C | C | — |
+| EXP-0040 | C/C | C | — |
+| EXP-0041 | C/C | C | — |
+| EXP-0042 | C/C | C | — |
+| EXP-0043 | C/C | C | — |
+| EXP-0044 | C/C | C | — |
+| EXP-0852 | C/C | C | — |
+| EXP-0853 | C/C | C | — |
+| EXP-0854 | C/C | C | — |
+| EXP-0855 | C/C | C | — |
+| EXP-0856 | C/C | C | — |
+| EXP-0857 | C/C | C | — |
+| EXP-0858 | C/C | C | — |
+| EXP-0859 | C/C | C | — |
+| EXP-0860 | C/C | C | — |
+| EXP-0861 | C/C | C | — |
+| EXP-0862 | C/C | C | — |
+| EXP-0863 | C/C | C | — |
+| EXP-0864 | C/C | C | — |
+| EXP-0865 | C/C | C | — |
+| EXP-0866 | C/C | C | — |
+| EXP-0867 | C/C | C | — |
+| EXP-0868 | C/C | C | — |
+| EXP-0869 | C/C | C | — |
+| EXP-0870 | C/C | C | — |
+
+#### EXP-0871 – EXP-0912
+
+| Product ID | Full era code | Signal Lost | Reference stock |
+|---|---|---|---|
+| EXP-0871 | C/C | C | — |
+| EXP-0872 | C/C | C | — |
+| EXP-0873 | C/C | C | — |
+| EXP-0874 | C/C | C | — |
+| EXP-0875 | C/C | C | — |
+| EXP-0876 | C/C | C | — |
+| EXP-0877 | C/C | C | — |
+| EXP-0878 | C/C | C | — |
+| EXP-0879 | C/C | C | — |
+| EXP-0880 | C/C | C | — |
+| EXP-0881 | C/C | C | — |
+| EXP-0882 | C/C | C | — |
+| EXP-0883 | C/C | C | — |
+| EXP-0886 | C/C | C | — |
+| EXP-0887 | C/C | C | — |
+| EXP-0890 | C/C | C | — |
+| EXP-0891 | C/C | C | — |
+| EXP-0894 | C/C | C | — |
+| EXP-0895 | C/C | C | — |
+| EXP-0896 | C/C | C | — |
+| EXP-0897 | C/C | C | — |
+| EXP-0898 | C/C | C | — |
+| EXP-0899 | C/C | C | — |
+| EXP-0900 | C/C | C | — |
+| EXP-0901 | C/C | C | — |
+| EXP-0902 | C/C | C | — |
+| EXP-0904 | C/C | C | — |
+| EXP-0905 | C/C | C | — |
+| EXP-0906 | C/C | C | — |
+| EXP-0907 | C/C | C | — |
+| EXP-0908 | C/C | C | — |
+| EXP-0909 | C/C | C | — |
+| EXP-0910 | C/C | C | — |
+| EXP-0911 | C/C | C | — |
+| EXP-0912 | C/C | C | — |
+
+#### EXP-0913 – EXP-0947
+
+| Product ID | Full era code | Signal Lost | Reference stock |
+|---|---|---|---|
+| EXP-0913 | C/C | C | — |
+| EXP-0914 | C/C | C | — |
+| EXP-0915 | C/C | C | — |
+| EXP-0916 | C/C | C | — |
+| EXP-0917 | C/C | C | — |
+| EXP-0918 | C/C | C | — |
+| EXP-0919 | C/C | C | — |
+| EXP-0920 | C/C | C | — |
+| EXP-0921 | C/C | C | — |
+| EXP-0922 | C/C | C | — |
+| EXP-0923 | C/C | C | — |
+| EXP-0924 | C/C | C | — |
+| EXP-0925 | C/C | C | — |
+| EXP-0926 | C/C | C | — |
+| EXP-0927 | C/C | C | — |
+| EXP-0928 | C/C | C | — |
+| EXP-0929 | C/C | C | — |
+| EXP-0930 | C/C | C | — |
+| EXP-0931 | C/C | C | — |
+| EXP-0932 | C/C | C | — |
+| EXP-0933 | C/C | C | — |
+| EXP-0934 | C/C | C | — |
+| EXP-0935 | C/C | C | — |
+| EXP-0936 | C/C | C | — |
+| EXP-0937 | C/C | C | — |
+| EXP-0938 | C/C | C | — |
+| EXP-0939 | C/C | C | — |
+| EXP-0940 | C/C | C | — |
+| EXP-0941 | C/C | C | — |
+| EXP-0942 | C/C | C | — |
+| EXP-0943 | C/C | C | — |
+| EXP-0944 | C/C | C | — |
+| EXP-0945 | C/C | C | — |
+| EXP-0946 | C/C | C | — |
+| EXP-0947 | C/C | C | — |
+
+#### EXP-0948 – EXP-0983
+
+| Product ID | Full era code | Signal Lost | Reference stock |
+|---|---|---|---|
+| EXP-0948 | C/C | C | — |
+| EXP-0949 | C/C | C | — |
+| EXP-0950 | C/C | C | — |
+| EXP-0951 | C/C | C | — |
+| EXP-0952 | C/C | C | — |
+| EXP-0953 | C/C | C | — |
+| EXP-0954 | C/C | C | — |
+| EXP-0955 | C/C | C | — |
+| EXP-0956 | C/C | C | — |
+| EXP-0957 | C/C | C | — |
+| EXP-0958 | C/C | C | — |
+| EXP-0959 | C/C | C | — |
+| EXP-0962 | C/C | C | — |
+| EXP-0963 | C/C | C | — |
+| EXP-0964 | C/C | C | — |
+| EXP-0965 | C/C | C | — |
+| EXP-0966 | C/C | C | — |
+| EXP-0967 | C/C | C | — |
+| EXP-0970 | C/C | C | — |
+| EXP-0971 | C/C | C | — |
+| EXP-0972 | C/C | C | — |
+| EXP-0973 | C/C | C | — |
+| EXP-0974 | C/C | C | — |
+| EXP-0975 | C/C | C | — |
+| EXP-0976 | C/C | C | — |
+| EXP-0977 | C/C | C | — |
+| EXP-0978 | C/C | C | — |
+| EXP-0979 | C/C | C | — |
+| EXP-0980 | C/C | C | — |
+| EXP-0981 | C/C | C | — |
+| EXP-0982 | C/C | C | — |
+| EXP-0983 | C/C | C | — |
+
+
+### OfficePoint
+
+#### SKU-0516 – EXP-0997
+
+| Product ID | Full era code | Signal Lost | Reference stock |
+|---|---|---|---|
+| SKU-0516 | C/R/Ra | R | — |
+| SKU-0517 | C/R/Ra | R | — |
+| SKU-0518 | C/R/Ra | R | — |
+| SKU-0519 | C/R/Ra | R | — |
+| SKU-0520 | C/R/Ra | R | — |
+| SKU-0521 | C/R/Ra | R | — |
+| SKU-0522 | C/R/Ra | R | — |
+| SKU-0547 | C/C/C | C | — |
+| SKU-0548 | C/C/C | C | — |
+| SKU-0550 | C/C/C | C | — |
+| SKU-EQ-130 | C/R/Ra | R | — |
+| SKU-EQ-131 | C/R/Ra | R | — |
+| SKU-EQ-138 | C/C/C | C | — |
+| EXP-0045 | C/C | C | — |
+| EXP-0046 | C/C | C | — |
+| EXP-0047 | C/C | C | — |
+| EXP-0048 | C/C | C | — |
+| EXP-0049 | C/C | C | — |
+| EXP-0050 | C/C | C | — |
+| EXP-0051 | C/C | C | — |
+| EXP-0052 | C/C | C | — |
+| EXP-0984 | C/C | C | — |
+| EXP-0985 | C/C | C | — |
+| EXP-0986 | C/C | C | — |
+| EXP-0987 | C/C | C | — |
+| EXP-0988 | C/C | C | — |
+| EXP-0989 | C/C | C | — |
+| EXP-0990 | C/C | C | — |
+| EXP-0991 | C/C | C | — |
+| EXP-0992 | C/C | C | — |
+| EXP-0993 | C/C | C | — |
+| EXP-0994 | C/C | C | — |
+| EXP-0995 | C/C | C | — |
+| EXP-0996 | C/C | C | — |
+| EXP-0997 | C/C | C | — |
+
+#### EXP-0998 – EXP-1032
+
+| Product ID | Full era code | Signal Lost | Reference stock |
+|---|---|---|---|
+| EXP-0998 | C/C | C | — |
+| EXP-0999 | C/C | C | — |
+| EXP-1000 | C/C | C | — |
+| EXP-1001 | C/C | C | — |
+| EXP-1002 | C/C | C | — |
+| EXP-1003 | C/C | C | — |
+| EXP-1004 | C/C | C | — |
+| EXP-1005 | C/C | C | — |
+| EXP-1006 | C/C | C | — |
+| EXP-1007 | C/C | C | — |
+| EXP-1008 | C/C | C | — |
+| EXP-1009 | C/C | C | — |
+| EXP-1010 | C/C | C | — |
+| EXP-1011 | C/C | C | — |
+| EXP-1012 | C/C | C | — |
+| EXP-1013 | C/C | C | — |
+| EXP-1014 | C/C | C | — |
+| EXP-1015 | C/C | C | — |
+| EXP-1016 | C/C | C | — |
+| EXP-1017 | C/C | C | — |
+| EXP-1018 | C/C | C | — |
+| EXP-1019 | C/C | C | — |
+| EXP-1020 | C/C | C | — |
+| EXP-1021 | C/C | C | — |
+| EXP-1022 | C/C | C | — |
+| EXP-1023 | C/C | C | — |
+| EXP-1024 | C/C | C | — |
+| EXP-1025 | C/C | C | — |
+| EXP-1026 | C/C | C | — |
+| EXP-1027 | C/C | C | — |
+| EXP-1028 | C/C | C | — |
+| EXP-1029 | C/C | C | — |
+| EXP-1030 | C/C | C | — |
+| EXP-1031 | C/C | C | — |
+| EXP-1032 | C/C | C | — |
+
+#### EXP-1033 – EXP-1067
+
+| Product ID | Full era code | Signal Lost | Reference stock |
+|---|---|---|---|
+| EXP-1033 | C/C | C | — |
+| EXP-1034 | C/C | C | — |
+| EXP-1035 | C/C | C | — |
+| EXP-1036 | C/C | C | — |
+| EXP-1037 | C/C | C | — |
+| EXP-1038 | C/C | C | — |
+| EXP-1039 | C/C | C | — |
+| EXP-1040 | C/C | C | — |
+| EXP-1041 | C/C | C | — |
+| EXP-1042 | C/C | C | — |
+| EXP-1043 | C/C | C | — |
+| EXP-1044 | C/C | C | — |
+| EXP-1045 | C/C | C | — |
+| EXP-1046 | C/C | C | — |
+| EXP-1047 | C/C | C | — |
+| EXP-1048 | C/C | C | — |
+| EXP-1049 | C/C | C | — |
+| EXP-1050 | C/C | C | — |
+| EXP-1051 | C/C | C | — |
+| EXP-1052 | C/C | C | — |
+| EXP-1053 | C/C | C | — |
+| EXP-1054 | C/C | C | — |
+| EXP-1055 | C/C | C | — |
+| EXP-1056 | C/C | C | — |
+| EXP-1057 | C/C | C | — |
+| EXP-1058 | C/C | C | — |
+| EXP-1059 | C/C | C | — |
+| EXP-1060 | C/C | C | — |
+| EXP-1061 | C/C | C | — |
+| EXP-1062 | C/C | C | — |
+| EXP-1063 | C/C | C | — |
+| EXP-1064 | C/C | C | — |
+| EXP-1065 | C/C | C | — |
+| EXP-1066 | C/C | C | — |
+| EXP-1067 | C/C | C | — |
+
+#### EXP-1068 – EXP-1105
+
+| Product ID | Full era code | Signal Lost | Reference stock |
+|---|---|---|---|
+| EXP-1068 | C/C | C | — |
+| EXP-1069 | C/C | C | — |
+| EXP-1070 | C/C | C | — |
+| EXP-1071 | C/C | C | — |
+| EXP-1074 | C/C | C | — |
+| EXP-1075 | C/C | C | — |
+| EXP-1076 | C/C | C | — |
+| EXP-1077 | C/C | C | — |
+| EXP-1082 | C/C | C | — |
+| EXP-1083 | C/C | C | — |
+| EXP-1084 | C/C | C | — |
+| EXP-1085 | C/C | C | — |
+| EXP-1086 | C/C | C | — |
+| EXP-1087 | C/C | C | — |
+| EXP-1088 | C/C | C | — |
+| EXP-1089 | C/C | C | — |
+| EXP-1090 | C/C | C | — |
+| EXP-1091 | C/C | C | — |
+| EXP-1092 | C/C | C | — |
+| EXP-1093 | C/C | C | — |
+| EXP-1094 | C/C | C | — |
+| EXP-1095 | C/C | C | — |
+| EXP-1098 | C/C | C | — |
+| EXP-1099 | C/C | C | — |
+| EXP-1100 | C/C | C | — |
+| EXP-1101 | C/C | C | — |
+| EXP-1102 | C/C | C | — |
+| EXP-1103 | C/C | C | — |
+| EXP-1104 | C/R/Ra | R | — |
+| EXP-1105 | C/R/Ra | R | — |
+
+
+### Gridline Energy
+
+#### SKU-0049 – EXP-1122
+
+| Product ID | Full era code | Signal Lost | Reference stock |
+|---|---|---|---|
+| SKU-0049 | C/R/Ra | R | — |
+| SKU-0050 | C/R/Ra | R | — |
+| SKU-0052 | C/R/Ra | R | — |
+| SKU-0053 | C/R/Ra | R | — |
+| SKU-0055 | C/R/Ra | R | — |
+| SKU-0056 | C/R/Ra | R | — |
+| SKU-0058 | C/R/Ra | R | — |
+| SKU-0059 | C/R/Ra | R | — |
+| SKU-0060 | C/R/Ra | R | — |
+| SKU-EQ-013 | C/R/Ra | R | — |
+| SKU-EQ-014 | C/R/Ra | R | — |
+| SKU-EQ-015 | C/R/Ra | R | — |
+| EXP-0053 | C/Ra | Ra | — |
+| EXP-0054 | C/Ra | Ra | — |
+| EXP-0055 | C/Ra | Ra | — |
+| EXP-0056 | C/C | C | — |
+| EXP-0057 | C/Ra | Ra | — |
+| EXP-0058 | C/Ra | Ra | — |
+| EXP-1106 | C/R/Ra | R | — |
+| EXP-1107 | C/Ra | Ra | — |
+| EXP-1108 | C/Ra | Ra | — |
+| EXP-1109 | C/Ra | Ra | — |
+| EXP-1110 | C/Ra | Ra | — |
+| EXP-1111 | C/Ra | Ra | — |
+| EXP-1112 | C/Ra | Ra | — |
+| EXP-1113 | C/Ra | Ra | — |
+| EXP-1114 | C/Ra | Ra | — |
+| EXP-1115 | C/Ra | Ra | — |
+| EXP-1116 | C/Ra | Ra | — |
+| EXP-1117 | C/Ra | Ra | — |
+| EXP-1118 | C/R/Ra | R | — |
+| EXP-1119 | C/R/Ra | R | — |
+| EXP-1120 | C/R/Ra | R | — |
+| EXP-1121 | C/R/Ra | R | — |
+| EXP-1122 | C/R/Ra | R | — |
+
+#### EXP-1123 – EXP-1157
+
+| Product ID | Full era code | Signal Lost | Reference stock |
+|---|---|---|---|
+| EXP-1123 | C/R/Ra | R | — |
+| EXP-1124 | C/R/Ra | R | — |
+| EXP-1125 | C/R/Ra | R | — |
+| EXP-1126 | C/Ra | Ra | — |
+| EXP-1127 | C/Ra | Ra | — |
+| EXP-1128 | C/C | C | — |
+| EXP-1129 | C/Ra | Ra | — |
+| EXP-1130 | C/R/Ra | R | — |
+| EXP-1131 | C/R/Ra | R | — |
+| EXP-1132 | C/Ra | Ra | — |
+| EXP-1133 | C/Ra | Ra | — |
+| EXP-1134 | C/Ra | Ra | — |
+| EXP-1135 | C/Ra | Ra | — |
+| EXP-1136 | C/Ra | Ra | — |
+| EXP-1137 | C/Ra | Ra | — |
+| EXP-1138 | C/Ra | Ra | — |
+| EXP-1139 | C/Ra | Ra | — |
+| EXP-1140 | C/Ra | Ra | — |
+| EXP-1141 | C/Ra | Ra | — |
+| EXP-1142 | C/Ra | Ra | — |
+| EXP-1143 | C/Ra | Ra | — |
+| EXP-1144 | C/Ra | Ra | — |
+| EXP-1145 | C/Ra | Ra | — |
+| EXP-1146 | C/R/Ra | R | — |
+| EXP-1147 | C/R/Ra | R | — |
+| EXP-1148 | C/Ra | Ra | — |
+| EXP-1149 | C/Ra | Ra | — |
+| EXP-1150 | C/C | C | — |
+| EXP-1151 | C/C | C | — |
+| EXP-1152 | C/Ra | Ra | — |
+| EXP-1153 | C/Ra | Ra | — |
+| EXP-1154 | C/C | C | — |
+| EXP-1155 | C/R/Ra | R | — |
+| EXP-1156 | C/R/Ra | R | — |
+| EXP-1157 | C/R/Ra | R | — |
+
+#### EXP-1158 – EXP-1184
+
+| Product ID | Full era code | Signal Lost | Reference stock |
+|---|---|---|---|
+| EXP-1158 | C/Ra | Ra | — |
+| EXP-1159 | C/Ra | Ra | — |
+| EXP-1160 | C/Ra | Ra | — |
+| EXP-1161 | C/Ra | Ra | — |
+| EXP-1162 | C/Ra | Ra | — |
+| EXP-1163 | C/Ra | Ra | — |
+| EXP-1164 | C/Ra | Ra | — |
+| EXP-1165 | C/C/R | C | — |
+| EXP-1166 | C/Ra | Ra | — |
+| EXP-1167 | C/Ra | Ra | — |
+| EXP-1168 | C/C | C | — |
+| EXP-1169 | C/C | C | — |
+| EXP-1170 | C/C/R | C | — |
+| EXP-1171 | C/C | C | — |
+| EXP-1172 | C/C | C | — |
+| EXP-1173 | C/C | C | — |
+| EXP-1174 | C/C | C | — |
+| EXP-1175 | C/C | C | — |
+| EXP-1176 | C/C | C | — |
+| EXP-1177 | R/R/R | R | — |
+| EXP-1178 | R/R/R | R | — |
+| EXP-1179 | C/Ra | Ra | — |
+| EXP-1180 | R/R/R | R | — |
+| EXP-1181 | R/R/R | R | — |
+| EXP-1182 | C/C/R | C | — |
+| EXP-1183 | C/Ra | Ra | — |
+| EXP-1184 | C/C | C | — |
+
+
+### Motorway Direct
+
+#### SKU-0437 – EXP-1202
+
+| Product ID | Full era code | Signal Lost | Reference stock |
+|---|---|---|---|
+| SKU-0437 | C/R/Ra | R | — |
+| SKU-0438 | C/R/Ra | R | — |
+| SKU-0439 | C/R/Ra | R | — |
+| SKU-0440 | C/R/Ra | R | — |
+| SKU-0441 | C/R/Ra | R | — |
+| SKU-0442 | C/R/Ra | R | — |
+| SKU-0443 | C/R/Ra | R | — |
+| SKU-0444 | C/R/Ra | R | — |
+| SKU-0445 | C/R/Ra | R | — |
+| SKU-0446 | C/R/Ra | R | — |
+| SKU-0448 | C/R/Ra | R | — |
+| SKU-0449 | C/R/Ra | R | — |
+| SKU-0451 | C/R/Ra | R | — |
+| SKU-EQ-110 | C/R/Ra | R | — |
+| SKU-EQ-111 | C/R/Ra | R | — |
+| SKU-EQ-112 | C/R/Ra | R | — |
+| SKU-EQ-113 | C/R/Ra | R | — |
+| EXP-1185 | C/R/Ra | R | — |
+| EXP-1186 | C/R/Ra | R | — |
+| EXP-1187 | C/R/Ra | R | — |
+| EXP-1188 | C/R/Ra | R | — |
+| EXP-1189 | C/R/Ra | R | — |
+| EXP-1190 | C/R/Ra | R | — |
+| EXP-1191 | C/R/Ra | R | — |
+| EXP-1192 | C/R/Ra | R | — |
+| EXP-1193 | C/R/Ra | R | — |
+| EXP-1194 | C/R/Ra | R | — |
+| EXP-1195 | C/R/Ra | R | — |
+| EXP-1196 | C/R/Ra | R | — |
+| EXP-1197 | C/R/Ra | R | — |
+| EXP-1198 | C/R/Ra | R | — |
+| EXP-1199 | C/R/Ra | R | — |
+| EXP-1200 | C/R/Ra | R | — |
+| EXP-1201 | C/R/Ra | R | — |
+| EXP-1202 | C/R/Ra | R | — |
+
+#### EXP-1203 – EXP-1237
+
+| Product ID | Full era code | Signal Lost | Reference stock |
+|---|---|---|---|
+| EXP-1203 | C/R/Ra | R | — |
+| EXP-1204 | C/R/Ra | R | — |
+| EXP-1205 | C/R/Ra | R | — |
+| EXP-1206 | C/R/Ra | R | — |
+| EXP-1207 | C/R/Ra | R | — |
+| EXP-1208 | C/R/Ra | R | — |
+| EXP-1209 | C/R/Ra | R | — |
+| EXP-1210 | C/R/Ra | R | — |
+| EXP-1211 | C/R/Ra | R | — |
+| EXP-1212 | C/R/Ra | R | — |
+| EXP-1213 | C/R/Ra | R | — |
+| EXP-1214 | C/R/Ra | R | — |
+| EXP-1215 | C/R/Ra | R | — |
+| EXP-1216 | C/R/Ra | R | — |
+| EXP-1217 | C/R/Ra | R | — |
+| EXP-1218 | C/R/Ra | R | — |
+| EXP-1219 | C/R/Ra | R | — |
+| EXP-1220 | C/R/Ra | R | — |
+| EXP-1221 | C/R/Ra | R | — |
+| EXP-1222 | C/R/Ra | R | — |
+| EXP-1223 | C/R/Ra | R | — |
+| EXP-1224 | C/R/Ra | R | — |
+| EXP-1225 | C/R/Ra | R | — |
+| EXP-1226 | C/R/Ra | R | — |
+| EXP-1227 | C/R/Ra | R | — |
+| EXP-1228 | C/R/Ra | R | — |
+| EXP-1229 | C/R/Ra | R | — |
+| EXP-1230 | C/R/Ra | R | — |
+| EXP-1231 | C/R/Ra | R | — |
+| EXP-1232 | C/R/Ra | R | — |
+| EXP-1233 | C/R/Ra | R | — |
+| EXP-1234 | C/R/Ra | R | — |
+| EXP-1235 | C/R/Ra | R | — |
+| EXP-1236 | C/R/Ra | R | — |
+| EXP-1237 | C/R/Ra | R | — |
+
+#### EXP-1238 – EXP-1264
+
+| Product ID | Full era code | Signal Lost | Reference stock |
+|---|---|---|---|
+| EXP-1238 | C/R/Ra | R | — |
+| EXP-1239 | C/Ra | Ra | — |
+| EXP-1240 | C/Ra | Ra | — |
+| EXP-1241 | R/Ra | Ra | — |
+| EXP-1242 | C/Ra | Ra | — |
+| EXP-1243 | C/Ra | Ra | — |
+| EXP-1244 | R/Ra | Ra | — |
+| EXP-1245 | R/Ra | Ra | — |
+| EXP-1246 | R/Ra | Ra | — |
+| EXP-1247 | C/Ra | Ra | — |
+| EXP-1248 | C/Ra | Ra | — |
+| EXP-1249 | C/R/R | R | — |
+| EXP-1250 | C/R/R | R | — |
+| EXP-1251 | C/Ra | Ra | — |
+| EXP-1252 | C/Ra | Ra | — |
+| EXP-1253 | C/Ra | Ra | — |
+| EXP-1254 | C/Ra | Ra | — |
+| EXP-1255 | C/Ra | Ra | — |
+| EXP-1256 | R/Ra | Ra | — |
+| EXP-1257 | R/Ra | Ra | — |
+| EXP-1258 | C/Ra | Ra | — |
+| EXP-1259 | R/Ra | Ra | — |
+| EXP-1260 | R/Ra | Ra | — |
+| EXP-1261 | R/Ra | Ra | — |
+| EXP-1262 | R/Ra | Ra | — |
+| EXP-1263 | R/Ra | Ra | — |
+| EXP-1264 | R/Ra | Ra | — |
+
+
+### Meridian Foodservice Supply
+
+#### SKU-0293 – EXP-1285
+
+| Product ID | Full era code | Signal Lost | Reference stock |
+|---|---|---|---|
+| SKU-0293 | C/R/Ra | R | — |
+| SKU-0295 | C/R/Ra | R | — |
+| SKU-0296 | C/R/Ra | R | — |
+| SKU-EQ-074 | C/R/Ra | R | — |
+| EXP-0059 | C/C | C | — |
+| EXP-0060 | R/Ra | Ra | — |
+| EXP-0061 | R/Ra | Ra | — |
+| EXP-0062 | R/Ra | Ra | — |
+| EXP-0063 | C/C | C | — |
+| EXP-0064 | C/C | C | — |
+| EXP-0065 | R/Ra | Ra | — |
+| EXP-0066 | C/C | C | — |
+| EXP-0067 | C/C | C | — |
+| EXP-0068 | C/C | C | — |
+| EXP-1265 | C/C | C | — |
+| EXP-1266 | C/C | C | — |
+| EXP-1267 | C/C | C | — |
+| EXP-1268 | C/C | C | — |
+| EXP-1269 | C/C | C | — |
+| EXP-1270 | C/C | C | — |
+| EXP-1271 | C/C | C | — |
+| EXP-1272 | C/C | C | — |
+| EXP-1273 | C/C | C | — |
+| EXP-1274 | C/C | C | — |
+| EXP-1275 | C/C | C | — |
+| EXP-1276 | C/C | C | — |
+| EXP-1277 | C/C | C | — |
+| EXP-1278 | C/C | C | — |
+| EXP-1279 | C/C | C | — |
+| EXP-1280 | C/C | C | — |
+| EXP-1281 | C/C | C | — |
+| EXP-1282 | C/C | C | — |
+| EXP-1283 | C/C | C | — |
+| EXP-1284 | C/C | C | — |
+| EXP-1285 | C/C | C | — |
+
+#### EXP-1286 – EXP-1320
+
+| Product ID | Full era code | Signal Lost | Reference stock |
+|---|---|---|---|
+| EXP-1286 | C/C | C | — |
+| EXP-1287 | C/C | C | — |
+| EXP-1288 | C/C | C | — |
+| EXP-1289 | C/C | C | — |
+| EXP-1290 | C/C | C | — |
+| EXP-1291 | C/C | C | — |
+| EXP-1292 | C/C | C | — |
+| EXP-1293 | C/C | C | — |
+| EXP-1294 | C/C | C | — |
+| EXP-1295 | C/C | C | — |
+| EXP-1296 | C/C | C | — |
+| EXP-1297 | C/C | C | — |
+| EXP-1298 | C/C | C | — |
+| EXP-1299 | C/C | C | — |
+| EXP-1300 | C/C | C | — |
+| EXP-1301 | C/C | C | — |
+| EXP-1302 | C/C | C | — |
+| EXP-1303 | C/C | C | — |
+| EXP-1304 | C/C | C | — |
+| EXP-1305 | C/C | C | — |
+| EXP-1306 | C/C | C | — |
+| EXP-1307 | C/C | C | — |
+| EXP-1308 | C/C | C | — |
+| EXP-1309 | C/C | C | — |
+| EXP-1310 | C/C | C | — |
+| EXP-1311 | C/C | C | — |
+| EXP-1312 | C/C | C | — |
+| EXP-1313 | C/C | C | — |
+| EXP-1314 | C/C | C | — |
+| EXP-1315 | C/C | C | — |
+| EXP-1316 | C/C | C | — |
+| EXP-1317 | C/C | C | — |
+| EXP-1318 | C/C | C | — |
+| EXP-1319 | C/C | C | — |
+| EXP-1320 | C/C | C | — |
+
+#### EXP-1321 – EXP-1355
+
+| Product ID | Full era code | Signal Lost | Reference stock |
+|---|---|---|---|
+| EXP-1321 | C/C | C | — |
+| EXP-1322 | C/C | C | — |
+| EXP-1323 | C/C | C | — |
+| EXP-1324 | C/C | C | — |
+| EXP-1325 | C/C | C | — |
+| EXP-1326 | C/C | C | — |
+| EXP-1327 | C/C | C | — |
+| EXP-1328 | C/C | C | — |
+| EXP-1329 | C/C | C | — |
+| EXP-1330 | C/C | C | — |
+| EXP-1331 | C/C | C | — |
+| EXP-1332 | C/C | C | — |
+| EXP-1333 | C/C | C | — |
+| EXP-1334 | C/C | C | — |
+| EXP-1335 | C/C | C | — |
+| EXP-1336 | C/C | C | — |
+| EXP-1337 | C/C | C | — |
+| EXP-1338 | C/C | C | — |
+| EXP-1339 | C/C | C | — |
+| EXP-1340 | C/C | C | — |
+| EXP-1341 | C/C | C | — |
+| EXP-1342 | C/C | C | — |
+| EXP-1343 | C/C | C | — |
+| EXP-1344 | C/C | C | — |
+| EXP-1345 | C/C | C | — |
+| EXP-1346 | C/C | C | — |
+| EXP-1347 | C/C | C | — |
+| EXP-1348 | C/C | C | — |
+| EXP-1349 | C/C | C | — |
+| EXP-1350 | C/C | C | — |
+| EXP-1351 | C/C | C | — |
+| EXP-1352 | C/C | C | — |
+| EXP-1353 | C/C | C | — |
+| EXP-1354 | C/C | C | — |
+| EXP-1355 | R/Ra | Ra | — |
+
+#### EXP-1356 – EXP-1390
+
+| Product ID | Full era code | Signal Lost | Reference stock |
+|---|---|---|---|
+| EXP-1356 | R/Ra | Ra | — |
+| EXP-1357 | C/C | C | — |
+| EXP-1358 | R/Ra | Ra | — |
+| EXP-1359 | R/Ra | Ra | — |
+| EXP-1360 | R/Ra | Ra | — |
+| EXP-1361 | R/Ra | Ra | — |
+| EXP-1362 | R/Ra | Ra | — |
+| EXP-1363 | R/Ra | Ra | — |
+| EXP-1364 | R/Ra | Ra | — |
+| EXP-1365 | C/C | C | — |
+| EXP-1366 | C/C | C | — |
+| EXP-1367 | C/C | C | — |
+| EXP-1368 | C/C | C | — |
+| EXP-1369 | R/Ra | Ra | — |
+| EXP-1370 | R/Ra | Ra | — |
+| EXP-1371 | C/C | C | — |
+| EXP-1372 | C/C | C | — |
+| EXP-1373 | R/Ra | Ra | — |
+| EXP-1374 | R/Ra | Ra | — |
+| EXP-1375 | R/Ra | Ra | — |
+| EXP-1376 | C/C | C | — |
+| EXP-1377 | R/Ra | Ra | — |
+| EXP-1378 | C/C | C | — |
+| EXP-1379 | C/C | C | — |
+| EXP-1380 | C/C | C | — |
+| EXP-1381 | C/C | C | — |
+| EXP-1382 | C/C | C | — |
+| EXP-1383 | C/C | C | — |
+| EXP-1384 | C/C | C | — |
+| EXP-1385 | C/C | C | — |
+| EXP-1386 | C/C | C | — |
+| EXP-1387 | C/C | C | — |
+| EXP-1388 | C/C | C | — |
+| EXP-1389 | C/C | C | — |
+| EXP-1390 | C/C | C | — |
+
+#### EXP-1391 – EXP-1425
+
+| Product ID | Full era code | Signal Lost | Reference stock |
+|---|---|---|---|
+| EXP-1391 | C/C | C | — |
+| EXP-1392 | C/C | C | — |
+| EXP-1393 | C/C | C | — |
+| EXP-1394 | C/C | C | — |
+| EXP-1395 | C/C | C | — |
+| EXP-1396 | C/C | C | — |
+| EXP-1397 | C/C | C | — |
+| EXP-1398 | C/C | C | — |
+| EXP-1399 | C/C | C | — |
+| EXP-1400 | R/Ra | Ra | — |
+| EXP-1401 | R/Ra | Ra | — |
+| EXP-1402 | R/Ra | Ra | — |
+| EXP-1403 | R/Ra | Ra | — |
+| EXP-1404 | R/Ra | Ra | — |
+| EXP-1405 | R/Ra | Ra | — |
+| EXP-1406 | C/C | C | — |
+| EXP-1407 | R/Ra | Ra | — |
+| EXP-1408 | C/C | C | — |
+| EXP-1409 | C/R/Ra | R | — |
+| EXP-1410 | C/C/C | C | — |
+| EXP-1411 | C/C | C | — |
+| EXP-1412 | C/C | C | — |
+| EXP-1413 | C/C | C | — |
+| EXP-1414 | C/C | C | — |
+| EXP-1415 | C/C | C | — |
+| EXP-1416 | C/C | C | — |
+| EXP-1417 | C/C | C | — |
+| EXP-1418 | C/C | C | — |
+| EXP-1419 | C/C | C | — |
+| EXP-1420 | C/C | C | — |
+| EXP-1421 | C/C | C | — |
+| EXP-1422 | C/C | C | — |
+| EXP-1423 | C/C | C | — |
+| EXP-1424 | C/C | C | — |
+| EXP-1425 | C/C | C | — |
+
+#### EXP-1426 – EXP-1449
+
+| Product ID | Full era code | Signal Lost | Reference stock |
+|---|---|---|---|
+| EXP-1426 | C/C | C | — |
+| EXP-1427 | C/C | C | — |
+| EXP-1428 | C/C | C | — |
+| EXP-1429 | C/C | C | — |
+| EXP-1430 | C/C | C | — |
+| EXP-1431 | C/C | C | — |
+| EXP-1432 | C/C | C | — |
+| EXP-1433 | C/C | C | — |
+| EXP-1434 | C/C | C | — |
+| EXP-1435 | C/C | C | — |
+| EXP-1436 | C/C | C | — |
+| EXP-1437 | C/C | C | — |
+| EXP-1438 | C/C | C | — |
+| EXP-1439 | C/C | C | — |
+| EXP-1440 | C/C | C | — |
+| EXP-1441 | C/C | C | — |
+| EXP-1442 | C/C | C | — |
+| EXP-1443 | C/C | C | — |
+| EXP-1444 | C/C | C | — |
+| EXP-1445 | C/C | C | — |
+| EXP-1446 | C/C | C | — |
+| EXP-1447 | C/C | C | — |
+| EXP-1448 | C/C/C | C | — |
+| EXP-1449 | C/C/C | C | — |
+
+---
+
+## Dead Zone catalogue references
+
+## 2051 supplier directory
+
+Approved 2026-12-02. This directory identifies branches and their master inventory references. It does not establish current stock. Individual branch entries retain their original listing status.
+
+### Chains
+
+| Chain | Name | Founding settlement | Master inventory |
+|---|---|---|---|
+| DZ-CHAIN-01 | Fenwick Supply | DZ-SET-001 | DZ-INV-01 |
+| DZ-CHAIN-02 | Fenwick Clinic Exchange | DZ-SET-001 | DZ-INV-02 |
+| DZ-CHAIN-03 | Fenwick Water Works | DZ-SET-001 | DZ-INV-03 |
+| DZ-CHAIN-04 | Alder Crossing Co-op | DZ-SET-002 | DZ-INV-04 |
+| DZ-CHAIN-05 | Alder Crossing Seed Exchange | DZ-SET-002 | DZ-INV-05 |
+| DZ-CHAIN-06 | Alder Crossing Preserves | DZ-SET-002 | DZ-INV-06 |
+| DZ-CHAIN-07 | Port Aldane Traders | DZ-SET-003 | DZ-INV-07 |
+| DZ-CHAIN-08 | Port Aldane Boat Yard | DZ-SET-003 | DZ-INV-08 |
+| DZ-CHAIN-09 | Port Aldane Cargo Exchange | DZ-SET-003 | DZ-INV-09 |
+| DZ-CHAIN-10 | Kestrel Bay Supply | DZ-SET-004 | DZ-INV-10 |
+| DZ-CHAIN-11 | Kestrel Bay Drying Sheds | DZ-SET-004 | DZ-INV-11 |
+| DZ-CHAIN-12 | Kestrel Bay Boat Workshop | DZ-SET-004 | DZ-INV-12 |
+| DZ-CHAIN-13 | Hollis Gap Trading Co. | DZ-SET-010 | DZ-INV-13 |
+| DZ-CHAIN-14 | Hollis Gap Hydro Workshop | DZ-SET-010 | DZ-INV-14 |
+| DZ-CHAIN-15 | Hollis Gap Pass Trading Post | DZ-SET-010 | DZ-INV-15 |
+
+### Settlements
+
+| Region | Settlement | Name | Economic anchor |
+|---|---|---|---|
+| DZ-R01 | DZ-SET-001 | Fenwick | Rail salvage; repair |
+| DZ-R01 | DZ-SET-002 | Alder Crossing | Grain; seeds |
+| DZ-R01 | DZ-SET-003 | Port Aldane | Dock and warehouse services |
+| DZ-R01 | DZ-SET-004 | Kestrel Bay | Dried fish; rope; boat repair |
+| DZ-R01 | DZ-SET-005 | Saint-Laurent Haven | River loading; workshops |
+| DZ-R02 | DZ-SET-006 | The Heritage Settlement | Cattle ranch origins; distribution services |
+| DZ-R02 | DZ-SET-007 | Red Fork | Grain storage |
+| DZ-R02 | DZ-SET-008 | Prairie Junction | Rail junction; grain handling |
+| DZ-R02 | DZ-SET-009 | Cedar Weir | Treated water; filtration materials |
+| DZ-R03 | DZ-SET-010 | Hollis Gap | Hydroelectric power; repairs |
+| DZ-R03 | DZ-SET-011 | Rainward | Timber harvest; sawmills |
+| DZ-R03 | DZ-SET-012 | Juniper Gate | Caravan passage; well access |
+| DZ-R03 | DZ-SET-013 | Estuary Point | River docks; infrastructure services |
+| DZ-R04 | DZ-SET-014 | Tamarack Station | Charcoal; timber; tool handles |
+| DZ-R04 | DZ-SET-015 | Aurora Landing | Emergency supply and communications |
+| DZ-R04 | DZ-SET-016 | Copper Inlet | Fish drying; vessel repair; winter storage |
+| DZ-R05 | DZ-SET-017 | Sierra Cistern | Water collection; filtration; ceramics |
+| DZ-R05 | DZ-SET-018 | Cayo Junction | Farming; seed exchange |
+| DZ-R05 | DZ-SET-019 | Canal Haven | Canal maintenance; warehousing |
+| DZ-R06 | DZ-SET-020 | Cane Quay | Diversified food production; storage |
+| DZ-R06 | DZ-SET-021 | Blue Anchorage | Fishing; repair; preservation |
+| DZ-R06 | DZ-SET-022 | Windward Cistern | Rainwater collection; filtration; maritime trade |
+| DZ-R07 | DZ-SET-023 | Orinoco Landing | River terminal; agricultural trade |
+| DZ-R07 | DZ-SET-024 | Guiana Landing | Timber harvest; coastal trade |
+| DZ-R07 | DZ-SET-025 | Rio Claro Depot | River freight; warehousing |
+| DZ-R07 | DZ-SET-026 | Magdalena Crossing | Agricultural market; river crossing |
+| DZ-R08 | DZ-SET-027 | Piedra Alta | Terrace farming; seeds; irrigation |
+| DZ-R08 | DZ-SET-028 | Quebrada Wells | Spring access; irrigation repair |
+| DZ-R08 | DZ-SET-029 | Altiplano Forge | Agricultural tools; hardware workshops |
+| DZ-R09 | DZ-SET-030 | Pampa Gate | Grain distribution |
+| DZ-R09 | DZ-SET-031 | Austral Quay | Fishing; preservation; vessel restoration |
+| DZ-R09 | DZ-SET-032 | Willow Ferry | Ferry passage; storage; repair workers |
+| DZ-R10 | DZ-SET-033 | Wrenford | Agriculture; food distribution |
+| DZ-R10 | DZ-SET-034 | Marais Gate | Drainage; water system restoration |
+| DZ-R10 | DZ-SET-035 | Ribeira Haven | Fishing; harbor preservation workshops |
+| DZ-R10 | DZ-SET-036 | Polder Exchange | Drainage; cargo handling |
+| DZ-R11 | DZ-SET-037 | Fjord Relay | Utility and communications services; workshops |
+| DZ-R11 | DZ-SET-038 | Birch Weir | Woodworking; winter fuel reserves |
+| DZ-R11 | DZ-SET-039 | Basalt Harbor | Fishing; preservation; repairs |
+| DZ-R12 | DZ-SET-040 | Iron Weir | Industrial and water-powered workshops |
+| DZ-R12 | DZ-SET-041 | Vistula Granary | Grain storage; harvesting; seed protection |
+| DZ-R12 | DZ-SET-042 | Alpine Gate | Mountain transit; shelter; storage; repair |
+| DZ-R13 | DZ-SET-043 | Reed Crossing | Grain storage; merchant passage |
+| DZ-R13 | DZ-SET-044 | Stone Quay | Fishing; harbor warehousing; preservation |
+| DZ-R13 | DZ-SET-045 | Dnieper Haven | Industrial workshops; river transport |
+| DZ-R13 | DZ-SET-046 | Apennine Wells | Water conservation; filtration |
+| DZ-R14 | DZ-SET-047 | Atlas Cistern | Water collection; farming; filtration |
+| DZ-R14 | DZ-SET-048 | Salt Gate | Caravan market; storage; shelter |
+| DZ-R14 | DZ-SET-049 | Delta Granary | Irrigation; grain distribution |
+| DZ-R15 | DZ-SET-050 | Sahel Wells | Well access; water infrastructure |
+| DZ-R15 | DZ-SET-051 | Volta Granary | Seed and food reserves; workshops; markets |
+| DZ-R15 | DZ-SET-052 | Mangrove Quay | Coastal cargo; repair services |
+| DZ-R16 | DZ-SET-053 | Rift Cistern | Water infrastructure; technical training |
+| DZ-R16 | DZ-SET-054 | Lake Reed | Fishing; preservation; boat workshops |
+| DZ-R16 | DZ-SET-055 | Cape Breakwater | Harbor services; industrial repair |
+| DZ-R17 | DZ-SET-056 | Cedar Terrace | Terrace agriculture; irrigation; pooled equipment |
+| DZ-R17 | DZ-SET-057 | Salt Cistern | Water storage; filtration |
+| DZ-R17 | DZ-SET-058 | Zagros Gate | Caravan market; storage; workshops |
+| DZ-R17 | DZ-SET-059 | Gulf Anchorage | Fishing; cargo; vessel maintenance |
+| DZ-R18 | DZ-SET-060 | Steppe Relay | Transport and communications; caravan services |
+| DZ-R18 | DZ-SET-061 | Orchard Gate | Orchard agriculture; produce storage and trade |
+| DZ-R18 | DZ-SET-062 | Pamir Cistern | Water channels; storage maintenance |
+| DZ-R19 | DZ-SET-063 | Indus Weir | Irrigation; water access; farming |
+| DZ-R19 | DZ-SET-064 | Deccan Granary | Grain processing; seed reserves |
+| DZ-R19 | DZ-SET-065 | Terai Gate | Agricultural market; transport junction |
+| DZ-R19 | DZ-SET-066 | Delta Reed | Fishing; farming; elevated storage; preservation |
+| DZ-R19 | DZ-SET-067 | Cinnamon Quay | Agricultural storage; small-scale shipping |
+| DZ-R20 | DZ-SET-068 | Jade Weir | Industrial and water infrastructure; hardware supply |
+| DZ-R20 | DZ-SET-069 | Cedar Harbor | Fishing; boat restoration; preservation |
+| DZ-R20 | DZ-SET-070 | Han Relay | Power maintenance; communications; repairs |
+| DZ-R20 | DZ-SET-071 | Mekong Granary | Crops; seeds; storage |
+| DZ-R20 | DZ-SET-072 | Teak Crossing | Timber; charcoal |
+| DZ-R20 | DZ-SET-073 | Strait Anchorage | Cargo storage; harbor repairs |
+| DZ-R20 | DZ-SET-074 | Island Cistern | Reservoirs; rainwater supply |
+| DZ-R21 | DZ-SET-075 | Red Earth Wells | Water pumping and storage; pastoral trade |
+| DZ-R21 | DZ-SET-076 | Southern Grain Gate | Grain storage; agricultural equipment; distribution |
+| DZ-R21 | DZ-SET-077 | Kauri Haven | Woodworking; regulated timber harvest |
+| DZ-R21 | DZ-SET-078 | Reef Anchorage | Fishing; preservation; boat repair |
+
+### Branches
+
+| Settlement | Branch | Chain | Master inventory | Status |
+|---|---|---|---|---|
+| DZ-SET-001 | DZ-BR-001-01 | DZ-CHAIN-01 | DZ-INV-01 | existing listing |
+| DZ-SET-001 | DZ-BR-001-02 | DZ-CHAIN-02 | DZ-INV-02 | existing listing |
+| DZ-SET-001 | DZ-BR-001-03 | DZ-CHAIN-03 | DZ-INV-03 | existing listing |
+| DZ-SET-001 | DZ-BR-001-04 | DZ-CHAIN-04 | DZ-INV-04 | approved |
+| DZ-SET-001 | DZ-BR-001-09 | DZ-CHAIN-09 | DZ-INV-09 | approved |
+| DZ-SET-002 | DZ-BR-002-04 | DZ-CHAIN-04 | DZ-INV-04 | existing listing |
+| DZ-SET-002 | DZ-BR-002-05 | DZ-CHAIN-05 | DZ-INV-05 | existing listing |
+| DZ-SET-002 | DZ-BR-002-06 | DZ-CHAIN-06 | DZ-INV-06 | existing listing |
+| DZ-SET-002 | DZ-BR-002-01 | DZ-CHAIN-01 | DZ-INV-01 | approved |
+| DZ-SET-003 | DZ-BR-003-07 | DZ-CHAIN-07 | DZ-INV-07 | existing listing |
+| DZ-SET-003 | DZ-BR-003-08 | DZ-CHAIN-08 | DZ-INV-08 | existing listing |
+| DZ-SET-003 | DZ-BR-003-09 | DZ-CHAIN-09 | DZ-INV-09 | existing listing |
+| DZ-SET-003 | DZ-BR-003-10 | DZ-CHAIN-10 | DZ-INV-10 | approved |
+| DZ-SET-003 | DZ-BR-003-02 | DZ-CHAIN-02 | DZ-INV-02 | approved |
+| DZ-SET-004 | DZ-BR-004-10 | DZ-CHAIN-10 | DZ-INV-10 | existing listing |
+| DZ-SET-004 | DZ-BR-004-11 | DZ-CHAIN-11 | DZ-INV-11 | existing listing |
+| DZ-SET-004 | DZ-BR-004-12 | DZ-CHAIN-12 | DZ-INV-12 | existing listing |
+| DZ-SET-004 | DZ-BR-004-03 | DZ-CHAIN-03 | DZ-INV-03 | approved |
+| DZ-SET-005 | DZ-BR-005-07 | DZ-CHAIN-07 | DZ-INV-07 | approved |
+| DZ-SET-005 | DZ-BR-005-09 | DZ-CHAIN-09 | DZ-INV-09 | approved |
+| DZ-SET-005 | DZ-BR-005-13 | DZ-CHAIN-13 | DZ-INV-13 | approved |
+| DZ-SET-005 | DZ-BR-005-02 | DZ-CHAIN-02 | DZ-INV-02 | approved |
+| DZ-SET-006 | DZ-BR-006-04 | DZ-CHAIN-04 | DZ-INV-04 | approved |
+| DZ-SET-006 | DZ-BR-006-05 | DZ-CHAIN-05 | DZ-INV-05 | approved |
+| DZ-SET-006 | DZ-BR-006-13 | DZ-CHAIN-13 | DZ-INV-13 | approved |
+| DZ-SET-006 | DZ-BR-006-02 | DZ-CHAIN-02 | DZ-INV-02 | approved |
+| DZ-SET-006 | DZ-BR-006-03 | DZ-CHAIN-03 | DZ-INV-03 | approved |
+| DZ-SET-006 | DZ-BR-006-15 | DZ-CHAIN-15 | DZ-INV-15 | approved |
+| DZ-SET-007 | DZ-BR-007-04 | DZ-CHAIN-04 | DZ-INV-04 | approved |
+| DZ-SET-007 | DZ-BR-007-05 | DZ-CHAIN-05 | DZ-INV-05 | approved |
+| DZ-SET-007 | DZ-BR-007-06 | DZ-CHAIN-06 | DZ-INV-06 | approved |
+| DZ-SET-007 | DZ-BR-007-13 | DZ-CHAIN-13 | DZ-INV-13 | approved |
+| DZ-SET-008 | DZ-BR-008-04 | DZ-CHAIN-04 | DZ-INV-04 | approved |
+| DZ-SET-008 | DZ-BR-008-05 | DZ-CHAIN-05 | DZ-INV-05 | approved |
+| DZ-SET-008 | DZ-BR-008-09 | DZ-CHAIN-09 | DZ-INV-09 | approved |
+| DZ-SET-008 | DZ-BR-008-01 | DZ-CHAIN-01 | DZ-INV-01 | approved |
+| DZ-SET-008 | DZ-BR-008-15 | DZ-CHAIN-15 | DZ-INV-15 | approved |
+| DZ-SET-009 | DZ-BR-009-03 | DZ-CHAIN-03 | DZ-INV-03 | approved |
+| DZ-SET-009 | DZ-BR-009-14 | DZ-CHAIN-14 | DZ-INV-14 | approved |
+| DZ-SET-009 | DZ-BR-009-13 | DZ-CHAIN-13 | DZ-INV-13 | approved |
+| DZ-SET-010 | DZ-BR-010-13 | DZ-CHAIN-13 | DZ-INV-13 | existing listing |
+| DZ-SET-010 | DZ-BR-010-14 | DZ-CHAIN-14 | DZ-INV-14 | existing listing |
+| DZ-SET-010 | DZ-BR-010-15 | DZ-CHAIN-15 | DZ-INV-15 | existing listing |
+| DZ-SET-010 | DZ-BR-010-01 | DZ-CHAIN-01 | DZ-INV-01 | approved |
+| DZ-SET-010 | DZ-BR-010-04 | DZ-CHAIN-04 | DZ-INV-04 | approved |
+| DZ-SET-011 | DZ-BR-011-13 | DZ-CHAIN-13 | DZ-INV-13 | approved |
+| DZ-SET-011 | DZ-BR-011-15 | DZ-CHAIN-15 | DZ-INV-15 | approved |
+| DZ-SET-011 | DZ-BR-011-01 | DZ-CHAIN-01 | DZ-INV-01 | approved |
+| DZ-SET-012 | DZ-BR-012-15 | DZ-CHAIN-15 | DZ-INV-15 | approved |
+| DZ-SET-012 | DZ-BR-012-03 | DZ-CHAIN-03 | DZ-INV-03 | approved |
+| DZ-SET-012 | DZ-BR-012-13 | DZ-CHAIN-13 | DZ-INV-13 | approved |
+| DZ-SET-013 | DZ-BR-013-07 | DZ-CHAIN-07 | DZ-INV-07 | approved |
+| DZ-SET-013 | DZ-BR-013-08 | DZ-CHAIN-08 | DZ-INV-08 | approved |
+| DZ-SET-013 | DZ-BR-013-09 | DZ-CHAIN-09 | DZ-INV-09 | approved |
+| DZ-SET-013 | DZ-BR-013-14 | DZ-CHAIN-14 | DZ-INV-14 | approved |
+| DZ-SET-014 | DZ-BR-014-13 | DZ-CHAIN-13 | DZ-INV-13 | approved |
+| DZ-SET-014 | DZ-BR-014-15 | DZ-CHAIN-15 | DZ-INV-15 | approved |
+| DZ-SET-014 | DZ-BR-014-01 | DZ-CHAIN-01 | DZ-INV-01 | approved |
+| DZ-SET-015 | DZ-BR-015-01 | DZ-CHAIN-01 | DZ-INV-01 | approved |
+| DZ-SET-015 | DZ-BR-015-02 | DZ-CHAIN-02 | DZ-INV-02 | approved |
+| DZ-SET-015 | DZ-BR-015-15 | DZ-CHAIN-15 | DZ-INV-15 | approved |
+| DZ-SET-015 | DZ-BR-015-14 | DZ-CHAIN-14 | DZ-INV-14 | approved |
+| DZ-SET-016 | DZ-BR-016-10 | DZ-CHAIN-10 | DZ-INV-10 | approved |
+| DZ-SET-016 | DZ-BR-016-11 | DZ-CHAIN-11 | DZ-INV-11 | approved |
+| DZ-SET-016 | DZ-BR-016-12 | DZ-CHAIN-12 | DZ-INV-12 | approved |
+| DZ-SET-016 | DZ-BR-016-15 | DZ-CHAIN-15 | DZ-INV-15 | approved |
+| DZ-SET-017 | DZ-BR-017-03 | DZ-CHAIN-03 | DZ-INV-03 | approved |
+| DZ-SET-017 | DZ-BR-017-13 | DZ-CHAIN-13 | DZ-INV-13 | approved |
+| DZ-SET-017 | DZ-BR-017-14 | DZ-CHAIN-14 | DZ-INV-14 | approved |
+| DZ-SET-018 | DZ-BR-018-04 | DZ-CHAIN-04 | DZ-INV-04 | approved |
+| DZ-SET-018 | DZ-BR-018-05 | DZ-CHAIN-05 | DZ-INV-05 | approved |
+| DZ-SET-018 | DZ-BR-018-06 | DZ-CHAIN-06 | DZ-INV-06 | approved |
+| DZ-SET-018 | DZ-BR-018-15 | DZ-CHAIN-15 | DZ-INV-15 | approved |
+| DZ-SET-019 | DZ-BR-019-07 | DZ-CHAIN-07 | DZ-INV-07 | approved |
+| DZ-SET-019 | DZ-BR-019-08 | DZ-CHAIN-08 | DZ-INV-08 | approved |
+| DZ-SET-019 | DZ-BR-019-09 | DZ-CHAIN-09 | DZ-INV-09 | approved |
+| DZ-SET-019 | DZ-BR-019-13 | DZ-CHAIN-13 | DZ-INV-13 | approved |
+| DZ-SET-020 | DZ-BR-020-04 | DZ-CHAIN-04 | DZ-INV-04 | approved |
+| DZ-SET-020 | DZ-BR-020-06 | DZ-CHAIN-06 | DZ-INV-06 | approved |
+| DZ-SET-020 | DZ-BR-020-09 | DZ-CHAIN-09 | DZ-INV-09 | approved |
+| DZ-SET-021 | DZ-BR-021-10 | DZ-CHAIN-10 | DZ-INV-10 | approved |
+| DZ-SET-021 | DZ-BR-021-11 | DZ-CHAIN-11 | DZ-INV-11 | approved |
+| DZ-SET-021 | DZ-BR-021-12 | DZ-CHAIN-12 | DZ-INV-12 | approved |
+| DZ-SET-021 | DZ-BR-021-08 | DZ-CHAIN-08 | DZ-INV-08 | approved |
+| DZ-SET-022 | DZ-BR-022-03 | DZ-CHAIN-03 | DZ-INV-03 | approved |
+| DZ-SET-022 | DZ-BR-022-07 | DZ-CHAIN-07 | DZ-INV-07 | approved |
+| DZ-SET-022 | DZ-BR-022-14 | DZ-CHAIN-14 | DZ-INV-14 | approved |
+| DZ-SET-023 | DZ-BR-023-07 | DZ-CHAIN-07 | DZ-INV-07 | approved |
+| DZ-SET-023 | DZ-BR-023-09 | DZ-CHAIN-09 | DZ-INV-09 | approved |
+| DZ-SET-023 | DZ-BR-023-04 | DZ-CHAIN-04 | DZ-INV-04 | approved |
+| DZ-SET-023 | DZ-BR-023-08 | DZ-CHAIN-08 | DZ-INV-08 | approved |
+| DZ-SET-024 | DZ-BR-024-13 | DZ-CHAIN-13 | DZ-INV-13 | approved |
+| DZ-SET-024 | DZ-BR-024-07 | DZ-CHAIN-07 | DZ-INV-07 | approved |
+| DZ-SET-024 | DZ-BR-024-15 | DZ-CHAIN-15 | DZ-INV-15 | approved |
+| DZ-SET-025 | DZ-BR-025-09 | DZ-CHAIN-09 | DZ-INV-09 | approved |
+| DZ-SET-025 | DZ-BR-025-07 | DZ-CHAIN-07 | DZ-INV-07 | approved |
+| DZ-SET-025 | DZ-BR-025-01 | DZ-CHAIN-01 | DZ-INV-01 | approved |
+| DZ-SET-025 | DZ-BR-025-08 | DZ-CHAIN-08 | DZ-INV-08 | approved |
+| DZ-SET-026 | DZ-BR-026-04 | DZ-CHAIN-04 | DZ-INV-04 | approved |
+| DZ-SET-026 | DZ-BR-026-09 | DZ-CHAIN-09 | DZ-INV-09 | approved |
+| DZ-SET-026 | DZ-BR-026-15 | DZ-CHAIN-15 | DZ-INV-15 | approved |
+| DZ-SET-027 | DZ-BR-027-04 | DZ-CHAIN-04 | DZ-INV-04 | approved |
+| DZ-SET-027 | DZ-BR-027-05 | DZ-CHAIN-05 | DZ-INV-05 | approved |
+| DZ-SET-027 | DZ-BR-027-03 | DZ-CHAIN-03 | DZ-INV-03 | approved |
+| DZ-SET-028 | DZ-BR-028-03 | DZ-CHAIN-03 | DZ-INV-03 | approved |
+| DZ-SET-028 | DZ-BR-028-14 | DZ-CHAIN-14 | DZ-INV-14 | approved |
+| DZ-SET-028 | DZ-BR-028-13 | DZ-CHAIN-13 | DZ-INV-13 | approved |
+| DZ-SET-029 | DZ-BR-029-13 | DZ-CHAIN-13 | DZ-INV-13 | approved |
+| DZ-SET-029 | DZ-BR-029-01 | DZ-CHAIN-01 | DZ-INV-01 | approved |
+| DZ-SET-029 | DZ-BR-029-04 | DZ-CHAIN-04 | DZ-INV-04 | approved |
+| DZ-SET-030 | DZ-BR-030-04 | DZ-CHAIN-04 | DZ-INV-04 | approved |
+| DZ-SET-030 | DZ-BR-030-05 | DZ-CHAIN-05 | DZ-INV-05 | approved |
+| DZ-SET-030 | DZ-BR-030-06 | DZ-CHAIN-06 | DZ-INV-06 | approved |
+| DZ-SET-030 | DZ-BR-030-09 | DZ-CHAIN-09 | DZ-INV-09 | approved |
+| DZ-SET-031 | DZ-BR-031-10 | DZ-CHAIN-10 | DZ-INV-10 | approved |
+| DZ-SET-031 | DZ-BR-031-11 | DZ-CHAIN-11 | DZ-INV-11 | approved |
+| DZ-SET-031 | DZ-BR-031-12 | DZ-CHAIN-12 | DZ-INV-12 | approved |
+| DZ-SET-031 | DZ-BR-031-08 | DZ-CHAIN-08 | DZ-INV-08 | approved |
+| DZ-SET-032 | DZ-BR-032-09 | DZ-CHAIN-09 | DZ-INV-09 | approved |
+| DZ-SET-032 | DZ-BR-032-13 | DZ-CHAIN-13 | DZ-INV-13 | approved |
+| DZ-SET-032 | DZ-BR-032-15 | DZ-CHAIN-15 | DZ-INV-15 | approved |
+| DZ-SET-033 | DZ-BR-033-04 | DZ-CHAIN-04 | DZ-INV-04 | approved |
+| DZ-SET-033 | DZ-BR-033-05 | DZ-CHAIN-05 | DZ-INV-05 | approved |
+| DZ-SET-033 | DZ-BR-033-06 | DZ-CHAIN-06 | DZ-INV-06 | approved |
+| DZ-SET-033 | DZ-BR-033-02 | DZ-CHAIN-02 | DZ-INV-02 | approved |
+| DZ-SET-034 | DZ-BR-034-03 | DZ-CHAIN-03 | DZ-INV-03 | approved |
+| DZ-SET-034 | DZ-BR-034-14 | DZ-CHAIN-14 | DZ-INV-14 | approved |
+| DZ-SET-034 | DZ-BR-034-13 | DZ-CHAIN-13 | DZ-INV-13 | approved |
+| DZ-SET-035 | DZ-BR-035-10 | DZ-CHAIN-10 | DZ-INV-10 | approved |
+| DZ-SET-035 | DZ-BR-035-11 | DZ-CHAIN-11 | DZ-INV-11 | approved |
+| DZ-SET-035 | DZ-BR-035-12 | DZ-CHAIN-12 | DZ-INV-12 | approved |
+| DZ-SET-035 | DZ-BR-035-07 | DZ-CHAIN-07 | DZ-INV-07 | approved |
+| DZ-SET-036 | DZ-BR-036-09 | DZ-CHAIN-09 | DZ-INV-09 | approved |
+| DZ-SET-036 | DZ-BR-036-07 | DZ-CHAIN-07 | DZ-INV-07 | approved |
+| DZ-SET-036 | DZ-BR-036-03 | DZ-CHAIN-03 | DZ-INV-03 | approved |
+| DZ-SET-036 | DZ-BR-036-14 | DZ-CHAIN-14 | DZ-INV-14 | approved |
+| DZ-SET-037 | DZ-BR-037-14 | DZ-CHAIN-14 | DZ-INV-14 | approved |
+| DZ-SET-037 | DZ-BR-037-01 | DZ-CHAIN-01 | DZ-INV-01 | approved |
+| DZ-SET-037 | DZ-BR-037-13 | DZ-CHAIN-13 | DZ-INV-13 | approved |
+| DZ-SET-037 | DZ-BR-037-02 | DZ-CHAIN-02 | DZ-INV-02 | approved |
+| DZ-SET-038 | DZ-BR-038-13 | DZ-CHAIN-13 | DZ-INV-13 | approved |
+| DZ-SET-038 | DZ-BR-038-15 | DZ-CHAIN-15 | DZ-INV-15 | approved |
+| DZ-SET-038 | DZ-BR-038-01 | DZ-CHAIN-01 | DZ-INV-01 | approved |
+| DZ-SET-039 | DZ-BR-039-10 | DZ-CHAIN-10 | DZ-INV-10 | approved |
+| DZ-SET-039 | DZ-BR-039-11 | DZ-CHAIN-11 | DZ-INV-11 | approved |
+| DZ-SET-039 | DZ-BR-039-12 | DZ-CHAIN-12 | DZ-INV-12 | approved |
+| DZ-SET-039 | DZ-BR-039-15 | DZ-CHAIN-15 | DZ-INV-15 | approved |
+| DZ-SET-040 | DZ-BR-040-13 | DZ-CHAIN-13 | DZ-INV-13 | approved |
+| DZ-SET-040 | DZ-BR-040-14 | DZ-CHAIN-14 | DZ-INV-14 | approved |
+| DZ-SET-040 | DZ-BR-040-01 | DZ-CHAIN-01 | DZ-INV-01 | approved |
+| DZ-SET-040 | DZ-BR-040-09 | DZ-CHAIN-09 | DZ-INV-09 | approved |
+| DZ-SET-041 | DZ-BR-041-04 | DZ-CHAIN-04 | DZ-INV-04 | approved |
+| DZ-SET-041 | DZ-BR-041-05 | DZ-CHAIN-05 | DZ-INV-05 | approved |
+| DZ-SET-041 | DZ-BR-041-06 | DZ-CHAIN-06 | DZ-INV-06 | approved |
+| DZ-SET-042 | DZ-BR-042-15 | DZ-CHAIN-15 | DZ-INV-15 | approved |
+| DZ-SET-042 | DZ-BR-042-13 | DZ-CHAIN-13 | DZ-INV-13 | approved |
+| DZ-SET-042 | DZ-BR-042-02 | DZ-CHAIN-02 | DZ-INV-02 | approved |
+| DZ-SET-043 | DZ-BR-043-04 | DZ-CHAIN-04 | DZ-INV-04 | approved |
+| DZ-SET-043 | DZ-BR-043-09 | DZ-CHAIN-09 | DZ-INV-09 | approved |
+| DZ-SET-043 | DZ-BR-043-15 | DZ-CHAIN-15 | DZ-INV-15 | approved |
+| DZ-SET-044 | DZ-BR-044-10 | DZ-CHAIN-10 | DZ-INV-10 | approved |
+| DZ-SET-044 | DZ-BR-044-11 | DZ-CHAIN-11 | DZ-INV-11 | approved |
+| DZ-SET-044 | DZ-BR-044-07 | DZ-CHAIN-07 | DZ-INV-07 | approved |
+| DZ-SET-045 | DZ-BR-045-13 | DZ-CHAIN-13 | DZ-INV-13 | approved |
+| DZ-SET-045 | DZ-BR-045-01 | DZ-CHAIN-01 | DZ-INV-01 | approved |
+| DZ-SET-045 | DZ-BR-045-09 | DZ-CHAIN-09 | DZ-INV-09 | approved |
+| DZ-SET-045 | DZ-BR-045-07 | DZ-CHAIN-07 | DZ-INV-07 | approved |
+| DZ-SET-046 | DZ-BR-046-03 | DZ-CHAIN-03 | DZ-INV-03 | approved |
+| DZ-SET-046 | DZ-BR-046-14 | DZ-CHAIN-14 | DZ-INV-14 | approved |
+| DZ-SET-046 | DZ-BR-046-13 | DZ-CHAIN-13 | DZ-INV-13 | approved |
+| DZ-SET-047 | DZ-BR-047-03 | DZ-CHAIN-03 | DZ-INV-03 | approved |
+| DZ-SET-047 | DZ-BR-047-04 | DZ-CHAIN-04 | DZ-INV-04 | approved |
+| DZ-SET-047 | DZ-BR-047-05 | DZ-CHAIN-05 | DZ-INV-05 | approved |
+| DZ-SET-048 | DZ-BR-048-15 | DZ-CHAIN-15 | DZ-INV-15 | approved |
+| DZ-SET-048 | DZ-BR-048-09 | DZ-CHAIN-09 | DZ-INV-09 | approved |
+| DZ-SET-048 | DZ-BR-048-03 | DZ-CHAIN-03 | DZ-INV-03 | approved |
+| DZ-SET-049 | DZ-BR-049-04 | DZ-CHAIN-04 | DZ-INV-04 | approved |
+| DZ-SET-049 | DZ-BR-049-05 | DZ-CHAIN-05 | DZ-INV-05 | approved |
+| DZ-SET-049 | DZ-BR-049-06 | DZ-CHAIN-06 | DZ-INV-06 | approved |
+| DZ-SET-049 | DZ-BR-049-03 | DZ-CHAIN-03 | DZ-INV-03 | approved |
+| DZ-SET-050 | DZ-BR-050-03 | DZ-CHAIN-03 | DZ-INV-03 | approved |
+| DZ-SET-050 | DZ-BR-050-14 | DZ-CHAIN-14 | DZ-INV-14 | approved |
+| DZ-SET-050 | DZ-BR-050-15 | DZ-CHAIN-15 | DZ-INV-15 | approved |
+| DZ-SET-051 | DZ-BR-051-04 | DZ-CHAIN-04 | DZ-INV-04 | approved |
+| DZ-SET-051 | DZ-BR-051-05 | DZ-CHAIN-05 | DZ-INV-05 | approved |
+| DZ-SET-051 | DZ-BR-051-06 | DZ-CHAIN-06 | DZ-INV-06 | approved |
+| DZ-SET-051 | DZ-BR-051-13 | DZ-CHAIN-13 | DZ-INV-13 | approved |
+| DZ-SET-052 | DZ-BR-052-07 | DZ-CHAIN-07 | DZ-INV-07 | approved |
+| DZ-SET-052 | DZ-BR-052-09 | DZ-CHAIN-09 | DZ-INV-09 | approved |
+| DZ-SET-052 | DZ-BR-052-13 | DZ-CHAIN-13 | DZ-INV-13 | approved |
+| DZ-SET-052 | DZ-BR-052-08 | DZ-CHAIN-08 | DZ-INV-08 | approved |
+| DZ-SET-053 | DZ-BR-053-03 | DZ-CHAIN-03 | DZ-INV-03 | approved |
+| DZ-SET-053 | DZ-BR-053-14 | DZ-CHAIN-14 | DZ-INV-14 | approved |
+| DZ-SET-053 | DZ-BR-053-02 | DZ-CHAIN-02 | DZ-INV-02 | approved |
+| DZ-SET-054 | DZ-BR-054-10 | DZ-CHAIN-10 | DZ-INV-10 | approved |
+| DZ-SET-054 | DZ-BR-054-11 | DZ-CHAIN-11 | DZ-INV-11 | approved |
+| DZ-SET-054 | DZ-BR-054-12 | DZ-CHAIN-12 | DZ-INV-12 | approved |
+| DZ-SET-054 | DZ-BR-054-08 | DZ-CHAIN-08 | DZ-INV-08 | approved |
+| DZ-SET-055 | DZ-BR-055-07 | DZ-CHAIN-07 | DZ-INV-07 | approved |
+| DZ-SET-055 | DZ-BR-055-08 | DZ-CHAIN-08 | DZ-INV-08 | approved |
+| DZ-SET-055 | DZ-BR-055-09 | DZ-CHAIN-09 | DZ-INV-09 | approved |
+| DZ-SET-055 | DZ-BR-055-13 | DZ-CHAIN-13 | DZ-INV-13 | approved |
+| DZ-SET-055 | DZ-BR-055-01 | DZ-CHAIN-01 | DZ-INV-01 | approved |
+| DZ-SET-056 | DZ-BR-056-04 | DZ-CHAIN-04 | DZ-INV-04 | approved |
+| DZ-SET-056 | DZ-BR-056-05 | DZ-CHAIN-05 | DZ-INV-05 | approved |
+| DZ-SET-056 | DZ-BR-056-03 | DZ-CHAIN-03 | DZ-INV-03 | approved |
+| DZ-SET-057 | DZ-BR-057-03 | DZ-CHAIN-03 | DZ-INV-03 | approved |
+| DZ-SET-057 | DZ-BR-057-14 | DZ-CHAIN-14 | DZ-INV-14 | approved |
+| DZ-SET-057 | DZ-BR-057-13 | DZ-CHAIN-13 | DZ-INV-13 | approved |
+| DZ-SET-058 | DZ-BR-058-15 | DZ-CHAIN-15 | DZ-INV-15 | approved |
+| DZ-SET-058 | DZ-BR-058-09 | DZ-CHAIN-09 | DZ-INV-09 | approved |
+| DZ-SET-058 | DZ-BR-058-13 | DZ-CHAIN-13 | DZ-INV-13 | approved |
+| DZ-SET-059 | DZ-BR-059-07 | DZ-CHAIN-07 | DZ-INV-07 | approved |
+| DZ-SET-059 | DZ-BR-059-08 | DZ-CHAIN-08 | DZ-INV-08 | approved |
+| DZ-SET-059 | DZ-BR-059-09 | DZ-CHAIN-09 | DZ-INV-09 | approved |
+| DZ-SET-059 | DZ-BR-059-10 | DZ-CHAIN-10 | DZ-INV-10 | approved |
+| DZ-SET-060 | DZ-BR-060-15 | DZ-CHAIN-15 | DZ-INV-15 | approved |
+| DZ-SET-060 | DZ-BR-060-01 | DZ-CHAIN-01 | DZ-INV-01 | approved |
+| DZ-SET-060 | DZ-BR-060-09 | DZ-CHAIN-09 | DZ-INV-09 | approved |
+| DZ-SET-060 | DZ-BR-060-02 | DZ-CHAIN-02 | DZ-INV-02 | approved |
+| DZ-SET-061 | DZ-BR-061-04 | DZ-CHAIN-04 | DZ-INV-04 | approved |
+| DZ-SET-061 | DZ-BR-061-05 | DZ-CHAIN-05 | DZ-INV-05 | approved |
+| DZ-SET-061 | DZ-BR-061-06 | DZ-CHAIN-06 | DZ-INV-06 | approved |
+| DZ-SET-062 | DZ-BR-062-03 | DZ-CHAIN-03 | DZ-INV-03 | approved |
+| DZ-SET-062 | DZ-BR-062-14 | DZ-CHAIN-14 | DZ-INV-14 | approved |
+| DZ-SET-062 | DZ-BR-062-15 | DZ-CHAIN-15 | DZ-INV-15 | approved |
+| DZ-SET-063 | DZ-BR-063-03 | DZ-CHAIN-03 | DZ-INV-03 | approved |
+| DZ-SET-063 | DZ-BR-063-04 | DZ-CHAIN-04 | DZ-INV-04 | approved |
+| DZ-SET-063 | DZ-BR-063-05 | DZ-CHAIN-05 | DZ-INV-05 | approved |
+| DZ-SET-063 | DZ-BR-063-14 | DZ-CHAIN-14 | DZ-INV-14 | approved |
+| DZ-SET-064 | DZ-BR-064-04 | DZ-CHAIN-04 | DZ-INV-04 | approved |
+| DZ-SET-064 | DZ-BR-064-05 | DZ-CHAIN-05 | DZ-INV-05 | approved |
+| DZ-SET-064 | DZ-BR-064-06 | DZ-CHAIN-06 | DZ-INV-06 | approved |
+| DZ-SET-064 | DZ-BR-064-09 | DZ-CHAIN-09 | DZ-INV-09 | approved |
+| DZ-SET-065 | DZ-BR-065-04 | DZ-CHAIN-04 | DZ-INV-04 | approved |
+| DZ-SET-065 | DZ-BR-065-09 | DZ-CHAIN-09 | DZ-INV-09 | approved |
+| DZ-SET-065 | DZ-BR-065-15 | DZ-CHAIN-15 | DZ-INV-15 | approved |
+| DZ-SET-066 | DZ-BR-066-10 | DZ-CHAIN-10 | DZ-INV-10 | approved |
+| DZ-SET-066 | DZ-BR-066-11 | DZ-CHAIN-11 | DZ-INV-11 | approved |
+| DZ-SET-066 | DZ-BR-066-04 | DZ-CHAIN-04 | DZ-INV-04 | approved |
+| DZ-SET-066 | DZ-BR-066-06 | DZ-CHAIN-06 | DZ-INV-06 | approved |
+| DZ-SET-067 | DZ-BR-067-07 | DZ-CHAIN-07 | DZ-INV-07 | approved |
+| DZ-SET-067 | DZ-BR-067-09 | DZ-CHAIN-09 | DZ-INV-09 | approved |
+| DZ-SET-067 | DZ-BR-067-06 | DZ-CHAIN-06 | DZ-INV-06 | approved |
+| DZ-SET-068 | DZ-BR-068-13 | DZ-CHAIN-13 | DZ-INV-13 | approved |
+| DZ-SET-068 | DZ-BR-068-01 | DZ-CHAIN-01 | DZ-INV-01 | approved |
+| DZ-SET-068 | DZ-BR-068-14 | DZ-CHAIN-14 | DZ-INV-14 | approved |
+| DZ-SET-068 | DZ-BR-068-09 | DZ-CHAIN-09 | DZ-INV-09 | approved |
+| DZ-SET-069 | DZ-BR-069-10 | DZ-CHAIN-10 | DZ-INV-10 | approved |
+| DZ-SET-069 | DZ-BR-069-11 | DZ-CHAIN-11 | DZ-INV-11 | approved |
+| DZ-SET-069 | DZ-BR-069-12 | DZ-CHAIN-12 | DZ-INV-12 | approved |
+| DZ-SET-069 | DZ-BR-069-08 | DZ-CHAIN-08 | DZ-INV-08 | approved |
+| DZ-SET-070 | DZ-BR-070-01 | DZ-CHAIN-01 | DZ-INV-01 | approved |
+| DZ-SET-070 | DZ-BR-070-14 | DZ-CHAIN-14 | DZ-INV-14 | approved |
+| DZ-SET-070 | DZ-BR-070-13 | DZ-CHAIN-13 | DZ-INV-13 | approved |
+| DZ-SET-070 | DZ-BR-070-02 | DZ-CHAIN-02 | DZ-INV-02 | approved |
+| DZ-SET-071 | DZ-BR-071-04 | DZ-CHAIN-04 | DZ-INV-04 | approved |
+| DZ-SET-071 | DZ-BR-071-05 | DZ-CHAIN-05 | DZ-INV-05 | approved |
+| DZ-SET-071 | DZ-BR-071-06 | DZ-CHAIN-06 | DZ-INV-06 | approved |
+| DZ-SET-072 | DZ-BR-072-13 | DZ-CHAIN-13 | DZ-INV-13 | approved |
+| DZ-SET-072 | DZ-BR-072-15 | DZ-CHAIN-15 | DZ-INV-15 | approved |
+| DZ-SET-072 | DZ-BR-072-01 | DZ-CHAIN-01 | DZ-INV-01 | approved |
+| DZ-SET-073 | DZ-BR-073-07 | DZ-CHAIN-07 | DZ-INV-07 | approved |
+| DZ-SET-073 | DZ-BR-073-08 | DZ-CHAIN-08 | DZ-INV-08 | approved |
+| DZ-SET-073 | DZ-BR-073-09 | DZ-CHAIN-09 | DZ-INV-09 | approved |
+| DZ-SET-073 | DZ-BR-073-13 | DZ-CHAIN-13 | DZ-INV-13 | approved |
+| DZ-SET-074 | DZ-BR-074-03 | DZ-CHAIN-03 | DZ-INV-03 | approved |
+| DZ-SET-074 | DZ-BR-074-07 | DZ-CHAIN-07 | DZ-INV-07 | approved |
+| DZ-SET-074 | DZ-BR-074-14 | DZ-CHAIN-14 | DZ-INV-14 | approved |
+| DZ-SET-075 | DZ-BR-075-03 | DZ-CHAIN-03 | DZ-INV-03 | approved |
+| DZ-SET-075 | DZ-BR-075-15 | DZ-CHAIN-15 | DZ-INV-15 | approved |
+| DZ-SET-075 | DZ-BR-075-04 | DZ-CHAIN-04 | DZ-INV-04 | approved |
+| DZ-SET-076 | DZ-BR-076-04 | DZ-CHAIN-04 | DZ-INV-04 | approved |
+| DZ-SET-076 | DZ-BR-076-05 | DZ-CHAIN-05 | DZ-INV-05 | approved |
+| DZ-SET-076 | DZ-BR-076-06 | DZ-CHAIN-06 | DZ-INV-06 | approved |
+| DZ-SET-076 | DZ-BR-076-09 | DZ-CHAIN-09 | DZ-INV-09 | approved |
+| DZ-SET-077 | DZ-BR-077-13 | DZ-CHAIN-13 | DZ-INV-13 | approved |
+| DZ-SET-077 | DZ-BR-077-15 | DZ-CHAIN-15 | DZ-INV-15 | approved |
+| DZ-SET-077 | DZ-BR-077-01 | DZ-CHAIN-01 | DZ-INV-01 | approved |
+| DZ-SET-078 | DZ-BR-078-10 | DZ-CHAIN-10 | DZ-INV-10 | approved |
+| DZ-SET-078 | DZ-BR-078-11 | DZ-CHAIN-11 | DZ-INV-11 | approved |
+| DZ-SET-078 | DZ-BR-078-12 | DZ-CHAIN-12 | DZ-INV-12 | approved |
+| DZ-SET-078 | DZ-BR-078-08 | DZ-CHAIN-08 | DZ-INV-08 | approved |
+
+
+---
+
+## 2051 settlement payment terms — Proposed
+
+- **Local Only** — Yes
+- **Universal Exchange Rate** — None
+- **Foreign Currency** — Only by explicit transaction-specific consent; no automatic conversion.
+- **Barter** — Both parties specify item identity, quantity, unit, condition and consent before exchange.
+- **Labor** — Accepted only by prior agreement; record task, duration, completion and compensation; no automatic conversion between hours and accounting units.
+- **Issuer** — Proposed local market accounting arrangement, not a new faction or political jurisdiction. No guaranteed redemption in goods or universal acceptance.
+- **Pricing** — Integer local units or explicit barter quote; prices not established in this register.
+
+Settlement IDs refer to the 2051 supplier directory. Each listed currency is issued within its settlement, in units of one local accounting unit. Its type matches the primary mode. Redemption depends on local terms with no guaranteed commodity backing. External currency requires an explicit quote. All methods require consent. A dash indicates no currency listed.
+
+| Region | Settlement | Name | Primary mode | Currency ID | Currency | Methods |
+|---|---|---|---|---|---|---|
+| DZ-R01 | DZ-SET-001 | Fenwick | scrip | DZ-CUR-001 | Fenwick market scrip | local account, barter, labor agreement |
+| DZ-R01 | DZ-SET-002 | Alder Crossing | cooperative | DZ-CUR-002 | Alder Crossing cooperative credit | local account, barter, labor agreement |
+| DZ-R01 | DZ-SET-003 | Port Aldane | chits | DZ-CUR-003 | Port Aldane market chit | local account, barter, labor agreement |
+| DZ-R01 | DZ-SET-004 | Kestrel Bay | barter | — | — | barter, labor agreement |
+| DZ-R01 | DZ-SET-005 | Saint-Laurent Haven | chits | DZ-CUR-005 | Saint-Laurent Haven market chit | local account, barter, labor agreement |
+| DZ-R02 | DZ-SET-006 | The Heritage Settlement | scrip | DZ-CUR-006 | The Heritage Settlement market scrip | local account, barter, labor agreement |
+| DZ-R02 | DZ-SET-007 | Red Fork | cooperative | DZ-CUR-007 | Red Fork cooperative credit | local account, barter, labor agreement |
+| DZ-R02 | DZ-SET-008 | Prairie Junction | chits | DZ-CUR-008 | Prairie Junction market chit | local account, barter, labor agreement |
+| DZ-R02 | DZ-SET-009 | Cedar Weir | chits | DZ-CUR-009 | Cedar Weir market chit | local account, barter, labor agreement |
+| DZ-R03 | DZ-SET-010 | Hollis Gap | labor | DZ-CUR-010 | Hollis Gap labor credit | local account, barter, labor agreement |
+| DZ-R03 | DZ-SET-011 | Rainward | barter | — | — | barter, labor agreement |
+| DZ-R03 | DZ-SET-012 | Juniper Gate | barter | — | — | barter, labor agreement |
+| DZ-R03 | DZ-SET-013 | Estuary Point | chits | DZ-CUR-013 | Estuary Point market chit | local account, barter, labor agreement |
+| DZ-R04 | DZ-SET-014 | Tamarack Station | barter | — | — | barter, labor agreement |
+| DZ-R04 | DZ-SET-015 | Aurora Landing | labor | DZ-CUR-015 | Aurora Landing labor credit | local account, barter, labor agreement |
+| DZ-R04 | DZ-SET-016 | Copper Inlet | barter | — | — | barter, labor agreement |
+| DZ-R05 | DZ-SET-017 | Sierra Cistern | chits | DZ-CUR-017 | Sierra Cistern market chit | local account, barter, labor agreement |
+| DZ-R05 | DZ-SET-018 | Cayo Junction | cooperative | DZ-CUR-018 | Cayo Junction cooperative credit | local account, barter, labor agreement |
+| DZ-R05 | DZ-SET-019 | Canal Haven | chits | DZ-CUR-019 | Canal Haven market chit | local account, barter, labor agreement |
+| DZ-R06 | DZ-SET-020 | Cane Quay | cooperative | DZ-CUR-020 | Cane Quay cooperative credit | local account, barter, labor agreement |
+| DZ-R06 | DZ-SET-021 | Blue Anchorage | barter | — | — | barter, labor agreement |
+| DZ-R06 | DZ-SET-022 | Windward Cistern | chits | DZ-CUR-022 | Windward Cistern market chit | local account, barter, labor agreement |
+| DZ-R07 | DZ-SET-023 | Orinoco Landing | chits | DZ-CUR-023 | Orinoco Landing market chit | local account, barter, labor agreement |
+| DZ-R07 | DZ-SET-024 | Guiana Landing | barter | — | — | barter, labor agreement |
+| DZ-R07 | DZ-SET-025 | Rio Claro Depot | chits | DZ-CUR-025 | Rio Claro Depot market chit | local account, barter, labor agreement |
+| DZ-R07 | DZ-SET-026 | Magdalena Crossing | barter | — | — | barter, labor agreement |
+| DZ-R08 | DZ-SET-027 | Piedra Alta | cooperative | DZ-CUR-027 | Piedra Alta cooperative credit | local account, barter, labor agreement |
+| DZ-R08 | DZ-SET-028 | Quebrada Wells | labor | DZ-CUR-028 | Quebrada Wells labor credit | local account, barter, labor agreement |
+| DZ-R08 | DZ-SET-029 | Altiplano Forge | labor | DZ-CUR-029 | Altiplano Forge labor credit | local account, barter, labor agreement |
+| DZ-R09 | DZ-SET-030 | Pampa Gate | cooperative | DZ-CUR-030 | Pampa Gate cooperative credit | local account, barter, labor agreement |
+| DZ-R09 | DZ-SET-031 | Austral Quay | barter | — | — | barter, labor agreement |
+| DZ-R09 | DZ-SET-032 | Willow Ferry | chits | DZ-CUR-032 | Willow Ferry market chit | local account, barter, labor agreement |
+| DZ-R10 | DZ-SET-033 | Wrenford | cooperative | DZ-CUR-033 | Wrenford cooperative credit | local account, barter, labor agreement |
+| DZ-R10 | DZ-SET-034 | Marais Gate | labor | DZ-CUR-034 | Marais Gate labor credit | local account, barter, labor agreement |
+| DZ-R10 | DZ-SET-035 | Ribeira Haven | barter | — | — | barter, labor agreement |
+| DZ-R10 | DZ-SET-036 | Polder Exchange | chits | DZ-CUR-036 | Polder Exchange market chit | local account, barter, labor agreement |
+| DZ-R11 | DZ-SET-037 | Fjord Relay | labor | DZ-CUR-037 | Fjord Relay labor credit | local account, barter, labor agreement |
+| DZ-R11 | DZ-SET-038 | Birch Weir | barter | — | — | barter, labor agreement |
+| DZ-R11 | DZ-SET-039 | Basalt Harbor | barter | — | — | barter, labor agreement |
+| DZ-R12 | DZ-SET-040 | Iron Weir | labor | DZ-CUR-040 | Iron Weir labor credit | local account, barter, labor agreement |
+| DZ-R12 | DZ-SET-041 | Vistula Granary | cooperative | DZ-CUR-041 | Vistula Granary cooperative credit | local account, barter, labor agreement |
+| DZ-R12 | DZ-SET-042 | Alpine Gate | chits | DZ-CUR-042 | Alpine Gate market chit | local account, barter, labor agreement |
+| DZ-R13 | DZ-SET-043 | Reed Crossing | barter | — | — | barter, labor agreement |
+| DZ-R13 | DZ-SET-044 | Stone Quay | barter | — | — | barter, labor agreement |
+| DZ-R13 | DZ-SET-045 | Dnieper Haven | chits | DZ-CUR-045 | Dnieper Haven market chit | local account, barter, labor agreement |
+| DZ-R13 | DZ-SET-046 | Apennine Wells | chits | DZ-CUR-046 | Apennine Wells market chit | local account, barter, labor agreement |
+| DZ-R14 | DZ-SET-047 | Atlas Cistern | cooperative | DZ-CUR-047 | Atlas Cistern cooperative credit | local account, barter, labor agreement |
+| DZ-R14 | DZ-SET-048 | Salt Gate | barter | — | — | barter, labor agreement |
+| DZ-R14 | DZ-SET-049 | Delta Granary | cooperative | DZ-CUR-049 | Delta Granary cooperative credit | local account, barter, labor agreement |
+| DZ-R15 | DZ-SET-050 | Sahel Wells | chits | DZ-CUR-050 | Sahel Wells market chit | local account, barter, labor agreement |
+| DZ-R15 | DZ-SET-051 | Volta Granary | cooperative | DZ-CUR-051 | Volta Granary cooperative credit | local account, barter, labor agreement |
+| DZ-R15 | DZ-SET-052 | Mangrove Quay | chits | DZ-CUR-052 | Mangrove Quay market chit | local account, barter, labor agreement |
+| DZ-R16 | DZ-SET-053 | Rift Cistern | labor | DZ-CUR-053 | Rift Cistern labor credit | local account, barter, labor agreement |
+| DZ-R16 | DZ-SET-054 | Lake Reed | barter | — | — | barter, labor agreement |
+| DZ-R16 | DZ-SET-055 | Cape Breakwater | chits | DZ-CUR-055 | Cape Breakwater market chit | local account, barter, labor agreement |
+| DZ-R17 | DZ-SET-056 | Cedar Terrace | cooperative | DZ-CUR-056 | Cedar Terrace cooperative credit | local account, barter, labor agreement |
+| DZ-R17 | DZ-SET-057 | Salt Cistern | chits | DZ-CUR-057 | Salt Cistern market chit | local account, barter, labor agreement |
+| DZ-R17 | DZ-SET-058 | Zagros Gate | barter | — | — | barter, labor agreement |
+| DZ-R17 | DZ-SET-059 | Gulf Anchorage | chits | DZ-CUR-059 | Gulf Anchorage market chit | local account, barter, labor agreement |
+| DZ-R18 | DZ-SET-060 | Steppe Relay | chits | DZ-CUR-060 | Steppe Relay market chit | local account, barter, labor agreement |
+| DZ-R18 | DZ-SET-061 | Orchard Gate | cooperative | DZ-CUR-061 | Orchard Gate cooperative credit | local account, barter, labor agreement |
+| DZ-R18 | DZ-SET-062 | Pamir Cistern | labor | DZ-CUR-062 | Pamir Cistern labor credit | local account, barter, labor agreement |
+| DZ-R19 | DZ-SET-063 | Indus Weir | cooperative | DZ-CUR-063 | Indus Weir cooperative credit | local account, barter, labor agreement |
+| DZ-R19 | DZ-SET-064 | Deccan Granary | cooperative | DZ-CUR-064 | Deccan Granary cooperative credit | local account, barter, labor agreement |
+| DZ-R19 | DZ-SET-065 | Terai Gate | barter | — | — | barter, labor agreement |
+| DZ-R19 | DZ-SET-066 | Delta Reed | cooperative | DZ-CUR-066 | Delta Reed cooperative credit | local account, barter, labor agreement |
+| DZ-R19 | DZ-SET-067 | Cinnamon Quay | chits | DZ-CUR-067 | Cinnamon Quay market chit | local account, barter, labor agreement |
+| DZ-R20 | DZ-SET-068 | Jade Weir | labor | DZ-CUR-068 | Jade Weir labor credit | local account, barter, labor agreement |
+| DZ-R20 | DZ-SET-069 | Cedar Harbor | barter | — | — | barter, labor agreement |
+| DZ-R20 | DZ-SET-070 | Han Relay | labor | DZ-CUR-070 | Han Relay labor credit | local account, barter, labor agreement |
+| DZ-R20 | DZ-SET-071 | Mekong Granary | cooperative | DZ-CUR-071 | Mekong Granary cooperative credit | local account, barter, labor agreement |
+| DZ-R20 | DZ-SET-072 | Teak Crossing | barter | — | — | barter, labor agreement |
+| DZ-R20 | DZ-SET-073 | Strait Anchorage | chits | DZ-CUR-073 | Strait Anchorage market chit | local account, barter, labor agreement |
+| DZ-R20 | DZ-SET-074 | Island Cistern | chits | DZ-CUR-074 | Island Cistern market chit | local account, barter, labor agreement |
+| DZ-R21 | DZ-SET-075 | Red Earth Wells | barter | — | — | barter, labor agreement |
+| DZ-R21 | DZ-SET-076 | Southern Grain Gate | cooperative | DZ-CUR-076 | Southern Grain Gate cooperative credit | local account, barter, labor agreement |
+| DZ-R21 | DZ-SET-077 | Kauri Haven | barter | — | — | barter, labor agreement |
+| DZ-R21 | DZ-SET-078 | Reef Anchorage | barter | — | — | barter, labor agreement |
+
+
+---
+
+**GM ONLY — BEGIN**
+
+---
+
+## 2051 supplier operations — Proposed
+
+- **Ownership** — Proposed operating arrangements only; no new faction membership, chain central ownership, named individual or legal rights inferred. Proprietor identity must be established in play or separately approved.
+- **Stock** — Campaign stock unknown until GM establishes it; master catalogue is a list of possible goods, never an entitlement.
+- **Access** — Ordinary commerce by mutual consent subject to local rules. No universal travel clearance or special faction permit inferred.
+- **Restrictions** — Enforce existing item-specific GM review, salvage restrictions, lot definitions and F18 consent. Local law and emergency rationing may modify availability, never assumed without GM confirmation.
+- **Public** — Public projection may show proposed/approved commercial specialties and reference payment methods only after editorial approval; campaign stock, private NPC identity, GM notes and transactions excluded.
+
+The settlement ID identifies both the pricing and payment profile. For each branch, identity and local restrictions remain unestablished, affiliation is unspecified, and stock quantity is unknown. Emergency rationing applies only when established by the GM. The branch directory supplies the chain and inventory references.
+
+| Branch | Settlement | Specialty | Contact ID | Role | Operating form |
+|---|---|---|---|---|---|
+| DZ-BR-001-01 | DZ-SET-001 | General salvage, spare parts and medical supplies | DZ-PROP-001-01 | supply proprietor | independent operator |
+| DZ-BR-001-02 | DZ-SET-001 | Medical exchange and reusable clinical supplies | DZ-PROP-001-02 | clinic exchange steward | specialist partnership |
+| DZ-BR-001-03 | DZ-SET-001 | Water treatment, storage and filtration | DZ-PROP-001-03 | water works steward | utility cooperative |
+| DZ-BR-001-04 | DZ-SET-001 | Agricultural goods and cooperative exchange | DZ-PROP-001-04 | cooperative steward | producer cooperative |
+| DZ-BR-001-09 | DZ-SET-001 | Cargo handling and general trade goods | DZ-PROP-001-09 | cargo exchange steward | merchant partnership |
+| DZ-BR-002-04 | DZ-SET-002 | Agricultural goods and cooperative exchange | DZ-PROP-002-04 | cooperative steward | producer cooperative |
+| DZ-BR-002-05 | DZ-SET-002 | Seeds and cultivation supplies | DZ-PROP-002-05 | seed exchange steward | producer cooperative |
+| DZ-BR-002-06 | DZ-SET-002 | Preserved foods and preservation supplies | DZ-PROP-002-06 | preservation steward | producer cooperative |
+| DZ-BR-002-01 | DZ-SET-002 | General salvage, spare parts and medical supplies | DZ-PROP-002-01 | supply proprietor | independent operator |
+| DZ-BR-003-07 | DZ-SET-003 | General port trade and provisions | DZ-PROP-003-07 | trading proprietor | merchant partnership |
+| DZ-BR-003-08 | DZ-SET-003 | Boatbuilding and vessel repair | DZ-PROP-003-08 | boat yard foreperson | craft partnership |
+| DZ-BR-003-09 | DZ-SET-003 | Cargo handling and general trade goods | DZ-PROP-003-09 | cargo exchange steward | merchant partnership |
+| DZ-BR-003-10 | DZ-SET-003 | Fishing and coastal provisions | DZ-PROP-003-10 | supply proprietor | independent operator |
+| DZ-BR-003-02 | DZ-SET-003 | Medical exchange and reusable clinical supplies | DZ-PROP-003-02 | clinic exchange steward | specialist partnership |
+| DZ-BR-004-10 | DZ-SET-004 | Fishing and coastal provisions | DZ-PROP-004-10 | supply proprietor | independent operator |
+| DZ-BR-004-11 | DZ-SET-004 | Fish preservation and drying supplies | DZ-PROP-004-11 | drying shed steward | producer cooperative |
+| DZ-BR-004-12 | DZ-SET-004 | Small vessel repair and fishing equipment | DZ-PROP-004-12 | boat workshop foreperson | craft partnership |
+| DZ-BR-004-03 | DZ-SET-004 | Water treatment, storage and filtration | DZ-PROP-004-03 | water works steward | utility cooperative |
+| DZ-BR-005-07 | DZ-SET-005 | General port trade and provisions | DZ-PROP-005-07 | trading proprietor | merchant partnership |
+| DZ-BR-005-09 | DZ-SET-005 | Cargo handling and general trade goods | DZ-PROP-005-09 | cargo exchange steward | merchant partnership |
+| DZ-BR-005-13 | DZ-SET-005 | General trade, workshop supplies and salvage | DZ-PROP-005-13 | trading proprietor | independent operator |
+| DZ-BR-005-02 | DZ-SET-005 | Medical exchange and reusable clinical supplies | DZ-PROP-005-02 | clinic exchange steward | specialist partnership |
+| DZ-BR-006-04 | DZ-SET-006 | Agricultural goods and cooperative exchange | DZ-PROP-006-04 | cooperative steward | producer cooperative |
+| DZ-BR-006-05 | DZ-SET-006 | Seeds and cultivation supplies | DZ-PROP-006-05 | seed exchange steward | producer cooperative |
+| DZ-BR-006-13 | DZ-SET-006 | General trade, workshop supplies and salvage | DZ-PROP-006-13 | trading proprietor | independent operator |
+| DZ-BR-006-02 | DZ-SET-006 | Medical exchange and reusable clinical supplies | DZ-PROP-006-02 | clinic exchange steward | specialist partnership |
+| DZ-BR-006-03 | DZ-SET-006 | Water treatment, storage and filtration | DZ-PROP-006-03 | water works steward | utility cooperative |
+| DZ-BR-006-15 | DZ-SET-006 | Caravan provisions and overland trade | DZ-PROP-006-15 | trading post proprietor | merchant partnership |
+| DZ-BR-007-04 | DZ-SET-007 | Agricultural goods and cooperative exchange | DZ-PROP-007-04 | cooperative steward | producer cooperative |
+| DZ-BR-007-05 | DZ-SET-007 | Seeds and cultivation supplies | DZ-PROP-007-05 | seed exchange steward | producer cooperative |
+| DZ-BR-007-06 | DZ-SET-007 | Preserved foods and preservation supplies | DZ-PROP-007-06 | preservation steward | producer cooperative |
+| DZ-BR-007-13 | DZ-SET-007 | General trade, workshop supplies and salvage | DZ-PROP-007-13 | trading proprietor | independent operator |
+| DZ-BR-008-04 | DZ-SET-008 | Agricultural goods and cooperative exchange | DZ-PROP-008-04 | cooperative steward | producer cooperative |
+| DZ-BR-008-05 | DZ-SET-008 | Seeds and cultivation supplies | DZ-PROP-008-05 | seed exchange steward | producer cooperative |
+| DZ-BR-008-09 | DZ-SET-008 | Cargo handling and general trade goods | DZ-PROP-008-09 | cargo exchange steward | merchant partnership |
+| DZ-BR-008-01 | DZ-SET-008 | General salvage, spare parts and medical supplies | DZ-PROP-008-01 | supply proprietor | independent operator |
+| DZ-BR-008-15 | DZ-SET-008 | Caravan provisions and overland trade | DZ-PROP-008-15 | trading post proprietor | merchant partnership |
+| DZ-BR-009-03 | DZ-SET-009 | Water treatment, storage and filtration | DZ-PROP-009-03 | water works steward | utility cooperative |
+| DZ-BR-009-14 | DZ-SET-009 | Power infrastructure and mechanical repair | DZ-PROP-009-14 | hydro workshop foreperson | technical cooperative |
+| DZ-BR-009-13 | DZ-SET-009 | General trade, workshop supplies and salvage | DZ-PROP-009-13 | trading proprietor | independent operator |
+| DZ-BR-010-13 | DZ-SET-010 | General trade, workshop supplies and salvage | DZ-PROP-010-13 | trading proprietor | independent operator |
+| DZ-BR-010-14 | DZ-SET-010 | Power infrastructure and mechanical repair | DZ-PROP-010-14 | hydro workshop foreperson | technical cooperative |
+| DZ-BR-010-15 | DZ-SET-010 | Caravan provisions and overland trade | DZ-PROP-010-15 | trading post proprietor | merchant partnership |
+| DZ-BR-010-01 | DZ-SET-010 | General salvage, spare parts and medical supplies | DZ-PROP-010-01 | supply proprietor | independent operator |
+| DZ-BR-010-04 | DZ-SET-010 | Agricultural goods and cooperative exchange | DZ-PROP-010-04 | cooperative steward | producer cooperative |
+| DZ-BR-011-13 | DZ-SET-011 | General trade, workshop supplies and salvage | DZ-PROP-011-13 | trading proprietor | independent operator |
+| DZ-BR-011-15 | DZ-SET-011 | Caravan provisions and overland trade | DZ-PROP-011-15 | trading post proprietor | merchant partnership |
+| DZ-BR-011-01 | DZ-SET-011 | General salvage, spare parts and medical supplies | DZ-PROP-011-01 | supply proprietor | independent operator |
+| DZ-BR-012-15 | DZ-SET-012 | Caravan provisions and overland trade | DZ-PROP-012-15 | trading post proprietor | merchant partnership |
+| DZ-BR-012-03 | DZ-SET-012 | Water treatment, storage and filtration | DZ-PROP-012-03 | water works steward | utility cooperative |
+| DZ-BR-012-13 | DZ-SET-012 | General trade, workshop supplies and salvage | DZ-PROP-012-13 | trading proprietor | independent operator |
+| DZ-BR-013-07 | DZ-SET-013 | General port trade and provisions | DZ-PROP-013-07 | trading proprietor | merchant partnership |
+| DZ-BR-013-08 | DZ-SET-013 | Boatbuilding and vessel repair | DZ-PROP-013-08 | boat yard foreperson | craft partnership |
+| DZ-BR-013-09 | DZ-SET-013 | Cargo handling and general trade goods | DZ-PROP-013-09 | cargo exchange steward | merchant partnership |
+| DZ-BR-013-14 | DZ-SET-013 | Power infrastructure and mechanical repair | DZ-PROP-013-14 | hydro workshop foreperson | technical cooperative |
+| DZ-BR-014-13 | DZ-SET-014 | General trade, workshop supplies and salvage | DZ-PROP-014-13 | trading proprietor | independent operator |
+| DZ-BR-014-15 | DZ-SET-014 | Caravan provisions and overland trade | DZ-PROP-014-15 | trading post proprietor | merchant partnership |
+| DZ-BR-014-01 | DZ-SET-014 | General salvage, spare parts and medical supplies | DZ-PROP-014-01 | supply proprietor | independent operator |
+| DZ-BR-015-01 | DZ-SET-015 | General salvage, spare parts and medical supplies | DZ-PROP-015-01 | supply proprietor | independent operator |
+| DZ-BR-015-02 | DZ-SET-015 | Medical exchange and reusable clinical supplies | DZ-PROP-015-02 | clinic exchange steward | specialist partnership |
+| DZ-BR-015-15 | DZ-SET-015 | Caravan provisions and overland trade | DZ-PROP-015-15 | trading post proprietor | merchant partnership |
+| DZ-BR-015-14 | DZ-SET-015 | Power infrastructure and mechanical repair | DZ-PROP-015-14 | hydro workshop foreperson | technical cooperative |
+| DZ-BR-016-10 | DZ-SET-016 | Fishing and coastal provisions | DZ-PROP-016-10 | supply proprietor | independent operator |
+| DZ-BR-016-11 | DZ-SET-016 | Fish preservation and drying supplies | DZ-PROP-016-11 | drying shed steward | producer cooperative |
+| DZ-BR-016-12 | DZ-SET-016 | Small vessel repair and fishing equipment | DZ-PROP-016-12 | boat workshop foreperson | craft partnership |
+| DZ-BR-016-15 | DZ-SET-016 | Caravan provisions and overland trade | DZ-PROP-016-15 | trading post proprietor | merchant partnership |
+| DZ-BR-017-03 | DZ-SET-017 | Water treatment, storage and filtration | DZ-PROP-017-03 | water works steward | utility cooperative |
+| DZ-BR-017-13 | DZ-SET-017 | General trade, workshop supplies and salvage | DZ-PROP-017-13 | trading proprietor | independent operator |
+| DZ-BR-017-14 | DZ-SET-017 | Power infrastructure and mechanical repair | DZ-PROP-017-14 | hydro workshop foreperson | technical cooperative |
+| DZ-BR-018-04 | DZ-SET-018 | Agricultural goods and cooperative exchange | DZ-PROP-018-04 | cooperative steward | producer cooperative |
+| DZ-BR-018-05 | DZ-SET-018 | Seeds and cultivation supplies | DZ-PROP-018-05 | seed exchange steward | producer cooperative |
+| DZ-BR-018-06 | DZ-SET-018 | Preserved foods and preservation supplies | DZ-PROP-018-06 | preservation steward | producer cooperative |
+| DZ-BR-018-15 | DZ-SET-018 | Caravan provisions and overland trade | DZ-PROP-018-15 | trading post proprietor | merchant partnership |
+| DZ-BR-019-07 | DZ-SET-019 | General port trade and provisions | DZ-PROP-019-07 | trading proprietor | merchant partnership |
+| DZ-BR-019-08 | DZ-SET-019 | Boatbuilding and vessel repair | DZ-PROP-019-08 | boat yard foreperson | craft partnership |
+| DZ-BR-019-09 | DZ-SET-019 | Cargo handling and general trade goods | DZ-PROP-019-09 | cargo exchange steward | merchant partnership |
+| DZ-BR-019-13 | DZ-SET-019 | General trade, workshop supplies and salvage | DZ-PROP-019-13 | trading proprietor | independent operator |
+| DZ-BR-020-04 | DZ-SET-020 | Agricultural goods and cooperative exchange | DZ-PROP-020-04 | cooperative steward | producer cooperative |
+| DZ-BR-020-06 | DZ-SET-020 | Preserved foods and preservation supplies | DZ-PROP-020-06 | preservation steward | producer cooperative |
+| DZ-BR-020-09 | DZ-SET-020 | Cargo handling and general trade goods | DZ-PROP-020-09 | cargo exchange steward | merchant partnership |
+| DZ-BR-021-10 | DZ-SET-021 | Fishing and coastal provisions | DZ-PROP-021-10 | supply proprietor | independent operator |
+| DZ-BR-021-11 | DZ-SET-021 | Fish preservation and drying supplies | DZ-PROP-021-11 | drying shed steward | producer cooperative |
+| DZ-BR-021-12 | DZ-SET-021 | Small vessel repair and fishing equipment | DZ-PROP-021-12 | boat workshop foreperson | craft partnership |
+| DZ-BR-021-08 | DZ-SET-021 | Boatbuilding and vessel repair | DZ-PROP-021-08 | boat yard foreperson | craft partnership |
+| DZ-BR-022-03 | DZ-SET-022 | Water treatment, storage and filtration | DZ-PROP-022-03 | water works steward | utility cooperative |
+| DZ-BR-022-07 | DZ-SET-022 | General port trade and provisions | DZ-PROP-022-07 | trading proprietor | merchant partnership |
+| DZ-BR-022-14 | DZ-SET-022 | Power infrastructure and mechanical repair | DZ-PROP-022-14 | hydro workshop foreperson | technical cooperative |
+| DZ-BR-023-07 | DZ-SET-023 | General port trade and provisions | DZ-PROP-023-07 | trading proprietor | merchant partnership |
+| DZ-BR-023-09 | DZ-SET-023 | Cargo handling and general trade goods | DZ-PROP-023-09 | cargo exchange steward | merchant partnership |
+| DZ-BR-023-04 | DZ-SET-023 | Agricultural goods and cooperative exchange | DZ-PROP-023-04 | cooperative steward | producer cooperative |
+| DZ-BR-023-08 | DZ-SET-023 | Boatbuilding and vessel repair | DZ-PROP-023-08 | boat yard foreperson | craft partnership |
+| DZ-BR-024-13 | DZ-SET-024 | General trade, workshop supplies and salvage | DZ-PROP-024-13 | trading proprietor | independent operator |
+| DZ-BR-024-07 | DZ-SET-024 | General port trade and provisions | DZ-PROP-024-07 | trading proprietor | merchant partnership |
+| DZ-BR-024-15 | DZ-SET-024 | Caravan provisions and overland trade | DZ-PROP-024-15 | trading post proprietor | merchant partnership |
+| DZ-BR-025-09 | DZ-SET-025 | Cargo handling and general trade goods | DZ-PROP-025-09 | cargo exchange steward | merchant partnership |
+| DZ-BR-025-07 | DZ-SET-025 | General port trade and provisions | DZ-PROP-025-07 | trading proprietor | merchant partnership |
+| DZ-BR-025-01 | DZ-SET-025 | General salvage, spare parts and medical supplies | DZ-PROP-025-01 | supply proprietor | independent operator |
+| DZ-BR-025-08 | DZ-SET-025 | Boatbuilding and vessel repair | DZ-PROP-025-08 | boat yard foreperson | craft partnership |
+| DZ-BR-026-04 | DZ-SET-026 | Agricultural goods and cooperative exchange | DZ-PROP-026-04 | cooperative steward | producer cooperative |
+| DZ-BR-026-09 | DZ-SET-026 | Cargo handling and general trade goods | DZ-PROP-026-09 | cargo exchange steward | merchant partnership |
+| DZ-BR-026-15 | DZ-SET-026 | Caravan provisions and overland trade | DZ-PROP-026-15 | trading post proprietor | merchant partnership |
+| DZ-BR-027-04 | DZ-SET-027 | Agricultural goods and cooperative exchange | DZ-PROP-027-04 | cooperative steward | producer cooperative |
+| DZ-BR-027-05 | DZ-SET-027 | Seeds and cultivation supplies | DZ-PROP-027-05 | seed exchange steward | producer cooperative |
+| DZ-BR-027-03 | DZ-SET-027 | Water treatment, storage and filtration | DZ-PROP-027-03 | water works steward | utility cooperative |
+| DZ-BR-028-03 | DZ-SET-028 | Water treatment, storage and filtration | DZ-PROP-028-03 | water works steward | utility cooperative |
+| DZ-BR-028-14 | DZ-SET-028 | Power infrastructure and mechanical repair | DZ-PROP-028-14 | hydro workshop foreperson | technical cooperative |
+| DZ-BR-028-13 | DZ-SET-028 | General trade, workshop supplies and salvage | DZ-PROP-028-13 | trading proprietor | independent operator |
+| DZ-BR-029-13 | DZ-SET-029 | General trade, workshop supplies and salvage | DZ-PROP-029-13 | trading proprietor | independent operator |
+| DZ-BR-029-01 | DZ-SET-029 | General salvage, spare parts and medical supplies | DZ-PROP-029-01 | supply proprietor | independent operator |
+| DZ-BR-029-04 | DZ-SET-029 | Agricultural goods and cooperative exchange | DZ-PROP-029-04 | cooperative steward | producer cooperative |
+| DZ-BR-030-04 | DZ-SET-030 | Agricultural goods and cooperative exchange | DZ-PROP-030-04 | cooperative steward | producer cooperative |
+| DZ-BR-030-05 | DZ-SET-030 | Seeds and cultivation supplies | DZ-PROP-030-05 | seed exchange steward | producer cooperative |
+| DZ-BR-030-06 | DZ-SET-030 | Preserved foods and preservation supplies | DZ-PROP-030-06 | preservation steward | producer cooperative |
+| DZ-BR-030-09 | DZ-SET-030 | Cargo handling and general trade goods | DZ-PROP-030-09 | cargo exchange steward | merchant partnership |
+| DZ-BR-031-10 | DZ-SET-031 | Fishing and coastal provisions | DZ-PROP-031-10 | supply proprietor | independent operator |
+| DZ-BR-031-11 | DZ-SET-031 | Fish preservation and drying supplies | DZ-PROP-031-11 | drying shed steward | producer cooperative |
+| DZ-BR-031-12 | DZ-SET-031 | Small vessel repair and fishing equipment | DZ-PROP-031-12 | boat workshop foreperson | craft partnership |
+| DZ-BR-031-08 | DZ-SET-031 | Boatbuilding and vessel repair | DZ-PROP-031-08 | boat yard foreperson | craft partnership |
+| DZ-BR-032-09 | DZ-SET-032 | Cargo handling and general trade goods | DZ-PROP-032-09 | cargo exchange steward | merchant partnership |
+| DZ-BR-032-13 | DZ-SET-032 | General trade, workshop supplies and salvage | DZ-PROP-032-13 | trading proprietor | independent operator |
+| DZ-BR-032-15 | DZ-SET-032 | Caravan provisions and overland trade | DZ-PROP-032-15 | trading post proprietor | merchant partnership |
+| DZ-BR-033-04 | DZ-SET-033 | Agricultural goods and cooperative exchange | DZ-PROP-033-04 | cooperative steward | producer cooperative |
+| DZ-BR-033-05 | DZ-SET-033 | Seeds and cultivation supplies | DZ-PROP-033-05 | seed exchange steward | producer cooperative |
+| DZ-BR-033-06 | DZ-SET-033 | Preserved foods and preservation supplies | DZ-PROP-033-06 | preservation steward | producer cooperative |
+| DZ-BR-033-02 | DZ-SET-033 | Medical exchange and reusable clinical supplies | DZ-PROP-033-02 | clinic exchange steward | specialist partnership |
+| DZ-BR-034-03 | DZ-SET-034 | Water treatment, storage and filtration | DZ-PROP-034-03 | water works steward | utility cooperative |
+| DZ-BR-034-14 | DZ-SET-034 | Power infrastructure and mechanical repair | DZ-PROP-034-14 | hydro workshop foreperson | technical cooperative |
+| DZ-BR-034-13 | DZ-SET-034 | General trade, workshop supplies and salvage | DZ-PROP-034-13 | trading proprietor | independent operator |
+| DZ-BR-035-10 | DZ-SET-035 | Fishing and coastal provisions | DZ-PROP-035-10 | supply proprietor | independent operator |
+| DZ-BR-035-11 | DZ-SET-035 | Fish preservation and drying supplies | DZ-PROP-035-11 | drying shed steward | producer cooperative |
+| DZ-BR-035-12 | DZ-SET-035 | Small vessel repair and fishing equipment | DZ-PROP-035-12 | boat workshop foreperson | craft partnership |
+| DZ-BR-035-07 | DZ-SET-035 | General port trade and provisions | DZ-PROP-035-07 | trading proprietor | merchant partnership |
+| DZ-BR-036-09 | DZ-SET-036 | Cargo handling and general trade goods | DZ-PROP-036-09 | cargo exchange steward | merchant partnership |
+| DZ-BR-036-07 | DZ-SET-036 | General port trade and provisions | DZ-PROP-036-07 | trading proprietor | merchant partnership |
+| DZ-BR-036-03 | DZ-SET-036 | Water treatment, storage and filtration | DZ-PROP-036-03 | water works steward | utility cooperative |
+| DZ-BR-036-14 | DZ-SET-036 | Power infrastructure and mechanical repair | DZ-PROP-036-14 | hydro workshop foreperson | technical cooperative |
+| DZ-BR-037-14 | DZ-SET-037 | Power infrastructure and mechanical repair | DZ-PROP-037-14 | hydro workshop foreperson | technical cooperative |
+| DZ-BR-037-01 | DZ-SET-037 | General salvage, spare parts and medical supplies | DZ-PROP-037-01 | supply proprietor | independent operator |
+| DZ-BR-037-13 | DZ-SET-037 | General trade, workshop supplies and salvage | DZ-PROP-037-13 | trading proprietor | independent operator |
+| DZ-BR-037-02 | DZ-SET-037 | Medical exchange and reusable clinical supplies | DZ-PROP-037-02 | clinic exchange steward | specialist partnership |
+| DZ-BR-038-13 | DZ-SET-038 | General trade, workshop supplies and salvage | DZ-PROP-038-13 | trading proprietor | independent operator |
+| DZ-BR-038-15 | DZ-SET-038 | Caravan provisions and overland trade | DZ-PROP-038-15 | trading post proprietor | merchant partnership |
+| DZ-BR-038-01 | DZ-SET-038 | General salvage, spare parts and medical supplies | DZ-PROP-038-01 | supply proprietor | independent operator |
+| DZ-BR-039-10 | DZ-SET-039 | Fishing and coastal provisions | DZ-PROP-039-10 | supply proprietor | independent operator |
+| DZ-BR-039-11 | DZ-SET-039 | Fish preservation and drying supplies | DZ-PROP-039-11 | drying shed steward | producer cooperative |
+| DZ-BR-039-12 | DZ-SET-039 | Small vessel repair and fishing equipment | DZ-PROP-039-12 | boat workshop foreperson | craft partnership |
+| DZ-BR-039-15 | DZ-SET-039 | Caravan provisions and overland trade | DZ-PROP-039-15 | trading post proprietor | merchant partnership |
+| DZ-BR-040-13 | DZ-SET-040 | General trade, workshop supplies and salvage | DZ-PROP-040-13 | trading proprietor | independent operator |
+| DZ-BR-040-14 | DZ-SET-040 | Power infrastructure and mechanical repair | DZ-PROP-040-14 | hydro workshop foreperson | technical cooperative |
+| DZ-BR-040-01 | DZ-SET-040 | General salvage, spare parts and medical supplies | DZ-PROP-040-01 | supply proprietor | independent operator |
+| DZ-BR-040-09 | DZ-SET-040 | Cargo handling and general trade goods | DZ-PROP-040-09 | cargo exchange steward | merchant partnership |
+| DZ-BR-041-04 | DZ-SET-041 | Agricultural goods and cooperative exchange | DZ-PROP-041-04 | cooperative steward | producer cooperative |
+| DZ-BR-041-05 | DZ-SET-041 | Seeds and cultivation supplies | DZ-PROP-041-05 | seed exchange steward | producer cooperative |
+| DZ-BR-041-06 | DZ-SET-041 | Preserved foods and preservation supplies | DZ-PROP-041-06 | preservation steward | producer cooperative |
+| DZ-BR-042-15 | DZ-SET-042 | Caravan provisions and overland trade | DZ-PROP-042-15 | trading post proprietor | merchant partnership |
+| DZ-BR-042-13 | DZ-SET-042 | General trade, workshop supplies and salvage | DZ-PROP-042-13 | trading proprietor | independent operator |
+| DZ-BR-042-02 | DZ-SET-042 | Medical exchange and reusable clinical supplies | DZ-PROP-042-02 | clinic exchange steward | specialist partnership |
+| DZ-BR-043-04 | DZ-SET-043 | Agricultural goods and cooperative exchange | DZ-PROP-043-04 | cooperative steward | producer cooperative |
+| DZ-BR-043-09 | DZ-SET-043 | Cargo handling and general trade goods | DZ-PROP-043-09 | cargo exchange steward | merchant partnership |
+| DZ-BR-043-15 | DZ-SET-043 | Caravan provisions and overland trade | DZ-PROP-043-15 | trading post proprietor | merchant partnership |
+| DZ-BR-044-10 | DZ-SET-044 | Fishing and coastal provisions | DZ-PROP-044-10 | supply proprietor | independent operator |
+| DZ-BR-044-11 | DZ-SET-044 | Fish preservation and drying supplies | DZ-PROP-044-11 | drying shed steward | producer cooperative |
+| DZ-BR-044-07 | DZ-SET-044 | General port trade and provisions | DZ-PROP-044-07 | trading proprietor | merchant partnership |
+| DZ-BR-045-13 | DZ-SET-045 | General trade, workshop supplies and salvage | DZ-PROP-045-13 | trading proprietor | independent operator |
+| DZ-BR-045-01 | DZ-SET-045 | General salvage, spare parts and medical supplies | DZ-PROP-045-01 | supply proprietor | independent operator |
+| DZ-BR-045-09 | DZ-SET-045 | Cargo handling and general trade goods | DZ-PROP-045-09 | cargo exchange steward | merchant partnership |
+| DZ-BR-045-07 | DZ-SET-045 | General port trade and provisions | DZ-PROP-045-07 | trading proprietor | merchant partnership |
+| DZ-BR-046-03 | DZ-SET-046 | Water treatment, storage and filtration | DZ-PROP-046-03 | water works steward | utility cooperative |
+| DZ-BR-046-14 | DZ-SET-046 | Power infrastructure and mechanical repair | DZ-PROP-046-14 | hydro workshop foreperson | technical cooperative |
+| DZ-BR-046-13 | DZ-SET-046 | General trade, workshop supplies and salvage | DZ-PROP-046-13 | trading proprietor | independent operator |
+| DZ-BR-047-03 | DZ-SET-047 | Water treatment, storage and filtration | DZ-PROP-047-03 | water works steward | utility cooperative |
+| DZ-BR-047-04 | DZ-SET-047 | Agricultural goods and cooperative exchange | DZ-PROP-047-04 | cooperative steward | producer cooperative |
+| DZ-BR-047-05 | DZ-SET-047 | Seeds and cultivation supplies | DZ-PROP-047-05 | seed exchange steward | producer cooperative |
+| DZ-BR-048-15 | DZ-SET-048 | Caravan provisions and overland trade | DZ-PROP-048-15 | trading post proprietor | merchant partnership |
+| DZ-BR-048-09 | DZ-SET-048 | Cargo handling and general trade goods | DZ-PROP-048-09 | cargo exchange steward | merchant partnership |
+| DZ-BR-048-03 | DZ-SET-048 | Water treatment, storage and filtration | DZ-PROP-048-03 | water works steward | utility cooperative |
+| DZ-BR-049-04 | DZ-SET-049 | Agricultural goods and cooperative exchange | DZ-PROP-049-04 | cooperative steward | producer cooperative |
+| DZ-BR-049-05 | DZ-SET-049 | Seeds and cultivation supplies | DZ-PROP-049-05 | seed exchange steward | producer cooperative |
+| DZ-BR-049-06 | DZ-SET-049 | Preserved foods and preservation supplies | DZ-PROP-049-06 | preservation steward | producer cooperative |
+| DZ-BR-049-03 | DZ-SET-049 | Water treatment, storage and filtration | DZ-PROP-049-03 | water works steward | utility cooperative |
+| DZ-BR-050-03 | DZ-SET-050 | Water treatment, storage and filtration | DZ-PROP-050-03 | water works steward | utility cooperative |
+| DZ-BR-050-14 | DZ-SET-050 | Power infrastructure and mechanical repair | DZ-PROP-050-14 | hydro workshop foreperson | technical cooperative |
+| DZ-BR-050-15 | DZ-SET-050 | Caravan provisions and overland trade | DZ-PROP-050-15 | trading post proprietor | merchant partnership |
+| DZ-BR-051-04 | DZ-SET-051 | Agricultural goods and cooperative exchange | DZ-PROP-051-04 | cooperative steward | producer cooperative |
+| DZ-BR-051-05 | DZ-SET-051 | Seeds and cultivation supplies | DZ-PROP-051-05 | seed exchange steward | producer cooperative |
+| DZ-BR-051-06 | DZ-SET-051 | Preserved foods and preservation supplies | DZ-PROP-051-06 | preservation steward | producer cooperative |
+| DZ-BR-051-13 | DZ-SET-051 | General trade, workshop supplies and salvage | DZ-PROP-051-13 | trading proprietor | independent operator |
+| DZ-BR-052-07 | DZ-SET-052 | General port trade and provisions | DZ-PROP-052-07 | trading proprietor | merchant partnership |
+| DZ-BR-052-09 | DZ-SET-052 | Cargo handling and general trade goods | DZ-PROP-052-09 | cargo exchange steward | merchant partnership |
+| DZ-BR-052-13 | DZ-SET-052 | General trade, workshop supplies and salvage | DZ-PROP-052-13 | trading proprietor | independent operator |
+| DZ-BR-052-08 | DZ-SET-052 | Boatbuilding and vessel repair | DZ-PROP-052-08 | boat yard foreperson | craft partnership |
+| DZ-BR-053-03 | DZ-SET-053 | Water treatment, storage and filtration | DZ-PROP-053-03 | water works steward | utility cooperative |
+| DZ-BR-053-14 | DZ-SET-053 | Power infrastructure and mechanical repair | DZ-PROP-053-14 | hydro workshop foreperson | technical cooperative |
+| DZ-BR-053-02 | DZ-SET-053 | Medical exchange and reusable clinical supplies | DZ-PROP-053-02 | clinic exchange steward | specialist partnership |
+| DZ-BR-054-10 | DZ-SET-054 | Fishing and coastal provisions | DZ-PROP-054-10 | supply proprietor | independent operator |
+| DZ-BR-054-11 | DZ-SET-054 | Fish preservation and drying supplies | DZ-PROP-054-11 | drying shed steward | producer cooperative |
+| DZ-BR-054-12 | DZ-SET-054 | Small vessel repair and fishing equipment | DZ-PROP-054-12 | boat workshop foreperson | craft partnership |
+| DZ-BR-054-08 | DZ-SET-054 | Boatbuilding and vessel repair | DZ-PROP-054-08 | boat yard foreperson | craft partnership |
+| DZ-BR-055-07 | DZ-SET-055 | General port trade and provisions | DZ-PROP-055-07 | trading proprietor | merchant partnership |
+| DZ-BR-055-08 | DZ-SET-055 | Boatbuilding and vessel repair | DZ-PROP-055-08 | boat yard foreperson | craft partnership |
+| DZ-BR-055-09 | DZ-SET-055 | Cargo handling and general trade goods | DZ-PROP-055-09 | cargo exchange steward | merchant partnership |
+| DZ-BR-055-13 | DZ-SET-055 | General trade, workshop supplies and salvage | DZ-PROP-055-13 | trading proprietor | independent operator |
+| DZ-BR-055-01 | DZ-SET-055 | General salvage, spare parts and medical supplies | DZ-PROP-055-01 | supply proprietor | independent operator |
+| DZ-BR-056-04 | DZ-SET-056 | Agricultural goods and cooperative exchange | DZ-PROP-056-04 | cooperative steward | producer cooperative |
+| DZ-BR-056-05 | DZ-SET-056 | Seeds and cultivation supplies | DZ-PROP-056-05 | seed exchange steward | producer cooperative |
+| DZ-BR-056-03 | DZ-SET-056 | Water treatment, storage and filtration | DZ-PROP-056-03 | water works steward | utility cooperative |
+| DZ-BR-057-03 | DZ-SET-057 | Water treatment, storage and filtration | DZ-PROP-057-03 | water works steward | utility cooperative |
+| DZ-BR-057-14 | DZ-SET-057 | Power infrastructure and mechanical repair | DZ-PROP-057-14 | hydro workshop foreperson | technical cooperative |
+| DZ-BR-057-13 | DZ-SET-057 | General trade, workshop supplies and salvage | DZ-PROP-057-13 | trading proprietor | independent operator |
+| DZ-BR-058-15 | DZ-SET-058 | Caravan provisions and overland trade | DZ-PROP-058-15 | trading post proprietor | merchant partnership |
+| DZ-BR-058-09 | DZ-SET-058 | Cargo handling and general trade goods | DZ-PROP-058-09 | cargo exchange steward | merchant partnership |
+| DZ-BR-058-13 | DZ-SET-058 | General trade, workshop supplies and salvage | DZ-PROP-058-13 | trading proprietor | independent operator |
+| DZ-BR-059-07 | DZ-SET-059 | General port trade and provisions | DZ-PROP-059-07 | trading proprietor | merchant partnership |
+| DZ-BR-059-08 | DZ-SET-059 | Boatbuilding and vessel repair | DZ-PROP-059-08 | boat yard foreperson | craft partnership |
+| DZ-BR-059-09 | DZ-SET-059 | Cargo handling and general trade goods | DZ-PROP-059-09 | cargo exchange steward | merchant partnership |
+| DZ-BR-059-10 | DZ-SET-059 | Fishing and coastal provisions | DZ-PROP-059-10 | supply proprietor | independent operator |
+| DZ-BR-060-15 | DZ-SET-060 | Caravan provisions and overland trade | DZ-PROP-060-15 | trading post proprietor | merchant partnership |
+| DZ-BR-060-01 | DZ-SET-060 | General salvage, spare parts and medical supplies | DZ-PROP-060-01 | supply proprietor | independent operator |
+| DZ-BR-060-09 | DZ-SET-060 | Cargo handling and general trade goods | DZ-PROP-060-09 | cargo exchange steward | merchant partnership |
+| DZ-BR-060-02 | DZ-SET-060 | Medical exchange and reusable clinical supplies | DZ-PROP-060-02 | clinic exchange steward | specialist partnership |
+| DZ-BR-061-04 | DZ-SET-061 | Agricultural goods and cooperative exchange | DZ-PROP-061-04 | cooperative steward | producer cooperative |
+| DZ-BR-061-05 | DZ-SET-061 | Seeds and cultivation supplies | DZ-PROP-061-05 | seed exchange steward | producer cooperative |
+| DZ-BR-061-06 | DZ-SET-061 | Preserved foods and preservation supplies | DZ-PROP-061-06 | preservation steward | producer cooperative |
+| DZ-BR-062-03 | DZ-SET-062 | Water treatment, storage and filtration | DZ-PROP-062-03 | water works steward | utility cooperative |
+| DZ-BR-062-14 | DZ-SET-062 | Power infrastructure and mechanical repair | DZ-PROP-062-14 | hydro workshop foreperson | technical cooperative |
+| DZ-BR-062-15 | DZ-SET-062 | Caravan provisions and overland trade | DZ-PROP-062-15 | trading post proprietor | merchant partnership |
+| DZ-BR-063-03 | DZ-SET-063 | Water treatment, storage and filtration | DZ-PROP-063-03 | water works steward | utility cooperative |
+| DZ-BR-063-04 | DZ-SET-063 | Agricultural goods and cooperative exchange | DZ-PROP-063-04 | cooperative steward | producer cooperative |
+| DZ-BR-063-05 | DZ-SET-063 | Seeds and cultivation supplies | DZ-PROP-063-05 | seed exchange steward | producer cooperative |
+| DZ-BR-063-14 | DZ-SET-063 | Power infrastructure and mechanical repair | DZ-PROP-063-14 | hydro workshop foreperson | technical cooperative |
+| DZ-BR-064-04 | DZ-SET-064 | Agricultural goods and cooperative exchange | DZ-PROP-064-04 | cooperative steward | producer cooperative |
+| DZ-BR-064-05 | DZ-SET-064 | Seeds and cultivation supplies | DZ-PROP-064-05 | seed exchange steward | producer cooperative |
+| DZ-BR-064-06 | DZ-SET-064 | Preserved foods and preservation supplies | DZ-PROP-064-06 | preservation steward | producer cooperative |
+| DZ-BR-064-09 | DZ-SET-064 | Cargo handling and general trade goods | DZ-PROP-064-09 | cargo exchange steward | merchant partnership |
+| DZ-BR-065-04 | DZ-SET-065 | Agricultural goods and cooperative exchange | DZ-PROP-065-04 | cooperative steward | producer cooperative |
+| DZ-BR-065-09 | DZ-SET-065 | Cargo handling and general trade goods | DZ-PROP-065-09 | cargo exchange steward | merchant partnership |
+| DZ-BR-065-15 | DZ-SET-065 | Caravan provisions and overland trade | DZ-PROP-065-15 | trading post proprietor | merchant partnership |
+| DZ-BR-066-10 | DZ-SET-066 | Fishing and coastal provisions | DZ-PROP-066-10 | supply proprietor | independent operator |
+| DZ-BR-066-11 | DZ-SET-066 | Fish preservation and drying supplies | DZ-PROP-066-11 | drying shed steward | producer cooperative |
+| DZ-BR-066-04 | DZ-SET-066 | Agricultural goods and cooperative exchange | DZ-PROP-066-04 | cooperative steward | producer cooperative |
+| DZ-BR-066-06 | DZ-SET-066 | Preserved foods and preservation supplies | DZ-PROP-066-06 | preservation steward | producer cooperative |
+| DZ-BR-067-07 | DZ-SET-067 | General port trade and provisions | DZ-PROP-067-07 | trading proprietor | merchant partnership |
+| DZ-BR-067-09 | DZ-SET-067 | Cargo handling and general trade goods | DZ-PROP-067-09 | cargo exchange steward | merchant partnership |
+| DZ-BR-067-06 | DZ-SET-067 | Preserved foods and preservation supplies | DZ-PROP-067-06 | preservation steward | producer cooperative |
+| DZ-BR-068-13 | DZ-SET-068 | General trade, workshop supplies and salvage | DZ-PROP-068-13 | trading proprietor | independent operator |
+| DZ-BR-068-01 | DZ-SET-068 | General salvage, spare parts and medical supplies | DZ-PROP-068-01 | supply proprietor | independent operator |
+| DZ-BR-068-14 | DZ-SET-068 | Power infrastructure and mechanical repair | DZ-PROP-068-14 | hydro workshop foreperson | technical cooperative |
+| DZ-BR-068-09 | DZ-SET-068 | Cargo handling and general trade goods | DZ-PROP-068-09 | cargo exchange steward | merchant partnership |
+| DZ-BR-069-10 | DZ-SET-069 | Fishing and coastal provisions | DZ-PROP-069-10 | supply proprietor | independent operator |
+| DZ-BR-069-11 | DZ-SET-069 | Fish preservation and drying supplies | DZ-PROP-069-11 | drying shed steward | producer cooperative |
+| DZ-BR-069-12 | DZ-SET-069 | Small vessel repair and fishing equipment | DZ-PROP-069-12 | boat workshop foreperson | craft partnership |
+| DZ-BR-069-08 | DZ-SET-069 | Boatbuilding and vessel repair | DZ-PROP-069-08 | boat yard foreperson | craft partnership |
+| DZ-BR-070-01 | DZ-SET-070 | General salvage, spare parts and medical supplies | DZ-PROP-070-01 | supply proprietor | independent operator |
+| DZ-BR-070-14 | DZ-SET-070 | Power infrastructure and mechanical repair | DZ-PROP-070-14 | hydro workshop foreperson | technical cooperative |
+| DZ-BR-070-13 | DZ-SET-070 | General trade, workshop supplies and salvage | DZ-PROP-070-13 | trading proprietor | independent operator |
+| DZ-BR-070-02 | DZ-SET-070 | Medical exchange and reusable clinical supplies | DZ-PROP-070-02 | clinic exchange steward | specialist partnership |
+| DZ-BR-071-04 | DZ-SET-071 | Agricultural goods and cooperative exchange | DZ-PROP-071-04 | cooperative steward | producer cooperative |
+| DZ-BR-071-05 | DZ-SET-071 | Seeds and cultivation supplies | DZ-PROP-071-05 | seed exchange steward | producer cooperative |
+| DZ-BR-071-06 | DZ-SET-071 | Preserved foods and preservation supplies | DZ-PROP-071-06 | preservation steward | producer cooperative |
+| DZ-BR-072-13 | DZ-SET-072 | General trade, workshop supplies and salvage | DZ-PROP-072-13 | trading proprietor | independent operator |
+| DZ-BR-072-15 | DZ-SET-072 | Caravan provisions and overland trade | DZ-PROP-072-15 | trading post proprietor | merchant partnership |
+| DZ-BR-072-01 | DZ-SET-072 | General salvage, spare parts and medical supplies | DZ-PROP-072-01 | supply proprietor | independent operator |
+| DZ-BR-073-07 | DZ-SET-073 | General port trade and provisions | DZ-PROP-073-07 | trading proprietor | merchant partnership |
+| DZ-BR-073-08 | DZ-SET-073 | Boatbuilding and vessel repair | DZ-PROP-073-08 | boat yard foreperson | craft partnership |
+| DZ-BR-073-09 | DZ-SET-073 | Cargo handling and general trade goods | DZ-PROP-073-09 | cargo exchange steward | merchant partnership |
+| DZ-BR-073-13 | DZ-SET-073 | General trade, workshop supplies and salvage | DZ-PROP-073-13 | trading proprietor | independent operator |
+| DZ-BR-074-03 | DZ-SET-074 | Water treatment, storage and filtration | DZ-PROP-074-03 | water works steward | utility cooperative |
+| DZ-BR-074-07 | DZ-SET-074 | General port trade and provisions | DZ-PROP-074-07 | trading proprietor | merchant partnership |
+| DZ-BR-074-14 | DZ-SET-074 | Power infrastructure and mechanical repair | DZ-PROP-074-14 | hydro workshop foreperson | technical cooperative |
+| DZ-BR-075-03 | DZ-SET-075 | Water treatment, storage and filtration | DZ-PROP-075-03 | water works steward | utility cooperative |
+| DZ-BR-075-15 | DZ-SET-075 | Caravan provisions and overland trade | DZ-PROP-075-15 | trading post proprietor | merchant partnership |
+| DZ-BR-075-04 | DZ-SET-075 | Agricultural goods and cooperative exchange | DZ-PROP-075-04 | cooperative steward | producer cooperative |
+| DZ-BR-076-04 | DZ-SET-076 | Agricultural goods and cooperative exchange | DZ-PROP-076-04 | cooperative steward | producer cooperative |
+| DZ-BR-076-05 | DZ-SET-076 | Seeds and cultivation supplies | DZ-PROP-076-05 | seed exchange steward | producer cooperative |
+| DZ-BR-076-06 | DZ-SET-076 | Preserved foods and preservation supplies | DZ-PROP-076-06 | preservation steward | producer cooperative |
+| DZ-BR-076-09 | DZ-SET-076 | Cargo handling and general trade goods | DZ-PROP-076-09 | cargo exchange steward | merchant partnership |
+| DZ-BR-077-13 | DZ-SET-077 | General trade, workshop supplies and salvage | DZ-PROP-077-13 | trading proprietor | independent operator |
+| DZ-BR-077-15 | DZ-SET-077 | Caravan provisions and overland trade | DZ-PROP-077-15 | trading post proprietor | merchant partnership |
+| DZ-BR-077-01 | DZ-SET-077 | General salvage, spare parts and medical supplies | DZ-PROP-077-01 | supply proprietor | independent operator |
+| DZ-BR-078-10 | DZ-SET-078 | Fishing and coastal provisions | DZ-PROP-078-10 | supply proprietor | independent operator |
+| DZ-BR-078-11 | DZ-SET-078 | Fish preservation and drying supplies | DZ-PROP-078-11 | drying shed steward | producer cooperative |
+| DZ-BR-078-12 | DZ-SET-078 | Small vessel repair and fishing equipment | DZ-PROP-078-12 | boat workshop foreperson | craft partnership |
+| DZ-BR-078-08 | DZ-SET-078 | Boatbuilding and vessel repair | DZ-PROP-078-08 | boat yard foreperson | craft partnership |
+
+### Proposed fictional contacts — 2051
+
+Named local operating contacts for branches, not necessarily legal owners or chain executives. No ethnicity, citizenship, faction affiliation, biography or inherited ownership inferred. Names are fictional proposals; exact-name collision audit required. Each contact uses the role and operating form in the matching branch record. No biography or political affiliation is established.
+
+| Contact | Branch | Fictional name |
+|---|---|---|
+| DZ-PROP-001-01 | DZ-BR-001-01 | Marian Calder |
+| DZ-PROP-001-02 | DZ-BR-001-02 | Owen Rusk |
+| DZ-PROP-001-03 | DZ-BR-001-03 | Tessa Bellamy |
+| DZ-PROP-001-04 | DZ-BR-001-04 | Gareth Pike |
+| DZ-PROP-001-09 | DZ-BR-001-09 | Nora Whitcomb |
+| DZ-PROP-002-04 | DZ-BR-002-04 | Ellis Hartwell |
+| DZ-PROP-002-05 | DZ-BR-002-05 | Mara Kline |
+| DZ-PROP-002-06 | DZ-BR-002-06 | Silas Fenner |
+| DZ-PROP-002-01 | DZ-BR-002-01 | June Haskell |
+| DZ-PROP-003-07 | DZ-BR-003-07 | Ruth Belliveau |
+| DZ-PROP-003-08 | DZ-BR-003-08 | Colin Ashford |
+| DZ-PROP-003-09 | DZ-BR-003-09 | Della Marchand |
+| DZ-PROP-003-10 | DZ-BR-003-10 | Hugo Leduc |
+| DZ-PROP-003-02 | DZ-BR-003-02 | Maeve Cormier |
+| DZ-PROP-004-10 | DZ-BR-004-10 | Tobias Sloane |
+| DZ-PROP-004-11 | DZ-BR-004-11 | Iris Goodwin |
+| DZ-PROP-004-12 | DZ-BR-004-12 | Felix Bouchard |
+| DZ-PROP-004-03 | DZ-BR-004-03 | Anne-Marie Gagnon |
+| DZ-PROP-005-07 | DZ-BR-005-07 | Luc Beaulieu |
+| DZ-PROP-005-09 | DZ-BR-005-09 | Claire Dufresne |
+| DZ-PROP-005-13 | DZ-BR-005-13 | Jules Caron |
+| DZ-PROP-005-02 | DZ-BR-005-02 | Emmett Blais |
+| DZ-PROP-006-04 | DZ-BR-006-04 | Caleb Renshaw |
+| DZ-PROP-006-05 | DZ-BR-006-05 | Miriam Doss |
+| DZ-PROP-006-13 | DZ-BR-006-13 | Wade Treadwell |
+| DZ-PROP-006-02 | DZ-BR-006-02 | Leah Hargrove |
+| DZ-PROP-006-03 | DZ-BR-006-03 | Jonah Pritchard |
+| DZ-PROP-006-15 | DZ-BR-006-15 | Rosa Treviño |
+| DZ-PROP-007-04 | DZ-BR-007-04 | Dale Kessler |
+| DZ-PROP-007-05 | DZ-BR-007-05 | Nadine Barlow |
+| DZ-PROP-007-06 | DZ-BR-007-06 | Inez Salazar |
+| DZ-PROP-007-13 | DZ-BR-007-13 | Grant Holcomb |
+| DZ-PROP-008-04 | DZ-BR-008-04 | Hannah Voss |
+| DZ-PROP-008-05 | DZ-BR-008-05 | Evan Kruger |
+| DZ-PROP-008-09 | DZ-BR-008-09 | Marta Redbird |
+| DZ-PROP-008-01 | DZ-BR-008-01 | Ruben Garza |
+| DZ-PROP-008-15 | DZ-BR-008-15 | Clara Penner |
+| DZ-PROP-009-03 | DZ-BR-009-03 | Dean Eklund |
+| DZ-PROP-009-14 | DZ-BR-009-14 | Lorna Friesen |
+| DZ-PROP-009-13 | DZ-BR-009-13 | Avery Thiessen |
+| DZ-PROP-010-13 | DZ-BR-010-13 | Renee Callahan |
+| DZ-PROP-010-14 | DZ-BR-010-14 | Miles Wexler |
+| DZ-PROP-010-15 | DZ-BR-010-15 | Dorian Haines |
+| DZ-PROP-010-01 | DZ-BR-010-01 | Talia Nguyen |
+| DZ-PROP-010-04 | DZ-BR-010-04 | Cora Winslow |
+| DZ-PROP-011-13 | DZ-BR-011-13 | Vera Sandoval |
+| DZ-PROP-011-15 | DZ-BR-011-15 | Wesley Stroud |
+| DZ-PROP-011-01 | DZ-BR-011-01 | Mina Park |
+| DZ-PROP-012-15 | DZ-BR-012-15 | Lloyd Ibarra |
+| DZ-PROP-012-03 | DZ-BR-012-03 | Nell Ortega |
+| DZ-PROP-012-13 | DZ-BR-012-13 | Adrian Sutter |
+| DZ-PROP-013-07 | DZ-BR-013-07 | Eloise Chan |
+| DZ-PROP-013-08 | DZ-BR-013-08 | Mason Leung |
+| DZ-PROP-013-09 | DZ-BR-013-09 | Lydia Kwan |
+| DZ-PROP-013-14 | DZ-BR-013-14 | Brett Aldridge |
+| DZ-PROP-014-13 | DZ-BR-014-13 | Elsie Lavoie |
+| DZ-PROP-014-15 | DZ-BR-014-15 | Ronan McKay |
+| DZ-PROP-014-01 | DZ-BR-014-01 | Maren Sutherland |
+| DZ-PROP-015-01 | DZ-BR-015-01 | Sophie Gauthier |
+| DZ-PROP-015-02 | DZ-BR-015-02 | Ian MacRae |
+| DZ-PROP-015-15 | DZ-BR-015-15 | Jenna Tagaq |
+| DZ-PROP-015-14 | DZ-BR-015-14 | Peter Nolin |
+| DZ-PROP-016-10 | DZ-BR-016-10 | Annie Karetak |
+| DZ-PROP-016-11 | DZ-BR-016-11 | Milo Tremblay |
+| DZ-PROP-016-12 | DZ-BR-016-12 | Heather Bell |
+| DZ-PROP-016-15 | DZ-BR-016-15 | Noel Arsenault |
+| DZ-PROP-017-03 | DZ-BR-017-03 | Lucía Arévalo |
+| DZ-PROP-017-13 | DZ-BR-017-13 | Mateo Urrutia |
+| DZ-PROP-017-14 | DZ-BR-017-14 | Inés Pineda |
+| DZ-PROP-018-04 | DZ-BR-018-04 | Esteban Caal |
+| DZ-PROP-018-05 | DZ-BR-018-05 | Elena Mazariegos |
+| DZ-PROP-018-06 | DZ-BR-018-06 | Raúl Barahona |
+| DZ-PROP-018-15 | DZ-BR-018-15 | Maribel Córdova |
+| DZ-PROP-019-07 | DZ-BR-019-07 | Javier Solís |
+| DZ-PROP-019-08 | DZ-BR-019-08 | Celia Arosemena |
+| DZ-PROP-019-09 | DZ-BR-019-09 | Tomás Quintero |
+| DZ-PROP-019-13 | DZ-BR-019-13 | Nadia Tejada |
+| DZ-PROP-020-04 | DZ-BR-020-04 | Althea Joseph |
+| DZ-PROP-020-06 | DZ-BR-020-06 | René Desrosiers |
+| DZ-PROP-020-09 | DZ-BR-020-09 | Carlton Sealy |
+| DZ-PROP-021-10 | DZ-BR-021-10 | Marcia Hinds |
+| DZ-PROP-021-11 | DZ-BR-021-11 | Joel Baptiste |
+| DZ-PROP-021-12 | DZ-BR-021-12 | Nadine Toussaint |
+| DZ-PROP-021-08 | DZ-BR-021-08 | Dario Valdés |
+| DZ-PROP-022-03 | DZ-BR-022-03 | Imani Clarke |
+| DZ-PROP-022-07 | DZ-BR-022-07 | Esmé Laurent |
+| DZ-PROP-022-14 | DZ-BR-022-14 | Victor Parris |
+| DZ-PROP-023-07 | DZ-BR-023-07 | Isabel Montilla |
+| DZ-PROP-023-09 | DZ-BR-023-09 | Héctor Paredes |
+| DZ-PROP-023-04 | DZ-BR-023-04 | Amalia Rivas |
+| DZ-PROP-023-08 | DZ-BR-023-08 | Diego Fuenmayor |
+| DZ-PROP-024-13 | DZ-BR-024-13 | Nisha Persaud |
+| DZ-PROP-024-07 | DZ-BR-024-07 | Ravi Ramkissoon |
+| DZ-PROP-024-15 | DZ-BR-024-15 | Camille Ho-A-Sim |
+| DZ-PROP-025-09 | DZ-BR-025-09 | Beatriz Tavares |
+| DZ-PROP-025-07 | DZ-BR-025-07 | João Farias |
+| DZ-PROP-025-01 | DZ-BR-025-01 | Renata Barreto |
+| DZ-PROP-025-08 | DZ-BR-025-08 | Paulo Siqueira |
+| DZ-PROP-026-04 | DZ-BR-026-04 | Diana Restrepo |
+| DZ-PROP-026-09 | DZ-BR-026-09 | Álvaro Castaño |
+| DZ-PROP-026-15 | DZ-BR-026-15 | Mónica Giraldo |
+| DZ-PROP-027-04 | DZ-BR-027-04 | Rosa Mamani |
+| DZ-PROP-027-05 | DZ-BR-027-05 | Hernán Choque |
+| DZ-PROP-027-03 | DZ-BR-027-03 | Elvira Huanca |
+| DZ-PROP-028-03 | DZ-BR-028-03 | César Apaza |
+| DZ-PROP-028-14 | DZ-BR-028-14 | Marta Condori |
+| DZ-PROP-028-13 | DZ-BR-028-13 | Jorge Ticona |
+| DZ-PROP-029-13 | DZ-BR-029-13 | Alicia Yupanqui |
+| DZ-PROP-029-01 | DZ-BR-029-01 | René Callisaya |
+| DZ-PROP-029-04 | DZ-BR-029-04 | Pilar Cárdenas |
+| DZ-PROP-030-04 | DZ-BR-030-04 | Elisa Berruti |
+| DZ-PROP-030-05 | DZ-BR-030-05 | Gabriel Ledesma |
+| DZ-PROP-030-06 | DZ-BR-030-06 | Marina Sosa |
+| DZ-PROP-030-09 | DZ-BR-030-09 | Nicolás Peralta |
+| DZ-PROP-031-10 | DZ-BR-031-10 | Inés Arancibia |
+| DZ-PROP-031-11 | DZ-BR-031-11 | Patricio Riquelme |
+| DZ-PROP-031-12 | DZ-BR-031-12 | Claudia Mella |
+| DZ-PROP-031-08 | DZ-BR-031-08 | Bruno Oyarzún |
+| DZ-PROP-032-09 | DZ-BR-032-09 | Silvia Bentancur |
+| DZ-PROP-032-13 | DZ-BR-032-13 | Ramiro Viera |
+| DZ-PROP-032-15 | DZ-BR-032-15 | Laura Etcheverry |
+| DZ-PROP-033-04 | DZ-BR-033-04 | Agnes Fairburn |
+| DZ-PROP-033-05 | DZ-BR-033-05 | Hugh Merrick |
+| DZ-PROP-033-06 | DZ-BR-033-06 | Bethan Rowlands |
+| DZ-PROP-033-02 | DZ-BR-033-02 | Colm Kearney |
+| DZ-PROP-034-03 | DZ-BR-034-03 | Élodie Garnier |
+| DZ-PROP-034-14 | DZ-BR-034-14 | Benoît Lemaître |
+| DZ-PROP-034-13 | DZ-BR-034-13 | Sophie Delcourt |
+| DZ-PROP-035-10 | DZ-BR-035-10 | Teresa Fonseca |
+| DZ-PROP-035-11 | DZ-BR-035-11 | Rui Matos |
+| DZ-PROP-035-12 | DZ-BR-035-12 | Luzia Correia |
+| DZ-PROP-035-07 | DZ-BR-035-07 | Nuno Pires |
+| DZ-PROP-036-09 | DZ-BR-036-09 | Anke Vermeer |
+| DZ-PROP-036-07 | DZ-BR-036-07 | Pieter van Dalen |
+| DZ-PROP-036-03 | DZ-BR-036-03 | Sanne de Wit |
+| DZ-PROP-036-14 | DZ-BR-036-14 | Joris van Vliet |
+| DZ-PROP-037-14 | DZ-BR-037-14 | Astrid Hovland |
+| DZ-PROP-037-01 | DZ-BR-037-01 | Sindre Bakke |
+| DZ-PROP-037-13 | DZ-BR-037-13 | Liv Eide |
+| DZ-PROP-037-02 | DZ-BR-037-02 | Kari Solheim |
+| DZ-PROP-038-13 | DZ-BR-038-13 | Elin Berglund |
+| DZ-PROP-038-15 | DZ-BR-038-15 | Oskar Lindgren |
+| DZ-PROP-038-01 | DZ-BR-038-01 | Maja Nyberg |
+| DZ-PROP-039-10 | DZ-BR-039-10 | Sigríður Eiríksdóttir |
+| DZ-PROP-039-11 | DZ-BR-039-11 | Arnar Stefánsson |
+| DZ-PROP-039-12 | DZ-BR-039-12 | Helga Jónsdóttir |
+| DZ-PROP-039-15 | DZ-BR-039-15 | Bjarni Guðmundsson |
+| DZ-PROP-040-13 | DZ-BR-040-13 | Anja Reuter |
+| DZ-PROP-040-14 | DZ-BR-040-14 | Stefan Baumann |
+| DZ-PROP-040-01 | DZ-BR-040-01 | Klara Vogel |
+| DZ-PROP-040-09 | DZ-BR-040-09 | Ralf Dietrich |
+| DZ-PROP-041-04 | DZ-BR-041-04 | Zofia Wójcik |
+| DZ-PROP-041-05 | DZ-BR-041-05 | Piotr Kaczmarek |
+| DZ-PROP-041-06 | DZ-BR-041-06 | Marta Zielińska |
+| DZ-PROP-042-15 | DZ-BR-042-15 | Ursula Frei |
+| DZ-PROP-042-13 | DZ-BR-042-13 | Lukas Steiner |
+| DZ-PROP-042-02 | DZ-BR-042-02 | Nina Hofer |
+| DZ-PROP-043-04 | DZ-BR-043-04 | Milena Stojanović |
+| DZ-PROP-043-09 | DZ-BR-043-09 | Petar Jovanović |
+| DZ-PROP-043-15 | DZ-BR-043-15 | Daria Ionescu |
+| DZ-PROP-044-10 | DZ-BR-044-10 | Eleni Markou |
+| DZ-PROP-044-11 | DZ-BR-044-11 | Nikos Vrettos |
+| DZ-PROP-044-07 | DZ-BR-044-07 | Sofia Kouris |
+| DZ-PROP-045-13 | DZ-BR-045-13 | Olena Kovalenko |
+| DZ-PROP-045-01 | DZ-BR-045-01 | Maksym Hrytsenko |
+| DZ-PROP-045-09 | DZ-BR-045-09 | Iryna Melnyk |
+| DZ-PROP-045-07 | DZ-BR-045-07 | Andriy Bondarenko |
+| DZ-PROP-046-03 | DZ-BR-046-03 | Giulia Ferraro |
+| DZ-PROP-046-14 | DZ-BR-046-14 | Marco Bellini |
+| DZ-PROP-046-13 | DZ-BR-046-13 | Lucia Rinaldi |
+| DZ-PROP-047-03 | DZ-BR-047-03 | Salma Aït Lahcen |
+| DZ-PROP-047-04 | DZ-BR-047-04 | Youssef Amrani |
+| DZ-PROP-047-05 | DZ-BR-047-05 | Nadia Benyoussef |
+| DZ-PROP-048-15 | DZ-BR-048-15 | Mariam Ould Saleck |
+| DZ-PROP-048-09 | DZ-BR-048-09 | Idriss Ag Moussa |
+| DZ-PROP-048-03 | DZ-BR-048-03 | Fatou Mint Ahmed |
+| DZ-PROP-049-04 | DZ-BR-049-04 | Noura El-Sayed |
+| DZ-PROP-049-05 | DZ-BR-049-05 | Mahmoud Farag |
+| DZ-PROP-049-06 | DZ-BR-049-06 | Dina Abdelrahman |
+| DZ-PROP-049-03 | DZ-BR-049-03 | Karim El-Badry |
+| DZ-PROP-050-03 | DZ-BR-050-03 | Awa Traoré |
+| DZ-PROP-050-14 | DZ-BR-050-14 | Moussa Diallo |
+| DZ-PROP-050-15 | DZ-BR-050-15 | Hawa Sidibé |
+| DZ-PROP-051-04 | DZ-BR-051-04 | Abena Owusu |
+| DZ-PROP-051-05 | DZ-BR-051-05 | Kwame Boakye |
+| DZ-PROP-051-06 | DZ-BR-051-06 | Esi Agyeman |
+| DZ-PROP-051-13 | DZ-BR-051-13 | Kofi Mensah |
+| DZ-PROP-052-07 | DZ-BR-052-07 | Adama Touré |
+| DZ-PROP-052-09 | DZ-BR-052-09 | Mariama Ba |
+| DZ-PROP-052-13 | DZ-BR-052-13 | Binta Fofana |
+| DZ-PROP-052-08 | DZ-BR-052-08 | Ibrahim Camara |
+| DZ-PROP-053-03 | DZ-BR-053-03 | Neema Mushi |
+| DZ-PROP-053-14 | DZ-BR-053-14 | Joseph Kiptoo |
+| DZ-PROP-053-02 | DZ-BR-053-02 | Asha Mrema |
+| DZ-PROP-054-10 | DZ-BR-054-10 | Beatrice Nakato |
+| DZ-PROP-054-11 | DZ-BR-054-11 | Samuel Okello |
+| DZ-PROP-054-12 | DZ-BR-054-12 | Ruth Atieno |
+| DZ-PROP-054-08 | DZ-BR-054-08 | Daniel Mugisha |
+| DZ-PROP-055-07 | DZ-BR-055-07 | Elsie Botha |
+| DZ-PROP-055-08 | DZ-BR-055-08 | Thabo Maseko |
+| DZ-PROP-055-09 | DZ-BR-055-09 | Lindiwe Dlamini |
+| DZ-PROP-055-13 | DZ-BR-055-13 | Johan Pretorius |
+| DZ-PROP-055-01 | DZ-BR-055-01 | Zanele Mbeki |
+| DZ-PROP-056-04 | DZ-BR-056-04 | Rania Khoury |
+| DZ-PROP-056-05 | DZ-BR-056-05 | Nabil Haddad |
+| DZ-PROP-056-03 | DZ-BR-056-03 | Maya Saadeh |
+| DZ-PROP-057-03 | DZ-BR-057-03 | Huda Al-Khatib |
+| DZ-PROP-057-14 | DZ-BR-057-14 | Omar Darwish |
+| DZ-PROP-057-13 | DZ-BR-057-13 | Leila Mansour |
+| DZ-PROP-058-15 | DZ-BR-058-15 | Shirin Rahimi |
+| DZ-PROP-058-09 | DZ-BR-058-09 | Farhad Karimi |
+| DZ-PROP-058-13 | DZ-BR-058-13 | Nasrin Ahmadi |
+| DZ-PROP-059-07 | DZ-BR-059-07 | Amal Al-Nuaimi |
+| DZ-PROP-059-08 | DZ-BR-059-08 | Faisal Al-Harbi |
+| DZ-PROP-059-09 | DZ-BR-059-09 | Maryam Al-Balushi |
+| DZ-PROP-059-10 | DZ-BR-059-10 | Khalid Al-Mazrouei |
+| DZ-PROP-060-15 | DZ-BR-060-15 | Aruzhan Saparova |
+| DZ-PROP-060-01 | DZ-BR-060-01 | Nurlan Beketov |
+| DZ-PROP-060-09 | DZ-BR-060-09 | Dana Tulegenova |
+| DZ-PROP-060-02 | DZ-BR-060-02 | Timur Kassenov |
+| DZ-PROP-061-04 | DZ-BR-061-04 | Dilnoza Rakhimova |
+| DZ-PROP-061-05 | DZ-BR-061-05 | Aziz Karimov |
+| DZ-PROP-061-06 | DZ-BR-061-06 | Malika Usmonova |
+| DZ-PROP-062-03 | DZ-BR-062-03 | Farzona Sharipova |
+| DZ-PROP-062-14 | DZ-BR-062-14 | Rustam Nazarov |
+| DZ-PROP-062-15 | DZ-BR-062-15 | Zarina Saidova |
+| DZ-PROP-063-03 | DZ-BR-063-03 | Ayesha Qureshi |
+| DZ-PROP-063-04 | DZ-BR-063-04 | Bilal Shah |
+| DZ-PROP-063-05 | DZ-BR-063-05 | Farah Siddiqui |
+| DZ-PROP-063-14 | DZ-BR-063-14 | Hamid Baloch |
+| DZ-PROP-064-04 | DZ-BR-064-04 | Meera Kulkarni |
+| DZ-PROP-064-05 | DZ-BR-064-05 | Prakash Deshmukh |
+| DZ-PROP-064-06 | DZ-BR-064-06 | Kavita Patil |
+| DZ-PROP-064-09 | DZ-BR-064-09 | Rohan Naik |
+| DZ-PROP-065-04 | DZ-BR-065-04 | Sita Thapa |
+| DZ-PROP-065-09 | DZ-BR-065-09 | Bikash Gurung |
+| DZ-PROP-065-15 | DZ-BR-065-15 | Anu Shrestha |
+| DZ-PROP-066-10 | DZ-BR-066-10 | Nusrat Jahan |
+| DZ-PROP-066-11 | DZ-BR-066-11 | Rafiq Hasan |
+| DZ-PROP-066-04 | DZ-BR-066-04 | Mitali Das |
+| DZ-PROP-066-06 | DZ-BR-066-06 | Shafiq Uddin |
+| DZ-PROP-067-07 | DZ-BR-067-07 | Nimali Perera |
+| DZ-PROP-067-09 | DZ-BR-067-09 | Dilan Jayasinghe |
+| DZ-PROP-067-06 | DZ-BR-067-06 | Anjali Fernando |
+| DZ-PROP-068-13 | DZ-BR-068-13 | Zhao Lihua |
+| DZ-PROP-068-01 | DZ-BR-068-01 | Sun Jian |
+| DZ-PROP-068-14 | DZ-BR-068-14 | He Xiaoyu |
+| DZ-PROP-068-09 | DZ-BR-068-09 | Xu Ming |
+| DZ-PROP-069-10 | DZ-BR-069-10 | Yui Takahashi |
+| DZ-PROP-069-11 | DZ-BR-069-11 | Kenji Mori |
+| DZ-PROP-069-12 | DZ-BR-069-12 | Haruka Sato |
+| DZ-PROP-069-08 | DZ-BR-069-08 | Daichi Ishikawa |
+| DZ-PROP-070-01 | DZ-BR-070-01 | Park Ji-eun |
+| DZ-PROP-070-14 | DZ-BR-070-14 | Kim Min-jun |
+| DZ-PROP-070-13 | DZ-BR-070-13 | Choi Seo-yeon |
+| DZ-PROP-070-02 | DZ-BR-070-02 | Lee Dong-hyun |
+| DZ-PROP-071-04 | DZ-BR-071-04 | Nguyễn Thị Mai |
+| DZ-PROP-071-05 | DZ-BR-071-05 | Trần Văn Huy |
+| DZ-PROP-071-06 | DZ-BR-071-06 | Lê Minh Anh |
+| DZ-PROP-072-13 | DZ-BR-072-13 | Kanya Srisuk |
+| DZ-PROP-072-15 | DZ-BR-072-15 | Somchai Chaiya |
+| DZ-PROP-072-01 | DZ-BR-072-01 | Niran Prasert |
+| DZ-PROP-073-07 | DZ-BR-073-07 | Nur Aisyah Rahman |
+| DZ-PROP-073-08 | DZ-BR-073-08 | Lim Jia Hui |
+| DZ-PROP-073-09 | DZ-BR-073-09 | Siti Faridah Ismail |
+| DZ-PROP-073-13 | DZ-BR-073-13 | Daniel Tan Wei Ming |
+| DZ-PROP-074-03 | DZ-BR-074-03 | Maria Santos Reyes |
+| DZ-PROP-074-07 | DZ-BR-074-07 | Mateo Villareal |
+| DZ-PROP-074-14 | DZ-BR-074-14 | Luz Villanueva |
+| DZ-PROP-075-03 | DZ-BR-075-03 | Bronwyn Keating |
+| DZ-PROP-075-15 | DZ-BR-075-15 | Graham Prowse |
+| DZ-PROP-075-04 | DZ-BR-075-04 | Tessa Muir |
+| DZ-PROP-076-04 | DZ-BR-076-04 | Harriet Lawson |
+| DZ-PROP-076-05 | DZ-BR-076-05 | Mitchell Avery |
+| DZ-PROP-076-06 | DZ-BR-076-06 | Joanne McBride |
+| DZ-PROP-076-09 | DZ-BR-076-09 | Kieran Walsh |
+| DZ-PROP-077-13 | DZ-BR-077-13 | Aroha Rangi |
+| DZ-PROP-077-15 | DZ-BR-077-15 | Wiremu Te Aho |
+| DZ-PROP-077-01 | DZ-BR-077-01 | Moana Pene |
+| DZ-PROP-078-10 | DZ-BR-078-10 | Litia Vakalalabure |
+| DZ-PROP-078-11 | DZ-BR-078-11 | Jone Ravulo |
+| DZ-PROP-078-12 | DZ-BR-078-12 | Mele Finau |
+| DZ-PROP-078-08 | DZ-BR-078-08 | Tavita Latu |
+
+**GM ONLY — END**
+
+
+---
+
+**GM ONLY — BEGIN**
+
+## Commerce channels — Proposed
+
+- **Default Channels** — local trade · practical equipment · repair salvage · specialist trade
+- **Exceptional Channel** — exceptional acquisition
+- **Exceptional Visible By Default** — No
+- **Actual Stock** — GM established only; no catalogue entry guarantees stock.
+- **Practical Equipment** — Candidate only; confirm local manufacture or repair and exact package, do not imply modern industrial production.
+- **Public Projection** — Subject to approved information policy; exceptional acquisition is not ordinary storefront stock.
+- **Pricing** — Existing conditional quote or negotiated hold remains unchanged; exceptional acquisition requires separate authorization.
+
+### exceptional acquisition (597)
+
+Pre-collapse, specialized or insufficiently established local production.
+
+GM review required. Stock not guaranteed.
+
+- SKU-0033, SKU-0034, SKU-0035, SKU-0036, SKU-0037, SKU-0038, SKU-0039, SKU-0040, SKU-0061, SKU-0062
+- SKU-0063, SKU-0064, SKU-0101, SKU-0102, SKU-0103, SKU-0104, SKU-0105, SKU-0106, SKU-0107, SKU-0108
+- SKU-0113, SKU-0114, SKU-0115, SKU-0116, SKU-0117, SKU-0118, SKU-0119, SKU-0120, SKU-0121, SKU-0122
+- SKU-0123, SKU-0124, SKU-0125, SKU-0126, SKU-0127, SKU-0128, SKU-0129, SKU-0130, SKU-0131, SKU-0132
+- SKU-0133, SKU-0134, SKU-0135, SKU-0136, SKU-0137, SKU-0138, SKU-0139, SKU-0140, SKU-0141, SKU-0142
+- SKU-0143, SKU-0144, SKU-0145, SKU-0146, SKU-0147, SKU-0148, SKU-0161, SKU-0162, SKU-0163, SKU-0164
+- SKU-0169, SKU-0170, SKU-0171, SKU-0172, SKU-0173, SKU-0174, SKU-0175, SKU-0176, SKU-0177, SKU-0178
+- SKU-0179, SKU-0180, SKU-0181, SKU-0182, SKU-0183, SKU-0184, SKU-0185, SKU-0186, SKU-0187, SKU-0188
+- SKU-0189, SKU-0190, SKU-0191, SKU-0192, SKU-0193, SKU-0194, SKU-0195, SKU-0196, SKU-0197, SKU-0198
+- SKU-0199, SKU-0200, SKU-0201, SKU-0202, SKU-0203, SKU-0204, SKU-0209, SKU-0210, SKU-0211, SKU-0212
+- SKU-0217, SKU-0218, SKU-0219, SKU-0220, SKU-0225, SKU-0226, SKU-0227, SKU-0228, SKU-0229, SKU-0230
+- SKU-0231, SKU-0232, SKU-0233, SKU-0234, SKU-0235, SKU-0236, SKU-0237, SKU-0238, SKU-0239, SKU-0240
+- SKU-0245, SKU-0246, SKU-0247, SKU-0248, SKU-0257, SKU-0258, SKU-0259, SKU-0260, SKU-0265, SKU-0266
+- SKU-0267, SKU-0268, SKU-0269, SKU-0270, SKU-0271, SKU-0272, SKU-0273, SKU-0274, SKU-0275, SKU-0276
+- SKU-0277, SKU-0278, SKU-0279, SKU-0280, SKU-0281, SKU-0282, SKU-0283, SKU-0284, SKU-0285, SKU-0286
+- SKU-0287, SKU-0288, SKU-0289, SKU-0290, SKU-0291, SKU-0292, SKU-0301, SKU-0302, SKU-0303, SKU-0304
+- SKU-0313, SKU-0314, SKU-0315, SKU-0316, SKU-0317, SKU-0318, SKU-0319, SKU-0320, SKU-0325, SKU-0326
+- SKU-0327, SKU-0328, SKU-0329, SKU-0330, SKU-0331, SKU-0332, SKU-0333, SKU-0334, SKU-0335, SKU-0336
+- SKU-0337, SKU-0338, SKU-0339, SKU-0340, SKU-0341, SKU-0342, SKU-0343, SKU-0344, SKU-0345, SKU-0346
+- SKU-0347, SKU-0348, SKU-0349, SKU-0350, SKU-0351, SKU-0352, SKU-0353, SKU-0354, SKU-0355, SKU-0356
+- SKU-0357, SKU-0358, SKU-0359, SKU-0360, SKU-0365, SKU-0366, SKU-0367, SKU-0368, SKU-0369, SKU-0370
+- SKU-0371, SKU-0372, SKU-0389, SKU-0390, SKU-0391, SKU-0392, SKU-0393, SKU-0394, SKU-0395, SKU-0396
+- SKU-0397, SKU-0398, SKU-0399, SKU-0400, SKU-0401, SKU-0402, SKU-0403, SKU-0404, SKU-0405, SKU-0406
+- SKU-0407, SKU-0420, SKU-0421, SKU-0422, SKU-0423, SKU-0424, SKU-0425, SKU-0426, SKU-0427, SKU-0428
+- SKU-0429, SKU-0430, SKU-0431, SKU-0460, SKU-0461, SKU-0462, SKU-0463, SKU-0464, SKU-0465, SKU-0466
+- SKU-0467, SKU-0468, SKU-0469, SKU-0470, SKU-0471, SKU-0472, SKU-0473, SKU-0474, SKU-0475, SKU-0476
+- SKU-0477, SKU-0478, SKU-0479, SKU-0480, SKU-0481, SKU-0482, SKU-0483, SKU-0484, SKU-0485, SKU-0486
+- SKU-0487, SKU-0488, SKU-0489, SKU-0490, SKU-0491, SKU-0492, SKU-0493, SKU-0494, SKU-0495, SKU-0496
+- SKU-0497, SKU-0498, SKU-0503, SKU-0504, SKU-0505, SKU-0506, SKU-0507, SKU-0508, SKU-0509, SKU-0510
+- SKU-0511, SKU-0512, SKU-0513, SKU-0514, SKU-0547, SKU-0548, SKU-0549, SKU-0550, SKU-0559, SKU-0560
+- SKU-0561, SKU-0562, SKU-0563, SKU-0564, SKU-0565, SKU-0566, SKU-0567, SKU-0568, SKU-0569, TL-0001
+- TL-0002, TL-0003, TL-0004, TL-0005, TL-0006, TL-0007, TL-0008, TL-0009, TL-0010, TL-0011
+- TL-0012, TL-0013, TL-0014, TL-0015, TL-0016, TL-0017, TL-0018, TL-0019, TL-0020, TL-0021
+- TL-0022, TL-0023, TL-0024, TL-0026, TL-0027, TL-0028, TL-0029, TL-0030, TL-0031, TL-0032
+- TL-0033, TL-0034, TL-0035, TL-0036, TL-0037, TL-0038, TL-0039, TL-0040, TL-0041, TL-0042
+- TL-0043, TL-0044, TL-0045, TL-0047, TL-0048, TL-0049, TL-0050, TL-0051, TL-0052, TL-0053
+- TL-0054, TL-0055, TL-0056, TL-0057, TL-0058, TL-0059, TL-0060, TL-0061, TL-0062, TL-0063
+- TL-0064, TL-0065, TL-0066, TL-0067, TL-0068, TL-0069, TL-0070, TL-0071, TL-0072, TL-0073
+- TL-0074, TL-0075, TL-0076, TL-0077, TL-0078, TL-0081, TL-0082, TL-0083, TL-0085, TL-0086
+- TL-0093, TL-0094, TL-0095, TL-0096, TL-0097, TL-0098, TL-0099, TL-0100, TL-0101, TL-0102
+- TL-0103, TL-0104, TL-0105, TL-0106, TL-0107, TL-0108, TL-0109, TL-0110, TL-0111, TL-0112
+- TL-0113, TL-0114, TL-0115, TL-0116, TL-0117, TL-0118, TL-0119, TL-0120, TL-0121, TL-0122
+- TL-0123, TL-0124, SKU-EQ-001, SKU-EQ-002, SKU-EQ-003, SKU-EQ-004, SKU-EQ-007, SKU-EQ-008, SKU-EQ-009, SKU-EQ-014
+- SKU-EQ-016, SKU-EQ-017, SKU-EQ-018, SKU-EQ-019, SKU-EQ-020, SKU-EQ-022, SKU-EQ-023, SKU-EQ-024, SKU-EQ-025, SKU-EQ-035
+- SKU-EQ-036, SKU-EQ-037, SKU-EQ-038, SKU-EQ-039, SKU-EQ-042, SKU-EQ-043, SKU-EQ-044, SKU-EQ-046, SKU-EQ-047, SKU-EQ-050
+- SKU-EQ-051, SKU-EQ-053, SKU-EQ-054, SKU-EQ-055, SKU-EQ-056, SKU-EQ-057, SKU-EQ-058, SKU-EQ-059, SKU-EQ-060, SKU-EQ-062
+- SKU-EQ-063, SKU-EQ-065, SKU-EQ-068, SKU-EQ-069, SKU-EQ-070, SKU-EQ-071, SKU-EQ-072, SKU-EQ-073, SKU-EQ-074, SKU-EQ-079
+- SKU-EQ-082, SKU-EQ-083, SKU-EQ-084, SKU-EQ-092, SKU-EQ-093, SKU-EQ-094, SKU-EQ-095, SKU-EQ-096, SKU-EQ-098, SKU-EQ-099
+- SKU-EQ-100, SKU-EQ-101, SKU-EQ-102, SKU-EQ-103, SKU-EQ-104, SKU-EQ-105, SKU-EQ-106, SKU-EQ-108, SKU-EQ-114, SKU-EQ-117
+- SKU-EQ-119, SKU-EQ-121, SKU-EQ-141, SKU-EQ-142, SKU-EQ-143, SKU-EQ-145, SKU-FW-001, SKU-FW-002, SKU-FW-003, SKU-FW-004
+- SKU-FW-005, SKU-FW-006, SKU-FW-007, SKU-FW-008, SKU-FW-009, SKU-FW-010, SKU-FW-011, SKU-FW-012, SKU-FW-013, SKU-FW-014
+- SKU-FW-015, SKU-FW-016, SKU-FW-017, SKU-FW-018, SKU-FW-019, SKU-FW-020, SKU-FW-021, SKU-FW-022, SKU-FW-023, SKU-FW-024
+- SKU-AX-001, SKU-AX-002, SKU-AX-003, SKU-AX-004, SKU-AX-005, SKU-AX-006, SKU-AX-007, SKU-AX-008, SKU-AX-009, SKU-AX-010
+- SKU-AX-011, SKU-AX-012, SKU-AX-013, SKU-AX-014, SKU-AX-015, SKU-AX-016, SKU-AX-017, SKU-AX-018, SKU-AX-019, SKU-AX-020
+- SKU-AX-021, SKU-AX-022, SKU-AX-023, SKU-AX-024, SKU-AX-025, SKU-AX-026, SKU-AX-027, SKU-AX-028, SKU-AX-029, SKU-AX-030
+- SKU-AX-031, SKU-AX-032, SKU-AX-033, SKU-AX-034, SKU-AX-035, SKU-AX-036, SKU-AX-037, SKU-AX-038, SKU-AX-039, SKU-AX-040
+- SKU-AX-041, SKU-AX-042, SKU-AX-043, SKU-AX-044, SKU-AM-C01, SKU-AM-C02, SKU-AM-C03, SKU-AM-C04, SKU-AM-C05, SKU-AM-C06
+- SKU-AM-C07, SKU-AM-C08, SKU-AM-C09, SKU-AM-C10, SKU-AM-C11, SKU-AM-C12, SKU-AM-C13, SKU-AM-C14, SKU-AM-C15, SKU-AM-C16
+- SKU-AM-C17, SKU-KN-001, SKU-KN-002, SKU-KN-003, SKU-KN-004, SKU-KN-005, SKU-KN-006, SKU-KN-007, SKU-KN-008, SKU-KN-009
+- SKU-KN-010, SKU-KN-011, SKU-KN-012, SKU-KN-013, SKU-KN-014, SKU-KN-015, SKU-KN-016
+
+### practical equipment (34)
+
+Potential local craft or repair equivalent; original SKU package and condition must be verified.
+
+GM review required. Stock not guaranteed.
+
+- SKU-EQ-010, SKU-EQ-026, SKU-EQ-027, SKU-EQ-029, SKU-EQ-030, SKU-EQ-031, SKU-EQ-032, SKU-EQ-033, SKU-EQ-034, SKU-EQ-041
+- SKU-EQ-045, SKU-EQ-048, SKU-EQ-049, SKU-EQ-067, SKU-EQ-076, SKU-EQ-080, SKU-EQ-085, SKU-EQ-086, SKU-EQ-087, SKU-EQ-088
+- SKU-EQ-089, SKU-EQ-090, SKU-EQ-107, SKU-EQ-116, SKU-EQ-118, SKU-EQ-120, SKU-EQ-122, SKU-EQ-123, SKU-EQ-124, SKU-EQ-125
+- SKU-EQ-127, SKU-EQ-128, SKU-EQ-129, SKU-EQ-138
+
+### local trade (123)
+
+Local candidate: availability is decided per settlement and campaign year by the documented assessment and activation procedure (F17C); it is not stock.
+
+GM review required. Stock not guaranteed.
+
+- DZ-LOCAL-001, DZ-LOCAL-004, DZ-LOCAL-005, DZ-LOCAL-007, DZ-LOCAL-008, DZ-LOCAL-009, DZ-LOCAL-011, DZ-LOCAL-012, DZ-LOCAL-013, DZ-LOCAL-014
+- DZ-LOCAL-015, DZ-LOCAL-016, DZ-LOCAL-017, DZ-LOCAL-018, DZ-LOCAL-019, DZ-LOCAL-020, DZ-LOCAL-021, DZ-LOCAL-022, DZ-LOCAL-023, DZ-LOCAL-024
+- DZ-LOCAL-025, DZ-LOCAL-026, DZ-LOCAL-027, DZ-LOCAL-028, DZ-LOCAL-032, DZ-LOCAL-033, DZ-LOCAL-034, DZ-LOCAL-035, DZ-LOCAL-036, DZ-LOCAL-037
+- DZ-LOCAL-038, DZ-LOCAL-039, DZ-LOCAL-042, DZ-LOCAL-043, DZ-LOCAL-045, DZ-LOCAL-046, DZ-LOCAL-050, DZ-LOCAL-052, DZ-LOCAL-053, DZ-LOCAL-054
+- DZ-LOCAL-055, DZ-LOCAL-056, DZ-LOCAL-057, DZ-LOCAL-058, DZ-LOCAL-059, DZ-LOCAL-060, DZ-LOCAL-061, DZ-LOCAL-063, DZ-LOCAL-065, DZ-LOCAL-066
+- DZ-LOCAL-067, DZ-LOCAL-072, DZ-LOCAL-073, DZ-LOCAL-074, DZ-LOCAL-075, DZ-LOCAL-077, DZ-LOCAL-078, DZ-LOCAL-082, DZ-LOCAL-083, DZ-LOCAL-085
+- DZ-LOCAL-086, DZ-LOCAL-087, DZ-LOCAL-088, DZ-LOCAL-089, DZ-LOCAL-092, DZ-LOCAL-094, DZ-LOCAL-096, DZ-LOCAL-097, DZ-LOCAL-098, DZ-LOCAL-099
+- DZ-LOCAL-100, DZ-LOCAL-101, DZ-LOCAL-102, DZ-LOCAL-103, DZ-LOCAL-104, DZ-LOCAL-105, DZ-LOCAL-107, DZ-LOCAL-108, DZ-LOCAL-109, DZ-LOCAL-110
+- DZ-LOCAL-111, DZ-LOCAL-119, DZ-LOCAL-120, DZ-LOCAL-121, DZ-LOCAL-122, DZ-LOCAL-123, DZ-LOCAL-124, DZ-LOCAL-129, DZ-LOCAL-135, DZ-LOCAL-136
+- DZ-LOCAL-137, DZ-LOCAL-139, DZ-LOCAL-140, DZ-LOCAL-141, DZ-LOCAL-142, DZ-LOCAL-143, DZ-LOCAL-144, DZ-LOCAL-146, DZ-LOCAL-148, DZ-LOCAL-149
+- DZ-LOCAL-150, DZ-LOCAL-151, DZ-LOCAL-152, DZ-LOCAL-153, DZ-LOCAL-155, DZ-LOCAL-156, DZ-LOCAL-157, DZ-LOCAL-158, DZ-LOCAL-161, DZ-LOCAL-162
+- DZ-LOCAL-163, DZ-LOCAL-165, DZ-LOCAL-166, DZ-LOCAL-167, DZ-LOCAL-168, DZ-LOCAL-169, DZ-LOCAL-170, DZ-LOCAL-171, DZ-LOCAL-172, DZ-LOCAL-173
+- DZ-LOCAL-174, DZ-LOCAL-175, DZ-LOCAL-176
+
+### specialist trade (22)
+
+Local candidate: availability is decided per settlement and campaign year by the documented assessment and activation procedure (F17C); it is not stock.
+
+GM review required. Stock not guaranteed.
+
+- DZ-LOCAL-002, DZ-LOCAL-003, DZ-LOCAL-010, DZ-LOCAL-040, DZ-LOCAL-041, DZ-LOCAL-049, DZ-LOCAL-051, DZ-LOCAL-069, DZ-LOCAL-070, DZ-LOCAL-071
+- DZ-LOCAL-076, DZ-LOCAL-079, DZ-LOCAL-080, DZ-LOCAL-091, DZ-LOCAL-093, DZ-LOCAL-095, DZ-LOCAL-116, DZ-LOCAL-117, DZ-LOCAL-118, DZ-LOCAL-138
+- DZ-LOCAL-159, DZ-LOCAL-160
+
+### repair salvage (28)
+
+Local candidate: availability is decided per settlement and campaign year by the documented assessment and activation procedure (F17C); it is not stock.
+
+GM review required. Stock not guaranteed.
+
+- DZ-LOCAL-006, DZ-LOCAL-029, DZ-LOCAL-031, DZ-LOCAL-044, DZ-LOCAL-047, DZ-LOCAL-048, DZ-LOCAL-062, DZ-LOCAL-064, DZ-LOCAL-068, DZ-LOCAL-081
+- DZ-LOCAL-084, DZ-LOCAL-090, DZ-LOCAL-106, DZ-LOCAL-113, DZ-LOCAL-114, DZ-LOCAL-115, DZ-LOCAL-125, DZ-LOCAL-126, DZ-LOCAL-127, DZ-LOCAL-128
+- DZ-LOCAL-130, DZ-LOCAL-131, DZ-LOCAL-132, DZ-LOCAL-133, DZ-LOCAL-134, DZ-LOCAL-145, DZ-LOCAL-154, DZ-LOCAL-164
+
+### Branch coverage
+
+A dash indicates no entry in the source. Counts describe coverage only.
+
+| Branch | Settlement | exceptional acquisition | practical equipment | specialist trade | local trade | repair salvage |
+|---|---|---|---|---|---|---|
+| DZ-BR-001-01 | DZ-SET-001 | 544 | 26 | 7 | 10 | 10 |
+| DZ-BR-001-02 | DZ-SET-001 | 49 | — | 4 | 10 | — |
+| DZ-BR-001-03 | DZ-SET-001 | 139 | 10 | 3 | 6 | 4 |
+| DZ-BR-001-04 | DZ-SET-001 | 171 | 16 | 3 | 24 | — |
+| DZ-BR-001-09 | DZ-SET-001 | 355 | 16 | 2 | 8 | 7 |
+| DZ-BR-002-04 | DZ-SET-002 | 171 | 16 | 3 | 24 | — |
+| DZ-BR-002-05 | DZ-SET-002 | 53 | 8 | 1 | 16 | — |
+| DZ-BR-002-06 | DZ-SET-002 | 61 | 8 | 1 | 14 | 1 |
+| DZ-BR-002-01 | DZ-SET-002 | 544 | 26 | 7 | 10 | 10 |
+| DZ-BR-003-07 | DZ-SET-003 | 161 | 14 | 5 | 15 | 2 |
+| DZ-BR-003-08 | DZ-SET-003 | 165 | 12 | 2 | 13 | — |
+| DZ-BR-003-09 | DZ-SET-003 | 355 | 16 | 2 | 8 | 7 |
+| DZ-BR-003-10 | DZ-SET-003 | 161 | 10 | 3 | 14 | — |
+| DZ-BR-003-02 | DZ-SET-003 | 49 | — | 4 | 10 | — |
+| DZ-BR-004-10 | DZ-SET-004 | 161 | 10 | 3 | 14 | — |
+| DZ-BR-004-11 | DZ-SET-004 | 24 | — | — | 12 | — |
+| DZ-BR-004-12 | DZ-SET-004 | 160 | 12 | 2 | 12 | — |
+| DZ-BR-004-03 | DZ-SET-004 | 139 | 10 | 3 | 6 | 4 |
+| DZ-BR-005-07 | DZ-SET-005 | 161 | 14 | 5 | 15 | 2 |
+| DZ-BR-005-09 | DZ-SET-005 | 355 | 16 | 2 | 8 | 7 |
+| DZ-BR-005-13 | DZ-SET-005 | 207 | 13 | 4 | 9 | 8 |
+| DZ-BR-005-02 | DZ-SET-005 | 49 | — | 4 | 10 | — |
+| DZ-BR-006-04 | DZ-SET-006 | 171 | 16 | 3 | 24 | — |
+| DZ-BR-006-05 | DZ-SET-006 | 53 | 8 | 1 | 16 | — |
+| DZ-BR-006-13 | DZ-SET-006 | 207 | 13 | 4 | 9 | 8 |
+| DZ-BR-006-02 | DZ-SET-006 | 49 | — | 4 | 10 | — |
+| DZ-BR-006-03 | DZ-SET-006 | 139 | 10 | 3 | 6 | 4 |
+| DZ-BR-006-15 | DZ-SET-006 | 355 | 25 | 3 | 15 | — |
+| DZ-BR-007-04 | DZ-SET-007 | 171 | 16 | 3 | 24 | — |
+| DZ-BR-007-05 | DZ-SET-007 | 53 | 8 | 1 | 16 | — |
+| DZ-BR-007-06 | DZ-SET-007 | 61 | 8 | 1 | 14 | 1 |
+| DZ-BR-007-13 | DZ-SET-007 | 207 | 13 | 4 | 9 | 8 |
+| DZ-BR-008-04 | DZ-SET-008 | 171 | 16 | 3 | 24 | — |
+| DZ-BR-008-05 | DZ-SET-008 | 53 | 8 | 1 | 16 | — |
+| DZ-BR-008-09 | DZ-SET-008 | 355 | 16 | 2 | 8 | 7 |
+| DZ-BR-008-01 | DZ-SET-008 | 544 | 26 | 7 | 10 | 10 |
+| DZ-BR-008-15 | DZ-SET-008 | 355 | 25 | 3 | 15 | — |
+| DZ-BR-009-03 | DZ-SET-009 | 139 | 10 | 3 | 6 | 4 |
+| DZ-BR-009-14 | DZ-SET-009 | 177 | 14 | — | 3 | 12 |
+| DZ-BR-009-13 | DZ-SET-009 | 207 | 13 | 4 | 9 | 8 |
+| DZ-BR-010-13 | DZ-SET-010 | 207 | 13 | 4 | 9 | 8 |
+| DZ-BR-010-14 | DZ-SET-010 | 177 | 14 | — | 3 | 12 |
+| DZ-BR-010-15 | DZ-SET-010 | 355 | 25 | 3 | 15 | — |
+| DZ-BR-010-01 | DZ-SET-010 | 544 | 26 | 7 | 10 | 10 |
+| DZ-BR-010-04 | DZ-SET-010 | 171 | 16 | 3 | 24 | — |
+| DZ-BR-011-13 | DZ-SET-011 | 207 | 13 | 4 | 9 | 8 |
+| DZ-BR-011-15 | DZ-SET-011 | 355 | 25 | 3 | 15 | — |
+| DZ-BR-011-01 | DZ-SET-011 | 544 | 26 | 7 | 10 | 10 |
+| DZ-BR-012-15 | DZ-SET-012 | 355 | 25 | 3 | 15 | — |
+| DZ-BR-012-03 | DZ-SET-012 | 139 | 10 | 3 | 6 | 4 |
+| DZ-BR-012-13 | DZ-SET-012 | 207 | 13 | 4 | 9 | 8 |
+| DZ-BR-013-07 | DZ-SET-013 | 161 | 14 | 5 | 15 | 2 |
+| DZ-BR-013-08 | DZ-SET-013 | 165 | 12 | 2 | 13 | — |
+| DZ-BR-013-09 | DZ-SET-013 | 355 | 16 | 2 | 8 | 7 |
+| DZ-BR-013-14 | DZ-SET-013 | 177 | 14 | — | 3 | 12 |
+| DZ-BR-014-13 | DZ-SET-014 | 207 | 13 | 4 | 9 | 8 |
+| DZ-BR-014-15 | DZ-SET-014 | 355 | 25 | 3 | 15 | — |
+| DZ-BR-014-01 | DZ-SET-014 | 544 | 26 | 7 | 10 | 10 |
+| DZ-BR-015-01 | DZ-SET-015 | 544 | 26 | 7 | 10 | 10 |
+| DZ-BR-015-02 | DZ-SET-015 | 49 | — | 4 | 10 | — |
+| DZ-BR-015-15 | DZ-SET-015 | 355 | 25 | 3 | 15 | — |
+| DZ-BR-015-14 | DZ-SET-015 | 177 | 14 | — | 3 | 12 |
+| DZ-BR-016-10 | DZ-SET-016 | 161 | 10 | 3 | 14 | — |
+| DZ-BR-016-11 | DZ-SET-016 | 24 | — | — | 12 | — |
+| DZ-BR-016-12 | DZ-SET-016 | 160 | 12 | 2 | 12 | — |
+| DZ-BR-016-15 | DZ-SET-016 | 355 | 25 | 3 | 15 | — |
+| DZ-BR-017-03 | DZ-SET-017 | 139 | 10 | 3 | 6 | 4 |
+| DZ-BR-017-13 | DZ-SET-017 | 207 | 13 | 4 | 9 | 8 |
+| DZ-BR-017-14 | DZ-SET-017 | 177 | 14 | — | 3 | 12 |
+| DZ-BR-018-04 | DZ-SET-018 | 171 | 16 | 3 | 24 | — |
+| DZ-BR-018-05 | DZ-SET-018 | 53 | 8 | 1 | 16 | — |
+| DZ-BR-018-06 | DZ-SET-018 | 61 | 8 | 1 | 14 | 1 |
+| DZ-BR-018-15 | DZ-SET-018 | 355 | 25 | 3 | 15 | — |
+| DZ-BR-019-07 | DZ-SET-019 | 161 | 14 | 5 | 15 | 2 |
+| DZ-BR-019-08 | DZ-SET-019 | 165 | 12 | 2 | 13 | — |
+| DZ-BR-019-09 | DZ-SET-019 | 355 | 16 | 2 | 8 | 7 |
+| DZ-BR-019-13 | DZ-SET-019 | 207 | 13 | 4 | 9 | 8 |
+| DZ-BR-020-04 | DZ-SET-020 | 171 | 16 | 3 | 24 | — |
+| DZ-BR-020-06 | DZ-SET-020 | 61 | 8 | 1 | 14 | 1 |
+| DZ-BR-020-09 | DZ-SET-020 | 355 | 16 | 2 | 8 | 7 |
+| DZ-BR-021-10 | DZ-SET-021 | 161 | 10 | 3 | 14 | — |
+| DZ-BR-021-11 | DZ-SET-021 | 24 | — | — | 12 | — |
+| DZ-BR-021-12 | DZ-SET-021 | 160 | 12 | 2 | 12 | — |
+| DZ-BR-021-08 | DZ-SET-021 | 165 | 12 | 2 | 13 | — |
+| DZ-BR-022-03 | DZ-SET-022 | 139 | 10 | 3 | 6 | 4 |
+| DZ-BR-022-07 | DZ-SET-022 | 161 | 14 | 5 | 15 | 2 |
+| DZ-BR-022-14 | DZ-SET-022 | 177 | 14 | — | 3 | 12 |
+| DZ-BR-023-07 | DZ-SET-023 | 161 | 14 | 5 | 15 | 2 |
+| DZ-BR-023-09 | DZ-SET-023 | 355 | 16 | 2 | 8 | 7 |
+| DZ-BR-023-04 | DZ-SET-023 | 171 | 16 | 3 | 24 | — |
+| DZ-BR-023-08 | DZ-SET-023 | 165 | 12 | 2 | 13 | — |
+| DZ-BR-024-13 | DZ-SET-024 | 207 | 13 | 4 | 9 | 8 |
+| DZ-BR-024-07 | DZ-SET-024 | 161 | 14 | 5 | 15 | 2 |
+| DZ-BR-024-15 | DZ-SET-024 | 355 | 25 | 3 | 15 | — |
+| DZ-BR-025-09 | DZ-SET-025 | 355 | 16 | 2 | 8 | 7 |
+| DZ-BR-025-07 | DZ-SET-025 | 161 | 14 | 5 | 15 | 2 |
+| DZ-BR-025-01 | DZ-SET-025 | 544 | 26 | 7 | 10 | 10 |
+| DZ-BR-025-08 | DZ-SET-025 | 165 | 12 | 2 | 13 | — |
+| DZ-BR-026-04 | DZ-SET-026 | 171 | 16 | 3 | 24 | — |
+| DZ-BR-026-09 | DZ-SET-026 | 355 | 16 | 2 | 8 | 7 |
+| DZ-BR-026-15 | DZ-SET-026 | 355 | 25 | 3 | 15 | — |
+| DZ-BR-027-04 | DZ-SET-027 | 171 | 16 | 3 | 24 | — |
+| DZ-BR-027-05 | DZ-SET-027 | 53 | 8 | 1 | 16 | — |
+| DZ-BR-027-03 | DZ-SET-027 | 139 | 10 | 3 | 6 | 4 |
+| DZ-BR-028-03 | DZ-SET-028 | 139 | 10 | 3 | 6 | 4 |
+| DZ-BR-028-14 | DZ-SET-028 | 177 | 14 | — | 3 | 12 |
+| DZ-BR-028-13 | DZ-SET-028 | 207 | 13 | 4 | 9 | 8 |
+| DZ-BR-029-13 | DZ-SET-029 | 207 | 13 | 4 | 9 | 8 |
+| DZ-BR-029-01 | DZ-SET-029 | 544 | 26 | 7 | 10 | 10 |
+| DZ-BR-029-04 | DZ-SET-029 | 171 | 16 | 3 | 24 | — |
+| DZ-BR-030-04 | DZ-SET-030 | 171 | 16 | 3 | 24 | — |
+| DZ-BR-030-05 | DZ-SET-030 | 53 | 8 | 1 | 16 | — |
+| DZ-BR-030-06 | DZ-SET-030 | 61 | 8 | 1 | 14 | 1 |
+| DZ-BR-030-09 | DZ-SET-030 | 355 | 16 | 2 | 8 | 7 |
+| DZ-BR-031-10 | DZ-SET-031 | 161 | 10 | 3 | 14 | — |
+| DZ-BR-031-11 | DZ-SET-031 | 24 | — | — | 12 | — |
+| DZ-BR-031-12 | DZ-SET-031 | 160 | 12 | 2 | 12 | — |
+| DZ-BR-031-08 | DZ-SET-031 | 165 | 12 | 2 | 13 | — |
+| DZ-BR-032-09 | DZ-SET-032 | 355 | 16 | 2 | 8 | 7 |
+| DZ-BR-032-13 | DZ-SET-032 | 207 | 13 | 4 | 9 | 8 |
+| DZ-BR-032-15 | DZ-SET-032 | 355 | 25 | 3 | 15 | — |
+| DZ-BR-033-04 | DZ-SET-033 | 171 | 16 | 3 | 24 | — |
+| DZ-BR-033-05 | DZ-SET-033 | 53 | 8 | 1 | 16 | — |
+| DZ-BR-033-06 | DZ-SET-033 | 61 | 8 | 1 | 14 | 1 |
+| DZ-BR-033-02 | DZ-SET-033 | 49 | — | 4 | 10 | — |
+| DZ-BR-034-03 | DZ-SET-034 | 139 | 10 | 3 | 6 | 4 |
+| DZ-BR-034-14 | DZ-SET-034 | 177 | 14 | — | 3 | 12 |
+| DZ-BR-034-13 | DZ-SET-034 | 207 | 13 | 4 | 9 | 8 |
+| DZ-BR-035-10 | DZ-SET-035 | 161 | 10 | 3 | 14 | — |
+| DZ-BR-035-11 | DZ-SET-035 | 24 | — | — | 12 | — |
+| DZ-BR-035-12 | DZ-SET-035 | 160 | 12 | 2 | 12 | — |
+| DZ-BR-035-07 | DZ-SET-035 | 161 | 14 | 5 | 15 | 2 |
+| DZ-BR-036-09 | DZ-SET-036 | 355 | 16 | 2 | 8 | 7 |
+| DZ-BR-036-07 | DZ-SET-036 | 161 | 14 | 5 | 15 | 2 |
+| DZ-BR-036-03 | DZ-SET-036 | 139 | 10 | 3 | 6 | 4 |
+| DZ-BR-036-14 | DZ-SET-036 | 177 | 14 | — | 3 | 12 |
+| DZ-BR-037-14 | DZ-SET-037 | 177 | 14 | — | 3 | 12 |
+| DZ-BR-037-01 | DZ-SET-037 | 544 | 26 | 7 | 10 | 10 |
+| DZ-BR-037-13 | DZ-SET-037 | 207 | 13 | 4 | 9 | 8 |
+| DZ-BR-037-02 | DZ-SET-037 | 49 | — | 4 | 10 | — |
+| DZ-BR-038-13 | DZ-SET-038 | 207 | 13 | 4 | 9 | 8 |
+| DZ-BR-038-15 | DZ-SET-038 | 355 | 25 | 3 | 15 | — |
+| DZ-BR-038-01 | DZ-SET-038 | 544 | 26 | 7 | 10 | 10 |
+| DZ-BR-039-10 | DZ-SET-039 | 161 | 10 | 3 | 14 | — |
+| DZ-BR-039-11 | DZ-SET-039 | 24 | — | — | 12 | — |
+| DZ-BR-039-12 | DZ-SET-039 | 160 | 12 | 2 | 12 | — |
+| DZ-BR-039-15 | DZ-SET-039 | 355 | 25 | 3 | 15 | — |
+| DZ-BR-040-13 | DZ-SET-040 | 207 | 13 | 4 | 9 | 8 |
+| DZ-BR-040-14 | DZ-SET-040 | 177 | 14 | — | 3 | 12 |
+| DZ-BR-040-01 | DZ-SET-040 | 544 | 26 | 7 | 10 | 10 |
+| DZ-BR-040-09 | DZ-SET-040 | 355 | 16 | 2 | 8 | 7 |
+| DZ-BR-041-04 | DZ-SET-041 | 171 | 16 | 3 | 24 | — |
+| DZ-BR-041-05 | DZ-SET-041 | 53 | 8 | 1 | 16 | — |
+| DZ-BR-041-06 | DZ-SET-041 | 61 | 8 | 1 | 14 | 1 |
+| DZ-BR-042-15 | DZ-SET-042 | 355 | 25 | 3 | 15 | — |
+| DZ-BR-042-13 | DZ-SET-042 | 207 | 13 | 4 | 9 | 8 |
+| DZ-BR-042-02 | DZ-SET-042 | 49 | — | 4 | 10 | — |
+| DZ-BR-043-04 | DZ-SET-043 | 171 | 16 | 3 | 24 | — |
+| DZ-BR-043-09 | DZ-SET-043 | 355 | 16 | 2 | 8 | 7 |
+| DZ-BR-043-15 | DZ-SET-043 | 355 | 25 | 3 | 15 | — |
+| DZ-BR-044-10 | DZ-SET-044 | 161 | 10 | 3 | 14 | — |
+| DZ-BR-044-11 | DZ-SET-044 | 24 | — | — | 12 | — |
+| DZ-BR-044-07 | DZ-SET-044 | 161 | 14 | 5 | 15 | 2 |
+| DZ-BR-045-13 | DZ-SET-045 | 207 | 13 | 4 | 9 | 8 |
+| DZ-BR-045-01 | DZ-SET-045 | 544 | 26 | 7 | 10 | 10 |
+| DZ-BR-045-09 | DZ-SET-045 | 355 | 16 | 2 | 8 | 7 |
+| DZ-BR-045-07 | DZ-SET-045 | 161 | 14 | 5 | 15 | 2 |
+| DZ-BR-046-03 | DZ-SET-046 | 139 | 10 | 3 | 6 | 4 |
+| DZ-BR-046-14 | DZ-SET-046 | 177 | 14 | — | 3 | 12 |
+| DZ-BR-046-13 | DZ-SET-046 | 207 | 13 | 4 | 9 | 8 |
+| DZ-BR-047-03 | DZ-SET-047 | 139 | 10 | 3 | 6 | 4 |
+| DZ-BR-047-04 | DZ-SET-047 | 171 | 16 | 3 | 24 | — |
+| DZ-BR-047-05 | DZ-SET-047 | 53 | 8 | 1 | 16 | — |
+| DZ-BR-048-15 | DZ-SET-048 | 355 | 25 | 3 | 15 | — |
+| DZ-BR-048-09 | DZ-SET-048 | 355 | 16 | 2 | 8 | 7 |
+| DZ-BR-048-03 | DZ-SET-048 | 139 | 10 | 3 | 6 | 4 |
+| DZ-BR-049-04 | DZ-SET-049 | 171 | 16 | 3 | 24 | — |
+| DZ-BR-049-05 | DZ-SET-049 | 53 | 8 | 1 | 16 | — |
+| DZ-BR-049-06 | DZ-SET-049 | 61 | 8 | 1 | 14 | 1 |
+| DZ-BR-049-03 | DZ-SET-049 | 139 | 10 | 3 | 6 | 4 |
+| DZ-BR-050-03 | DZ-SET-050 | 139 | 10 | 3 | 6 | 4 |
+| DZ-BR-050-14 | DZ-SET-050 | 177 | 14 | — | 3 | 12 |
+| DZ-BR-050-15 | DZ-SET-050 | 355 | 25 | 3 | 15 | — |
+| DZ-BR-051-04 | DZ-SET-051 | 171 | 16 | 3 | 24 | — |
+| DZ-BR-051-05 | DZ-SET-051 | 53 | 8 | 1 | 16 | — |
+| DZ-BR-051-06 | DZ-SET-051 | 61 | 8 | 1 | 14 | 1 |
+| DZ-BR-051-13 | DZ-SET-051 | 207 | 13 | 4 | 9 | 8 |
+| DZ-BR-052-07 | DZ-SET-052 | 161 | 14 | 5 | 15 | 2 |
+| DZ-BR-052-09 | DZ-SET-052 | 355 | 16 | 2 | 8 | 7 |
+| DZ-BR-052-13 | DZ-SET-052 | 207 | 13 | 4 | 9 | 8 |
+| DZ-BR-052-08 | DZ-SET-052 | 165 | 12 | 2 | 13 | — |
+| DZ-BR-053-03 | DZ-SET-053 | 139 | 10 | 3 | 6 | 4 |
+| DZ-BR-053-14 | DZ-SET-053 | 177 | 14 | — | 3 | 12 |
+| DZ-BR-053-02 | DZ-SET-053 | 49 | — | 4 | 10 | — |
+| DZ-BR-054-10 | DZ-SET-054 | 161 | 10 | 3 | 14 | — |
+| DZ-BR-054-11 | DZ-SET-054 | 24 | — | — | 12 | — |
+| DZ-BR-054-12 | DZ-SET-054 | 160 | 12 | 2 | 12 | — |
+| DZ-BR-054-08 | DZ-SET-054 | 165 | 12 | 2 | 13 | — |
+| DZ-BR-055-07 | DZ-SET-055 | 161 | 14 | 5 | 15 | 2 |
+| DZ-BR-055-08 | DZ-SET-055 | 165 | 12 | 2 | 13 | — |
+| DZ-BR-055-09 | DZ-SET-055 | 355 | 16 | 2 | 8 | 7 |
+| DZ-BR-055-13 | DZ-SET-055 | 207 | 13 | 4 | 9 | 8 |
+| DZ-BR-055-01 | DZ-SET-055 | 544 | 26 | 7 | 10 | 10 |
+| DZ-BR-056-04 | DZ-SET-056 | 171 | 16 | 3 | 24 | — |
+| DZ-BR-056-05 | DZ-SET-056 | 53 | 8 | 1 | 16 | — |
+| DZ-BR-056-03 | DZ-SET-056 | 139 | 10 | 3 | 6 | 4 |
+| DZ-BR-057-03 | DZ-SET-057 | 139 | 10 | 3 | 6 | 4 |
+| DZ-BR-057-14 | DZ-SET-057 | 177 | 14 | — | 3 | 12 |
+| DZ-BR-057-13 | DZ-SET-057 | 207 | 13 | 4 | 9 | 8 |
+| DZ-BR-058-15 | DZ-SET-058 | 355 | 25 | 3 | 15 | — |
+| DZ-BR-058-09 | DZ-SET-058 | 355 | 16 | 2 | 8 | 7 |
+| DZ-BR-058-13 | DZ-SET-058 | 207 | 13 | 4 | 9 | 8 |
+| DZ-BR-059-07 | DZ-SET-059 | 161 | 14 | 5 | 15 | 2 |
+| DZ-BR-059-08 | DZ-SET-059 | 165 | 12 | 2 | 13 | — |
+| DZ-BR-059-09 | DZ-SET-059 | 355 | 16 | 2 | 8 | 7 |
+| DZ-BR-059-10 | DZ-SET-059 | 161 | 10 | 3 | 14 | — |
+| DZ-BR-060-15 | DZ-SET-060 | 355 | 25 | 3 | 15 | — |
+| DZ-BR-060-01 | DZ-SET-060 | 544 | 26 | 7 | 10 | 10 |
+| DZ-BR-060-09 | DZ-SET-060 | 355 | 16 | 2 | 8 | 7 |
+| DZ-BR-060-02 | DZ-SET-060 | 49 | — | 4 | 10 | — |
+| DZ-BR-061-04 | DZ-SET-061 | 171 | 16 | 3 | 24 | — |
+| DZ-BR-061-05 | DZ-SET-061 | 53 | 8 | 1 | 16 | — |
+| DZ-BR-061-06 | DZ-SET-061 | 61 | 8 | 1 | 14 | 1 |
+| DZ-BR-062-03 | DZ-SET-062 | 139 | 10 | 3 | 6 | 4 |
+| DZ-BR-062-14 | DZ-SET-062 | 177 | 14 | — | 3 | 12 |
+| DZ-BR-062-15 | DZ-SET-062 | 355 | 25 | 3 | 15 | — |
+| DZ-BR-063-03 | DZ-SET-063 | 139 | 10 | 3 | 6 | 4 |
+| DZ-BR-063-04 | DZ-SET-063 | 171 | 16 | 3 | 24 | — |
+| DZ-BR-063-05 | DZ-SET-063 | 53 | 8 | 1 | 16 | — |
+| DZ-BR-063-14 | DZ-SET-063 | 177 | 14 | — | 3 | 12 |
+| DZ-BR-064-04 | DZ-SET-064 | 171 | 16 | 3 | 24 | — |
+| DZ-BR-064-05 | DZ-SET-064 | 53 | 8 | 1 | 16 | — |
+| DZ-BR-064-06 | DZ-SET-064 | 61 | 8 | 1 | 14 | 1 |
+| DZ-BR-064-09 | DZ-SET-064 | 355 | 16 | 2 | 8 | 7 |
+| DZ-BR-065-04 | DZ-SET-065 | 171 | 16 | 3 | 24 | — |
+| DZ-BR-065-09 | DZ-SET-065 | 355 | 16 | 2 | 8 | 7 |
+| DZ-BR-065-15 | DZ-SET-065 | 355 | 25 | 3 | 15 | — |
+| DZ-BR-066-10 | DZ-SET-066 | 161 | 10 | 3 | 14 | — |
+| DZ-BR-066-11 | DZ-SET-066 | 24 | — | — | 12 | — |
+| DZ-BR-066-04 | DZ-SET-066 | 171 | 16 | 3 | 24 | — |
+| DZ-BR-066-06 | DZ-SET-066 | 61 | 8 | 1 | 14 | 1 |
+| DZ-BR-067-07 | DZ-SET-067 | 161 | 14 | 5 | 15 | 2 |
+| DZ-BR-067-09 | DZ-SET-067 | 355 | 16 | 2 | 8 | 7 |
+| DZ-BR-067-06 | DZ-SET-067 | 61 | 8 | 1 | 14 | 1 |
+| DZ-BR-068-13 | DZ-SET-068 | 207 | 13 | 4 | 9 | 8 |
+| DZ-BR-068-01 | DZ-SET-068 | 544 | 26 | 7 | 10 | 10 |
+| DZ-BR-068-14 | DZ-SET-068 | 177 | 14 | — | 3 | 12 |
+| DZ-BR-068-09 | DZ-SET-068 | 355 | 16 | 2 | 8 | 7 |
+| DZ-BR-069-10 | DZ-SET-069 | 161 | 10 | 3 | 14 | — |
+| DZ-BR-069-11 | DZ-SET-069 | 24 | — | — | 12 | — |
+| DZ-BR-069-12 | DZ-SET-069 | 160 | 12 | 2 | 12 | — |
+| DZ-BR-069-08 | DZ-SET-069 | 165 | 12 | 2 | 13 | — |
+| DZ-BR-070-01 | DZ-SET-070 | 544 | 26 | 7 | 10 | 10 |
+| DZ-BR-070-14 | DZ-SET-070 | 177 | 14 | — | 3 | 12 |
+| DZ-BR-070-13 | DZ-SET-070 | 207 | 13 | 4 | 9 | 8 |
+| DZ-BR-070-02 | DZ-SET-070 | 49 | — | 4 | 10 | — |
+| DZ-BR-071-04 | DZ-SET-071 | 171 | 16 | 3 | 24 | — |
+| DZ-BR-071-05 | DZ-SET-071 | 53 | 8 | 1 | 16 | — |
+| DZ-BR-071-06 | DZ-SET-071 | 61 | 8 | 1 | 14 | 1 |
+| DZ-BR-072-13 | DZ-SET-072 | 207 | 13 | 4 | 9 | 8 |
+| DZ-BR-072-15 | DZ-SET-072 | 355 | 25 | 3 | 15 | — |
+| DZ-BR-072-01 | DZ-SET-072 | 544 | 26 | 7 | 10 | 10 |
+| DZ-BR-073-07 | DZ-SET-073 | 161 | 14 | 5 | 15 | 2 |
+| DZ-BR-073-08 | DZ-SET-073 | 165 | 12 | 2 | 13 | — |
+| DZ-BR-073-09 | DZ-SET-073 | 355 | 16 | 2 | 8 | 7 |
+| DZ-BR-073-13 | DZ-SET-073 | 207 | 13 | 4 | 9 | 8 |
+| DZ-BR-074-03 | DZ-SET-074 | 139 | 10 | 3 | 6 | 4 |
+| DZ-BR-074-07 | DZ-SET-074 | 161 | 14 | 5 | 15 | 2 |
+| DZ-BR-074-14 | DZ-SET-074 | 177 | 14 | — | 3 | 12 |
+| DZ-BR-075-03 | DZ-SET-075 | 139 | 10 | 3 | 6 | 4 |
+| DZ-BR-075-15 | DZ-SET-075 | 355 | 25 | 3 | 15 | — |
+| DZ-BR-075-04 | DZ-SET-075 | 171 | 16 | 3 | 24 | — |
+| DZ-BR-076-04 | DZ-SET-076 | 171 | 16 | 3 | 24 | — |
+| DZ-BR-076-05 | DZ-SET-076 | 53 | 8 | 1 | 16 | — |
+| DZ-BR-076-06 | DZ-SET-076 | 61 | 8 | 1 | 14 | 1 |
+| DZ-BR-076-09 | DZ-SET-076 | 355 | 16 | 2 | 8 | 7 |
+| DZ-BR-077-13 | DZ-SET-077 | 207 | 13 | 4 | 9 | 8 |
+| DZ-BR-077-15 | DZ-SET-077 | 355 | 25 | 3 | 15 | — |
+| DZ-BR-077-01 | DZ-SET-077 | 544 | 26 | 7 | 10 | 10 |
+| DZ-BR-078-10 | DZ-SET-078 | 161 | 10 | 3 | 14 | — |
+| DZ-BR-078-11 | DZ-SET-078 | 24 | — | — | 12 | — |
+| DZ-BR-078-12 | DZ-SET-078 | 160 | 12 | 2 | 12 | — |
+| DZ-BR-078-08 | DZ-SET-078 | 165 | 12 | 2 | 13 | — |
+| Total | | 58506 | 3850 | 793 | 3420 | 1017 |
+
+**GM ONLY — END**
+
+
+---
+
+**GM ONLY — BEGIN**
+
+## 2051 local goods and master inventory links
+
+Consolidated reference; source approval states preserved. No automatic stock, prices or checkout. Each local identity is provisional. The original identity records do not set units. Equipment sale units below apply only to their indicated records. Dashes mean no entry. Keep equipment, pricing and channel review flags separate.
+
+No Core listing is guaranteed routine retail; preserve exact SKU and package. Generic references need production review; branded or specialized goods are finite salvage or exceptional unless separately justified.
+
+Candidate classifications and proposed sale units are not proof of actual output, purity, quantity or supply. Specified lot requires a complete quote. No equivalence inferred from broad or ambiguous labels.
+
+US customary mass and volume; exact lot dimensions, grade and condition where required. No global exchange rate.
+
+| ID | Name | Canonical ID | Sale unit | Class | Equipment status | GM review | Notes |
+|---|---|---|---|---|---|---|---|
+| DZ-LOCAL-001 | Animal feed | DZ-LOCAL-001 | lb | local production candidate | proposed | No | — |
+| DZ-LOCAL-002 | Antiseptic | DZ-LOCAL-002 | lot of 1 fl oz | specialist gm review | proposed | Yes | — |
+| DZ-LOCAL-003 | Assorted bolts | DZ-LOCAL-003 | lot of 10 each | specified lot gm review | proposed | Yes | — |
+| DZ-LOCAL-004 | Bandages | DZ-LOCAL-004 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-005 | Barrels | DZ-LOCAL-005 | each (capacity specified) | local production candidate | proposed | No | — |
+| DZ-LOCAL-006 | Batteries | DZ-LOCAL-006 | lot of 4 each | salvage or repair | proposed | Yes | — |
+| DZ-LOCAL-007 | Bean seed | DZ-LOCAL-007 | oz | local production candidate | proposed | No | — |
+| DZ-LOCAL-008 | Blankets | DZ-LOCAL-008 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-009 | Boat hooks | DZ-LOCAL-009 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-010 | Boat patch materials | DZ-LOCAL-010 | lot of 1 kit | specified lot gm review | proposed | Yes | — |
+| DZ-LOCAL-011 | Boat planks | DZ-LOCAL-011 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-012 | Boat ribs | DZ-LOCAL-012 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-013 | Cabbage seed | DZ-LOCAL-013 | oz | local production candidate | proposed | No | — |
+| DZ-LOCAL-014 | Canvas | DZ-LOCAL-014 | ft | local production candidate | proposed | No | — |
+| DZ-LOCAL-015 | Canvas bags | DZ-LOCAL-015 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-016 | Canvas patches | DZ-LOCAL-016 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-017 | Carrot seed | DZ-LOCAL-017 | oz | local production candidate | proposed | No | — |
+| DZ-LOCAL-018 | Carrots | DZ-LOCAL-018 | lb | seasonal local candidate | proposed | No | — |
+| DZ-LOCAL-019 | Caulking fiber | DZ-LOCAL-019 | ft | local production candidate | proposed | No | — |
+| DZ-LOCAL-020 | Ceramic filter elements | DZ-LOCAL-020 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-021 | Ceramic insulators | DZ-LOCAL-021 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-022 | Chain | DZ-LOCAL-022 | ft | local production candidate | proposed | No | — |
+| DZ-LOCAL-023 | Charcoal | DZ-LOCAL-023 | lb | local production candidate | proposed | No | — |
+| DZ-LOCAL-024 | Charcoal filter media | DZ-LOCAL-024 | lb | local production candidate | proposed | No | — |
+| DZ-LOCAL-025 | Cheesecloth | DZ-LOCAL-025 | ft | local production candidate | proposed | No | — |
+| DZ-LOCAL-026 | Clean cloth dressings | DZ-LOCAL-026 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-027 | Clean water | DZ-LOCAL-027 | US qt | local production candidate | proposed | No | — |
+| DZ-LOCAL-028 | Compost | DZ-LOCAL-028 | lb | local production candidate | proposed | No | — |
+| DZ-LOCAL-029 | Connectors | DZ-LOCAL-029 | lot of 5 each | salvage or repair | proposed | Yes | — |
+| DZ-LOCAL-030 | Copper scrap | DZ-LOCAL-131 | lb | salvage or repair | alias | Yes | Equivalent source label; retain for import traceability. |
+| DZ-LOCAL-031 | Copper wire | DZ-LOCAL-031 | ft | salvage or repair | proposed | Yes | — |
+| DZ-LOCAL-032 | Corn seed | DZ-LOCAL-032 | oz | local production candidate | proposed | No | — |
+| DZ-LOCAL-033 | Cornmeal | DZ-LOCAL-033 | lb | local production candidate | proposed | No | — |
+| DZ-LOCAL-034 | Crates | DZ-LOCAL-034 | each (capacity specified) | local production candidate | proposed | No | — |
+| DZ-LOCAL-035 | Crocks | DZ-LOCAL-035 | each (capacity specified) | local production candidate | proposed | No | — |
+| DZ-LOCAL-036 | Dried apples | DZ-LOCAL-036 | lb | local production candidate | proposed | No | — |
+| DZ-LOCAL-037 | Dried beans | DZ-LOCAL-037 | lb | local production candidate | proposed | No | — |
+| DZ-LOCAL-038 | Dried berries | DZ-LOCAL-038 | lb | local production candidate | proposed | No | — |
+| DZ-LOCAL-039 | Dried fish | DZ-LOCAL-039 | lb | local production candidate | proposed | No | — |
+| DZ-LOCAL-040 | Dried food | DZ-LOCAL-040 | lot of 1 lb | specified lot gm review | proposed | Yes | — |
+| DZ-LOCAL-041 | Dried fruit | DZ-LOCAL-041 | lot of 1 lb | specified lot gm review | proposed | Yes | — |
+| DZ-LOCAL-042 | Dried meat | DZ-LOCAL-042 | lb | local production candidate | proposed | No | — |
+| DZ-LOCAL-043 | Dried peas | DZ-LOCAL-043 | lb | local production candidate | proposed | No | — |
+| DZ-LOCAL-044 | Drive belts | DZ-LOCAL-044 | lot of 1 each | salvage or repair | proposed | Yes | — |
+| DZ-LOCAL-045 | Drying racks | DZ-LOCAL-045 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-046 | Eggs | DZ-LOCAL-046 | dozen | seasonal local candidate | proposed | No | — |
+| DZ-LOCAL-047 | Electrical cable | DZ-LOCAL-047 | ft | salvage or repair | proposed | Yes | — |
+| DZ-LOCAL-048 | Electrical connectors | DZ-LOCAL-048 | each | salvage or repair | proposed | Yes | — |
+| DZ-LOCAL-049 | Fasteners | DZ-LOCAL-049 | lot of 10 each | specified lot gm review | proposed | Yes | — |
+| DZ-LOCAL-050 | Fermented cabbage | DZ-LOCAL-050 | lb | local production candidate | proposed | No | — |
+| DZ-LOCAL-051 | Filters | DZ-LOCAL-051 | lot of 1 each | specified lot gm review | proposed | Yes | — |
+| DZ-LOCAL-052 | Firewood | DZ-LOCAL-052 | lb | local production candidate | proposed | No | — |
+| DZ-LOCAL-053 | Fish oil | DZ-LOCAL-053 | US qt | local production candidate | proposed | No | — |
+| DZ-LOCAL-054 | Fishing hooks | DZ-LOCAL-054 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-055 | Fishing line | DZ-LOCAL-055 | ft | local production candidate | proposed | No | — |
+| DZ-LOCAL-056 | Fishing nets | DZ-LOCAL-056 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-057 | Floats | DZ-LOCAL-057 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-058 | Flour | DZ-LOCAL-058 | lb | local production candidate | proposed | No | — |
+| DZ-LOCAL-059 | Fresh fish | DZ-LOCAL-059 | lb | seasonal local candidate | proposed | No | — |
+| DZ-LOCAL-060 | Fresh vegetables | DZ-LOCAL-060 | lb | seasonal local candidate | proposed | No | — |
+| DZ-LOCAL-061 | Garden stakes | DZ-LOCAL-061 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-062 | Gaskets | DZ-LOCAL-062 | lot of 2 each | salvage or repair | proposed | Yes | — |
+| DZ-LOCAL-063 | Glass jars | DZ-LOCAL-063 | each (capacity specified) | local production candidate | proposed | No | — |
+| DZ-LOCAL-064 | Glass panes | DZ-LOCAL-064 | each | salvage or repair | proposed | Yes | — |
+| DZ-LOCAL-065 | Goat milk | DZ-LOCAL-065 | US qt | seasonal local candidate | proposed | No | — |
+| DZ-LOCAL-066 | Grain | DZ-LOCAL-066 | lb | local production candidate | proposed | No | — |
+| DZ-LOCAL-067 | Gravel filter media | DZ-LOCAL-067 | lb | local production candidate | proposed | No | — |
+| DZ-LOCAL-068 | Hand pump parts | DZ-LOCAL-068 | lot of 1 kit | salvage or repair | proposed | Yes | — |
+| DZ-LOCAL-069 | Hand tools | DZ-LOCAL-069 | lot of 3 each | specified lot gm review | proposed | Yes | — |
+| DZ-LOCAL-070 | Hand-forged fasteners | DZ-LOCAL-070 | lot of 10 each | specified lot gm review | proposed | Yes | — |
+| DZ-LOCAL-071 | Hand-forged nails | DZ-LOCAL-071 | lot of 20 each | specified lot gm review | proposed | Yes | — |
+| DZ-LOCAL-072 | Handmade soap | DZ-LOCAL-072 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-073 | Hard bread | DZ-LOCAL-073 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-074 | Hard cheese | DZ-LOCAL-074 | lb | local production candidate | proposed | No | — |
+| DZ-LOCAL-075 | Hay | DZ-LOCAL-075 | lb | local production candidate | proposed | No | — |
+| DZ-LOCAL-076 | Herbal preparations (GM adjudicated) | DZ-LOCAL-076 | lot of 1 package | specialist gm review | proposed | Yes | — |
+| DZ-LOCAL-077 | Hinges | DZ-LOCAL-077 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-078 | Honey | DZ-LOCAL-078 | lb | seasonal local candidate | proposed | No | — |
+| DZ-LOCAL-079 | Hooks | DZ-LOCAL-079 | lot of 5 each | specified lot gm review | proposed | Yes | — |
+| DZ-LOCAL-080 | Horse tack | DZ-LOCAL-080 | lot of 1 set | specified lot gm review | proposed | Yes | — |
+| DZ-LOCAL-081 | Hose clamps | DZ-LOCAL-081 | lot of 4 each | salvage or repair | proposed | Yes | — |
+| DZ-LOCAL-082 | Iron stock | DZ-LOCAL-082 | lb | local production candidate | proposed | No | — |
+| DZ-LOCAL-083 | Jam | DZ-LOCAL-083 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-084 | Jar lids | DZ-LOCAL-084 | each | salvage or repair | proposed | Yes | — |
+| DZ-LOCAL-085 | Leather belts | DZ-LOCAL-085 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-086 | Leather boots | DZ-LOCAL-086 | pair | local production candidate | proposed | No | — |
+| DZ-LOCAL-087 | Leather scraps | DZ-LOCAL-087 | lb | local production candidate | proposed | No | — |
+| DZ-LOCAL-088 | Linen bandages | DZ-LOCAL-088 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-089 | Marine rope | DZ-LOCAL-089 | ft | local production candidate | proposed | No | — |
+| DZ-LOCAL-090 | Mechanical bearings | DZ-LOCAL-090 | lot of 2 each | salvage or repair | proposed | Yes | — |
+| DZ-LOCAL-091 | Medical kits | DZ-LOCAL-091 | lot of 1 kit | specialist gm review | proposed | Yes | — |
+| DZ-LOCAL-092 | Mortar and pestle | DZ-LOCAL-092 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-093 | Needles and thread | DZ-LOCAL-093 | lot of 1 kit | specified lot gm review | proposed | Yes | — |
+| DZ-LOCAL-094 | Net twine | DZ-LOCAL-094 | ft | local production candidate | proposed | No | — |
+| DZ-LOCAL-095 | Nets | DZ-LOCAL-095 | lot of 1 each | specified lot gm review | proposed | Yes | — |
+| DZ-LOCAL-096 | Netting | DZ-LOCAL-096 | ft | local production candidate | proposed | No | — |
+| DZ-LOCAL-097 | Oars | DZ-LOCAL-097 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-098 | Oat seed | DZ-LOCAL-098 | oz | local production candidate | proposed | No | — |
+| DZ-LOCAL-099 | Oats | DZ-LOCAL-099 | lb | local production candidate | proposed | No | — |
+| DZ-LOCAL-100 | Onion seed | DZ-LOCAL-100 | oz | local production candidate | proposed | No | — |
+| DZ-LOCAL-101 | Onions | DZ-LOCAL-101 | lb | seasonal local candidate | proposed | No | — |
+| DZ-LOCAL-102 | Pack straps | DZ-LOCAL-102 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-103 | Paddles | DZ-LOCAL-103 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-104 | Pea seed | DZ-LOCAL-104 | oz | local production candidate | proposed | No | — |
+| DZ-LOCAL-105 | Pickled vegetables | DZ-LOCAL-105 | lb | local production candidate | proposed | No | — |
+| DZ-LOCAL-106 | Pipe fittings | DZ-LOCAL-106 | lot of 4 each | salvage or repair | proposed | Yes | — |
+| DZ-LOCAL-107 | Pitch | DZ-LOCAL-107 | lb | local production candidate | proposed | No | — |
+| DZ-LOCAL-108 | Planks | DZ-LOCAL-108 | board or timber piece (dimensions specified) | local production candidate | proposed | No | — |
+| DZ-LOCAL-109 | Potatoes | DZ-LOCAL-109 | lb | seasonal local candidate | proposed | No | — |
+| DZ-LOCAL-110 | Preserved fruit | DZ-LOCAL-110 | lb | local production candidate | proposed | No | — |
+| DZ-LOCAL-111 | Pulley wheels | DZ-LOCAL-111 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-112 | Pulleys | DZ-LOCAL-111 | each | local production candidate | alias | No | Equivalent source label; retain for import traceability. |
+| DZ-LOCAL-113 | Reclaimed lumber | DZ-LOCAL-113 | board or timber piece (dimensions specified) | salvage or repair | proposed | Yes | — |
+| DZ-LOCAL-114 | Reclaimed metal | DZ-LOCAL-114 | lb | salvage or repair | proposed | Yes | — |
+| DZ-LOCAL-115 | Reclaimed timber | DZ-LOCAL-115 | board or timber piece (dimensions specified) | salvage or repair | proposed | Yes | — |
+| DZ-LOCAL-116 | Repair materials | DZ-LOCAL-116 | lot of 1 lb | specified lot gm review | proposed | Yes | — |
+| DZ-LOCAL-117 | Repaired hand tools | DZ-LOCAL-117 | lot of 1 each | specified lot gm review | proposed | Yes | — |
+| DZ-LOCAL-118 | Reusable medical instruments | DZ-LOCAL-118 | lot of 1 each | specialist gm review | proposed | Yes | — |
+| DZ-LOCAL-119 | Reusable splints | DZ-LOCAL-119 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-120 | Rope | DZ-LOCAL-120 | ft | local production candidate | proposed | No | — |
+| DZ-LOCAL-121 | Sacks | DZ-LOCAL-121 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-122 | Sailcloth | DZ-LOCAL-122 | ft | local production candidate | proposed | No | — |
+| DZ-LOCAL-123 | Salt | DZ-LOCAL-123 | lb | local production candidate | proposed | No | — |
+| DZ-LOCAL-124 | Salted fish | DZ-LOCAL-124 | lb | local production candidate | proposed | No | — |
+| DZ-LOCAL-125 | Salvaged bearings | DZ-LOCAL-125 | lot of 2 each | salvage or repair | proposed | Yes | — |
+| DZ-LOCAL-126 | Salvaged fuses | DZ-LOCAL-126 | lot of 5 each | salvage or repair | proposed | Yes | — |
+| DZ-LOCAL-127 | Salvaged hinges | DZ-LOCAL-127 | lot of 2 each | salvage or repair | proposed | Yes | — |
+| DZ-LOCAL-128 | Salvaged switches | DZ-LOCAL-128 | lot of 2 each | salvage or repair | proposed | Yes | — |
+| DZ-LOCAL-129 | Sand filter media | DZ-LOCAL-129 | lb | local production candidate | proposed | No | — |
+| DZ-LOCAL-130 | Scrap brass | DZ-LOCAL-130 | lb | salvage or repair | proposed | Yes | — |
+| DZ-LOCAL-131 | Scrap copper | DZ-LOCAL-131 | lb | salvage or repair | proposed | Yes | — |
+| DZ-LOCAL-132 | Scrap iron | DZ-LOCAL-132 | lb | salvage or repair | proposed | Yes | — |
+| DZ-LOCAL-133 | Scrap metal | DZ-LOCAL-133 | lb | salvage or repair | proposed | Yes | — |
+| DZ-LOCAL-134 | Scrap steel | DZ-LOCAL-134 | lb | salvage or repair | proposed | Yes | — |
+| DZ-LOCAL-135 | Seed potatoes | DZ-LOCAL-135 | lb | local production candidate | proposed | No | — |
+| DZ-LOCAL-136 | Seed sacks | DZ-LOCAL-136 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-137 | Seed trays | DZ-LOCAL-137 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-138 | Seeds | DZ-LOCAL-138 | lot of 1 oz | specified lot gm review | proposed | Yes | — |
+| DZ-LOCAL-139 | Sewing needles | DZ-LOCAL-139 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-140 | Shellfish (seasonal) | DZ-LOCAL-140 | lb | seasonal local candidate | proposed | No | — |
+| DZ-LOCAL-141 | Shovels | DZ-LOCAL-141 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-142 | Smoked fish | DZ-LOCAL-142 | lb | local production candidate | proposed | No | — |
+| DZ-LOCAL-143 | Smoking wood | DZ-LOCAL-143 | lb | local production candidate | proposed | No | — |
+| DZ-LOCAL-144 | Soap | DZ-LOCAL-144 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-145 | Spare mechanical parts | DZ-LOCAL-145 | lot of 1 each | salvage or repair | proposed | Yes | — |
+| DZ-LOCAL-146 | Squash seed | DZ-LOCAL-146 | oz | local production candidate | proposed | No | — |
+| DZ-LOCAL-147 | Storage crocks | DZ-LOCAL-035 | each (capacity specified) | local production candidate | alias | No | Equivalent source label; retain for import traceability. |
+| DZ-LOCAL-148 | Storage jars | DZ-LOCAL-148 | each (capacity specified) | local production candidate | proposed | No | — |
+| DZ-LOCAL-149 | Straw | DZ-LOCAL-149 | lb | local production candidate | proposed | No | — |
+| DZ-LOCAL-150 | Tallow candles | DZ-LOCAL-150 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-151 | Tarpaulins | DZ-LOCAL-151 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-152 | Thread | DZ-LOCAL-152 | ft | local production candidate | proposed | No | — |
+| DZ-LOCAL-153 | Timber | DZ-LOCAL-153 | board or timber piece (dimensions specified) | local production candidate | proposed | No | — |
+| DZ-LOCAL-154 | Used nails | DZ-LOCAL-154 | lot of 20 each | salvage or repair | proposed | Yes | — |
+| DZ-LOCAL-155 | Vinegar | DZ-LOCAL-155 | US qt | local production candidate | proposed | No | — |
+| DZ-LOCAL-156 | Walking sticks | DZ-LOCAL-156 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-157 | Wash basins | DZ-LOCAL-157 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-158 | Water barrels | DZ-LOCAL-158 | each (capacity specified) | local production candidate | proposed | No | — |
+| DZ-LOCAL-159 | Water containers | DZ-LOCAL-159 | lot of 1 each | specified lot gm review | proposed | Yes | — |
+| DZ-LOCAL-160 | Water storage vessels | DZ-LOCAL-160 | lot of 1 each | specified lot gm review | proposed | Yes | — |
+| DZ-LOCAL-161 | Waterwheel paddles | DZ-LOCAL-161 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-162 | Wheat grain | DZ-LOCAL-162 | lb | local production candidate | proposed | No | — |
+| DZ-LOCAL-163 | Wheat seed | DZ-LOCAL-163 | oz | local production candidate | proposed | No | — |
+| DZ-LOCAL-164 | Wire | DZ-LOCAL-164 | ft | salvage or repair | proposed | Yes | — |
+| DZ-LOCAL-165 | Wooden barrels | DZ-LOCAL-165 | each (capacity specified) | local production candidate | proposed | No | — |
+| DZ-LOCAL-166 | Wooden buckets | DZ-LOCAL-166 | each (capacity specified) | local production candidate | proposed | No | — |
+| DZ-LOCAL-167 | Wooden crates | DZ-LOCAL-167 | each (capacity specified) | local production candidate | proposed | No | — |
+| DZ-LOCAL-168 | Wooden handles | DZ-LOCAL-168 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-169 | Wooden paddles | DZ-LOCAL-169 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-170 | Wooden pegs | DZ-LOCAL-170 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-171 | Wooden planks | DZ-LOCAL-171 | board or timber piece (dimensions specified) | local production candidate | proposed | No | — |
+| DZ-LOCAL-172 | Wooden plugs | DZ-LOCAL-172 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-173 | Wooden ribs | DZ-LOCAL-173 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-174 | Wool | DZ-LOCAL-174 | lb | local production candidate | proposed | No | — |
+| DZ-LOCAL-175 | Wool blankets | DZ-LOCAL-175 | each | local production candidate | proposed | No | — |
+| DZ-LOCAL-176 | Wool socks | DZ-LOCAL-176 | pair | local production candidate | proposed | No | — |
+
+### Defined lots
+
+| ID | Quantity | Unit | Contents | Condition required | Reference only |
+|---|---|---|---|---|---|
+| DZ-LOCAL-002 | 1 | fl oz | identified antiseptic, sealed or verified preparation; concentration and expiry recorded | Yes | Yes |
+| DZ-LOCAL-003 | 10 | each | matched or assorted bolts; diameter, length, thread and material listed | Yes | Yes |
+| DZ-LOCAL-006 | 4 | each | same battery chemistry, size and voltage; measured usable condition | Yes | Yes |
+| DZ-LOCAL-010 | 1 | kit | canvas patch 1 sq ft, caulking fiber 3 ft, compatible sealant 2 oz; substrate specified | Yes | Yes |
+| DZ-LOCAL-029 | 5 | each | compatible connectors; type and ratings recorded | Yes | Yes |
+| DZ-LOCAL-040 | 1 | lb | identified dried edible food; ingredients and storage condition recorded | Yes | Yes |
+| DZ-LOCAL-041 | 1 | lb | identified dried fruit; moisture and spoilage inspected | Yes | Yes |
+| DZ-LOCAL-044 | 1 | each | drive belt; profile, length and condition specified | Yes | Yes |
+| DZ-LOCAL-049 | 10 | each | fasteners of recorded types, sizes and materials | Yes | Yes |
+| DZ-LOCAL-051 | 1 | each | filter element; application, dimensions and verified condition specified | Yes | Yes |
+| DZ-LOCAL-062 | 2 | each | compatible gaskets; material and dimensions specified | Yes | Yes |
+| DZ-LOCAL-068 | 1 | kit | one identified hand pump repair set; component list and compatibility required | Yes | Yes |
+| DZ-LOCAL-069 | 3 | each | three identified serviceable hand tools; sizes and function recorded | Yes | Yes |
+| DZ-LOCAL-070 | 10 | each | hand-forged fasteners; dimensions and material recorded | Yes | Yes |
+| DZ-LOCAL-071 | 20 | each | hand-forged nails; length and condition recorded | Yes | Yes |
+| DZ-LOCAL-076 | 1 | package | identified herbal preparation; contents, mass or volume and GM adjudication required; no assumed efficacy | Yes | Yes |
+| DZ-LOCAL-079 | 5 | each | hooks of identified type, size and intended use | Yes | Yes |
+| DZ-LOCAL-080 | 1 | set | one identified horse tack set; component list, fit and condition recorded | Yes | Yes |
+| DZ-LOCAL-081 | 4 | each | hose clamps; sizes and corrosion inspected | Yes | Yes |
+| DZ-LOCAL-090 | 2 | each | mechanical bearings; dimensions, type and tested condition | Yes | Yes |
+| DZ-LOCAL-091 | 1 | kit | basic dressing kit: 4 clean dressings, 2 bandages, 1 roll of tape; contents and cleanliness verified; no automatic healing benefit | Yes | Yes |
+| DZ-LOCAL-093 | 1 | kit | three sewing needles and 30 ft thread; condition checked | Yes | Yes |
+| DZ-LOCAL-095 | 1 | each | one net; length, width, mesh and intended use recorded | Yes | Yes |
+| DZ-LOCAL-106 | 4 | each | pipe fittings; material, dimensions and compatibility recorded | Yes | Yes |
+| DZ-LOCAL-116 | 1 | lb | identified repair materials; composition and condition specified | Yes | Yes |
+| DZ-LOCAL-117 | 1 | each | one identified repaired hand tool; function tested | Yes | Yes |
+| DZ-LOCAL-118 | 1 | each | one identified reusable medical instrument; cleanliness and function verified by specialist | Yes | Yes |
+| DZ-LOCAL-125 | 2 | each | salvaged bearings; type, dimensions and tested condition | Yes | Yes |
+| DZ-LOCAL-126 | 5 | each | salvaged fuses; ratings and tested continuity recorded | Yes | Yes |
+| DZ-LOCAL-127 | 2 | each | salvaged hinges; dimensions and condition recorded | Yes | Yes |
+| DZ-LOCAL-128 | 2 | each | salvaged switches; ratings and tested function recorded | Yes | Yes |
+| DZ-LOCAL-138 | 1 | oz | identified crop seed; variety and viability recorded | Yes | Yes |
+| DZ-LOCAL-145 | 1 | each | one identified mechanical part; compatibility and condition recorded | Yes | Yes |
+| DZ-LOCAL-154 | 20 | each | used nails; dimensions and condition recorded | Yes | Yes |
+| DZ-LOCAL-159 | 1 | each | one water container, 1 US gal reference capacity; material and cleanliness verified | Yes | Yes |
+| DZ-LOCAL-160 | 1 | each | one water storage vessel, 5 US gal reference capacity; material and cleanliness verified | Yes | Yes |
+
+### Local listings by supplier
+
+**DZ-INV-01 · DZ-CHAIN-01**
+
+DZ-LOCAL-002, DZ-LOCAL-003, DZ-LOCAL-004, DZ-LOCAL-006, DZ-LOCAL-016, DZ-LOCAL-023, DZ-LOCAL-030, DZ-LOCAL-049, DZ-LOCAL-069, DZ-LOCAL-072, DZ-LOCAL-087, DZ-LOCAL-091, DZ-LOCAL-113, DZ-LOCAL-117, DZ-LOCAL-120, DZ-LOCAL-127, DZ-LOCAL-132, DZ-LOCAL-133, DZ-LOCAL-134, DZ-LOCAL-139, DZ-LOCAL-145, DZ-LOCAL-150, DZ-LOCAL-152, DZ-LOCAL-154, DZ-LOCAL-159, DZ-LOCAL-164, DZ-LOCAL-167
+
+**DZ-INV-04 · DZ-CHAIN-04**
+
+DZ-LOCAL-001, DZ-LOCAL-018, DZ-LOCAL-028, DZ-LOCAL-033, DZ-LOCAL-037, DZ-LOCAL-043, DZ-LOCAL-046, DZ-LOCAL-058, DZ-LOCAL-060, DZ-LOCAL-065, DZ-LOCAL-066, DZ-LOCAL-069, DZ-LOCAL-074, DZ-LOCAL-075, DZ-LOCAL-078, DZ-LOCAL-099, DZ-LOCAL-101, DZ-LOCAL-109, DZ-LOCAL-120, DZ-LOCAL-123, DZ-LOCAL-138, DZ-LOCAL-141, DZ-LOCAL-148, DZ-LOCAL-149, DZ-LOCAL-159, DZ-LOCAL-162, DZ-LOCAL-174
+
+**DZ-INV-07 · DZ-CHAIN-07**
+
+DZ-LOCAL-006, DZ-LOCAL-010, DZ-LOCAL-014, DZ-LOCAL-034, DZ-LOCAL-039, DZ-LOCAL-054, DZ-LOCAL-055, DZ-LOCAL-056, DZ-LOCAL-059, DZ-LOCAL-069, DZ-LOCAL-079, DZ-LOCAL-095, DZ-LOCAL-097, DZ-LOCAL-115, DZ-LOCAL-120, DZ-LOCAL-122, DZ-LOCAL-123, DZ-LOCAL-124, DZ-LOCAL-142, DZ-LOCAL-151, DZ-LOCAL-159, DZ-LOCAL-165
+
+**DZ-INV-10 · DZ-CHAIN-10**
+
+DZ-LOCAL-039, DZ-LOCAL-053, DZ-LOCAL-054, DZ-LOCAL-055, DZ-LOCAL-057, DZ-LOCAL-059, DZ-LOCAL-079, DZ-LOCAL-094, DZ-LOCAL-095, DZ-LOCAL-120, DZ-LOCAL-123, DZ-LOCAL-124, DZ-LOCAL-140, DZ-LOCAL-142, DZ-LOCAL-148, DZ-LOCAL-159, DZ-LOCAL-166
+
+**DZ-INV-13 · DZ-CHAIN-13**
+
+DZ-LOCAL-006, DZ-LOCAL-021, DZ-LOCAL-023, DZ-LOCAL-029, DZ-LOCAL-047, DZ-LOCAL-049, DZ-LOCAL-052, DZ-LOCAL-062, DZ-LOCAL-069, DZ-LOCAL-071, DZ-LOCAL-077, DZ-LOCAL-082, DZ-LOCAL-085, DZ-LOCAL-113, DZ-LOCAL-116, DZ-LOCAL-133, DZ-LOCAL-145, DZ-LOCAL-153, DZ-LOCAL-164, DZ-LOCAL-168, DZ-LOCAL-171
+
+**DZ-INV-02 · DZ-CHAIN-02**
+
+DZ-LOCAL-002, DZ-LOCAL-004, DZ-LOCAL-026, DZ-LOCAL-027, DZ-LOCAL-063, DZ-LOCAL-072, DZ-LOCAL-076, DZ-LOCAL-088, DZ-LOCAL-092, DZ-LOCAL-093, DZ-LOCAL-118, DZ-LOCAL-119, DZ-LOCAL-144, DZ-LOCAL-157
+
+**DZ-INV-03 · DZ-CHAIN-03**
+
+DZ-LOCAL-020, DZ-LOCAL-024, DZ-LOCAL-051, DZ-LOCAL-062, DZ-LOCAL-067, DZ-LOCAL-068, DZ-LOCAL-081, DZ-LOCAL-106, DZ-LOCAL-129, DZ-LOCAL-158, DZ-LOCAL-159, DZ-LOCAL-160, DZ-LOCAL-166
+
+**DZ-INV-05 · DZ-CHAIN-05**
+
+DZ-LOCAL-007, DZ-LOCAL-013, DZ-LOCAL-017, DZ-LOCAL-028, DZ-LOCAL-032, DZ-LOCAL-061, DZ-LOCAL-066, DZ-LOCAL-098, DZ-LOCAL-100, DZ-LOCAL-104, DZ-LOCAL-121, DZ-LOCAL-135, DZ-LOCAL-136, DZ-LOCAL-137, DZ-LOCAL-138, DZ-LOCAL-146, DZ-LOCAL-163
+
+**DZ-INV-06 · DZ-CHAIN-06**
+
+DZ-LOCAL-025, DZ-LOCAL-035, DZ-LOCAL-036, DZ-LOCAL-037, DZ-LOCAL-038, DZ-LOCAL-041, DZ-LOCAL-043, DZ-LOCAL-050, DZ-LOCAL-078, DZ-LOCAL-083, DZ-LOCAL-084, DZ-LOCAL-105, DZ-LOCAL-110, DZ-LOCAL-123, DZ-LOCAL-148, DZ-LOCAL-155
+
+**DZ-INV-08 · DZ-CHAIN-08**
+
+DZ-LOCAL-009, DZ-LOCAL-012, DZ-LOCAL-014, DZ-LOCAL-019, DZ-LOCAL-049, DZ-LOCAL-070, DZ-LOCAL-089, DZ-LOCAL-097, DZ-LOCAL-107, DZ-LOCAL-108, DZ-LOCAL-120, DZ-LOCAL-122, DZ-LOCAL-153, DZ-LOCAL-169, DZ-LOCAL-172
+
+**DZ-INV-09 · DZ-CHAIN-09**
+
+DZ-LOCAL-005, DZ-LOCAL-006, DZ-LOCAL-014, DZ-LOCAL-022, DZ-LOCAL-049, DZ-LOCAL-064, DZ-LOCAL-069, DZ-LOCAL-087, DZ-LOCAL-112, DZ-LOCAL-113, DZ-LOCAL-121, DZ-LOCAL-125, DZ-LOCAL-130, DZ-LOCAL-131, DZ-LOCAL-132, DZ-LOCAL-151, DZ-LOCAL-167
+
+**DZ-INV-11 · DZ-CHAIN-11**
+
+DZ-LOCAL-039, DZ-LOCAL-045, DZ-LOCAL-053, DZ-LOCAL-096, DZ-LOCAL-121, DZ-LOCAL-123, DZ-LOCAL-124, DZ-LOCAL-142, DZ-LOCAL-143, DZ-LOCAL-147, DZ-LOCAL-148, DZ-LOCAL-167
+
+**DZ-INV-12 · DZ-CHAIN-12**
+
+DZ-LOCAL-009, DZ-LOCAL-011, DZ-LOCAL-014, DZ-LOCAL-019, DZ-LOCAL-071, DZ-LOCAL-094, DZ-LOCAL-095, DZ-LOCAL-097, DZ-LOCAL-103, DZ-LOCAL-107, DZ-LOCAL-120, DZ-LOCAL-153, DZ-LOCAL-170, DZ-LOCAL-173
+
+**DZ-INV-14 · DZ-CHAIN-14**
+
+DZ-LOCAL-006, DZ-LOCAL-021, DZ-LOCAL-029, DZ-LOCAL-031, DZ-LOCAL-044, DZ-LOCAL-048, DZ-LOCAL-062, DZ-LOCAL-090, DZ-LOCAL-106, DZ-LOCAL-111, DZ-LOCAL-114, DZ-LOCAL-126, DZ-LOCAL-128, DZ-LOCAL-161, DZ-LOCAL-164
+
+**DZ-INV-15 · DZ-CHAIN-15**
+
+DZ-LOCAL-008, DZ-LOCAL-015, DZ-LOCAL-037, DZ-LOCAL-040, DZ-LOCAL-041, DZ-LOCAL-042, DZ-LOCAL-052, DZ-LOCAL-073, DZ-LOCAL-080, DZ-LOCAL-086, DZ-LOCAL-099, DZ-LOCAL-102, DZ-LOCAL-120, DZ-LOCAL-123, DZ-LOCAL-150, DZ-LOCAL-156, DZ-LOCAL-175, DZ-LOCAL-176
+
+**GM ONLY — END**
+
+
+---
+
+**GM ONLY — BEGIN**
+
+## 2051 settlement quotes — Proposed
+
+- **Reference Only** — Yes
+- **Stock Guaranteed** — No
+- **Universal Exchange Rate** — None
+- **Base Points** — Abstract authoring effort/value bands, not currency or a convertible asset. Legacy bands use relative Core price brackets only to approximate complexity; no USD exchange rate.
+- **Local Quote** — ceil(basePoints * settlement category factor / 100 * localScale), in the settlement's integer accounting units; minimum 1. Supplier-specific changes require merchant agreement.
+- **Barter Quote** — ceil(basePoints * settlement category factor / 100 * 16 / barter tender basePoints), minimum 1, in ounces of the named tender, except clean water measured in fluid ounces (32 per US qt). For water use 32 in place of 16. This is one proposed merchant asking quote, not a general commodity exchange rate. Confirm tender condition and merchant consent. If the item is itself the reference tender, suppress the calculated quotation; require a separately negotiated alternative item or labor agreement.
+- **Lot Hold** — Defined reference lots require GM verification of actual contents, compatibility, grade and condition before a binding quote; unspecified variants require a new explicit quote. Exceptional legacy goods require GM authorization.
+- **Conditions** — Confirm condition, actual stock, access and both parties' consent; no automatic transactions. Labor and foreign currency require separately negotiated explicit terms.
+- **Same Tender Hold** — No automatic same-item barter quotation; no implied conversion or arbitrage. Alternative tender requires explicit GM/merchant quote.
+- **Pricing Class** — Settlement pricing classification (author-approved 2026-12-10, RF-106). Pricing class is the only authority for choosing a settlement factor; the functional category field is unchanged and serves its other users. Ordered tests on the item as sold, first match wins, one class and one factor per item: water = drinkable water sold by volume; food = items people eat or drink (including salt, vinegar and edible oil) plus planting stock, animal feed and hay; materials = unworked or bulk wood, metal or fuel stock and bulk mineral filter media; general = everything else. An economic class only: it decides no eligibility for consumption, nutrition, crafting, equipment use or production.
+- **Reference Price** — Reference BVU price of a non-food conditional_reference item = basePoints / 4 (K=4, author-approved 2026-12-10); food reference prices are unchanged (also basePoints / 4); an explicitly established BVU price is never overwritten. GM-quoted items (exceptional_gm_quote, defined_lot_gm_quote) carry the merchant's price and take no settlement factor.
+
+### Local pricing records
+
+| Item | Sale unit | Category | Pricing class | Base points | Quote | Pricing GM review | Channel GM review |
+|---|---|---|---|---|---|---|---|
+| DZ-LOCAL-001 | lb | food | food | 3 | conditional reference | No | Yes |
+| DZ-LOCAL-002 | lot of 1 fl oz | general | general | 8 | defined lot gm quote | Yes | Yes |
+| DZ-LOCAL-003 | lot of 10 each | general | general | 8 | defined lot gm quote | Yes | Yes |
+| DZ-LOCAL-004 | each | general | general | 2 | conditional reference | No | Yes |
+| DZ-LOCAL-005 | each (capacity specified) | general | general | 32 | conditional reference | Yes | Yes |
+| DZ-LOCAL-006 | lot of 4 each | general | general | 20 | defined lot gm quote | Yes | Yes |
+| DZ-LOCAL-007 | oz | food | food | 5 | conditional reference | No | Yes |
+| DZ-LOCAL-008 | each | general | general | 32 | conditional reference | No | Yes |
+| DZ-LOCAL-009 | each | general | general | 12 | conditional reference | No | Yes |
+| DZ-LOCAL-010 | lot of 1 kit | general | general | 18 | defined lot gm quote | Yes | Yes |
+| DZ-LOCAL-011 | each | materials | materials | 12 | conditional reference | No | Yes |
+| DZ-LOCAL-012 | each | general | general | 18 | conditional reference | No | Yes |
+| DZ-LOCAL-013 | oz | food | food | 5 | conditional reference | No | Yes |
+| DZ-LOCAL-014 | ft | general | general | 3 | conditional reference | No | Yes |
+| DZ-LOCAL-015 | each | general | general | 10 | conditional reference | No | Yes |
+| DZ-LOCAL-016 | each | general | general | 2 | conditional reference | No | Yes |
+| DZ-LOCAL-017 | oz | food | food | 5 | conditional reference | No | Yes |
+| DZ-LOCAL-018 | lb | food | food | 3 | conditional reference | No | Yes |
+| DZ-LOCAL-019 | ft | general | general | 2 | conditional reference | No | Yes |
+| DZ-LOCAL-020 | each | water | general | 18 | conditional reference | No | Yes |
+| DZ-LOCAL-021 | each | general | general | 8 | conditional reference | No | Yes |
+| DZ-LOCAL-022 | ft | general | general | 8 | conditional reference | No | Yes |
+| DZ-LOCAL-023 | lb | materials | materials | 4 | conditional reference | No | Yes |
+| DZ-LOCAL-024 | lb | water | materials | 7 | conditional reference | No | Yes |
+| DZ-LOCAL-025 | ft | food | general | 2 | conditional reference | No | Yes |
+| DZ-LOCAL-026 | each | general | general | 2 | conditional reference | No | Yes |
+| DZ-LOCAL-027 | US qt | water | water | 2 | conditional reference | No | Yes |
+| DZ-LOCAL-028 | lb | general | general | 1 | conditional reference | No | Yes |
+| DZ-LOCAL-029 | lot of 5 each | general | general | 10 | defined lot gm quote | Yes | Yes |
+| DZ-LOCAL-031 | ft | materials | materials | 4 | conditional reference | Yes | Yes |
+| DZ-LOCAL-032 | oz | food | food | 4 | conditional reference | No | Yes |
+| DZ-LOCAL-033 | lb | food | food | 4 | conditional reference | No | Yes |
+| DZ-LOCAL-034 | each (capacity specified) | general | general | 12 | conditional reference | Yes | Yes |
+| DZ-LOCAL-035 | each (capacity specified) | general | general | 12 | conditional reference | Yes | Yes |
+| DZ-LOCAL-036 | lb | food | food | 9 | conditional reference | No | Yes |
+| DZ-LOCAL-037 | lb | food | food | 5 | conditional reference | No | Yes |
+| DZ-LOCAL-038 | lb | food | food | 12 | conditional reference | No | Yes |
+| DZ-LOCAL-039 | lb | food | food | 10 | conditional reference | No | Yes |
+| DZ-LOCAL-040 | lot of 1 lb | food | food | 8 | defined lot gm quote | Yes | Yes |
+| DZ-LOCAL-041 | lot of 1 lb | food | food | 10 | defined lot gm quote | Yes | Yes |
+| DZ-LOCAL-042 | lb | food | food | 14 | conditional reference | No | Yes |
+| DZ-LOCAL-043 | lb | food | food | 5 | conditional reference | No | Yes |
+| DZ-LOCAL-044 | lot of 1 each | general | general | 18 | defined lot gm quote | Yes | Yes |
+| DZ-LOCAL-045 | each | general | general | 24 | conditional reference | No | Yes |
+| DZ-LOCAL-046 | dozen | food | food | 8 | conditional reference | No | Yes |
+| DZ-LOCAL-047 | ft | general | general | 5 | conditional reference | Yes | Yes |
+| DZ-LOCAL-048 | each | general | general | 5 | conditional reference | Yes | Yes |
+| DZ-LOCAL-049 | lot of 10 each | materials | general | 8 | defined lot gm quote | Yes | Yes |
+| DZ-LOCAL-050 | lb | food | food | 5 | conditional reference | No | Yes |
+| DZ-LOCAL-051 | lot of 1 each | water | general | 18 | defined lot gm quote | Yes | Yes |
+| DZ-LOCAL-052 | lb | materials | materials | 1 | conditional reference | No | Yes |
+| DZ-LOCAL-053 | US qt | food | food | 10 | conditional reference | No | Yes |
+| DZ-LOCAL-054 | each | food | general | 2 | conditional reference | No | Yes |
+| DZ-LOCAL-055 | ft | food | general | 1 | conditional reference | No | Yes |
+| DZ-LOCAL-056 | each | food | general | 32 | conditional reference | No | Yes |
+| DZ-LOCAL-057 | each | food | general | 3 | conditional reference | No | Yes |
+| DZ-LOCAL-058 | lb | food | food | 5 | conditional reference | No | Yes |
+| DZ-LOCAL-059 | lb | food | food | 6 | conditional reference | No | Yes |
+| DZ-LOCAL-060 | lb | food | food | 3 | conditional reference | No | Yes |
+| DZ-LOCAL-061 | each | general | general | 2 | conditional reference | No | Yes |
+| DZ-LOCAL-062 | lot of 2 each | general | general | 8 | defined lot gm quote | Yes | Yes |
+| DZ-LOCAL-063 | each (capacity specified) | general | general | 6 | conditional reference | Yes | Yes |
+| DZ-LOCAL-064 | each | general | general | 15 | conditional reference | Yes | Yes |
+| DZ-LOCAL-065 | US qt | food | food | 5 | conditional reference | No | Yes |
+| DZ-LOCAL-066 | lb | food | food | 4 | conditional reference | No | Yes |
+| DZ-LOCAL-067 | lb | water | materials | 1 | conditional reference | No | Yes |
+| DZ-LOCAL-068 | lot of 1 kit | general | general | 24 | defined lot gm quote | Yes | Yes |
+| DZ-LOCAL-069 | lot of 3 each | general | general | 36 | defined lot gm quote | Yes | Yes |
+| DZ-LOCAL-070 | lot of 10 each | materials | general | 12 | defined lot gm quote | Yes | Yes |
+| DZ-LOCAL-071 | lot of 20 each | general | general | 10 | defined lot gm quote | Yes | Yes |
+| DZ-LOCAL-072 | each | general | general | 4 | conditional reference | No | Yes |
+| DZ-LOCAL-073 | each | food | food | 4 | conditional reference | No | Yes |
+| DZ-LOCAL-074 | lb | food | food | 10 | conditional reference | No | Yes |
+| DZ-LOCAL-075 | lb | food | food | 1 | conditional reference | No | Yes |
+| DZ-LOCAL-076 | lot of 1 package | general | general | 8 | defined lot gm quote | Yes | Yes |
+| DZ-LOCAL-077 | each | general | general | 6 | conditional reference | No | Yes |
+| DZ-LOCAL-078 | lb | food | food | 10 | conditional reference | No | Yes |
+| DZ-LOCAL-079 | lot of 5 each | general | general | 8 | defined lot gm quote | Yes | Yes |
+| DZ-LOCAL-080 | lot of 1 set | general | general | 65 | defined lot gm quote | Yes | Yes |
+| DZ-LOCAL-081 | lot of 4 each | general | general | 8 | defined lot gm quote | Yes | Yes |
+| DZ-LOCAL-082 | lb | materials | materials | 6 | conditional reference | No | Yes |
+| DZ-LOCAL-083 | each | food | food | 8 | conditional reference | No | Yes |
+| DZ-LOCAL-084 | each | general | general | 2 | conditional reference | Yes | Yes |
+| DZ-LOCAL-085 | each | general | general | 12 | conditional reference | No | Yes |
+| DZ-LOCAL-086 | pair | general | general | 70 | conditional reference | No | Yes |
+| DZ-LOCAL-087 | lb | general | general | 5 | conditional reference | No | Yes |
+| DZ-LOCAL-088 | each | general | general | 3 | conditional reference | No | Yes |
+| DZ-LOCAL-089 | ft | general | general | 4 | conditional reference | No | Yes |
+| DZ-LOCAL-090 | lot of 2 each | general | general | 20 | defined lot gm quote | Yes | Yes |
+| DZ-LOCAL-091 | lot of 1 kit | general | general | 24 | defined lot gm quote | Yes | Yes |
+| DZ-LOCAL-092 | each | general | general | 14 | conditional reference | No | Yes |
+| DZ-LOCAL-093 | lot of 1 kit | general | general | 8 | defined lot gm quote | Yes | Yes |
+| DZ-LOCAL-094 | ft | general | general | 1 | conditional reference | No | Yes |
+| DZ-LOCAL-095 | lot of 1 each | general | general | 24 | defined lot gm quote | Yes | Yes |
+| DZ-LOCAL-096 | ft | general | general | 4 | conditional reference | No | Yes |
+| DZ-LOCAL-097 | each | general | general | 20 | conditional reference | No | Yes |
+| DZ-LOCAL-098 | oz | food | food | 4 | conditional reference | No | Yes |
+| DZ-LOCAL-099 | lb | food | food | 4 | conditional reference | No | Yes |
+| DZ-LOCAL-100 | oz | food | food | 5 | conditional reference | No | Yes |
+| DZ-LOCAL-101 | lb | food | food | 3 | conditional reference | No | Yes |
+| DZ-LOCAL-102 | each | general | general | 6 | conditional reference | No | Yes |
+| DZ-LOCAL-103 | each | general | general | 16 | conditional reference | No | Yes |
+| DZ-LOCAL-104 | oz | food | food | 5 | conditional reference | No | Yes |
+| DZ-LOCAL-105 | lb | food | food | 5 | conditional reference | No | Yes |
+| DZ-LOCAL-106 | lot of 4 each | general | general | 14 | defined lot gm quote | Yes | Yes |
+| DZ-LOCAL-107 | lb | general | general | 8 | conditional reference | No | Yes |
+| DZ-LOCAL-108 | board or timber piece (dimensions specified) | materials | materials | 10 | conditional reference | Yes | Yes |
+| DZ-LOCAL-109 | lb | food | food | 3 | conditional reference | No | Yes |
+| DZ-LOCAL-110 | lb | food | food | 8 | conditional reference | No | Yes |
+| DZ-LOCAL-111 | each | general | general | 12 | conditional reference | No | Yes |
+| DZ-LOCAL-113 | board or timber piece (dimensions specified) | materials | materials | 8 | conditional reference | Yes | Yes |
+| DZ-LOCAL-114 | lb | materials | materials | 4 | conditional reference | Yes | Yes |
+| DZ-LOCAL-115 | board or timber piece (dimensions specified) | materials | materials | 8 | conditional reference | Yes | Yes |
+| DZ-LOCAL-116 | lot of 1 lb | general | general | 8 | defined lot gm quote | Yes | Yes |
+| DZ-LOCAL-117 | lot of 1 each | general | general | 12 | defined lot gm quote | Yes | Yes |
+| DZ-LOCAL-118 | lot of 1 each | general | general | 24 | defined lot gm quote | Yes | Yes |
+| DZ-LOCAL-119 | each | general | general | 8 | conditional reference | No | Yes |
+| DZ-LOCAL-120 | ft | general | general | 2 | conditional reference | No | Yes |
+| DZ-LOCAL-121 | each | general | general | 5 | conditional reference | No | Yes |
+| DZ-LOCAL-122 | ft | general | general | 5 | conditional reference | No | Yes |
+| DZ-LOCAL-123 | lb | food | food | 5 | conditional reference | No | Yes |
+| DZ-LOCAL-124 | lb | food | food | 10 | conditional reference | No | Yes |
+| DZ-LOCAL-125 | lot of 2 each | general | general | 14 | defined lot gm quote | Yes | Yes |
+| DZ-LOCAL-126 | lot of 5 each | general | general | 10 | defined lot gm quote | Yes | Yes |
+| DZ-LOCAL-127 | lot of 2 each | general | general | 8 | defined lot gm quote | Yes | Yes |
+| DZ-LOCAL-128 | lot of 2 each | general | general | 10 | defined lot gm quote | Yes | Yes |
+| DZ-LOCAL-129 | lb | water | materials | 1 | conditional reference | No | Yes |
+| DZ-LOCAL-130 | lb | materials | materials | 8 | conditional reference | Yes | Yes |
+| DZ-LOCAL-131 | lb | materials | materials | 12 | conditional reference | Yes | Yes |
+| DZ-LOCAL-132 | lb | materials | materials | 4 | conditional reference | Yes | Yes |
+| DZ-LOCAL-133 | lb | materials | materials | 4 | conditional reference | Yes | Yes |
+| DZ-LOCAL-134 | lb | materials | materials | 5 | conditional reference | Yes | Yes |
+| DZ-LOCAL-135 | lb | food | food | 5 | conditional reference | No | Yes |
+| DZ-LOCAL-136 | each | food | general | 5 | conditional reference | No | Yes |
+| DZ-LOCAL-137 | each | food | general | 8 | conditional reference | No | Yes |
+| DZ-LOCAL-138 | lot of 1 oz | food | food | 5 | defined lot gm quote | Yes | Yes |
+| DZ-LOCAL-139 | each | general | general | 2 | conditional reference | No | Yes |
+| DZ-LOCAL-140 | lb | food | food | 7 | conditional reference | No | Yes |
+| DZ-LOCAL-141 | each | general | general | 24 | conditional reference | No | Yes |
+| DZ-LOCAL-142 | lb | food | food | 11 | conditional reference | No | Yes |
+| DZ-LOCAL-143 | lb | materials | materials | 2 | conditional reference | No | Yes |
+| DZ-LOCAL-144 | each | general | general | 4 | conditional reference | No | Yes |
+| DZ-LOCAL-145 | lot of 1 each | general | general | 18 | defined lot gm quote | Yes | Yes |
+| DZ-LOCAL-146 | oz | food | food | 5 | conditional reference | No | Yes |
+| DZ-LOCAL-148 | each (capacity specified) | general | general | 6 | conditional reference | Yes | Yes |
+| DZ-LOCAL-149 | lb | general | general | 1 | conditional reference | No | Yes |
+| DZ-LOCAL-150 | each | general | general | 3 | conditional reference | No | Yes |
+| DZ-LOCAL-151 | each | general | general | 28 | conditional reference | No | Yes |
+| DZ-LOCAL-152 | ft | general | general | 1 | conditional reference | No | Yes |
+| DZ-LOCAL-153 | board or timber piece (dimensions specified) | materials | materials | 12 | conditional reference | Yes | Yes |
+| DZ-LOCAL-154 | lot of 20 each | general | general | 5 | defined lot gm quote | Yes | Yes |
+| DZ-LOCAL-155 | US qt | food | food | 5 | conditional reference | No | Yes |
+| DZ-LOCAL-156 | each | general | general | 6 | conditional reference | No | Yes |
+| DZ-LOCAL-157 | each | general | general | 12 | conditional reference | No | Yes |
+| DZ-LOCAL-158 | each (capacity specified) | water | general | 35 | conditional reference | Yes | Yes |
+| DZ-LOCAL-159 | lot of 1 each | water | general | 12 | defined lot gm quote | Yes | Yes |
+| DZ-LOCAL-160 | lot of 1 each | water | general | 28 | defined lot gm quote | Yes | Yes |
+| DZ-LOCAL-161 | each | water | general | 20 | conditional reference | No | Yes |
+| DZ-LOCAL-162 | lb | food | food | 4 | conditional reference | No | Yes |
+| DZ-LOCAL-163 | oz | food | food | 4 | conditional reference | No | Yes |
+| DZ-LOCAL-164 | ft | materials | materials | 2 | conditional reference | Yes | Yes |
+| DZ-LOCAL-165 | each (capacity specified) | materials | general | 30 | conditional reference | Yes | Yes |
+| DZ-LOCAL-166 | each (capacity specified) | materials | general | 8 | conditional reference | Yes | Yes |
+| DZ-LOCAL-167 | each (capacity specified) | materials | general | 12 | conditional reference | Yes | Yes |
+| DZ-LOCAL-168 | each | materials | general | 5 | conditional reference | No | Yes |
+| DZ-LOCAL-169 | each | materials | general | 16 | conditional reference | No | Yes |
+| DZ-LOCAL-170 | each | materials | general | 1 | conditional reference | No | Yes |
+| DZ-LOCAL-171 | board or timber piece (dimensions specified) | materials | materials | 10 | conditional reference | Yes | Yes |
+| DZ-LOCAL-172 | each | materials | general | 3 | conditional reference | No | Yes |
+| DZ-LOCAL-173 | each | materials | general | 18 | conditional reference | No | Yes |
+| DZ-LOCAL-174 | lb | general | general | 8 | conditional reference | No | Yes |
+| DZ-LOCAL-175 | each | general | general | 40 | conditional reference | No | Yes |
+| DZ-LOCAL-176 | pair | general | general | 10 | conditional reference | No | Yes |
+
+### Settlement factors and coverage
+
+| Settlement | Currency | Scale | Food | Water | Materials | General | Tender | Distinct items | Branches |
+|---|---|---|---|---|---|---|---|---|---|
+| DZ-SET-001 | DZ-CUR-001 | 2 | 115 | 115 | 85 | 110 | — | 714 | 5 |
+| DZ-SET-002 | DZ-CUR-002 | 1 | 85 | 115 | 115 | 110 | — | 707 | 4 |
+| DZ-SET-003 | DZ-CUR-003 | 3 | 115 | 115 | 115 | 95 | — | 631 | 5 |
+| DZ-SET-004 | — | — | 85 | 115 | 85 | 110 | DZ-LOCAL-039 | 403 | 4 |
+| DZ-SET-005 | DZ-CUR-005 | 3 | 115 | 115 | 85 | 110 | — | 651 | 4 |
+| DZ-SET-006 | DZ-CUR-006 | 2 | 85 | 115 | 115 | 95 | — | 609 | 6 |
+| DZ-SET-007 | DZ-CUR-007 | 1 | 85 | 115 | 115 | 110 | — | 453 | 4 |
+| DZ-SET-008 | DZ-CUR-008 | 3 | 85 | 115 | 115 | 110 | — | 717 | 5 |
+| DZ-SET-009 | DZ-CUR-009 | 3 | 115 | 75 | 115 | 110 | — | 288 | 3 |
+| DZ-SET-010 | DZ-CUR-010 | 2 | 115 | 115 | 85 | 110 | — | 717 | 5 |
+| DZ-SET-011 | — | — | 115 | 115 | 85 | 110 | DZ-LOCAL-023 | 641 | 3 |
+| DZ-SET-012 | — | — | 115 | 75 | 115 | 110 | DZ-LOCAL-123 | 515 | 3 |
+| DZ-SET-013 | DZ-CUR-013 | 3 | 115 | 115 | 115 | 95 | — | 568 | 4 |
+| DZ-SET-014 | — | — | 115 | 115 | 85 | 110 | DZ-LOCAL-023 | 641 | 3 |
+| DZ-SET-015 | DZ-CUR-015 | 2 | 115 | 115 | 115 | 110 | — | 637 | 4 |
+| DZ-SET-016 | — | — | 85 | 115 | 85 | 110 | DZ-LOCAL-039 | 488 | 4 |
+| DZ-SET-017 | DZ-CUR-017 | 3 | 115 | 75 | 115 | 110 | — | 288 | 3 |
+| DZ-SET-018 | DZ-CUR-018 | 1 | 85 | 115 | 115 | 110 | — | 516 | 4 |
+| DZ-SET-019 | DZ-CUR-019 | 3 | 115 | 115 | 115 | 110 | — | 597 | 4 |
+| DZ-SET-020 | DZ-CUR-020 | 1 | 115 | 115 | 115 | 110 | — | 598 | 3 |
+| DZ-SET-021 | — | — | 85 | 115 | 85 | 110 | DZ-LOCAL-039 | 390 | 4 |
+| DZ-SET-022 | DZ-CUR-022 | 3 | 115 | 75 | 115 | 95 | — | 402 | 3 |
+| DZ-SET-023 | DZ-CUR-023 | 3 | 85 | 115 | 115 | 95 | — | 646 | 4 |
+| DZ-SET-024 | — | — | 115 | 115 | 85 | 95 | DZ-LOCAL-023 | 521 | 3 |
+| DZ-SET-025 | DZ-CUR-025 | 3 | 115 | 115 | 115 | 95 | — | 632 | 4 |
+| DZ-SET-026 | — | — | 85 | 115 | 115 | 95 | DZ-LOCAL-066 | 664 | 3 |
+| DZ-SET-027 | DZ-CUR-027 | 1 | 85 | 75 | 115 | 110 | — | 379 | 3 |
+| DZ-SET-028 | DZ-CUR-028 | 2 | 115 | 75 | 85 | 110 | — | 288 | 3 |
+| DZ-SET-029 | DZ-CUR-029 | 2 | 85 | 115 | 85 | 110 | — | 695 | 3 |
+| DZ-SET-030 | DZ-CUR-030 | 1 | 85 | 115 | 115 | 95 | — | 611 | 4 |
+| DZ-SET-031 | — | — | 85 | 115 | 115 | 110 | DZ-LOCAL-039 | 390 | 4 |
+| DZ-SET-032 | DZ-CUR-032 | 3 | 115 | 115 | 85 | 110 | — | 637 | 3 |
+| DZ-SET-033 | DZ-CUR-033 | 1 | 85 | 115 | 115 | 95 | — | 302 | 4 |
+| DZ-SET-034 | DZ-CUR-034 | 2 | 115 | 75 | 115 | 110 | — | 288 | 3 |
+| DZ-SET-035 | — | — | 85 | 115 | 85 | 110 | DZ-LOCAL-039 | 411 | 4 |
+| DZ-SET-036 | DZ-CUR-036 | 3 | 115 | 115 | 115 | 95 | — | 578 | 4 |
+| DZ-SET-037 | DZ-CUR-037 | 2 | 115 | 115 | 85 | 110 | — | 647 | 4 |
+| DZ-SET-038 | — | — | 115 | 115 | 85 | 110 | DZ-LOCAL-023 | 641 | 3 |
+| DZ-SET-039 | — | — | 85 | 115 | 85 | 110 | DZ-LOCAL-039 | 488 | 4 |
+| DZ-SET-040 | DZ-CUR-040 | 2 | 115 | 75 | 85 | 110 | — | 644 | 4 |
+| DZ-SET-041 | DZ-CUR-041 | 1 | 85 | 115 | 115 | 110 | — | 239 | 3 |
+| DZ-SET-042 | DZ-CUR-042 | 3 | 115 | 115 | 85 | 110 | — | 517 | 3 |
+| DZ-SET-043 | — | — | 85 | 115 | 115 | 110 | DZ-LOCAL-066 | 664 | 3 |
+| DZ-SET-044 | — | — | 85 | 115 | 115 | 110 | DZ-LOCAL-039 | 254 | 3 |
+| DZ-SET-045 | DZ-CUR-045 | 3 | 115 | 115 | 85 | 95 | — | 651 | 4 |
+| DZ-SET-046 | DZ-CUR-046 | 3 | 115 | 75 | 115 | 110 | — | 288 | 3 |
+| DZ-SET-047 | DZ-CUR-047 | 1 | 85 | 75 | 115 | 110 | — | 379 | 3 |
+| DZ-SET-048 | — | — | 115 | 115 | 115 | 95 | DZ-LOCAL-123 | 618 | 3 |
+| DZ-SET-049 | DZ-CUR-049 | 1 | 85 | 75 | 115 | 95 | — | 390 | 4 |
+| DZ-SET-050 | DZ-CUR-050 | 3 | 115 | 75 | 115 | 110 | — | 492 | 3 |
+| DZ-SET-051 | DZ-CUR-051 | 1 | 85 | 115 | 85 | 95 | — | 453 | 4 |
+| DZ-SET-052 | DZ-CUR-052 | 3 | 115 | 115 | 85 | 95 | — | 597 | 4 |
+| DZ-SET-053 | DZ-CUR-053 | 2 | 115 | 75 | 115 | 110 | — | 290 | 3 |
+| DZ-SET-054 | — | — | 85 | 115 | 85 | 110 | DZ-LOCAL-039 | 390 | 4 |
+| DZ-SET-055 | DZ-CUR-055 | 3 | 115 | 115 | 85 | 110 | — | 660 | 5 |
+| DZ-SET-056 | DZ-CUR-056 | 1 | 85 | 75 | 115 | 110 | — | 379 | 3 |
+| DZ-SET-057 | DZ-CUR-057 | 3 | 115 | 75 | 115 | 110 | — | 288 | 3 |
+| DZ-SET-058 | — | — | 115 | 115 | 85 | 95 | DZ-LOCAL-123 | 637 | 3 |
+| DZ-SET-059 | DZ-CUR-059 | 3 | 85 | 115 | 115 | 95 | — | 603 | 4 |
+| DZ-SET-060 | DZ-CUR-060 | 3 | 115 | 115 | 115 | 95 | — | 633 | 4 |
+| DZ-SET-061 | DZ-CUR-061 | 1 | 85 | 115 | 115 | 95 | — | 239 | 3 |
+| DZ-SET-062 | DZ-CUR-062 | 2 | 115 | 75 | 115 | 110 | — | 492 | 3 |
+| DZ-SET-063 | DZ-CUR-063 | 1 | 85 | 75 | 115 | 110 | — | 444 | 4 |
+| DZ-SET-064 | DZ-CUR-064 | 1 | 85 | 115 | 115 | 110 | — | 611 | 4 |
+| DZ-SET-065 | — | — | 85 | 115 | 115 | 95 | DZ-LOCAL-066 | 664 | 3 |
+| DZ-SET-066 | DZ-CUR-066 | 1 | 85 | 115 | 115 | 110 | — | 288 | 4 |
+| DZ-SET-067 | DZ-CUR-067 | 3 | 85 | 115 | 115 | 110 | — | 588 | 3 |
+| DZ-SET-068 | DZ-CUR-068 | 2 | 115 | 75 | 85 | 110 | — | 644 | 4 |
+| DZ-SET-069 | — | — | 85 | 115 | 115 | 110 | DZ-LOCAL-039 | 390 | 4 |
+| DZ-SET-070 | DZ-CUR-070 | 2 | 115 | 115 | 85 | 110 | — | 647 | 4 |
+| DZ-SET-071 | DZ-CUR-071 | 1 | 85 | 115 | 115 | 110 | — | 239 | 3 |
+| DZ-SET-072 | — | — | 115 | 115 | 85 | 110 | DZ-LOCAL-023 | 641 | 3 |
+| DZ-SET-073 | DZ-CUR-073 | 3 | 115 | 115 | 85 | 95 | — | 597 | 4 |
+| DZ-SET-074 | DZ-CUR-074 | 3 | 115 | 75 | 115 | 110 | — | 402 | 3 |
+| DZ-SET-075 | — | — | 115 | 75 | 115 | 95 | DZ-LOCAL-174 | 539 | 3 |
+| DZ-SET-076 | DZ-CUR-076 | 1 | 85 | 115 | 115 | 95 | — | 611 | 4 |
+| DZ-SET-077 | — | — | 115 | 115 | 85 | 110 | DZ-LOCAL-023 | 641 | 3 |
+| DZ-SET-078 | — | — | 85 | 115 | 85 | 110 | DZ-LOCAL-039 | 390 | 4 |
+
+### Negotiated barter holds
+
+| Branch | Item |
+|---|---|
+| DZ-BR-004-10 | DZ-LOCAL-039 |
+| DZ-BR-004-11 | DZ-LOCAL-039 |
+| DZ-BR-011-13 | DZ-LOCAL-023 |
+| DZ-BR-011-01 | DZ-LOCAL-023 |
+| DZ-BR-012-15 | DZ-LOCAL-123 |
+| DZ-BR-014-13 | DZ-LOCAL-023 |
+| DZ-BR-014-01 | DZ-LOCAL-023 |
+| DZ-BR-016-10 | DZ-LOCAL-039 |
+| DZ-BR-016-11 | DZ-LOCAL-039 |
+| DZ-BR-021-10 | DZ-LOCAL-039 |
+| DZ-BR-021-11 | DZ-LOCAL-039 |
+| DZ-BR-024-13 | DZ-LOCAL-023 |
+| DZ-BR-026-04 | DZ-LOCAL-066 |
+| DZ-BR-031-10 | DZ-LOCAL-039 |
+| DZ-BR-031-11 | DZ-LOCAL-039 |
+| DZ-BR-035-10 | DZ-LOCAL-039 |
+| DZ-BR-035-11 | DZ-LOCAL-039 |
+| DZ-BR-035-07 | DZ-LOCAL-039 |
+| DZ-BR-038-13 | DZ-LOCAL-023 |
+| DZ-BR-038-01 | DZ-LOCAL-023 |
+| DZ-BR-039-10 | DZ-LOCAL-039 |
+| DZ-BR-039-11 | DZ-LOCAL-039 |
+| DZ-BR-043-04 | DZ-LOCAL-066 |
+| DZ-BR-044-10 | DZ-LOCAL-039 |
+| DZ-BR-044-11 | DZ-LOCAL-039 |
+| DZ-BR-044-07 | DZ-LOCAL-039 |
+| DZ-BR-048-15 | DZ-LOCAL-123 |
+| DZ-BR-054-10 | DZ-LOCAL-039 |
+| DZ-BR-054-11 | DZ-LOCAL-039 |
+| DZ-BR-058-15 | DZ-LOCAL-123 |
+| DZ-BR-065-04 | DZ-LOCAL-066 |
+| DZ-BR-069-10 | DZ-LOCAL-039 |
+| DZ-BR-069-11 | DZ-LOCAL-039 |
+| DZ-BR-072-13 | DZ-LOCAL-023 |
+| DZ-BR-072-01 | DZ-LOCAL-023 |
+| DZ-BR-075-04 | DZ-LOCAL-174 |
+| DZ-BR-077-13 | DZ-LOCAL-023 |
+| DZ-BR-077-01 | DZ-LOCAL-023 |
+| DZ-BR-078-10 | DZ-LOCAL-039 |
+| DZ-BR-078-11 | DZ-LOCAL-039 |
+
+### Whole-catalogue counts including legacy products
+
+- **Branch Listings** — 67586
+- **Conditional Quotes** — 67546
+- **Lot Holds** — 0
+- **Local Currency Quotes** — 47794
+- **Barter Quotes** — 19752
+- **Negotiated Barter Holds** — 40
+
+**GM ONLY — END**
+
+
+---
+
+**GM ONLY — BEGIN**
+
+## 2051 legacy goods — Proposed reference only
+
+Use the shared product ID for specifications, package, mass and description. These records do not establish routine retail or available stock. Keep the original package. Pricing and equipment reviews remain separate. Consult the channel rules and branch directory above. The retained master inventory lists are supplemented by the recovered legacy goods and supplier links below.
+
+### SKU-0033 – SKU-0122
+
+| ID | Unit | Archetype | Availability | Source class | Limited salvage | Equipment GM review | Category | Inventory IDs |
+|---|---|---|---|---|---|---|---|---|
+| SKU-0033 | Pocket signalling mirror | EQ-009 | C | finite salvage or exceptional | No | Yes | Communications | DZ-INV-01, DZ-INV-07, DZ-INV-09, DZ-INV-14, DZ-INV-15 |
+| SKU-0034 | Pocket signalling mirror | EQ-009 | C | finite salvage or exceptional | No | Yes | Communications | DZ-INV-01, DZ-INV-07, DZ-INV-09, DZ-INV-14, DZ-INV-15 |
+| SKU-0035 | Pocket signalling mirror | EQ-009 | C | finite salvage or exceptional | No | Yes | Communications | DZ-INV-01, DZ-INV-07, DZ-INV-09, DZ-INV-14, DZ-INV-15 |
+| SKU-0036 | Pocket signalling mirror | EQ-009 | C | finite salvage or exceptional | No | Yes | Communications | DZ-INV-01, DZ-INV-07, DZ-INV-09, DZ-INV-14, DZ-INV-15 |
+| SKU-0037 | Emergency whistle | EQ-010 | C | finite salvage or exceptional | No | Yes | Communications | DZ-INV-01, DZ-INV-07, DZ-INV-09, DZ-INV-14, DZ-INV-15 |
+| SKU-0038 | Emergency whistle | EQ-010 | C | finite salvage or exceptional | No | Yes | Communications | DZ-INV-01, DZ-INV-07, DZ-INV-09, DZ-INV-14, DZ-INV-15 |
+| SKU-0039 | Emergency whistle | EQ-010 | C | finite salvage or exceptional | No | Yes | Communications | DZ-INV-01, DZ-INV-07, DZ-INV-09, DZ-INV-14, DZ-INV-15 |
+| SKU-0040 | Emergency whistle | EQ-010 | C | finite salvage or exceptional | No | Yes | Communications | DZ-INV-01, DZ-INV-07, DZ-INV-09, DZ-INV-14, DZ-INV-15 |
+| SKU-0061 | Empty five-gallon fuel container | EQ-016 | Ra | finite salvage or exceptional | No | Yes | Power | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-09, DZ-INV-14 |
+| SKU-0062 | Empty five-gallon fuel container | EQ-016 | Ra | finite salvage or exceptional | No | Yes | Power | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-09, DZ-INV-14 |
+| SKU-0063 | Empty five-gallon fuel container | EQ-016 | Ra | finite salvage or exceptional | No | Yes | Power | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-09, DZ-INV-14 |
+| SKU-0064 | Empty five-gallon fuel container | EQ-016 | Ra | finite salvage or exceptional | No | Yes | Power | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-09, DZ-INV-14 |
+| SKU-0101 | Empty household oil lamp | EQ-026 | C | finite salvage or exceptional | No | Yes | Lighting | DZ-INV-01, DZ-INV-07, DZ-INV-10, DZ-INV-13, DZ-INV-14, DZ-INV-15 |
+| SKU-0102 | Empty household oil lamp | EQ-026 | C | finite salvage or exceptional | No | Yes | Lighting | DZ-INV-01, DZ-INV-07, DZ-INV-10, DZ-INV-13, DZ-INV-14, DZ-INV-15 |
+| SKU-0103 | Empty household oil lamp | EQ-026 | C | finite salvage or exceptional | No | Yes | Lighting | DZ-INV-01, DZ-INV-07, DZ-INV-10, DZ-INV-13, DZ-INV-14, DZ-INV-15 |
+| SKU-0104 | Empty household oil lamp | EQ-026 | C | finite salvage or exceptional | No | Yes | Lighting | DZ-INV-01, DZ-INV-07, DZ-INV-10, DZ-INV-13, DZ-INV-14, DZ-INV-15 |
+| SKU-0105 | Pack of household candles | EQ-027 | C | finite salvage or exceptional | No | Yes | Lighting | DZ-INV-01, DZ-INV-07, DZ-INV-10, DZ-INV-13, DZ-INV-14, DZ-INV-15 |
+| SKU-0106 | Pack of household candles | EQ-027 | C | finite salvage or exceptional | No | Yes | Lighting | DZ-INV-01, DZ-INV-07, DZ-INV-10, DZ-INV-13, DZ-INV-14, DZ-INV-15 |
+| SKU-0107 | Pack of household candles | EQ-027 | C | finite salvage or exceptional | No | Yes | Lighting | DZ-INV-01, DZ-INV-07, DZ-INV-10, DZ-INV-13, DZ-INV-14, DZ-INV-15 |
+| SKU-0108 | Pack of household candles | EQ-027 | C | finite salvage or exceptional | No | Yes | Lighting | DZ-INV-01, DZ-INV-07, DZ-INV-10, DZ-INV-13, DZ-INV-14, DZ-INV-15 |
+| SKU-0113 | total weight | EQ-029 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0114 | total weight | EQ-029 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0115 | total weight | EQ-029 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0116 | total weight | EQ-029 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0117 | General-purpose hand saw | EQ-030 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0118 | General-purpose hand saw | EQ-030 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0119 | General-purpose hand saw | EQ-030 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0120 | General-purpose hand saw | EQ-030 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0121 | General camp hatchet | EQ-031 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0122 | General camp hatchet | EQ-031 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+
+| ID | Pricing category | Pricing class | Base points | Quote mode | Pricing GM review |
+|---|---|---|---|---|---|
+| SKU-0033 | general | general | 16 | exceptional gm quote | Yes |
+| SKU-0034 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0035 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0036 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0037 | general | general | 16 | exceptional gm quote | Yes |
+| SKU-0038 | general | general | 16 | exceptional gm quote | Yes |
+| SKU-0039 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0040 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0061 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0062 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0063 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0064 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0101 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0102 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0103 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0104 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0105 | general | general | 16 | exceptional gm quote | Yes |
+| SKU-0106 | general | general | 16 | exceptional gm quote | Yes |
+| SKU-0107 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0108 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0113 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0114 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0115 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0116 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0117 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0118 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0119 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0120 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0121 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0122 | general | general | 40 | exceptional gm quote | Yes |
+
+### SKU-0123 – SKU-0172
+
+| ID | Unit | Archetype | Availability | Source class | Limited salvage | Equipment GM review | Category | Inventory IDs |
+|---|---|---|---|---|---|---|---|---|
+| SKU-0123 | General camp hatchet | EQ-031 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0124 | General camp hatchet | EQ-031 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0125 | Full-size axe | EQ-032 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0126 | Full-size axe | EQ-032 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0127 | Full-size axe | EQ-032 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0128 | Full-size axe | EQ-032 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0129 | Full-size shovel | EQ-033 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0130 | Full-size shovel | EQ-033 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0131 | Full-size shovel | EQ-033 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0132 | Full-size shovel | EQ-033 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0137 | Three-piece pliers set | EQ-035 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0138 | Three-piece pliers set | EQ-035 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0139 | Three-piece pliers set | EQ-035 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0140 | Three-piece pliers set | EQ-035 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0141 | General mechanic socket and wrench set | EQ-036 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0142 | General mechanic socket and wrench set | EQ-036 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0143 | General mechanic socket and wrench set | EQ-036 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0144 | General mechanic socket and wrench set | EQ-036 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0145 | Assorted screwdrivers | EQ-037 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0146 | Assorted screwdrivers | EQ-037 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0147 | Assorted screwdrivers | EQ-037 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0148 | Assorted screwdrivers | EQ-037 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0161 | Manual drill and assorted bits | EQ-041 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0162 | Manual drill and assorted bits | EQ-041 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0163 | Manual drill and assorted bits | EQ-041 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0164 | Manual drill and assorted bits | EQ-041 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0169 | General bolt cutters | EQ-043 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0170 | General bolt cutters | EQ-043 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0171 | General bolt cutters | EQ-043 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0172 | General bolt cutters | EQ-043 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+
+| ID | Pricing category | Pricing class | Base points | Quote mode | Pricing GM review |
+|---|---|---|---|---|---|
+| SKU-0123 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0124 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0125 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0126 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0127 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0128 | general | general | 100 | exceptional gm quote | Yes |
+| SKU-0129 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0130 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0131 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0132 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0137 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0138 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0139 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0140 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0141 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0142 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0143 | general | general | 100 | exceptional gm quote | Yes |
+| SKU-0144 | general | general | 100 | exceptional gm quote | Yes |
+| SKU-0145 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0146 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0147 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0148 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0161 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0162 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0163 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0164 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0169 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0170 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0171 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0172 | general | general | 64 | exceptional gm quote | Yes |
+
+### SKU-0173 – SKU-0218
+
+| ID | Unit | Archetype | Availability | Source class | Limited salvage | Equipment GM review | Category | Inventory IDs |
+|---|---|---|---|---|---|---|---|---|
+| SKU-0173 | Tape measure and spirit level | EQ-044 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0174 | Tape measure and spirit level | EQ-044 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0175 | Tape measure and spirit level | EQ-044 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0176 | Tape measure and spirit level | EQ-044 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0177 | Approximately 50 ft utility rope | EQ-045 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0178 | Approximately 50 ft utility rope | EQ-045 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0179 | Approximately 50 ft utility rope | EQ-045 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0180 | Approximately 50 ft utility rope | EQ-045 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0181 | One tape roll and assorted ties | EQ-046 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0182 | One tape roll and assorted ties | EQ-046 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0183 | One tape roll and assorted ties | EQ-046 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0184 | One tape roll and assorted ties | EQ-046 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0185 | General utility tarp | EQ-047 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0186 | General utility tarp | EQ-047 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0187 | General utility tarp | EQ-047 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0188 | General utility tarp | EQ-047 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0189 | Pair of work gloves | EQ-048 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0190 | Pair of work gloves | EQ-048 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0191 | Pair of work gloves | EQ-048 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0192 | Pair of work gloves | EQ-048 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0201 | General multitool | EQ-051 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0202 | General multitool | EQ-051 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0203 | General multitool | EQ-051 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0204 | General multitool | EQ-051 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0209 | Loaded general mechanic toolbox | EQ-053 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0210 | Loaded general mechanic toolbox | EQ-053 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0211 | Loaded general mechanic toolbox | EQ-053 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0212 | Loaded general mechanic toolbox | EQ-053 | R | finite salvage or exceptional | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-0217 | General household or field first aid kit | EQ-055 | Ra | finite salvage or exceptional | No | Yes | Medical | DZ-INV-01, DZ-INV-10, DZ-INV-02, DZ-INV-15 |
+| SKU-0218 | General household or field first aid kit | EQ-055 | Ra | finite salvage or exceptional | No | Yes | Medical | DZ-INV-01, DZ-INV-10, DZ-INV-02, DZ-INV-15 |
+
+| ID | Pricing category | Pricing class | Base points | Quote mode | Pricing GM review |
+|---|---|---|---|---|---|
+| SKU-0173 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0174 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0175 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0176 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0177 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0178 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0179 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0180 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0181 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0182 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0183 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0184 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0185 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0186 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0187 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0188 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0189 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0190 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0191 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0192 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0201 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0202 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0203 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0204 | general | general | 100 | exceptional gm quote | Yes |
+| SKU-0209 | general | general | 160 | exceptional gm quote | Yes |
+| SKU-0210 | general | general | 160 | exceptional gm quote | Yes |
+| SKU-0211 | general | general | 250 | exceptional gm quote | Yes |
+| SKU-0212 | general | general | 250 | exceptional gm quote | Yes |
+| SKU-0217 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0218 | general | general | 64 | exceptional gm quote | Yes |
+
+### SKU-0219 – SKU-0268
+
+| ID | Unit | Archetype | Availability | Source class | Limited salvage | Equipment GM review | Category | Inventory IDs |
+|---|---|---|---|---|---|---|---|---|
+| SKU-0219 | General household or field first aid kit | EQ-055 | Ra | finite salvage or exceptional | No | Yes | Medical | DZ-INV-01, DZ-INV-10, DZ-INV-02, DZ-INV-15 |
+| SKU-0220 | General household or field first aid kit | EQ-055 | Ra | finite salvage or exceptional | No | Yes | Medical | DZ-INV-01, DZ-INV-10, DZ-INV-02, DZ-INV-15 |
+| SKU-0225 | Assorted dressings | EQ-057 | Ra | finite salvage or exceptional | No | Yes | Medical | DZ-INV-01, DZ-INV-10, DZ-INV-02, DZ-INV-15 |
+| SKU-0226 | Assorted dressings | EQ-057 | Ra | finite salvage or exceptional | No | Yes | Medical | DZ-INV-01, DZ-INV-10, DZ-INV-02, DZ-INV-15 |
+| SKU-0227 | Assorted dressings | EQ-057 | Ra | finite salvage or exceptional | No | Yes | Medical | DZ-INV-01, DZ-INV-10, DZ-INV-02, DZ-INV-15 |
+| SKU-0228 | Assorted dressings | EQ-057 | Ra | finite salvage or exceptional | No | Yes | Medical | DZ-INV-01, DZ-INV-10, DZ-INV-02, DZ-INV-15 |
+| SKU-0229 | Packaged wound-care supplies | EQ-058 | Ra | finite salvage or exceptional | No | Yes | Medical | DZ-INV-01, DZ-INV-10, DZ-INV-02, DZ-INV-15 |
+| SKU-0230 | Packaged wound-care supplies | EQ-058 | Ra | finite salvage or exceptional | No | Yes | Medical | DZ-INV-01, DZ-INV-10, DZ-INV-02, DZ-INV-15 |
+| SKU-0231 | Packaged wound-care supplies | EQ-058 | Ra | finite salvage or exceptional | No | Yes | Medical | DZ-INV-01, DZ-INV-10, DZ-INV-02, DZ-INV-15 |
+| SKU-0232 | Packaged wound-care supplies | EQ-058 | Ra | finite salvage or exceptional | No | Yes | Medical | DZ-INV-01, DZ-INV-10, DZ-INV-02, DZ-INV-15 |
+| SKU-0233 | Portable splint set | EQ-059 | Ra | finite salvage or exceptional | No | Yes | Medical | DZ-INV-01, DZ-INV-10, DZ-INV-02, DZ-INV-15 |
+| SKU-0234 | Portable splint set | EQ-059 | Ra | finite salvage or exceptional | No | Yes | Medical | DZ-INV-01, DZ-INV-10, DZ-INV-02, DZ-INV-15 |
+| SKU-0235 | Portable splint set | EQ-059 | Ra | finite salvage or exceptional | No | Yes | Medical | DZ-INV-01, DZ-INV-10, DZ-INV-02, DZ-INV-15 |
+| SKU-0236 | Portable splint set | EQ-059 | Ra | finite salvage or exceptional | No | Yes | Medical | DZ-INV-01, DZ-INV-10, DZ-INV-02, DZ-INV-15 |
+| SKU-0237 | Basic assessment instruments | EQ-060 | Ra | finite salvage or exceptional | No | Yes | Medical | DZ-INV-01, DZ-INV-10, DZ-INV-02, DZ-INV-15 |
+| SKU-0238 | Basic assessment instruments | EQ-060 | Ra | finite salvage or exceptional | No | Yes | Medical | DZ-INV-01, DZ-INV-10, DZ-INV-02, DZ-INV-15 |
+| SKU-0239 | Basic assessment instruments | EQ-060 | Ra | finite salvage or exceptional | No | Yes | Medical | DZ-INV-01, DZ-INV-10, DZ-INV-02, DZ-INV-15 |
+| SKU-0240 | Basic assessment instruments | EQ-060 | Ra | finite salvage or exceptional | No | Yes | Medical | DZ-INV-01, DZ-INV-10, DZ-INV-02, DZ-INV-15 |
+| SKU-0245 | Manual blood pressure instrument | EQ-062 | Ra | finite salvage or exceptional | No | Yes | Medical | DZ-INV-01, DZ-INV-10, DZ-INV-02, DZ-INV-15 |
+| SKU-0246 | Manual blood pressure instrument | EQ-062 | Ra | finite salvage or exceptional | No | Yes | Medical | DZ-INV-01, DZ-INV-10, DZ-INV-02, DZ-INV-15 |
+| SKU-0247 | Manual blood pressure instrument | EQ-062 | Ra | finite salvage or exceptional | No | Yes | Medical | DZ-INV-01, DZ-INV-10, DZ-INV-02, DZ-INV-15 |
+| SKU-0248 | Manual blood pressure instrument | EQ-062 | Ra | finite salvage or exceptional | No | Yes | Medical | DZ-INV-01, DZ-INV-10, DZ-INV-02, DZ-INV-15 |
+| SKU-0257 | Personal hygiene kit | EQ-065 | Ra | finite salvage or exceptional | No | Yes | Medical | DZ-INV-01, DZ-INV-10, DZ-INV-02, DZ-INV-15 |
+| SKU-0258 | Personal hygiene kit | EQ-065 | Ra | finite salvage or exceptional | No | Yes | Medical | DZ-INV-01, DZ-INV-10, DZ-INV-02, DZ-INV-15 |
+| SKU-0259 | Personal hygiene kit | EQ-065 | Ra | finite salvage or exceptional | No | Yes | Medical | DZ-INV-01, DZ-INV-10, DZ-INV-02, DZ-INV-15 |
+| SKU-0260 | Personal hygiene kit | EQ-065 | Ra | finite salvage or exceptional | No | Yes | Medical | DZ-INV-01, DZ-INV-10, DZ-INV-02, DZ-INV-15 |
+| SKU-0265 | Approximately 40 L backpack | EQ-067 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0266 | Approximately 40 L backpack | EQ-067 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0267 | Approximately 40 L backpack | EQ-067 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0268 | Approximately 40 L backpack | EQ-067 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+
+| ID | Pricing category | Pricing class | Base points | Quote mode | Pricing GM review |
+|---|---|---|---|---|---|
+| SKU-0219 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0220 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0225 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0226 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0227 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0228 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0229 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0230 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0231 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0232 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0233 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0234 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0235 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0236 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0237 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0238 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0239 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0240 | general | general | 100 | exceptional gm quote | Yes |
+| SKU-0245 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0246 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0247 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0248 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0257 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0258 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0259 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0260 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0265 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0266 | general | general | 100 | exceptional gm quote | Yes |
+| SKU-0267 | general | general | 100 | exceptional gm quote | Yes |
+| SKU-0268 | general | general | 160 | exceptional gm quote | Yes |
+
+### SKU-0269 – SKU-0314
+
+| ID | Unit | Archetype | Availability | Source class | Limited salvage | Equipment GM review | Category | Inventory IDs |
+|---|---|---|---|---|---|---|---|---|
+| SKU-0269 | Two-person three-season tent, packaged | EQ-068 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0270 | Two-person three-season tent, packaged | EQ-068 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0271 | Two-person three-season tent, packaged | EQ-068 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0272 | Two-person three-season tent, packaged | EQ-068 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0273 | General three-season sleeping bag | EQ-069 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0274 | General three-season sleeping bag | EQ-069 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0275 | General three-season sleeping bag | EQ-069 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0276 | General three-season sleeping bag | EQ-069 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0277 | Single-person sleeping pad | EQ-070 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0278 | Single-person sleeping pad | EQ-070 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0279 | Single-person sleeping pad | EQ-070 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0280 | Single-person sleeping pad | EQ-070 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0281 | squeeze reference variant | EQ-071 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0282 | squeeze reference variant | EQ-071 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0283 | squeeze reference variant | EQ-071 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0284 | squeeze reference variant | EQ-071 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0285 | Empty one-quart container | EQ-072 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0286 | Empty one-quart container | EQ-072 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0287 | Empty one-quart container | EQ-072 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0288 | Empty one-quart container | EQ-072 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0289 | Empty collapsible five-gallon jug | EQ-073 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0290 | Empty collapsible five-gallon jug | EQ-073 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0291 | Empty collapsible five-gallon jug | EQ-073 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0292 | Empty collapsible five-gallon jug | EQ-073 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0301 | Compact camp cookware | EQ-076 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0302 | Compact camp cookware | EQ-076 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0303 | Compact camp cookware | EQ-076 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0304 | Compact camp cookware | EQ-076 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0313 | Baseplate compass | EQ-079 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0314 | Baseplate compass | EQ-079 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+
+| ID | Pricing category | Pricing class | Base points | Quote mode | Pricing GM review |
+|---|---|---|---|---|---|
+| SKU-0269 | general | general | 100 | exceptional gm quote | Yes |
+| SKU-0270 | general | general | 160 | exceptional gm quote | Yes |
+| SKU-0271 | general | general | 250 | exceptional gm quote | Yes |
+| SKU-0272 | general | general | 250 | exceptional gm quote | Yes |
+| SKU-0273 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0274 | general | general | 100 | exceptional gm quote | Yes |
+| SKU-0275 | general | general | 100 | exceptional gm quote | Yes |
+| SKU-0276 | general | general | 100 | exceptional gm quote | Yes |
+| SKU-0277 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0278 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0279 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0280 | general | general | 100 | exceptional gm quote | Yes |
+| SKU-0281 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0282 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0283 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0284 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0285 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0286 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0287 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0288 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0289 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0290 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0291 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0292 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0301 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0302 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0303 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0304 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0313 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0314 | general | general | 40 | exceptional gm quote | Yes |
+
+### SKU-0315 – SKU-0352
+
+| ID | Unit | Archetype | Availability | Source class | Limited salvage | Equipment GM review | Category | Inventory IDs |
+|---|---|---|---|---|---|---|---|---|
+| SKU-0315 | Baseplate compass | EQ-079 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0316 | Baseplate compass | EQ-079 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0317 | Regional printed map set | EQ-080 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0318 | Regional printed map set | EQ-080 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0319 | Regional printed map set | EQ-080 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0320 | Regional printed map set | EQ-080 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0329 | Packaged fire-starting supplies | EQ-083 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0330 | Packaged fire-starting supplies | EQ-083 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0331 | Packaged fire-starting supplies | EQ-083 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0332 | Packaged fire-starting supplies | EQ-083 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0333 | Packable rain shell | EQ-084 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0334 | Packable rain shell | EQ-084 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0335 | Packable rain shell | EQ-084 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0336 | Packable rain shell | EQ-084 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0337 | Pair of hiking boots | EQ-085 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0338 | Pair of hiking boots | EQ-085 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0339 | Pair of hiking boots | EQ-085 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0340 | Pair of hiking boots | EQ-085 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0341 | Insulated winter coat | EQ-086 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0342 | Insulated winter coat | EQ-086 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0343 | Insulated winter coat | EQ-086 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0344 | Insulated winter coat | EQ-086 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0345 | Full-size wool blanket | EQ-087 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0346 | Full-size wool blanket | EQ-087 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0347 | Full-size wool blanket | EQ-087 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0348 | Full-size wool blanket | EQ-087 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0349 | Compact fishing tackle kit | EQ-088 | C | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0350 | Compact fishing tackle kit | EQ-088 | C | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0351 | Compact fishing tackle kit | EQ-088 | C | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0352 | Compact fishing tackle kit | EQ-088 | C | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+
+| ID | Pricing category | Pricing class | Base points | Quote mode | Pricing GM review |
+|---|---|---|---|---|---|
+| SKU-0315 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0316 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0317 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0318 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0319 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0320 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0329 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0330 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0331 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0332 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0333 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0334 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0335 | general | general | 100 | exceptional gm quote | Yes |
+| SKU-0336 | general | general | 100 | exceptional gm quote | Yes |
+| SKU-0337 | general | general | 100 | exceptional gm quote | Yes |
+| SKU-0338 | general | general | 100 | exceptional gm quote | Yes |
+| SKU-0339 | general | general | 100 | exceptional gm quote | Yes |
+| SKU-0340 | general | general | 160 | exceptional gm quote | Yes |
+| SKU-0341 | general | general | 100 | exceptional gm quote | Yes |
+| SKU-0342 | general | general | 100 | exceptional gm quote | Yes |
+| SKU-0343 | general | general | 160 | exceptional gm quote | Yes |
+| SKU-0344 | general | general | 160 | exceptional gm quote | Yes |
+| SKU-0345 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0346 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0347 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0348 | general | general | 100 | exceptional gm quote | Yes |
+| SKU-0349 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0350 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0351 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0352 | general | general | 64 | exceptional gm quote | Yes |
+
+### SKU-0353 – SKU-0473
+
+| ID | Unit | Archetype | Availability | Source class | Limited salvage | Equipment GM review | Category | Inventory IDs |
+|---|---|---|---|---|---|---|---|---|
+| SKU-0353 | Assorted vegetable seed packets | EQ-089 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0354 | Assorted vegetable seed packets | EQ-089 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0355 | Assorted vegetable seed packets | EQ-089 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0356 | Assorted vegetable seed packets | EQ-089 | R | finite salvage or exceptional | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-0357 | Work shirt and trousers | EQ-090 | R | finite salvage or exceptional | No | Yes | Protection | DZ-INV-01, DZ-INV-07, DZ-INV-13, DZ-INV-09, DZ-INV-15 |
+| SKU-0358 | Work shirt and trousers | EQ-090 | R | finite salvage or exceptional | No | Yes | Protection | DZ-INV-01, DZ-INV-07, DZ-INV-13, DZ-INV-09, DZ-INV-15 |
+| SKU-0359 | Work shirt and trousers | EQ-090 | R | finite salvage or exceptional | No | Yes | Protection | DZ-INV-01, DZ-INV-07, DZ-INV-13, DZ-INV-09, DZ-INV-15 |
+| SKU-0360 | Work shirt and trousers | EQ-090 | R | finite salvage or exceptional | No | Yes | Protection | DZ-INV-01, DZ-INV-07, DZ-INV-13, DZ-INV-09, DZ-INV-15 |
+| SKU-0365 | Industrial hard hat | EQ-092 | R | finite salvage or exceptional | No | Yes | Protection | DZ-INV-01, DZ-INV-07, DZ-INV-13, DZ-INV-09, DZ-INV-15 |
+| SKU-0366 | Industrial hard hat | EQ-092 | R | finite salvage or exceptional | No | Yes | Protection | DZ-INV-01, DZ-INV-07, DZ-INV-13, DZ-INV-09, DZ-INV-15 |
+| SKU-0367 | Industrial hard hat | EQ-092 | R | finite salvage or exceptional | No | Yes | Protection | DZ-INV-01, DZ-INV-07, DZ-INV-13, DZ-INV-09, DZ-INV-15 |
+| SKU-0368 | Industrial hard hat | EQ-092 | R | finite salvage or exceptional | No | Yes | Protection | DZ-INV-01, DZ-INV-07, DZ-INV-13, DZ-INV-09, DZ-INV-15 |
+| SKU-0369 | Safety eyewear | EQ-093 | R | finite salvage or exceptional | No | Yes | Protection | DZ-INV-01, DZ-INV-07, DZ-INV-13, DZ-INV-09, DZ-INV-15 |
+| SKU-0370 | Safety eyewear | EQ-093 | R | finite salvage or exceptional | No | Yes | Protection | DZ-INV-01, DZ-INV-07, DZ-INV-13, DZ-INV-09, DZ-INV-15 |
+| SKU-0371 | Safety eyewear | EQ-093 | R | finite salvage or exceptional | No | Yes | Protection | DZ-INV-01, DZ-INV-07, DZ-INV-13, DZ-INV-09, DZ-INV-15 |
+| SKU-0372 | Safety eyewear | EQ-093 | R | finite salvage or exceptional | No | Yes | Protection | DZ-INV-01, DZ-INV-07, DZ-INV-13, DZ-INV-09, DZ-INV-15 |
+| SKU-0428 | General adult bicycle | EQ-108 | C | finite salvage or exceptional | No | Yes | Vehicles and transport | DZ-INV-01, DZ-INV-07, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-15 |
+| SKU-0429 | General adult bicycle | EQ-108 | C | finite salvage or exceptional | No | Yes | Vehicles and transport | DZ-INV-01, DZ-INV-07, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-15 |
+| SKU-0430 | General adult bicycle | EQ-108 | C | finite salvage or exceptional | No | Yes | Vehicles and transport | DZ-INV-01, DZ-INV-07, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-15 |
+| SKU-0431 | General adult bicycle | EQ-108 | C | finite salvage or exceptional | No | Yes | Vehicles and transport | DZ-INV-01, DZ-INV-07, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-15 |
+| SKU-0460 | Two-person canoe | EQ-116 | C | finite salvage or exceptional | No | Yes | Vehicles and transport | DZ-INV-01, DZ-INV-07, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-15 |
+| SKU-0461 | Two-person canoe | EQ-116 | C | finite salvage or exceptional | No | Yes | Vehicles and transport | DZ-INV-01, DZ-INV-07, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-15 |
+| SKU-0462 | Two-person canoe | EQ-116 | C | finite salvage or exceptional | No | Yes | Vehicles and transport | DZ-INV-01, DZ-INV-07, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-15 |
+| SKU-0463 | Two-person canoe | EQ-116 | C | finite salvage or exceptional | No | Yes | Vehicles and transport | DZ-INV-01, DZ-INV-07, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-15 |
+| SKU-0464 | Empty utility trailer | EQ-117 | R | finite salvage or exceptional | No | Yes | Vehicles and transport | DZ-INV-01, DZ-INV-07, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-15 |
+| SKU-0465 | Empty utility trailer | EQ-117 | R | finite salvage or exceptional | No | Yes | Vehicles and transport | DZ-INV-01, DZ-INV-07, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-15 |
+| SKU-0466 | Empty utility trailer | EQ-117 | R | finite salvage or exceptional | No | Yes | Vehicles and transport | DZ-INV-01, DZ-INV-07, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-15 |
+| SKU-0467 | Empty utility trailer | EQ-117 | R | finite salvage or exceptional | No | Yes | Vehicles and transport | DZ-INV-01, DZ-INV-07, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-15 |
+| SKU-0472 | animal mass not carried inventory | EQ-119 | C | finite salvage or exceptional | No | Yes | Vehicles and transport | DZ-INV-01, DZ-INV-07, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-15 |
+| SKU-0473 | animal mass not carried inventory | EQ-119 | C | finite salvage or exceptional | No | Yes | Vehicles and transport | DZ-INV-01, DZ-INV-07, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-15 |
+
+| ID | Pricing category | Pricing class | Base points | Quote mode | Pricing GM review |
+|---|---|---|---|---|---|
+| SKU-0353 | general | food | 24 | exceptional gm quote | Yes |
+| SKU-0354 | general | food | 24 | exceptional gm quote | Yes |
+| SKU-0355 | general | food | 40 | exceptional gm quote | Yes |
+| SKU-0356 | general | food | 40 | exceptional gm quote | Yes |
+| SKU-0357 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0358 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0359 | general | general | 100 | exceptional gm quote | Yes |
+| SKU-0360 | general | general | 100 | exceptional gm quote | Yes |
+| SKU-0365 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0366 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0367 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0368 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0369 | general | general | 16 | exceptional gm quote | Yes |
+| SKU-0370 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0371 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0372 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0428 | general | general | 160 | exceptional gm quote | Yes |
+| SKU-0429 | general | general | 250 | exceptional gm quote | Yes |
+| SKU-0430 | general | general | 250 | exceptional gm quote | Yes |
+| SKU-0431 | general | general | 250 | exceptional gm quote | Yes |
+| SKU-0460 | general | general | 250 | exceptional gm quote | Yes |
+| SKU-0461 | general | general | 400 | exceptional gm quote | Yes |
+| SKU-0462 | general | general | 400 | exceptional gm quote | Yes |
+| SKU-0463 | general | general | 400 | exceptional gm quote | Yes |
+| SKU-0464 | general | general | 400 | exceptional gm quote | Yes |
+| SKU-0465 | general | general | 640 | exceptional gm quote | Yes |
+| SKU-0466 | general | general | 640 | exceptional gm quote | Yes |
+| SKU-0467 | general | general | 1000 | exceptional gm quote | Yes |
+| SKU-0472 | general | general | 640 | exceptional gm quote | Yes |
+| SKU-0473 | general | general | 1000 | exceptional gm quote | Yes |
+
+### SKU-0474 – SKU-0507
+
+| ID | Unit | Archetype | Availability | Source class | Limited salvage | Equipment GM review | Category | Inventory IDs |
+|---|---|---|---|---|---|---|---|---|
+| SKU-0474 | animal mass not carried inventory | EQ-119 | C | finite salvage or exceptional | No | Yes | Vehicles and transport | DZ-INV-01, DZ-INV-07, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-15 |
+| SKU-0475 | Assorted manual garden tools | EQ-120 | C | finite salvage or exceptional | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-0476 | Assorted manual garden tools | EQ-120 | C | finite salvage or exceptional | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-0477 | Assorted manual garden tools | EQ-120 | C | finite salvage or exceptional | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-0478 | Assorted manual garden tools | EQ-120 | C | finite salvage or exceptional | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-0479 | 50 ft hose and fittings | EQ-121 | C | finite salvage or exceptional | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-0480 | 50 ft hose and fittings | EQ-121 | C | finite salvage or exceptional | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-0481 | 50 ft hose and fittings | EQ-121 | C | finite salvage or exceptional | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-0482 | 50 ft hose and fittings | EQ-121 | C | finite salvage or exceptional | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-0483 | Small fencing supply bundle | EQ-122 | C | finite salvage or exceptional | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-0484 | Small fencing supply bundle | EQ-122 | C | finite salvage or exceptional | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-0485 | Small fencing supply bundle | EQ-122 | C | finite salvage or exceptional | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-0486 | Small fencing supply bundle | EQ-122 | C | finite salvage or exceptional | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-0487 | Small poultry shelter kit | EQ-123 | C | finite salvage or exceptional | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-0488 | Small poultry shelter kit | EQ-123 | C | finite salvage or exceptional | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-0489 | Small poultry shelter kit | EQ-123 | C | finite salvage or exceptional | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-0490 | Small poultry shelter kit | EQ-123 | C | finite salvage or exceptional | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-0491 | One bag of livestock feed | EQ-124 | C | finite salvage or exceptional | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-0492 | One bag of livestock feed | EQ-124 | C | finite salvage or exceptional | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-0493 | One bag of livestock feed | EQ-124 | C | finite salvage or exceptional | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-0494 | One bag of livestock feed | EQ-124 | C | finite salvage or exceptional | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-0495 | Empty starter hive equipment | EQ-125 | C | finite salvage or exceptional | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-0496 | Empty starter hive equipment | EQ-125 | C | finite salvage or exceptional | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-0497 | Empty starter hive equipment | EQ-125 | C | finite salvage or exceptional | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-0498 | Empty starter hive equipment | EQ-125 | C | finite salvage or exceptional | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-0503 | Canner and starter jar set | EQ-127 | C | finite salvage or exceptional | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-0504 | Canner and starter jar set | EQ-127 | C | finite salvage or exceptional | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-0505 | Canner and starter jar set | EQ-127 | C | finite salvage or exceptional | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-0506 | Canner and starter jar set | EQ-127 | C | finite salvage or exceptional | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-0507 | Manual grain mill | EQ-128 | C | finite salvage or exceptional | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+
+| ID | Pricing category | Pricing class | Base points | Quote mode | Pricing GM review |
+|---|---|---|---|---|---|
+| SKU-0474 | general | general | 1000 | exceptional gm quote | Yes |
+| SKU-0475 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0476 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0477 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0478 | general | general | 100 | exceptional gm quote | Yes |
+| SKU-0479 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0480 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0481 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0482 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0483 | general | general | 100 | exceptional gm quote | Yes |
+| SKU-0484 | general | general | 100 | exceptional gm quote | Yes |
+| SKU-0485 | general | general | 160 | exceptional gm quote | Yes |
+| SKU-0486 | general | general | 160 | exceptional gm quote | Yes |
+| SKU-0487 | general | general | 160 | exceptional gm quote | Yes |
+| SKU-0488 | general | general | 160 | exceptional gm quote | Yes |
+| SKU-0489 | general | general | 250 | exceptional gm quote | Yes |
+| SKU-0490 | general | general | 250 | exceptional gm quote | Yes |
+| SKU-0491 | general | food | 24 | exceptional gm quote | Yes |
+| SKU-0492 | general | food | 40 | exceptional gm quote | Yes |
+| SKU-0493 | general | food | 40 | exceptional gm quote | Yes |
+| SKU-0494 | general | food | 40 | exceptional gm quote | Yes |
+| SKU-0495 | general | general | 100 | exceptional gm quote | Yes |
+| SKU-0496 | general | general | 100 | exceptional gm quote | Yes |
+| SKU-0497 | general | general | 160 | exceptional gm quote | Yes |
+| SKU-0498 | general | general | 160 | exceptional gm quote | Yes |
+| SKU-0503 | general | general | 100 | exceptional gm quote | Yes |
+| SKU-0504 | general | general | 100 | exceptional gm quote | Yes |
+| SKU-0505 | general | general | 160 | exceptional gm quote | Yes |
+| SKU-0506 | general | general | 160 | exceptional gm quote | Yes |
+| SKU-0507 | general | general | 100 | exceptional gm quote | Yes |
+
+### SKU-0508 – SKU-EQ-010
+
+| ID | Unit | Archetype | Availability | Source class | Limited salvage | Equipment GM review | Category | Inventory IDs |
+|---|---|---|---|---|---|---|---|---|
+| SKU-0508 | Manual grain mill | EQ-128 | C | finite salvage or exceptional | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-0509 | Manual grain mill | EQ-128 | C | finite salvage or exceptional | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-0510 | Manual grain mill | EQ-128 | C | finite salvage or exceptional | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-0511 | Bag of soil amendment | EQ-129 | C | finite salvage or exceptional | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-0512 | Bag of soil amendment | EQ-129 | C | finite salvage or exceptional | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-0513 | Bag of soil amendment | EQ-129 | C | finite salvage or exceptional | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-0514 | Bag of soil amendment | EQ-129 | C | finite salvage or exceptional | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-0547 | Notebook and assorted forms | EQ-138 | C | finite salvage or exceptional | No | Yes | Digital and investigation | DZ-INV-01, DZ-INV-09, DZ-INV-14 |
+| SKU-0548 | Notebook and assorted forms | EQ-138 | C | finite salvage or exceptional | No | Yes | Digital and investigation | DZ-INV-01, DZ-INV-09, DZ-INV-14 |
+| SKU-0549 | Notebook and assorted forms | EQ-138 | C | finite salvage or exceptional | No | Yes | Digital and investigation | DZ-INV-01, DZ-INV-09, DZ-INV-14 |
+| SKU-0550 | Notebook and assorted forms | EQ-138 | C | finite salvage or exceptional | No | Yes | Digital and investigation | DZ-INV-01, DZ-INV-09, DZ-INV-14 |
+| SKU-0559 | Packaged salt and spices | EQ-141 | C | finite salvage or exceptional | No | Yes | Trade goods | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-06, DZ-INV-09, DZ-INV-11, DZ-INV-15 |
+| SKU-0560 | Packaged salt and spices | EQ-141 | C | finite salvage or exceptional | No | Yes | Trade goods | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-06, DZ-INV-09, DZ-INV-11, DZ-INV-15 |
+| SKU-0561 | Packaged salt and spices | EQ-141 | C | finite salvage or exceptional | No | Yes | Trade goods | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-06, DZ-INV-09, DZ-INV-11, DZ-INV-15 |
+| SKU-0562 | Packaged salt and spices | EQ-141 | C | finite salvage or exceptional | No | Yes | Trade goods | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-06, DZ-INV-09, DZ-INV-11, DZ-INV-15 |
+| SKU-0563 | Abstract small trade lot | EQ-142 | C | finite salvage or exceptional | No | Yes | Trade goods | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-06, DZ-INV-09, DZ-INV-11, DZ-INV-15 |
+| SKU-0564 | Abstract small trade lot | EQ-142 | C | finite salvage or exceptional | No | Yes | Trade goods | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-06, DZ-INV-09, DZ-INV-11, DZ-INV-15 |
+| SKU-0565 | Abstract small trade lot | EQ-142 | C | finite salvage or exceptional | No | Yes | Trade goods | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-06, DZ-INV-09, DZ-INV-11, DZ-INV-15 |
+| SKU-0566 | Assorted general repair supplies | EQ-143 | C | finite salvage or exceptional | No | Yes | Trade goods | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-06, DZ-INV-09, DZ-INV-11, DZ-INV-15 |
+| SKU-0567 | Assorted general repair supplies | EQ-143 | C | finite salvage or exceptional | No | Yes | Trade goods | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-06, DZ-INV-09, DZ-INV-11, DZ-INV-15 |
+| SKU-0568 | Assorted general repair supplies | EQ-143 | C | finite salvage or exceptional | No | Yes | Trade goods | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-06, DZ-INV-09, DZ-INV-11, DZ-INV-15 |
+| SKU-0569 | Assorted general repair supplies | EQ-143 | C | finite salvage or exceptional | No | Yes | Trade goods | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-06, DZ-INV-09, DZ-INV-11, DZ-INV-15 |
+| SKU-EQ-001 | Two handheld units with batteries | EQ-001 | Ra | finite salvage or exceptional | Yes | Yes | Communications | DZ-INV-01, DZ-INV-09, DZ-INV-14, DZ-INV-15 |
+| SKU-EQ-002 | Handheld with battery | EQ-002 | Ra | finite salvage or exceptional | Yes | Yes | Communications | DZ-INV-01, DZ-INV-09, DZ-INV-14, DZ-INV-15 |
+| SKU-EQ-003 | Base radio, antenna and power supply | EQ-003 | Ra | finite salvage or exceptional | Yes | Yes | Communications | DZ-INV-01, DZ-INV-09, DZ-INV-14, DZ-INV-15 |
+| SKU-EQ-004 | Vehicle radio unit | EQ-004 | Ra | finite salvage or exceptional | Yes | Yes | Communications | DZ-INV-01, DZ-INV-09, DZ-INV-14, DZ-INV-15 |
+| SKU-EQ-007 | Broadcast receiver with crank and rechargeable battery | EQ-007 | R | finite salvage or exceptional | Yes | Yes | Communications | DZ-INV-01, DZ-INV-09, DZ-INV-14, DZ-INV-15 |
+| SKU-EQ-008 | General radio antenna and cable | EQ-008 | Ra | finite salvage or exceptional | Yes | Yes | Communications | DZ-INV-01, DZ-INV-09, DZ-INV-14, DZ-INV-15 |
+| SKU-EQ-009 | Pocket signalling mirror | EQ-009 | C | generic reference review | No | Yes | Communications | DZ-INV-01, DZ-INV-07, DZ-INV-09, DZ-INV-14, DZ-INV-15 |
+| SKU-EQ-010 | Emergency whistle | EQ-010 | C | generic reference review | No | Yes | Communications | DZ-INV-01, DZ-INV-07, DZ-INV-09, DZ-INV-14, DZ-INV-15 |
+
+| ID | Pricing category | Pricing class | Base points | Quote mode | Pricing GM review |
+|---|---|---|---|---|---|
+| SKU-0508 | general | general | 100 | exceptional gm quote | Yes |
+| SKU-0509 | general | general | 100 | exceptional gm quote | Yes |
+| SKU-0510 | general | general | 160 | exceptional gm quote | Yes |
+| SKU-0511 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0512 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0513 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0514 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0547 | general | general | 16 | exceptional gm quote | Yes |
+| SKU-0548 | general | general | 16 | exceptional gm quote | Yes |
+| SKU-0549 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0550 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0559 | general | food | 16 | exceptional gm quote | Yes |
+| SKU-0560 | general | food | 16 | exceptional gm quote | Yes |
+| SKU-0561 | general | food | 24 | exceptional gm quote | Yes |
+| SKU-0562 | general | food | 24 | exceptional gm quote | Yes |
+| SKU-0563 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-0564 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0565 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0566 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-0567 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0568 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-0569 | general | general | 100 | exceptional gm quote | Yes |
+| SKU-EQ-001 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-EQ-002 | general | general | 100 | exceptional gm quote | Yes |
+| SKU-EQ-003 | general | general | 400 | exceptional gm quote | Yes |
+| SKU-EQ-004 | general | general | 100 | exceptional gm quote | Yes |
+| SKU-EQ-007 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-EQ-008 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-EQ-009 | general | general | 12 | exceptional gm quote | Yes |
+| SKU-EQ-010 | general | general | 8 | exceptional gm quote | Yes |
+
+### SKU-EQ-014 – SKU-EQ-051
+
+| ID | Unit | Archetype | Availability | Source class | Limited salvage | Equipment GM review | Category | Inventory IDs |
+|---|---|---|---|---|---|---|---|---|
+| SKU-EQ-014 | Foldable 100 W panel | EQ-014 | Ra | finite salvage or exceptional | Yes | Yes | Power | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-09, DZ-INV-14 |
+| SKU-EQ-016 | Empty five-gallon fuel container | EQ-016 | Ra | generic reference review | No | Yes | Power | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-09, DZ-INV-14 |
+| SKU-EQ-017 | 12 V deep-cycle battery, approximately 100 Ah | EQ-017 | Ra | finite salvage or exceptional | Yes | Yes | Power | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-09, DZ-INV-14 |
+| SKU-EQ-018 | Four rechargeable AA cells | EQ-018 | Ra | finite salvage or exceptional | Yes | Yes | Power | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-09, DZ-INV-14 |
+| SKU-EQ-019 | Manual emergency charger | EQ-019 | R | finite salvage or exceptional | Yes | Yes | Power | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-09, DZ-INV-14 |
+| SKU-EQ-020 | 50 ft extension cord and power strip | EQ-020 | Ra | finite salvage or exceptional | Yes | Yes | Power | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-09, DZ-INV-14 |
+| SKU-EQ-022 | Small renewable generation kit; installation materials separate | EQ-022 | R | finite salvage or exceptional | Yes | Yes | Power | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-09, DZ-INV-14 |
+| SKU-EQ-023 | Handheld LED light with batteries | EQ-023 | R | finite salvage or exceptional | Yes | Yes | Lighting | DZ-INV-01, DZ-INV-13, DZ-INV-14, DZ-INV-15 |
+| SKU-EQ-024 | Headlamp with batteries | EQ-024 | R | finite salvage or exceptional | Yes | Yes | Lighting | DZ-INV-01, DZ-INV-13, DZ-INV-14, DZ-INV-15 |
+| SKU-EQ-025 | Portable battery lantern | EQ-025 | R | finite salvage or exceptional | Yes | Yes | Lighting | DZ-INV-01, DZ-INV-13, DZ-INV-14, DZ-INV-15 |
+| SKU-EQ-026 | Empty household oil lamp | EQ-026 | C | generic reference review | No | Yes | Lighting | DZ-INV-01, DZ-INV-07, DZ-INV-10, DZ-INV-13, DZ-INV-14, DZ-INV-15 |
+| SKU-EQ-027 | Pack of household candles | EQ-027 | C | generic reference review | No | Yes | Lighting | DZ-INV-01, DZ-INV-07, DZ-INV-10, DZ-INV-13, DZ-INV-14, DZ-INV-15 |
+| SKU-EQ-030 | General-purpose hand saw | EQ-030 | R | generic reference review | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-EQ-031 | General camp hatchet | EQ-031 | R | generic reference review | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-EQ-032 | Full-size axe | EQ-032 | R | generic reference review | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-EQ-033 | Full-size shovel | EQ-033 | R | generic reference review | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-EQ-035 | Three-piece pliers set | EQ-035 | R | generic reference review | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-EQ-036 | General mechanic socket and wrench set | EQ-036 | R | generic reference review | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-EQ-037 | Assorted screwdrivers | EQ-037 | R | generic reference review | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-EQ-038 | Digital multimeter | EQ-038 | R | finite salvage or exceptional | Yes | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-14, DZ-INV-15 |
+| SKU-EQ-039 | Electric soldering iron | EQ-039 | Ra | finite salvage or exceptional | Yes | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-14, DZ-INV-15 |
+| SKU-EQ-041 | Manual drill and assorted bits | EQ-041 | R | generic reference review | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-EQ-042 | General chainsaw, dry | EQ-042 | Ra | finite salvage or exceptional | Yes | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-14, DZ-INV-15 |
+| SKU-EQ-043 | General bolt cutters | EQ-043 | R | generic reference review | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-EQ-044 | Tape measure and spirit level | EQ-044 | R | generic reference review | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-EQ-045 | Approximately 50 ft utility rope | EQ-045 | R | generic reference review | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-EQ-046 | One tape roll and assorted ties | EQ-046 | R | generic reference review | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-EQ-047 | General utility tarp | EQ-047 | R | generic reference review | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-EQ-048 | Pair of work gloves | EQ-048 | R | generic reference review | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-EQ-051 | General multitool | EQ-051 | R | generic reference review | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+
+| ID | Pricing category | Pricing class | Base points | Quote mode | Pricing GM review |
+|---|---|---|---|---|---|
+| SKU-EQ-014 | general | general | 160 | exceptional gm quote | Yes |
+| SKU-EQ-016 | general | general | 32 | exceptional gm quote | Yes |
+| SKU-EQ-017 | general | general | 160 | exceptional gm quote | Yes |
+| SKU-EQ-018 | general | general | 24 | exceptional gm quote | Yes |
+| SKU-EQ-019 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-EQ-020 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-EQ-022 | general | general | 400 | exceptional gm quote | Yes |
+| SKU-EQ-023 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-EQ-024 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-EQ-025 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-EQ-026 | general | general | 20 | exceptional gm quote | Yes |
+| SKU-EQ-027 | general | general | 8 | exceptional gm quote | Yes |
+| SKU-EQ-030 | general | general | 20 | exceptional gm quote | Yes |
+| SKU-EQ-031 | general | general | 20 | exceptional gm quote | Yes |
+| SKU-EQ-032 | general | general | 32 | exceptional gm quote | Yes |
+| SKU-EQ-033 | general | general | 20 | exceptional gm quote | Yes |
+| SKU-EQ-035 | general | general | 20 | exceptional gm quote | Yes |
+| SKU-EQ-036 | general | general | 50 | exceptional gm quote | Yes |
+| SKU-EQ-037 | general | general | 20 | exceptional gm quote | Yes |
+| SKU-EQ-038 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-EQ-039 | general | general | 40 | exceptional gm quote | Yes |
+| SKU-EQ-041 | general | general | 32 | exceptional gm quote | Yes |
+| SKU-EQ-042 | general | general | 160 | exceptional gm quote | Yes |
+| SKU-EQ-043 | general | general | 32 | exceptional gm quote | Yes |
+| SKU-EQ-044 | general | general | 20 | exceptional gm quote | Yes |
+| SKU-EQ-045 | general | general | 20 | exceptional gm quote | Yes |
+| SKU-EQ-046 | general | general | 12 | exceptional gm quote | Yes |
+| SKU-EQ-047 | general | general | 20 | exceptional gm quote | Yes |
+| SKU-EQ-048 | general | general | 12 | exceptional gm quote | Yes |
+| SKU-EQ-051 | general | general | 32 | exceptional gm quote | Yes |
+
+### SKU-EQ-053 – SKU-EQ-090
+
+| ID | Unit | Archetype | Availability | Source class | Limited salvage | Equipment GM review | Category | Inventory IDs |
+|---|---|---|---|---|---|---|---|---|
+| SKU-EQ-053 | Loaded general mechanic toolbox | EQ-053 | R | generic reference review | No | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14, DZ-INV-15 |
+| SKU-EQ-054 | Portable welding equipment; consumables separate | EQ-054 | Ra | finite salvage or exceptional | Yes | Yes | Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-09, DZ-INV-14, DZ-INV-15 |
+| SKU-EQ-055 | General household or field first aid kit | EQ-055 | Ra | generic reference review | No | Yes | Medical | DZ-INV-01, DZ-INV-10, DZ-INV-02, DZ-INV-15 |
+| SKU-EQ-056 | Packaged trauma supplies | EQ-056 | Ra | finite salvage or exceptional | Yes | Yes | Medical | DZ-INV-01, DZ-INV-02, DZ-INV-15 |
+| SKU-EQ-057 | Assorted dressings | EQ-057 | Ra | generic reference review | No | Yes | Medical | DZ-INV-01, DZ-INV-10, DZ-INV-02, DZ-INV-15 |
+| SKU-EQ-058 | Packaged wound-care supplies | EQ-058 | Ra | generic reference review | No | Yes | Medical | DZ-INV-01, DZ-INV-10, DZ-INV-02, DZ-INV-15 |
+| SKU-EQ-059 | Portable splint set | EQ-059 | Ra | generic reference review | No | Yes | Medical | DZ-INV-01, DZ-INV-10, DZ-INV-02, DZ-INV-15 |
+| SKU-EQ-060 | Basic assessment instruments | EQ-060 | Ra | generic reference review | No | Yes | Medical | DZ-INV-01, DZ-INV-10, DZ-INV-02, DZ-INV-15 |
+| SKU-EQ-062 | Manual blood pressure instrument | EQ-062 | Ra | generic reference review | No | Yes | Medical | DZ-INV-01, DZ-INV-10, DZ-INV-02, DZ-INV-15 |
+| SKU-EQ-063 | Specialist medical instrument kit | EQ-063 | Ra | finite salvage or exceptional | Yes | Yes | Medical | DZ-INV-01, DZ-INV-02, DZ-INV-15 |
+| SKU-EQ-065 | Personal hygiene kit | EQ-065 | Ra | generic reference review | No | Yes | Medical | DZ-INV-01, DZ-INV-10, DZ-INV-02, DZ-INV-15 |
+| SKU-EQ-067 | Approximately 40 L backpack | EQ-067 | R | generic reference review | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-EQ-068 | Two-person three-season tent, packaged | EQ-068 | R | generic reference review | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-EQ-069 | General three-season sleeping bag | EQ-069 | R | generic reference review | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-EQ-070 | Single-person sleeping pad | EQ-070 | R | generic reference review | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-EQ-071 | https://www.rei.com/product/103050/sawyer-squeeze-water-filter-system ; 0.1 micron hollow fiber, two pouches and cleaning accessories; squeeze reference variant | EQ-071 | R | generic reference review | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-EQ-072 | Empty one-quart container | EQ-072 | R | generic reference review | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-EQ-073 | Empty collapsible five-gallon jug | EQ-073 | R | generic reference review | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-EQ-074 | Portable camp stove without fuel | EQ-074 | Ra | finite salvage or exceptional | Yes | Yes | Survival and shelter | DZ-INV-01, DZ-INV-15 |
+| SKU-EQ-076 | Compact camp cookware | EQ-076 | R | generic reference review | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-EQ-079 | Baseplate compass | EQ-079 | R | generic reference review | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-EQ-080 | Regional printed map set | EQ-080 | R | generic reference review | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-EQ-083 | Packaged fire-starting supplies | EQ-083 | R | generic reference review | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-EQ-084 | Packable rain shell | EQ-084 | R | generic reference review | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-EQ-085 | Pair of hiking boots | EQ-085 | R | generic reference review | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-EQ-086 | Insulated winter coat | EQ-086 | R | generic reference review | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-EQ-087 | Full-size wool blanket | EQ-087 | R | generic reference review | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-EQ-088 | Compact fishing tackle kit | EQ-088 | C | generic reference review | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-EQ-089 | Assorted vegetable seed packets | EQ-089 | R | generic reference review | No | Yes | Survival and shelter | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| SKU-EQ-090 | Work shirt and trousers | EQ-090 | R | generic reference review | No | Yes | Protection | DZ-INV-01, DZ-INV-07, DZ-INV-13, DZ-INV-09, DZ-INV-15 |
+
+| ID | Pricing category | Pricing class | Base points | Quote mode | Pricing GM review |
+|---|---|---|---|---|---|
+| SKU-EQ-053 | general | general | 125 | exceptional gm quote | Yes |
+| SKU-EQ-054 | general | general | 250 | exceptional gm quote | Yes |
+| SKU-EQ-055 | general | general | 32 | exceptional gm quote | Yes |
+| SKU-EQ-056 | general | general | 100 | exceptional gm quote | Yes |
+| SKU-EQ-057 | general | general | 12 | exceptional gm quote | Yes |
+| SKU-EQ-058 | general | general | 12 | exceptional gm quote | Yes |
+| SKU-EQ-059 | general | general | 20 | exceptional gm quote | Yes |
+| SKU-EQ-060 | general | general | 32 | exceptional gm quote | Yes |
+| SKU-EQ-062 | general | general | 32 | exceptional gm quote | Yes |
+| SKU-EQ-063 | general | general | 160 | exceptional gm quote | Yes |
+| SKU-EQ-065 | general | general | 20 | exceptional gm quote | Yes |
+| SKU-EQ-067 | general | general | 50 | exceptional gm quote | Yes |
+| SKU-EQ-068 | general | general | 125 | exceptional gm quote | Yes |
+| SKU-EQ-069 | general | general | 50 | exceptional gm quote | Yes |
+| SKU-EQ-070 | general | general | 32 | exceptional gm quote | Yes |
+| SKU-EQ-071 | general | general | 32 | exceptional gm quote | Yes |
+| SKU-EQ-072 | general | general | 20 | exceptional gm quote | Yes |
+| SKU-EQ-073 | general | general | 20 | exceptional gm quote | Yes |
+| SKU-EQ-074 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-EQ-076 | general | general | 32 | exceptional gm quote | Yes |
+| SKU-EQ-079 | general | general | 20 | exceptional gm quote | Yes |
+| SKU-EQ-080 | general | general | 12 | exceptional gm quote | Yes |
+| SKU-EQ-083 | general | general | 12 | exceptional gm quote | Yes |
+| SKU-EQ-084 | general | general | 50 | exceptional gm quote | Yes |
+| SKU-EQ-085 | general | general | 50 | exceptional gm quote | Yes |
+| SKU-EQ-086 | general | general | 80 | exceptional gm quote | Yes |
+| SKU-EQ-087 | general | general | 32 | exceptional gm quote | Yes |
+| SKU-EQ-088 | general | general | 20 | exceptional gm quote | Yes |
+| SKU-EQ-089 | general | food | 12 | exceptional gm quote | Yes |
+| SKU-EQ-090 | general | general | 50 | exceptional gm quote | Yes |
+
+### SKU-EQ-092 – TL-0006
+
+| ID | Unit | Archetype | Availability | Source class | Limited salvage | Equipment GM review | Category | Inventory IDs |
+|---|---|---|---|---|---|---|---|---|
+| SKU-EQ-092 | Industrial hard hat | EQ-092 | R | generic reference review | No | Yes | Protection | DZ-INV-01, DZ-INV-07, DZ-INV-13, DZ-INV-09, DZ-INV-15 |
+| SKU-EQ-093 | Safety eyewear | EQ-093 | R | generic reference review | No | Yes | Protection | DZ-INV-01, DZ-INV-07, DZ-INV-13, DZ-INV-09, DZ-INV-15 |
+| SKU-EQ-094 | Reusable respirator with filters | EQ-094 | Ra | finite salvage or exceptional | Yes | Yes | Protection | DZ-INV-01, DZ-INV-13, DZ-INV-09, DZ-INV-15 |
+| SKU-EQ-095 | Fictional protective vest | EQ-095 | Ra | finite salvage or exceptional | Yes | Yes | Protection | DZ-INV-01, DZ-INV-13, DZ-INV-09, DZ-INV-15 |
+| SKU-EQ-096 | Fictional rigid protective helmet | EQ-096 | Ra | finite salvage or exceptional | Yes | Yes | Protection | DZ-INV-01, DZ-INV-13, DZ-INV-09, DZ-INV-15 |
+| SKU-EQ-108 | General adult bicycle | EQ-108 | C | generic reference review | No | Yes | Vehicles and transport | DZ-INV-01, DZ-INV-07, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-15 |
+| SKU-EQ-114 | Used compact farm tractor | EQ-114 | Ra | finite salvage or exceptional | Yes | Yes | Vehicles and transport | DZ-INV-01, DZ-INV-08, DZ-INV-09, DZ-INV-15 |
+| SKU-EQ-116 | Two-person canoe | EQ-116 | C | generic reference review | No | Yes | Vehicles and transport | DZ-INV-01, DZ-INV-07, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-15 |
+| SKU-EQ-117 | Empty utility trailer | EQ-117 | R | generic reference review | No | Yes | Vehicles and transport | DZ-INV-01, DZ-INV-07, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-15 |
+| SKU-EQ-119 | Horse and tack combined; animal mass not carried inventory | EQ-119 | C | generic reference review | No | Yes | Vehicles and transport | DZ-INV-01, DZ-INV-07, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-15 |
+| SKU-EQ-120 | Assorted manual garden tools | EQ-120 | C | generic reference review | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-EQ-121 | 50 ft hose and fittings | EQ-121 | C | generic reference review | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-EQ-122 | Small fencing supply bundle | EQ-122 | C | generic reference review | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-EQ-123 | Small poultry shelter kit | EQ-123 | C | generic reference review | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-EQ-124 | One bag of livestock feed | EQ-124 | C | generic reference review | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-EQ-125 | Empty starter hive equipment | EQ-125 | C | generic reference review | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-EQ-127 | Canner and starter jar set | EQ-127 | C | generic reference review | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-EQ-128 | Manual grain mill | EQ-128 | C | generic reference review | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-EQ-129 | Bag of soil amendment | EQ-129 | C | generic reference review | No | Yes | Agriculture and livestock | DZ-INV-04, DZ-INV-05, DZ-INV-06 |
+| SKU-EQ-138 | Notebook and assorted forms | EQ-138 | C | generic reference review | No | Yes | Digital and investigation | DZ-INV-01, DZ-INV-09, DZ-INV-14 |
+| SKU-EQ-141 | Packaged salt and spices | EQ-141 | C | generic reference review | No | Yes | Trade goods | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-06, DZ-INV-09, DZ-INV-11, DZ-INV-15 |
+| SKU-EQ-142 | Abstract small trade lot | EQ-142 | C | generic reference review | No | Yes | Trade goods | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-06, DZ-INV-09, DZ-INV-11, DZ-INV-15 |
+| SKU-EQ-143 | Assorted general repair supplies | EQ-143 | C | generic reference review | No | Yes | Trade goods | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-06, DZ-INV-09, DZ-INV-11, DZ-INV-15 |
+| SKU-EQ-145 | One gallon of fuel with lightweight container allowance | EQ-145 | Ra | finite salvage or exceptional | Yes | Yes | Trade goods | DZ-INV-01, DZ-INV-09, DZ-INV-15 |
+| TL-0001 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Hand Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-12, DZ-INV-14 |
+| TL-0002 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Hand Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-12, DZ-INV-14 |
+| TL-0003 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Hand Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-12, DZ-INV-14 |
+| TL-0004 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Hand Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-12, DZ-INV-14 |
+| TL-0005 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Hand Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-12, DZ-INV-14 |
+| TL-0006 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Hand Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-12, DZ-INV-14 |
+
+| ID | Pricing category | Pricing class | Base points | Quote mode | Pricing GM review |
+|---|---|---|---|---|---|
+| SKU-EQ-092 | general | general | 20 | exceptional gm quote | Yes |
+| SKU-EQ-093 | general | general | 12 | exceptional gm quote | Yes |
+| SKU-EQ-094 | general | general | 64 | exceptional gm quote | Yes |
+| SKU-EQ-095 | general | general | 250 | exceptional gm quote | Yes |
+| SKU-EQ-096 | general | general | 160 | exceptional gm quote | Yes |
+| SKU-EQ-108 | general | general | 125 | exceptional gm quote | Yes |
+| SKU-EQ-114 | general | general | 2500 | exceptional gm quote | Yes |
+| SKU-EQ-116 | general | general | 200 | exceptional gm quote | Yes |
+| SKU-EQ-117 | general | general | 320 | exceptional gm quote | Yes |
+| SKU-EQ-119 | general | general | 500 | exceptional gm quote | Yes |
+| SKU-EQ-120 | general | general | 32 | exceptional gm quote | Yes |
+| SKU-EQ-121 | general | general | 32 | exceptional gm quote | Yes |
+| SKU-EQ-122 | general | general | 80 | exceptional gm quote | Yes |
+| SKU-EQ-123 | general | general | 125 | exceptional gm quote | Yes |
+| SKU-EQ-124 | general | food | 20 | exceptional gm quote | Yes |
+| SKU-EQ-125 | general | general | 80 | exceptional gm quote | Yes |
+| SKU-EQ-127 | general | general | 80 | exceptional gm quote | Yes |
+| SKU-EQ-128 | general | general | 50 | exceptional gm quote | Yes |
+| SKU-EQ-129 | general | general | 12 | exceptional gm quote | Yes |
+| SKU-EQ-138 | general | general | 12 | exceptional gm quote | Yes |
+| SKU-EQ-141 | general | food | 12 | exceptional gm quote | Yes |
+| SKU-EQ-142 | general | general | 20 | exceptional gm quote | Yes |
+| SKU-EQ-143 | general | general | 32 | exceptional gm quote | Yes |
+| SKU-EQ-145 | general | materials | 10 | exceptional gm quote | Yes |
+| TL-0001 | general | general | 40 | exceptional gm quote | Yes |
+| TL-0002 | general | general | 40 | exceptional gm quote | Yes |
+| TL-0003 | general | general | 40 | exceptional gm quote | Yes |
+| TL-0004 | general | general | 40 | exceptional gm quote | Yes |
+| TL-0005 | general | general | 40 | exceptional gm quote | Yes |
+| TL-0006 | general | general | 40 | exceptional gm quote | Yes |
+
+### TL-0007 – TL-0039
+
+| ID | Unit | Archetype | Availability | Source class | Limited salvage | Equipment GM review | Category | Inventory IDs |
+|---|---|---|---|---|---|---|---|---|
+| TL-0007 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Hand Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-12, DZ-INV-14 |
+| TL-0008 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Hand Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-12, DZ-INV-14 |
+| TL-0009 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Hand Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-12, DZ-INV-14 |
+| TL-0010 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Hand Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-12, DZ-INV-14 |
+| TL-0011 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Hand Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-12, DZ-INV-14 |
+| TL-0012 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Hand Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-12, DZ-INV-14 |
+| TL-0013 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Hand Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-12, DZ-INV-14 |
+| TL-0014 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Hand Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-12, DZ-INV-14 |
+| TL-0015 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Hand Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-12, DZ-INV-14 |
+| TL-0016 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Hand Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-12, DZ-INV-14 |
+| TL-0017 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Hand Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-12, DZ-INV-14 |
+| TL-0018 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Hand Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-12, DZ-INV-14 |
+| TL-0019 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Hand Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-12, DZ-INV-14 |
+| TL-0020 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Hand Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-12, DZ-INV-14 |
+| TL-0022 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Hand Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-12, DZ-INV-14 |
+| TL-0023 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Hand Tools | DZ-INV-01, DZ-INV-13, DZ-INV-03, DZ-INV-08, DZ-INV-12, DZ-INV-14 |
+| TL-0026 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Power & Workshop | DZ-INV-01, DZ-INV-13, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14 |
+| TL-0027 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Power & Workshop | DZ-INV-01, DZ-INV-13, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14 |
+| TL-0028 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Power & Workshop | DZ-INV-01, DZ-INV-13, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14 |
+| TL-0029 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Power & Workshop | DZ-INV-01, DZ-INV-13, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14 |
+| TL-0030 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Power & Workshop | DZ-INV-01, DZ-INV-13, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14 |
+| TL-0031 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Power & Workshop | DZ-INV-01, DZ-INV-13, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14 |
+| TL-0032 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Power & Workshop | DZ-INV-01, DZ-INV-13, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14 |
+| TL-0033 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Power & Workshop | DZ-INV-01, DZ-INV-13, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14 |
+| TL-0034 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Power & Workshop | DZ-INV-01, DZ-INV-13, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14 |
+| TL-0035 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Power & Workshop | DZ-INV-01, DZ-INV-13, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14 |
+| TL-0036 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Power & Workshop | DZ-INV-01, DZ-INV-13, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14 |
+| TL-0037 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Power & Workshop | DZ-INV-01, DZ-INV-13, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14 |
+| TL-0038 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Power & Workshop | DZ-INV-01, DZ-INV-13, DZ-INV-08, DZ-INV-09, DZ-INV-12, DZ-INV-14 |
+| TL-0039 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Vehicle & Repair | DZ-INV-01, DZ-INV-13, DZ-INV-08, DZ-INV-09, DZ-INV-12 |
+
+| ID | Pricing category | Pricing class | Base points | Quote mode | Pricing GM review |
+|---|---|---|---|---|---|
+| TL-0007 | general | general | 24 | exceptional gm quote | Yes |
+| TL-0008 | general | general | 40 | exceptional gm quote | Yes |
+| TL-0009 | general | general | 40 | exceptional gm quote | Yes |
+| TL-0010 | general | general | 24 | exceptional gm quote | Yes |
+| TL-0011 | general | general | 64 | exceptional gm quote | Yes |
+| TL-0012 | general | general | 64 | exceptional gm quote | Yes |
+| TL-0013 | general | general | 100 | exceptional gm quote | Yes |
+| TL-0014 | general | general | 24 | exceptional gm quote | Yes |
+| TL-0015 | general | general | 64 | exceptional gm quote | Yes |
+| TL-0016 | general | general | 40 | exceptional gm quote | Yes |
+| TL-0017 | general | general | 40 | exceptional gm quote | Yes |
+| TL-0018 | general | general | 160 | exceptional gm quote | Yes |
+| TL-0019 | general | general | 24 | exceptional gm quote | Yes |
+| TL-0020 | general | general | 40 | exceptional gm quote | Yes |
+| TL-0022 | general | general | 40 | exceptional gm quote | Yes |
+| TL-0023 | general | general | 40 | exceptional gm quote | Yes |
+| TL-0026 | general | general | 100 | exceptional gm quote | Yes |
+| TL-0027 | general | general | 64 | exceptional gm quote | Yes |
+| TL-0028 | general | general | 100 | exceptional gm quote | Yes |
+| TL-0029 | general | general | 100 | exceptional gm quote | Yes |
+| TL-0030 | general | general | 64 | exceptional gm quote | Yes |
+| TL-0031 | general | general | 64 | exceptional gm quote | Yes |
+| TL-0032 | general | general | 100 | exceptional gm quote | Yes |
+| TL-0033 | general | general | 160 | exceptional gm quote | Yes |
+| TL-0034 | general | general | 250 | exceptional gm quote | Yes |
+| TL-0035 | general | general | 64 | exceptional gm quote | Yes |
+| TL-0036 | general | general | 64 | exceptional gm quote | Yes |
+| TL-0037 | general | general | 160 | exceptional gm quote | Yes |
+| TL-0038 | general | general | 40 | exceptional gm quote | Yes |
+| TL-0039 | general | general | 100 | exceptional gm quote | Yes |
+
+### TL-0040 – TL-0072
+
+| ID | Unit | Archetype | Availability | Source class | Limited salvage | Equipment GM review | Category | Inventory IDs |
+|---|---|---|---|---|---|---|---|---|
+| TL-0040 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Vehicle & Repair | DZ-INV-01, DZ-INV-13, DZ-INV-08, DZ-INV-09, DZ-INV-12 |
+| TL-0041 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Vehicle & Repair | DZ-INV-01, DZ-INV-13, DZ-INV-08, DZ-INV-09, DZ-INV-12 |
+| TL-0042 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Vehicle & Repair | DZ-INV-01, DZ-INV-13, DZ-INV-08, DZ-INV-09, DZ-INV-12 |
+| TL-0043 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Vehicle & Repair | DZ-INV-01, DZ-INV-13, DZ-INV-08, DZ-INV-09, DZ-INV-12 |
+| TL-0044 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Vehicle & Repair | DZ-INV-01, DZ-INV-13, DZ-INV-08, DZ-INV-09, DZ-INV-12 |
+| TL-0045 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Vehicle & Repair | DZ-INV-01, DZ-INV-13, DZ-INV-08, DZ-INV-09, DZ-INV-12 |
+| TL-0047 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Vehicle & Repair | DZ-INV-01, DZ-INV-13, DZ-INV-08, DZ-INV-09, DZ-INV-12 |
+| TL-0048 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Vehicle & Repair | DZ-INV-01, DZ-INV-13, DZ-INV-08, DZ-INV-09, DZ-INV-12 |
+| TL-0049 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Vehicle & Repair | DZ-INV-01, DZ-INV-13, DZ-INV-08, DZ-INV-09, DZ-INV-12 |
+| TL-0050 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Vehicle & Repair | DZ-INV-01, DZ-INV-13, DZ-INV-08, DZ-INV-09, DZ-INV-12 |
+| TL-0051 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Farm & Garden | DZ-INV-04, DZ-INV-13, DZ-INV-05 |
+| TL-0052 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Farm & Garden | DZ-INV-04, DZ-INV-13, DZ-INV-05 |
+| TL-0053 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Farm & Garden | DZ-INV-04, DZ-INV-13, DZ-INV-05 |
+| TL-0054 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Farm & Garden | DZ-INV-04, DZ-INV-13, DZ-INV-05 |
+| TL-0055 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Farm & Garden | DZ-INV-04, DZ-INV-13, DZ-INV-05 |
+| TL-0056 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Farm & Garden | DZ-INV-04, DZ-INV-13, DZ-INV-05 |
+| TL-0058 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Farm & Garden | DZ-INV-04, DZ-INV-13, DZ-INV-05 |
+| TL-0059 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Farm & Garden | DZ-INV-04, DZ-INV-13, DZ-INV-05 |
+| TL-0060 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Farm & Garden | DZ-INV-04, DZ-INV-13, DZ-INV-05 |
+| TL-0061 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Farm & Garden | DZ-INV-04, DZ-INV-13, DZ-INV-05 |
+| TL-0062 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Farm & Garden | DZ-INV-04, DZ-INV-13, DZ-INV-05 |
+| TL-0064 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Farm & Garden | DZ-INV-04, DZ-INV-13, DZ-INV-05 |
+| TL-0065 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Farm & Garden | DZ-INV-04, DZ-INV-13, DZ-INV-05 |
+| TL-0066 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Farm & Garden | DZ-INV-04, DZ-INV-13, DZ-INV-05 |
+| TL-0067 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Outdoor & Off-grid | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| TL-0068 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Outdoor & Off-grid | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| TL-0069 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Outdoor & Off-grid | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| TL-0070 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Outdoor & Off-grid | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| TL-0071 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Outdoor & Off-grid | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| TL-0072 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Outdoor & Off-grid | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+
+| ID | Pricing category | Pricing class | Base points | Quote mode | Pricing GM review |
+|---|---|---|---|---|---|
+| TL-0040 | general | general | 64 | exceptional gm quote | Yes |
+| TL-0041 | general | general | 64 | exceptional gm quote | Yes |
+| TL-0042 | general | general | 40 | exceptional gm quote | Yes |
+| TL-0043 | general | general | 64 | exceptional gm quote | Yes |
+| TL-0044 | general | general | 40 | exceptional gm quote | Yes |
+| TL-0045 | general | general | 100 | exceptional gm quote | Yes |
+| TL-0047 | general | general | 24 | exceptional gm quote | Yes |
+| TL-0048 | general | general | 40 | exceptional gm quote | Yes |
+| TL-0049 | general | general | 100 | exceptional gm quote | Yes |
+| TL-0050 | general | general | 40 | exceptional gm quote | Yes |
+| TL-0051 | general | general | 40 | exceptional gm quote | Yes |
+| TL-0052 | general | general | 40 | exceptional gm quote | Yes |
+| TL-0053 | general | general | 40 | exceptional gm quote | Yes |
+| TL-0054 | general | general | 40 | exceptional gm quote | Yes |
+| TL-0055 | general | general | 40 | exceptional gm quote | Yes |
+| TL-0056 | general | general | 24 | exceptional gm quote | Yes |
+| TL-0058 | general | general | 64 | exceptional gm quote | Yes |
+| TL-0059 | general | general | 40 | exceptional gm quote | Yes |
+| TL-0060 | general | general | 64 | exceptional gm quote | Yes |
+| TL-0061 | general | general | 40 | exceptional gm quote | Yes |
+| TL-0062 | general | general | 40 | exceptional gm quote | Yes |
+| TL-0064 | general | general | 24 | exceptional gm quote | Yes |
+| TL-0065 | general | general | 24 | exceptional gm quote | Yes |
+| TL-0066 | general | general | 40 | exceptional gm quote | Yes |
+| TL-0067 | general | general | 40 | exceptional gm quote | Yes |
+| TL-0068 | general | general | 64 | exceptional gm quote | Yes |
+| TL-0069 | general | general | 40 | exceptional gm quote | Yes |
+| TL-0070 | general | general | 40 | exceptional gm quote | Yes |
+| TL-0071 | general | general | 40 | exceptional gm quote | Yes |
+| TL-0072 | general | general | 64 | exceptional gm quote | Yes |
+
+### TL-0074 – TL-0124
+
+| ID | Unit | Archetype | Availability | Source class | Limited salvage | Equipment GM review | Category | Inventory IDs |
+|---|---|---|---|---|---|---|---|---|
+| TL-0074 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Outdoor & Off-grid | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| TL-0075 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Outdoor & Off-grid | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| TL-0076 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Outdoor & Off-grid | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| TL-0077 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Outdoor & Off-grid | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| TL-0078 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Outdoor & Off-grid | DZ-INV-01, DZ-INV-04, DZ-INV-07, DZ-INV-10, DZ-INV-15 |
+| TL-0081 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Electronics & Computing | DZ-INV-01, DZ-INV-09, DZ-INV-14 |
+| TL-0082 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Electronics & Computing | DZ-INV-01, DZ-INV-09, DZ-INV-14 |
+| TL-0083 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Electronics & Computing | DZ-INV-01, DZ-INV-09, DZ-INV-14 |
+| TL-0085 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Electronics & Computing | DZ-INV-01, DZ-INV-09, DZ-INV-14 |
+| TL-0086 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Electronics & Computing | DZ-INV-01, DZ-INV-09, DZ-INV-14 |
+| TL-0093 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Emergency & Field | DZ-INV-01, DZ-INV-02, DZ-INV-15 |
+| TL-0094 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Emergency & Field | DZ-INV-01, DZ-INV-02, DZ-INV-15 |
+| TL-0096 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Emergency & Field | DZ-INV-01, DZ-INV-02, DZ-INV-15 |
+| TL-0097 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Emergency & Field | DZ-INV-01, DZ-INV-02, DZ-INV-15 |
+| TL-0098 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Emergency & Field | DZ-INV-01, DZ-INV-02, DZ-INV-15 |
+| TL-0099 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Emergency & Field | DZ-INV-01, DZ-INV-02, DZ-INV-15 |
+| TL-0100 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Emergency & Field | DZ-INV-01, DZ-INV-02, DZ-INV-15 |
+| TL-0101 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Emergency & Field | DZ-INV-01, DZ-INV-02, DZ-INV-15 |
+| TL-0102 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Emergency & Field | DZ-INV-01, DZ-INV-02, DZ-INV-15 |
+| TL-0103 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Emergency & Field | DZ-INV-01, DZ-INV-02, DZ-INV-15 |
+| TL-0104 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Emergency & Field | DZ-INV-01, DZ-INV-02, DZ-INV-15 |
+| TL-0115 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Homeowner Basics | DZ-INV-01, DZ-INV-04, DZ-INV-10, DZ-INV-13, DZ-INV-03, DZ-INV-06, DZ-INV-11 |
+| TL-0116 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Homeowner Basics | DZ-INV-01, DZ-INV-04, DZ-INV-10, DZ-INV-13, DZ-INV-03, DZ-INV-06, DZ-INV-11 |
+| TL-0117 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Homeowner Basics | DZ-INV-01, DZ-INV-04, DZ-INV-10, DZ-INV-13, DZ-INV-03, DZ-INV-06, DZ-INV-11 |
+| TL-0118 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Homeowner Basics | DZ-INV-01, DZ-INV-04, DZ-INV-10, DZ-INV-13, DZ-INV-03, DZ-INV-06, DZ-INV-11 |
+| TL-0120 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Homeowner Basics | DZ-INV-01, DZ-INV-04, DZ-INV-10, DZ-INV-13, DZ-INV-03, DZ-INV-06, DZ-INV-11 |
+| TL-0121 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Homeowner Basics | DZ-INV-01, DZ-INV-04, DZ-INV-10, DZ-INV-13, DZ-INV-03, DZ-INV-06, DZ-INV-11 |
+| TL-0122 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Homeowner Basics | DZ-INV-01, DZ-INV-04, DZ-INV-10, DZ-INV-13, DZ-INV-03, DZ-INV-06, DZ-INV-11 |
+| TL-0123 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Homeowner Basics | DZ-INV-01, DZ-INV-04, DZ-INV-10, DZ-INV-13, DZ-INV-03, DZ-INV-06, DZ-INV-11 |
+| TL-0124 | One retail unit or named set; contents limited to the product description | — | Ra | finite salvage or exceptional | No | Yes | Homeowner Basics | DZ-INV-01, DZ-INV-04, DZ-INV-10, DZ-INV-13, DZ-INV-03, DZ-INV-06, DZ-INV-11 |
+
+| ID | Pricing category | Pricing class | Base points | Quote mode | Pricing GM review |
+|---|---|---|---|---|---|
+| TL-0074 | general | general | 24 | exceptional gm quote | Yes |
+| TL-0075 | general | general | 40 | exceptional gm quote | Yes |
+| TL-0076 | general | general | 64 | exceptional gm quote | Yes |
+| TL-0077 | general | general | 64 | exceptional gm quote | Yes |
+| TL-0078 | general | general | 40 | exceptional gm quote | Yes |
+| TL-0081 | general | general | 100 | exceptional gm quote | Yes |
+| TL-0082 | general | general | 40 | exceptional gm quote | Yes |
+| TL-0083 | general | general | 64 | exceptional gm quote | Yes |
+| TL-0085 | general | general | 24 | exceptional gm quote | Yes |
+| TL-0086 | general | general | 40 | exceptional gm quote | Yes |
+| TL-0093 | general | general | 24 | exceptional gm quote | Yes |
+| TL-0094 | general | general | 24 | exceptional gm quote | Yes |
+| TL-0096 | general | general | 64 | exceptional gm quote | Yes |
+| TL-0097 | general | general | 100 | exceptional gm quote | Yes |
+| TL-0098 | general | general | 100 | exceptional gm quote | Yes |
+| TL-0099 | general | general | 24 | exceptional gm quote | Yes |
+| TL-0100 | general | general | 40 | exceptional gm quote | Yes |
+| TL-0101 | general | general | 100 | exceptional gm quote | Yes |
+| TL-0102 | general | general | 64 | exceptional gm quote | Yes |
+| TL-0103 | general | general | 100 | exceptional gm quote | Yes |
+| TL-0104 | general | general | 64 | exceptional gm quote | Yes |
+| TL-0115 | general | general | 40 | exceptional gm quote | Yes |
+| TL-0116 | general | general | 24 | exceptional gm quote | Yes |
+| TL-0117 | general | general | 24 | exceptional gm quote | Yes |
+| TL-0118 | general | general | 16 | exceptional gm quote | Yes |
+| TL-0120 | general | general | 64 | exceptional gm quote | Yes |
+| TL-0121 | general | general | 64 | exceptional gm quote | Yes |
+| TL-0122 | general | general | 24 | exceptional gm quote | Yes |
+| TL-0123 | general | general | 24 | exceptional gm quote | Yes |
+| TL-0124 | general | general | 40 | exceptional gm quote | Yes |
+
+**GM ONLY — END**
+
+---
+
+## Recovered 2051 legacy goods — Proposed reference only
+
+Source: [Dead Zone catalogue master](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/data/dead-zone/DEAD-ZONE-CATALOGUE.json), blob `e537e31fc76d25da4875b79f53d7a0569694592c`. All identities link to the contemporary master above; no additional item or modern price is implied. Equipment, pricing and commerce flags remain separate; the price is an exceptional fictional GM quote, not routine stock. No visibility or proposed status is changed.
+
+**GM ONLY — BEGIN**
+
+| ID | Unit | Archetype | Availability | Source class | Limited salvage | Equipment GM review | Routine retail | Status |
+|---|---|---|---|---|---|---|---|---|
+| SKU-0133 | General pry bar | EQ-034 | R | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-0134 | General pry bar | EQ-034 | R | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-0135 | General pry bar | EQ-034 | R | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-0136 | General pry bar | EQ-034 | R | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-0193 | General brush-clearing tool | EQ-049 | R | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-0194 | General brush-clearing tool | EQ-049 | R | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-0195 | General brush-clearing tool | EQ-049 | R | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-0196 | General brush-clearing tool | EQ-049 | R | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-0197 | Utility knife | EQ-050 | R | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-0198 | Utility knife | EQ-050 | R | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-0199 | Utility knife | EQ-050 | R | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-0200 | Utility knife | EQ-050 | R | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-0325 | General outdoor binoculars | EQ-082 | R | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-0326 | General outdoor binoculars | EQ-082 | R | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-0327 | General outdoor binoculars | EQ-082 | R | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-0328 | General outdoor binoculars | EQ-082 | R | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-0389 | Abstract improvised item | EQ-098 | C | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-0390 | Abstract improvised item | EQ-098 | C | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-0391 | Abstract improvised item | EQ-098 | C | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-0392 | Generic fictional club | EQ-099 | C | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-0393 | Generic fictional club | EQ-099 | C | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-0394 | Generic fictional club | EQ-099 | C | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-0395 | Generic fictional club | EQ-099 | C | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-0396 | Generic fictional heavy hand weapon | EQ-100 | C | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-0397 | Generic fictional heavy hand weapon | EQ-100 | C | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-0398 | Generic fictional heavy hand weapon | EQ-100 | C | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-0399 | Generic fictional heavy hand weapon | EQ-100 | C | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-0400 | Generic fictional bow | EQ-101 | C | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-0401 | Generic fictional bow | EQ-101 | C | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-0402 | Generic fictional bow | EQ-101 | C | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-0403 | Generic fictional bow | EQ-101 | C | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-0404 | Generic fictional crossbow | EQ-102 | C | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-0405 | Generic fictional crossbow | EQ-102 | C | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-0406 | Generic fictional crossbow | EQ-102 | C | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-0407 | Generic fictional crossbow | EQ-102 | C | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-0420 | Abstract maintenance supply kit | EQ-106 | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-0421 | Abstract maintenance supply kit | EQ-106 | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-0422 | Abstract maintenance supply kit | EQ-106 | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-0423 | Abstract maintenance supply kit | EQ-106 | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-0424 | Generic fictional carrying accessory | EQ-107 | C | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-0425 | Generic fictional carrying accessory | EQ-107 | C | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-0426 | Generic fictional carrying accessory | EQ-107 | C | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-0427 | Generic fictional carrying accessory | EQ-107 | C | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-0468 | Empty wheelbarrow | EQ-118 | C | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-0469 | Empty wheelbarrow | EQ-118 | C | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-0470 | Empty wheelbarrow | EQ-118 | C | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-0471 | Empty wheelbarrow | EQ-118 | C | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-AM-C01 | 50-count ammunition pack | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-AM-C02 | 50-count ammunition pack | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-AM-C03 | 50-count ammunition pack | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-AM-C04 | 50-count ammunition pack | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-AM-C05 | 20-count ammunition pack | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-AM-C06 | 20-count ammunition pack | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-AM-C07 | 20-count ammunition pack | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-AM-C08 | 50-count ammunition pack | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-AM-C09 | 20-count ammunition pack | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-AM-C10 | 25-count ammunition pack | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-AM-C11 | 25-count ammunition pack | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-AM-C12 | 25-count ammunition pack | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-AM-C13 | 50-count ammunition pack | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-AM-C14 | 20-count ammunition pack | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-AM-C15 | 20 shot-equivalent supply units-count ammunition pack | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-AM-C16 | 100-count ammunition pack | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-AM-C17 | 100-count ammunition pack | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-AX-001 | One listed item or explicitly described pack | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-AX-002 | One listed item or explicitly described pack | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-AX-003 | One listed item or explicitly described pack | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-AX-004 | One listed item or explicitly described pack | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-AX-005 | One listed item or explicitly described pack | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-AX-006 | One listed item or explicitly described pack | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-AX-007 | One listed item or explicitly described pack | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-AX-008 | One listed item or explicitly described pack | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-AX-009 | One listed item or explicitly described pack | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-AX-010 | One listed item or explicitly described pack | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-AX-011 | One listed item or explicitly described pack | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-AX-012 | One listed item or explicitly described pack | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-AX-013 | One listed item or explicitly described pack | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-AX-014 | One listed item or explicitly described pack | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-AX-015 | One listed item or explicitly described pack | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-AX-016 | One listed item or explicitly described pack | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-AX-017 | One listed item or explicitly described pack | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-AX-018 | One listed item or explicitly described pack | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-AX-019 | One listed item or explicitly described pack | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-AX-020 | One listed item or explicitly described pack | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-AX-021 | One listed item or explicitly described pack | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-AX-022 | One listed item or explicitly described pack | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-AX-023 | One listed item or explicitly described pack | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-AX-024 | One listed item or explicitly described pack | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-AX-025 | One listed item or explicitly described pack | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-AX-026 | One listed item or explicitly described pack | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-AX-027 | One listed item or explicitly described pack | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-AX-028 | One listed item or explicitly described pack | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-AX-029 | One listed item or explicitly described pack | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-AX-030 | One listed item or explicitly described pack | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-AX-031 | One listed item or explicitly described pack | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-AX-032 | One listed item or explicitly described pack | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-AX-033 | One listed item or explicitly described pack | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-AX-034 | One listed item or explicitly described pack | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-AX-035 | One listed item or explicitly described pack | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-AX-036 | One listed item or explicitly described pack | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-AX-037 | One listed item or explicitly described pack | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-AX-038 | One listed item or explicitly described pack | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-AX-039 | One listed item or explicitly described pack | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-AX-040 | One listed item or explicitly described pack | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-AX-041 | One listed item or explicitly described pack | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-AX-042 | One listed item or explicitly described pack | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-AX-043 | One listed item or explicitly described pack | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-AX-044 | One listed item or explicitly described pack | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-EQ-029 | General-purpose claw hammer; total weight | EQ-029 | R | generic_reference_review | No | Yes | No | proposed |
+| SKU-EQ-034 | General pry bar | EQ-034 | R | generic_reference_review | No | Yes | No | proposed |
+| SKU-EQ-049 | General brush-clearing tool | EQ-049 | R | generic_reference_review | No | Yes | No | proposed |
+| SKU-EQ-050 | Utility knife | EQ-050 | R | generic_reference_review | No | Yes | No | proposed |
+| SKU-EQ-082 | General outdoor binoculars | EQ-082 | R | generic_reference_review | No | Yes | No | proposed |
+| SKU-EQ-098 | Abstract improvised item | EQ-098 | C | generic_reference_review | No | Yes | No | proposed |
+| SKU-EQ-099 | Generic fictional club | EQ-099 | C | generic_reference_review | No | Yes | No | proposed |
+| SKU-EQ-100 | Generic fictional heavy hand weapon | EQ-100 | C | generic_reference_review | No | Yes | No | proposed |
+| SKU-EQ-101 | Generic fictional bow | EQ-101 | C | generic_reference_review | No | Yes | No | proposed |
+| SKU-EQ-102 | Generic fictional crossbow | EQ-102 | C | generic_reference_review | No | Yes | No | proposed |
+| SKU-EQ-103 | Fictional generic game category | EQ-103 | Ra | finite_salvage_or_exceptional | Yes | Yes | No | proposed |
+| SKU-EQ-104 | Fictional generic game category | EQ-104 | Ra | finite_salvage_or_exceptional | Yes | Yes | No | proposed |
+| SKU-EQ-105 | Abstract game supply unit; no real cartridge specification | EQ-105 | Ra | finite_salvage_or_exceptional | Yes | Yes | No | proposed |
+| SKU-EQ-106 | Abstract maintenance supply kit | EQ-106 | Ra | generic_reference_review | No | Yes | No | proposed |
+| SKU-EQ-107 | Generic fictional carrying accessory | EQ-107 | C | generic_reference_review | No | Yes | No | proposed |
+| SKU-EQ-118 | Empty wheelbarrow | EQ-118 | C | generic_reference_review | No | Yes | No | proposed |
+| SKU-FW-001 | Detachable 17-round included feed, empty; no loose ammunition | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-FW-002 | Detachable 12-round included feed, empty; no loose ammunition | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-FW-003 | 6-round cylinder included feed, empty; no loose ammunition | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-FW-004 | 6-round cylinder included feed, empty; no loose ammunition | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-FW-005 | Detachable 8-round included feed, empty; no loose ammunition | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-FW-006 | Detachable 20-round **included** included feed, empty; no loose ammunition | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-FW-007 | Detachable 30-round included feed, empty; no loose ammunition | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-FW-008 | Detachable 10-round included feed, empty; no loose ammunition | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-FW-009 | Internal 5-round included feed, empty; no loose ammunition | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-FW-010 | Tubular 6-round included feed, empty; no loose ammunition | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-FW-011 | Detachable 10-round included feed, empty; no loose ammunition | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-FW-012 | Detachable 10-round included feed, empty; no loose ammunition | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-FW-013 | Tubular 5-round included feed, empty; no loose ammunition | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-FW-014 | Two chambers included feed, empty; no loose ammunition | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-FW-015 | Tubular 4-round included feed, empty; no loose ammunition | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-FW-016 | Tubular 6-round included feed, empty; no loose ammunition | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-FW-017 | Detachable 20-round included feed, empty; no loose ammunition | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-FW-018 | Detachable 30-round included feed, empty; no loose ammunition | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-FW-019 | Detachable 20-round included feed, empty; no loose ammunition | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-FW-020 | Detachable 5-round included feed, empty; no loose ammunition | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-FW-021 | Single chamber included feed, empty; no loose ammunition | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-FW-022 | Single charge included feed, empty; no loose ammunition | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-FW-023 | Belt-fed; 100-load box included feed, empty; no loose ammunition | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-FW-024 | Belt-fed; 100-load box included feed, empty; no loose ammunition | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-KN-001 | One listed item or explicitly described pack | — | R | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-KN-002 | One listed item or explicitly described pack | — | R | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-KN-003 | One listed item or explicitly described pack | — | R | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-KN-004 | One listed item or explicitly described pack | — | R | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-KN-005 | One listed item or explicitly described pack | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-KN-006 | One listed item or explicitly described pack | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-KN-007 | One listed item or explicitly described pack | — | R | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-KN-008 | One listed item or explicitly described pack | — | R | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-KN-009 | One listed item or explicitly described pack | — | R | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-KN-010 | One listed item or explicitly described pack | — | R | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-KN-011 | One listed item or explicitly described pack | — | R | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-KN-012 | One listed item or explicitly described pack | — | R | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-KN-013 | One listed item or explicitly described pack | — | R | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-KN-014 | One listed item or explicitly described pack | — | R | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-KN-015 | One listed item or explicitly described pack | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| SKU-KN-016 | One listed item or explicitly described pack | — | R | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| TL-0021 | One retail unit or named set; contents limited to the product description | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| TL-0024 | One retail unit or named set; contents limited to the product description | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| TL-0057 | One retail unit or named set; contents limited to the product description | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| TL-0063 | One retail unit or named set; contents limited to the product description | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| TL-0073 | One retail unit or named set; contents limited to the product description | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| TL-0095 | One retail unit or named set; contents limited to the product description | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| TL-0105 | One retail unit or named set; contents limited to the product description | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| TL-0106 | One retail unit or named set; contents limited to the product description | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| TL-0107 | One retail unit or named set; contents limited to the product description | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| TL-0108 | One retail unit or named set; contents limited to the product description | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| TL-0109 | One retail unit or named set; contents limited to the product description | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| TL-0110 | One retail unit or named set; contents limited to the product description | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| TL-0111 | One retail unit or named set; contents limited to the product description | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| TL-0112 | One retail unit or named set; contents limited to the product description | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| TL-0113 | One retail unit or named set; contents limited to the product description | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| TL-0114 | One retail unit or named set; contents limited to the product description | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+| TL-0119 | One retail unit or named set; contents limited to the product description | — | Ra | finite_salvage_or_exceptional | No | Yes | No | proposed |
+
+### Recovered legacy supplier links
+
+| ID | Inventory ID | Availability | Category | Limited salvage |
+|---|---|---|---|---|
+| SKU-0133 | DZ-INV-01 | R | Tools | No |
+| SKU-0133 | DZ-INV-13 | R | Tools | No |
+| SKU-0133 | DZ-INV-03 | R | Tools | No |
+| SKU-0133 | DZ-INV-08 | R | Tools | No |
+| SKU-0133 | DZ-INV-09 | R | Tools | No |
+| SKU-0133 | DZ-INV-12 | R | Tools | No |
+| SKU-0133 | DZ-INV-14 | R | Tools | No |
+| SKU-0133 | DZ-INV-15 | R | Tools | No |
+| SKU-0134 | DZ-INV-01 | R | Tools | No |
+| SKU-0134 | DZ-INV-13 | R | Tools | No |
+| SKU-0134 | DZ-INV-03 | R | Tools | No |
+| SKU-0134 | DZ-INV-08 | R | Tools | No |
+| SKU-0134 | DZ-INV-09 | R | Tools | No |
+| SKU-0134 | DZ-INV-12 | R | Tools | No |
+| SKU-0134 | DZ-INV-14 | R | Tools | No |
+| SKU-0134 | DZ-INV-15 | R | Tools | No |
+| SKU-0135 | DZ-INV-01 | R | Tools | No |
+| SKU-0135 | DZ-INV-13 | R | Tools | No |
+| SKU-0135 | DZ-INV-03 | R | Tools | No |
+| SKU-0135 | DZ-INV-08 | R | Tools | No |
+| SKU-0135 | DZ-INV-09 | R | Tools | No |
+| SKU-0135 | DZ-INV-12 | R | Tools | No |
+| SKU-0135 | DZ-INV-14 | R | Tools | No |
+| SKU-0135 | DZ-INV-15 | R | Tools | No |
+| SKU-0136 | DZ-INV-01 | R | Tools | No |
+| SKU-0136 | DZ-INV-13 | R | Tools | No |
+| SKU-0136 | DZ-INV-03 | R | Tools | No |
+| SKU-0136 | DZ-INV-08 | R | Tools | No |
+| SKU-0136 | DZ-INV-09 | R | Tools | No |
+| SKU-0136 | DZ-INV-12 | R | Tools | No |
+| SKU-0136 | DZ-INV-14 | R | Tools | No |
+| SKU-0136 | DZ-INV-15 | R | Tools | No |
+| SKU-0193 | DZ-INV-01 | R | Tools | No |
+| SKU-0193 | DZ-INV-13 | R | Tools | No |
+| SKU-0193 | DZ-INV-03 | R | Tools | No |
+| SKU-0193 | DZ-INV-08 | R | Tools | No |
+| SKU-0193 | DZ-INV-09 | R | Tools | No |
+| SKU-0193 | DZ-INV-12 | R | Tools | No |
+| SKU-0193 | DZ-INV-14 | R | Tools | No |
+| SKU-0193 | DZ-INV-15 | R | Tools | No |
+| SKU-0194 | DZ-INV-01 | R | Tools | No |
+| SKU-0194 | DZ-INV-13 | R | Tools | No |
+| SKU-0194 | DZ-INV-03 | R | Tools | No |
+| SKU-0194 | DZ-INV-08 | R | Tools | No |
+| SKU-0194 | DZ-INV-09 | R | Tools | No |
+| SKU-0194 | DZ-INV-12 | R | Tools | No |
+| SKU-0194 | DZ-INV-14 | R | Tools | No |
+| SKU-0194 | DZ-INV-15 | R | Tools | No |
+| SKU-0195 | DZ-INV-01 | R | Tools | No |
+| SKU-0195 | DZ-INV-13 | R | Tools | No |
+| SKU-0195 | DZ-INV-03 | R | Tools | No |
+| SKU-0195 | DZ-INV-08 | R | Tools | No |
+| SKU-0195 | DZ-INV-09 | R | Tools | No |
+| SKU-0195 | DZ-INV-12 | R | Tools | No |
+| SKU-0195 | DZ-INV-14 | R | Tools | No |
+| SKU-0195 | DZ-INV-15 | R | Tools | No |
+| SKU-0196 | DZ-INV-01 | R | Tools | No |
+| SKU-0196 | DZ-INV-13 | R | Tools | No |
+| SKU-0196 | DZ-INV-03 | R | Tools | No |
+| SKU-0196 | DZ-INV-08 | R | Tools | No |
+| SKU-0196 | DZ-INV-09 | R | Tools | No |
+| SKU-0196 | DZ-INV-12 | R | Tools | No |
+| SKU-0196 | DZ-INV-14 | R | Tools | No |
+| SKU-0196 | DZ-INV-15 | R | Tools | No |
+| SKU-0197 | DZ-INV-01 | R | Tools | No |
+| SKU-0197 | DZ-INV-13 | R | Tools | No |
+| SKU-0197 | DZ-INV-03 | R | Tools | No |
+| SKU-0197 | DZ-INV-08 | R | Tools | No |
+| SKU-0197 | DZ-INV-09 | R | Tools | No |
+| SKU-0197 | DZ-INV-12 | R | Tools | No |
+| SKU-0197 | DZ-INV-14 | R | Tools | No |
+| SKU-0197 | DZ-INV-15 | R | Tools | No |
+| SKU-0198 | DZ-INV-01 | R | Tools | No |
+| SKU-0198 | DZ-INV-13 | R | Tools | No |
+| SKU-0198 | DZ-INV-03 | R | Tools | No |
+| SKU-0198 | DZ-INV-08 | R | Tools | No |
+| SKU-0198 | DZ-INV-09 | R | Tools | No |
+| SKU-0198 | DZ-INV-12 | R | Tools | No |
+| SKU-0198 | DZ-INV-14 | R | Tools | No |
+| SKU-0198 | DZ-INV-15 | R | Tools | No |
+| SKU-0199 | DZ-INV-01 | R | Tools | No |
+| SKU-0199 | DZ-INV-13 | R | Tools | No |
+| SKU-0199 | DZ-INV-03 | R | Tools | No |
+| SKU-0199 | DZ-INV-08 | R | Tools | No |
+| SKU-0199 | DZ-INV-09 | R | Tools | No |
+| SKU-0199 | DZ-INV-12 | R | Tools | No |
+| SKU-0199 | DZ-INV-14 | R | Tools | No |
+| SKU-0199 | DZ-INV-15 | R | Tools | No |
+| SKU-0200 | DZ-INV-01 | R | Tools | No |
+| SKU-0200 | DZ-INV-13 | R | Tools | No |
+| SKU-0200 | DZ-INV-03 | R | Tools | No |
+| SKU-0200 | DZ-INV-08 | R | Tools | No |
+| SKU-0200 | DZ-INV-09 | R | Tools | No |
+| SKU-0200 | DZ-INV-12 | R | Tools | No |
+| SKU-0200 | DZ-INV-14 | R | Tools | No |
+| SKU-0200 | DZ-INV-15 | R | Tools | No |
+| SKU-0325 | DZ-INV-01 | R | Survival and shelter | No |
+| SKU-0325 | DZ-INV-04 | R | Survival and shelter | No |
+| SKU-0325 | DZ-INV-07 | R | Survival and shelter | No |
+| SKU-0325 | DZ-INV-10 | R | Survival and shelter | No |
+| SKU-0325 | DZ-INV-15 | R | Survival and shelter | No |
+| SKU-0326 | DZ-INV-01 | R | Survival and shelter | No |
+| SKU-0326 | DZ-INV-04 | R | Survival and shelter | No |
+| SKU-0326 | DZ-INV-07 | R | Survival and shelter | No |
+| SKU-0326 | DZ-INV-10 | R | Survival and shelter | No |
+| SKU-0326 | DZ-INV-15 | R | Survival and shelter | No |
+| SKU-0327 | DZ-INV-01 | R | Survival and shelter | No |
+| SKU-0327 | DZ-INV-04 | R | Survival and shelter | No |
+| SKU-0327 | DZ-INV-07 | R | Survival and shelter | No |
+| SKU-0327 | DZ-INV-10 | R | Survival and shelter | No |
+| SKU-0327 | DZ-INV-15 | R | Survival and shelter | No |
+| SKU-0328 | DZ-INV-01 | R | Survival and shelter | No |
+| SKU-0328 | DZ-INV-04 | R | Survival and shelter | No |
+| SKU-0328 | DZ-INV-07 | R | Survival and shelter | No |
+| SKU-0328 | DZ-INV-10 | R | Survival and shelter | No |
+| SKU-0328 | DZ-INV-15 | R | Survival and shelter | No |
+| SKU-0389 | DZ-INV-01 | C | Weapons (generic categories) | No |
+| SKU-0389 | DZ-INV-09 | C | Weapons (generic categories) | No |
+| SKU-0389 | DZ-INV-15 | C | Weapons (generic categories) | No |
+| SKU-0390 | DZ-INV-01 | C | Weapons (generic categories) | No |
+| SKU-0390 | DZ-INV-09 | C | Weapons (generic categories) | No |
+| SKU-0390 | DZ-INV-15 | C | Weapons (generic categories) | No |
+| SKU-0391 | DZ-INV-01 | C | Weapons (generic categories) | No |
+| SKU-0391 | DZ-INV-09 | C | Weapons (generic categories) | No |
+| SKU-0391 | DZ-INV-15 | C | Weapons (generic categories) | No |
+| SKU-0392 | DZ-INV-01 | C | Weapons (generic categories) | No |
+| SKU-0392 | DZ-INV-09 | C | Weapons (generic categories) | No |
+| SKU-0392 | DZ-INV-15 | C | Weapons (generic categories) | No |
+| SKU-0393 | DZ-INV-01 | C | Weapons (generic categories) | No |
+| SKU-0393 | DZ-INV-09 | C | Weapons (generic categories) | No |
+| SKU-0393 | DZ-INV-15 | C | Weapons (generic categories) | No |
+| SKU-0394 | DZ-INV-01 | C | Weapons (generic categories) | No |
+| SKU-0394 | DZ-INV-09 | C | Weapons (generic categories) | No |
+| SKU-0394 | DZ-INV-15 | C | Weapons (generic categories) | No |
+| SKU-0395 | DZ-INV-01 | C | Weapons (generic categories) | No |
+| SKU-0395 | DZ-INV-09 | C | Weapons (generic categories) | No |
+| SKU-0395 | DZ-INV-15 | C | Weapons (generic categories) | No |
+| SKU-0396 | DZ-INV-01 | C | Weapons (generic categories) | No |
+| SKU-0396 | DZ-INV-09 | C | Weapons (generic categories) | No |
+| SKU-0396 | DZ-INV-15 | C | Weapons (generic categories) | No |
+| SKU-0397 | DZ-INV-01 | C | Weapons (generic categories) | No |
+| SKU-0397 | DZ-INV-09 | C | Weapons (generic categories) | No |
+| SKU-0397 | DZ-INV-15 | C | Weapons (generic categories) | No |
+| SKU-0398 | DZ-INV-01 | C | Weapons (generic categories) | No |
+| SKU-0398 | DZ-INV-09 | C | Weapons (generic categories) | No |
+| SKU-0398 | DZ-INV-15 | C | Weapons (generic categories) | No |
+| SKU-0399 | DZ-INV-01 | C | Weapons (generic categories) | No |
+| SKU-0399 | DZ-INV-09 | C | Weapons (generic categories) | No |
+| SKU-0399 | DZ-INV-15 | C | Weapons (generic categories) | No |
+| SKU-0400 | DZ-INV-01 | C | Weapons (generic categories) | No |
+| SKU-0400 | DZ-INV-09 | C | Weapons (generic categories) | No |
+| SKU-0400 | DZ-INV-15 | C | Weapons (generic categories) | No |
+| SKU-0401 | DZ-INV-01 | C | Weapons (generic categories) | No |
+| SKU-0401 | DZ-INV-09 | C | Weapons (generic categories) | No |
+| SKU-0401 | DZ-INV-15 | C | Weapons (generic categories) | No |
+| SKU-0402 | DZ-INV-01 | C | Weapons (generic categories) | No |
+| SKU-0402 | DZ-INV-09 | C | Weapons (generic categories) | No |
+| SKU-0402 | DZ-INV-15 | C | Weapons (generic categories) | No |
+| SKU-0403 | DZ-INV-01 | C | Weapons (generic categories) | No |
+| SKU-0403 | DZ-INV-09 | C | Weapons (generic categories) | No |
+| SKU-0403 | DZ-INV-15 | C | Weapons (generic categories) | No |
+| SKU-0404 | DZ-INV-01 | C | Weapons (generic categories) | No |
+| SKU-0404 | DZ-INV-09 | C | Weapons (generic categories) | No |
+| SKU-0404 | DZ-INV-15 | C | Weapons (generic categories) | No |
+| SKU-0405 | DZ-INV-01 | C | Weapons (generic categories) | No |
+| SKU-0405 | DZ-INV-09 | C | Weapons (generic categories) | No |
+| SKU-0405 | DZ-INV-15 | C | Weapons (generic categories) | No |
+| SKU-0406 | DZ-INV-01 | C | Weapons (generic categories) | No |
+| SKU-0406 | DZ-INV-09 | C | Weapons (generic categories) | No |
+| SKU-0406 | DZ-INV-15 | C | Weapons (generic categories) | No |
+| SKU-0407 | DZ-INV-01 | C | Weapons (generic categories) | No |
+| SKU-0407 | DZ-INV-09 | C | Weapons (generic categories) | No |
+| SKU-0407 | DZ-INV-15 | C | Weapons (generic categories) | No |
+| SKU-0420 | DZ-INV-01 | Ra | Weapons (generic categories) | No |
+| SKU-0420 | DZ-INV-09 | Ra | Weapons (generic categories) | No |
+| SKU-0420 | DZ-INV-15 | Ra | Weapons (generic categories) | No |
+| SKU-0421 | DZ-INV-01 | Ra | Weapons (generic categories) | No |
+| SKU-0421 | DZ-INV-09 | Ra | Weapons (generic categories) | No |
+| SKU-0421 | DZ-INV-15 | Ra | Weapons (generic categories) | No |
+| SKU-0422 | DZ-INV-01 | Ra | Weapons (generic categories) | No |
+| SKU-0422 | DZ-INV-09 | Ra | Weapons (generic categories) | No |
+| SKU-0422 | DZ-INV-15 | Ra | Weapons (generic categories) | No |
+| SKU-0423 | DZ-INV-01 | Ra | Weapons (generic categories) | No |
+| SKU-0423 | DZ-INV-09 | Ra | Weapons (generic categories) | No |
+| SKU-0423 | DZ-INV-15 | Ra | Weapons (generic categories) | No |
+| SKU-0424 | DZ-INV-01 | C | Weapons (generic categories) | No |
+| SKU-0424 | DZ-INV-09 | C | Weapons (generic categories) | No |
+| SKU-0424 | DZ-INV-15 | C | Weapons (generic categories) | No |
+| SKU-0425 | DZ-INV-01 | C | Weapons (generic categories) | No |
+| SKU-0425 | DZ-INV-09 | C | Weapons (generic categories) | No |
+| SKU-0425 | DZ-INV-15 | C | Weapons (generic categories) | No |
+| SKU-0426 | DZ-INV-01 | C | Weapons (generic categories) | No |
+| SKU-0426 | DZ-INV-09 | C | Weapons (generic categories) | No |
+| SKU-0426 | DZ-INV-15 | C | Weapons (generic categories) | No |
+| SKU-0427 | DZ-INV-01 | C | Weapons (generic categories) | No |
+| SKU-0427 | DZ-INV-09 | C | Weapons (generic categories) | No |
+| SKU-0427 | DZ-INV-15 | C | Weapons (generic categories) | No |
+| SKU-0468 | DZ-INV-01 | C | Vehicles and transport | No |
+| SKU-0468 | DZ-INV-07 | C | Vehicles and transport | No |
+| SKU-0468 | DZ-INV-08 | C | Vehicles and transport | No |
+| SKU-0468 | DZ-INV-09 | C | Vehicles and transport | No |
+| SKU-0468 | DZ-INV-12 | C | Vehicles and transport | No |
+| SKU-0468 | DZ-INV-15 | C | Vehicles and transport | No |
+| SKU-0469 | DZ-INV-01 | C | Vehicles and transport | No |
+| SKU-0469 | DZ-INV-07 | C | Vehicles and transport | No |
+| SKU-0469 | DZ-INV-08 | C | Vehicles and transport | No |
+| SKU-0469 | DZ-INV-09 | C | Vehicles and transport | No |
+| SKU-0469 | DZ-INV-12 | C | Vehicles and transport | No |
+| SKU-0469 | DZ-INV-15 | C | Vehicles and transport | No |
+| SKU-0470 | DZ-INV-01 | C | Vehicles and transport | No |
+| SKU-0470 | DZ-INV-07 | C | Vehicles and transport | No |
+| SKU-0470 | DZ-INV-08 | C | Vehicles and transport | No |
+| SKU-0470 | DZ-INV-09 | C | Vehicles and transport | No |
+| SKU-0470 | DZ-INV-12 | C | Vehicles and transport | No |
+| SKU-0470 | DZ-INV-15 | C | Vehicles and transport | No |
+| SKU-0471 | DZ-INV-01 | C | Vehicles and transport | No |
+| SKU-0471 | DZ-INV-07 | C | Vehicles and transport | No |
+| SKU-0471 | DZ-INV-08 | C | Vehicles and transport | No |
+| SKU-0471 | DZ-INV-09 | C | Vehicles and transport | No |
+| SKU-0471 | DZ-INV-12 | C | Vehicles and transport | No |
+| SKU-0471 | DZ-INV-15 | C | Vehicles and transport | No |
+| SKU-AM-C01 | DZ-INV-01 | Ra | ammunition | No |
+| SKU-AM-C01 | DZ-INV-09 | Ra | ammunition | No |
+| SKU-AM-C02 | DZ-INV-01 | Ra | ammunition | No |
+| SKU-AM-C02 | DZ-INV-09 | Ra | ammunition | No |
+| SKU-AM-C03 | DZ-INV-01 | Ra | ammunition | No |
+| SKU-AM-C03 | DZ-INV-09 | Ra | ammunition | No |
+| SKU-AM-C04 | DZ-INV-01 | Ra | ammunition | No |
+| SKU-AM-C04 | DZ-INV-09 | Ra | ammunition | No |
+| SKU-AM-C05 | DZ-INV-01 | Ra | ammunition | No |
+| SKU-AM-C05 | DZ-INV-09 | Ra | ammunition | No |
+| SKU-AM-C06 | DZ-INV-01 | Ra | ammunition | No |
+| SKU-AM-C06 | DZ-INV-09 | Ra | ammunition | No |
+| SKU-AM-C07 | DZ-INV-01 | Ra | ammunition | No |
+| SKU-AM-C07 | DZ-INV-09 | Ra | ammunition | No |
+| SKU-AM-C08 | DZ-INV-01 | Ra | ammunition | No |
+| SKU-AM-C08 | DZ-INV-09 | Ra | ammunition | No |
+| SKU-AM-C09 | DZ-INV-01 | Ra | ammunition | No |
+| SKU-AM-C09 | DZ-INV-09 | Ra | ammunition | No |
+| SKU-AM-C10 | DZ-INV-01 | Ra | ammunition | No |
+| SKU-AM-C10 | DZ-INV-09 | Ra | ammunition | No |
+| SKU-AM-C11 | DZ-INV-01 | Ra | ammunition | No |
+| SKU-AM-C11 | DZ-INV-09 | Ra | ammunition | No |
+| SKU-AM-C12 | DZ-INV-01 | Ra | ammunition | No |
+| SKU-AM-C12 | DZ-INV-09 | Ra | ammunition | No |
+| SKU-AM-C13 | DZ-INV-01 | Ra | ammunition | No |
+| SKU-AM-C13 | DZ-INV-09 | Ra | ammunition | No |
+| SKU-AM-C14 | DZ-INV-01 | Ra | ammunition | No |
+| SKU-AM-C14 | DZ-INV-09 | Ra | ammunition | No |
+| SKU-AM-C15 | DZ-INV-01 | Ra | ammunition | No |
+| SKU-AM-C15 | DZ-INV-09 | Ra | ammunition | No |
+| SKU-AM-C16 | DZ-INV-01 | Ra | ammunition | No |
+| SKU-AM-C16 | DZ-INV-09 | Ra | ammunition | No |
+| SKU-AM-C17 | DZ-INV-01 | Ra | ammunition | No |
+| SKU-AM-C17 | DZ-INV-09 | Ra | ammunition | No |
+| SKU-AX-001 | DZ-INV-01 | Ra | firearm accessories | No |
+| SKU-AX-001 | DZ-INV-09 | Ra | firearm accessories | No |
+| SKU-AX-002 | DZ-INV-01 | Ra | firearm accessories | No |
+| SKU-AX-002 | DZ-INV-09 | Ra | firearm accessories | No |
+| SKU-AX-003 | DZ-INV-01 | Ra | firearm accessories | No |
+| SKU-AX-003 | DZ-INV-09 | Ra | firearm accessories | No |
+| SKU-AX-004 | DZ-INV-01 | Ra | firearm accessories | No |
+| SKU-AX-004 | DZ-INV-09 | Ra | firearm accessories | No |
+| SKU-AX-005 | DZ-INV-01 | Ra | firearm accessories | No |
+| SKU-AX-005 | DZ-INV-09 | Ra | firearm accessories | No |
+| SKU-AX-006 | DZ-INV-01 | Ra | firearm accessories | No |
+| SKU-AX-006 | DZ-INV-09 | Ra | firearm accessories | No |
+| SKU-AX-007 | DZ-INV-01 | Ra | firearm accessories | No |
+| SKU-AX-007 | DZ-INV-09 | Ra | firearm accessories | No |
+| SKU-AX-008 | DZ-INV-01 | Ra | firearm accessories | No |
+| SKU-AX-008 | DZ-INV-09 | Ra | firearm accessories | No |
+| SKU-AX-009 | DZ-INV-01 | Ra | firearm accessories | No |
+| SKU-AX-009 | DZ-INV-09 | Ra | firearm accessories | No |
+| SKU-AX-010 | DZ-INV-01 | Ra | firearm accessories | No |
+| SKU-AX-010 | DZ-INV-09 | Ra | firearm accessories | No |
+| SKU-AX-011 | DZ-INV-01 | Ra | firearm accessories | No |
+| SKU-AX-011 | DZ-INV-09 | Ra | firearm accessories | No |
+| SKU-AX-012 | DZ-INV-01 | Ra | firearm accessories | No |
+| SKU-AX-012 | DZ-INV-09 | Ra | firearm accessories | No |
+| SKU-AX-013 | DZ-INV-01 | Ra | firearm accessories | No |
+| SKU-AX-013 | DZ-INV-09 | Ra | firearm accessories | No |
+| SKU-AX-014 | DZ-INV-01 | Ra | firearm accessories | No |
+| SKU-AX-014 | DZ-INV-09 | Ra | firearm accessories | No |
+| SKU-AX-015 | DZ-INV-01 | Ra | firearm accessories | No |
+| SKU-AX-015 | DZ-INV-09 | Ra | firearm accessories | No |
+| SKU-AX-016 | DZ-INV-01 | Ra | firearm accessories | No |
+| SKU-AX-016 | DZ-INV-09 | Ra | firearm accessories | No |
+| SKU-AX-017 | DZ-INV-01 | Ra | firearm accessories | No |
+| SKU-AX-017 | DZ-INV-09 | Ra | firearm accessories | No |
+| SKU-AX-018 | DZ-INV-01 | Ra | firearm accessories | No |
+| SKU-AX-018 | DZ-INV-09 | Ra | firearm accessories | No |
+| SKU-AX-019 | DZ-INV-01 | Ra | firearm accessories | No |
+| SKU-AX-019 | DZ-INV-09 | Ra | firearm accessories | No |
+| SKU-AX-020 | DZ-INV-01 | Ra | firearm accessories | No |
+| SKU-AX-020 | DZ-INV-09 | Ra | firearm accessories | No |
+| SKU-AX-021 | DZ-INV-01 | Ra | firearm accessories | No |
+| SKU-AX-021 | DZ-INV-09 | Ra | firearm accessories | No |
+| SKU-AX-022 | DZ-INV-01 | Ra | firearm accessories | No |
+| SKU-AX-022 | DZ-INV-09 | Ra | firearm accessories | No |
+| SKU-AX-023 | DZ-INV-01 | Ra | firearm accessories | No |
+| SKU-AX-023 | DZ-INV-09 | Ra | firearm accessories | No |
+| SKU-AX-024 | DZ-INV-01 | Ra | firearm accessories | No |
+| SKU-AX-024 | DZ-INV-09 | Ra | firearm accessories | No |
+| SKU-AX-025 | DZ-INV-01 | Ra | firearm accessories | No |
+| SKU-AX-025 | DZ-INV-09 | Ra | firearm accessories | No |
+| SKU-AX-026 | DZ-INV-01 | Ra | firearm accessories | No |
+| SKU-AX-026 | DZ-INV-09 | Ra | firearm accessories | No |
+| SKU-AX-027 | DZ-INV-01 | Ra | firearm accessories | No |
+| SKU-AX-027 | DZ-INV-09 | Ra | firearm accessories | No |
+| SKU-AX-028 | DZ-INV-01 | Ra | firearm accessories | No |
+| SKU-AX-028 | DZ-INV-09 | Ra | firearm accessories | No |
+| SKU-AX-029 | DZ-INV-01 | Ra | firearm accessories | No |
+| SKU-AX-029 | DZ-INV-09 | Ra | firearm accessories | No |
+| SKU-AX-030 | DZ-INV-01 | Ra | firearm accessories | No |
+| SKU-AX-030 | DZ-INV-09 | Ra | firearm accessories | No |
+| SKU-AX-031 | DZ-INV-01 | Ra | firearm accessories | No |
+| SKU-AX-031 | DZ-INV-09 | Ra | firearm accessories | No |
+| SKU-AX-032 | DZ-INV-01 | Ra | firearm accessories | No |
+| SKU-AX-032 | DZ-INV-09 | Ra | firearm accessories | No |
+| SKU-AX-033 | DZ-INV-01 | Ra | firearm accessories | No |
+| SKU-AX-033 | DZ-INV-09 | Ra | firearm accessories | No |
+| SKU-AX-034 | DZ-INV-01 | Ra | firearm accessories | No |
+| SKU-AX-034 | DZ-INV-09 | Ra | firearm accessories | No |
+| SKU-AX-035 | DZ-INV-01 | Ra | firearm accessories | No |
+| SKU-AX-035 | DZ-INV-09 | Ra | firearm accessories | No |
+| SKU-AX-036 | DZ-INV-01 | Ra | firearm accessories | No |
+| SKU-AX-036 | DZ-INV-09 | Ra | firearm accessories | No |
+| SKU-AX-037 | DZ-INV-01 | Ra | firearm accessories | No |
+| SKU-AX-037 | DZ-INV-09 | Ra | firearm accessories | No |
+| SKU-AX-038 | DZ-INV-01 | Ra | firearm accessories | No |
+| SKU-AX-038 | DZ-INV-09 | Ra | firearm accessories | No |
+| SKU-AX-039 | DZ-INV-01 | Ra | firearm accessories | No |
+| SKU-AX-039 | DZ-INV-09 | Ra | firearm accessories | No |
+| SKU-AX-040 | DZ-INV-01 | Ra | firearm accessories | No |
+| SKU-AX-040 | DZ-INV-09 | Ra | firearm accessories | No |
+| SKU-AX-041 | DZ-INV-01 | Ra | firearm accessories | No |
+| SKU-AX-041 | DZ-INV-09 | Ra | firearm accessories | No |
+| SKU-AX-042 | DZ-INV-01 | Ra | firearm accessories | No |
+| SKU-AX-042 | DZ-INV-09 | Ra | firearm accessories | No |
+| SKU-AX-043 | DZ-INV-01 | Ra | firearm accessories | No |
+| SKU-AX-043 | DZ-INV-09 | Ra | firearm accessories | No |
+| SKU-AX-044 | DZ-INV-01 | Ra | firearm accessories | No |
+| SKU-AX-044 | DZ-INV-09 | Ra | firearm accessories | No |
+| SKU-EQ-029 | DZ-INV-01 | R | Tools | No |
+| SKU-EQ-029 | DZ-INV-13 | R | Tools | No |
+| SKU-EQ-029 | DZ-INV-03 | R | Tools | No |
+| SKU-EQ-029 | DZ-INV-08 | R | Tools | No |
+| SKU-EQ-029 | DZ-INV-09 | R | Tools | No |
+| SKU-EQ-029 | DZ-INV-12 | R | Tools | No |
+| SKU-EQ-029 | DZ-INV-14 | R | Tools | No |
+| SKU-EQ-029 | DZ-INV-15 | R | Tools | No |
+| SKU-EQ-034 | DZ-INV-01 | R | Tools | No |
+| SKU-EQ-034 | DZ-INV-13 | R | Tools | No |
+| SKU-EQ-034 | DZ-INV-03 | R | Tools | No |
+| SKU-EQ-034 | DZ-INV-08 | R | Tools | No |
+| SKU-EQ-034 | DZ-INV-09 | R | Tools | No |
+| SKU-EQ-034 | DZ-INV-12 | R | Tools | No |
+| SKU-EQ-034 | DZ-INV-14 | R | Tools | No |
+| SKU-EQ-034 | DZ-INV-15 | R | Tools | No |
+| SKU-EQ-049 | DZ-INV-01 | R | Tools | No |
+| SKU-EQ-049 | DZ-INV-13 | R | Tools | No |
+| SKU-EQ-049 | DZ-INV-03 | R | Tools | No |
+| SKU-EQ-049 | DZ-INV-08 | R | Tools | No |
+| SKU-EQ-049 | DZ-INV-09 | R | Tools | No |
+| SKU-EQ-049 | DZ-INV-12 | R | Tools | No |
+| SKU-EQ-049 | DZ-INV-14 | R | Tools | No |
+| SKU-EQ-049 | DZ-INV-15 | R | Tools | No |
+| SKU-EQ-050 | DZ-INV-01 | R | Tools | No |
+| SKU-EQ-050 | DZ-INV-13 | R | Tools | No |
+| SKU-EQ-050 | DZ-INV-03 | R | Tools | No |
+| SKU-EQ-050 | DZ-INV-08 | R | Tools | No |
+| SKU-EQ-050 | DZ-INV-09 | R | Tools | No |
+| SKU-EQ-050 | DZ-INV-12 | R | Tools | No |
+| SKU-EQ-050 | DZ-INV-14 | R | Tools | No |
+| SKU-EQ-050 | DZ-INV-15 | R | Tools | No |
+| SKU-EQ-082 | DZ-INV-01 | R | Survival and shelter | No |
+| SKU-EQ-082 | DZ-INV-04 | R | Survival and shelter | No |
+| SKU-EQ-082 | DZ-INV-07 | R | Survival and shelter | No |
+| SKU-EQ-082 | DZ-INV-10 | R | Survival and shelter | No |
+| SKU-EQ-082 | DZ-INV-15 | R | Survival and shelter | No |
+| SKU-EQ-098 | DZ-INV-01 | C | Weapons (generic categories) | No |
+| SKU-EQ-098 | DZ-INV-09 | C | Weapons (generic categories) | No |
+| SKU-EQ-098 | DZ-INV-15 | C | Weapons (generic categories) | No |
+| SKU-EQ-099 | DZ-INV-01 | C | Weapons (generic categories) | No |
+| SKU-EQ-099 | DZ-INV-09 | C | Weapons (generic categories) | No |
+| SKU-EQ-099 | DZ-INV-15 | C | Weapons (generic categories) | No |
+| SKU-EQ-100 | DZ-INV-01 | C | Weapons (generic categories) | No |
+| SKU-EQ-100 | DZ-INV-09 | C | Weapons (generic categories) | No |
+| SKU-EQ-100 | DZ-INV-15 | C | Weapons (generic categories) | No |
+| SKU-EQ-101 | DZ-INV-01 | C | Weapons (generic categories) | No |
+| SKU-EQ-101 | DZ-INV-09 | C | Weapons (generic categories) | No |
+| SKU-EQ-101 | DZ-INV-15 | C | Weapons (generic categories) | No |
+| SKU-EQ-102 | DZ-INV-01 | C | Weapons (generic categories) | No |
+| SKU-EQ-102 | DZ-INV-09 | C | Weapons (generic categories) | No |
+| SKU-EQ-102 | DZ-INV-15 | C | Weapons (generic categories) | No |
+| SKU-EQ-103 | DZ-INV-01 | Ra | Weapons (generic categories) | Yes |
+| SKU-EQ-103 | DZ-INV-09 | Ra | Weapons (generic categories) | Yes |
+| SKU-EQ-103 | DZ-INV-15 | Ra | Weapons (generic categories) | Yes |
+| SKU-EQ-104 | DZ-INV-01 | Ra | Weapons (generic categories) | Yes |
+| SKU-EQ-104 | DZ-INV-09 | Ra | Weapons (generic categories) | Yes |
+| SKU-EQ-104 | DZ-INV-15 | Ra | Weapons (generic categories) | Yes |
+| SKU-EQ-105 | DZ-INV-01 | Ra | Weapons (generic categories) | Yes |
+| SKU-EQ-105 | DZ-INV-09 | Ra | Weapons (generic categories) | Yes |
+| SKU-EQ-105 | DZ-INV-15 | Ra | Weapons (generic categories) | Yes |
+| SKU-EQ-106 | DZ-INV-01 | Ra | Weapons (generic categories) | No |
+| SKU-EQ-106 | DZ-INV-09 | Ra | Weapons (generic categories) | No |
+| SKU-EQ-106 | DZ-INV-15 | Ra | Weapons (generic categories) | No |
+| SKU-EQ-107 | DZ-INV-01 | C | Weapons (generic categories) | No |
+| SKU-EQ-107 | DZ-INV-09 | C | Weapons (generic categories) | No |
+| SKU-EQ-107 | DZ-INV-15 | C | Weapons (generic categories) | No |
+| SKU-EQ-118 | DZ-INV-01 | C | Vehicles and transport | No |
+| SKU-EQ-118 | DZ-INV-07 | C | Vehicles and transport | No |
+| SKU-EQ-118 | DZ-INV-08 | C | Vehicles and transport | No |
+| SKU-EQ-118 | DZ-INV-09 | C | Vehicles and transport | No |
+| SKU-EQ-118 | DZ-INV-12 | C | Vehicles and transport | No |
+| SKU-EQ-118 | DZ-INV-15 | C | Vehicles and transport | No |
+| SKU-FW-001 | DZ-INV-01 | Ra | firearms | No |
+| SKU-FW-001 | DZ-INV-09 | Ra | firearms | No |
+| SKU-FW-002 | DZ-INV-01 | Ra | firearms | No |
+| SKU-FW-002 | DZ-INV-09 | Ra | firearms | No |
+| SKU-FW-003 | DZ-INV-01 | Ra | firearms | No |
+| SKU-FW-003 | DZ-INV-09 | Ra | firearms | No |
+| SKU-FW-004 | DZ-INV-01 | Ra | firearms | No |
+| SKU-FW-004 | DZ-INV-09 | Ra | firearms | No |
+| SKU-FW-005 | DZ-INV-01 | Ra | firearms | No |
+| SKU-FW-005 | DZ-INV-09 | Ra | firearms | No |
+| SKU-FW-006 | DZ-INV-01 | Ra | firearms | No |
+| SKU-FW-006 | DZ-INV-09 | Ra | firearms | No |
+| SKU-FW-007 | DZ-INV-01 | Ra | firearms | No |
+| SKU-FW-007 | DZ-INV-09 | Ra | firearms | No |
+| SKU-FW-008 | DZ-INV-01 | Ra | firearms | No |
+| SKU-FW-008 | DZ-INV-09 | Ra | firearms | No |
+| SKU-FW-009 | DZ-INV-01 | Ra | firearms | No |
+| SKU-FW-009 | DZ-INV-09 | Ra | firearms | No |
+| SKU-FW-010 | DZ-INV-01 | Ra | firearms | No |
+| SKU-FW-010 | DZ-INV-09 | Ra | firearms | No |
+| SKU-FW-011 | DZ-INV-01 | Ra | firearms | No |
+| SKU-FW-011 | DZ-INV-09 | Ra | firearms | No |
+| SKU-FW-012 | DZ-INV-01 | Ra | firearms | No |
+| SKU-FW-012 | DZ-INV-09 | Ra | firearms | No |
+| SKU-FW-013 | DZ-INV-01 | Ra | firearms | No |
+| SKU-FW-013 | DZ-INV-09 | Ra | firearms | No |
+| SKU-FW-014 | DZ-INV-01 | Ra | firearms | No |
+| SKU-FW-014 | DZ-INV-09 | Ra | firearms | No |
+| SKU-FW-015 | DZ-INV-01 | Ra | firearms | No |
+| SKU-FW-015 | DZ-INV-09 | Ra | firearms | No |
+| SKU-FW-016 | DZ-INV-01 | Ra | firearms | No |
+| SKU-FW-016 | DZ-INV-09 | Ra | firearms | No |
+| SKU-FW-017 | DZ-INV-01 | Ra | firearms | No |
+| SKU-FW-017 | DZ-INV-09 | Ra | firearms | No |
+| SKU-FW-018 | DZ-INV-01 | Ra | firearms | No |
+| SKU-FW-018 | DZ-INV-09 | Ra | firearms | No |
+| SKU-FW-019 | DZ-INV-01 | Ra | firearms | No |
+| SKU-FW-019 | DZ-INV-09 | Ra | firearms | No |
+| SKU-FW-020 | DZ-INV-01 | Ra | firearms | No |
+| SKU-FW-020 | DZ-INV-09 | Ra | firearms | No |
+| SKU-FW-021 | DZ-INV-01 | Ra | firearms | No |
+| SKU-FW-021 | DZ-INV-09 | Ra | firearms | No |
+| SKU-FW-022 | DZ-INV-01 | Ra | firearms | No |
+| SKU-FW-022 | DZ-INV-09 | Ra | firearms | No |
+| SKU-FW-023 | DZ-INV-01 | Ra | firearms | No |
+| SKU-FW-023 | DZ-INV-09 | Ra | firearms | No |
+| SKU-FW-024 | DZ-INV-01 | Ra | firearms | No |
+| SKU-FW-024 | DZ-INV-09 | Ra | firearms | No |
+| SKU-KN-001 | DZ-INV-01 | R | knives and edged tools | No |
+| SKU-KN-001 | DZ-INV-09 | R | knives and edged tools | No |
+| SKU-KN-002 | DZ-INV-01 | R | knives and edged tools | No |
+| SKU-KN-002 | DZ-INV-09 | R | knives and edged tools | No |
+| SKU-KN-003 | DZ-INV-01 | R | knives and edged tools | No |
+| SKU-KN-003 | DZ-INV-09 | R | knives and edged tools | No |
+| SKU-KN-004 | DZ-INV-01 | R | knives and edged tools | No |
+| SKU-KN-004 | DZ-INV-09 | R | knives and edged tools | No |
+| SKU-KN-005 | DZ-INV-01 | Ra | knives and edged tools | No |
+| SKU-KN-005 | DZ-INV-09 | Ra | knives and edged tools | No |
+| SKU-KN-006 | DZ-INV-01 | Ra | knives and edged tools | No |
+| SKU-KN-006 | DZ-INV-09 | Ra | knives and edged tools | No |
+| SKU-KN-007 | DZ-INV-01 | R | knives and edged tools | No |
+| SKU-KN-007 | DZ-INV-09 | R | knives and edged tools | No |
+| SKU-KN-008 | DZ-INV-01 | R | knives and edged tools | No |
+| SKU-KN-008 | DZ-INV-09 | R | knives and edged tools | No |
+| SKU-KN-009 | DZ-INV-01 | R | knives and edged tools | No |
+| SKU-KN-009 | DZ-INV-09 | R | knives and edged tools | No |
+| SKU-KN-010 | DZ-INV-01 | R | knives and edged tools | No |
+| SKU-KN-010 | DZ-INV-09 | R | knives and edged tools | No |
+| SKU-KN-011 | DZ-INV-01 | R | knives and edged tools | No |
+| SKU-KN-011 | DZ-INV-09 | R | knives and edged tools | No |
+| SKU-KN-012 | DZ-INV-01 | R | knives and edged tools | No |
+| SKU-KN-012 | DZ-INV-09 | R | knives and edged tools | No |
+| SKU-KN-013 | DZ-INV-01 | R | knives and edged tools | No |
+| SKU-KN-013 | DZ-INV-09 | R | knives and edged tools | No |
+| SKU-KN-014 | DZ-INV-01 | R | knives and edged tools | No |
+| SKU-KN-014 | DZ-INV-09 | R | knives and edged tools | No |
+| SKU-KN-015 | DZ-INV-01 | Ra | knives and edged tools | No |
+| SKU-KN-015 | DZ-INV-09 | Ra | knives and edged tools | No |
+| SKU-KN-016 | DZ-INV-01 | R | knives and edged tools | No |
+| SKU-KN-016 | DZ-INV-09 | R | knives and edged tools | No |
+| TL-0021 | DZ-INV-01 | Ra | Hand Tools | No |
+| TL-0021 | DZ-INV-13 | Ra | Hand Tools | No |
+| TL-0021 | DZ-INV-03 | Ra | Hand Tools | No |
+| TL-0021 | DZ-INV-08 | Ra | Hand Tools | No |
+| TL-0021 | DZ-INV-12 | Ra | Hand Tools | No |
+| TL-0021 | DZ-INV-14 | Ra | Hand Tools | No |
+| TL-0024 | DZ-INV-01 | Ra | Hand Tools | No |
+| TL-0024 | DZ-INV-13 | Ra | Hand Tools | No |
+| TL-0024 | DZ-INV-03 | Ra | Hand Tools | No |
+| TL-0024 | DZ-INV-08 | Ra | Hand Tools | No |
+| TL-0024 | DZ-INV-12 | Ra | Hand Tools | No |
+| TL-0024 | DZ-INV-14 | Ra | Hand Tools | No |
+| TL-0057 | DZ-INV-04 | Ra | Farm & Garden | No |
+| TL-0057 | DZ-INV-13 | Ra | Farm & Garden | No |
+| TL-0057 | DZ-INV-05 | Ra | Farm & Garden | No |
+| TL-0063 | DZ-INV-04 | Ra | Farm & Garden | No |
+| TL-0063 | DZ-INV-13 | Ra | Farm & Garden | No |
+| TL-0063 | DZ-INV-05 | Ra | Farm & Garden | No |
+| TL-0073 | DZ-INV-01 | Ra | Outdoor & Off-grid | No |
+| TL-0073 | DZ-INV-04 | Ra | Outdoor & Off-grid | No |
+| TL-0073 | DZ-INV-07 | Ra | Outdoor & Off-grid | No |
+| TL-0073 | DZ-INV-10 | Ra | Outdoor & Off-grid | No |
+| TL-0073 | DZ-INV-15 | Ra | Outdoor & Off-grid | No |
+| TL-0095 | DZ-INV-01 | Ra | Emergency & Field | No |
+| TL-0095 | DZ-INV-02 | Ra | Emergency & Field | No |
+| TL-0095 | DZ-INV-15 | Ra | Emergency & Field | No |
+| TL-0105 | DZ-INV-01 | Ra | Firearm Care & Bench | No |
+| TL-0105 | DZ-INV-09 | Ra | Firearm Care & Bench | No |
+| TL-0106 | DZ-INV-01 | Ra | Firearm Care & Bench | No |
+| TL-0106 | DZ-INV-09 | Ra | Firearm Care & Bench | No |
+| TL-0107 | DZ-INV-01 | Ra | Firearm Care & Bench | No |
+| TL-0107 | DZ-INV-09 | Ra | Firearm Care & Bench | No |
+| TL-0108 | DZ-INV-01 | Ra | Firearm Care & Bench | No |
+| TL-0108 | DZ-INV-09 | Ra | Firearm Care & Bench | No |
+| TL-0109 | DZ-INV-01 | Ra | Firearm Care & Bench | No |
+| TL-0109 | DZ-INV-09 | Ra | Firearm Care & Bench | No |
+| TL-0110 | DZ-INV-01 | Ra | Firearm Care & Bench | No |
+| TL-0110 | DZ-INV-09 | Ra | Firearm Care & Bench | No |
+| TL-0111 | DZ-INV-01 | Ra | Firearm Care & Bench | No |
+| TL-0111 | DZ-INV-09 | Ra | Firearm Care & Bench | No |
+| TL-0112 | DZ-INV-01 | Ra | Firearm Care & Bench | No |
+| TL-0112 | DZ-INV-09 | Ra | Firearm Care & Bench | No |
+| TL-0113 | DZ-INV-01 | Ra | Firearm Care & Bench | No |
+| TL-0113 | DZ-INV-09 | Ra | Firearm Care & Bench | No |
+| TL-0114 | DZ-INV-01 | Ra | Firearm Care & Bench | No |
+| TL-0114 | DZ-INV-09 | Ra | Firearm Care & Bench | No |
+| TL-0119 | DZ-INV-01 | Ra | Homeowner Basics | No |
+| TL-0119 | DZ-INV-04 | Ra | Homeowner Basics | No |
+| TL-0119 | DZ-INV-10 | Ra | Homeowner Basics | No |
+| TL-0119 | DZ-INV-13 | Ra | Homeowner Basics | No |
+| TL-0119 | DZ-INV-03 | Ra | Homeowner Basics | No |
+| TL-0119 | DZ-INV-06 | Ra | Homeowner Basics | No |
+| TL-0119 | DZ-INV-11 | Ra | Homeowner Basics | No |
+
+### Recovered legacy pricing references
+
+| ID | Sale unit | Category | Pricing class | BVU reference | Quote mode | Pricing GM review |
+|---|---|---|---|---|---|---|
+| SKU-0133 | General pry bar | general | general | 24 | exceptional_gm_quote | Yes |
+| SKU-0134 | General pry bar | general | general | 40 | exceptional_gm_quote | Yes |
+| SKU-0135 | General pry bar | general | general | 40 | exceptional_gm_quote | Yes |
+| SKU-0136 | General pry bar | general | general | 40 | exceptional_gm_quote | Yes |
+| SKU-0193 | General brush-clearing tool | general | general | 40 | exceptional_gm_quote | Yes |
+| SKU-0194 | General brush-clearing tool | general | general | 40 | exceptional_gm_quote | Yes |
+| SKU-0195 | General brush-clearing tool | general | general | 40 | exceptional_gm_quote | Yes |
+| SKU-0196 | General brush-clearing tool | general | general | 64 | exceptional_gm_quote | Yes |
+| SKU-0197 | Utility knife | general | general | 16 | exceptional_gm_quote | Yes |
+| SKU-0198 | Utility knife | general | general | 24 | exceptional_gm_quote | Yes |
+| SKU-0199 | Utility knife | general | general | 24 | exceptional_gm_quote | Yes |
+| SKU-0200 | Utility knife | general | general | 40 | exceptional_gm_quote | Yes |
+| SKU-0325 | General outdoor binoculars | general | general | 64 | exceptional_gm_quote | Yes |
+| SKU-0326 | General outdoor binoculars | general | general | 100 | exceptional_gm_quote | Yes |
+| SKU-0327 | General outdoor binoculars | general | general | 100 | exceptional_gm_quote | Yes |
+| SKU-0328 | General outdoor binoculars | general | general | 160 | exceptional_gm_quote | Yes |
+| SKU-0389 | Abstract improvised item | general | general | 6 | exceptional_gm_quote | Yes |
+| SKU-0390 | Abstract improvised item | general | general | 16 | exceptional_gm_quote | Yes |
+| SKU-0391 | Abstract improvised item | general | general | 24 | exceptional_gm_quote | Yes |
+| SKU-0392 | Generic fictional club | general | general | 24 | exceptional_gm_quote | Yes |
+| SKU-0393 | Generic fictional club | general | general | 40 | exceptional_gm_quote | Yes |
+| SKU-0394 | Generic fictional club | general | general | 40 | exceptional_gm_quote | Yes |
+| SKU-0395 | Generic fictional club | general | general | 40 | exceptional_gm_quote | Yes |
+| SKU-0396 | Generic fictional heavy hand weapon | general | general | 40 | exceptional_gm_quote | Yes |
+| SKU-0397 | Generic fictional heavy hand weapon | general | general | 64 | exceptional_gm_quote | Yes |
+| SKU-0398 | Generic fictional heavy hand weapon | general | general | 64 | exceptional_gm_quote | Yes |
+| SKU-0399 | Generic fictional heavy hand weapon | general | general | 100 | exceptional_gm_quote | Yes |
+| SKU-0400 | Generic fictional bow | general | general | 100 | exceptional_gm_quote | Yes |
+| SKU-0401 | Generic fictional bow | general | general | 160 | exceptional_gm_quote | Yes |
+| SKU-0402 | Generic fictional bow | general | general | 160 | exceptional_gm_quote | Yes |
+| SKU-0403 | Generic fictional bow | general | general | 160 | exceptional_gm_quote | Yes |
+| SKU-0404 | Generic fictional crossbow | general | general | 160 | exceptional_gm_quote | Yes |
+| SKU-0405 | Generic fictional crossbow | general | general | 160 | exceptional_gm_quote | Yes |
+| SKU-0406 | Generic fictional crossbow | general | general | 160 | exceptional_gm_quote | Yes |
+| SKU-0407 | Generic fictional crossbow | general | general | 250 | exceptional_gm_quote | Yes |
+| SKU-0420 | Abstract maintenance supply kit | general | general | 24 | exceptional_gm_quote | Yes |
+| SKU-0421 | Abstract maintenance supply kit | general | general | 40 | exceptional_gm_quote | Yes |
+| SKU-0422 | Abstract maintenance supply kit | general | general | 40 | exceptional_gm_quote | Yes |
+| SKU-0423 | Abstract maintenance supply kit | general | general | 40 | exceptional_gm_quote | Yes |
+| SKU-0424 | Generic fictional carrying accessory | general | general | 40 | exceptional_gm_quote | Yes |
+| SKU-0425 | Generic fictional carrying accessory | general | general | 40 | exceptional_gm_quote | Yes |
+| SKU-0426 | Generic fictional carrying accessory | general | general | 64 | exceptional_gm_quote | Yes |
+| SKU-0427 | Generic fictional carrying accessory | general | general | 64 | exceptional_gm_quote | Yes |
+| SKU-0468 | Empty wheelbarrow | general | general | 64 | exceptional_gm_quote | Yes |
+| SKU-0469 | Empty wheelbarrow | general | general | 100 | exceptional_gm_quote | Yes |
+| SKU-0470 | Empty wheelbarrow | general | general | 100 | exceptional_gm_quote | Yes |
+| SKU-0471 | Empty wheelbarrow | general | general | 100 | exceptional_gm_quote | Yes |
+| SKU-AM-C01 | 50-count ammunition pack | general | general | 40 | exceptional_gm_quote | Yes |
+| SKU-AM-C02 | 50-count ammunition pack | general | general | 40 | exceptional_gm_quote | Yes |
+| SKU-AM-C03 | 50-count ammunition pack | general | general | 64 | exceptional_gm_quote | Yes |
+| SKU-AM-C04 | 50-count ammunition pack | general | general | 40 | exceptional_gm_quote | Yes |
+| SKU-AM-C05 | 20-count ammunition pack | general | general | 24 | exceptional_gm_quote | Yes |
+| SKU-AM-C06 | 20-count ammunition pack | general | general | 40 | exceptional_gm_quote | Yes |
+| SKU-AM-C07 | 20-count ammunition pack | general | general | 40 | exceptional_gm_quote | Yes |
+| SKU-AM-C08 | 50-count ammunition pack | general | general | 16 | exceptional_gm_quote | Yes |
+| SKU-AM-C09 | 20-count ammunition pack | general | general | 40 | exceptional_gm_quote | Yes |
+| SKU-AM-C10 | 25-count ammunition pack | general | general | 40 | exceptional_gm_quote | Yes |
+| SKU-AM-C11 | 25-count ammunition pack | general | general | 40 | exceptional_gm_quote | Yes |
+| SKU-AM-C12 | 25-count ammunition pack | general | general | 40 | exceptional_gm_quote | Yes |
+| SKU-AM-C13 | 50-count ammunition pack | general | general | 64 | exceptional_gm_quote | Yes |
+| SKU-AM-C14 | 20-count ammunition pack | general | general | 100 | exceptional_gm_quote | Yes |
+| SKU-AM-C15 | 20 shot-equivalent supply units-count ammunition pack | general | general | 40 | exceptional_gm_quote | Yes |
+| SKU-AM-C16 | 100-count ammunition pack | general | general | 100 | exceptional_gm_quote | Yes |
+| SKU-AM-C17 | 100-count ammunition pack | general | general | 100 | exceptional_gm_quote | Yes |
+| SKU-AX-001 | One listed item or explicitly described pack | general | general | 24 | exceptional_gm_quote | Yes |
+| SKU-AX-002 | One listed item or explicitly described pack | general | general | 40 | exceptional_gm_quote | Yes |
+| SKU-AX-003 | One listed item or explicitly described pack | general | general | 40 | exceptional_gm_quote | Yes |
+| SKU-AX-004 | One listed item or explicitly described pack | general | general | 64 | exceptional_gm_quote | Yes |
+| SKU-AX-005 | One listed item or explicitly described pack | general | general | 64 | exceptional_gm_quote | Yes |
+| SKU-AX-006 | One listed item or explicitly described pack | general | general | 40 | exceptional_gm_quote | Yes |
+| SKU-AX-007 | One listed item or explicitly described pack | general | general | 40 | exceptional_gm_quote | Yes |
+| SKU-AX-008 | One listed item or explicitly described pack | general | general | 40 | exceptional_gm_quote | Yes |
+| SKU-AX-009 | One listed item or explicitly described pack | general | general | 64 | exceptional_gm_quote | Yes |
+| SKU-AX-010 | One listed item or explicitly described pack | general | general | 64 | exceptional_gm_quote | Yes |
+| SKU-AX-011 | One listed item or explicitly described pack | general | general | 64 | exceptional_gm_quote | Yes |
+| SKU-AX-012 | One listed item or explicitly described pack | general | general | 24 | exceptional_gm_quote | Yes |
+| SKU-AX-013 | One listed item or explicitly described pack | general | general | 24 | exceptional_gm_quote | Yes |
+| SKU-AX-014 | One listed item or explicitly described pack | general | general | 64 | exceptional_gm_quote | Yes |
+| SKU-AX-015 | One listed item or explicitly described pack | general | general | 64 | exceptional_gm_quote | Yes |
+| SKU-AX-016 | One listed item or explicitly described pack | general | general | 40 | exceptional_gm_quote | Yes |
+| SKU-AX-017 | One listed item or explicitly described pack | general | general | 160 | exceptional_gm_quote | Yes |
+| SKU-AX-018 | One listed item or explicitly described pack | general | general | 250 | exceptional_gm_quote | Yes |
+| SKU-AX-019 | One listed item or explicitly described pack | general | general | 250 | exceptional_gm_quote | Yes |
+| SKU-AX-020 | One listed item or explicitly described pack | general | general | 250 | exceptional_gm_quote | Yes |
+| SKU-AX-021 | One listed item or explicitly described pack | general | general | 160 | exceptional_gm_quote | Yes |
+| SKU-AX-022 | One listed item or explicitly described pack | general | general | 400 | exceptional_gm_quote | Yes |
+| SKU-AX-023 | One listed item or explicitly described pack | general | general | 64 | exceptional_gm_quote | Yes |
+| SKU-AX-024 | One listed item or explicitly described pack | general | general | 64 | exceptional_gm_quote | Yes |
+| SKU-AX-025 | One listed item or explicitly described pack | general | general | 40 | exceptional_gm_quote | Yes |
+| SKU-AX-026 | One listed item or explicitly described pack | general | general | 40 | exceptional_gm_quote | Yes |
+| SKU-AX-027 | One listed item or explicitly described pack | general | general | 40 | exceptional_gm_quote | Yes |
+| SKU-AX-028 | One listed item or explicitly described pack | general | general | 160 | exceptional_gm_quote | Yes |
+| SKU-AX-029 | One listed item or explicitly described pack | general | general | 400 | exceptional_gm_quote | Yes |
+| SKU-AX-030 | One listed item or explicitly described pack | general | general | 100 | exceptional_gm_quote | Yes |
+| SKU-AX-031 | One listed item or explicitly described pack | general | general | 160 | exceptional_gm_quote | Yes |
+| SKU-AX-032 | One listed item or explicitly described pack | general | general | 100 | exceptional_gm_quote | Yes |
+| SKU-AX-033 | One listed item or explicitly described pack | general | general | 64 | exceptional_gm_quote | Yes |
+| SKU-AX-034 | One listed item or explicitly described pack | general | general | 64 | exceptional_gm_quote | Yes |
+| SKU-AX-035 | One listed item or explicitly described pack | general | general | 64 | exceptional_gm_quote | Yes |
+| SKU-AX-036 | One listed item or explicitly described pack | general | general | 100 | exceptional_gm_quote | Yes |
+| SKU-AX-037 | One listed item or explicitly described pack | general | general | 160 | exceptional_gm_quote | Yes |
+| SKU-AX-038 | One listed item or explicitly described pack | general | general | 64 | exceptional_gm_quote | Yes |
+| SKU-AX-039 | One listed item or explicitly described pack | general | general | 100 | exceptional_gm_quote | Yes |
+| SKU-AX-040 | One listed item or explicitly described pack | general | general | 64 | exceptional_gm_quote | Yes |
+| SKU-AX-041 | One listed item or explicitly described pack | general | general | 24 | exceptional_gm_quote | Yes |
+| SKU-AX-042 | One listed item or explicitly described pack | general | general | 40 | exceptional_gm_quote | Yes |
+| SKU-AX-043 | One listed item or explicitly described pack | general | general | 40 | exceptional_gm_quote | Yes |
+| SKU-AX-044 | One listed item or explicitly described pack | general | general | 40 | exceptional_gm_quote | Yes |
+| SKU-EQ-029 | General-purpose claw hammer; total weight | general | general | 20 | exceptional_gm_quote | Yes |
+| SKU-EQ-034 | General pry bar | general | general | 20 | exceptional_gm_quote | Yes |
+| SKU-EQ-049 | General brush-clearing tool | general | general | 20 | exceptional_gm_quote | Yes |
+| SKU-EQ-050 | Utility knife | general | general | 12 | exceptional_gm_quote | Yes |
+| SKU-EQ-082 | General outdoor binoculars | general | general | 50 | exceptional_gm_quote | Yes |
+| SKU-EQ-098 | Abstract improvised item | general | general | 8 | exceptional_gm_quote | Yes |
+| SKU-EQ-099 | Generic fictional club | general | general | 20 | exceptional_gm_quote | Yes |
+| SKU-EQ-100 | Generic fictional heavy hand weapon | general | general | 32 | exceptional_gm_quote | Yes |
+| SKU-EQ-101 | Generic fictional bow | general | general | 80 | exceptional_gm_quote | Yes |
+| SKU-EQ-102 | Generic fictional crossbow | general | general | 80 | exceptional_gm_quote | Yes |
+| SKU-EQ-103 | Fictional generic game category | general | general | 250 | exceptional_gm_quote | Yes |
+| SKU-EQ-104 | Fictional generic game category | general | general | 400 | exceptional_gm_quote | Yes |
+| SKU-EQ-105 | Abstract game supply unit; no real cartridge specification | general | general | 40 | exceptional_gm_quote | Yes |
+| SKU-EQ-106 | Abstract maintenance supply kit | general | general | 20 | exceptional_gm_quote | Yes |
+| SKU-EQ-107 | Generic fictional carrying accessory | general | general | 20 | exceptional_gm_quote | Yes |
+| SKU-EQ-118 | Empty wheelbarrow | general | general | 50 | exceptional_gm_quote | Yes |
+| SKU-FW-001 | Detachable 17-round included feed, empty; no loose ammunition | general | general | 250 | exceptional_gm_quote | Yes |
+| SKU-FW-002 | Detachable 12-round included feed, empty; no loose ammunition | general | general | 250 | exceptional_gm_quote | Yes |
+| SKU-FW-003 | 6-round cylinder included feed, empty; no loose ammunition | general | general | 250 | exceptional_gm_quote | Yes |
+| SKU-FW-004 | 6-round cylinder included feed, empty; no loose ammunition | general | general | 400 | exceptional_gm_quote | Yes |
+| SKU-FW-005 | Detachable 8-round included feed, empty; no loose ammunition | general | general | 400 | exceptional_gm_quote | Yes |
+| SKU-FW-006 | Detachable 20-round **included** included feed, empty; no loose ammunition | general | general | 400 | exceptional_gm_quote | Yes |
+| SKU-FW-007 | Detachable 30-round included feed, empty; no loose ammunition | general | general | 400 | exceptional_gm_quote | Yes |
+| SKU-FW-008 | Detachable 10-round included feed, empty; no loose ammunition | general | general | 640 | exceptional_gm_quote | Yes |
+| SKU-FW-009 | Internal 5-round included feed, empty; no loose ammunition | general | general | 400 | exceptional_gm_quote | Yes |
+| SKU-FW-010 | Tubular 6-round included feed, empty; no loose ammunition | general | general | 400 | exceptional_gm_quote | Yes |
+| SKU-FW-011 | Detachable 10-round included feed, empty; no loose ammunition | general | general | 250 | exceptional_gm_quote | Yes |
+| SKU-FW-012 | Detachable 10-round included feed, empty; no loose ammunition | general | general | 640 | exceptional_gm_quote | Yes |
+| SKU-FW-013 | Tubular 5-round included feed, empty; no loose ammunition | general | general | 250 | exceptional_gm_quote | Yes |
+| SKU-FW-014 | Two chambers included feed, empty; no loose ammunition | general | general | 400 | exceptional_gm_quote | Yes |
+| SKU-FW-015 | Tubular 4-round included feed, empty; no loose ammunition | general | general | 400 | exceptional_gm_quote | Yes |
+| SKU-FW-016 | Tubular 6-round included feed, empty; no loose ammunition | general | general | 400 | exceptional_gm_quote | Yes |
+| SKU-FW-017 | Detachable 20-round included feed, empty; no loose ammunition | general | general | 640 | exceptional_gm_quote | Yes |
+| SKU-FW-018 | Detachable 30-round included feed, empty; no loose ammunition | general | general | 1000 | exceptional_gm_quote | Yes |
+| SKU-FW-019 | Detachable 20-round included feed, empty; no loose ammunition | general | general | 1000 | exceptional_gm_quote | Yes |
+| SKU-FW-020 | Detachable 5-round included feed, empty; no loose ammunition | general | general | 1000 | exceptional_gm_quote | Yes |
+| SKU-FW-021 | Single chamber included feed, empty; no loose ammunition | general | general | 160 | exceptional_gm_quote | Yes |
+| SKU-FW-022 | Single charge included feed, empty; no loose ammunition | general | general | 250 | exceptional_gm_quote | Yes |
+| SKU-FW-023 | Belt-fed; 100-load box included feed, empty; no loose ammunition | general | general | 1600 | exceptional_gm_quote | Yes |
+| SKU-FW-024 | Belt-fed; 100-load box included feed, empty; no loose ammunition | general | general | 2500 | exceptional_gm_quote | Yes |
+| SKU-KN-001 | One listed item or explicitly described pack | general | general | 64 | exceptional_gm_quote | Yes |
+| SKU-KN-002 | One listed item or explicitly described pack | general | general | 64 | exceptional_gm_quote | Yes |
+| SKU-KN-003 | One listed item or explicitly described pack | general | general | 64 | exceptional_gm_quote | Yes |
+| SKU-KN-004 | One listed item or explicitly described pack | general | general | 64 | exceptional_gm_quote | Yes |
+| SKU-KN-005 | One listed item or explicitly described pack | general | general | 100 | exceptional_gm_quote | Yes |
+| SKU-KN-006 | One listed item or explicitly described pack | general | general | 100 | exceptional_gm_quote | Yes |
+| SKU-KN-007 | One listed item or explicitly described pack | general | general | 100 | exceptional_gm_quote | Yes |
+| SKU-KN-008 | One listed item or explicitly described pack | general | general | 100 | exceptional_gm_quote | Yes |
+| SKU-KN-009 | One listed item or explicitly described pack | general | general | 64 | exceptional_gm_quote | Yes |
+| SKU-KN-010 | One listed item or explicitly described pack | general | general | 64 | exceptional_gm_quote | Yes |
+| SKU-KN-011 | One listed item or explicitly described pack | general | general | 64 | exceptional_gm_quote | Yes |
+| SKU-KN-012 | One listed item or explicitly described pack | general | general | 64 | exceptional_gm_quote | Yes |
+| SKU-KN-013 | One listed item or explicitly described pack | general | general | 100 | exceptional_gm_quote | Yes |
+| SKU-KN-014 | One listed item or explicitly described pack | general | general | 40 | exceptional_gm_quote | Yes |
+| SKU-KN-015 | One listed item or explicitly described pack | general | general | 100 | exceptional_gm_quote | Yes |
+| SKU-KN-016 | One listed item or explicitly described pack | general | general | 64 | exceptional_gm_quote | Yes |
+| TL-0021 | One retail unit or named set; contents limited to the product description | general | general | 40 | exceptional_gm_quote | Yes |
+| TL-0024 | One retail unit or named set; contents limited to the product description | general | general | 24 | exceptional_gm_quote | Yes |
+| TL-0057 | One retail unit or named set; contents limited to the product description | general | general | 40 | exceptional_gm_quote | Yes |
+| TL-0063 | One retail unit or named set; contents limited to the product description | general | general | 100 | exceptional_gm_quote | Yes |
+| TL-0073 | One retail unit or named set; contents limited to the product description | general | general | 40 | exceptional_gm_quote | Yes |
+| TL-0095 | One retail unit or named set; contents limited to the product description | general | general | 64 | exceptional_gm_quote | Yes |
+| TL-0105 | One retail unit or named set; contents limited to the product description | general | general | 40 | exceptional_gm_quote | Yes |
+| TL-0106 | One retail unit or named set; contents limited to the product description | general | general | 40 | exceptional_gm_quote | Yes |
+| TL-0107 | One retail unit or named set; contents limited to the product description | general | general | 16 | exceptional_gm_quote | Yes |
+| TL-0108 | One retail unit or named set; contents limited to the product description | general | general | 100 | exceptional_gm_quote | Yes |
+| TL-0109 | One retail unit or named set; contents limited to the product description | general | general | 40 | exceptional_gm_quote | Yes |
+| TL-0110 | One retail unit or named set; contents limited to the product description | general | general | 40 | exceptional_gm_quote | Yes |
+| TL-0111 | One retail unit or named set; contents limited to the product description | general | general | 64 | exceptional_gm_quote | Yes |
+| TL-0112 | One retail unit or named set; contents limited to the product description | general | general | 40 | exceptional_gm_quote | Yes |
+| TL-0113 | One retail unit or named set; contents limited to the product description | general | general | 100 | exceptional_gm_quote | Yes |
+| TL-0114 | One retail unit or named set; contents limited to the product description | general | general | 24 | exceptional_gm_quote | Yes |
+| TL-0119 | One retail unit or named set; contents limited to the product description | general | general | 16 | exceptional_gm_quote | Yes |
+
+### Recovered legacy commerce channel references
+
+| ID | Channel | Channel GM review | Stock guaranteed | Reason |
+|---|---|---|---|---|
+| SKU-0133 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-0134 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-0135 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-0136 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-0193 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-0194 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-0195 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-0196 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-0197 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-0198 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-0199 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-0200 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-0325 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-0326 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-0327 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-0328 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-0389 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-0390 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-0391 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-0392 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-0393 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-0394 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-0395 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-0396 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-0397 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-0398 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-0399 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-0400 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-0401 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-0402 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-0403 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-0404 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-0405 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-0406 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-0407 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-0420 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-0421 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-0422 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-0423 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-0424 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-0425 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-0426 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-0427 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-0468 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-0469 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-0470 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-0471 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-AM-C01 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-AM-C02 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-AM-C03 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-AM-C04 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-AM-C05 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-AM-C06 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-AM-C07 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-AM-C08 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-AM-C09 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-AM-C10 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-AM-C11 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-AM-C12 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-AM-C13 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-AM-C14 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-AM-C15 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-AM-C16 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-AM-C17 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-AX-001 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-AX-002 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-AX-003 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-AX-004 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-AX-005 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-AX-006 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-AX-007 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-AX-008 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-AX-009 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-AX-010 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-AX-011 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-AX-012 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-AX-013 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-AX-014 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-AX-015 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-AX-016 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-AX-017 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-AX-018 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-AX-019 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-AX-020 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-AX-021 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-AX-022 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-AX-023 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-AX-024 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-AX-025 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-AX-026 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-AX-027 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-AX-028 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-AX-029 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-AX-030 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-AX-031 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-AX-032 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-AX-033 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-AX-034 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-AX-035 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-AX-036 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-AX-037 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-AX-038 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-AX-039 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-AX-040 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-AX-041 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-AX-042 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-AX-043 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-AX-044 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-EQ-029 | practical_equipment | Yes | No | Potential local craft or repair equivalent; original SKU package and condition must be verified. |
+| SKU-EQ-034 | practical_equipment | Yes | No | Potential local craft or repair equivalent; original SKU package and condition must be verified. |
+| SKU-EQ-049 | practical_equipment | Yes | No | Potential local craft or repair equivalent; original SKU package and condition must be verified. |
+| SKU-EQ-050 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-EQ-082 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-EQ-098 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-EQ-099 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-EQ-100 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-EQ-101 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-EQ-102 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-EQ-103 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-EQ-104 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-EQ-105 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-EQ-106 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-EQ-107 | practical_equipment | Yes | No | Potential local craft or repair equivalent; original SKU package and condition must be verified. |
+| SKU-EQ-118 | practical_equipment | Yes | No | Potential local craft or repair equivalent; original SKU package and condition must be verified. |
+| SKU-FW-001 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-FW-002 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-FW-003 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-FW-004 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-FW-005 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-FW-006 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-FW-007 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-FW-008 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-FW-009 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-FW-010 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-FW-011 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-FW-012 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-FW-013 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-FW-014 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-FW-015 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-FW-016 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-FW-017 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-FW-018 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-FW-019 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-FW-020 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-FW-021 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-FW-022 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-FW-023 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-FW-024 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-KN-001 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-KN-002 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-KN-003 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-KN-004 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-KN-005 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-KN-006 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-KN-007 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-KN-008 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-KN-009 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-KN-010 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-KN-011 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-KN-012 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-KN-013 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-KN-014 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-KN-015 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| SKU-KN-016 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| TL-0021 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| TL-0024 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| TL-0057 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| TL-0063 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| TL-0073 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| TL-0095 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| TL-0105 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| TL-0106 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| TL-0107 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| TL-0108 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| TL-0109 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| TL-0110 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| TL-0111 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| TL-0112 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| TL-0113 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| TL-0114 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+| TL-0119 | exceptional_acquisition | Yes | No | Pre-collapse, specialized or insufficiently established local production. |
+
+**GM ONLY — END**

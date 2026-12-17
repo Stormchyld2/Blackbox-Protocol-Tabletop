@@ -10,7 +10,7 @@ A tabletop roleplaying game across Core, Signal Lost and Dead Zone. Play uses pr
 | [Characters](Characters/) | [Rev5 character sheet](Characters/Printable/Blackbox_Character_Sheet_Rev5_Template.docx), [trackers](Characters/Printable/trackers.pdf) with [usage corrections](Characters/Character%20Sheets.md) and [pregenerated characters](Characters/Pregenerated%20Characters.md) |
 | [Game Master](Game%20Master/) | [Campaign preparation](Game%20Master/Campaign%20Management.md), GM procedures and NPCs |
 | [Adventures](Adventures/) | [Zero Day](Adventures/Zero%20Day.md) and [solo adventures](Adventures/Solo%20Adventures.md) |
-| [Inventory](Inventory/) | Core product identities, Signal Lost crisis conditions and independent Dead Zone inventory |
+| [Equipment Catalogue](Inventory/Equipment%20Catalogue.md) | Shared product identities, Signal Lost access and distinct Dead Zone prices and supply records |
 | [History](History/) and [Worldbuilding](Worldbuilding/) | Era histories, corporations, organizations, settlements and hazards |
 | [Publications](Publications/) | Player and Game Master handbook material derived from the subject files |
 

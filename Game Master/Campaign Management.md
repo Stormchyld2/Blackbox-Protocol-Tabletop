@@ -1026,7 +1026,7 @@ Source: [Economics and Trade.md](../Rules%20and%20Mechanics/Economics%20and%20Tr
 
 **GM ONLY — BEGIN**
 
-For the [Dead Zone local references](../Inventory/Dead%20Zone%20Inventory.md), follow DZ-LOCAL-030 to 131, 112 to 111 and 147 to 035 using the same prefix. Keep the original listing for provenance. Do not create stock or a new price at the alias. Check equipment, pricing and channel review separately. A No in one field never clears a Yes in another. A review flag alone does not determine publication audience. Verify the actual lot and honor all existing audience restrictions before revealing terms.
+For the [Dead Zone local references](../Inventory/Equipment%20Catalogue.md#2051-local-goods-and-master-inventory-links), follow DZ-LOCAL-030 to 131, 112 to 111 and 147 to 035 using the same prefix. Keep the original listing for provenance. Do not create stock or a new price at the alias. Check equipment, pricing and channel review separately. A No in one field never clears a Yes in another. A review flag alone does not determine publication audience. Verify the actual lot and honor all existing audience restrictions before revealing terms.
 
 **GM ONLY — END**
 
