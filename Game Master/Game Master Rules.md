@@ -479,7 +479,7 @@ For each round, copy one row per participant or relevant action. M = main, V = m
 
 # GM-15 — Resolution Desk Reference and Example of Play
 
-**Status: Proposed editorial GM aid; playtest required.** Recovered and expanded from [original GM-15](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Resources/GM-Support/GM-15-RESOLUTION-DESK-REFERENCE-AND-EXAMPLE-OF-PLAY.md). Drawn from current tabletop rules, not a competing rule owner. See [R01–R06 and GM-01](../Rules%20and%20Mechanics/Resolution.md), [Skills](../Rules%20and%20Mechanics/Skills.md), [F11](../Rules%20and%20Mechanics/Time%20and%20Actions.md), [F15](../Rules%20and%20Mechanics/Investigation.md) and GM-02 above. The examples illustrate handling, not new canon, balancing evidence or approval.
+**Status: Editorial GM aid; playtest required.** Recovered and expanded from [original GM-15](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Resources/GM-Support/GM-15-RESOLUTION-DESK-REFERENCE-AND-EXAMPLE-OF-PLAY.md). Drawn from current tabletop rules, not a competing rule owner. See [R01–R06 and GM-01](../Rules%20and%20Mechanics/Resolution.md), [Skills](../Rules%20and%20Mechanics/Skills.md), [F11](../Rules%20and%20Mechanics/Time%20and%20Actions.md), [F15](../Rules%20and%20Mechanics/Investigation.md) and GM-02 above. The examples illustrate handling, not new canon, balancing evidence or approval.
 
 ## 1. Decide whether and what to roll
 
