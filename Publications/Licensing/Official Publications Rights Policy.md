@@ -21,3 +21,7 @@ Related policies: [F30](F30%20-%20Licensing%20and%20Intellectual%20Property.md),
 ## Named rights holder and imprint — owner declaration 2026-12-17
 
 Draft copyright notice rights holder: **Jason Williams**, personally. Publishing imprint: **Cindrix**. Proposed licensing contact: **licensing@blackboxprotocol-ttrpg.com** (mailbox not yet verified; not for active public notices). Use the appropriate publication year and verify ownership of included works before finalizing each notice. No grant or release is activated.
+
+## Licensing email confirmation — owner confirmation 2026-12-17
+
+The owner expressly confirms **licensing@blackboxprotocol-ttrpg.com** is a valid, operational licensing and permissions email address. This supersedes earlier statements in this draft that mailbox setup or verification is pending. The address is approved for inclusion in official licensing and permissions notices, subject to the separate owner-controlled publication/release gate. No license is activated by this confirmation.
