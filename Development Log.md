@@ -458,3 +458,9 @@ Baseline `5549203`. Sets A and B (215 Core products, 181 Dead Zone IDs) were alr
 - Authorized task: add generic weapon-class, range, ammunition, armor and vehicle-class tables (OD-26), no model names or catalogue IDs.
 - Changed: `Publications/Licensing/Blackbox SRD.md` (new SRD-10). Values restated from F12A and F12B; vehicle classes are the existing vehicle entries described by class only.
 - Verification: read against owning rules; table column counts checked; no tests run. Pull request pending owner review.
+
+## 2026-12-18 — SRD blank record layouts and samples (SRD-11)
+
+- Authorized task: add blank record layouts and original neutral sample entries (OD-26).
+- Changed: `Publications/Licensing/Blackbox SRD.md` (new SRD-11). Layouts are field lists drawn from existing records; samples use only SRD-10 class values and set no price, availability or catalogue ID.
+- Verification: table column counts checked; no tests run. Pull request pending owner review.
