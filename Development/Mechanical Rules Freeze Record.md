@@ -118,3 +118,7 @@ The freeze stays active. Each exception is limited to the approved scope recorde
 **Activated 2026-12-14.** The owner authorized formal Phase 5 closure, closure of the five-phase mechanical development process and activation of this freeze. Codex's result, as reported by the owner: 8 of 8 targeted checks passed on `5a5d7cd6b473d556af1cbdb751525b8e9e7b5600`; independent verification was not waived. Baseline `ead27806fd16330286ff2873b35c57b7009b7075`, rules revision 2026-12-14, character sheet Rev5.
 
 The limits above (historical comparison not performed, playtesting requirements, disclosure boundaries, classifications and controlled revision) remain in force.
+
+## OD-29 — Package 1 bounded freeze exception (2026-12-18)
+
+Owner expressly approved restoration of exact construction project ladder 1–7 and recommended bounded approvals for F23A, F19A/F19D, F16A, abstract F15A–C; see [Development Register](Development%20Register.md#package-1-completion-checkpoint--od-29-2026-12-18). Scoped dependent GM, survival, preset and playtest reference updates, Character Creation revision remains 2026-12-18, plus generic SRD derivative and coverage manifest. The original 1–7 values and 8–10 extension retained; approvals/clarifications do not alter unrelated rules, catalogues, pricing or character record. Prior Proposed classifications for specifically ratified working procedures superseded; F36 calibration required. Other Proposed modules and exclusions remain. Freeze ACTIVE, Rev5 Provisional. No new design or release authorized.

@@ -231,7 +231,7 @@ Use the manifest, not memory. For each preset the GM checks one line per item an
 
 1. The preset id exists in `presets`, and exactly one preset is marked default (standard).
 2. The preset only changes detail and record depth; arithmetic and character systems are unchanged (manifest `invariants`).
-3. Leave proposed options off in these exercises. The F20A (Disease) profiles are retained, but granular illness procedures and epidemic clocks remain proposed. F23A helper procedures and the numerical rules for F28A Resolve are also proposed. This exercise does not test them. Keep the proposed F19A, F19C, F19D and F18B options off.
+3. Leave proposed options off in these exercises. The F20A (Disease) profiles are retained, but granular illness procedures and epidemic clocks remain proposed. F28A Resolve values and F18B financing proposals remain off. This exercise deliberately does not exercise the approved but playtest-required F23A, F19A, F19C or F19D additions; separate F36 coverage is needed. This does not turn off an applicable core hazard rule in a normal campaign.
 4. Era applicability: the options the scene uses apply to the era (Core, Signal Lost, Dead Zone); no Dead Zone barter in Signal Lost, no dollars in Dead Zone.
 5. Tracking fields: the sheet or tracker has a field for every record the preset asks for (table in section 4).
 6. Standard versus Advanced: run S-B in Standard, then in Advanced with F17A encumbrance (option `blackbox:f28:option:f17a-encumbrance`, off in Quick Start, Casual and Standard; Advanced and Simulation detail; Custom may select it).
@@ -338,7 +338,7 @@ A day with at least half a ration counts as supplied. Four consecutive fully sup
 | RF-104 | Animal water resolved by F19A §6a | Use the seven daily values and retain fractions. |
 | RF-105 | Corrected 2026-12-09 (wording only): GM-09 and F28 now describe the Standard whole-day lookup. The Quick Start and Casual labels and some historical notes may still say ticks | The package uses the whole-day lookup; the GM notes any older tick wording a participant reads |
 | RF-12 | C5 approves verified food records only | Use F20A Agriculture §5c-i for matching items. Leave unsupported yields open |
-| Proposed | Proposed options from F19A, F19C and F19D, F20A (Disease) granular procedures, F23A helpers and F28A Resolve numbers are off | Not exercised |
+| Not included in this exercise | Approved but playtest-required F19A, F19C, F19D and F23A, and Proposed F20A (Disease) granular procedures and F28A Resolve values | Not exercised |
 | No human evidence | C5b recovery pacing, C9a low-HP lethality, S3c Dead Zone starting advantage are open | A2.5 and C1.2 can inform recovery and starting resources. A2.2 is a Proposed replacement and has not been run. A2.3 cannot establish encounter lethality |
 
 ### 3. Remaining preparation before scheduling

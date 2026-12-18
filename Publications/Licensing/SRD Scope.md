@@ -16,6 +16,8 @@ Owner decision 2026-12-17 (latest): **CC BY 4.0 International is the sole planne
 
 - **Package 1 owner direction (2026-12-18):** extract substantive approved generic world-facing procedures, beginning with survival and exposure, travel and exploration, social interaction and fictional law, and investigation and abstract security grades. Continue with approved generic crafting/repair/construction, load/condition, skill descriptions, languages, followers/hirelings, presets and Session Zero. Preserve all prior exclusions and classifications; no Proposed-only values, named catalogues, operational details, or new mechanics are authorized.
 
+- **OD-29 (2026-12-18):** owner adopts the bounded recommendations to recover the complete construction ladder, ratify F23A with its integration clarifications, approve F19A/F19D, F16A and abstract F15 applications within their owning dispositions, and extract those generic procedures. No approval of unrelated Proposed modules, technical methods, setting data, full catalogues or new encounter-generation design. Existing numerical calibration remains playtest-required.
+
 ## Exclusion schedule
 Unchanged by OD-26: named catalogue entries and identifiers (EQ, FW, KN, NPC and similar), per-model statistics, prices and availability, the full equipment and occupation catalogues, and any provision still Proposed in the owning rules (lingering injuries, Resolve, disease catalogue values, human threat groups) stay excluded until the owner approves them. Official setting lore, named characters and factions, adventures including Zero Day, full catalogues, original artwork, logos, maps, trade dress, software source and proprietary manuscript expression outside the designated SRD. Third-party material excluded unless independently cleared. Abstract mechanics and other unprotectable material remain subject to applicable law.
 
@@ -30,3 +32,28 @@ Current pre-release working document: [Blackbox SRD](Blackbox%20SRD.md), version
 Current designated rights holder Jason Williams; imprint Cindrix Games; owner-confirmed licensing@blackboxprotocol-ttrpg.com. See [Owner Licensing Decision Register](Owner%20Licensing%20Decision%20Register.md). No change to SRD scope or game mechanics.
 
 No operative grant or release is activated by this consolidation.
+
+
+## SRD 1.7 pre-release coverage manifest — Package 1 desk review (2026-12-18)
+
+Source boundary: tabletop main at `9f36106b0809d68bb745ffe7a0187208b4443752` plus OD-29 owner-approved scoped revisions in the owning documents and recorded commit evidence. Source version is the current 2026-12-18 rules revision. Stable section identifiers here are the existing SRD identifiers, not a new game rule numbering scheme. This is the approved inclusion/exclusion coverage manifest for Package 1, not the final release rights manifest.
+
+| SRD section | Included owning scope | Excluded / qualification |
+|---|---|---|
+| 01 | R01–R06 ordinary/opposed/extended resolution, assistance | Independent optional checks only as approved |
+| 02, 02.1 | F06/F07 attributes, F09/F09B 30 skill scopes, task selection | Proposed illustrative difficulty prescriptions; no occupation roster |
+| 03, 03.1 | F07/F08/F10 creation, career/advancement, F07B language | Whole proprietary 352-profile catalogue, kits, named credentials; language numerical calibration provisional |
+| 04 | F09/CCDD, F10 generic competency access, progression, CDR, assessment | 550 named competencies and individual records; no automatic credential/retired global CDR gate |
+| 05, 05.1 | F11/F12 shared time, combat, chase and approved generic effects | Optional provisional force clashes and named weapon data |
+| 06, 06.1–06.2 | F13/F14 injury, stress, approved environmental/fall/poison procedures | Proposed lingering injury, disease catalogue and optional unapproved variants |
+| 07.1 | F20/GM-09 deprivation, B05, F19C abstract exposure | Named foods/physical survival advice, setting subsistence data |
+| 07.2 | F19/F19A–D, GM-08 travel, animal care/exertion, exploration | No new animal profiles, real transport specification or encounter generator |
+| 07.3 | F16/F16A social and fictional legal procedure | No new notoriety/bribery/coercion system or real legal guidance |
+| 07.4 | F15, approved OD-21/27/29 abstract investigation/security | Named tools, technical or operational methods/schedules, held specific forcing/evasion detail |
+| 07.5 | F21/F22D generic project/repair/quality and ten-scale ladder | Named recipes/material/facility/price catalogue; no universal quantity estimate |
+| 07.6 | F17/F17A inventory, capacity, encumbrance and condition | Named equipment mass/price data; unapproved specific defaults |
+| 07.7 | F23A approved helper framework, F16 scoped standing, F11A assistance | No provisional named archetype numbers, new morale or faction system |
+| 08, 08.1 | F27–28, F02.02, generic creator records, presets and Session Zero | Unapproved module activation, detailed draft preset mapping, lore and adventures |
+| 09–11 | OD-26 generic reference tables/classes, original neutral examples and blank records | Named catalogue identifiers/model stats, Proposed-only rules; blank forms do not activate procedures |
+
+Package 1 desk coverage: approved procedures in the nine audit areas addressed within these boundaries; no release, F36 results, global balance certification or approval of Package 2 or separate Proposed modules. Final publication rights and exact-release manifest remain separate.
