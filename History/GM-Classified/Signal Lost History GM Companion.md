@@ -1,5 +1,7 @@
 # GM-only historical reference
 
+**Editorial status — 18 December 2026:** The 2034 Elias death, South Granary Dispute, First Steward Walkout, local figures Dr. Celia Rourke and Jonah Price, Fenwick and Aldane predecessor bodies, Hollis Gap negotiations and restricted retrospective evidence are adopted under the same date-appropriate Signal Lost baseline. The later recognized councils/authorities retain their approved founding dates; sign location, convoy fate, classified evidence and campaign outcomes remain uncertain. Earlier draft/status labels are superseded only for the specific adoptions stated here.
+
 **Audience: GM only. Not for player publication.**
 
 ## Source context: 2034–2036: competing institutions
@@ -20,7 +22,7 @@
 **GM ONLY — END**
 
 
-## Source context: Heritage: Elias Mercer's death (working date 2034)
+## Source context: Heritage: Elias Mercer's death (2034)
 
 **GM ONLY — BEGIN**
 
@@ -47,7 +49,7 @@
 **GM ONLY — END**
 
 
-## Source context: The County Road Conflicts (proposed, 2039–2042)
+## Source context: The County Road Conflicts (2039–2042)
 
 **GM ONLY — BEGIN**
 
@@ -56,7 +58,7 @@
 **GM ONLY — END**
 
 
-## Source context: The Settlement Compact (proposed, 2043–2045)
+## Source context: The Settlement Compact (2043–2045)
 
 **GM ONLY — BEGIN**
 

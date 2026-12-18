@@ -2,6 +2,16 @@
 
 **Audience: GM only. Not for player publication.**
 
+## Dead Zone culture — original epigraph
+
+**GM ONLY — BEGIN**
+
+> Civilization is more than the means by which people survive. It is the reason they wish to.
+
+Approved editorial quotation Q11, 18 December 2026. No in-world speaker or publication placement is fixed.
+
+**GM ONLY — END**
+
 ## Source context: 2051 atlas — Geographic findings and limits of authority
 
 **GM ONLY — BEGIN**

@@ -1,5 +1,7 @@
 # Cindrix and classified history — GM reference
 
+**Editorial status — 18 December 2026:** GM-classified historical baseline (Core). The owner-delegated approval covers the four original fictional operations, Seven's 1992 formation and 2016 dissolution, bounded contractor mandate, fictional locations and documented costs. Its role in classified contracting is not universal authority; no established link to ORG-01, no Continuity Zero membership, and no real-world wrongdoing is inferred. Optional leads and exact legacy-component provenance remain unfixed. Earlier proposal labels for these adopted details are superseded. Earlier draft/status labels are superseded only for the specific adoptions stated here.
+
 **Audience:** GM only — not for player publication. **Source:** original Blackbox Protocol history, `History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md` (c7802a9). Original draft/approval classifications remain in force; later approved tabletop canon prevails. This reference does not establish new canon.
 
 **Setting:** Blackbox Protocol (Core)
@@ -10,7 +12,7 @@
 
 **Approved direction (2026-11-26):** Cindrix's security and contracting arm participated in classified activities, including original fictional conflicts. Cindrix is a complex institution rather than a single unified antagonist. The Blackbox relationship developed over time, and institutional incentives, internal disagreement, accountability and continuity differ by era. Real historical events remain factual. No fixed explanation for global collapse or mandatory conspiracy is established.
 
-The original individual operation entries are proposed, not approved canon; do not treat their working details as established history. The current restricted history and the existing GM corporate dossiers control revelations and campaign usage. Individual proposals await owner review. See [GM secret history](BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md), [corporate relationships](05F-CORPORATE-RELATIONSHIPS-RIVALRIES-AND-INFLUENCE.md), and [corporate organization and faction integration](05H-CORPORATE-ORGANIZATION-AND-FACTION-INTEGRATION.md).
+The 18 December 2026 owner-delegated editorial decision adopts Seven's formation, four fictional operations and dissolution as restricted historical baseline. The current restricted history and existing GM corporate dossiers continue to control revelations and campaign usage. The particular inherited hardware's provenance, the Orion connection, witnesses' present actions and other investigation outcomes remain campaign variables. See [GM secret history](BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md), [corporate relationships](05F-CORPORATE-RELATIONSHIPS-RIVALRIES-AND-INFLUENCE.md), and [corporate organization and faction integration](05H-CORPORATE-ORGANIZATION-AND-FACTION-INTEGRATION.md).
 
 ## Retained source setting and adjudication material
 
@@ -68,22 +70,22 @@ This fits the established frame. The public history says the 1991 Initiative gav
 
 ### How the relationship grew
 
-**Proposed in Part 0:** the year-by-year relationship table.
+**Approved in Part 0 (18 December 2026):** the broad year-by-year relationship chronology; exact equipment proportions and legal instruments remain unspecified.
 
-| Years | What the public saw | GM truth (proposed detail) |
+| Years | What the public saw | GM truth (approved broad chronology) |
 |---|---|---|
 | 1987–1991 | A supplier doing Gulf contracting | Allied planners note Cindrix's speed, discretion and communications skill in Earnest Will and Desert Storm. |
 | 1991 | Nothing | Cindrix is among the first private organisations given long-term Initiative responsibilities: emergency communications interoperability, secure logistics and records redundancy. |
 | 1992 | Cindrix wins more government work | The "first continuity contracts" set common technical standards; Cindrix writes or co-writes several and builds the hardware. Field Services Group 7 is formed. |
 | 1993–1994 | Cindrix's "ascent" through communications and systems integration | Steady Initiative funding pays for acquisitions of specialist firms, many chosen because the Initiative needed their capabilities. |
-| 1995 | A successful multinational relay exercise | Cindrix supplies and maintains most of the North Atlantic Relay Exercise equipment. The disputed maintenance records are Cindrix's. |
+| 1995 | A successful multinational relay exercise | Cindrix supplies and maintains equipment for the North Atlantic Relay Exercise. Disputed supplier maintenance records survive; exact equipment shares and custody of particular records remain unspecified. |
 | 1998 | Cindrix Market launches | The marketplace runs on a national warehouse and freight network built and partly funded for continuity logistics. Retail makes that network pay for itself and gives it a public purpose. |
 | 1999–2000 | Y2K work | Cindrix staff take part in Initiative-linked continuity planning under ordinary contracts. |
 | 2001–2003 | Security boom; Iraq | Initiative-derived coordination systems, many Cindrix-built, are extended into security work. Cindrix's Iraq contracting runs alongside Seven's classified tasks. |
 | 2004–2006 | Meridian Accords; "Blackbox Protocol" procedures | Cindrix is an approved contractor under the classified annexes and operates several systems governed by the new Protocol procedures. |
 | 2007–2015 | Expansion into cloud, payments, infrastructure | Protocol-standard systems are folded into Cindrix Cloud, Communications and Infrastructure. Counties and utilities buy them without knowing their origins. |
 | 2016 | Harrowgate (another contractor) | Cindrix is not the Harrowgate contractor, but its lawyers see how close it came. Seven is dissolved. |
-| 2017 | Fragmentation Audit | Several of the systems no one can trace passed through Cindrix acquisitions. The legacy component in GM Secret History section 7 is one of them. |
+| 2017 | Fragmentation Audit | Several of the systems with incomplete provenance passed through Cindrix acquisitions. The precise origin of the legacy component in the GM Secret History remains unresolved. |
 | 2024 | Greybridge | Cindrix executives testify carefully. Nothing about the Initiative comes out. |
 
 
@@ -102,9 +104,79 @@ This fits the established frame. The public history says the 1991 Initiative gav
 - **ORG-01 (CindrixOps).** Still no established link. A GM may decide that some county contracts trace back to Cindrix systems.
 
 
+## Part I — The origin: from the Gulf to the shadows, 1987–1993
+
+Cindrix's contractors first worked in a conflict zone during Operation Earnest Will in 1987–1988. By the 1990–1991 Gulf War they were an established presence, and they earned a reputation with allied planners for moving communications gear and secure materiel quickly, quietly and under fire. After the war, a small number of officials with continuity and security responsibilities began using Cindrix teams for work that governments did not want to do with uniformed forces or acknowledge publicly.
+
+**GM truth:** In 1992, a classified contract created a small unit inside what would later become **Cindrix Operations**. Internally it was called **Field Services Group 7**, usually shortened to **"Seven"**. It was staffed by former special-operations, signals, logistics and medical personnel hired as independent contractors. On paper it repaired communications equipment. In practice it ran deniable support missions for its government clients.
+
+**GM truth:** Seven was created under Cindrix's Initiative contracts. Its missions were authorised by government officials with Initiative or related responsibilities, not by Cindrix alone.
+
+---
+
+## Part II — The operations
+
+### Operation Ashfall, 1994
+
+**The threat.** After the Soviet dissolution, a depot in an unnamed successor state held poorly secured radiological material and the paperwork for it was a mess. Intelligence reported that a criminal network had bribed guards and was arranging a sale.
+
+**The operation.** Under a classified contract from allied governments, Seven provided transport, secure communications and a recovery team that moved the material to a safe facility over three nights, working with local officials who wanted it gone. Cindrix trucks and a chartered cargo aircraft did the moving.
+
+**Outcome.** The sale never happened. The material was secured. The public never knew there had been a threat.
+
+**Cost and controversy.** Two local guards died in a confrontation with the criminal network's couriers. Their families were told of a road accident. A Cindrix operator disobeyed a stand-down order to pull a wounded colleague out, and was quietly let go.
+
+**What survives.** A sealed after-action report; a cargo manifest listing "communications spares"; the dismissed operator, now in his sixties, living near Clarksville and working as a mechanic (NPC: **Tom Brannigan**).
+
+**At the table.** A veteran in a VFW hall who will not talk about 1994. A shipping record that does not add up.
+
+### Operation Saltline, 1999
+
+**The threat.** A maritime standoff between two navies in a fictional strait, the **Kessane Strait**, was escalating after a collision. Both sides' communications were failing, and each misread the other's movements. Planners feared a shooting incident would follow within days.
+
+**The operation.** Seven deployed a communications team under civilian cover as a "marine electronics contractor" to restore a neutral relay link that let both sides' commanders talk directly, a small-scale version of the 1963 hotline lesson. It also evacuated foreign engineers from an offshore platform caught between the fleets.
+
+**Outcome.** The standoff de-escalated within a week. Public reporting described "tense days" and a diplomatic resolution.
+
+**Cost and controversy.** The relay used a Blackbox-era interoperability standard that Cindrix was not authorised to deploy abroad. The technical team kept the equipment afterwards. The surviving relay equipment provides a possible origin for the obsolete restricted component mentioned in the GM Secret History; whether it is that particular component remains a GM campaign variable.
+
+**What survives.** Relay hardware in a Cindrix storage facility, logged as legacy stock; a commendation letter to the team leader that names no operation.
+
+**At the table.** An ORG-01 or Cindrix technician finds hardware with markings no one recognises.
+
+### Operation Northlight, 2006
+
+**The threat.** A trafficking network was buying dual-use electronic components, some through legitimate supply chains, including Cindrix's own distribution channels, and selling them to an armed group planning attacks on civilian infrastructure.
+
+**The operation.** Working with investigators from several allied governments, Seven ran a sting. It supplied deliberately flawed components through a front company, traced the shipments and handed the network's leaders to authorities in three countries.
+
+**Outcome.** The planned attacks never took place. Several arrests were reported publicly as ordinary customs prosecutions, without mention of Cindrix.
+
+**Cost and controversy.** Running a sting through its own supply chain meant Cindrix knowingly sold to criminals for eighteen months. One shipment went missing and was never recovered. Internal lawyers objected; the contract went ahead anyway.
+
+**What survives.** The front company's records, which may have surfaced partially in the **2025 Orion Data Dispute** files (optional GM lead); a missing shipment of components somewhere.
+
+**At the table.** An Orion file mentions a company that never existed. The missing shipment may turn up in a warehouse in Calder County or Port Aldane; its location and fate remain open.
+
+### Operation Quiet Ledger, 2014
+
+**The threat.** Engineers maintaining a regional power and water system in a fictional city, **Sarai**, in an unnamed country, were taken hostage by an armed faction threatening to sabotage the systems, which would have cut water and power to more than a million people.
+
+**The operation.** Seven organised the engineers' release through local intermediaries, with a contingency team standing by, and brought in replacement crews to keep the systems running. No shots were fired.
+
+**Outcome.** The engineers were freed; the systems stayed up. Local authorities took public credit, as agreed.
+
+**Cost and controversy.** A ransom was paid through a chain of intermediaries, in breach of several governments' stated policies. The payment was disguised as a maintenance contract.
+
+**What survives.** A maintenance invoice for work never done; grateful engineers, one of whom later spoke at a conference alongside **Adewale Bako**, and almost said too much.
+
+**At the table.** A conference recording with an odd, cut-off answer. An invoice that does not match any work order.
+
+---
+
 ## Part III — Seven in 2026
 
-**GM truth (proposed):** Seven was formally dissolved after the 2016 Harrowgate Affair, when Cindrix's lawyers concluded that its contracts could not survive the new audit-trail rules. Its people went three ways:
+**GM truth (approved):** Seven was formally dissolved after the 2016 Harrowgate Affair, when Cindrix's lawyers concluded that its contracts could not survive the new audit-trail rules. Its people went three ways:
 
 - **Retired or moved on.** Most former operators live ordinary lives, bound by NDAs and loyalty to each other.
 - **Absorbed.** Some now work openly in Cindrix Operations, Cindrix Response and Cindrix Security, doing legitimate work, and know how the old jobs were done.
@@ -141,4 +213,4 @@ The records sit in several places: sealed government archives, Cindrix's legal d
 
 By January 2026 Cindrix and Northreach Global Security Ltd. (NGS) are the two prominent allied international private military contractors in the fictional setting. Cindrix maintains permanent international operational facilities of its own; their locations, dates, legal arrangements, personnel establishments and public or restricted status remain for regional history and HW-10/11 development. Northreach's Belize regional headquarters is independently owned and governed. Corporate partnership does not confer shared command, and neither contractor is identical to directly assigned Blackbox personnel.
 
-A third prominent but smaller independent international private military organization is to be developed as a recurring antagonist. Its identity, national origin, ownership, leadership, history and relationships remain open. Antagonism arises from the organization's fictional decisions and interests, not nationality or an assumption that every employee is culpable. Other government forces, local security companies and independent operators remain part of the setting. Do not retroactively identify the proposed Field Services Group 7 (Seven) with the entire Cindrix military establishment or settle its proposed dissolution through this direction alone.
+A third prominent but smaller independent international private military organization is to be developed as a recurring antagonist. Its identity, national origin, ownership, leadership, history and relationships remain open. Antagonism arises from the organization's fictional decisions and interests, not nationality or an assumption that every employee is culpable. Other government forces, local security companies and independent operators remain part of the setting. Field Services Group 7 (Seven) is a separate historical contractor unit, not the entire Cindrix establishment. Its formation and dissolution are adopted separately above; international facilities and personnel establishments remain open.

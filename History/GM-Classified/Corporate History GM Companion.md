@@ -1,5 +1,7 @@
 # GM-only historical reference
 
+**Editorial status — 18 December 2026:** Northreach's fictional founding biographies, Bellerose's education and family background, the initial CAD 1m financing model (CAD 650k equity and CAD 350k commercial debt; differentiated founder voting rights), and Desjardins household occupations are adopted within the existing corporate history and later executive appointments. The initial model is not a 2026 capitalization table; detailed legal transfer terms and pension estimates remain planning rather than verified awards. The later Herefordshire and Belize facility chronology governs. Earlier draft/status labels are superseded only for the specific adoptions stated here.
+
 **Audience: GM only. Not for player publication.**
 
 ## Source context: Cindrix Corporation

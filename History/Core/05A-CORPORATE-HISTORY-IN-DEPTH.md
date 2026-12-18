@@ -1,6 +1,8 @@
 # Blackbox Protocol: The Companies That Built the Present
 ## An in-depth public corporate and institutional history, 1956–2026
 
+**Editorial status — 18 December 2026:** The following fictional public corporate details are approved: Ironfield's listing in the 1990s (exact date unspecified), the broad 2007–2015 business-service and 2010s household-service windows, the fictional mid-2000s Cindrix contract review, the majors' hearing participation without defendant status, public compliance responses, varied pandemic-era business effects and the distinct defunct Orion contractor. Exact launch dates and names remain unspecified. No public account establishes classified program relationships. Earlier draft/status labels are superseded only for the specific adoptions stated here.
+
 **Setting:** Blackbox Protocol (Core)
 **Status:** Expanded draft. Supplements `05-CORPORATE-HISTORY.md`, `World/Setting/CORPORATE-AND-RETAIL-GUIDE.md` and `World/Setting/ORGANIZATIONS.md`; replaces none of them. Those sources win any conflict, and this draft does not change any established division, founding date, ownership or mechanic. Items marked **(proposed)** are new and editable.
 **Audience:** Player-safe, as of 1 January 2026. Confidential programs that the corporate guide mentions are referred to only as things the public knows exist, never described.
@@ -104,7 +106,7 @@ Vantrell builds a network of financing, investment and strategic acquisitions. S
 ### The retailers in the 1990s
 
 - **CircuitPoint (founded 1992)** opens as a computer-components retailer and builds a loyal following among enthusiasts, technicians and small businesses as personal computing spreads.
-- **Ironfield Supply** goes public during the period (proposed date; its publicly traded status is approved) and keeps buying regional hardware chains.
+- **Ironfield Supply** goes public during the 1990s (exact listing date unspecified) and keeps buying regional hardware chains.
 
 ### Port Meridian and the first labour questions, 1998
 
@@ -122,13 +124,13 @@ The millennium transition is the contractor economy's great public success. Util
 
 After 2001, private security, logistics, communications and intelligence-support industries grow rapidly. Governments depend more heavily on private systems for coordination and technical services. Oversight reviews find inconsistent standards for contractor access to sensitive information.
 
-**Cindrix in Iraq, 2003 onward (approved direction).** When Operation Iraqi Freedom began in March 2003 (real), Cindrix was already one of the experienced contractors in the field. Its security, logistics, communications and field-service teams supported bases, convoys, reconstruction projects and civilian agencies under government contract. This was its largest deployment of independent contractors and made Cindrix Security and Cindrix Operations major businesses. It also brought the scrutiny that followed all wartime contractors: cost overruns, accountability for armed contractors, and whether firms answered to military law, local law or neither. A fictional mid-2000s legislative review of Cindrix's wartime contracts (proposed) found billing problems and praised its communications work, satisfying neither critics nor supporters. No real military unit or service member is implicated in any fictional Cindrix misconduct.
+**Cindrix in Iraq, 2003 onward (approved direction).** When Operation Iraqi Freedom began in March 2003 (real), Cindrix was already one of the experienced contractors in the field. Its security, logistics, communications and field-service teams supported bases, convoys, reconstruction projects and civilian agencies under government contract. This was its largest deployment of independent contractors and made Cindrix Security and Cindrix Operations major businesses. It also brought the scrutiny that followed all wartime contractors: cost overruns, accountability for armed contractors, and whether firms answered to military law, local law or neither. A fictional mid-2000s legislative review of Cindrix's wartime contracts found billing problems and praised its communications work, satisfying neither critics nor supporters. No real military unit or service member is implicated in any fictional Cindrix misconduct.
 
 **Sentinel Supply Co. (founded 2004)** is born in this climate, founded by former emergency services personnel and civilian contractors. It supplies emergency responders, security firms and government agencies, and later expands into civilian sales of protective clothing, communications, medical supplies and field gear. Some of its private security relationships attract scrutiny; most of its business is ordinary.
 
 ### Cindrix becomes infrastructure
 
-Between 2007 and 2015, Cindrix expands into cloud, logistics and business services. **Cindrix Cloud**, **Cindrix Logistics**, **Cindrix Business** and **Cindrix Pay** become part of how other companies operate, not just how consumers shop (exact launch years proposed as falling in this window). Competitors and regulators argue over whether efficiency justifies the concentration of data and distribution capacity. Cindrix divisions sometimes disagree with each other on policy.
+Between 2007 and 2015, Cindrix expands into cloud, logistics and business services. **Cindrix Cloud**, **Cindrix Logistics**, **Cindrix Business** and **Cindrix Pay** become part of how other companies operate, not just how consumers shop (exact launch years unspecified within this window). Competitors and regulators argue over whether efficiency justifies the concentration of data and distribution capacity. Cindrix divisions sometimes disagree with each other on policy.
 
 ### The financial crisis and Vantrell's moment
 
@@ -136,7 +138,7 @@ The 2007–2009 crisis shrinks most sectors while emergency logistics and commun
 
 ### The accountability wave
 
-Legislative reviews in 2009 and 2010 find real waste and conflicts of interest among contractors and push procurement reforms. Companies that cooperate gain reputations for responsibility; companies that resist gain scrutiny. All three majors appear in hearings during this period in some capacity (proposed), none of them as defendants in the public record.
+Legislative reviews in 2009 and 2010 find real waste and conflicts of interest among contractors and push procurement reforms. Companies that cooperate gain reputations for responsibility; companies that resist gain scrutiny. All three majors appear in hearings during this period in some capacity, none of them as defendants in the public record.
 
 ---
 
@@ -144,7 +146,7 @@ Legislative reviews in 2009 and 2010 find real waste and conflicts of interest a
 
 ### Everyday dependence
 
-Smartphones, cloud services and digital payments make Cindrix part of daily life for millions. **Cindrix Plus** memberships, same-day delivery in cities, **Cindrix Fresh** groceries and **Cindrix Health** pharmacies (launch years proposed) mean that many households now depend on a single company for a large share of what they buy. Rural areas and low-income neighbourhoods are served less well, which becomes its own political issue.
+Smartphones, cloud services and digital payments make Cindrix part of daily life for millions. **Cindrix Plus** memberships, same-day delivery in cities, **Cindrix Fresh** groceries and **Cindrix Health** pharmacies (exact launch years unspecified) mean that many households now depend on a single company for a large share of what they buy. Rural areas and low-income neighbourhoods are served less well, which becomes its own political issue.
 
 ### Corporate rivalries
 

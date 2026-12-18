@@ -1,6 +1,8 @@
 # Blackbox Protocol: How People Live
 ## An in-depth social history of everyday life and culture, Core baseline 1 January 2026
 
+**Editorial status — 18 December 2026:** The qualitative household economy, repair culture, fictional media concepts, childhood and education, health, food, transport, civic life, yearly rhythm, Heritage Ranch open days, public scandal slang, cultural artifacts and regional vignettes are approved as descriptive Core context. The three fictional media names remain subject to publication name-collision review; illustrative residents are not mandatory NPCs. No mechanical wealth distribution, future history or knowledge of classified programs is established. Earlier draft/status labels are superseded only for the specific adoptions stated here.
+
 **Setting:** Blackbox Protocol (Core)
 **Status:** Expanded draft, and the single controlling record for everyday life and culture (owner decision A-02, 2026-12-14). The earlier summary was consolidated into it and removed as a competing version. Items marked **(proposed)** stay proposed. Fictional media names still need collision checks before publication.
 **Audience:** Player-safe.
@@ -273,7 +275,7 @@ County fairs, church revivals, high-school football, Fourth of July fireworks, M
 
 ### How people talk about the Blackbox legacy
 
-Most people never say "Blackbox" at all. When they do, it is often a joke: a lost parcel "fell into the Blackbox", an unexplained outage was "the Protocol again". Older engineers and contractors may use "the Initiative" or "the Protocol" with a straight face. Conspiracy enthusiasts use the terms constantly and inaccurately. Journalists use them carefully, if at all. The phrase "Harrowgate" has become shorthand for any surveillance scandal (proposed), and "a Port Meridian" for a cover-up that protects insiders (proposed).
+Most people never say "Blackbox" at all. When they do, it is often a joke: a lost parcel "fell into the Blackbox", an unexplained outage was "the Protocol again". Some older engineers and contractors mention ambiguous terms in private, without a publicly substantiated account of their meaning. Conspiracy enthusiasts use such terms constantly and inaccurately. Journalists use them carefully, if at all. The phrase "Harrowgate" has become shorthand for any surveillance scandal (proposed), and "a Port Meridian" for a cover-up that protects insiders (proposed).
 
 ### Attitudes toward institutions
 

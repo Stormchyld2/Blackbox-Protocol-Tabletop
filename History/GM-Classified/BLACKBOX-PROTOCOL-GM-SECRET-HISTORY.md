@@ -1,5 +1,7 @@
 # GM-only historical reference
 
+**Editorial status — 18 December 2026:** This decision adopts the compatible supplementary Looking Glass, bounded 1991 authorization, Accords/reform, corporate accountability, Harrowgate, Continuity Zero conceptual lineage and evidentiary context in §§1, 3–4, 6–8, 10, 15 and 21, subject to §20 and the current authority record. Regional entry points, public-research methods, regional lenses and campaign frameworks are accepted as optional GM guidance; not fixed events or mandatory outcomes. The alternate-history remainder remains supporting material, not a second authoritative chronology. Current names, classified boundaries, open operational status of individual systems and the absence of a fixed collapse cause remain controlling. Earlier draft/status labels are superseded only for the specific adoptions stated here.
+
 **Audience: GM only. Not for player publication.**
 
 **GM ONLY — BEGIN**

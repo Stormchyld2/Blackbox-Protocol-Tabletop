@@ -1,6 +1,8 @@
 # Dead Zone historical development, 2046 onward
 **Status:** Baseline historical expansion. Dead Zone starts in 2046; exact global conditions and regional state must be reconciled with the era source documents. Outcomes vary by campaign.
 
+**Editorial status — 18 December 2026:** The Founder's Memory Dispute (2046 onward) and Border Harvest Disputes (post-2046) are approved historical tensions. Individual incidents, results and political settlements are campaign-dependent; player knowledge is filtered to the campaign date. Earlier draft/status labels are superseded only for the specific adoptions stated here.
+
 ## 2046: a world of successors
 The world is not uniformly empty or lawless. Some governments, councils, farms, clinics, schools, and trading networks persist or reconstitute. Other areas are dangerous, abandoned, or contested. Infrastructure functions where skills, parts, labor, and institutions sustain it. People remember earlier eras and argue about what should be preserved.
 
@@ -28,8 +30,8 @@ The siblings cooperate because each needs the other. Nathan believes survival re
 ## Historical conflicts
 **The County Road Conflicts (2039–2042):** Remembered as the turning point from negotiated protection to enforced territorial rule.
 **The Settlement Compact (2043–2045):** A contested agreement imposing service and loyalty obligations on dependent communities.
-**The Founder's Memory Dispute (2046 onward, proposed):** Elders and younger administrators disagree over whether Elias intended a voluntary community or a permanent governing order. Documents, sermons, and the missing wooden sign become political artifacts.
-**The Border Harvest Disputes (post-2046, proposed):** Independent farms and Settlement administrators contest crop deliveries, seed access, and passage rights. Outcomes remain campaign-dependent.
+**The Founder's Memory Dispute (2046 onward):** Elders and younger administrators disagree over whether Elias intended a voluntary community or a permanent governing order. Documents, sermons, and the missing wooden sign become political artifacts.
+**The Border Harvest Disputes (post-2046):** Independent farms and Settlement administrators contest crop deliveries, seed access, and passage rights. Outcomes remain campaign-dependent.
 
 ## Beyond Texas
 **Calder County:** Fenwick and Alder Crossing illustrate distinct town and agricultural responses, as documented in the existing regions file.

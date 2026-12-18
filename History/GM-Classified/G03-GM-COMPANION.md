@@ -1,5 +1,7 @@
 # GM-only historical reference
 
+**Editorial status — 18 December 2026:** The fictional Colombian contested contractor-compliance report and its independent review are approved as possible discoverable GM evidence, not proof of wrongdoing or a fixed investigation outcome. Eastern Lagoon restricted intervention particulars remain optional; previously approved public concepts are unchanged. Earlier draft/status labels are superseded only for the specific adoptions stated here.
+
 **Audience: GM only. Not for player publication.**
 
 **GM ONLY — BEGIN**

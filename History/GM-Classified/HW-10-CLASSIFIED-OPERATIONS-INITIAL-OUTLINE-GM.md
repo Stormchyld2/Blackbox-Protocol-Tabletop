@@ -1,5 +1,7 @@
 # GM-only historical reference
 
+**Editorial status — 18 December 2026:** Planning document only. The separate Cindrix Field Services Group 7 origin and four missions have been adopted in 05B; do not treat the other candidate assignments, interventions, sites, outcomes or staffing as established. Earlier draft/status labels are superseded only for the specific adoptions stated here.
+
 **Audience: GM only. Not for player publication.**
 
 **GM ONLY — BEGIN**

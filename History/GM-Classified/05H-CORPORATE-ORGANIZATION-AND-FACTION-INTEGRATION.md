@@ -1,5 +1,7 @@
 # Blackbox Protocol: Corporate Organization and Faction Integration
 
+**Editorial status — 18 December 2026:** Cindrix departmental responsibilities, Veydran's research/compliance/commercial functional groups and independent retailers' accountability profiles are approved as organizational characterization. Illustrative disputes, subsidiary names, contracts, faction assets and F23 procedures are not new canon or mechanics. Existing leadership and legally separate organizations control. Earlier draft/status labels are superseded only for the specific adoptions stated here.
+
 **Audience:** GM only — not for player publication. **Source:** original Blackbox Protocol history, `History/Core/05H-CORPORATE-ORGANIZATION-AND-FACTION-INTEGRATION.md` (c7802a9). Original draft/approval classifications remain in force; later approved tabletop canon prevails. This reference does not establish new canon.
 
 ## Authority, loyalty, and the people between them — Core, 2026

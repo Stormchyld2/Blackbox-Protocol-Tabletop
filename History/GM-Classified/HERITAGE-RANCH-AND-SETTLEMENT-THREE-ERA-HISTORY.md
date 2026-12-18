@@ -1,11 +1,13 @@
 # Heritage Ranch / The Heritage Settlement
 
+**Editorial status — 18 December 2026:** The three-era baseline now adopts the 2027 charter dispute, 2028 succession (immediate trigger remains open), approved 2029 renaming, 2030 membership code, Elias's death in 2034 (exact date unspecified), South Granary Dispute in 2033, First Steward Walkout in 2037, named local figures and contested historical memory. The existing County Road Conflicts (2039–2042) and Settlement Compact (2043–2045) dates remain controlling. Red Willow County is the established fictional county; exact boundaries, sign location, contested convoy outcome and third-generation identities stay open. Linked campaign outcomes remain alterable. Earlier draft/status labels are superseded only for the specific adoptions stated here.
+
 **Audience:** GM only — not for player publication. **Source:** original Blackbox Protocol history, `History/Shared/HERITAGE-RANCH-AND-SETTLEMENT-THREE-ERA-HISTORY.md` (c7802a9). Original draft/approval classifications remain in force; later approved tabletop canon prevails. This reference does not establish new canon.
 
 ## Three-era faction history, public record and generational continuity
 
 **Setting:** Blackbox Protocol / Signal Lost / Dead Zone  
-**Status:** Approved creative direction; detailed dates and local names are working continuity pending full era chronology reconciliation.  
+**Status:** Approved creative direction; detailed dates and local names are working continuity except the specific later adopted details above.  
 **Fiction notice:** The Mercer family, ranch, settlement, county, incidents, and all associated fictional people are invented. Abilene and San Angelo are real Texas cities used solely as broad geographic orientation. No real county, religious group, or community is represented by this faction.
 
 ## Canonical identity
@@ -24,13 +26,13 @@ The historical trajectory is a baseline for linked three-era campaigns, not a ma
 | 2026 | Core baseline | 62 | 41 | 37 |
 | 2028 | Succession begins | 64 | 43 | 39 |
 | 2031 | Signal Lost begins | 67 | 46 | 42 |
-| 2034 | Proposed founder death | 70 | 49 | 45 |
+| 2034 | Founder death | 70 | 49 | 45 |
 | 2036 | Consolidation | 72 if living | 51 | 47 |
 | 2041 | Territorial expansion | 77 if living | 56 | 52 |
 | 2046 | Dead Zone begins | 82 if living | 61 | 57 |
 | 2056 | Later Dead Zone | 92 if living | 71 | 67 |
 
-Ages are approximate until birthdays are fixed. **Proposed canonical founder death: 2034**, age 69–70, with 2033–2035 as a permissible editorial adjustment if Signal Lost's detailed chronology requires it. Elias does not need to survive into Dead Zone; his memory does.
+Ages are approximate until birthdays are fixed. **Canonical baseline founder death: 2034**, age 69–70; exact birth and death days are unspecified. Elias does not need to survive into Dead Zone; his memory does.
 
 ## Pre-Core history and January 2026 Core baseline — a ranch, not a state
 
@@ -55,7 +57,7 @@ Ages are approximate until birthdays are fixed. **Proposed canonical founder dea
 - **Caleb Voss:** Local agricultural cooperative organizer who resists attempts to control access across independent properties.
 - **Sofia Valdez:** Regional emergency-management professional who distinguishes legitimate volunteer preparedness from unaccountable private enforcement.
 
-## The Mercer Succession: proposed 2027–2035 sequence (late Core 2027–2030; Signal Lost 2031–2035)
+## The Mercer Succession: 2027–2035 sequence (late Core 2027–2030; Signal Lost 2031–2035)
 
 **2027 — The charter dispute.** Nathan and Rebecca push for a written governing covenant that ties residence, work assignments, community schooling, and security obligations more closely to membership. Elias favors a simpler voluntary association. Members divide over whether formal rules protect families or restrict their ability to leave.
 
@@ -67,7 +69,7 @@ Ages are approximate until birthdays are fixed. **Proposed canonical founder dea
 
 **2031–2032 — The emergency argument.** As Signal Lost conditions deteriorate, the siblings present their restrictions as necessary protection. The Settlement can provide food, shelter, repair capacity, and guarded transport that many neighbors cannot. Relief and leverage become increasingly intertwined.
 
-**2033–2035 — Elias's final years and death.** Elias objects to the direction of the community but no longer controls it. Baseline working date: **2034**. Rebecca's memorial addresses present him as the visionary author of a disciplined new order, omitting his defense of voluntary membership. Nathan invokes his father's logistical competence and duty to defend the community. A minority of original members preserve different accounts.
+**2033–2035 — Elias's final years and death.** Elias objects to the direction of the community but no longer controls it. Baseline death year: **2034**. Rebecca's memorial addresses present him as the visionary author of a disciplined new order, omitting his defense of voluntary membership. Nathan invokes his father's logistical competence and duty to defend the community. A minority of original members preserve different accounts.
 
 ## Signal Lost: 2031–2045 — from refuge to regional authority
 
@@ -81,9 +83,9 @@ Ages are approximate until birthdays are fixed. **Proposed canonical founder dea
 
 ### Signal Lost conflicts and people of note
 
-- **The South Granary Dispute (fictional, proposed 2033):** An argument over whether grain reserved for Settlement members can be distributed to unaffiliated families. A relief convoy's fate becomes the subject of competing public accounts.
-- **The First Steward Walkout (fictional, proposed 2037):** Several locally appointed stewards resign over Rebecca's education and membership requirements. Their departure creates a small network of independent communities.
-- **The County Road Conflicts (fictional, proposed 2039–2042):** A sequence of access disputes, raids, retaliation, and negotiations, not one continuous conventional war.
+- **The South Granary Dispute (fictional, 2033):** An argument over whether grain reserved for Settlement members can be distributed to unaffiliated families. A relief convoy's fate becomes the subject of competing public accounts.
+- **The First Steward Walkout (fictional, 2037):** Several locally appointed stewards resign over Rebecca's education and membership requirements. Their departure creates a small network of independent communities.
+- **The County Road Conflicts (fictional, 2039–2042):** A sequence of access disputes, raids, retaliation, and negotiations, not one continuous conventional war.
 - **Mara Ellis (fictional):** Former ranch school administrator who documents changes to the curriculum and later preserves founding-era records.
 - **Jonah Price (fictional):** Settlement quartermaster whose records show that food distributions can be both effective and politically selective.
 - **Dr. Celia Rourke (fictional):** Physician serving multiple rural communities who challenges the use of medical access as a bargaining tool.
@@ -91,7 +93,7 @@ Ages are approximate until birthdays are fixed. **Proposed canonical founder dea
 
 ## Dead Zone: 2046 onward — territorial power
 
-By the Dead Zone baseline, the Heritage Settlement controls **most of its fictional Texas county**, though precise borders, county name, and population must be established in a dedicated atlas. The **original 135-acre ranch** is its symbolic capital, administrative center, and seat of the Mercer family. This original parcel is distinct from the much larger county territory the siblings eventually control; expansion does not retroactively change the founding ranch's acreage. Outlying farms, market settlements, depots, and crossroads may be directly governed, subordinate, or openly resistant. Its authority is not universal throughout Texas.
+By the Dead Zone baseline, the Heritage Settlement controls **most of fictional Red Willow County, Texas**, though precise borders and population must be established in a dedicated atlas. The **original 135-acre ranch** is its symbolic capital, administrative center, and seat of the Mercer family. This original parcel is distinct from the much larger county territory the siblings eventually control; expansion does not retroactively change the founding ranch's acreage. Outlying farms, market settlements, depots, and crossroads may be directly governed, subordinate, or openly resistant. Its authority is not universal throughout Texas.
 
 ### The dual leadership
 
@@ -131,7 +133,7 @@ In Core, characters may attend a preparedness workshop, report on a zoning heari
 
 1. **Founding property is exactly 135 acres and was previously an operating cattle ranch; Elias deliberately establishes a survivalist compound on it beginning in 2008. Cattle support self-reliance and funding.** Preserve the full Core public-history manuscript; reference this faction document rather than importing future spoilers into it.
 2. Do not equate Heritage Ranch with Briar Hollow, Calder County, Port Meridian, Cindrix Corporation, ORG-01, or any real religious group.
-3. Treat the **2008 founding, Mercer family, two-sibling succession, original and successor names, 2029 sign change, and eventual county-scale Dead Zone rule** as approved story direction. The precise 2028 succession mechanism, 2034 death date, proposed named conflicts, and supporting NPCs remain editable until the era chronology and county atlas are reconciled.
+3. Treat the **2008 founding, Mercer family, two-sibling succession, original and successor names, 2029 sign change, and eventual county-scale Dead Zone rule** as approved story direction. The immediate 2028 succession trigger remains open; the 2034 baseline death, named conflicts and supporting figures have been adopted, with campaign outcomes and precise territorial boundaries still open.
 4. Avoid attributing invented wrongdoing to real people, communities, military installations, or counties.
 5. Do not assume a global collapse or faction victory is inevitable for campaigns beginning in Core; the published multi-era history is a default campaign trajectory.
 

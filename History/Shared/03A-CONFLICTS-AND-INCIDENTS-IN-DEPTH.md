@@ -1,5 +1,7 @@
 # Blackbox Protocol: Conflicts, Scandals and Disputes
 
+**Editorial status — 18 December 2026:** The public additions to this register are approved: competing accounts of the Continuity and Custody Schism, Civilian Boundary Debate, Port Meridian, Meridian-era Auditable Logistics advocacy, Cascadia civic and tribal participation, Harrowgate/Strait Lantern public timelines and Heritage's public road dispute. The chronology remains subject to controlling event dates; claims in testimony remain claims, and classified details and later-era outcomes are not disclosed. Earlier draft/status labels are superseded only for the specific adoptions stated here.
+
 **Audience:** Player-facing at the stated era and date. **Source:** original Blackbox Protocol history, `History/Shared/03A-CONFLICTS-AND-INCIDENTS-IN-DEPTH.md` (c7802a9). Original draft/approval classifications remain in force; later approved tabletop canon prevails. This reference does not establish new canon.
 
 ## An in-depth public register of the fault lines behind the Core world, 1970–2026

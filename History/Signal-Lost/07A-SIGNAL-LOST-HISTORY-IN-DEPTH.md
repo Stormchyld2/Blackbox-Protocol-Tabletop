@@ -1,6 +1,8 @@
 # Signal Lost: The Long Unravelling, 2031–2045
 ## An in-depth public history of the Signal Lost era
 
+**Editorial status — 18 December 2026:** The default non-universal history adopts the six phase labels, survivor term 'the Unravelling', Elias Mercer's 2034 death, South Granary Dispute (2033), First Steward Walkout (2037), local figures, dated Kestrel Bay and Hollis Gap 2034 incidents, Fenwick's 2037–2038 competing councils/ledger-audit merger as predecessors, Aldane's harbor board as a predecessor, Hollis Gap's direct negotiations and qualitative mutual-aid accounts. Competing testimony, the disputed convoy fate and campaign causes remain unresolved. The 08A/08B formal recognition dates and already-approved Road Conflicts and Compact govern; later-era consequences, confidential records and exact county borders remain restricted. Phase dates describe the default trajectory, not every region. Earlier draft/status labels are superseded only for the specific adoptions stated here.
+
 **Setting:** Blackbox: Signal Lost
 **Status:** Expanded draft. This document builds on `07-SIGNAL-LOST-HISTORY.md`, which it supplements and does not replace. Approved dates and story direction are used as written. Everything marked **(proposed)** is new in this draft and stays editable until it is reconciled with the era chronology, the county atlas and the GM Secret History.
 **Fiction notice:** All named people, incidents, companies, settlements and counties in this document are fictional unless they are named as real geographic reference points. No real person, community, church, county, agency or military installation is implied to have taken part in any fictional wrongdoing.
@@ -140,9 +142,9 @@ The Calder County records are among the best preserved of the era, because the c
 
 ### Ridgeback Highlands (Region 3)
 
-**Hollis Gap** depends on one paved pass and one small hydroelectric dam. When the pass is blocked by snow or damage, the town is alone; when the dam works, it has light, heat and workshop power that much of the lowlands lacks. Through 2034 and 2035 the dam's maintenance crew, a handful of people with the right skills, becomes the most important institution in the highlands. A trapped convoy in the winter of 2034 (proposed) forces Hollis Gap to choose between sharing its limited heating wood with strangers and protecting its own households.
+**Hollis Gap** depends on one paved pass and one small hydroelectric dam. When the pass is blocked by snow or damage, the town is alone; when the dam works, it has light, heat and workshop power that much of the lowlands lacks. Through 2034 and 2035 the dam's maintenance crew, a handful of people with the right skills, becomes the most important institution in the highlands. A trapped convoy in the winter of 2034 forces Hollis Gap to choose between sharing its limited heating wood with strangers and protecting its own households.
 
-### Heritage: Elias Mercer's death (working date 2034)
+### Heritage: Elias Mercer's death (2034)
 
 Elias Mercer dies in 2034, at about seventy (working date; 2033–2035 permitted if the era chronology requires). His death is a public event in the county, and the way it is remembered is one of the era's sharpest historical disputes.
 
@@ -261,7 +263,7 @@ As local arrangements stabilise, the arteries between them become the focus of c
 
 Escorted shipments, checkpoint tolls, raids and reprisals become a regular part of life along major routes. Bandits who prey on travellers exist; so do armed groups (TPL-D) that protect travellers for a fee, and the difference between them is often a matter of perspective. Trade guilds and merchant houses (TPL-C) emerge to organise convoys, negotiate passage and keep credit records. Pack animals and carts return to roads that once carried freight trucks.
 
-### The County Road Conflicts (proposed, 2039–2042)
+### The County Road Conflicts (2039–2042)
 
 The most consequential events in the Heritage region are the **County Road Conflicts**, a series of fictional disputes across the fictional Texas county around the Settlement. They are not one war. They are many incidents with independent causes, and they should be written that way. The record includes:
 
@@ -308,7 +310,7 @@ The last years of the era are not a final collapse. They are a hardening. The ar
 
 The old Blackbox legacy leaves infrastructure and archives behind, and some successor authorities use them, but **no one program dictates the world's political future**. National governments still exist in name and sometimes in practice, especially in regions that weathered the era well.
 
-### The Settlement Compact (proposed, 2043–2045)
+### The Settlement Compact (2043–2045)
 
 In the Heritage region, the Settlement leadership imposes a common system of obligations on subordinate villages and farms. The **Settlement Compact** guarantees specified food allocations, basic defence and access to repair services. In exchange it requires production quotas, labour and service obligations, travel controls and loyalty to the governing council.
 
@@ -386,11 +388,11 @@ Approved dates are in **bold**. Everything else is proposed or a working date.
 |---|---|---|---|
 | **2031** | Settlement offers relief under the emergency argument; protected dependency begins | Intermittent outages and shortages | **Signal Lost begins.** Failures become frequent; institutions expect recovery |
 | 2032 | Help increasingly carries obligations | Fuel becomes Fenwick's key constraint | Payment systems unreliable; local scrip and barter appear; communications thin |
-| 2033 | South Granary Dispute (proposed) | First evacuations from Fenwick; Kestrel Bay cut off | Late-2033 turn: first unrestored winters in many regions |
-| 2034 | **Working date:** Elias Mercer dies | Refugee boat at Kestrel Bay; trapped convoy at Hollis Gap (proposed) | Islands of service; competing institutions emerge |
+| 2033 | South Granary Dispute | First evacuations from Fenwick; Kestrel Bay cut off | Late-2033 turn: first unrestored winters in many regions |
+| 2034 | Elias Mercer dies | Refugee boat at Kestrel Bay; trapped convoy at Hollis Gap (proposed) | Islands of service; competing institutions emerge |
 | 2035–2036 | Ring of affiliated properties; stewards and registries | ORG-01 crews and ORG-03 volunteers hold services together | Delivery-era commerce ends; Blackbox fragments surface publicly |
-| 2037 | First Steward Walkout (proposed) | Fenwick dual councils (proposed) | Legitimacy contests begin |
-| 2038 | Rival accounts of agreements circulate | Fenwick ledger audit and merger; Aldane harbour board (proposed) | Councils diverge into democracies and patronage networks |
+| 2037 | First Steward Walkout | Fenwick dual councils | Legitimacy contests begin |
+| 2038 | Rival accounts of agreements circulate | Fenwick ledger audit and merger; Aldane harbour board | Councils diverge into democracies and patronage networks |
 | 2039–2042 | County Road Conflicts (dates approved in 08A) | Hollis Gap trades power for food; Alder Crossing seed exchange | Routes and reach; guilds, escorts and raids |
 | 2043–2045 | Settlement Compact (dates approved in 08A); territorial regime | Example successor states settle | Successor authorities harden |
 
@@ -402,9 +404,9 @@ Approved dates are in **bold**. Everything else is proposed or a working date.
 
 **Used as approved:** Signal Lost 2031–2045 and Dead Zone 2046 dates; uneven, persistent failure pattern; no fixed global trigger; morally neutral setting; Blackbox legacy as infrastructure and archives, not omnipotent; Heritage Ranch founding, 135-acre parcel, survivalist compound purpose, 2028 succession, 2029 renaming and sign, 2030 membership code, county-scale Dead Zone rule, Nathan and Rebecca's roles and ages; Regions R1–R3 and their settlements with their era example states; ORG-01 to ORG-04 and templates TPL-A to TPL-D; Cindrix as non-villainous; Briar Hollow as approved Core town with unnamed county.
 
-**Carried forward as provisional from earlier drafts:** Elias's 2034 death; the South Granary Dispute, First Steward Walkout, County Road Conflicts and Settlement Compact; Mara Ellis, Jonah Price, Dr. Celia Rourke and Silas Trent.
+**Adopted baseline:** Elias's 2034 death; South Granary Dispute and First Steward Walkout; established County Road Conflicts and Settlement Compact; Mara Ellis, Jonah Price, Dr. Celia Rourke and Silas Trent.
 
-**New and proposed in this draft:** the phase names (the Strain, the Patchwork, Competing Institutions, Legitimacy Contests, Routes and Reach, Successor Authorities) and the survivor term "the Unravelling"; the "signal lost" slang origin; the convoy-outcome accounts in the South Granary Dispute; the Kestrel Bay refugee boat (2034) and Hollis Gap trapped convoy (2034) dates; Fenwick's 2037–2038 dual councils and ledger-audit merger; the Port Aldane harbour board as ancestor of its Dead Zone guild; Hollis Gap's direct negotiation with highland farms; Mara Ellis's association with the walkout.
+**Adopted descriptive history, specific events and variable testimony:** the phase names (the Strain, the Patchwork, Competing Institutions, Legitimacy Contests, Routes and Reach, Successor Authorities) and the survivor term "the Unravelling"; the "signal lost" slang origin; the convoy-outcome accounts in the South Granary Dispute; the Kestrel Bay refugee boat (2034) and Hollis Gap trapped convoy (2034) dates; Fenwick's 2037–2038 dual councils and ledger-audit merger; the Port Aldane harbour board; Hollis Gap's direct negotiation with highland farms; Mara Ellis's association with the walkout.
 
 **Still open:** the era's catalyst or catalysts in any given campaign (GM choice); Heritage county name and map; exact Settlement borders; third-generation Mercers; Briar Hollow's Signal Lost record; detailed non-US regional histories, which need locally grounded authoring and research before publication.
 

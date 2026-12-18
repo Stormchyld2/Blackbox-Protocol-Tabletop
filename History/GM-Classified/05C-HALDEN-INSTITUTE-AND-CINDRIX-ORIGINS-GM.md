@@ -1,5 +1,7 @@
 # GM-only historical reference
 
+**Editorial status — 18 December 2026:** The founding mission quoted in Part I, the supplier-support rationale in Part III and Malcolm's late-life struggle for accountability in Part IV are approved supporting history. 05D's 17 December decision continues to govern named schools, family, succession and ownership; the nonprofit's proposed minority commercial holdings, exact Norwegian hometown and death date are not newly established. Investigation paths remain conditional. Earlier draft/status labels are superseded only for the specific adoptions stated here.
+
 **Audience: GM only. Not for player publication.**
 
 **GM ONLY — BEGIN**
@@ -48,7 +50,7 @@ By the late 1950s he had accumulated professional contacts and modest investment
 
 In **1960 (approved direction)**, at approximately thirty-four years old, Malcolm founded the **Halden Institute**, a privately supported, nonprofit research institution. Its public purpose was to study the resilience of essential civilian and governmental systems: communications, power, transportation, emergency logistics, records preservation and continuity of lawful decision-making.
 
-Its proposed founding mission reads:
+Its founding mission reads:
 
 > To advance the understanding, resilience, and continuity of the essential systems upon which human civilization depends.
 
@@ -90,7 +92,7 @@ Malcolm sought compromise. He supported narrow confidentiality where disclosure 
 
 During the late 1970s, the research lineage that included Looking Glass was consolidated into the **Blackbox Architecture**, a collection of proposed continuity standards and procedures rather than an active worldwide network. The Halden Institute continued to contribute through researchers, studies and institutional memory. Its directors also worried that essential expertise would vanish with changing contracts, retirement, and political priorities.
 
-The institute began supporting independent technical suppliers and acquiring minority commercial interests (**proposed implementation**). The objective was initially practical: keep access to skilled technicians, repair capacity, warehouses and communications equipment even when grant funding fluctuated. The same arrangement could also conceal conflicts of interest if an institute researcher helped define a specification that benefited an institute-linked vendor.
+The institute began supporting independent technical suppliers. Whether it acquired particular minority commercial interests is unspecified; the later 05D ownership structure controls. The objective was initially practical: keep access to skilled technicians, repair capacity, warehouses and communications equipment even when grant funding fluctuated. The same arrangement could also conceal conflicts of interest if an institute researcher helped define a specification that benefited an institute-linked vendor.
 
 ### 1984 — Why Cindrix was founded
 
@@ -124,7 +126,7 @@ Cindrix's growth created an irony Malcolm had not anticipated. A commercial arm 
 
 Within the family, some members treated Cindrix as a stewardship responsibility: a productive business whose success should fund useful research. Others viewed corporate scale as a means to secure the institute's long-term autonomy and bargaining power. Professional executives increasingly objected when family or institute representatives attempted to impose costly, opaque obligations without commercial justification.
 
-Malcolm's later years were marked by unease rather than omniscience. He suspected that confidentiality had hardened into institutional self-protection and that some research-to-contract decisions lacked proper independence. **Proposed characterization:** He sought tighter review, argued against informal emergency exceptions, and discovered only fragments of the wrongdoing that later investigators would uncover. He was neither the architect of every abuse nor a spotless figure who had never compromised.
+Malcolm's later years were marked by unease rather than omniscience. He suspected that confidentiality had hardened into institutional self-protection and that some research-to-contract decisions lacked proper independence. He sought tighter review, argued against informal emergency exceptions, and discovered only fragments of the wrongdoing that later investigators would uncover. He was neither the architect of every abuse nor a spotless figure who had never compromised.
 
 **Approved:** Malcolm died in **2001**, leaving a respected public legacy and an unresolved succession problem. His exact death date remains open. His proposed successors, children and grandchildren, and a working ownership model are now documented in companion dossier 05D.
 

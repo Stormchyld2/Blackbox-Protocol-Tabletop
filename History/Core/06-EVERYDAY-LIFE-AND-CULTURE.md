@@ -1,5 +1,7 @@
 # Everyday life, culture and social history
 
+**Editorial status — 18 December 2026:** The descriptions of fictional independent media are approved as Core cultural concepts; working publication names remain subject to collision review. See [How People Live](06A-EVERYDAY-LIFE-AND-CULTURE-IN-DEPTH.md) for the controlling expanded account. Earlier draft/status labels are superseded only for the specific adoptions stated here.
+
 **Audience:** Player-facing at the stated era and date. **Source:** original Blackbox Protocol history, `History/Core/06-EVERYDAY-LIFE-AND-CULTURE.md` (c7802a9). Original draft/approval classifications remain in force; later approved tabletop canon prevails. This reference does not establish new canon.
 
 Player-facing setting supplement: Core baseline 2026.

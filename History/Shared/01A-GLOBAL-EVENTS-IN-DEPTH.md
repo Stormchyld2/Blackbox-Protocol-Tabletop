@@ -1,6 +1,8 @@
 # Blackbox Protocol: The World Before 2026
 ## An in-depth public history of global events and their consequences, 1962–2026
 
+**Editorial status — 18 December 2026:** The continuity-and-accountability framing, fictional living-witness contexts, Port Meridian's operating terminals, date-appropriate local echoes, Strait Lantern's continuing public memory and the 2026 context table are approved as supporting public history. Statements about real events retain factual provenance; no real event is attributed to fiction and no classified program or future event becomes public knowledge. Earlier draft/status labels are superseded only for the specific adoptions stated here.
+
 **Setting:** Blackbox Protocol (Core)
 **Status:** Expanded draft, and the single controlling public world history to 1 January 2026 (owner decision A-02, 2026-12-14). The earlier summary was consolidated into it and removed as a competing version. "A History of the Divergent World" remains Proposed (A-01) and does not override this record or any approved record; unresolved differences are owner decisions. Anything marked **(proposed)** stays proposed.
 **Audience:** Player-safe. Everything here is knowable by an informed resident on **1 January 2026** from reporting, archives, court records, memorials and scholarship. Classified material belongs only in `BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md`.

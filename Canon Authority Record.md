@@ -24,11 +24,11 @@ This naming correction is distinct from the two separate Judith Vale replacement
 |---|---|---|
 | Core approved decisions, identity, firewall | [`History/GM-Classified/CORE-SETTING-CANON-DECISIONS.md`](History/GM-Classified/CORE-SETTING-CANON-DECISIONS.md), "Core setting canon — approved decisions" | Moderate Divergence; Historical Continuity and Global Stress Doctrine |
 | World history to 1 January 2026 (public) | [`History/Shared/01A-GLOBAL-EVENTS-IN-DEPTH.md`](History/Shared/01A-GLOBAL-EVENTS-IN-DEPTH.md), "The World Before 2026" and the public country dossiers | HW-02 to HW-07 public companions |
-| The GM's underlying truth | Approved Core decisions above, then the GM Secret History in [`History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md`](History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md) (the single controlling Secret History; only its section 20 foundations, named figures and the nine editorial guardrails are approved, the guardrails each on its own authority) | HW-02 to HW-07 GM histories (working canon) |
+| The GM's underlying truth | Approved Core decisions above, then the GM Secret History in [`History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md`](History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md) (the single controlling Secret History; its section 20 foundations, named figures and nine individually authorized guardrails remain approved, supplemented only by the scoped 18 December 2026 restoration approval) | HW-02 to HW-07 GM histories (working canon) |
 | Countries and regions | [`History/Core/Regional/`](History/Core/Regional/) G01 to G03 dossiers (Americas); regional lenses elsewhere | Campaign Management, "World regions and agency" (proposed) |
-| People | [`History/Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md`](History/Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md), "People of Note" | "Regional leadership and biographical standard" |
-| Heritage Ranch public history | [`History/Shared/04A-HISTORICAL-LOCATIONS-IN-DEPTH.md`](History/Shared/04A-HISTORICAL-LOCATIONS-IN-DEPTH.md), "Places of History" | People of Note |
-| Places | [`History/Shared/04A-HISTORICAL-LOCATIONS-IN-DEPTH.md`](History/Shared/04A-HISTORICAL-LOCATIONS-IN-DEPTH.md), "Places of History" | Gazetteer |
+| People | [`History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md`](History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md), "People of Note" | "Regional leadership and biographical standard" |
+| Heritage Ranch public history | [`History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md`](History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md), "Places of History" | People of Note |
+| Places | [`History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md`](History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md), "Places of History" | Gazetteer |
 | Everyday life | [`History/Core/06A-EVERYDAY-LIFE-AND-CULTURE-IN-DEPTH.md`](History/Core/06A-EVERYDAY-LIFE-AND-CULTURE-IN-DEPTH.md), "How People Live" | None |
 | Corporations | [`History/Core/05E-OTHER-CORPORATE-POWERS-AND-RETAILER-BIOS.md`](History/Core/05E-OTHER-CORPORATE-POWERS-AND-RETAILER-BIOS.md), approved starter canon and corporate GM dossiers | `Worldbuilding/Corporations.md` |
 | Organizations and factions | `Worldbuilding/Organizations.md`; approved criminal dossiers in [`History/Core/Organizations/`](History/Core/Organizations/) | 16 organizational histories (profiles approved 2026-12-09; reconciled 2026-12-14) |
@@ -42,7 +42,7 @@ This naming correction is distinct from the two separate Judith Vale replacement
 |---|---|---|
 | Public country dossiers, public companions | Mixed approved fiction and verified context | Controlling |
 | "In depth" histories (World Before 2026, People of Note, Places, How People Live) | Expanded drafts; earlier summaries consolidated into them (A-02) | Controlling for their subjects; approved records govern over them |
-| "A History of the Divergent World" (inside [`History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md`](History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md)) | Proposed for editorial approval | Remainder is Proposed; approved portions moved to controlling records (A-01) |
+| "A History of the Divergent World" (inside [`History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md`](History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md)) | Proposed for editorial approval | Remainder is Proposed except scoped regional/context and research guidance accepted on 18 December 2026; approved portions moved to controlling records (A-01) |
 | GM Secret History | Controlling Secret History (E-06); foundations and named figures approved 2026-12-14; nine editorial guardrails approved on individually recorded authority (G-07 on 2026-12-15) | Approved where stated; otherwise proposed |
 | HW-02 to HW-07 GM histories | Working canon under delegated development | Supporting |
 | HW-10 | Planning notes | Not canon |
@@ -126,7 +126,7 @@ The nine guardrails in the GM Secret History ([`History/GM-Classified/BLACKBOX-P
 - Developments of 2047 to 2051 are kept as dated canonical history. They are not moved earlier.
 - The existing 2051 atlas and infrastructure baseline describe 2051. They are not a 2046 snapshot. Building that snapshot is IDP-07.
 - A settlement, office or organization does not exist before its recorded founding or recognition date. No earlier history is invented to fill the gap.
-- Signal Lost entries marked proposed or working dates stay so.
+- Signal Lost entries marked proposed or working dates stay so except the specific historical baseline details adopted by the owner-delegated 18 December 2026 restoration decision. See the Development Register and the scoped status in the owning era history; fixed 08A/08B dates and campaign-variable causes remain controlling.
 
 ## 7. Commercial continuity (OD-6)
 

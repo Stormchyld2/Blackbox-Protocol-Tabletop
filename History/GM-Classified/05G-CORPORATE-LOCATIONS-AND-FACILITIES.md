@@ -1,5 +1,7 @@
 # Blackbox Protocol: Corporate Locations and Facilities
 
+**Editorial status — 18 December 2026:** Facility profiles for Cindrix, Veydran, Vantrell, Ridgeline, Sentinel, Ironfield, Harvest & Homestead and CircuitPoint are approved as descriptive setting guidance, not established additional sites. The established headquarters cities control. Specific branches, addresses, staffing, classified facilities, contracts, future survival and proposed regional placements remain unspecified. Earlier draft/status labels are superseded only for the specific adoptions stated here.
+
 **Audience:** GM only — not for player publication. **Source:** original Blackbox Protocol history, `History/Core/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md` (c7802a9). Original draft/approval classifications remain in force; later approved tabletop canon prevails. This reference does not establish new canon.
 
 ## The places where institutions become tangible, 2026

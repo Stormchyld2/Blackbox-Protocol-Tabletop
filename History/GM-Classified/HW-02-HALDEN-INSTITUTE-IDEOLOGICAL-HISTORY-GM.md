@@ -1,5 +1,7 @@
 # GM-only historical reference
 
+**Editorial status — 18 December 2026:** The 17 December 05D approval controls the founder's transition and director tenures. The separate procurement-warning subplot in the Port Meridian period is accepted as an optional investigation lead, not proof of Cindrix involvement or an established new scandal. Earlier draft/status labels are superseded only for the specific adoptions stated here.
+
 **Audience: GM only. Not for player publication.**
 
 **GM ONLY — BEGIN**

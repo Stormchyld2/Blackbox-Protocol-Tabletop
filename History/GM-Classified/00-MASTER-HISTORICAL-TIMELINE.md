@@ -14,6 +14,8 @@ Recovery copy: cross-era reference, not Core player knowledge. Original source s
 
 This chronological index supplements the detailed historical archive. Source records retain authority. GM-only material must be separately labeled before publication. No uncertain dates are silently reconciled.
 
+**Editorial status — 18 December 2026:** This remains a navigation index. The owner-delegated restoration decision adopts only the scoped subject details recorded in the Development Register and owning histories, notably Seven (1992–2016), the four classified operations, the Heritage 2034 death and named disputes, and selected local Signal Lost predecessor histories. The 17 December People and Places and 05D approvals already govern their entries. Older Proposed labels are archival source status when the specific detail has since been adopted; other variants are not promoted by this index.
+
 ## Unified chronological index (Block 9E) — GM ONLY
 
 Sorted by earliest stated year, not inferred exact date. This is a navigation index of dated table entries, not a count of unique events. Multiple subject perspectives are retained with their originating section; only identical rows within the same section are deduplicated. Undated material, narrative-only milestones and governance snapshots remain in the detailed sections. Original status and source precedence govern every entry; the entire index is restricted, including rows drawn from public sources.
@@ -85,7 +87,7 @@ Sorted by earliest stated year, not inferred exact date. This is a navigation in
 | 1993–94 | Contractor economy; Cindrix, Veydran and Vantrell rise | Corporate and institutional history — public chronology (Block 6A) |
 | 1994 | Rwandan genocide — — (no fictional involvement) | Global historical events and Core foundations (1962–2026) |
 | 1995 | — — North Atlantic Relay Exercise | Global historical events and Core foundations (1962–2026) |
-| 1995 | A successful multinational relay exercise — Cindrix supplies and maintains most of the North Atlantic Relay Exercise equipment. The disputed maintenance records are Cindrix's. | Proposed Cindrix relationship chronology (source table) |
+| 1995 | A successful multinational relay exercise — Cindrix supplies and maintains equipment for the North Atlantic Relay Exercise; disputed supplier maintenance records survive. Exact equipment shares and individual record custody remain unspecified. | Proposed Cindrix relationship chronology (source table) |
 | 1996–1997 | Washington, D.C. — Civilian Boundary Debate hearings — Fictional draft | Historical locations — dated site development |
 | 1996–97 | — — Civilian boundary debate | Global historical events and Core foundations (1962–2026) |
 | 1996–97 | Civilian Boundary Debate — Historical; patchwork oversight remains | Conflicts and incidents — chronological register |
@@ -179,7 +181,7 @@ Sorted by earliest stated year, not inferred exact date. This is a navigation in
 | 2017 | Fragmentation Audit raises acquisition-custody questions | Established GM foundations — classified institutional chronology (Block 6C) |
 | 2017 | Miriam Calder succeeds Ward — Officeholder adopted; tenure proposed | Corporate history — Halden family and Cindrix leadership (Block 6B) |
 | 2017 | Fragmentation Audit establishes that no single body can reliably inventory all surviving descendants | Established GM foundations |
-| 2017 | Fragmentation Audit — Several of the systems no one can trace passed through Cindrix acquisitions. The legacy component in GM Secret History section 7 is one of them. | Proposed Cindrix relationship chronology (source table) |
+| 2017 | Fragmentation Audit — Several of the systems with incomplete provenance passed through Cindrix acquisitions. The precise origin of the legacy component in the GM Secret History remains unresolved. | Proposed Cindrix relationship chronology (source table) |
 | 2017 | Hugh Wetherby joins Northreach board | Northreach and Axiom historical chronology — GM/editorial |
 | 2018 | Adrian Renshaw appointed Cindrix CEO — Officeholder adopted; appointment date proposed | Corporate history — Halden family and Cindrix leadership (Block 6B) |
 | 2018–19 | Legitimacy Debate — Ongoing politics | Conflicts and incidents — chronological register |
@@ -233,18 +235,18 @@ Sorted by earliest stated year, not inferred exact date. This is a navigation in
 | 2031–2045 | Signal Lost: irregular wages, shortages, rationing disputes, disrupted schooling and mutual aid; lived-experience themes, not fixed local dates. | Everyday life and cultural history (Block 7) |
 | 2031–2045 | Conditional Signal Lost split: Andrew Whitaker establishes Axiom International; Michael Bellerose and Sébastien Desjardins remain Northreach; exact date open | Northreach and Axiom historical chronology — GM/editorial |
 | 2032 | Help increasingly carries obligations — Fuel becomes Fenwick's key constraint — Payment systems unreliable; local scrip and barter appear; communications thin | Expanded chronology (source table) |
-| 2033 | South Granary Dispute (proposed) — First evacuations from Fenwick; Kestrel Bay cut off — Late-2033 turn: first unrestored winters in many regions | Expanded chronology (source table) |
+| 2033 | South Granary Dispute — First evacuations from Fenwick; Kestrel Bay cut off — Late-2033 turn: first unrestored winters in many regions | Expanded chronology (source table) |
 | 2033–2035 | II. The Patchwork — Services survive in islands. Money weakens. Communities begin making their own arrangements. | Six overlapping phases (proposed labels and default trajectory) |
-| 2034 | **Working date:** Elias Mercer dies — Refugee boat at Kestrel Bay; trapped convoy at Hollis Gap (proposed) — Islands of service; competing institutions emerge | Expanded chronology (source table) |
+| 2034 | Elias Mercer dies — Refugee boat at Kestrel Bay; trapped convoy at Hollis Gap — Islands of service; competing institutions emerge | Expanded chronology (source table) |
 | 2034–2037 | III. Competing Institutions — Utilities, councils, contractors, churches, cooperatives and private compounds compete to keep things running and to decide who gets what. | Six overlapping phases (proposed labels and default trajectory) |
 | 2035 | DZ-R11 — Nordic Shield — regional recognition — [Source](../Dead%20Zone%20History.md#dead-zone-regional-formation-histories) | Verified regional and settlement chronology |
 | 2035–2036 | Ring of affiliated properties; stewards and registries — ORG-01 crews and ORG-03 volunteers hold services together — Delivery-era commerce ends; Blackbox fragments surface publicly | Expanded chronology (source table) |
 | 2036 | DZ-R01 — Atlantic Compact — regional recognition — [Source](../Dead%20Zone%20History.md#dead-zone-regional-formation-histories) | Verified regional and settlement chronology |
-| 2037 | First Steward Walkout (proposed) — Fenwick dual councils (proposed) — Legitimacy contests begin | Expanded chronology (source table) |
+| 2037 | First Steward Walkout — Fenwick dual councils — Legitimacy contests begin | Expanded chronology (source table) |
 | 2037 | DZ-R12 — Central European Belt — regional recognition — [Source](../Dead%20Zone%20History.md#dead-zone-regional-formation-histories) | Verified regional and settlement chronology |
 | 2037 | DZ-SET-002 — Alder Crossing — settlement founding or recognizable organizational formation — [Source](../Dead%20Zone%20History.md#dead-zone-settlement-formation-histories) | Verified regional and settlement chronology |
 | 2037–2039 | IV. Legitimacy Contests — The argument shifts from "who can fix it" to "who has the right to govern". | Six overlapping phases (proposed labels and default trajectory) |
-| 2038 | Rival accounts of agreements circulate — Fenwick ledger audit and merger; Aldane harbour board (proposed) — Councils diverge into democracies and patronage networks | Expanded chronology (source table) |
+| 2038 | Rival accounts of agreements circulate — Fenwick ledger audit and merger; Aldane harbour board — Councils diverge into democracies and patronage networks | Expanded chronology (source table) |
 | 2038 | DZ-R03 — Pacific Marches — regional recognition — [Source](../Dead%20Zone%20History.md#dead-zone-regional-formation-histories) | Verified regional and settlement chronology |
 | 2038 | DZ-SET-037 — Fjord Relay — settlement founding or recognizable organizational formation — [Source](../Dead%20Zone%20History.md#dead-zone-settlement-formation-histories) | Verified regional and settlement chronology |
 | 2039 | DZ-R09 — Southern Cone — regional recognition — [Source](../Dead%20Zone%20History.md#dead-zone-regional-formation-histories) | Verified regional and settlement chronology |
@@ -500,8 +502,8 @@ Sources: [Public conflict register](../Shared/03-CONFLICTS-AND-INCIDENTS.md), [E
 
 (player knowledge varies by date)
 **The Mercer Succession (2028 onward, fictional):** Elias loses practical control; Nathan and Rebecca reshape the institution. The 2029 renaming to The Heritage Settlement is a visible break.
-**South Granary Dispute (proposed 2033, fictional):** Allocation of food to affiliated and unaffiliated households becomes contentious.
-**First Steward Walkout (proposed 2037, fictional):** Administrators resign over compulsory membership and education policy.
+**South Granary Dispute (2033, fictional):** Allocation of food to affiliated and unaffiliated households becomes contentious.
+**First Steward Walkout (2037, fictional):** Administrators resign over compulsory membership and education policy.
 **County Road Conflicts (2039–2042, fictional; dates approved in 08A):** A sequence of disputes over access, shipments, and security becomes violent. Responsibility varies by incident; do not depict all opponents as criminals or all Settlement residents as complicit.
 **Settlement Compact (2043–2045, fictional; dates approved in 08A):** Dependent communities trade autonomy and service obligations for protection and access to resources.
 
@@ -694,24 +696,24 @@ Sources: [Classified Cindrix dossier](05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md), 
 | 1991 | Nothing | Cindrix is among the first private organisations given long-term Initiative responsibilities: emergency communications interoperability, secure logistics and records redundancy. |
 | 1992 | Cindrix wins more government work | The "first continuity contracts" set common technical standards; Cindrix writes or co-writes several and builds the hardware. Field Services Group 7 is formed. |
 | 1993–1994 | Cindrix's "ascent" through communications and systems integration | Steady Initiative funding pays for acquisitions of specialist firms, many chosen because the Initiative needed their capabilities. |
-| 1995 | A successful multinational relay exercise | Cindrix supplies and maintains most of the North Atlantic Relay Exercise equipment. The disputed maintenance records are Cindrix's. |
+| 1995 | A successful multinational relay exercise | Cindrix supplies and maintains equipment for the North Atlantic Relay Exercise; disputed supplier maintenance records survive. Exact equipment shares and individual record custody remain unspecified. |
 | 1998 | Cindrix Market launches | The marketplace runs on a national warehouse and freight network built and partly funded for continuity logistics. Retail makes that network pay for itself and gives it a public purpose. |
 | 1999–2000 | Y2K work | Cindrix staff take part in Initiative-linked continuity planning under ordinary contracts. |
 | 2001–2003 | Security boom; Iraq | Initiative-derived coordination systems, many Cindrix-built, are extended into security work. Cindrix's Iraq contracting runs alongside Seven's classified tasks. |
 | 2004–2006 | Meridian Accords; "Blackbox Protocol" procedures | Cindrix is an approved contractor under the classified annexes and operates several systems governed by the new Protocol procedures. |
 | 2007–2015 | Expansion into cloud, payments, infrastructure | Protocol-standard systems are folded into Cindrix Cloud, Communications and Infrastructure. Counties and utilities buy them without knowing their origins. |
 | 2016 | Harrowgate (another contractor) | Cindrix is not the Harrowgate contractor, but its lawyers see how close it came. Seven is dissolved. |
-| 2017 | Fragmentation Audit | Several of the systems no one can trace passed through Cindrix acquisitions. The legacy component in GM Secret History section 7 is one of them. |
+| 2017 | Fragmentation Audit | Several of the systems with incomplete provenance passed through Cindrix acquisitions. The precise origin of the legacy component in the GM Secret History remains unresolved. |
 | 2024 | Greybridge | Cindrix executives testify carefully. Nothing about the Initiative comes out. |
 
-### Proposed classified operations
+### Classified operations (approved; GM only)
 
-- Operation Ashfall, 1994 (proposed)
-- Operation Saltline, 1999 (proposed)
-- Operation Northlight, 2006 (proposed)
-- Operation Quiet Ledger, 2014 (proposed)
+- Operation Ashfall, 1994
+- Operation Saltline, 1999
+- Operation Northlight, 2006
+- Operation Quiet Ledger, 2014
 
-Field Services Group 7 formation in 1992 and dissolution after Harrowgate in 2016 remain proposed. Operation details and possible links to Orion and legacy systems remain in 05B; do not promote them to established history. Port Meridian Cindrix involvement remains a flexible variable, default no. Harrowgate is not attributed to Cindrix. Continuity Zero is not a global override. Real wars and disasters were not caused by fictional institutions.
+Field Services Group 7 formation in 1992 and dissolution after Harrowgate in 2016 are approved, as are the four fictional operations in 05B. Possible links to Orion and the particular legacy component remain GM variables. See [the classified operations history](05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md). Port Meridian Cindrix involvement remains a flexible variable, default no. Harrowgate is not attributed to Cindrix. Continuity Zero is not a global override. Real wars and disasters were not caused by fictional institutions.
 
 ### Continuity flags
 
@@ -754,7 +756,7 @@ Source: [Corporate locations and facilities](05G-CORPORATE-LOCATIONS-AND-FACILIT
 
 ### Editorial boundaries
 
-Seven headquarters cities are working canon; Cindrix and Halden Institute headquarters remain unresolved in the reviewed dossier. No street addresses, coordinates, site counts, classified facilities, staffing defaults or specific regional contracts are established. Facility archetypes remain proposals. Existing F17/F18/F23/F24 rules govern relevant assets and operations. Later regional dossiers must establish actual sites and dates before they enter the chronological register.
+Seven headquarters cities and the later separate Cindrix and Halden Institute headquarters in Minneapolis are established. No street addresses, coordinates, site counts, classified facilities, staffing defaults or specific regional contracts are established. Facility archetypes are accepted as descriptive guidance, not as identified additional sites. Existing F17/F18/F23/F24 rules govern relevant assets and operations. Later regional dossiers must establish actual sites and dates before they enter the chronological register.
 
 ## Corporate relationships and organizational integration (Block 6E)
 
@@ -849,18 +851,18 @@ Sources: [Era history](../Signal%20Lost%20History.md#signal-lost-historical-deve
 |---|---|---|---|
 | **2031** | Settlement offers relief under the emergency argument; protected dependency begins | Intermittent outages and shortages | **Signal Lost begins.** Failures become frequent; institutions expect recovery |
 | 2032 | Help increasingly carries obligations | Fuel becomes Fenwick's key constraint | Payment systems unreliable; local scrip and barter appear; communications thin |
-| 2033 | South Granary Dispute (proposed) | First evacuations from Fenwick; Kestrel Bay cut off | Late-2033 turn: first unrestored winters in many regions |
-| 2034 | **Working date:** Elias Mercer dies | Refugee boat at Kestrel Bay; trapped convoy at Hollis Gap (proposed) | Islands of service; competing institutions emerge |
+| 2033 | South Granary Dispute | First evacuations from Fenwick; Kestrel Bay cut off | Late-2033 turn: first unrestored winters in many regions |
+| 2034 | Elias Mercer dies | Refugee boat at Kestrel Bay; trapped convoy at Hollis Gap | Islands of service; competing institutions emerge |
 | 2035–2036 | Ring of affiliated properties; stewards and registries | ORG-01 crews and ORG-03 volunteers hold services together | Delivery-era commerce ends; Blackbox fragments surface publicly |
-| 2037 | First Steward Walkout (proposed) | Fenwick dual councils (proposed) | Legitimacy contests begin |
-| 2038 | Rival accounts of agreements circulate | Fenwick ledger audit and merger; Aldane harbour board (proposed) | Councils diverge into democracies and patronage networks |
+| 2037 | First Steward Walkout | Fenwick dual councils | Legitimacy contests begin |
+| 2038 | Rival accounts of agreements circulate | Fenwick ledger audit and merger; Aldane harbour board | Councils diverge into democracies and patronage networks |
 | 2039–2042 | County Road Conflicts (dates approved in 08A) | Hollis Gap trades power for food; Alder Crossing seed exchange | Routes and reach; guilds, escorts and raids |
 | 2043–2045 | Settlement Compact (dates approved in 08A); territorial regime | Example successor states settle | Successor authorities harden |
 | **2046** | Nathan (~61) and Rebecca (~57) rule most of the county | Dead Zone example states | **Dead Zone begins** |
 
 ### Regional and institutional continuity
 
-National governments and international organizations continue to act with variable reach. Regional lenses: United States patchwork; European cross-border coordination; East and Southeast Asian maritime and industrial networks; South Asian water, agriculture and urban density; diverse African national and local responses; Latin American and Caribbean port, energy and agricultural networks; Oceanian maritime logistics. These are broad lenses, not dated local histories. Fenwick council merger, Port Aldane harbor board, Hollis Gap negotiations and 2045 example states remain conditional; compare approved 08A/08B formation records in Block 9. Briar Hollow has no fixed Signal Lost history. Heritage's 2034 death date for Elias and proposed incidents retain their source status; reconcile the Road Conflicts and Compact against the later approved Heritage/region records. Northreach split requires independent source review.
+National governments and international organizations continue to act with variable reach. Regional lenses: United States patchwork; European cross-border coordination; East and Southeast Asian maritime and industrial networks; South Asian water, agriculture and urban density; diverse African national and local responses; Latin American and Caribbean port, energy and agricultural networks; Oceanian maritime logistics. These are broad lenses, not dated local histories. Fenwick's council merger, Port Aldane's harbor board and Hollis Gap's negotiations are adopted predecessor history; other 2045 example outcomes remain conditional. Approved 08A/08B formal formation dates govern. Briar Hollow has no fixed Signal Lost history. Heritage's 2034 death date for Elias and named South Granary and First Steward incidents are adopted; the approved Road Conflicts and Compact dates govern. Northreach split requires independent source review.
 
 ### Evidence and public memory
 

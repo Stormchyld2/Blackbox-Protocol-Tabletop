@@ -4,11 +4,13 @@
 
 Restricted to Jay and authorized editorial review. Contains spoilers across three eras. Exclude from player material and publication exports.
 
-Jay alone decides. Use **Pending**, **Approved**, **Rejected** or **Revise**. Record the date and precise scope with any decision. An entry never overrides an earlier approval. Leave any conflict pending until Jay resolves it. No change to active canon follows from this file alone.
+Jay retains final owner authority. On 18 December 2026 Jay explicitly delegated editorial approval for these 173 entries only: approve what fits established Blackbox history and adds value, integrate approved material in the proper existing subject file, and leave non-adopted material here. Earlier owner approvals and canon precedence remain controlling. **Approved** includes earlier explicit approvals and scoped approval of setting guidance; it does not turn optional hooks or reported claims into historical facts. **Rejected** means not newly adopted as historical canon (duplicate, superseded, administrative, nonhistorical or intentionally open); it neither destroys the archived original nor repeals any earlier approval. The original fenced source passages remain unchanged. The Development Register is controlling.
 
 Source: Stormchyld2/Blackbox-Protocol at `c7802a998b21f92d883dadb69f96e56fb7d1db89`. Tabletop comparison: `69bd51f126f10fd612190e596d286700492aff2b`. Read the decision scope before the original passage. Fenced text preserves the original wording, tables, historical names, source links and local qualifiers. Approved clauses inside a mixed paragraph or table provide context only. The [authority record](../../Canon%20Authority%20Record.md) controls names, disclosure, approved facts and later rulings. A destination identifies the subject file. Restricted details must stay in its GM companion.
 
 ## Decisions by source
+
+**Disposition on 18 December 2026:** 173/173 reviewed; 43 confirmed previous approvals, 98 new scoped editorial approvals, 32 not adopted. None of the restoration entries remains approval-pending. This closes the editorial decision list only, not broader setting development, publication clearance, playtesting or mechanical work.
 
 - [05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md](#source-49) · 11 · [History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md](../../History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md)
 - [05C-HALDEN-INSTITUTE-AND-CINDRIX-ORIGINS-GM.md](#source-50) · 6 · [History/GM-Classified/05C-HALDEN-INSTITUTE-AND-CINDRIX-ORIGINS-GM.md](../../History/GM-Classified/05C-HALDEN-INSTITUTE-AND-CINDRIX-ORIGINS-GM.md)
@@ -22,7 +24,7 @@ Source: Stormchyld2/Blackbox-Protocol at `c7802a998b21f92d883dadb69f96e56fb7d1db
 - [05G-CORPORATE-LOCATIONS-AND-FACILITIES.md](#source-5) · 11 · [History/GM-Classified/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md](../../History/GM-Classified/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md)
 - [05H-CORPORATE-ORGANIZATION-AND-FACTION-INTEGRATION.md](#source-6) · 4 · [History/GM-Classified/05H-CORPORATE-ORGANIZATION-AND-FACTION-INTEGRATION.md](../../History/GM-Classified/05H-CORPORATE-ORGANIZATION-AND-FACTION-INTEGRATION.md)
 - [CORPORATE-AND-RETAIL-GUIDE.md](#source-76) · 3 · [Worldbuilding/Corporations.md](../../Worldbuilding/Corporations.md), [History/GM-Classified/Corporate History GM Companion.md](../../History/GM-Classified/Corporate%20History%20GM%20Companion.md)
-- [BLACKBOX-PROTOCOL-ALTERNATE-HISTORY.md](#source-11) · 11 · [History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md](../../History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md), [History/Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md](../../History/Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md), [History/Shared/04A-HISTORICAL-LOCATIONS-IN-DEPTH.md](../../History/Shared/04A-HISTORICAL-LOCATIONS-IN-DEPTH.md), [History/GM-Classified/Core History GM Companion.md](../../History/GM-Classified/Core%20History%20GM%20Companion.md)
+- [BLACKBOX-PROTOCOL-ALTERNATE-HISTORY.md](#source-11) · 11 · [History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md](../../History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md), [History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md](../../History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md), [History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md](../../History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md), [History/GM-Classified/Core History GM Companion.md](../../History/GM-Classified/Core%20History%20GM%20Companion.md)
 - [BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md](#source-54) · 14 · [History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md](../../History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md)
 - [G02-GM-COMPANION.md](#source-57) · 2 · [History/GM-Classified/G02-GM-COMPANION.md](../../History/GM-Classified/G02-GM-COMPANION.md)
 - [G03-GM-COMPANION.md](#source-58) · 2 · [History/GM-Classified/G03-GM-COMPANION.md](../../History/GM-Classified/G03-GM-COMPANION.md)
@@ -32,9 +34,9 @@ Source: Stormchyld2/Blackbox-Protocol at `c7802a998b21f92d883dadb69f96e56fb7d1db
 - [06-EVERYDAY-LIFE-AND-CULTURE.md](#source-9) · 1 · [History/Core/06-EVERYDAY-LIFE-AND-CULTURE.md](../../History/Core/06-EVERYDAY-LIFE-AND-CULTURE.md)
 - [06A-EVERYDAY-LIFE-AND-CULTURE-IN-DEPTH.md](#source-10) · 7 · [History/Core/06A-EVERYDAY-LIFE-AND-CULTURE-IN-DEPTH.md](../../History/Core/06A-EVERYDAY-LIFE-AND-CULTURE-IN-DEPTH.md)
 - [01A-GLOBAL-EVENTS-IN-DEPTH.md](#source-93) · 6 · [History/Shared/01A-GLOBAL-EVENTS-IN-DEPTH.md](../../History/Shared/01A-GLOBAL-EVENTS-IN-DEPTH.md)
-- [02A-NOTABLE-PEOPLE-IN-DEPTH.md](#source-95) · 12 · [History/Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md](../../History/Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md)
+- [02A-NOTABLE-PEOPLE-IN-DEPTH.md](#source-95) · 12 · [History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md](../../History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md)
 - [03A-CONFLICTS-AND-INCIDENTS-IN-DEPTH.md](#source-97) · 8 · [History/Shared/03A-CONFLICTS-AND-INCIDENTS-IN-DEPTH.md](../../History/Shared/03A-CONFLICTS-AND-INCIDENTS-IN-DEPTH.md)
-- [04A-HISTORICAL-LOCATIONS-IN-DEPTH.md](#source-99) · 9 · [History/Shared/04A-HISTORICAL-LOCATIONS-IN-DEPTH.md](../../History/Shared/04A-HISTORICAL-LOCATIONS-IN-DEPTH.md)
+- [04A-HISTORICAL-LOCATIONS-IN-DEPTH.md](#source-99) · 9 · [History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md](../../History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md)
 - [08-DEAD-ZONE-HISTORY.md](#source-44) · 1 · [History/Dead-Zone/08-DEAD-ZONE-HISTORY.md](../../History/Dead-Zone/08-DEAD-ZONE-HISTORY.md)
 - [03-CONFLICTS-AND-INCIDENTS.md](#source-96) · 1 · [History/GM-Classified/HERITAGE-RANCH-AND-SETTLEMENT-THREE-ERA-HISTORY.md](../../History/GM-Classified/HERITAGE-RANCH-AND-SETTLEMENT-THREE-ERA-HISTORY.md)
 - [HERITAGE-RANCH-AND-SETTLEMENT-THREE-ERA-HISTORY.md](#source-102) · 5 · [History/GM-Classified/HERITAGE-RANCH-AND-SETTLEMENT-THREE-ERA-HISTORY.md](../../History/GM-Classified/HERITAGE-RANCH-AND-SETTLEMENT-THREE-ERA-HISTORY.md)
@@ -60,7 +62,9 @@ Original document-level statement · [`History/GM-Classified/05B-CINDRIX-CLASSIF
 
 - Original document and section — [`History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md#L5-L8) · L5–8 · GM-only companion to the Core corporate history
 - Original approval status — Approved premise / Proposed particulars
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Prior approval verified; existing approval preserved
+- Decision scope — Preserve the prior fictional classified-operations premise, fiction, attribution and audience limits; no new general authorization.
+- Current owning record — [History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md](../../History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md)
 - Intended destination if approved — [History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md](../../History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md)
 - Decision scope and recommendation — Read the fiction and attribution limits with each operation. Decide only the unapproved particulars below.
 
@@ -75,7 +79,9 @@ Original document-level statement · [`History/GM-Classified/05B-CINDRIX-CLASSIF
 
 - Original document and section — [`History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md#L22-L48) · L22–48 · How to use this file
 - Original approval status — Proposed
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve the government-authorized, compartmented contractor role, costs and bounded knowledge; no independent war-making or universal knowledge.
+- Current owning record — [History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md](../../History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md)
 - Intended destination if approved — [History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md](../../History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md)
 - Decision scope and recommendation — Seven’s mandate, knowledge and costs. Keep the existing limits on Blackbox authority.
 
@@ -113,7 +119,9 @@ Core is the era that sets up the other two. These operations leave behind traine
 
 - Original document and section — [`History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md#L58-L87) · L58–87 · How the relationship grew
 - Original approval status — Proposed
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve the relationship chronology and contracting/commercial growth in its broad terms, including Seven's 1992 formation and 2016 dissolution. Do not fix exact Relay equipment share or particular component provenance; Port Meridian and Continuity Zero alternatives remain GM choices, ORG-01 remains independent.
+- Current owning record — [History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md](../../History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md)
 - Intended destination if approved — [History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md](../../History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md)
 - Decision scope and recommendation — Relationship chronology, assignments and defaults. Keep the approved 1991 selection.
 
@@ -154,7 +162,9 @@ Core is the era that sets up the other two. These operations leave behind traine
 
 - Original document and section — [`History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md#L89-L97) · L89–97 · Part I — The origin: from the Gulf to the shadows, 1987–1993
 - Original approval status — Proposed
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Restore the Seven origin narrative, limited to a distinct contractor unit, without implying real misconduct or direct Initiative personnel.
+- Current owning record — [History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md](../../History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md)
 - Intended destination if approved — [History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md](../../History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md)
 - Decision scope and recommendation — Contractor narrative and Seven’s origin beyond the approved Gulf service and Initiative relationship.
 
@@ -174,7 +184,9 @@ Cindrix's contractors first worked in a conflict zone during Operation Earnest W
 
 - Original document and section — [`History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md#L99-L113) · L99–113 · Part II — The operations
 - Original approval status — Proposed
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Restore fictional Ashfall (1994), its prevention, accountability costs, evidence and Tom Brannigan as a discoverable NPC; no real actors implicated.
+- Current owning record — [History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md](../../History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md)
 - Intended destination if approved — [History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md](../../History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md)
 - Decision scope and recommendation — Decide this fictional operation, its participants, chronology, evidence and consequences. Check Secret History §§2, 7, 9 and 10 before adopting a connection.
 
@@ -200,7 +212,9 @@ Cindrix's contractors first worked in a conflict zone during Operation Earnest W
 
 - Original document and section — [`History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md#L115-L127) · L115–127 · Operation Saltline, 1999 (proposed)
 - Original approval status — Proposed
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Restore fictional Saltline (1999) and Kessane Strait, the negotiated resolution and evidence; the specific legacy-component connection is an optional lead, not a fixed identity.
+- Current owning record — [History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md](../../History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md)
 - Intended destination if approved — [History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md](../../History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md)
 - Decision scope and recommendation — Decide this fictional operation, its participants, chronology, evidence and consequences. Check Secret History §§2, 7, 9 and 10 before adopting a connection.
 
@@ -224,7 +238,9 @@ Cindrix's contractors first worked in a conflict zone during Operation Earnest W
 
 - Original document and section — [`History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md#L129-L141) · L129–141 · Operation Northlight, 2006 (proposed)
 - Original approval status — Proposed
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Restore fictional Northlight (2006), prevention, internal controversy and records; the Orion linkage and location of the missing shipment are optional leads.
+- Current owning record — [History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md](../../History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md)
 - Intended destination if approved — [History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md](../../History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md)
 - Decision scope and recommendation — Decide this fictional operation, its participants, chronology, evidence and consequences. Check Secret History §§2, 7, 9 and 10 before adopting a connection.
 
@@ -248,7 +264,9 @@ Cindrix's contractors first worked in a conflict zone during Operation Earnest W
 
 - Original document and section — [`History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md#L143-L157) · L143–157 · Operation Quiet Ledger, 2014 (proposed)
 - Original approval status — Proposed
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Restore fictional Quiet Ledger (2014), Sarai, humanitarian outcome and ethical controversy; testimony and invoice are discoverable leads.
+- Current owning record — [History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md](../../History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md)
 - Intended destination if approved — [History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md](../../History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md)
 - Decision scope and recommendation — Decide this fictional operation, its participants, chronology, evidence and consequences. Check Secret History §§2, 7, 9 and 10 before adopting a connection.
 
@@ -274,7 +292,9 @@ Cindrix's contractors first worked in a conflict zone during Operation Earnest W
 
 - Original document and section — [`History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md#L159-L182) · L159–182 · Part III — Seven in 2026
 - Original approval status — Proposed
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve Seven's 2016 dissolution, distinct alumni and compartmented records; no claim against later Cindrix divisions or predetermined NPC behavior.
+- Current owning record — [History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md](../../History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md)
 - Intended destination if approved — [History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md](../../History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md)
 - Decision scope and recommendation — Seven’s dissolution, successors and GM treatment.
 
@@ -309,7 +329,9 @@ The records sit in several places: sealed government archives, Cindrix's legal d
 
 - Original document and section — [`History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md#L188-L188) · L188–188 · Reconciliation register
 - Original approval status — Proposed
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Disposition supersedes this pending list for Seven, named operations, fictional places and Brannigan only; specific Saltline/Orion connections stay campaign-variable.
+- Current owning record — [History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md](../../History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md)
 - Intended destination if approved — [History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md](../../History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md)
 - Decision scope and recommendation — Apply these reconciliation conditions to the related entries. Keep approved direction at lines 186 and 190 separate.
 
@@ -321,7 +343,9 @@ The records sit in several places: sealed government archives, Cindrix's legal d
 
 - Original document and section — [`History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md#L192-L194) · L192–194 · Reconciliation register
 - Original approval status — Proposed
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve reconciliation principle and default Seven separate from Continuity Zero; do not make the Port Meridian, equipment proportion or hardware identity options mandatory.
+- Current owning record — [History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md](../../History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md)
 - Intended destination if approved — [History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md](../../History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md)
 - Decision scope and recommendation — Apply these reconciliation conditions to the related entries. Keep approved direction at lines 186 and 190 separate.
 
@@ -345,7 +369,9 @@ Original document-level statement · [`History/GM-Classified/05C-HALDEN-INSTITUT
 
 - Original document and section — [`History/GM-Classified/05C-HALDEN-INSTITUTE-AND-CINDRIX-ORIGINS-GM.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/GM-Classified/05C-HALDEN-INSTITUTE-AND-CINDRIX-ORIGINS-GM.md#L18-L18) · L18–18 · Norwegian roots and an American childhood
 - Original approval status — Approved parentage · open hometown
-- Owner decision — **Pending**
+- Owner decision — **Rejected** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — The prior founder and migration biography stands; an exact Norwegian hometown is unnecessary and no candidate town is given.
+- Current owning record — [History/GM-Classified/05C-HALDEN-INSTITUTE-AND-CINDRIX-ORIGINS-GM.md](../../History/GM-Classified/05C-HALDEN-INSTITUTE-AND-CINDRIX-ORIGINS-GM.md)
 - Intended destination if approved — [History/GM-Classified/05C-HALDEN-INSTITUTE-AND-CINDRIX-ORIGINS-GM.md](../../History/GM-Classified/05C-HALDEN-INSTITUTE-AND-CINDRIX-ORIGINS-GM.md)
 - Decision scope and recommendation — Precise hometown only. Keep the approved migration history.
 
@@ -357,7 +383,9 @@ Original document-level statement · [`History/GM-Classified/05C-HALDEN-INSTITUT
 
 - Original document and section — [`History/GM-Classified/05C-HALDEN-INSTITUTE-AND-CINDRIX-ORIGINS-GM.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/GM-Classified/05C-HALDEN-INSTITUTE-AND-CINDRIX-ORIGINS-GM.md#L41-L49) · L41–49 · The founding vision, 1960
 - Original approval status — Proposed specifics / open
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve the quoted founding mission and humanitarian interdisciplinary vision; no wider mandate.
+- Current owning record — [History/GM-Classified/05C-HALDEN-INSTITUTE-AND-CINDRIX-ORIGINS-GM.md](../../History/GM-Classified/05C-HALDEN-INSTITUTE-AND-CINDRIX-ORIGINS-GM.md)
 - Intended destination if approved — [History/GM-Classified/05C-HALDEN-INSTITUTE-AND-CINDRIX-ORIGINS-GM.md](../../History/GM-Classified/05C-HALDEN-INSTITUTE-AND-CINDRIX-ORIGINS-GM.md)
 - Decision scope and recommendation — Mission wording, internal schools, incidents and unsettled succession only. Preserve the founder biography and later adopted 05D governance.
 
@@ -377,7 +405,9 @@ The institute's founding documents also contained the seed of its future trouble
 
 - Original document and section — [`History/GM-Classified/05C-HALDEN-INSTITUTE-AND-CINDRIX-ORIGINS-GM.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/GM-Classified/05C-HALDEN-INSTITUTE-AND-CINDRIX-ORIGINS-GM.md#L61-L75) · L61–75 · The first disagreements
 - Original approval status — Proposed specifics / open
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Prior approval verified; existing approval preserved
+- Decision scope — The three historical schools and nuanced alignments are already adopted by the 17 December complete 05D decision; retain the 05C account under 05D.
+- Current owning record — [History/GM-Classified/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md](../../History/GM-Classified/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md)
 - Intended destination if approved — [History/GM-Classified/05C-HALDEN-INSTITUTE-AND-CINDRIX-ORIGINS-GM.md](../../History/GM-Classified/05C-HALDEN-INSTITUTE-AND-CINDRIX-ORIGINS-GM.md)
 - Decision scope and recommendation — Mission wording, internal schools, incidents and unsettled succession only. Preserve the founder biography and later adopted 05D governance.
 
@@ -403,7 +433,9 @@ Malcolm sought compromise. He supported narrow confidentiality where disclosure 
 
 - Original document and section — [`History/GM-Classified/05C-HALDEN-INSTITUTE-AND-CINDRIX-ORIGINS-GM.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/GM-Classified/05C-HALDEN-INSTITUTE-AND-CINDRIX-ORIGINS-GM.md#L79-L93) · L79–93 · From research grants to enduring infrastructure
 - Original approval status — Proposed specifics / open
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve the supplier-support and commercial-capacity rationale for Cindrix's origin; do not assert nonprofit equity holdings, financial/legal structures or superseded alternatives beyond 05D.
+- Current owning record — [History/GM-Classified/05C-HALDEN-INSTITUTE-AND-CINDRIX-ORIGINS-GM.md](../../History/GM-Classified/05C-HALDEN-INSTITUTE-AND-CINDRIX-ORIGINS-GM.md)
 - Intended destination if approved — [History/GM-Classified/05C-HALDEN-INSTITUTE-AND-CINDRIX-ORIGINS-GM.md](../../History/GM-Classified/05C-HALDEN-INSTITUTE-AND-CINDRIX-ORIGINS-GM.md)
 - Decision scope and recommendation — Mission wording, internal schools, incidents and unsettled succession only. Preserve the founder biography and later adopted 05D governance.
 
@@ -429,7 +461,9 @@ Malcolm supported the venture because he wanted reliable commercial access to eq
 
 - Original document and section — [`History/GM-Classified/05C-HALDEN-INSTITUTE-AND-CINDRIX-ORIGINS-GM.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/GM-Classified/05C-HALDEN-INSTITUTE-AND-CINDRIX-ORIGINS-GM.md#L111-L147) · L111–147 · Part IV — The institute and the corporation diverge, 1992–2001
 - Original approval status — Proposed specifics / open
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve Malcolm's late-life call for independent review, limited knowledge and institutional tensions; exact death day and illustrative investigation outcomes stay open.
+- Current owning record — [History/GM-Classified/05C-HALDEN-INSTITUTE-AND-CINDRIX-ORIGINS-GM.md](../../History/GM-Classified/05C-HALDEN-INSTITUTE-AND-CINDRIX-ORIGINS-GM.md)
 - Intended destination if approved — [History/GM-Classified/05C-HALDEN-INSTITUTE-AND-CINDRIX-ORIGINS-GM.md](../../History/GM-Classified/05C-HALDEN-INSTITUTE-AND-CINDRIX-ORIGINS-GM.md)
 - Decision scope and recommendation — Mission wording, internal schools, incidents and unsettled succession only. Preserve the founder biography and later adopted 05D governance.
 
@@ -477,7 +511,9 @@ A fourth tension runs through the corporate workforce. Cindrix's ordinary employ
 
 - Original document and section — [`History/GM-Classified/05C-HALDEN-INSTITUTE-AND-CINDRIX-ORIGINS-GM.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/GM-Classified/05C-HALDEN-INSTITUTE-AND-CINDRIX-ORIGINS-GM.md#L176-L177) · L176–177 · Reconciliation register
 - Original approval status — Proposed specifics / open
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Prior approval verified; existing approval preserved
+- Decision scope — Founder dates and school labels already approved in the 26 November and 17 December decisions; no separate status for the old reconciliation table.
+- Current owning record — [History/GM-Classified/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md](../../History/GM-Classified/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md)
 - Intended destination if approved — [History/GM-Classified/05C-HALDEN-INSTITUTE-AND-CINDRIX-ORIGINS-GM.md](../../History/GM-Classified/05C-HALDEN-INSTITUTE-AND-CINDRIX-ORIGINS-GM.md)
 - Decision scope and recommendation — Mission wording, internal schools, incidents and unsettled succession only. Preserve the founder biography and later adopted 05D governance.
 
@@ -500,7 +536,9 @@ Original document-level statement · [`History/GM-Classified/05D-HALDEN-FAMILY-O
 
 - Original document and section — [`History/GM-Classified/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/GM-Classified/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md#L11-L37) · L11–37 · I. The first generation: prosperity without a dynasty
 - Original approval status — Proposed biographies, dates and GM incidents within adopted working governance
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Prior approval verified; existing approval preserved
+- Decision scope — Complete 05D dossier explicitly adopted on 17 December 2026; current names, biographies, incidents, governance and known facts control; optional hooks remain optional. Do not restore superseded aliases or prior model text.
+- Current owning record — [History/GM-Classified/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md](../../History/GM-Classified/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md)
 - Intended destination if approved — [History/GM-Classified/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md](../../History/GM-Classified/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md)
 - Decision scope and recommendation — Limit the decision to unapproved personal details, tenure dates, incident and knowledge details. Preserve the board structure, share model and current officers. W-01 controls the institutional name.
 
@@ -538,7 +576,9 @@ Thomas and Margaret disagree over disclosure and fiduciary responsibility but ha
 
 - Original document and section — [`History/GM-Classified/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/GM-Classified/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md#L45-L47) · L45–47 · Separate legal entities
 - Original approval status — Proposed biographies, dates and GM incidents within adopted working governance
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Prior approval verified; existing approval preserved
+- Decision scope — Complete 05D dossier explicitly adopted on 17 December 2026; current names, biographies, incidents, governance and known facts control; optional hooks remain optional. Do not restore superseded aliases or prior model text.
+- Current owning record — [History/GM-Classified/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md](../../History/GM-Classified/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md)
 - Intended destination if approved — [History/GM-Classified/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md](../../History/GM-Classified/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md)
 - Decision scope and recommendation — Limit the decision to unapproved personal details, tenure dates, incident and knowledge details. Preserve the board structure, share model and current officers. W-01 controls the institutional name.
 
@@ -552,7 +592,9 @@ Thomas and Margaret disagree over disclosure and fiduciary responsibility but ha
 
 - Original document and section — [`History/GM-Classified/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/GM-Classified/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md#L65-L65) · L65–65 · Adopted 2026 capitalization model (working canon)
 - Original approval status — Proposed biographies, dates and GM incidents within adopted working governance
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Prior approval verified; existing approval preserved
+- Decision scope — Complete 05D dossier explicitly adopted on 17 December 2026; current names, biographies, incidents, governance and known facts control; optional hooks remain optional. Do not restore superseded aliases or prior model text.
+- Current owning record — [History/GM-Classified/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md](../../History/GM-Classified/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md)
 - Intended destination if approved — [History/GM-Classified/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md](../../History/GM-Classified/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md)
 - Decision scope and recommendation — Limit the decision to unapproved personal details, tenure dates, incident and knowledge details. Preserve the board structure, share model and current officers. W-01 controls the institutional name.
 
@@ -564,7 +606,9 @@ Thomas and Margaret disagree over disclosure and fiduciary responsibility but ha
 
 - Original document and section — [`History/GM-Classified/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/GM-Classified/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md#L73-L109) · L73–109 · IV. Leadership of the Halden Institute, 1960–2026
 - Original approval status — Proposed biographies, dates and GM incidents within adopted working governance
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Prior approval verified; existing approval preserved
+- Decision scope — Complete 05D dossier explicitly adopted on 17 December 2026; current names, biographies, incidents, governance and known facts control; optional hooks remain optional. Do not restore superseded aliases or prior model text.
+- Current owning record — [History/GM-Classified/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md](../../History/GM-Classified/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md)
 - Intended destination if approved — [History/GM-Classified/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md](../../History/GM-Classified/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md)
 - Decision scope and recommendation — Limit the decision to unapproved personal details, tenure dates, incident and knowledge details. Preserve the board structure, share model and current officers. W-01 controls the institutional name.
 
@@ -612,7 +656,9 @@ The institute has a **Board of Trustees**, an **Executive Director**, a **Resear
 
 - Original document and section — [`History/GM-Classified/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/GM-Classified/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md#L111-L137) · L111–137 · V. The fault lines that make this playable
 - Original approval status — Proposed biographies, dates and GM incidents within adopted working governance
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Prior approval verified; existing approval preserved
+- Decision scope — Complete 05D dossier explicitly adopted on 17 December 2026; current names, biographies, incidents, governance and known facts control; optional hooks remain optional. Do not restore superseded aliases or prior model text.
+- Current owning record — [History/GM-Classified/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md](../../History/GM-Classified/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md)
 - Intended destination if approved — [History/GM-Classified/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md](../../History/GM-Classified/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md)
 - Decision scope and recommendation — Limit the decision to unapproved personal details, tenure dates, incident and knowledge details. Preserve the board structure, share model and current officers. W-01 controls the institutional name.
 
@@ -650,7 +696,9 @@ This structure gives player characters choices beyond choosing a good or bad sid
 
 - Original document and section — [`History/GM-Classified/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/GM-Classified/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md#L145-L151) · L145–151 · VII. Reconciliation and decisions register
 - Original approval status — Proposed biographies, dates and GM incidents within adopted working governance
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Prior approval verified; existing approval preserved
+- Decision scope — Complete 05D dossier explicitly adopted on 17 December 2026; current names, biographies, incidents, governance and known facts control; optional hooks remain optional. Do not restore superseded aliases or prior model text.
+- Current owning record — [History/GM-Classified/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md](../../History/GM-Classified/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md)
 - Intended destination if approved — [History/GM-Classified/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md](../../History/GM-Classified/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md)
 - Decision scope and recommendation — Limit the decision to unapproved personal details, tenure dates, incident and knowledge details. Preserve the board structure, share model and current officers. W-01 controls the institutional name.
 
@@ -668,7 +716,9 @@ This structure gives player characters choices beyond choosing a good or bad sid
 
 - Original document and section — [`History/GM-Classified/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/GM-Classified/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md#L158-L186) · L158–186 · VIII. Halden Holdings: the seven-director co-chair board (2026)
 - Original approval status — Proposed biographies, dates and GM incidents within adopted working governance
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Prior approval verified; existing approval preserved
+- Decision scope — Complete 05D dossier explicitly adopted on 17 December 2026; current names, biographies, incidents, governance and known facts control; optional hooks remain optional. Do not restore superseded aliases or prior model text.
+- Current owning record — [History/GM-Classified/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md](../../History/GM-Classified/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md)
 - Intended destination if approved — [History/GM-Classified/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md](../../History/GM-Classified/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md)
 - Decision scope and recommendation — Limit the decision to unapproved personal details, tenure dates, incident and knowledge details. Preserve the board structure, share model and current officers. W-01 controls the institutional name.
 
@@ -708,7 +758,9 @@ The 2002 voting trust aggregates the Halden family block's voting instructions a
 
 - Original document and section — [`History/GM-Classified/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/GM-Classified/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md#L188-L237) · L188–237 · IX. The people behind the titles: full 2026 character conflicts
 - Original approval status — Proposed biographies, dates and GM incidents within adopted working governance
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Prior approval verified; existing approval preserved
+- Decision scope — Complete 05D dossier explicitly adopted on 17 December 2026; current names, biographies, incidents, governance and known facts control; optional hooks remain optional. Do not restore superseded aliases or prior model text.
+- Current owning record — [History/GM-Classified/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md](../../History/GM-Classified/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md)
 - Intended destination if approved — [History/GM-Classified/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md](../../History/GM-Classified/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md)
 - Decision scope and recommendation — Limit the decision to unapproved personal details, tenure dates, incident and knowledge details. Preserve the board structure, share model and current officers. W-01 controls the institutional name.
 
@@ -769,7 +821,9 @@ These are **schools of thought**, not paramilitary chains of command. Members ma
 
 - Original document and section — [`History/GM-Classified/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/GM-Classified/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md#L239-L257) · L239–257 · XII. Governance and continuity validation
 - Original approval status — Proposed biographies, dates and GM incidents within adopted working governance
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Prior approval verified; existing approval preserved
+- Decision scope — Complete 05D dossier explicitly adopted on 17 December 2026; current names, biographies, incidents, governance and known facts control; optional hooks remain optional. Do not restore superseded aliases or prior model text.
+- Current owning record — [History/GM-Classified/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md](../../History/GM-Classified/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md)
 - Intended destination if approved — [History/GM-Classified/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md](../../History/GM-Classified/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md)
 - Decision scope and recommendation — Limit the decision to unapproved personal details, tenure dates, incident and knowledge details. Preserve the board structure, share model and current officers. W-01 controls the institutional name.
 
@@ -809,7 +863,9 @@ Original document-level statement · [`History/GM-Classified/HW-02-HALDEN-INSTIT
 
 - Original document and section — [`History/GM-Classified/HW-02-HALDEN-INSTITUTE-IDEOLOGICAL-HISTORY-GM.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/GM-Classified/HW-02-HALDEN-INSTITUTE-IDEOLOGICAL-HISTORY-GM.md#L66-L92) · L66–92 · 5. The commercial answer, 1984–1990
 - Original approval status — Working history · Proposed leadership details
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Prior approval verified; existing approval preserved
+- Decision scope — 05D adopted founder transition and Samuel Voss tenure; retained supporting account yields to 05D.
+- Current owning record — [History/GM-Classified/HW-02-HALDEN-INSTITUTE-IDEOLOGICAL-HISTORY-GM.md](../../History/GM-Classified/HW-02-HALDEN-INSTITUTE-IDEOLOGICAL-HISTORY-GM.md)
 - Intended destination if approved — [History/GM-Classified/HW-02-HALDEN-INSTITUTE-IDEOLOGICAL-HISTORY-GM.md](../../History/GM-Classified/HW-02-HALDEN-INSTITUTE-IDEOLOGICAL-HISTORY-GM.md)
 - Decision scope and recommendation — Reconcile the proposed appointments with 05D. Keep approved governance.
 
@@ -847,7 +903,9 @@ By the late 1990s the relevant question was no longer simply whether the Institu
 
 - Original document and section — [`History/GM-Classified/HW-02-HALDEN-INSTITUTE-IDEOLOGICAL-HISTORY-GM.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/GM-Classified/HW-02-HALDEN-INSTITUTE-IDEOLOGICAL-HISTORY-GM.md#L94-L106) · L94–106 · 7. Port Meridian and the costs of discretion, 1998–2001
 - Original approval status — Working history · Proposed leadership details
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Retain the procurement-warning subplot only as an optional GM lead, distinct from Okafor evidence and Port Meridian attribution.
+- Current owning record — [History/GM-Classified/HW-02-HALDEN-INSTITUTE-IDEOLOGICAL-HISTORY-GM.md](../../History/GM-Classified/HW-02-HALDEN-INSTITUTE-IDEOLOGICAL-HISTORY-GM.md)
 - Intended destination if approved — [History/GM-Classified/HW-02-HALDEN-INSTITUTE-IDEOLOGICAL-HISTORY-GM.md](../../History/GM-Classified/HW-02-HALDEN-INSTITUTE-IDEOLOGICAL-HISTORY-GM.md)
 - Decision scope and recommendation — Reconcile the proposed appointments with 05D. Keep approved governance.
 
@@ -871,7 +929,9 @@ His death in 2001 left his successors with both a respected legacy and a difficu
 
 - Original document and section — [`History/GM-Classified/HW-02-HALDEN-INSTITUTE-IDEOLOGICAL-HISTORY-GM.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/GM-Classified/HW-02-HALDEN-INSTITUTE-IDEOLOGICAL-HISTORY-GM.md#L108-L120) · L108–120 · 8. The founder becomes an argument, 2001–2010
 - Original approval status — Working history · Proposed leadership details
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Prior approval verified; existing approval preserved
+- Decision scope — Helena Ward's tenure and conflicts are governed by the already adopted 05D dossier.
+- Current owning record — [History/GM-Classified/HW-02-HALDEN-INSTITUTE-IDEOLOGICAL-HISTORY-GM.md](../../History/GM-Classified/HW-02-HALDEN-INSTITUTE-IDEOLOGICAL-HISTORY-GM.md)
 - Intended destination if approved — [History/GM-Classified/HW-02-HALDEN-INSTITUTE-IDEOLOGICAL-HISTORY-GM.md](../../History/GM-Classified/HW-02-HALDEN-INSTITUTE-IDEOLOGICAL-HISTORY-GM.md)
 - Decision scope and recommendation — Reconcile the proposed appointments with 05D. Keep approved governance.
 
@@ -895,7 +955,9 @@ The Institute's separate legal existence, its family relationships and its corpo
 
 - Original document and section — [`History/GM-Classified/HW-02-HALDEN-INSTITUTE-IDEOLOGICAL-HISTORY-GM.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/GM-Classified/HW-02-HALDEN-INSTITUTE-IDEOLOGICAL-HISTORY-GM.md#L181-L181) · L181–181 · Integration and evidence register
 - Original approval status — Working history · Proposed leadership details
-- Owner decision — **Pending**
+- Owner decision — **Rejected** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Administrative evidence register adds no historical substance; existing 05D decision controls.
+- Current owning record — [History/GM-Classified/HW-02-HALDEN-INSTITUTE-IDEOLOGICAL-HISTORY-GM.md](../../History/GM-Classified/HW-02-HALDEN-INSTITUTE-IDEOLOGICAL-HISTORY-GM.md)
 - Intended destination if approved — [History/GM-Classified/HW-02-HALDEN-INSTITUTE-IDEOLOGICAL-HISTORY-GM.md](../../History/GM-Classified/HW-02-HALDEN-INSTITUTE-IDEOLOGICAL-HISTORY-GM.md)
 - Decision scope and recommendation — Reconcile the proposed appointments with 05D. Keep approved governance.
 
@@ -917,7 +979,9 @@ Original document-level statement · [`History/GM-Classified/HW-04-BLACKBOX-INIT
 
 - Original document and section — [`History/GM-Classified/HW-04-BLACKBOX-INITIATIVE-FIRST-DECADE-GM.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/GM-Classified/HW-04-BLACKBOX-INITIATIVE-FIRST-DECADE-GM.md#L116-L116) · L116–116 · VII. The North Atlantic Relay Exercise, 1995
 - Original approval status — Working history · Proposed assignments
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve Cindrix's support and maintenance role in the 1995 exercise; exact proportion and contract detail not fixed.
+- Current owning record — [History/GM-Classified/HW-04-BLACKBOX-INITIATIVE-FIRST-DECADE-GM.md](../../History/GM-Classified/HW-04-BLACKBOX-INITIATIVE-FIRST-DECADE-GM.md)
 - Intended destination if approved — [History/GM-Classified/HW-04-BLACKBOX-INITIATIVE-FIRST-DECADE-GM.md](../../History/GM-Classified/HW-04-BLACKBOX-INITIATIVE-FIRST-DECADE-GM.md)
 - Decision scope and recommendation — Check only the contractor assignments against 05B.
 
@@ -929,7 +993,9 @@ Cindrix's proposed supply and maintenance role in 05B is consistent with its pri
 
 - Original document and section — [`History/GM-Classified/HW-04-BLACKBOX-INITIATIVE-FIRST-DECADE-GM.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/GM-Classified/HW-04-BLACKBOX-INITIATIVE-FIRST-DECADE-GM.md#L190-L190) · L190–190 · XII. The people who carried the arrangements into the field
 - Original approval status — Working history · Proposed assignments
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve Seven as separate contractor lineage under the 05B decision; no equation with directly assigned Initiative personnel.
+- Current owning record — [History/GM-Classified/HW-04-BLACKBOX-INITIATIVE-FIRST-DECADE-GM.md](../../History/GM-Classified/HW-04-BLACKBOX-INITIATIVE-FIRST-DECADE-GM.md)
 - Intended destination if approved — [History/GM-Classified/HW-04-BLACKBOX-INITIATIVE-FIRST-DECADE-GM.md](../../History/GM-Classified/HW-04-BLACKBOX-INITIATIVE-FIRST-DECADE-GM.md)
 - Decision scope and recommendation — Check only the contractor assignments against 05B.
 
@@ -951,7 +1017,9 @@ Original document-level statement · [`History/Core/05E-OTHER-CORPORATE-POWERS-A
 
 - Original document and section — [`History/Core/05E-OTHER-CORPORATE-POWERS-AND-RETAILER-BIOS.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Core/05E-OTHER-CORPORATE-POWERS-AND-RETAILER-BIOS.md#L141-L141) · L141–141 · Daniel Bellerose — founder biography
 - Original approval status — Approved working dossier · embedded Proposed details
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve Bellerose's fictional bilingual upbringing, parent occupations and RMC political-science qualification as biography; established service chronology controls.
+- Current owning record — [History/GM-Classified/Corporate History GM Companion.md](../../History/GM-Classified/Corporate%20History%20GM%20Companion.md)
 - Intended destination if approved — [History/GM-Classified/Corporate History GM Companion.md](../../History/GM-Classified/Corporate%20History%20GM%20Companion.md)
 - Decision scope and recommendation — Only explicitly proposed qualifications, facility designation, share terms and unresolved biography details. The later approved family careers, subscriptions and split scenario stand.
 
@@ -963,7 +1031,9 @@ Born in Ottawa in 1963 to a modest French-Canadian family, Bellerose grew up spe
 
 - Original document and section — [`History/Core/05E-OTHER-CORPORATE-POWERS-AND-RETAILER-BIOS.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Core/05E-OTHER-CORPORATE-POWERS-AND-RETAILER-BIOS.md#L177-L179) · L177–179 · Founding partnership and growth
 - Original approval status — Approved working dossier · embedded Proposed details
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve only the founder partnership and broad financing narrative as reflected in the later corporate history; older incompatible equity proposal remains superseded.
+- Current owning record — [History/GM-Classified/Corporate History GM Companion.md](../../History/GM-Classified/Corporate%20History%20GM%20Companion.md)
 - Intended destination if approved — [History/GM-Classified/Corporate History GM Companion.md](../../History/GM-Classified/Corporate%20History%20GM%20Companion.md)
 - Decision scope and recommendation — Only explicitly proposed qualifications, facility designation, share terms and unresolved biography details. The later approved family careers, subscriptions and split scenario stand.
 
@@ -977,7 +1047,9 @@ The proposed initial financing envelope is CAD $1 million: $80,000 Bellerose sav
 
 - Original document and section — [`History/Core/05E-OTHER-CORPORATE-POWERS-AND-RETAILER-BIOS.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Core/05E-OTHER-CORPORATE-POWERS-AND-RETAILER-BIOS.md#L296-L296) · L296–296 · Major Paul Étienne Desjardins (Ret.) — founding partner
 - Original approval status — Approved working dossier · embedded Proposed details
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Prior approval verified; existing approval preserved
+- Decision scope — Subsequent explicit Herefordshire, 2008 purchase, 2009 opening, Sabre designations and Ashcombe appointment control; functional site title remains descriptive, not a formal name.
+- Current owning record — [History/GM-Classified/Corporate History GM Companion.md](../../History/GM-Classified/Corporate%20History%20GM%20Companion.md)
 - Intended destination if approved — [History/GM-Classified/Corporate History GM Companion.md](../../History/GM-Classified/Corporate%20History%20GM%20Companion.md)
 - Decision scope and recommendation — Only explicitly proposed qualifications, facility designation, share terms and unresolved biography details. The later approved family careers, subscriptions and split scenario stand.
 
@@ -989,7 +1061,9 @@ The proposed initial financing envelope is CAD $1 million: $80,000 Bellerose sav
 
 - Original document and section — [`History/Core/05E-OTHER-CORPORATE-POWERS-AND-RETAILER-BIOS.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Core/05E-OTHER-CORPORATE-POWERS-AND-RETAILER-BIOS.md#L327-L327) · L327–327 · Richard Edward Ashcombe — founding partner biography
 - Original approval status — Ambiguous approval · owner adjudication required
-- Owner decision — **Pending**
+- Owner decision — **Rejected** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Keep detailed pension arithmetic as archival fictional planning, not a verified statutory award; approved retirement dates and founding subscription unaffected.
+- Current owning record — [History/GM-Classified/Corporate History GM Companion.md](../../History/GM-Classified/Corporate%20History%20GM%20Companion.md)
 - Intended destination if approved — [History/GM-Classified/Corporate History GM Companion.md](../../History/GM-Classified/Corporate%20History%20GM%20Companion.md)
 - Decision scope and recommendation — Review financial estimate only. Keep the approved service chronology.
 
@@ -1001,7 +1075,9 @@ The proposed initial financing envelope is CAD $1 million: $80,000 Bellerose sav
 
 - Original document and section — [`History/Core/05E-OTHER-CORPORATE-POWERS-AND-RETAILER-BIOS.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Core/05E-OTHER-CORPORATE-POWERS-AND-RETAILER-BIOS.md#L474-L485) · L474–485 · Founding capital and governance reconciliation — working allocation
 - Original approval status — Approved working dossier · embedded Proposed details
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve the coherent initial CAD 1m financing envelope, 650k equity/350k debt and founder-vote distinction as fictional capitalization history; no later cap table, economic rule or unverified pension award.
+- Current owning record — [History/GM-Classified/Corporate History GM Companion.md](../../History/GM-Classified/Corporate%20History%20GM%20Companion.md)
 - Intended destination if approved — [History/GM-Classified/Corporate History GM Companion.md](../../History/GM-Classified/Corporate%20History%20GM%20Companion.md)
 - Decision scope and recommendation — Only explicitly proposed qualifications, facility designation, share terms and unresolved biography details. The later approved family careers, subscriptions and split scenario stand.
 
@@ -1024,7 +1100,9 @@ Proposed $1 subscription per share; Bellerose holds founder Class A shares with 
 
 - Original document and section — [`History/Core/05E-OTHER-CORPORATE-POWERS-AND-RETAILER-BIOS.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Core/05E-OTHER-CORPORATE-POWERS-AND-RETAILER-BIOS.md#L499-L499) · L499–499 · Succession and the other founding families
 - Original approval status — Approved working dossier · embedded Proposed details
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve differentiating the Desjardins household occupations and next-generation successor characterization as biography; the approved succession concept controls, not a detailed military rank or pension claim.
+- Current owning record — [History/GM-Classified/Corporate History GM Companion.md](../../History/GM-Classified/Corporate%20History%20GM%20Companion.md)
 - Intended destination if approved — [History/GM-Classified/Corporate History GM Companion.md](../../History/GM-Classified/Corporate%20History%20GM%20Companion.md)
 - Decision scope and recommendation — Only explicitly proposed qualifications, facility designation, share terms and unresolved biography details. The later approved family careers, subscriptions and split scenario stand.
 
@@ -1040,7 +1118,9 @@ The creator has clarified that the second generation of the four founding famili
 
 - Original document and section — [`History/Reference/00-ROADMAP.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Reference/00-ROADMAP.md#L93-L93) · L93–93 · BZ-F02 corporate origin and British withdrawal refinement
 - Original approval status — Working chronology
-- Owner decision — **Pending**
+- Owner decision — **Rejected** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Older circa-2015 transfer is superseded by the later Northreach history: 2018 acquisition process, 2019 redevelopment, 2021 opening; retain sovereignty and Canadian ownership.
+- Current owning record — [History/GM-Classified/G02-GM-COMPANION.md](../../History/GM-Classified/G02-GM-COMPANION.md)
 - Intended destination if approved — [History/GM-Classified/Corporate History GM Companion.md](../../History/GM-Classified/Corporate%20History%20GM%20Companion.md)
 - Decision scope and recommendation — Review the approximate transfer date only. Preserve the Canadian identity and Belize sovereignty.
 
@@ -1052,7 +1132,9 @@ Creator delegates Canada/Australia choice; Canada selected. Independent Canadian
 
 - Original document and section — [`History/Reference/00-ROADMAP.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Reference/00-ROADMAP.md#L114-L114) · L114–114 · Northreach British satellite and Whitaker family — approved direction
 - Original approval status — Approved revisions with Proposed site/name or provisional financial estimate
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Prior approval verified; existing approval preserved
+- Decision scope — Herefordshire and dates are established in later biography. Keep formal site naming, staffing and subordinate reporting open.
+- Current owning record — [History/GM-Classified/Corporate History GM Companion.md](../../History/GM-Classified/Corporate%20History%20GM%20Companion.md)
 - Intended destination if approved — [History/GM-Classified/Corporate History GM Companion.md](../../History/GM-Classified/Corporate%20History%20GM%20Companion.md)
 - Decision scope and recommendation — Decide only the UK site, functional title and open particulars or pension estimate. Retain approved assignments, retirement dates and capital separately. No presumption of a verified pension award.
 
@@ -1064,7 +1146,9 @@ Creator delegates Canada/Australia choice; Canada selected. Independent Canadian
 
 - Original document and section — [`History/Reference/00-ROADMAP.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Reference/00-ROADMAP.md#L118-L118) · L118–118 · Northreach British satellite and Whitaker family — approved direction
 - Original approval status — Approved revisions with Proposed site/name or provisional financial estimate
-- Owner decision — **Pending**
+- Owner decision — **Rejected** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Archive the approximate pension calculation; preserve creator-approved career and subscription without asserting a verified award.
+- Current owning record — [History/GM-Classified/Corporate History GM Companion.md](../../History/GM-Classified/Corporate%20History%20GM%20Companion.md)
 - Intended destination if approved — [History/GM-Classified/Corporate History GM Companion.md](../../History/GM-Classified/Corporate%20History%20GM%20Companion.md)
 - Decision scope and recommendation — Decide only the UK site, functional title and open particulars or pension estimate. Retain approved assignments, retirement dates and capital separately. No presumption of a verified pension award.
 
@@ -1086,7 +1170,9 @@ Original document-level statement · [`History/Core/05A-CORPORATE-HISTORY-IN-DEP
 
 - Original document and section — [`History/Core/05A-CORPORATE-HISTORY-IN-DEPTH.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Core/05A-CORPORATE-HISTORY-IN-DEPTH.md#L104-L107) · L104–107 · The retailers in the 1990s
 - Original approval status — Expanded draft · Proposed additions
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve the 1990s Ironfield listing window; exact date remains unspecified.
+- Current owning record — [History/Core/05A-CORPORATE-HISTORY-IN-DEPTH.md](../../History/Core/05A-CORPORATE-HISTORY-IN-DEPTH.md)
 - Intended destination if approved — [History/GM-Classified/Corporate History GM Companion.md](../../History/GM-Classified/Corporate%20History%20GM%20Companion.md)
 - Decision scope and recommendation — Listing, service launches, contractor identity, hearing appearances, internal reviews and pandemic effects as specified at lines 314–316. Public facts only in the public text.
 
@@ -1101,7 +1187,9 @@ Original document-level statement · [`History/Core/05A-CORPORATE-HISTORY-IN-DEP
 
 - Original document and section — [`History/Core/05A-CORPORATE-HISTORY-IN-DEPTH.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Core/05A-CORPORATE-HISTORY-IN-DEPTH.md#L119-L147) · L119–147 · Part III — Security and consolidation, 2001–2010
 - Original approval status — Expanded draft · Proposed additions
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve broad service-growth windows, fictional legislative contract review and three-major hearing participation without defendant status; exact launch dates and real-world actors not fixed.
+- Current owning record — [History/Core/05A-CORPORATE-HISTORY-IN-DEPTH.md](../../History/Core/05A-CORPORATE-HISTORY-IN-DEPTH.md)
 - Intended destination if approved — [History/GM-Classified/Corporate History GM Companion.md](../../History/GM-Classified/Corporate%20History%20GM%20Companion.md)
 - Decision scope and recommendation — Listing, service launches, contractor identity, hearing appearances, internal reviews and pandemic effects as specified at lines 314–316. Public facts only in the public text.
 
@@ -1141,7 +1229,9 @@ Smartphones, cloud services and digital payments make Cindrix part of daily life
 
 - Original document and section — [`History/Core/05A-CORPORATE-HISTORY-IN-DEPTH.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Core/05A-CORPORATE-HISTORY-IN-DEPTH.md#L159-L177) · L159–177 · Harrowgate and the contractors
 - Original approval status — Expanded draft · Proposed additions
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve the industry's Harrowgate compliance consequences and consultants; public contractor account must not disclose classified lineage or implicate the majors.
+- Current owning record — [History/Core/05A-CORPORATE-HISTORY-IN-DEPTH.md](../../History/Core/05A-CORPORATE-HISTORY-IN-DEPTH.md)
 - Intended destination if approved — [History/GM-Classified/Corporate History GM Companion.md](../../History/GM-Classified/Corporate%20History%20GM%20Companion.md)
 - Decision scope and recommendation — Listing, service launches, contractor identity, hearing appearances, internal reviews and pandemic effects as specified at lines 314–316. Public facts only in the public text.
 
@@ -1171,7 +1261,9 @@ While Cindrix grows, the independents survive by being specialists:
 
 - Original document and section — [`History/Core/05A-CORPORATE-HISTORY-IN-DEPTH.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Core/05A-CORPORATE-HISTORY-IN-DEPTH.md#L179-L312) · L179–312 · Part V — The years of strain, 2020–2025
 - Original approval status — Expanded draft · Proposed additions
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve the distinct defunct Orion contractor and varied pandemic-era commercial experiences; public account stays public, no fixed precise contractor name or future survival.
+- Current owning record — [History/Core/05A-CORPORATE-HISTORY-IN-DEPTH.md](../../History/Core/05A-CORPORATE-HISTORY-IN-DEPTH.md)
 - Intended destination if approved — [History/GM-Classified/Corporate History GM Companion.md](../../History/GM-Classified/Corporate%20History%20GM%20Companion.md)
 - Decision scope and recommendation — Listing, service launches, contractor identity, hearing appearances, internal reviews and pandemic effects as specified at lines 314–316. Public facts only in the public text.
 
@@ -1316,7 +1408,9 @@ Characters in Core may work for these companies, compete with them, investigate 
 
 - Original document and section — [`History/Core/05A-CORPORATE-HISTORY-IN-DEPTH.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Core/05A-CORPORATE-HISTORY-IN-DEPTH.md#L314-L316) · L314–316 · Reconciliation register for this draft
 - Original approval status — Expanded draft · Proposed additions
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Apply the scoped corporate history decisions in existing sections, not an additional chronology; public facts only, no new precise launch dates.
+- Current owning record — [History/Core/05A-CORPORATE-HISTORY-IN-DEPTH.md](../../History/Core/05A-CORPORATE-HISTORY-IN-DEPTH.md)
 - Intended destination if approved — [History/GM-Classified/Corporate History GM Companion.md](../../History/GM-Classified/Corporate%20History%20GM%20Companion.md)
 - Decision scope and recommendation — Listing, service launches, contractor identity, hearing appearances, internal reviews and pandemic effects as specified at lines 314–316. Public facts only in the public text.
 
@@ -1340,7 +1434,9 @@ Original document-level statement · [`History/Core/05F-CORPORATE-RELATIONSHIPS-
 
 - Original document and section — [`History/Core/05F-CORPORATE-RELATIONSHIPS-RIVALRIES-AND-INFLUENCE.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Core/05F-CORPORATE-RELATIONSHIPS-RIVALRIES-AND-INFLUENCE.md#L81-L129) · L81–129 · IV. Conflicts that belong in a living world
 - Original approval status — Working framework · illustrative scenarios
-- Owner decision — **Pending**
+- Owner decision — **Rejected** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Illustrative transaction and era-projection examples remain optional play material, not established historical transactions or guaranteed future outcomes.
+- Current owning record — [History/GM-Classified/05F-CORPORATE-RELATIONSHIPS-RIVALRIES-AND-INFLUENCE.md](../../History/GM-Classified/05F-CORPORATE-RELATIONSHIPS-RIVALRIES-AND-INFLUENCE.md)
 - Intended destination if approved — [History/GM-Classified/05F-CORPORATE-RELATIONSHIPS-RIVALRIES-AND-INFLUENCE.md](../../History/GM-Classified/05F-CORPORATE-RELATIONSHIPS-RIVALRIES-AND-INFLUENCE.md)
 - Decision scope and recommendation — Decide whether any illustrative transactions or era projections should become fixed history. Default to scenario use.
 
@@ -1410,7 +1506,9 @@ Original document-level statement · [`History/Core/05G-CORPORATE-LOCATIONS-AND-
 
 - Original document and section — [`History/Core/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Core/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md#L19-L35) · L19–35 · Established locations and proposed facilities
 - Original approval status — Proposed
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve facility types as descriptive profiles only; nine established headquarters cities control, not exact sites.
+- Current owning record — [History/GM-Classified/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md](../../History/GM-Classified/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md)
 - Intended destination if approved — [History/GM-Classified/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md](../../History/GM-Classified/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md)
 - Decision scope and recommendation — Only the proposed facility column and local arrangements. Exclude the established headquarters cities.
 
@@ -1438,7 +1536,9 @@ Original document-level statement · [`History/Core/05G-CORPORATE-LOCATIONS-AND-
 
 - Original document and section — [`History/Core/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Core/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md#L37-L61) · L37–61 · II. Cindrix: a network rather than a single place
 - Original approval status — Proposed setting locations
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve fulfillment and infrastructure service-district archetypes as useful setting guidance, not identified facilities, locations or classified sites.
+- Current owning record — [History/GM-Classified/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md](../../History/GM-Classified/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md)
 - Intended destination if approved — [History/GM-Classified/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md](../../History/GM-Classified/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md)
 - Decision scope and recommendation — Site, type, local operations and scene details only. Preserve the established headquarters cities.
 
@@ -1474,7 +1574,9 @@ The Halden Institute is a distinct nonprofit institution. Its facilities should 
 
 - Original document and section — [`History/Core/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Core/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md#L63-L81) · L63–81 · III. Veydran Group: the geography of controlled knowledge
 - Original approval status — Proposed setting locations
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve Veydran research and manufacturing/distribution functional profiles; no actual additional regional site or street address.
+- Current owning record — [History/GM-Classified/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md](../../History/GM-Classified/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md)
 - Intended destination if approved — [History/GM-Classified/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md](../../History/GM-Classified/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md)
 - Decision scope and recommendation — Site, type, local operations and scene details only. Preserve the established headquarters cities.
 
@@ -1504,7 +1606,9 @@ Veydran products cannot simply travel from a laboratory bench to a patient. Depe
 
 - Original document and section — [`History/Core/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Core/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md#L83-L99) · L83–99 · IV. Vantrell Group: where ownership becomes paperwork
 - Original approval status — Proposed setting locations
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve executive, underwriting and property-office functional profiles for Vantrell; no additional office is fixed.
+- Current owning record — [History/GM-Classified/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md](../../History/GM-Classified/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md)
 - Intended destination if approved — [History/GM-Classified/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md](../../History/GM-Classified/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md)
 - Decision scope and recommendation — Site, type, local operations and scene details only. Preserve the established headquarters cities.
 
@@ -1532,7 +1636,9 @@ A Vantrell-affiliated lender or insurer may have a regional office serving hospi
 
 - Original document and section — [`History/Core/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Core/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md#L101-L109) · L101–109 · V. Ridgeline Outfitters: the store as a source of judgment
 - Original approval status — Proposed setting locations
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve Boise flagship functional profile as descriptive guidance; exact establishment unspecified.
+- Current owning record — [History/GM-Classified/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md](../../History/GM-Classified/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md)
 - Intended destination if approved — [History/GM-Classified/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md](../../History/GM-Classified/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md)
 - Decision scope and recommendation — Site, type, local operations and scene details only. Preserve the established headquarters cities.
 
@@ -1552,7 +1658,9 @@ A **regional distribution warehouse** would support stores without eliminating t
 
 - Original document and section — [`History/Core/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Core/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md#L111-L119) · L111–119 · VI. Sentinel Supply Co.: the obligations behind professional equipment
 - Original approval status — Proposed setting locations
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve Colorado Springs headquarters functional profile; no invented command bunker.
+- Current owning record — [History/GM-Classified/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md](../../History/GM-Classified/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md)
 - Intended destination if approved — [History/GM-Classified/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md](../../History/GM-Classified/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md)
 - Decision scope and recommendation — Site, type, local operations and scene details only. Preserve the established headquarters cities.
 
@@ -1572,7 +1680,9 @@ An **inspection and distribution depot** can receive communications equipment, p
 
 - Original document and section — [`History/Core/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Core/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md#L121-L129) · L121–129 · VII. Ironfield Supply: parts, repair and the industrial everyday
 - Original approval status — Proposed setting locations
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve Columbus industrial-parts functional profile; no exact branch or stock.
+- Current owning record — [History/GM-Classified/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md](../../History/GM-Classified/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md)
 - Intended destination if approved — [History/GM-Classified/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md](../../History/GM-Classified/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md)
 - Decision scope and recommendation — Site, type, local operations and scene details only. Preserve the established headquarters cities.
 
@@ -1592,7 +1702,9 @@ A contractor-service counter should feel different from a general marketplace. C
 
 - Original document and section — [`History/Core/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Core/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md#L131-L139) · L131–139 · VIII. Harvest & Homestead: a business rooted in producers
 - Original approval status — Proposed setting locations
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve Des Moines producer support and seasonal distribution profile; no new sites.
+- Current owning record — [History/GM-Classified/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md](../../History/GM-Classified/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md)
 - Intended destination if approved — [History/GM-Classified/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md](../../History/GM-Classified/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md)
 - Decision scope and recommendation — Site, type, local operations and scene details only. Preserve the established headquarters cities.
 
@@ -1612,7 +1724,9 @@ A **seed distribution facility** has practical concerns—storage conditions, la
 
 - Original document and section — [`History/Core/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Core/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md#L141-L149) · L141–149 · IX. CircuitPoint: the knowledge behind the counter
 - Original approval status — Proposed setting locations
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve Austin technical-service and headquarters functional profile; no fixed stores.
+- Current owning record — [History/GM-Classified/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md](../../History/GM-Classified/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md)
 - Intended destination if approved — [History/GM-Classified/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md](../../History/GM-Classified/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md)
 - Decision scope and recommendation — Site, type, local operations and scene details only. Preserve the established headquarters cities.
 
@@ -1632,7 +1746,9 @@ A **regional electronics depot** handles imported components and finished equipm
 
 - Original document and section — [`History/Core/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Core/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md#L151-L189) · L151–189 · X. Regional presence and the existing campaign locations
 - Original approval status — Proposed setting locations
-- Owner decision — **Pending**
+- Owner decision — **Rejected** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Keep regional presence as optional scene placements, not confirmed branches or staff numbers.
+- Current owning record — [History/GM-Classified/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md](../../History/GM-Classified/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md)
 - Intended destination if approved — [History/GM-Classified/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md](../../History/GM-Classified/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md)
 - Decision scope and recommendation — Site, type, local operations and scene details only. Preserve the established headquarters cities.
 
@@ -1682,7 +1798,9 @@ The most important continuity is human. Buildings can be abandoned, repaired or 
 
 - Original document and section — [`History/Core/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Core/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md#L195-L197) · L195–197 · XIII. Editorial and continuity register
 - Original approval status — Unfixed locations
-- Owner decision — **Pending**
+- Owner decision — **Rejected** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Editorial checklist only; do not convert site archetypes to specific canon sites.
+- Current owning record — [History/GM-Classified/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md](../../History/GM-Classified/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md)
 - Intended destination if approved — [History/GM-Classified/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md](../../History/GM-Classified/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md)
 - Decision scope and recommendation — Review remaining site details only. Later adopted headquarters cities control.
 
@@ -1706,7 +1824,9 @@ Original document-level statement · [`History/Core/05H-CORPORATE-ORGANIZATION-A
 
 - Original document and section — [`History/Core/05H-CORPORATE-ORGANIZATION-AND-FACTION-INTEGRATION.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Core/05H-CORPORATE-ORGANIZATION-AND-FACTION-INTEGRATION.md#L18-L36) · L18–36 · II. Cindrix Corporation: control without unanimity
 - Original approval status — Working dossier · Proposed departments, disputes and examples
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve nuanced departmental responsibilities and legally separate GM guidance; specific dispute is an illustration, not history.
+- Current owning record — [History/GM-Classified/05H-CORPORATE-ORGANIZATION-AND-FACTION-INTEGRATION.md](../../History/GM-Classified/05H-CORPORATE-ORGANIZATION-AND-FACTION-INTEGRATION.md)
 - Intended destination if approved — [History/GM-Classified/05H-CORPORATE-ORGANIZATION-AND-FACTION-INTEGRATION.md](../../History/GM-Classified/05H-CORPORATE-ORGANIZATION-AND-FACTION-INTEGRATION.md)
 - Decision scope and recommendation — Decide only the unapproved internal arrangements. Preserve existing ORG identities and governance.
 
@@ -1736,7 +1856,9 @@ The institute cannot command a government program because it once supplied resea
 
 - Original document and section — [`History/Core/05H-CORPORATE-ORGANIZATION-AND-FACTION-INTEGRATION.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Core/05H-CORPORATE-ORGANIZATION-AND-FACTION-INTEGRATION.md#L38-L52) · L38–52 · IV. Veydran Group: science and commercial responsibility
 - Original approval status — Working dossier · Proposed departments, disputes and examples
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve Veydran's functional groupings and checks as characterization, not new subsidiaries or fixed clinical dispute.
+- Current owning record — [History/GM-Classified/05H-CORPORATE-ORGANIZATION-AND-FACTION-INTEGRATION.md](../../History/GM-Classified/05H-CORPORATE-ORGANIZATION-AND-FACTION-INTEGRATION.md)
 - Intended destination if approved — [History/GM-Classified/05H-CORPORATE-ORGANIZATION-AND-FACTION-INTEGRATION.md](../../History/GM-Classified/05H-CORPORATE-ORGANIZATION-AND-FACTION-INTEGRATION.md)
 - Decision scope and recommendation — Decide only the unapproved internal arrangements. Preserve existing ORG identities and governance.
 
@@ -1762,7 +1884,9 @@ Vantrell's internal divisions may disagree over acceptable risk, reputational ha
 
 - Original document and section — [`History/Core/05H-CORPORATE-ORGANIZATION-AND-FACTION-INTEGRATION.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Core/05H-CORPORATE-ORGANIZATION-AND-FACTION-INTEGRATION.md#L54-L68) · L54–68 · VI. Independent retailers: five different chains of accountability
 - Original approval status — Working dossier · Proposed departments, disputes and examples
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve functional retailer accountability profiles, not specific incidents or new corporate entities.
+- Current owning record — [History/GM-Classified/05H-CORPORATE-ORGANIZATION-AND-FACTION-INTEGRATION.md](../../History/GM-Classified/05H-CORPORATE-ORGANIZATION-AND-FACTION-INTEGRATION.md)
 - Intended destination if approved — [History/GM-Classified/05H-CORPORATE-ORGANIZATION-AND-FACTION-INTEGRATION.md](../../History/GM-Classified/05H-CORPORATE-ORGANIZATION-AND-FACTION-INTEGRATION.md)
 - Decision scope and recommendation — Decide only the unapproved internal arrangements. Preserve existing ORG identities and governance.
 
@@ -1788,7 +1912,9 @@ These differences should remain visible in adventures. A family owner, an indepe
 
 - Original document and section — [`History/Core/05H-CORPORATE-ORGANIZATION-AND-FACTION-INTEGRATION.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Core/05H-CORPORATE-ORGANIZATION-AND-FACTION-INTEGRATION.md#L70-L110) · L70–110 · VII. What the F23 record must represent
 - Original approval status — Working dossier · Proposed departments, disputes and examples
-- Owner decision — **Pending**
+- Owner decision — **Rejected** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — F23 implementation examples and organization-record constraints remain existing rule guidance; no historical transaction or mechanical change.
+- Current owning record — [History/GM-Classified/05H-CORPORATE-ORGANIZATION-AND-FACTION-INTEGRATION.md](../../History/GM-Classified/05H-CORPORATE-ORGANIZATION-AND-FACTION-INTEGRATION.md)
 - Intended destination if approved — [History/GM-Classified/05H-CORPORATE-ORGANIZATION-AND-FACTION-INTEGRATION.md](../../History/GM-Classified/05H-CORPORATE-ORGANIZATION-AND-FACTION-INTEGRATION.md)
 - Decision scope and recommendation — Decide only the unapproved internal arrangements. Preserve existing ORG identities and governance.
 
@@ -1844,7 +1970,9 @@ The **Cascade**, **Quiet Spread** and **Insolvency** scenarios remain distinct. 
 
 - Original document and section — [`History/Reference/CORPORATE-AND-RETAIL-GUIDE.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Reference/CORPORATE-AND-RETAIL-GUIDE.md#L118-L118) · L118–118 · 5. Catalogue and ordering architecture
 - Original approval status — Proposed planning estimate
-- Owner decision — **Pending**
+- Owner decision — **Rejected** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Superseded catalogue targets and ordering architecture; outside historical scope and frozen mechanics.
+- Current owning record — [Worldbuilding/Corporations.md](../../Worldbuilding/Corporations.md)
 - Intended destination if approved — [Worldbuilding/Corporations.md](../../Worldbuilding/Corporations.md)
 - Decision scope and recommendation — Review fictional product and storefront scope only. No equipment rule changes.
 
@@ -1856,7 +1984,9 @@ Retain all 145 existing EQ records as base archetypes. Proposed expansion target
 
 - Original document and section — [`History/Reference/CORPORATE-AND-RETAIL-GUIDE.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Reference/CORPORATE-AND-RETAIL-GUIDE.md#L122-L122) · L122–122 · 5. Catalogue and ordering architecture
 - Original approval status — Proposed
-- Owner decision — **Pending**
+- Owner decision — **Rejected** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Membership benefit and fee proposals are commercial/mechanical planning, not necessary historical facts; no change.
+- Current owning record — [Worldbuilding/Corporations.md](../../Worldbuilding/Corporations.md)
 - Intended destination if approved — [Worldbuilding/Corporations.md](../../Worldbuilding/Corporations.md)
 - Decision scope and recommendation — Membership benefits only. No rule, price or software decision.
 
@@ -1868,7 +1998,9 @@ Cindrix Plus proposed benefits: free standard shipping, expedited delivery, excl
 
 - Original document and section — [`History/Reference/CORPORATE-AND-RETAIL-GUIDE.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Reference/CORPORATE-AND-RETAIL-GUIDE.md#L155-L155) · L155–155 · Halden ownership reference (Core, 2026)
 - Original approval status — Adopted model with provisional drafting
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Prior approval verified; existing approval preserved
+- Decision scope — Ownership structure already approved in 05D; no separate legal/financial model.
+- Current owning record — [History/GM-Classified/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md](../../History/GM-Classified/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md)
 - Intended destination if approved — [History/GM-Classified/Corporate History GM Companion.md](../../History/GM-Classified/Corporate%20History%20GM%20Companion.md)
 - Decision scope and recommendation — Only unsettled drafting details. Maintain the adopted working model.
 
@@ -1890,7 +2022,9 @@ Original document-level statement · [`History/Core/BLACKBOX-PROTOCOL-ALTERNATE-
 
 - Original document and section — [`History/Core/BLACKBOX-PROTOCOL-ALTERNATE-HISTORY.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Core/BLACKBOX-PROTOCOL-ALTERNATE-HISTORY.md#L11-L46) · L11–46 · Preface: A Familiar World with an Unfamiliar Past
 - Original approval status — Proposed setting canon · A-01 remainder
-- Owner decision — **Pending**
+- Owner decision — **Rejected** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Earlier alternate-history framing is provenance/supporting manuscript; approved public chronology and guardrails control without a second authoritative history.
+- Current owning record — [History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md](../../History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md)
 - Intended destination if approved — [History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md](../../History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md)
 - Decision scope and recommendation — Review the narrative remainder only. Exclude material already assigned to controlling histories, approved editorial guardrails, real events and later owner rulings.
 
@@ -1937,7 +2071,9 @@ Personal computing, satellite communications and global financial networks chang
 
 - Original document and section — [`History/Core/BLACKBOX-PROTOCOL-ALTERNATE-HISTORY.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Core/BLACKBOX-PROTOCOL-ALTERNATE-HISTORY.md#L48-L100) · L48–100 · 1991: The Soviet dissolution
 - Original approval status — Proposed setting canon · A-01 remainder
-- Owner decision — **Pending**
+- Owner decision — **Rejected** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Earlier chronological variant overlaps controlling 1991–2000 histories; preserve rather than promote duplicate account.
+- Current owning record — [History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md](../../History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md)
 - Intended destination if approved — [History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md](../../History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md)
 - Decision scope and recommendation — Review the narrative remainder only. Exclude material already assigned to controlling histories, approved editorial guardrails, real events and later owner rulings.
 
@@ -2001,7 +2137,9 @@ Legal objections intensify: capabilities appropriate for a catastrophic emergenc
 
 - Original document and section — [`History/Core/BLACKBOX-PROTOCOL-ALTERNATE-HISTORY.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Core/BLACKBOX-PROTOCOL-ALTERNATE-HISTORY.md#L102-L159) · L102–159 · 2002–2003: The Security-Contracting Boom
 - Original approval status — Proposed setting canon · A-01 remainder
-- Owner decision — **Pending**
+- Owner decision — **Rejected** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Earlier 2002–2012 chronology remains supporting draft; controlling public and restricted records govern.
+- Current owning record — [History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md](../../History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md)
 - Intended destination if approved — [History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md](../../History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md)
 - Decision scope and recommendation — Review the narrative remainder only. Exclude material already assigned to controlling histories, approved editorial guardrails, real events and later owner rulings.
 
@@ -2070,7 +2208,9 @@ The resulting public review recommends open interoperability standards and stron
 
 - Original document and section — [`History/Core/BLACKBOX-PROTOCOL-ALTERNATE-HISTORY.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Core/BLACKBOX-PROTOCOL-ALTERNATE-HISTORY.md#L161-L248) · L161–248 · 2013: Surveillance and Trust
 - Original approval status — Proposed setting canon · A-01 remainder
-- Owner decision — **Pending**
+- Owner decision — **Rejected** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Earlier 2013–2025 chronology remains supporting draft; later accounts and disclosure decisions govern.
+- Current owning record — [History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md](../../History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md)
 - Intended destination if approved — [History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md](../../History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md)
 - Decision scope and recommendation — Review the narrative remainder only. Exclude material already assigned to controlling histories, approved editorial guardrails, real events and later owner rulings.
 
@@ -2169,7 +2309,9 @@ Independent journalists, government investigators, corporate compliance teams, a
 
 - Original document and section — [`History/Core/BLACKBOX-PROTOCOL-ALTERNATE-HISTORY.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Core/BLACKBOX-PROTOCOL-ALTERNATE-HISTORY.md#L250-L314) · L250–314 · A World That Still Works
 - Original approval status — Proposed setting canon · A-01 remainder
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve the regional lenses as broad GM campaign-setting guidance, not a substitute for regional dossiers or fixed regional events.
+- Current owning record — [History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md](../../History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md)
 - Intended destination if approved — [History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md](../../History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md)
 - Decision scope and recommendation — Review the narrative remainder only. Exclude material already assigned to controlling histories, approved editorial guardrails, real events and later owner rulings.
 
@@ -2245,7 +2387,9 @@ Australia, New Zealand, and Pacific island nations face distinct questions about
 
 - Original document and section — [`History/Core/BLACKBOX-PROTOCOL-ALTERNATE-HISTORY.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Core/BLACKBOX-PROTOCOL-ALTERNATE-HISTORY.md#L316-L395) · L316–395 · Governments
 - Original approval status — Proposed setting canon · A-01 remainder
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve morally mixed governments, corporations and civil society and dependency as campaign context; specific future outcomes and old chronology are not adopted.
+- Current owning record — [History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md](../../History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md)
 - Intended destination if approved — [History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md](../../History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md)
 - Decision scope and recommendation — Review the narrative remainder only. Exclude material already assigned to controlling histories, approved editorial guardrails, real events and later owner rulings.
 
@@ -2336,7 +2480,9 @@ Characters can investigate public records, interview witnesses and examine compe
 
 - Original document and section — [`History/Core/BLACKBOX-PROTOCOL-ALTERNATE-HISTORY.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Core/BLACKBOX-PROTOCOL-ALTERNATE-HISTORY.md#L410-L424) · L410–424 · Publication boundary
 - Original approval status — Proposed setting canon · A-01 remainder
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Prior approval verified; existing approval preserved
+- Decision scope — Existing Core cutoff, publication boundary and open outcomes are already controlling.
+- Current owning record — [History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md](../../History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md)
 - Intended destination if approved — [History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md](../../History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md)
 - Decision scope and recommendation — Review the narrative remainder only. Exclude material already assigned to controlling histories, approved editorial guardrails, real events and later owner rulings.
 
@@ -2362,8 +2508,10 @@ For most people, history is something they learn in school or hear about in the 
 
 - Original document and section — [`History/Core/BLACKBOX-PROTOCOL-ALTERNATE-HISTORY.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Core/BLACKBOX-PROTOCOL-ALTERNATE-HISTORY.md#L491-L520) · L491–520 · B. People of note: public figures and fictional contemporaries
 - Original approval status — Ambiguous approval · owner adjudication required
-- Owner decision — **Pending**
-- Intended destination if approved — [History/Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md](../../History/Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md)
+- Owner decision — **Approved** · 2026-12-18 · Prior approval verified; existing approval preserved
+- Decision scope — Later complete People of Note public dossier adopted 17 December; old biography variants not reintroduced.
+- Current owning record — [History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md](../../History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md)
+- Intended destination if approved — [History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md](../../History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md)
 - Decision scope and recommendation — Earlier biographical variants only. Match A-01 transfers against People of Note and apply current aliases.
 
 ~~~~text
@@ -2403,8 +2551,10 @@ The following fictional people are **proposed additions to the public setting**,
 
 - Original document and section — [`History/Core/BLACKBOX-PROTOCOL-ALTERNATE-HISTORY.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Core/BLACKBOX-PROTOCOL-ALTERNATE-HISTORY.md#L522-L546) · L522–546 · C. Places of historical and campaign importance
 - Original approval status — Ambiguous approval · owner adjudication required
-- Owner decision — **Pending**
-- Intended destination if approved — [History/Shared/04A-HISTORICAL-LOCATIONS-IN-DEPTH.md](../../History/Shared/04A-HISTORICAL-LOCATIONS-IN-DEPTH.md)
+- Owner decision — **Approved** · 2026-12-18 · Prior approval verified; existing approval preserved
+- Decision scope — Later complete Places of History dossier adopted 17 December; old locations and aliases not reintroduced.
+- Current owning record — [History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md](../../History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md)
+- Intended destination if approved — [History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md](../../History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md)
 - Decision scope and recommendation — Earlier location variants only. Keep the separately established Ranch history and current place names.
 
 ~~~~text
@@ -2439,7 +2589,9 @@ The following fictional people are **proposed additions to the public setting**,
 
 - Original document and section — [`History/Core/BLACKBOX-PROTOCOL-ALTERNATE-HISTORY.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Core/BLACKBOX-PROTOCOL-ALTERNATE-HISTORY.md#L602-L608) · L602–608 · F. Player research sources and practical campaign entry points
 - Original approval status — Ambiguous approval · owner adjudication required
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve investigation through public records and corroboration as guidance; no access to classified truth without earned disclosure.
+- Current owning record — [History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md](../../History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md)
 - Intended destination if approved — [History/GM-Classified/Core History GM Companion.md](../../History/GM-Classified/Core%20History%20GM%20Companion.md)
 - Decision scope and recommendation — Check the original knowledge boundary against the later public treatment.
 
@@ -2457,7 +2609,9 @@ Possible Core-era investigations include tracing a disputed Port Meridian subcon
 
 - Original document and section — [`History/Core/BLACKBOX-PROTOCOL-ALTERNATE-HISTORY.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Core/BLACKBOX-PROTOCOL-ALTERNATE-HISTORY.md#L611-L613) · L611–613 · Accountability history source
 - Original approval status — Ambiguous approval · owner adjudication required
-- Owner decision — **Pending**
+- Owner decision — **Rejected** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Source pointer is provenance; later attribution controls, no new historical detail.
+- Current owning record — [History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md](../../History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md)
 - Intended destination if approved — [History/GM-Classified/Core History GM Companion.md](../../History/GM-Classified/Core%20History%20GM%20Companion.md)
 - Decision scope and recommendation — Apply later attribution and name decisions.
 
@@ -2481,7 +2635,9 @@ Original document-level statement · [`History/GM-Classified/BLACKBOX-PROTOCOL-G
 
 - Original document and section — [`History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md#L14-L37) · L14–37 · 1. How to Use This Document
 - Original approval status — Proposed GM-facing canon · E-06 remainder
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve the distinction between setting truth, in-world accounts, rumors and campaign variables as guidance; no wholesale canonization.
+- Current owning record — [History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md](../../History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md)
 - Intended destination if approved — [History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md](../../History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md)
 - Decision scope and recommendation — Only details beyond §20 foundations, approved figures, guardrails and later decisions. Preserve approved classifications and campaign variables.
 
@@ -2516,7 +2672,9 @@ There is no single mastermind behind Blackbox's later failures. There are distin
 
 - Original document and section — [`History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md#L39-L69) · L39–69 · 3. Before the Divergence: Project Looking Glass, 1962–1990
 - Original approval status — Proposed GM-facing canon · E-06 remainder
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve Looking Glass research lineage and supporting philosophical characterization; names follow Dorothy Bellamy and the approved figures, no real-person attribution.
+- Current owning record — [History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md](../../History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md)
 - Intended destination if approved — [History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md](../../History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md)
 - Decision scope and recommendation — Only details beyond §20 foundations, approved figures, guardrails and later decisions. Preserve approved classifications and campaign variables.
 
@@ -2558,7 +2716,9 @@ Its most controversial proposal is a **last-resort continuity authority**. It is
 
 - Original document and section — [`History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md#L71-L127) · L71–127 · 4. The 1991 Authorization: The First Real Divergence
 - Original approval status — Proposed GM-facing canon · E-06 remainder
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve bounded authorization and procurement-accountability narrative around 1991 and Port Meridian, no exposure of classified events or claim of universal access.
+- Current owning record — [History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md](../../History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md)
 - Intended destination if approved — [History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md](../../History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md)
 - Decision scope and recommendation — Only details beyond §20 foundations, approved figures, guardrails and later decisions. Preserve approved classifications and campaign variables.
 
@@ -2626,7 +2786,9 @@ This is the first decisive institutional corruption of the Initiative, **not the
 
 - Original document and section — [`History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md#L129-L153) · L129–153 · 6. The Meridian Accords and the Name Change, 2001–2010
 - Original approval status — Proposed GM-facing canon · E-06 remainder
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve classified Accords and reform lineage within established 2001–2015 name evolution and specific legal limits.
+- Current owning record — [History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md](../../History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md)
 - Intended destination if approved — [History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md](../../History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md)
 - Decision scope and recommendation — Only details beyond §20 foundations, approved figures, guardrails and later decisions. Preserve approved classifications and campaign variables.
 
@@ -2662,7 +2824,9 @@ These are broad setting roles, not declarations of alignment. Preserve establish
 
 - Original document and section — [`History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md#L161-L179) · L161–179 · Cindrix
 - Original approval status — Proposed GM-facing canon · E-06 remainder
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve corporate compartmentalization and legacy-compliance characterization; no blanket corporate culpability, specific component origin or survival outcome.
+- Current owning record — [History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md](../../History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md)
 - Intended destination if approved — [History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md](../../History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md)
 - Decision scope and recommendation — Only details beyond §20 foundations, approved figures, guardrails and later decisions. Preserve approved classifications and campaign variables.
 
@@ -2692,7 +2856,9 @@ A corporation may have admirable departments, compromised executives, independen
 
 - Original document and section — [`History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md#L181-L215) · L181–215 · 8. Harrowgate, 2016: What the Public Did Not Learn
 - Original approval status — Proposed GM-facing canon · E-06 remainder
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve Harrowgate's bounded accountability and evidentiary consequences, without reassigning culpability or extending public knowledge.
+- Current owning record — [History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md](../../History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md)
 - Intended destination if approved — [History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md](../../History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md)
 - Decision scope and recommendation — Only details beyond §20 foundations, approved figures, guardrails and later decisions. Preserve approved classifications and campaign variables.
 
@@ -2738,7 +2904,9 @@ The third class creates mysteries. It does not automatically signify illegality.
 
 - Original document and section — [`History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md#L217-L267) · L217–267 · 10. Continuity Zero: The Deepest Secret
 - Original approval status — Proposed GM-facing canon · E-06 remainder
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve Continuity Zero's bounded theoretical lineage and partial records, consistent with §20; operational status and motivations remain campaign variables.
+- Current owning record — [History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md](../../History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md)
 - Intended destination if approved — [History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md](../../History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md)
 - Decision scope and recommendation — Only details beyond §20 foundations, approved figures, guardrails and later decisions. Preserve approved classifications and campaign variables.
 
@@ -2800,7 +2968,9 @@ A classified facility is interesting partly because the nearby town is real to i
 
 - Original document and section — [`History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md#L269-L319) · L269–319 · Regional campaign entry points
 - Original approval status — Proposed GM-facing canon · E-06 remainder
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve regional campaign entry points only as optional GM guidance, not mandatory incidents or fixed discoveries.
+- Current owning record — [History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md](../../History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md)
 - Intended destination if approved — [History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md](../../History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md)
 - Decision scope and recommendation — Only details beyond §20 foundations, approved figures, guardrails and later decisions. Preserve approved classifications and campaign variables.
 
@@ -2862,7 +3032,9 @@ These are narrative structures, not new rules modules.
 
 - Original document and section — [`History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md#L321-L387) · L321–387 · A. The Quiet County — Civilian investigation
 - Original approval status — Proposed GM-facing canon · E-06 remainder
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve campaign-framework guidance as optional play, not prewritten outcomes; current Briar Hollow name governs.
+- Current owning record — [History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md](../../History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md)
 - Intended destination if approved — [History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md](../../History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md)
 - Decision scope and recommendation — Only details beyond §20 foundations, approved figures, guardrails and later decisions. Preserve approved classifications and campaign variables.
 
@@ -2940,7 +3112,9 @@ These are narrative structures, not new rules modules.
 
 - Original document and section — [`History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md#L389-L406) · L389–406 · 15. Evidence, Rumors, and Source Reliability
 - Original approval status — Proposed GM-facing canon · E-06 remainder
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve evidence and source reliability guidance; allegations and rumors remain distinct from facts.
+- Current owning record — [History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md](../../History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md)
 - Intended destination if approved — [History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md](../../History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md)
 - Decision scope and recommendation — Only details beyond §20 foundations, approved figures, guardrails and later decisions. Preserve approved classifications and campaign variables.
 
@@ -2969,7 +3143,9 @@ For major revelations, offer at least two independent evidentiary paths. Disting
 
 - Original document and section — [`History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md#L426-L468) · L426–468 · 17. What the GM Must Not Assume
 - Original approval status — Proposed GM-facing canon · E-06 remainder
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Prior approval verified; existing approval preserved
+- Decision scope — Nine editorial guardrails already approved independently; preserve them and existing no-mechanics boundary.
+- Current owning record — [History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md](../../History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md)
 - Intended destination if approved — [History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md](../../History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md)
 - Decision scope and recommendation — Only details beyond §20 foundations, approved figures, guardrails and later decisions. Preserve approved classifications and campaign variables.
 
@@ -3023,7 +3199,9 @@ Before a session or arc, answer these questions privately:
 
 - Original document and section — [`History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md#L488-L505) · L488–505 · Flexible campaign variables
 - Original approval status — Proposed GM-facing canon · E-06 remainder
-- Owner decision — **Pending**
+- Owner decision — **Rejected** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Archive editorial reconciliation checklist; explicitly flexible campaign variables remain flexible; no fixed cause, leader or site.
+- Current owning record — [History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md](../../History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md)
 - Intended destination if approved — [History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md](../../History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md)
 - Decision scope and recommendation — Only details beyond §20 foundations, approved figures, guardrails and later decisions. Preserve approved classifications and campaign variables.
 
@@ -3052,7 +3230,9 @@ Before a session or arc, answer these questions privately:
 
 - Original document and section — [`History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md#L507-L511) · L507–511 · Closing Note to the Game Master
 - Original approval status — Proposed GM-facing canon · E-06 remainder
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve the closing GM theme of player agency and competing interests as guidance only.
+- Current owning record — [History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md](../../History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md)
 - Intended destination if approved — [History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md](../../History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md)
 - Decision scope and recommendation — Only details beyond §20 foundations, approved figures, guardrails and later decisions. Preserve approved classifications and campaign variables.
 
@@ -3068,7 +3248,9 @@ The players should encounter a world larger than any one mystery: a world of ord
 
 - Original document and section — [`History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md#L522-L542) · L522–542 · Research and institutional development
 - Original approval status — Ambiguous approval · owner adjudication required
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve compatible supplementary research and accountability details as supporting history; approved HW dossiers and dates govern; no invented pandemic cause or new operational site.
+- Current owning record — [History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md](../../History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md)
 - Intended destination if approved — [History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md](../../History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md)
 - Decision scope and recommendation — Only where the supporting supplement extends beyond established facts. No change to the approved foundation.
 
@@ -3104,7 +3286,9 @@ The older expanded Global Events draft's claims that internal schools, the archi
 
 - Original document and section — [`History/GM-Classified/G02-GM-COMPANION.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/GM-Classified/G02-GM-COMPANION.md#L4-L14) · L4–14 · Intervention candidate G02-IC01 — a limited successful handover
 - Original approval status — Proposed intervention / open participation
-- Owner decision — **Pending**
+- Owner decision — **Rejected** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Dominica 2006–08 is a useful optional candidate but not fixed without local historical reconciliation; preserve local sovereignty and no real attribution.
+- Current owning record — [History/GM-Classified/G02-GM-COMPANION.md](../../History/GM-Classified/G02-GM-COMPANION.md)
 - Intended destination if approved — [History/GM-Classified/G02-GM-COMPANION.md](../../History/GM-Classified/G02-GM-COMPANION.md)
 - Decision scope and recommendation — Separate the intervention candidate from approved Belize history. Do not infer an early compound role.
 
@@ -3126,7 +3310,9 @@ The Pacific Freight Ownership Dispute and Isthmian Commercial Liability Dispute 
 
 - Original document and section — [`History/GM-Classified/G02-GM-COMPANION.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/GM-Classified/G02-GM-COMPANION.md#L16-L24) · L16–24 · Belize regional compound — approved location and Canadian ownership (BZ-F02)
 - Original approval status — Proposed intervention / open participation
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Prior approval verified; existing approval preserved
+- Decision scope — Approved Belize and Canadian ownership stand; newer 2018–2021 corporate chronology supersedes older working dates.
+- Current owning record — [History/GM-Classified/G02-GM-COMPANION.md](../../History/GM-Classified/G02-GM-COMPANION.md)
 - Intended destination if approved — [History/GM-Classified/G02-GM-COMPANION.md](../../History/GM-Classified/G02-GM-COMPANION.md)
 - Decision scope and recommendation — Separate the intervention candidate from approved Belize history. Do not infer an early compound role.
 
@@ -3156,7 +3342,9 @@ Original document-level statement · [`History/GM-Classified/G03-GM-COMPANION.md
 
 - Original document and section — [`History/GM-Classified/G03-GM-COMPANION.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/GM-Classified/G03-GM-COMPANION.md#L10-L10) · L10–10 · Creator-approved restricted development concepts
 - Original approval status — Approved concepts · Proposed restricted evidence
-- Owner decision — **Pending**
+- Owner decision — **Rejected** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Retain approved humanitarian concept; specific classified participant, evidence and dates remain optional pending local historical development.
+- Current owning record — [History/GM-Classified/G03-GM-COMPANION.md](../../History/GM-Classified/G03-GM-COMPANION.md)
 - Intended destination if approved — [History/GM-Classified/G03-GM-COMPANION.md](../../History/GM-Classified/G03-GM-COMPANION.md)
 - Decision scope and recommendation — Decide solely the proposed evidence, leaving the approved concept intact.
 
@@ -3168,7 +3356,9 @@ Original document-level statement · [`History/GM-Classified/G03-GM-COMPANION.md
 
 - Original document and section — [`History/GM-Classified/G03-GM-COMPANION.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/GM-Classified/G03-GM-COMPANION.md#L14-L14) · L14–14 · Creator-approved restricted development concepts
 - Original approval status — Approved concepts · Proposed restricted evidence
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve the fictional contested compliance report and independent review as possible GM evidence, not proof of corporate guilt or a fixed outcome.
+- Current owning record — [History/GM-Classified/G03-GM-COMPANION.md](../../History/GM-Classified/G03-GM-COMPANION.md)
 - Intended destination if approved — [History/GM-Classified/G03-GM-COMPANION.md](../../History/GM-Classified/G03-GM-COMPANION.md)
 - Decision scope and recommendation — Decide solely the proposed evidence, leaving the approved concept intact.
 
@@ -3190,7 +3380,9 @@ Original document-level statement · [`History/GM-Classified/HW-10-CLASSIFIED-OP
 
 - Original document and section — [`History/GM-Classified/HW-10-CLASSIFIED-OPERATIONS-INITIAL-OUTLINE-GM.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/GM-Classified/HW-10-CLASSIFIED-OPERATIONS-INITIAL-OUTLINE-GM.md#L12-L41) · L12–41 · 2. Blackbox personnel and command
 - Original approval status — Planning notes · Proposed development
-- Owner decision — **Pending**
+- Owner decision — **Rejected** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Planning list of assignments and interventions is not canon; 05B's newly approved separate Seven history governs, other candidates remain optional.
+- Current owning record — [History/GM-Classified/HW-10-CLASSIFIED-OPERATIONS-INITIAL-OUTLINE-GM.md](../../History/GM-Classified/HW-10-CLASSIFIED-OPERATIONS-INITIAL-OUTLINE-GM.md)
 - Intended destination if approved — [History/GM-Classified/HW-10-CLASSIFIED-OPERATIONS-INITIAL-OUTLINE-GM.md](../../History/GM-Classified/HW-10-CLASSIFIED-OPERATIONS-INITIAL-OUTLINE-GM.md)
 - Decision scope and recommendation — Only candidate assignments, outcomes and locations. Retain creator direction and unresolved variables.
 
@@ -3235,7 +3427,9 @@ Original document-level statement · [`History/GM-Classified/HW-10-CLASSIFIED-OP
 
 - Original document and section — [`History/Reference/09-HISTORY-INTEGRATION-REGISTER.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Reference/09-HISTORY-INTEGRATION-REGISTER.md#L34-L34) · L34–34 · Provisional additions requiring future reconciliation
 - Original approval status — Provisional additions
-- Owner decision — **Pending**
+- Owner decision — **Rejected** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Older reconciliation or roadmap summary adds no new narrative; controlling subject decisions govern, all original source text stays archived.
+- Current owning record — Archive only; original source retained.
 - Intended destination if approved — [History/GM-Classified/HERITAGE-RANCH-AND-SETTLEMENT-THREE-ERA-HISTORY.md](../../History/GM-Classified/HERITAGE-RANCH-AND-SETTLEMENT-THREE-ERA-HISTORY.md)
 - Decision scope and recommendation — Cross-check the linked subject entries against later decisions. Exclude the approved 2029 name and all subsequently settled details.
 
@@ -3247,7 +3441,9 @@ Exact dates and mechanics of the Mercer succession; Elias's proposed 2034 death;
 
 - Original document and section — [`History/Reference/09-HISTORY-INTEGRATION-REGISTER.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Reference/09-HISTORY-INTEGRATION-REGISTER.md#L50-L50) · L50–50 · Halden Institute and Cindrix lineage — approved 2026-11-26
 - Original approval status — Open specifics after approved chronology
-- Owner decision — **Pending**
+- Owner decision — **Rejected** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Older reconciliation or roadmap summary adds no new narrative; controlling subject decisions govern, all original source text stays archived.
+- Current owning record — Archive only; original source retained.
 - Intended destination if approved — [History/GM-Classified/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md](../../History/GM-Classified/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md)
 - Decision scope and recommendation — Only the Still proposed/open clause where 05D has not settled it.
 
@@ -3259,7 +3455,9 @@ Exact dates and mechanics of the Mercer succession; Elias's proposed 2034 death;
 
 - Original document and section — [`History/Reference/09-HISTORY-INTEGRATION-REGISTER.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Reference/09-HISTORY-INTEGRATION-REGISTER.md#L57-L57) · L57–57 · Halden family and institutional leadership dossier — 2026-11-26
 - Original approval status — Provisional details within adopted working governance
-- Owner decision — **Pending**
+- Owner decision — **Rejected** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Older reconciliation or roadmap summary adds no new narrative; controlling subject decisions govern, all original source text stays archived.
+- Current owning record — Archive only; original source retained.
 - Intended destination if approved — [History/GM-Classified/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md](../../History/GM-Classified/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md)
 - Decision scope and recommendation — Only unresolved dates and biographies. Preserve the later governance decision.
 
@@ -3271,7 +3469,9 @@ Exact dates and mechanics of the Mercer succession; Elias's proposed 2034 death;
 
 - Original document and section — [`History/Reference/09-HISTORY-INTEGRATION-REGISTER.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Reference/09-HISTORY-INTEGRATION-REGISTER.md#L105-L105) · L105–105 · GE04.1 — Public global history draft, 2011–2019 — 2026-12-06
 - Original approval status — Ambiguous approval · owner adjudication required
-- Owner decision — **Pending**
+- Owner decision — **Rejected** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Older reconciliation or roadmap summary adds no new narrative; controlling subject decisions govern, all original source text stays archived.
+- Current owning record — Archive only; original source retained.
 - Intended destination if approved — [History/GM-Classified/Corporate History GM Companion.md](../../History/GM-Classified/Corporate%20History%20GM%20Companion.md)
 - Decision scope and recommendation — Only remaining proposed corporate details. Preserve approved 2011–2019 direction.
 
@@ -3283,7 +3483,9 @@ Corporate continuity is aligned to the approved 05A 2011–2019 framework: every
 
 - Original document and section — [`History/Reference/09-HISTORY-INTEGRATION-REGISTER.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Reference/09-HISTORY-INTEGRATION-REGISTER.md#L85-L99) · L85–99 · GE03-V01–V04 editorial verification and external factual reference register
 - Original approval status — Editorial verification record; real-event references
-- Owner decision — **Pending**
+- Owner decision — **Rejected** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Retain real-event citations and verification limitations in provenance; they are not fictional canon, and no additional real-event text is copied.
+- Current owning record — Archive only; original source retained.
 - Intended destination if approved — [History/Shared/01A-GLOBAL-EVENTS-IN-DEPTH.md](../../History/Shared/01A-GLOBAL-EVENTS-IN-DEPTH.md)
 - Decision scope and recommendation — Decide whether these real-event source citations and editorial dispositions are kept only here in the preserved original, or are added as an editorial source note for the real events they support. They substantiate real-world facts only. They are not fictional canon and change no approved History. Recommendation: keep them with the original unless Jay wants a citation note in the public histories.
 
@@ -3309,7 +3511,9 @@ All six real-event entries now have principal-event reference coverage. These re
 
 - Original document and section — [`History/Reference/09-HISTORY-INTEGRATION-REGISTER.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Reference/09-HISTORY-INTEGRATION-REGISTER.md#L101-L203) · L101–203 · GE04.1–GE04.10 research, editorial dispositions, factual references and limitations
 - Original approval status — Editorial verification record; real-event references
-- Owner decision — **Pending**
+- Owner decision — **Rejected** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Retain real-event citations and verification limitations in provenance; they are not fictional canon, and no additional real-event text is copied.
+- Current owning record — Archive only; original source retained.
 - Intended destination if approved — [History/Shared/01A-GLOBAL-EVENTS-IN-DEPTH.md](../../History/Shared/01A-GLOBAL-EVENTS-IN-DEPTH.md)
 - Decision scope and recommendation — Decide whether these real-event source citations and editorial dispositions are kept only here in the preserved original, or are added as an editorial source note for the real events they support. They substantiate real-world facts only. They are not fictional canon and change no approved History. Recommendation: keep them with the original unless Jay wants a citation note in the public histories.
 
@@ -3423,7 +3627,9 @@ The references establish the principal facts behind the public entries. The clos
 
 - Original document and section — [`History/Reference/09-HISTORY-INTEGRATION-REGISTER.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Reference/09-HISTORY-INTEGRATION-REGISTER.md#L229-L245) · L229–245 · GE05.7 — Real-world chronology and principal references
 - Original approval status — Editorial verification record; real-event references
-- Owner decision — **Pending**
+- Owner decision — **Rejected** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Retain real-event citations and verification limitations in provenance; they are not fictional canon, and no additional real-event text is copied.
+- Current owning record — Archive only; original source retained.
 - Intended destination if approved — [History/Shared/01A-GLOBAL-EVENTS-IN-DEPTH.md](../../History/Shared/01A-GLOBAL-EVENTS-IN-DEPTH.md)
 - Decision scope and recommendation — Decide whether these real-event source citations and editorial dispositions are kept only here in the preserved original, or are added as an editorial source note for the real events they support. They substantiate real-world facts only. They are not fictional canon and change no approved History. Recommendation: keep them with the original unless Jay wants a citation note in the public histories.
 
@@ -3455,7 +3661,9 @@ The following public historical events stand on their own. The existing Blackbox
 
 - Original document and section — [`History/Reference/PUBLICATION-QUOTATION-REGISTER.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Reference/PUBLICATION-QUOTATION-REGISTER.md#L17-L17) · L17–17 · Publication quotation register
 - Original approval status — Delegated draft; editorial approval pending
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve Q11 as an unattributed original Dead Zone cultural epigraph; no in-world speaker or publication placement invented.
+- Current owning record — [History/GM-Classified/Dead Zone History GM Companion.md](../../History/GM-Classified/Dead%20Zone%20History%20GM%20Companion.md)
 - Intended destination if approved — [History/GM-Classified/Dead Zone History GM Companion.md](../../History/GM-Classified/Dead%20Zone%20History%20GM%20Companion.md)
 - Decision scope and recommendation — Review Q11 wording and placement separately from approved quotations.
 
@@ -3471,7 +3679,9 @@ The following public historical events stand on their own. The existing Blackbox
 
 - Original document and section — [`History/Core/06-EVERYDAY-LIFE-AND-CULTURE.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Core/06-EVERYDAY-LIFE-AND-CULTURE.md#L15-L15) · L15–15 · News, entertainment and public memory
 - Original approval status — Proposed
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve the three fictional media concepts as in-world publications; names are working publication names pending collision review, not public knowledge of classified programs.
+- Current owning record — [History/Core/06A-EVERYDAY-LIFE-AND-CULTURE-IN-DEPTH.md](../../History/Core/06A-EVERYDAY-LIFE-AND-CULTURE-IN-DEPTH.md)
 - Intended destination if approved — [History/Core/06-EVERYDAY-LIFE-AND-CULTURE.md](../../History/Core/06-EVERYDAY-LIFE-AND-CULTURE.md)
 - Decision scope and recommendation — Fictional publications and media details only.
 
@@ -3493,7 +3703,9 @@ Original document-level statement · [`History/Core/06A-EVERYDAY-LIFE-AND-CULTUR
 
 - Original document and section — [`History/Core/06A-EVERYDAY-LIFE-AND-CULTURE-IN-DEPTH.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Core/06A-EVERYDAY-LIFE-AND-CULTURE-IN-DEPTH.md#L34-L49) · L34–49 · The weekly rhythm
 - Original approval status — Expanded draft · Proposed additions
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve household financial and practical-resource context qualitatively, not numeric distributions or mechanical wealth values.
+- Current owning record — [History/Core/06A-EVERYDAY-LIFE-AND-CULTURE-IN-DEPTH.md](../../History/Core/06A-EVERYDAY-LIFE-AND-CULTURE-IN-DEPTH.md)
 - Intended destination if approved — [History/Core/06A-EVERYDAY-LIFE-AND-CULTURE-IN-DEPTH.md](../../History/Core/06A-EVERYDAY-LIFE-AND-CULTURE-IN-DEPTH.md)
 - Decision scope and recommendation — The additions named on line 374 only. Preserve established real culture and approved historical anchors.
 
@@ -3520,7 +3732,9 @@ The 2026 household worries about rent or mortgage payments, food prices, childca
 
 - Original document and section — [`History/Core/06A-EVERYDAY-LIFE-AND-CULTURE-IN-DEPTH.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Core/06A-EVERYDAY-LIFE-AND-CULTURE-IN-DEPTH.md#L61-L63) · L61–63 · Trades and repair
 - Original approval status — Expanded draft · Proposed additions
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve repair-culture audience and role of Repair Commons with fictional-name review retained.
+- Current owning record — [History/Core/06A-EVERYDAY-LIFE-AND-CULTURE-IN-DEPTH.md](../../History/Core/06A-EVERYDAY-LIFE-AND-CULTURE-IN-DEPTH.md)
 - Intended destination if approved — [History/Core/06A-EVERYDAY-LIFE-AND-CULTURE-IN-DEPTH.md](../../History/Core/06A-EVERYDAY-LIFE-AND-CULTURE-IN-DEPTH.md)
 - Decision scope and recommendation — The additions named on line 374 only. Preserve established real culture and approved historical anchors.
 
@@ -3534,7 +3748,9 @@ The skilled trades are in demand and short of people. Electricians, line workers
 
 - Original document and section — [`History/Core/06A-EVERYDAY-LIFE-AND-CULTURE-IN-DEPTH.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Core/06A-EVERYDAY-LIFE-AND-CULTURE-IN-DEPTH.md#L97-L105) · L97–105 · Fictional media (proposed, pending collision checks)
 - Original approval status — Expanded draft · Proposed additions
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve public documentary/podcast culture and fictional media concepts; no classified program confirmation, names subject to collision review.
+- Current owning record — [History/Core/06A-EVERYDAY-LIFE-AND-CULTURE-IN-DEPTH.md](../../History/Core/06A-EVERYDAY-LIFE-AND-CULTURE-IN-DEPTH.md)
 - Intended destination if approved — [History/Core/06A-EVERYDAY-LIFE-AND-CULTURE-IN-DEPTH.md](../../History/Core/06A-EVERYDAY-LIFE-AND-CULTURE-IN-DEPTH.md)
 - Decision scope and recommendation — The additions named on line 374 only. Preserve established real culture and approved historical anchors.
 
@@ -3554,7 +3770,9 @@ Real-world films, books, music, games and sports provide the backdrop. People st
 
 - Original document and section — [`History/Core/06A-EVERYDAY-LIFE-AND-CULTURE-IN-DEPTH.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Core/06A-EVERYDAY-LIFE-AND-CULTURE-IN-DEPTH.md#L150-L258) · L150–258 · Part VI-A — Childhood and education
 - Original approval status — Expanded draft · Proposed additions
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve everyday childhood, education, health, food, travel and civic life as descriptive setting context, not new rules or regional stereotypes.
+- Current owning record — [History/Core/06A-EVERYDAY-LIFE-AND-CULTURE-IN-DEPTH.md](../../History/Core/06A-EVERYDAY-LIFE-AND-CULTURE-IN-DEPTH.md)
 - Intended destination if approved — [History/Core/06A-EVERYDAY-LIFE-AND-CULTURE-IN-DEPTH.md](../../History/Core/06A-EVERYDAY-LIFE-AND-CULTURE-IN-DEPTH.md)
 - Decision scope and recommendation — The additions named on line 374 only. Preserve established real culture and approved historical anchors.
 
@@ -3674,7 +3892,9 @@ Life follows a calendar of school terms, holidays, harvests, hunting seasons, ta
 
 - Original document and section — [`History/Core/06A-EVERYDAY-LIFE-AND-CULTURE-IN-DEPTH.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Core/06A-EVERYDAY-LIFE-AND-CULTURE-IN-DEPTH.md#L259-L275) · L259–275 · Seasons and calendar
 - Original approval status — Expanded draft · Proposed additions
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve Heritage public open days and fictional scandal slang; only vague unverified Blackbox references, no public 1991/2017 classified event knowledge.
+- Current owning record — [History/Core/06A-EVERYDAY-LIFE-AND-CULTURE-IN-DEPTH.md](../../History/Core/06A-EVERYDAY-LIFE-AND-CULTURE-IN-DEPTH.md)
 - Intended destination if approved — [History/Core/06A-EVERYDAY-LIFE-AND-CULTURE-IN-DEPTH.md](../../History/Core/06A-EVERYDAY-LIFE-AND-CULTURE-IN-DEPTH.md)
 - Decision scope and recommendation — The additions named on line 374 only. Preserve established real culture and approved historical anchors.
 
@@ -3702,7 +3922,9 @@ Most people never say "Blackbox" at all. When they do, it is often a joke: a los
 
 - Original document and section — [`History/Core/06A-EVERYDAY-LIFE-AND-CULTURE-IN-DEPTH.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Core/06A-EVERYDAY-LIFE-AND-CULTURE-IN-DEPTH.md#L277-L366) · L277–366 · Attitudes toward institutions
 - Original approval status — Expanded draft · Proposed additions
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve regional day-in-life examples and artifacts as illustrative, with current Ruth Harless and Helen Stallard names; no fixed teenager NPC or future outcomes.
+- Current owning record — [History/Core/06A-EVERYDAY-LIFE-AND-CULTURE-IN-DEPTH.md](../../History/Core/06A-EVERYDAY-LIFE-AND-CULTURE-IN-DEPTH.md)
 - Intended destination if approved — [History/Core/06A-EVERYDAY-LIFE-AND-CULTURE-IN-DEPTH.md](../../History/Core/06A-EVERYDAY-LIFE-AND-CULTURE-IN-DEPTH.md)
 - Decision scope and recommendation — The additions named on line 374 only. Preserve established real culture and approved historical anchors.
 
@@ -3803,7 +4025,9 @@ Each can reveal history without requiring a conspiracy.
 
 - Original document and section — [`History/Core/06A-EVERYDAY-LIFE-AND-CULTURE-IN-DEPTH.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Core/06A-EVERYDAY-LIFE-AND-CULTURE-IN-DEPTH.md#L374-L374) · L374–374 · Reconciliation register for this draft
 - Original approval status — Expanded draft · Proposed additions
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Scoped approval of the narrative additions above; no mechanical tables or fixed future events, no name clearance claim.
+- Current owning record — [History/Core/06A-EVERYDAY-LIFE-AND-CULTURE-IN-DEPTH.md](../../History/Core/06A-EVERYDAY-LIFE-AND-CULTURE-IN-DEPTH.md)
 - Intended destination if approved — [History/Core/06A-EVERYDAY-LIFE-AND-CULTURE-IN-DEPTH.md](../../History/Core/06A-EVERYDAY-LIFE-AND-CULTURE-IN-DEPTH.md)
 - Decision scope and recommendation — The additions named on line 374 only. Preserve established real culture and approved historical anchors.
 
@@ -3825,7 +4049,9 @@ Original document-level statement · [`History/Shared/01A-GLOBAL-EVENTS-IN-DEPTH
 
 - Original document and section — [`History/Shared/01A-GLOBAL-EVENTS-IN-DEPTH.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Shared/01A-GLOBAL-EVENTS-IN-DEPTH.md#L12-L33) · L12–33 · How to read this history
 - Original approval status — Expanded draft · Proposed additions
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve continuity-versus-accountability as historical framing, not a universal secret cause.
+- Current owning record — [History/Shared/01A-GLOBAL-EVENTS-IN-DEPTH.md](../../History/Shared/01A-GLOBAL-EVENTS-IN-DEPTH.md)
 - Intended destination if approved — [History/Shared/01A-GLOBAL-EVENTS-IN-DEPTH.md](../../History/Shared/01A-GLOBAL-EVENTS-IN-DEPTH.md)
 - Decision scope and recommendation — Only line 406’s proposed framing, testimony, local echoes, continuing memory and 2026 table.
 
@@ -3858,7 +4084,9 @@ Public knowledge in 2026 includes documented contractor misconduct, hearings, pu
 
 - Original document and section — [`History/Shared/01A-GLOBAL-EVENTS-IN-DEPTH.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Shared/01A-GLOBAL-EVENTS-IN-DEPTH.md#L92-L132) · L92–132 · 1991 — The Soviet dissolution (real)
 - Original approval status — Expanded draft · Proposed additions
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve fictional local memory and relay-exercise testimony as context; real events remain factual and classified 1991 activation is not public.
+- Current owning record — [History/Shared/01A-GLOBAL-EVENTS-IN-DEPTH.md](../../History/Shared/01A-GLOBAL-EVENTS-IN-DEPTH.md)
 - Intended destination if approved — [History/Shared/01A-GLOBAL-EVENTS-IN-DEPTH.md](../../History/Shared/01A-GLOBAL-EVENTS-IN-DEPTH.md)
 - Decision scope and recommendation — Only line 406’s proposed framing, testimony, local echoes, continuing memory and 2026 table.
 
@@ -3910,7 +4138,9 @@ Legislators, inspectors and civil-liberties groups raise concerns about procurem
 
 - Original document and section — [`History/Shared/01A-GLOBAL-EVENTS-IN-DEPTH.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Shared/01A-GLOBAL-EVENTS-IN-DEPTH.md#L141-L153) · L141–153 · 1998 — The Port Meridian Contract Dispute (fictional)
 - Original approval status — Expanded draft · Proposed additions
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve the public Port Meridian terminals and continuing memory, under the adopted places dossier.
+- Current owning record — [History/Shared/01A-GLOBAL-EVENTS-IN-DEPTH.md](../../History/Shared/01A-GLOBAL-EVENTS-IN-DEPTH.md)
 - Intended destination if approved — [History/Shared/01A-GLOBAL-EVENTS-IN-DEPTH.md](../../History/Shared/01A-GLOBAL-EVENTS-IN-DEPTH.md)
 - Decision scope and recommendation — Only line 406’s proposed framing, testimony, local echoes, continuing memory and 2026 table.
 
@@ -3934,7 +4164,9 @@ Commercial specialists participate through ordinary contracts. Supporters cite Y
 
 - Original document and section — [`History/Shared/01A-GLOBAL-EVENTS-IN-DEPTH.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Shared/01A-GLOBAL-EVENTS-IN-DEPTH.md#L175-L195) · L175–195 · 2004 — The Indian Ocean tsunami (real) and the Meridian Accords (fictional)
 - Original approval status — Expanded draft · Proposed additions
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve fictional Meridian-era testimony and local-echo framing, without linking real disaster causation to fiction or disclosing classified annexes.
+- Current owning record — [History/Shared/01A-GLOBAL-EVENTS-IN-DEPTH.md](../../History/Shared/01A-GLOBAL-EVENTS-IN-DEPTH.md)
 - Intended destination if approved — [History/Shared/01A-GLOBAL-EVENTS-IN-DEPTH.md](../../History/Shared/01A-GLOBAL-EVENTS-IN-DEPTH.md)
 - Decision scope and recommendation — Only line 406’s proposed framing, testimony, local echoes, continuing memory and 2026 table.
 
@@ -3966,7 +4198,9 @@ The fictional Domestic Reservations Debate of 2004–2005 examined the limits of
 
 - Original document and section — [`History/Shared/01A-GLOBAL-EVENTS-IN-DEPTH.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Shared/01A-GLOBAL-EVENTS-IN-DEPTH.md#L197-L401) · L197–401 · 2007–2009 — The global financial crisis (real)
 - Original approval status — Expanded draft · Proposed additions
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve fictional public perspectives, continuing local memory and 2026 contextual table to the extent date-appropriate; real-event facts and prior disclosures unchanged.
+- Current owning record — [History/Shared/01A-GLOBAL-EVENTS-IN-DEPTH.md](../../History/Shared/01A-GLOBAL-EVENTS-IN-DEPTH.md)
 - Intended destination if approved — [History/Shared/01A-GLOBAL-EVENTS-IN-DEPTH.md](../../History/Shared/01A-GLOBAL-EVENTS-IN-DEPTH.md)
 - Decision scope and recommendation — Only line 406’s proposed framing, testimony, local echoes, continuing memory and 2026 table.
 
@@ -4182,7 +4416,9 @@ GMs should keep the fiction firewall intact at the table: real tragedies are hon
 
 - Original document and section — [`History/Shared/01A-GLOBAL-EVENTS-IN-DEPTH.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Shared/01A-GLOBAL-EVENTS-IN-DEPTH.md#L406-L406) · L406–406 · Reconciliation register for this draft
 - Original approval status — Expanded draft · Proposed additions
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve the named editorial framing, living witnesses, public local echoes and contextual table only; no real-event attribution or later-era foreknowledge.
+- Current owning record — [History/Shared/01A-GLOBAL-EVENTS-IN-DEPTH.md](../../History/Shared/01A-GLOBAL-EVENTS-IN-DEPTH.md)
 - Intended destination if approved — [History/Shared/01A-GLOBAL-EVENTS-IN-DEPTH.md](../../History/Shared/01A-GLOBAL-EVENTS-IN-DEPTH.md)
 - Decision scope and recommendation — Only line 406’s proposed framing, testimony, local echoes, continuing memory and 2026 table.
 
@@ -4204,8 +4440,10 @@ Original document-level statement · [`History/Shared/02A-NOTABLE-PEOPLE-IN-DEPT
 
 - Original document and section — [`History/Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md#L48-L66) · L48–66 · Nadia Serrano — the Harrowgate whistleblower
 - Original approval status — Expanded draft · Proposed additions
-- Owner decision — **Pending**
-- Intended destination if approved — [History/Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md](../../History/Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md)
+- Owner decision — **Approved** · 2026-12-18 · Prior approval verified; existing approval preserved
+- Decision scope — All previously proposed public biographies and geography in the combined People and Places manuscript were expressly owner-approved 17 December. Use the current edited text, aliases and firewall; no duplicate or superseded wording.
+- Current owning record — [History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md](../../History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md)
+- Intended destination if approved — [History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md](../../History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md)
 - Decision scope and recommendation — Only the background details and hooks identified at line 313. Keep established public identities, Mercer dates and W-01–04 changes.
 
 ~~~~text
@@ -4234,8 +4472,10 @@ Original document-level statement · [`History/Shared/02A-NOTABLE-PEOPLE-IN-DEPT
 
 - Original document and section — [`History/Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md#L68-L86) · L68–86 · Elias Ward — the careful journalist
 - Original approval status — Expanded draft · Proposed additions
-- Owner decision — **Pending**
-- Intended destination if approved — [History/Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md](../../History/Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md)
+- Owner decision — **Approved** · 2026-12-18 · Prior approval verified; existing approval preserved
+- Decision scope — All previously proposed public biographies and geography in the combined People and Places manuscript were expressly owner-approved 17 December. Use the current edited text, aliases and firewall; no duplicate or superseded wording.
+- Current owning record — [History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md](../../History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md)
+- Intended destination if approved — [History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md](../../History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md)
 - Decision scope and recommendation — Only the background details and hooks identified at line 313. Keep established public identities, Mercer dates and W-01–04 changes.
 
 ~~~~text
@@ -4264,8 +4504,10 @@ Original document-level statement · [`History/Shared/02A-NOTABLE-PEOPLE-IN-DEPT
 
 - Original document and section — [`History/Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md#L88-L104) · L88–104 · Martin Kessler — the guarded official
 - Original approval status — Expanded draft · Proposed additions
-- Owner decision — **Pending**
-- Intended destination if approved — [History/Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md](../../History/Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md)
+- Owner decision — **Approved** · 2026-12-18 · Prior approval verified; existing approval preserved
+- Decision scope — All previously proposed public biographies and geography in the combined People and Places manuscript were expressly owner-approved 17 December. Use the current edited text, aliases and firewall; no duplicate or superseded wording.
+- Current owning record — [History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md](../../History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md)
+- Intended destination if approved — [History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md](../../History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md)
 - Decision scope and recommendation — Only the background details and hooks identified at line 313. Keep established public identities, Mercer dates and W-01–04 changes.
 
 ~~~~text
@@ -4292,8 +4534,10 @@ Original document-level statement · [`History/Shared/02A-NOTABLE-PEOPLE-IN-DEPT
 
 - Original document and section — [`History/Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md#L106-L124) · L106–124 · Leena Okafor — the reformer of records
 - Original approval status — Expanded draft · Proposed additions
-- Owner decision — **Pending**
-- Intended destination if approved — [History/Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md](../../History/Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md)
+- Owner decision — **Approved** · 2026-12-18 · Prior approval verified; existing approval preserved
+- Decision scope — All previously proposed public biographies and geography in the combined People and Places manuscript were expressly owner-approved 17 December. Use the current edited text, aliases and firewall; no duplicate or superseded wording.
+- Current owning record — [History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md](../../History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md)
+- Intended destination if approved — [History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md](../../History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md)
 - Decision scope and recommendation — Only the background details and hooks identified at line 313. Keep established public identities, Mercer dates and W-01–04 changes.
 
 ~~~~text
@@ -4322,8 +4566,10 @@ Original document-level statement · [`History/Shared/02A-NOTABLE-PEOPLE-IN-DEPT
 
 - Original document and section — [`History/Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md#L126-L142) · L126–142 · Daniel Rusk — the voice of the docks
 - Original approval status — Expanded draft · Proposed additions
-- Owner decision — **Pending**
-- Intended destination if approved — [History/Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md](../../History/Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md)
+- Owner decision — **Approved** · 2026-12-18 · Prior approval verified; existing approval preserved
+- Decision scope — All previously proposed public biographies and geography in the combined People and Places manuscript were expressly owner-approved 17 December. Use the current edited text, aliases and firewall; no duplicate or superseded wording.
+- Current owning record — [History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md](../../History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md)
+- Intended destination if approved — [History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md](../../History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md)
 - Decision scope and recommendation — Only the background details and hooks identified at line 313. Keep established public identities, Mercer dates and W-01–04 changes.
 
 ~~~~text
@@ -4350,8 +4596,10 @@ Original document-level statement · [`History/Shared/02A-NOTABLE-PEOPLE-IN-DEPT
 
 - Original document and section — [`History/Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md#L144-L160) · L144–160 · Dr. Amara Bell — the logistics scholar
 - Original approval status — Expanded draft · Proposed additions
-- Owner decision — **Pending**
-- Intended destination if approved — [History/Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md](../../History/Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md)
+- Owner decision — **Approved** · 2026-12-18 · Prior approval verified; existing approval preserved
+- Decision scope — All previously proposed public biographies and geography in the combined People and Places manuscript were expressly owner-approved 17 December. Use the current edited text, aliases and firewall; no duplicate or superseded wording.
+- Current owning record — [History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md](../../History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md)
+- Intended destination if approved — [History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md](../../History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md)
 - Decision scope and recommendation — Only the background details and hooks identified at line 313. Keep established public identities, Mercer dates and W-01–04 changes.
 
 ~~~~text
@@ -4378,8 +4626,10 @@ Original document-level statement · [`History/Shared/02A-NOTABLE-PEOPLE-IN-DEPT
 
 - Original document and section — [`History/Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md#L162-L178) · L162–178 · Rina Mercado — the Philippine investigator
 - Original approval status — Expanded draft · Proposed additions
-- Owner decision — **Pending**
-- Intended destination if approved — [History/Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md](../../History/Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md)
+- Owner decision — **Approved** · 2026-12-18 · Prior approval verified; existing approval preserved
+- Decision scope — All previously proposed public biographies and geography in the combined People and Places manuscript were expressly owner-approved 17 December. Use the current edited text, aliases and firewall; no duplicate or superseded wording.
+- Current owning record — [History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md](../../History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md)
+- Intended destination if approved — [History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md](../../History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md)
 - Decision scope and recommendation — Only the background details and hooks identified at line 313. Keep established public identities, Mercer dates and W-01–04 changes.
 
 ~~~~text
@@ -4406,8 +4656,10 @@ Original document-level statement · [`History/Shared/02A-NOTABLE-PEOPLE-IN-DEPT
 
 - Original document and section — [`History/Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md#L180-L196) · L180–196 · Adewale Bako — the engineer of repair
 - Original approval status — Expanded draft · Proposed additions
-- Owner decision — **Pending**
-- Intended destination if approved — [History/Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md](../../History/Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md)
+- Owner decision — **Approved** · 2026-12-18 · Prior approval verified; existing approval preserved
+- Decision scope — All previously proposed public biographies and geography in the combined People and Places manuscript were expressly owner-approved 17 December. Use the current edited text, aliases and firewall; no duplicate or superseded wording.
+- Current owning record — [History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md](../../History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md)
+- Intended destination if approved — [History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md](../../History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md)
 - Decision scope and recommendation — Only the background details and hooks identified at line 313. Keep established public identities, Mercer dates and W-01–04 changes.
 
 ~~~~text
@@ -4434,8 +4686,10 @@ Original document-level statement · [`History/Shared/02A-NOTABLE-PEOPLE-IN-DEPT
 
 - Original document and section — [`History/Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md#L198-L216) · L198–216 · Yuki Tanabe — the teacher of signals
 - Original approval status — Expanded draft · Proposed additions
-- Owner decision — **Pending**
-- Intended destination if approved — [History/Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md](../../History/Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md)
+- Owner decision — **Approved** · 2026-12-18 · Prior approval verified; existing approval preserved
+- Decision scope — All previously proposed public biographies and geography in the combined People and Places manuscript were expressly owner-approved 17 December. Use the current edited text, aliases and firewall; no duplicate or superseded wording.
+- Current owning record — [History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md](../../History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md)
+- Intended destination if approved — [History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md](../../History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md)
 - Decision scope and recommendation — Only the background details and hooks identified at line 313. Keep established public identities, Mercer dates and W-01–04 changes.
 
 ~~~~text
@@ -4464,8 +4718,10 @@ Original document-level statement · [`History/Shared/02A-NOTABLE-PEOPLE-IN-DEPT
 
 - Original document and section — [`History/Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md#L220-L279) · L220–279 · Elias Mercer — founder of Heritage Ranch
 - Original approval status — Expanded draft · Proposed additions
-- Owner decision — **Pending**
-- Intended destination if approved — [History/Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md](../../History/Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md)
+- Owner decision — **Approved** · 2026-12-18 · Prior approval verified; existing approval preserved
+- Decision scope — All previously proposed public biographies and geography in the combined People and Places manuscript were expressly owner-approved 17 December. Use the current edited text, aliases and firewall; no duplicate or superseded wording.
+- Current owning record — [History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md](../../History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md)
+- Intended destination if approved — [History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md](../../History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md)
 - Decision scope and recommendation — Only the background details and hooks identified at line 313. Keep established public identities, Mercer dates and W-01–04 changes.
 
 ~~~~text
@@ -4535,8 +4791,10 @@ Valdez is a county-level emergency-management specialist and regular regional co
 
 - Original document and section — [`History/Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md#L281-L307) · L281–307 · Part IV — Figures from the Core world foundation
 - Original approval status — Expanded draft · Proposed additions
-- Owner decision — **Pending**
-- Intended destination if approved — [History/Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md](../../History/Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md)
+- Owner decision — **Approved** · 2026-12-18 · Prior approval verified; existing approval preserved
+- Decision scope — All previously proposed public biographies and geography in the combined People and Places manuscript were expressly owner-approved 17 December. Use the current edited text, aliases and firewall; no duplicate or superseded wording.
+- Current owning record — [History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md](../../History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md)
+- Intended destination if approved — [History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md](../../History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md)
 - Decision scope and recommendation — Only the background details and hooks identified at line 313. Keep established public identities, Mercer dates and W-01–04 changes.
 
 ~~~~text
@@ -4573,8 +4831,10 @@ The Core world and campaign foundation notes propose several other recurring fig
 
 - Original document and section — [`History/Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md#L313-L313) · L313–313 · Reconciliation register for this draft
 - Original approval status — Expanded draft · Proposed additions
-- Owner decision — **Pending**
-- Intended destination if approved — [History/Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md](../../History/Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md)
+- Owner decision — **Approved** · 2026-12-18 · Prior approval verified; existing approval preserved
+- Decision scope — All previously proposed public biographies and geography in the combined People and Places manuscript were expressly owner-approved 17 December. Use the current edited text, aliases and firewall; no duplicate or superseded wording.
+- Current owning record — [History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md](../../History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md)
+- Intended destination if approved — [History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md](../../History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md)
 - Decision scope and recommendation — Only the background details and hooks identified at line 313. Keep established public identities, Mercer dates and W-01–04 changes.
 
 ~~~~text
@@ -4595,7 +4855,9 @@ Original document-level statement · [`History/Shared/03A-CONFLICTS-AND-INCIDENT
 
 - Original document and section — [`History/Shared/03A-CONFLICTS-AND-INCIDENTS-IN-DEPTH.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Shared/03A-CONFLICTS-AND-INCIDENTS-IN-DEPTH.md#L42-L58) · L42–58 · The Continuity and Custody Schism, 1970s (fictional, partly public)
 - Original approval status — Expanded draft · Proposed additions
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve public historical competing views and memoirs/abstracts as fictional records; classified technical conclusions remain restricted.
+- Current owning record — [History/Shared/03A-CONFLICTS-AND-INCIDENTS-IN-DEPTH.md](../../History/Shared/03A-CONFLICTS-AND-INCIDENTS-IN-DEPTH.md)
 - Intended destination if approved — [History/Shared/03A-CONFLICTS-AND-INCIDENTS-IN-DEPTH.md](../../History/Shared/03A-CONFLICTS-AND-INCIDENTS-IN-DEPTH.md)
 - Decision scope and recommendation — Only the line 397 additions, including competing accounts. Preserve established events, dates and public outcomes.
 
@@ -4623,7 +4885,9 @@ Original document-level statement · [`History/Shared/03A-CONFLICTS-AND-INCIDENT
 
 - Original document and section — [`History/Shared/03A-CONFLICTS-AND-INCIDENTS-IN-DEPTH.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Shared/03A-CONFLICTS-AND-INCIDENTS-IN-DEPTH.md#L62-L113) · L62–113 · The Civilian Boundary Debate, 1996–1997 (fictional)
 - Original approval status — Expanded draft · Proposed additions
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve public Civilian Boundary debate and Port Meridian timeline, competing accounts and Ward's reporting; no new private culpability.
+- Current owning record — [History/Shared/03A-CONFLICTS-AND-INCIDENTS-IN-DEPTH.md](../../History/Shared/03A-CONFLICTS-AND-INCIDENTS-IN-DEPTH.md)
 - Intended destination if approved — [History/Shared/03A-CONFLICTS-AND-INCIDENTS-IN-DEPTH.md](../../History/Shared/03A-CONFLICTS-AND-INCIDENTS-IN-DEPTH.md)
 - Decision scope and recommendation — Only the line 397 additions, including competing accounts. Preserve established events, dates and public outcomes.
 
@@ -4686,7 +4950,9 @@ Original document-level statement · [`History/Shared/03A-CONFLICTS-AND-INCIDENT
 
 - Original document and section — [`History/Shared/03A-CONFLICTS-AND-INCIDENTS-IN-DEPTH.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Shared/03A-CONFLICTS-AND-INCIDENTS-IN-DEPTH.md#L117-L163) · L117–163 · The Meridian Accords jurisdiction debate, 2004–2006 (fictional)
 - Original approval status — Expanded draft · Proposed additions
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve the Auditable Logistics campaign name and public advocacy history; no classified annex terms disclosed.
+- Current owning record — [History/Shared/03A-CONFLICTS-AND-INCIDENTS-IN-DEPTH.md](../../History/Shared/03A-CONFLICTS-AND-INCIDENTS-IN-DEPTH.md)
 - Intended destination if approved — [History/Shared/03A-CONFLICTS-AND-INCIDENTS-IN-DEPTH.md](../../History/Shared/03A-CONFLICTS-AND-INCIDENTS-IN-DEPTH.md)
 - Decision scope and recommendation — Only the line 397 additions, including competing accounts. Preserve established events, dates and public outcomes.
 
@@ -4744,7 +5010,9 @@ Original document-level statement · [`History/Shared/03A-CONFLICTS-AND-INCIDENT
 
 - Original document and section — [`History/Shared/03A-CONFLICTS-AND-INCIDENTS-IN-DEPTH.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Shared/03A-CONFLICTS-AND-INCIDENTS-IN-DEPTH.md#L167-L242) · L167–242 · The Cascadia Continuity Review, 2012 (fictional)
 - Original approval status — Expanded draft · Proposed additions
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve Cascadia civic and tribal participation and public chronology, with independent local agency.
+- Current owning record — [History/Shared/03A-CONFLICTS-AND-INCIDENTS-IN-DEPTH.md](../../History/Shared/03A-CONFLICTS-AND-INCIDENTS-IN-DEPTH.md)
 - Intended destination if approved — [History/Shared/03A-CONFLICTS-AND-INCIDENTS-IN-DEPTH.md](../../History/Shared/03A-CONFLICTS-AND-INCIDENTS-IN-DEPTH.md)
 - Decision scope and recommendation — Only the line 397 additions, including competing accounts. Preserve established events, dates and public outcomes.
 
@@ -4831,7 +5099,9 @@ Public discussion continues about accountability, records preservation and conti
 
 - Original document and section — [`History/Shared/03A-CONFLICTS-AND-INCIDENTS-IN-DEPTH.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Shared/03A-CONFLICTS-AND-INCIDENTS-IN-DEPTH.md#L246-L304) · L246–304 · The Strait Lantern Disruption, 2022 (fictional)
 - Original approval status — Expanded draft · Proposed additions
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve public Strait Lantern memory and Harrowgate/Greybridge competing accounts; avoid asserting unproved allegations as facts.
+- Current owning record — [History/Shared/03A-CONFLICTS-AND-INCIDENTS-IN-DEPTH.md](../../History/Shared/03A-CONFLICTS-AND-INCIDENTS-IN-DEPTH.md)
 - Intended destination if approved — [History/Shared/03A-CONFLICTS-AND-INCIDENTS-IN-DEPTH.md](../../History/Shared/03A-CONFLICTS-AND-INCIDENTS-IN-DEPTH.md)
 - Decision scope and recommendation — Only the line 397 additions, including competing accounts. Preserve established events, dates and public outcomes.
 
@@ -4901,7 +5171,9 @@ Public discussion continues about accountability, records preservation and conti
 
 - Original document and section — [`History/Shared/03A-CONFLICTS-AND-INCIDENTS-IN-DEPTH.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Shared/03A-CONFLICTS-AND-INCIDENTS-IN-DEPTH.md#L308-L365) · L308–365 · The road and boundary dispute, 2016–2019 (fictional)
 - Original approval status — Expanded draft · Proposed additions
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve public Heritage access/boundary dispute accounts, with no future-era information or predetermined culpability.
+- Current owning record — [History/Shared/03A-CONFLICTS-AND-INCIDENTS-IN-DEPTH.md](../../History/Shared/03A-CONFLICTS-AND-INCIDENTS-IN-DEPTH.md)
 - Intended destination if approved — [History/Shared/03A-CONFLICTS-AND-INCIDENTS-IN-DEPTH.md](../../History/Shared/03A-CONFLICTS-AND-INCIDENTS-IN-DEPTH.md)
 - Decision scope and recommendation — Only the line 397 additions, including competing accounts. Preserve established events, dates and public outcomes.
 
@@ -4970,7 +5242,9 @@ Across every entry, the same six fault lines repeat. They are listed in the Core
 
 - Original document and section — [`History/Shared/03A-CONFLICTS-AND-INCIDENTS-IN-DEPTH.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Shared/03A-CONFLICTS-AND-INCIDENTS-IN-DEPTH.md#L367-L391) · L367–391 · Chronology at a glance
 - Original approval status — Expanded draft · Proposed additions
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve supporting chronology table within existing dates; no new dates outside approved scope.
+- Current owning record — [History/Shared/03A-CONFLICTS-AND-INCIDENTS-IN-DEPTH.md](../../History/Shared/03A-CONFLICTS-AND-INCIDENTS-IN-DEPTH.md)
 - Intended destination if approved — [History/Shared/03A-CONFLICTS-AND-INCIDENTS-IN-DEPTH.md](../../History/Shared/03A-CONFLICTS-AND-INCIDENTS-IN-DEPTH.md)
 - Decision scope and recommendation — Only the line 397 additions, including competing accounts. Preserve established events, dates and public outcomes.
 
@@ -5006,7 +5280,9 @@ Across every entry, the same six fault lines repeat. They are listed in the Core
 
 - Original document and section — [`History/Shared/03A-CONFLICTS-AND-INCIDENTS-IN-DEPTH.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Shared/03A-CONFLICTS-AND-INCIDENTS-IN-DEPTH.md#L397-L397) · L397–397 · Reconciliation register for this draft
 - Original approval status — Expanded draft · Proposed additions
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Apply approval only to listed public additions, not anonymous rumors or broader manuscript.
+- Current owning record — [History/Shared/03A-CONFLICTS-AND-INCIDENTS-IN-DEPTH.md](../../History/Shared/03A-CONFLICTS-AND-INCIDENTS-IN-DEPTH.md)
 - Intended destination if approved — [History/Shared/03A-CONFLICTS-AND-INCIDENTS-IN-DEPTH.md](../../History/Shared/03A-CONFLICTS-AND-INCIDENTS-IN-DEPTH.md)
 - Decision scope and recommendation — Only the line 397 additions, including competing accounts. Preserve established events, dates and public outcomes.
 
@@ -5028,8 +5304,10 @@ Original document-level statement · [`History/Shared/04A-HISTORICAL-LOCATIONS-I
 
 - Original document and section — [`History/Shared/04A-HISTORICAL-LOCATIONS-IN-DEPTH.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Shared/04A-HISTORICAL-LOCATIONS-IN-DEPTH.md#L35-L97) · L35–97 · Washington, D.C., United States — the Oversight Corridor
 - Original approval status — Expanded draft · Proposed additions
-- Owner decision — **Pending**
-- Intended destination if approved — [History/Shared/04A-HISTORICAL-LOCATIONS-IN-DEPTH.md](../../History/Shared/04A-HISTORICAL-LOCATIONS-IN-DEPTH.md)
+- Owner decision — **Approved** · 2026-12-18 · Prior approval verified; existing approval preserved
+- Decision scope — All previously proposed public biographies and geography in the combined People and Places manuscript were expressly owner-approved 17 December. Use the current edited text, aliases and firewall; no duplicate or superseded wording.
+- Current owning record — [History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md](../../History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md)
+- Intended destination if approved — [History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md](../../History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md)
 - Decision scope and recommendation — Review the line 303 placements, incidents and dependency notes only. Preserve existing settlements, public facts and names.
 
 ~~~~text
@@ -5102,8 +5380,10 @@ Original document-level statement · [`History/Shared/04A-HISTORICAL-LOCATIONS-I
 
 - Original document and section — [`History/Shared/04A-HISTORICAL-LOCATIONS-IN-DEPTH.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Shared/04A-HISTORICAL-LOCATIONS-IN-DEPTH.md#L99-L146) · L99–146 · Pittsburgh, Pennsylvania, United States — the River Exchange
 - Original approval status — Expanded draft · Proposed additions
-- Owner decision — **Pending**
-- Intended destination if approved — [History/Shared/04A-HISTORICAL-LOCATIONS-IN-DEPTH.md](../../History/Shared/04A-HISTORICAL-LOCATIONS-IN-DEPTH.md)
+- Owner decision — **Approved** · 2026-12-18 · Prior approval verified; existing approval preserved
+- Decision scope — All previously proposed public biographies and geography in the combined People and Places manuscript were expressly owner-approved 17 December. Use the current edited text, aliases and firewall; no duplicate or superseded wording.
+- Current owning record — [History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md](../../History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md)
+- Intended destination if approved — [History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md](../../History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md)
 - Decision scope and recommendation — Review the line 303 placements, incidents and dependency notes only. Preserve existing settlements, public facts and names.
 
 ~~~~text
@@ -5161,8 +5441,10 @@ Original document-level statement · [`History/Shared/04A-HISTORICAL-LOCATIONS-I
 
 - Original document and section — [`History/Shared/04A-HISTORICAL-LOCATIONS-IN-DEPTH.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Shared/04A-HISTORICAL-LOCATIONS-IN-DEPTH.md#L152-L182) · L152–182 · Port Meridian
 - Original approval status — Expanded draft · Proposed additions
-- Owner decision — **Pending**
-- Intended destination if approved — [History/Shared/04A-HISTORICAL-LOCATIONS-IN-DEPTH.md](../../History/Shared/04A-HISTORICAL-LOCATIONS-IN-DEPTH.md)
+- Owner decision — **Approved** · 2026-12-18 · Prior approval verified; existing approval preserved
+- Decision scope — All previously proposed public biographies and geography in the combined People and Places manuscript were expressly owner-approved 17 December. Use the current edited text, aliases and firewall; no duplicate or superseded wording.
+- Current owning record — [History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md](../../History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md)
+- Intended destination if approved — [History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md](../../History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md)
 - Decision scope and recommendation — Review the line 303 placements, incidents and dependency notes only. Preserve existing settlements, public facts and names.
 
 ~~~~text
@@ -5203,8 +5485,10 @@ Original document-level statement · [`History/Shared/04A-HISTORICAL-LOCATIONS-I
 
 - Original document and section — [`History/Shared/04A-HISTORICAL-LOCATIONS-IN-DEPTH.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Shared/04A-HISTORICAL-LOCATIONS-IN-DEPTH.md#L186-L201) · L186–201 · Briar Hollow, West Virginia
 - Original approval status — Expanded draft · Proposed additions
-- Owner decision — **Pending**
-- Intended destination if approved — [History/Shared/04A-HISTORICAL-LOCATIONS-IN-DEPTH.md](../../History/Shared/04A-HISTORICAL-LOCATIONS-IN-DEPTH.md)
+- Owner decision — **Approved** · 2026-12-18 · Prior approval verified; existing approval preserved
+- Decision scope — All previously proposed public biographies and geography in the combined People and Places manuscript were expressly owner-approved 17 December. Use the current edited text, aliases and firewall; no duplicate or superseded wording.
+- Current owning record — [History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md](../../History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md)
+- Intended destination if approved — [History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md](../../History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md)
 - Decision scope and recommendation — Review the line 303 placements, incidents and dependency notes only. Preserve existing settlements, public facts and names.
 
 ~~~~text
@@ -5230,8 +5514,10 @@ Original document-level statement · [`History/Shared/04A-HISTORICAL-LOCATIONS-I
 
 - Original document and section — [`History/Shared/04A-HISTORICAL-LOCATIONS-IN-DEPTH.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Shared/04A-HISTORICAL-LOCATIONS-IN-DEPTH.md#L203-L220) · L203–220 · Calder County (Region 1)
 - Original approval status — Expanded draft · Proposed additions
-- Owner decision — **Pending**
-- Intended destination if approved — [History/Shared/04A-HISTORICAL-LOCATIONS-IN-DEPTH.md](../../History/Shared/04A-HISTORICAL-LOCATIONS-IN-DEPTH.md)
+- Owner decision — **Approved** · 2026-12-18 · Prior approval verified; existing approval preserved
+- Decision scope — All previously proposed public biographies and geography in the combined People and Places manuscript were expressly owner-approved 17 December. Use the current edited text, aliases and firewall; no duplicate or superseded wording.
+- Current owning record — [History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md](../../History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md)
+- Intended destination if approved — [History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md](../../History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md)
 - Decision scope and recommendation — Review the line 303 placements, incidents and dependency notes only. Preserve existing settlements, public facts and names.
 
 ~~~~text
@@ -5259,8 +5545,10 @@ Original document-level statement · [`History/Shared/04A-HISTORICAL-LOCATIONS-I
 
 - Original document and section — [`History/Shared/04A-HISTORICAL-LOCATIONS-IN-DEPTH.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Shared/04A-HISTORICAL-LOCATIONS-IN-DEPTH.md#L222-L236) · L222–236 · Aldane Coast (Region 2)
 - Original approval status — Expanded draft · Proposed additions
-- Owner decision — **Pending**
-- Intended destination if approved — [History/Shared/04A-HISTORICAL-LOCATIONS-IN-DEPTH.md](../../History/Shared/04A-HISTORICAL-LOCATIONS-IN-DEPTH.md)
+- Owner decision — **Approved** · 2026-12-18 · Prior approval verified; existing approval preserved
+- Decision scope — All previously proposed public biographies and geography in the combined People and Places manuscript were expressly owner-approved 17 December. Use the current edited text, aliases and firewall; no duplicate or superseded wording.
+- Current owning record — [History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md](../../History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md)
+- Intended destination if approved — [History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md](../../History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md)
 - Decision scope and recommendation — Review the line 303 placements, incidents and dependency notes only. Preserve existing settlements, public facts and names.
 
 ~~~~text
@@ -5285,8 +5573,10 @@ Original document-level statement · [`History/Shared/04A-HISTORICAL-LOCATIONS-I
 
 - Original document and section — [`History/Shared/04A-HISTORICAL-LOCATIONS-IN-DEPTH.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Shared/04A-HISTORICAL-LOCATIONS-IN-DEPTH.md#L238-L250) · L238–250 · Ridgeback Highlands (Region 3)
 - Original approval status — Expanded draft · Proposed additions
-- Owner decision — **Pending**
-- Intended destination if approved — [History/Shared/04A-HISTORICAL-LOCATIONS-IN-DEPTH.md](../../History/Shared/04A-HISTORICAL-LOCATIONS-IN-DEPTH.md)
+- Owner decision — **Approved** · 2026-12-18 · Prior approval verified; existing approval preserved
+- Decision scope — All previously proposed public biographies and geography in the combined People and Places manuscript were expressly owner-approved 17 December. Use the current edited text, aliases and firewall; no duplicate or superseded wording.
+- Current owning record — [History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md](../../History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md)
+- Intended destination if approved — [History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md](../../History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md)
 - Decision scope and recommendation — Review the line 303 placements, incidents and dependency notes only. Preserve existing settlements, public facts and names.
 
 ~~~~text
@@ -5309,8 +5599,10 @@ Original document-level statement · [`History/Shared/04A-HISTORICAL-LOCATIONS-I
 
 - Original document and section — [`History/Shared/04A-HISTORICAL-LOCATIONS-IN-DEPTH.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Shared/04A-HISTORICAL-LOCATIONS-IN-DEPTH.md#L252-L297) · L252–297 · Heritage Ranch, Texas
 - Original approval status — Expanded draft · Proposed additions
-- Owner decision — **Pending**
-- Intended destination if approved — [History/Shared/04A-HISTORICAL-LOCATIONS-IN-DEPTH.md](../../History/Shared/04A-HISTORICAL-LOCATIONS-IN-DEPTH.md)
+- Owner decision — **Approved** · 2026-12-18 · Prior approval verified; existing approval preserved
+- Decision scope — All previously proposed public biographies and geography in the combined People and Places manuscript were expressly owner-approved 17 December. Use the current edited text, aliases and firewall; no duplicate or superseded wording.
+- Current owning record — [History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md](../../History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md)
+- Intended destination if approved — [History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md](../../History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md)
 - Decision scope and recommendation — Review the line 303 placements, incidents and dependency notes only. Preserve existing settlements, public facts and names.
 
 ~~~~text
@@ -5366,8 +5658,10 @@ Original document-level statement · [`History/Shared/04A-HISTORICAL-LOCATIONS-I
 
 - Original document and section — [`History/Shared/04A-HISTORICAL-LOCATIONS-IN-DEPTH.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Shared/04A-HISTORICAL-LOCATIONS-IN-DEPTH.md#L303-L303) · L303–303 · Reconciliation register for this draft
 - Original approval status — Expanded draft · Proposed additions
-- Owner decision — **Pending**
-- Intended destination if approved — [History/Shared/04A-HISTORICAL-LOCATIONS-IN-DEPTH.md](../../History/Shared/04A-HISTORICAL-LOCATIONS-IN-DEPTH.md)
+- Owner decision — **Approved** · 2026-12-18 · Prior approval verified; existing approval preserved
+- Decision scope — All previously proposed public biographies and geography in the combined People and Places manuscript were expressly owner-approved 17 December. Use the current edited text, aliases and firewall; no duplicate or superseded wording.
+- Current owning record — [History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md](../../History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md)
+- Intended destination if approved — [History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md](../../History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md)
 - Decision scope and recommendation — Review the line 303 placements, incidents and dependency notes only. Preserve existing settlements, public facts and names.
 
 ~~~~text
@@ -5388,7 +5682,9 @@ Original document-level statement · [`History/Dead-Zone/08-DEAD-ZONE-HISTORY.md
 
 - Original document and section — [`History/Dead-Zone/08-DEAD-ZONE-HISTORY.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Dead-Zone/08-DEAD-ZONE-HISTORY.md#L31-L32) · L31–32 · Historical conflicts
 - Original approval status — Proposed
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve Founder's Memory and Border Harvest disputes as dated ongoing Dead Zone tensions; specific outcomes are campaign-dependent.
+- Current owning record — [History/Dead-Zone/08-DEAD-ZONE-HISTORY.md](../../History/Dead-Zone/08-DEAD-ZONE-HISTORY.md)
 - Intended destination if approved — [History/Dead-Zone/08-DEAD-ZONE-HISTORY.md](../../History/Dead-Zone/08-DEAD-ZONE-HISTORY.md)
 - Decision scope and recommendation — Founder’s Memory and Border Harvest disputes.
 
@@ -5405,7 +5701,9 @@ Original document-level statement · [`History/Dead-Zone/08-DEAD-ZONE-HISTORY.md
 
 - Original document and section — [`History/Shared/03-CONFLICTS-AND-INCIDENTS.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Shared/03-CONFLICTS-AND-INCIDENTS.md#L27-L30) · L27–30 · Later-era conflicts (player knowledge varies by date)
 - Original approval status — Proposed
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve South Granary and First Steward named historical disputes on 2033 and 2037 baseline; preserve previously approved territorial chronology.
+- Current owning record — [History/GM-Classified/HERITAGE-RANCH-AND-SETTLEMENT-THREE-ERA-HISTORY.md](../../History/GM-Classified/HERITAGE-RANCH-AND-SETTLEMENT-THREE-ERA-HISTORY.md)
 - Intended destination if approved — [History/GM-Classified/HERITAGE-RANCH-AND-SETTLEMENT-THREE-ERA-HISTORY.md](../../History/GM-Classified/HERITAGE-RANCH-AND-SETTLEMENT-THREE-ERA-HISTORY.md)
 - Decision scope and recommendation — Named disputes only. Approved territorial development controls.
 
@@ -5430,7 +5728,9 @@ Original document-level statement · [`History/Shared/HERITAGE-RANCH-AND-SETTLEM
 
 - Original document and section — [`History/Shared/HERITAGE-RANCH-AND-SETTLEMENT-THREE-ERA-HISTORY.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Shared/HERITAGE-RANCH-AND-SETTLEMENT-THREE-ERA-HISTORY.md#L24-L30) · L24–30 · Founding family and ages
 - Original approval status — Approved direction · Proposed and working details
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Fix 2034 as the baseline fictional death year for Elias; exact birthday and day of death remain unspecified.
+- Current owning record — [History/GM-Classified/HERITAGE-RANCH-AND-SETTLEMENT-THREE-ERA-HISTORY.md](../../History/GM-Classified/HERITAGE-RANCH-AND-SETTLEMENT-THREE-ERA-HISTORY.md)
 - Intended destination if approved — [History/GM-Classified/HERITAGE-RANCH-AND-SETTLEMENT-THREE-ERA-HISTORY.md](../../History/GM-Classified/HERITAGE-RANCH-AND-SETTLEMENT-THREE-ERA-HISTORY.md)
 - Decision scope and recommendation — Dates, succession specifics, named disputes and unresolved descendants only. Preserve approved renaming and Compact formation.
 
@@ -5448,7 +5748,9 @@ Ages are approximate until birthdays are fixed. **Proposed canonical founder dea
 
 - Original document and section — [`History/Shared/HERITAGE-RANCH-AND-SETTLEMENT-THREE-ERA-HISTORY.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Shared/HERITAGE-RANCH-AND-SETTLEMENT-THREE-ERA-HISTORY.md#L55-L67) · L55–67 · The Mercer Succession: proposed 2027–2035 sequence (late Core 2027–2030; Signal Lost 2031–2035)
 - Original approval status — Approved direction · Proposed and working details
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve 2027 charter debate, 2028 succession, 2029 renaming, 2030 membership code and 2034 death/memorial disputes; immediate succession trigger and sign location remain campaign-variable.
+- Current owning record — [History/GM-Classified/HERITAGE-RANCH-AND-SETTLEMENT-THREE-ERA-HISTORY.md](../../History/GM-Classified/HERITAGE-RANCH-AND-SETTLEMENT-THREE-ERA-HISTORY.md)
 - Intended destination if approved — [History/GM-Classified/HERITAGE-RANCH-AND-SETTLEMENT-THREE-ERA-HISTORY.md](../../History/GM-Classified/HERITAGE-RANCH-AND-SETTLEMENT-THREE-ERA-HISTORY.md)
 - Decision scope and recommendation — Dates, succession specifics, named disputes and unresolved descendants only. Preserve approved renaming and Compact formation.
 
@@ -5472,7 +5774,9 @@ Ages are approximate until birthdays are fixed. **Proposed canonical founder dea
 
 - Original document and section — [`History/Shared/HERITAGE-RANCH-AND-SETTLEMENT-THREE-ERA-HISTORY.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Shared/HERITAGE-RANCH-AND-SETTLEMENT-THREE-ERA-HISTORY.md#L79-L87) · L79–87 · Signal Lost conflicts and people of note
 - Original approval status — Approved direction · Proposed and working details
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve named disputes, 2033/2037 dates, and named local figures; already approved Road Conflicts 2039–42 control.
+- Current owning record — [History/GM-Classified/HERITAGE-RANCH-AND-SETTLEMENT-THREE-ERA-HISTORY.md](../../History/GM-Classified/HERITAGE-RANCH-AND-SETTLEMENT-THREE-ERA-HISTORY.md)
 - Intended destination if approved — [History/GM-Classified/HERITAGE-RANCH-AND-SETTLEMENT-THREE-ERA-HISTORY.md](../../History/GM-Classified/HERITAGE-RANCH-AND-SETTLEMENT-THREE-ERA-HISTORY.md)
 - Decision scope and recommendation — Dates, succession specifics, named disputes and unresolved descendants only. Preserve approved renaming and Compact formation.
 
@@ -5492,7 +5796,9 @@ Ages are approximate until birthdays are fixed. **Proposed canonical founder dea
 
 - Original document and section — [`History/Shared/HERITAGE-RANCH-AND-SETTLEMENT-THREE-ERA-HISTORY.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Shared/HERITAGE-RANCH-AND-SETTLEMENT-THREE-ERA-HISTORY.md#L107-L113) · L107–113 · Third generation, not yet the ruling generation
 - Original approval status — Approved direction · Proposed and working details
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve contested memory as the historical tension; third-generation names, number and loyalties remain deliberately unset.
+- Current owning record — [History/GM-Classified/HERITAGE-RANCH-AND-SETTLEMENT-THREE-ERA-HISTORY.md](../../History/GM-Classified/HERITAGE-RANCH-AND-SETTLEMENT-THREE-ERA-HISTORY.md)
 - Intended destination if approved — [History/GM-Classified/HERITAGE-RANCH-AND-SETTLEMENT-THREE-ERA-HISTORY.md](../../History/GM-Classified/HERITAGE-RANCH-AND-SETTLEMENT-THREE-ERA-HISTORY.md)
 - Decision scope and recommendation — Dates, succession specifics, named disputes and unresolved descendants only. Preserve approved renaming and Compact formation.
 
@@ -5510,7 +5816,9 @@ Some older residents still say **Heritage Ranch** rather than **The Heritage Set
 
 - Original document and section — [`History/Shared/HERITAGE-RANCH-AND-SETTLEMENT-THREE-ERA-HISTORY.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Shared/HERITAGE-RANCH-AND-SETTLEMENT-THREE-ERA-HISTORY.md#L127-L131) · L127–131 · Continuity and integration requirements
 - Original approval status — Approved direction · Proposed and working details
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve only the named dated baseline decisions above; exact succession trigger, county borders and individual outcomes remain open; use established Red Willow name.
+- Current owning record — [History/GM-Classified/HERITAGE-RANCH-AND-SETTLEMENT-THREE-ERA-HISTORY.md](../../History/GM-Classified/HERITAGE-RANCH-AND-SETTLEMENT-THREE-ERA-HISTORY.md)
 - Intended destination if approved — [History/GM-Classified/HERITAGE-RANCH-AND-SETTLEMENT-THREE-ERA-HISTORY.md](../../History/GM-Classified/HERITAGE-RANCH-AND-SETTLEMENT-THREE-ERA-HISTORY.md)
 - Decision scope and recommendation — Dates, succession specifics, named disputes and unresolved descendants only. Preserve approved renaming and Compact formation.
 
@@ -5536,7 +5844,9 @@ Original document-level statement · [`History/Signal-Lost/07-SIGNAL-LOST-HISTOR
 
 - Original document and section — [`History/Signal-Lost/07-SIGNAL-LOST-HISTORY.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Signal-Lost/07-SIGNAL-LOST-HISTORY.md#L7-L10) · L7–10 · 2031–2033: strain becomes persistent
 - Original approval status — Era expansion · Proposed specifics
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve protected-dependency trajectory and the South Granary/2034 milestones in existing detailed history; no duplication of summary or later confidential outcomes.
+- Current owning record — [History/Signal-Lost/07A-SIGNAL-LOST-HISTORY-IN-DEPTH.md](../../History/Signal-Lost/07A-SIGNAL-LOST-HISTORY-IN-DEPTH.md)
 - Intended destination if approved — [History/GM-Classified/Signal Lost History GM Companion.md](../../History/GM-Classified/Signal%20Lost%20History%20GM%20Companion.md)
 - Decision scope and recommendation — Review disputed events and details only, retaining confirmed territorial dates.
 
@@ -5551,7 +5861,9 @@ A working date of **2034** marks Elias Mercer's death. Official Settlement memor
 
 - Original document and section — [`History/Signal-Lost/07-SIGNAL-LOST-HISTORY.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Signal-Lost/07-SIGNAL-LOST-HISTORY.md#L12-L12) · L12–12 · 2034–2036: competing institutions
 - Original approval status — Ambiguous approval · owner adjudication required
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve Rourke and Price as local figures and their documented retrospective roles; date-appropriate public knowledge only.
+- Current owning record — [History/GM-Classified/Signal Lost History GM Companion.md](../../History/GM-Classified/Signal%20Lost%20History%20GM%20Companion.md)
 - Intended destination if approved — [History/GM-Classified/Signal Lost History GM Companion.md](../../History/GM-Classified/Signal%20Lost%20History%20GM%20Companion.md)
 - Decision scope and recommendation — Later-era personal accounts and confidential consequences.
 
@@ -5563,7 +5875,9 @@ A working date of **2034** marks Elias Mercer's death. Official Settlement memor
 
 - Original document and section — [`History/Signal-Lost/07-SIGNAL-LOST-HISTORY.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Signal-Lost/07-SIGNAL-LOST-HISTORY.md#L15-L17) · L15–17 · 2037–2039: legitimacy contests
 - Original approval status — Era expansion · Proposed specifics
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve 2037 Walkout and competing institutional records, not the truth of every disputed account.
+- Current owning record — [History/Signal-Lost/07A-SIGNAL-LOST-HISTORY-IN-DEPTH.md](../../History/Signal-Lost/07A-SIGNAL-LOST-HISTORY-IN-DEPTH.md)
 - Intended destination if approved — [History/GM-Classified/Signal Lost History GM Companion.md](../../History/GM-Classified/Signal%20Lost%20History%20GM%20Companion.md)
 - Decision scope and recommendation — Review disputed events and details only, retaining confirmed territorial dates.
 
@@ -5577,7 +5891,9 @@ Communities argue over who may levy service obligations, adjudicate disputes, pr
 
 - Original document and section — [`History/Signal-Lost/07-SIGNAL-LOST-HISTORY.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Signal-Lost/07-SIGNAL-LOST-HISTORY.md#L20-L22) · L20–22 · 2039–2042: routes and regional influence
 - Original approval status — Era expansion · Proposed specifics
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Preserve approved road conflict dates and approve qualitative local dynamics and illustrative regional lenses; not a universal global script.
+- Current owning record — [History/Signal-Lost/07A-SIGNAL-LOST-HISTORY-IN-DEPTH.md](../../History/Signal-Lost/07A-SIGNAL-LOST-HISTORY-IN-DEPTH.md)
 - Intended destination if approved — [History/GM-Classified/Signal Lost History GM Companion.md](../../History/GM-Classified/Signal%20Lost%20History%20GM%20Companion.md)
 - Decision scope and recommendation — Review disputed events and details only, retaining confirmed territorial dates.
 
@@ -5591,7 +5907,9 @@ The proposed **County Road Conflicts** unfold across the fictional Texas county 
 
 - Original document and section — [`History/Signal-Lost/07-SIGNAL-LOST-HISTORY.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Signal-Lost/07-SIGNAL-LOST-HISTORY.md#L25-L29) · L25–29 · 2043–2045: successor authorities
 - Original approval status — Era expansion · Proposed specifics
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Preserve 2043–45 Compact and approve plural institutional outcomes as qualitative lenses; not an automatic or fixed successor map.
+- Current owning record — [History/Signal-Lost/07A-SIGNAL-LOST-HISTORY-IN-DEPTH.md](../../History/Signal-Lost/07A-SIGNAL-LOST-HISTORY-IN-DEPTH.md)
 - Intended destination if approved — [History/GM-Classified/Signal Lost History GM Companion.md](../../History/GM-Classified/Signal%20Lost%20History%20GM%20Companion.md)
 - Decision scope and recommendation — Review disputed events and details only, retaining confirmed territorial dates.
 
@@ -5617,7 +5935,9 @@ Original document-level statement · [`History/Signal-Lost/07A-SIGNAL-LOST-HISTO
 
 - Original document and section — [`History/Signal-Lost/07A-SIGNAL-LOST-HISTORY-IN-DEPTH.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Signal-Lost/07A-SIGNAL-LOST-HISTORY-IN-DEPTH.md#L37-L62) · L37–62 · The Cause Question
 - Original approval status — Expanded draft · Proposed additions
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve six overlapping phase labels and flexible regional chronology; no fixed collapse catalyst or universal trajectory.
+- Current owning record — [History/Signal-Lost/07A-SIGNAL-LOST-HISTORY-IN-DEPTH.md](../../History/Signal-Lost/07A-SIGNAL-LOST-HISTORY-IN-DEPTH.md)
 - Intended destination if approved — [History/GM-Classified/Signal Lost History GM Companion.md](../../History/GM-Classified/Signal%20Lost%20History%20GM%20Companion.md)
 - Decision scope and recommendation — Limit to the provisional and proposed material identified at lines 388–392 and campaign-specific testimony. Preserve the fixed chronology at line 386. Keep retrospective knowledge restricted.
 
@@ -5654,7 +5974,9 @@ The Signal Lost era unfolds in six overlapping phases. The dates are the default
 
 - Original document and section — [`History/Signal-Lost/07A-SIGNAL-LOST-HISTORY-IN-DEPTH.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Signal-Lost/07A-SIGNAL-LOST-HISTORY-IN-DEPTH.md#L64-L114) · L64–114 · Phase I — The Strain, 2031–2033
 - Original approval status — Expanded draft · Proposed additions
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve protected dependency and 2033 South Granary relief dispute, leaving convoy outcome ambiguous; survival of private letters remains GM-only.
+- Current owning record — [History/Signal-Lost/07A-SIGNAL-LOST-HISTORY-IN-DEPTH.md](../../History/Signal-Lost/07A-SIGNAL-LOST-HISTORY-IN-DEPTH.md)
 - Intended destination if approved — [History/GM-Classified/Signal Lost History GM Companion.md](../../History/GM-Classified/Signal%20Lost%20History%20GM%20Companion.md)
 - Decision scope and recommendation — Limit to the provisional and proposed material identified at lines 388–392 and campaign-specific testimony. Preserve the fixed chronology at line 386. Keep retrospective knowledge restricted.
 
@@ -5716,7 +6038,9 @@ The record also shows the beginning of what the historian calls **protected depe
 
 - Original document and section — [`History/Signal-Lost/07A-SIGNAL-LOST-HISTORY-IN-DEPTH.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Signal-Lost/07A-SIGNAL-LOST-HISTORY-IN-DEPTH.md#L116-L157) · L116–157 · Phase II — The Patchwork, 2033–2035
 - Original approval status — Expanded draft · Proposed additions
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve Elias's 2034 death and local refugee/trapped-convoy accounts; keep sign location disputed and memorial evidence in GM companion.
+- Current owning record — [History/Signal-Lost/07A-SIGNAL-LOST-HISTORY-IN-DEPTH.md](../../History/Signal-Lost/07A-SIGNAL-LOST-HISTORY-IN-DEPTH.md)
 - Intended destination if approved — [History/GM-Classified/Signal Lost History GM Companion.md](../../History/GM-Classified/Signal%20Lost%20History%20GM%20Companion.md)
 - Decision scope and recommendation — Limit to the provisional and proposed material identified at lines 388–392 and campaign-specific testimony. Preserve the fixed chronology at line 386. Keep retrospective knowledge restricted.
 
@@ -5769,7 +6093,9 @@ Transitional characters from the Core era feel this phase most sharply. A detect
 
 - Original document and section — [`History/Signal-Lost/07A-SIGNAL-LOST-HISTORY-IN-DEPTH.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Signal-Lost/07A-SIGNAL-LOST-HISTORY-IN-DEPTH.md#L159-L211) · L159–211 · Phase III — Competing Institutions, 2034–2037
 - Original approval status — Expanded draft · Proposed additions
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve municipal adaptation and Heritage stewards/Price as narrative, no universal municipal survival or early Dead Zone outcome in public account.
+- Current owning record — [History/Signal-Lost/07A-SIGNAL-LOST-HISTORY-IN-DEPTH.md](../../History/Signal-Lost/07A-SIGNAL-LOST-HISTORY-IN-DEPTH.md)
 - Intended destination if approved — [History/GM-Classified/Signal Lost History GM Companion.md](../../History/GM-Classified/Signal%20Lost%20History%20GM%20Companion.md)
 - Decision scope and recommendation — Limit to the provisional and proposed material identified at lines 388–392 and campaign-specific testimony. Preserve the fixed chronology at line 386. Keep retrospective knowledge restricted.
 
@@ -5833,7 +6159,9 @@ In every region, people try repair, migration, mutual aid and negotiation before
 
 - Original document and section — [`History/Signal-Lost/07A-SIGNAL-LOST-HISTORY-IN-DEPTH.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Signal-Lost/07A-SIGNAL-LOST-HISTORY-IN-DEPTH.md#L213-L246) · L213–246 · Phase IV — Legitimacy Contests, 2037–2039
 - Original approval status — Expanded draft · Proposed additions
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve Fenwick dual councils and 2038 ledger-audit merger, Aldane harbor board as precursor, Hollis Gap negotiations; no earlier formal founding of the later recognized authorities.
+- Current owning record — [History/Signal-Lost/07A-SIGNAL-LOST-HISTORY-IN-DEPTH.md](../../History/Signal-Lost/07A-SIGNAL-LOST-HISTORY-IN-DEPTH.md)
 - Intended destination if approved — [History/GM-Classified/Signal Lost History GM Companion.md](../../History/GM-Classified/Signal%20Lost%20History%20GM%20Companion.md)
 - Decision scope and recommendation — Limit to the provisional and proposed material identified at lines 388–392 and campaign-specific testimony. Preserve the fixed chronology at line 386. Keep retrospective knowledge restricted.
 
@@ -5878,7 +6206,9 @@ The approved Core starting town of **Briar Hollow, West Virginia** has no establ
 
 - Original document and section — [`History/Signal-Lost/07A-SIGNAL-LOST-HISTORY-IN-DEPTH.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Signal-Lost/07A-SIGNAL-LOST-HISTORY-IN-DEPTH.md#L248-L283) · L248–283 · Phase V — Routes and Reach, 2039–2042
 - Original approval status — Expanded draft · Proposed additions
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve 2039–42 conflict recollection and local trade; exact 2042 borders and later retrospective memories remain restricted/unspecified.
+- Current owning record — [History/Signal-Lost/07A-SIGNAL-LOST-HISTORY-IN-DEPTH.md](../../History/Signal-Lost/07A-SIGNAL-LOST-HISTORY-IN-DEPTH.md)
 - Intended destination if approved — [History/GM-Classified/Signal Lost History GM Companion.md](../../History/GM-Classified/Signal%20Lost%20History%20GM%20Companion.md)
 - Decision scope and recommendation — Limit to the provisional and proposed material identified at lines 388–392 and campaign-specific testimony. Preserve the fixed chronology at line 386. Keep retrospective knowledge restricted.
 
@@ -5925,7 +6255,9 @@ A traveller in 2040 carries papers. Depending on the region, these may be counci
 
 - Original document and section — [`History/Signal-Lost/07A-SIGNAL-LOST-HISTORY-IN-DEPTH.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Signal-Lost/07A-SIGNAL-LOST-HISTORY-IN-DEPTH.md#L285-L319) · L285–319 · Phase VI — Successor Authorities, 2043–2045
 - Original approval status — Expanded draft · Proposed additions
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve unequal Compact terms and competing copies; preserve 2043–45 chronology and later-era knowledge boundary.
+- Current owning record — [History/Signal-Lost/07A-SIGNAL-LOST-HISTORY-IN-DEPTH.md](../../History/Signal-Lost/07A-SIGNAL-LOST-HISTORY-IN-DEPTH.md)
 - Intended destination if approved — [History/GM-Classified/Signal Lost History GM Companion.md](../../History/GM-Classified/Signal%20Lost%20History%20GM%20Companion.md)
 - Decision scope and recommendation — Limit to the provisional and proposed material identified at lines 388–392 and campaign-specific testimony. Preserve the fixed chronology at line 386. Keep retrospective knowledge restricted.
 
@@ -5971,7 +6303,9 @@ These are one possible path. Population and service changes are never automatic 
 
 - Original document and section — [`History/Signal-Lost/07A-SIGNAL-LOST-HISTORY-IN-DEPTH.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Signal-Lost/07A-SIGNAL-LOST-HISTORY-IN-DEPTH.md#L321-L363) · L321–363 · Living through Signal Lost
 - Original approval status — Expanded draft · Proposed additions
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve lived experience and mutual aid perspectives as qualitative history; no universal statistics or predetermined ending.
+- Current owning record — [History/Signal-Lost/07A-SIGNAL-LOST-HISTORY-IN-DEPTH.md](../../History/Signal-Lost/07A-SIGNAL-LOST-HISTORY-IN-DEPTH.md)
 - Intended destination if approved — [History/GM-Classified/Signal Lost History GM Companion.md](../../History/GM-Classified/Signal%20Lost%20History%20GM%20Companion.md)
 - Decision scope and recommendation — Limit to the provisional and proposed material identified at lines 388–392 and campaign-specific testimony. Preserve the fixed chronology at line 386. Keep retrospective knowledge restricted.
 
@@ -6025,7 +6359,9 @@ A Signal Lost or Dead Zone campaign can use the era's surviving records as evide
 
 - Original document and section — [`History/Signal-Lost/07A-SIGNAL-LOST-HISTORY-IN-DEPTH.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Signal-Lost/07A-SIGNAL-LOST-HISTORY-IN-DEPTH.md#L365-L382) · L365–382 · Chronology at a glance
 - Original approval status — Expanded draft · Proposed additions
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve only individually adopted dates and phase labels in chronology; other dates remain working; approved 08A/08B dates control.
+- Current owning record — [History/Signal-Lost/07A-SIGNAL-LOST-HISTORY-IN-DEPTH.md](../../History/Signal-Lost/07A-SIGNAL-LOST-HISTORY-IN-DEPTH.md)
 - Intended destination if approved — [History/GM-Classified/Signal Lost History GM Companion.md](../../History/GM-Classified/Signal%20Lost%20History%20GM%20Companion.md)
 - Decision scope and recommendation — Limit to the provisional and proposed material identified at lines 388–392 and campaign-specific testimony. Preserve the fixed chronology at line 386. Keep retrospective knowledge restricted.
 
@@ -6054,7 +6390,9 @@ Approved dates are in **bold**. Everything else is proposed or a working date.
 
 - Original document and section — [`History/Signal-Lost/07A-SIGNAL-LOST-HISTORY-IN-DEPTH.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Signal-Lost/07A-SIGNAL-LOST-HISTORY-IN-DEPTH.md#L388-L392) · L388–392 · Reconciliation register for this draft
 - Original approval status — Expanded draft · Proposed additions
-- Owner decision — **Pending**
+- Owner decision — **Approved** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approve named phase labels, survivor term, local examples and Mara Ellis association under scoped decisions; leave precise cause, mapping, third-generation and Briar Hollow future open.
+- Current owning record — [History/Signal-Lost/07A-SIGNAL-LOST-HISTORY-IN-DEPTH.md](../../History/Signal-Lost/07A-SIGNAL-LOST-HISTORY-IN-DEPTH.md)
 - Intended destination if approved — [History/GM-Classified/Signal Lost History GM Companion.md](../../History/GM-Classified/Signal%20Lost%20History%20GM%20Companion.md)
 - Decision scope and recommendation — Limit to the provisional and proposed material identified at lines 388–392 and campaign-specific testimony. Preserve the fixed chronology at line 386. Keep retrospective knowledge restricted.
 
@@ -6074,7 +6412,9 @@ Approved dates are in **bold**. Everything else is proposed or a working date.
 
 - Original document and section — [`History/Signal-Lost/VOLCHYA-BRATVA-CONTINUITY.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Signal-Lost/VOLCHYA-BRATVA-CONTINUITY.md#L13-L13) · L13–13 · Volchya Bratva — Signal Lost and Dead Zone continuity
 - Original approval status — Proposed
-- Owner decision — **Pending**
+- Owner decision — **Rejected** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Approved survival and mandated absorption stand. Exact Oryol retention, territory, leadership and assets remain unresolved; no need to fix them here.
+- Current owning record — [History/GM-Classified/Signal Lost - VOLCHYA-BRATVA-CONTINUITY.md](../../History/GM-Classified/Signal%20Lost%20-%20VOLCHYA-BRATVA-CONTINUITY.md)
 - Intended destination if approved — [History/GM-Classified/Signal Lost - VOLCHYA-BRATVA-CONTINUITY.md](../../History/GM-Classified/Signal%20Lost%20-%20VOLCHYA-BRATVA-CONTINUITY.md)
 - Decision scope and recommendation — Only the proposed regional retention pending reconciliation.
 
@@ -6090,7 +6430,9 @@ Approved dates are in **bold**. Everything else is proposed or a working date.
 
 - Original document and section — [`History/Shared/COLLAPSE-SCENARIO-OVERLAY-FRAMEWORK.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Shared/COLLAPSE-SCENARIO-OVERLAY-FRAMEWORK.md#L15-L22) · L15–22 · GM preparation template (proposed, nonmechanical)
 - Original approval status — Proposed, nonmechanical
-- Owner decision — **Pending**
+- Owner decision — **Rejected** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Preparation template is not history and is covered by existing approved campaign framework; no mechanics change.
+- Current owning record — [History/GM-Classified/COLLAPSE-SCENARIO-OVERLAY-FRAMEWORK.md](../../History/GM-Classified/COLLAPSE-SCENARIO-OVERLAY-FRAMEWORK.md)
 - Intended destination if approved — [History/GM-Classified/COLLAPSE-SCENARIO-OVERLAY-FRAMEWORK.md](../../History/GM-Classified/COLLAPSE-SCENARIO-OVERLAY-FRAMEWORK.md)
 - Decision scope and recommendation — Preparation template only. Preserve the approved overlay framework.
 
@@ -6109,7 +6451,9 @@ Approved dates are in **bold**. Everything else is proposed or a working date.
 
 - Original document and section — [`History/Shared/COLLAPSE-SCENARIO-OVERLAY-FRAMEWORK.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Shared/COLLAPSE-SCENARIO-OVERLAY-FRAMEWORK.md#L38-L38) · L38–38 · Required publication delivery and free showcase — 2026-11-28
 - Original approval status — Ambiguous approval · owner adjudication required
-- Owner decision — **Pending**
+- Owner decision — **Rejected** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Specific showcase titles are publication planning, not history; existing approved required scope preserved.
+- Current owning record — [History/GM-Classified/COLLAPSE-SCENARIO-OVERLAY-FRAMEWORK.md](../../History/GM-Classified/COLLAPSE-SCENARIO-OVERLAY-FRAMEWORK.md)
 - Intended destination if approved — [History/GM-Classified/COLLAPSE-SCENARIO-OVERLAY-FRAMEWORK.md](../../History/GM-Classified/COLLAPSE-SCENARIO-OVERLAY-FRAMEWORK.md)
 - Decision scope and recommendation — Specific showcase examples only. Preserve the required publication scope.
 
@@ -6125,7 +6469,9 @@ Showcase design: use a common starting community and recurring NPCs where practi
 
 - Original document and section — [`History/Website/Core/Corporations/AEGIS-ZERO.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Website/Core/Corporations/AEGIS-ZERO.md#L102-L102) · L102–102 · Corporate relationships
 - Original approval status — Potential, not established
-- Owner decision — **Pending**
+- Owner decision — **Rejected** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Potential relationships are not contracts; retain optional possibilities without establishing affiliations.
+- Current owning record — [History/GM-Classified/AEGIS-ZERO-GM.md](../../History/GM-Classified/AEGIS-ZERO-GM.md)
 - Intended destination if approved — [History/Corporate Histories/Aegis-Zero](../../History/Corporate%20Histories/Aegis-Zero)
 - Decision scope and recommendation — Decide only the potential commercial relationships. Keep the approved profile.
 
@@ -6141,7 +6487,9 @@ Independent of existing major corporations. Potential, not established, commerci
 
 - Original document and section — [`History/Shared/00-MASTER-HISTORICAL-TIMELINE.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Shared/00-MASTER-HISTORICAL-TIMELINE.md#L729-L738) · L729–738 · Regional placement options (not established branches)
 - Original approval status — Placement options · not established branches
-- Owner decision — **Pending**
+- Owner decision — **Rejected** · 2026-12-18 · Owner-delegated editorial disposition (limited to restoration)
+- Decision scope — Regional placements duplicate 05G as optional archetypes; do not establish new branches.
+- Current owning record — [History/GM-Classified/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md](../../History/GM-Classified/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md)
 - Intended destination if approved — [History/GM-Classified/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md](../../History/GM-Classified/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md)
 - Decision scope and recommendation — Reconcile the options with the facilities dossier.
 
@@ -6160,10 +6508,10 @@ Independent of existing major corporations. Potential, not established, commerci
 
 ## Timeline cross-references
 
-Original index qualifiers for the decisions above. These inherit the referenced subject decisions, with no separate approval of repeated entries. Only unresolved variants are pending.
+Original index qualifiers for the decisions above. These inherit the referenced subject decisions, with no separate approval of repeated entries. Unadopted variants remain archival; these cross-references are not additional approval requests.
 
 - Original status — as marked per row in the master index
-- Owner decision — **Pending** for unmatched variants only
+- Owner decision — **Inherited** from the subject dispositions above; no separate promotion
 - Intended destination if approved — [History/GM-Classified/00-MASTER-HISTORICAL-TIMELINE.md](../../History/GM-Classified/00-MASTER-HISTORICAL-TIMELINE.md) after subject updates.
 
 [`History/Shared/00-MASTER-HISTORICAL-TIMELINE.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Shared/00-MASTER-HISTORICAL-TIMELINE.md#L13-L13) · L13–13

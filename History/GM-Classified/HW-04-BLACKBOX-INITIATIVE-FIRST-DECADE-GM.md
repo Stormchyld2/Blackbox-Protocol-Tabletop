@@ -1,5 +1,7 @@
 # GM-only historical reference
 
+**Editorial status — 18 December 2026:** Cindrix's contribution to the 1995 Relay Exercise and Seven's distinct contractor lineage are approved supporting history. Exact equipment proportions and contract particulars remain open; 05B governs the adopted classified operations. Do not conflate contractor personnel with directly assigned Initiative personnel. Earlier draft/status labels are superseded only for the specific adoptions stated here.
+
 **Audience: GM only. Not for player publication.**
 
 **GM ONLY — BEGIN**
@@ -123,7 +125,7 @@ By 1995, the people responsible for the Initiative needed evidence that the earl
 
 The exercise succeeded in demonstrating useful interoperability. Essential organizations were able to resume limited coordination through arrangements agreed in advance. The result encouraged participating officials to consider extending the approach to further services.
 
-Cindrix's proposed supply and maintenance role in 05B is consistent with its principal-contractor status. Exact equipment shares and contract particulars remain subject to HW-10/11 review. The important point is that a private supplier held maintenance information that public authorities needed to assess the exercise and preserve the resulting capability.
+Cindrix's supply and maintenance role in 05B is approved and consistent with its principal-contractor status. Exact equipment shares and contract particulars remain subject to HW-10/11 review. The important point is that a private supplier held maintenance information that public authorities needed to assess the exercise and preserve the resulting capability.
 
 The confidential review identified insufficiently consistent responsibilities for emergency access and record custody. A recommendation to bring the relevant audit records together was implemented only in part. Different national obligations, commercial contracts and administrative budgets made a common arrangement more difficult than the technical demonstration.
 
@@ -197,7 +199,7 @@ The first decade created a practical demand for personnel able to work across in
 
 Bracken Estuary illustrates why such capabilities mattered. Outside specialists could perform useful work that the affected district could not readily undertake alone. Their presence did not transfer the district's governing responsibility. The distinction would remain important in later, more severe fictional national emergencies.
 
-Cindrix's classified contracting history provides a separate lineage of field capability. The proposed Field Services Group 7 in 05B belongs to that contractor history; its formation and missions remain subject to HW-10 reconciliation. It should not be confused with directly assigned Initiative personnel or treated as evidence that all field personnel shared its knowledge or responsibilities.
+Cindrix's classified contracting history provides a separate lineage of field capability. Field Services Group 7 in 05B belongs to that separate contractor history; its formation and four missions are approved in 05B. It should not be confused with directly assigned Initiative personnel or treated as evidence that all field personnel shared its knowledge or responsibilities.
 
 The 1991 authorizations did not grant independent military command or a right to interfere in foreign political affairs. Protective or security activity beyond the stated continuity functions required its own valid authority. A person could have a legitimate assignment while an official requesting a particular action exceeded their authority.
 
