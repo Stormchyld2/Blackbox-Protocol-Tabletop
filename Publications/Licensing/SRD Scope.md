@@ -20,3 +20,10 @@ Official setting lore, named characters and factions, adventures including Zero 
 Extract independently authored rules from current approved sources, reconcile F08/F09 acceptance, assign stable rule IDs, remove proprietary examples, review rights and cross-references, pin version, publish separate SRD with exact attribution and license notice. Do not apply CC BY to repository root or entire books. Maintain manifest of included sections and versions. No actual SRD release authorized by this draft.
 
 Current pre-release working document: [Blackbox SRD](Blackbox%20SRD.md), version 0.2. Editorial baseline synchronized to the 2026-12-17 rules revision under OD-17, retaining the same eight-section pre-release scope; final extraction/coverage, rights approval and separate release authorization remain outstanding.
+
+
+## Consolidated owner direction — 2026-12-18 (current; pre-release)
+
+Current designated rights holder Jason Williams; imprint Cindrix Games; owner-confirmed licensing@blackboxprotocol-ttrpg.com. See [Owner Licensing Decision Register](Owner%20Licensing%20Decision%20Register.md). No change to SRD scope or game mechanics.
+
+No operative grant or release is activated by this consolidation.
