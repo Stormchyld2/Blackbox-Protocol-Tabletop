@@ -447,3 +447,7 @@ Baseline `5549203`. Sets A and B (215 Core products, 181 Dead Zone IDs) were alr
 - Created: `Game Master/Human Threats.md`. No SRD or other rules file changed.
 - Findings: ordinary illnesses (F20A D-01 to D-12), lingering injuries (F13A) and the Resolve module (F28A) already exist in this repo as Proposed/provisional; no new text was written for them.
 - Verification: setting fit checked against Signal Lost history and Organizations templates by reading; invented values listed in section 7 of the file. No tests run. Pull request pending owner review.
+
+## 2026-12-18 — Threat group rename
+
+- Owner asked that the patronage enforcer group be renamed as organized-crime muscle. Renamed to "syndicate enforcers" (TH-06) in `Game Master/Human Threats.md`; description rewritten to match. Still Proposed. No tests run.
