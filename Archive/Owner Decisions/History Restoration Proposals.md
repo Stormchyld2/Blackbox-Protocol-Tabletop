@@ -50,6 +50,8 @@ Source: Stormchyld2/Blackbox-Protocol at `c7802a998b21f92d883dadb69f96e56fb7d1db
 
 ## Source 49
 
+**Direct owner confirmation (Jay, 18 December 2026):** Unit Seven (Field Services Group 7) is approved as the existing GM-classified history, confirming the scoped Seven decisions below (HR-049-0005, 0022, 0058, 0089, 0099, 0115, 0129, 0143, 0159, 0188 and 0192) insofar as they concern Seven's formation, bounded mandate, four fictional operations, dissolution and conditional legacy. The individual decision scopes and original provenance remain in force; optional links, discoveries and other unrelated open variables are not fixed. See the [Development Register](../../Development/Development%20Register.md#history-restoration--focused-follow-up-2026-12-18). No disposition total changes.
+
 **History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md**
 
 Original document-level statement · [`History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md`](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md#L6-L6) · L6–6
