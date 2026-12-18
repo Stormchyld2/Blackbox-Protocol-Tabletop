@@ -220,6 +220,173 @@ Sources: [F15 Investigation](../../Rules%20and%20Mechanics/Investigation.md), [F
 - Facilities: installed capacity is not actual service; approved framework capacity=min(installed, staffing-supported, input-supported); delivered=min(demand,capacity). The detailed F22F defaults remain Proposed. Track staffing, inputs and access; shortages may reduce service to zero.
 - World events: one clock, distinct event IDs, prerequisites, approved effects, before/after and visibility; resolve due events once before advancing. Block/reschedule unmet prerequisites; no automatic forced transition or collapse.
 
+
+### SRD-07.1 Survival, resources and exposure
+
+Sources: [F20 / GM-09](../../Rules%20and%20Mechanics/Survival.md#gm-09--survival-and-resource-reference), [F19C](../../Rules%20and%20Mechanics/Travel%20and%20Environment.md#f19c--core-environmental-hazards), [F13](../../Rules%20and%20Mechanics/Injuries%20and%20Recovery.md). Approved deprivation lookup, B05 and unified exposure procedure; balance and pacing require playtest. All units, counters and effects below are fictional game statistics, not human nutrition, survival or medical guidance.
+
+**Daily supply procedure.** At each eligible day boundary, determine the game demand (normally one abstract food unit and one abstract water unit per character); declare any altered demand before the interval. Allocate from usable stock once, taking account of expiry, quality and reservations. Subtract supplied units from the authoritative inventory; never allow negative stock. For a group, days of supply = usable stock / number of people supplied (at the default demand); this is a view of stock, not another ledger. With normal reliable access the GM may abstract stock; track it when disruption, isolation or expedition makes availability uncertain. In scarcity-focused campaigns track days of supply for expeditions. Never deduct the same food or water again as a travel cost. Shelter, sanitation or energy failures can create contextual conditions or feasibility restrictions; they do not automatically inflict HP damage.
+
+**Daily deprivation review** (once per character, per category, per eligible day):
+- Standard: a category counts as supplied if at least half its game ration is provided; otherwise add one counted shortage day and charge 5 stamina for that unmet category. Every four consecutive fully supplied days remove one counted shortage day (minimum zero). Keep the two counts and their supplied streaks separately.
+- Advanced/Simulation: missing fraction = unmet amount / declared demand. Add that fraction to the relevant shortage counter; a fully supplied day subtracts 0.25, minimum zero. Charge ceil(5 × missing fraction) stamina for each unmet category (maximum 5 for a fully unmet category). Record actual loss within available stamina; keep fractional counters exact.
+- The highest applicable deprivation condition applies once with injury-type penalties (not another cumulative injury modifier); stress remains distinct. Apply the first severe-deprivation pressure event of an episode at intensity 10 under SRD-06. Stamina loss protected by shortage cannot be recovered until **both** counters are zero. Then ordinary eligible recovery applies; do not refund it automatically.
+
+| Fictional condition | Water counter | Food counter | Game effect |
+|---|---:|---:|---|
+| Deprived | 2+ | 4+ | −10 physical tasks; no HP recovery |
+| Severely deprived | 3+ | 7+ | −20 physical tasks and sustained concentration; no HP recovery or sleep-based stamina recovery; sleep does not qualify for stress recovery |
+| Critical deprivation | 5+ | 21+ | −30 or infeasible; life-threatening only if specifically established and recorded by GM |
+
+Use the higher applicable condition from either category; do not add their penalties. No automatic HP loss or mortality clock. At zero stamina strenuous activity stops (SRD-06). Eligible quiet rest restores max(1, floor(maximum stamina / 4)) per hour; adequate eight-hour sleep restores remaining eligible stamina rather than a duplicate award for the same interval. Observe protected loss and all injury/stress recovery restrictions.
+
+**Changing preset:** retain B05 as set out in SRD-07. While fractional accounting is pending a change to Standard, both categories continue to use the fractional method, each review occurs once, and earlier days do not count toward the new Standard streak. Record character, day, active/pending method, demand/supplied, both counters, streaks, protected stamina loss, condition and next review.
+
+**Exposure.** Before resolving a consequential hazard, establish the warning, character at risk, feasible avoidance, profile and the next exposure interval. Do not shorten the interval after seeing the dice. Routine avoidance requires no roll. Resolve uncertain avoidance with a relevant D100 check, or ongoing internal exposure with SRD-06.2 CON resistance, not both for the same event. Area effects use SRD-05.1. Apply applicable protection once and injury severity to penetrating harm; environmental harm has no degree bonus. Stop further exposure when clear; record the next review and any persistent condition.
+
+| Fictional hazard | Governing game procedure |
+|---|---|
+| Fire | Declared hazard profile; recurring Burning uses SRD-06.1, not a duplicate hazard roll |
+| Drowning or suffocation | Moderate or High declared game profile; feasible avoidance or continuing resistance, never both for the same inability to breathe |
+| Electricity | Declared applicable hazard profile; area procedure only if it is an area effect |
+| Radiation | Moderate or High declared game profile under exposure/illness; delayed effects require an established exposure record |
+| Heat and cold | Moderate for actual harmful exposure; changed demand/exertion under their owning procedures; weather alone causes no automatic HP loss |
+
+Production requires access, capacity, inputs, labor, time and a declared yield under the project procedures. Record actual output only on completion; spoilage or contamination changes usability and removes stock once. No automatic replenishment.
+
+### SRD-07.2 Travel and exploration
+
+Sources: [F19](../../Rules%20and%20Mechanics/Travel%20and%20Environment.md#f19-travel-and-environment), [F19B](../../Rules%20and%20Mechanics/Travel%20and%20Environment.md#f19b--travel-speed-and-exertion-calibration), [GM-08](../../Rules%20and%20Mechanics/Travel%20and%20Environment.md#gm-08--travel-and-exertion-reference). Approved F19B calibration and fractional exertion, playtest required. The figures are game planning averages, not real-world transport specifications.
+
+1. Declare origin, destination, route legs, mode, access, terrain, pace, weather, load, feasible supplies and stops. A blocked route is not a zero-speed journey; establish what changes access.
+2. Foot speed begins at 4 km/h on good ground. Multiply by terrain, then by the applicable burden factor if in use, then by pace. Bad weather or darkness, when it materially slows travel, moves the leg down one terrain row once, rather than stacking another speed multiplier.
+3. Divide distance in km by positive speed in km/h for moving hours. Exact tracking rounds up once to integer seconds; add actual stops, loading, transfers and delays separately. Standard can use declared approximate blocks and lookup tables. No mandatory roll for routine movement.
+4. Charge exertion for actual completed movement only; double if burdened, triple if heavily burdened, and double once for weather that doubles fictional water demand. No burden modifier when encumbrance is off except a declared journey burden under the selected preset. No conversion from excess exertion to HP damage.
+5. Roll only for a meaningful uncertainty (e.g. a Navigation task on an uncertain route); establish consequences before rolling. Record known facts and spent time even if interrupted; recalculate the remaining route, not completed movement.
+6. Apply daily supplies, eligible rest and exposure under SRD-07.1 once. Keep map knowledge separate from actual geography. Do not confuse strategic movement with encounter movement or collision speed classes.
+
+| Terrain | Foot multiplier | Steady km/h | 8-hour Steady distance |
+|---|---:|---:|---:|
+| Road / clear pavement | ×1 | 4 | 32 km |
+| Trail / rough road | ×0.75 | 3 | 24 km |
+| Open rough ground | ×0.5 | 2 | 16 km |
+| Difficult | ×0.25 | 1 | 8 km |
+| Blocked | 0 | Infeasible | Infeasible |
+
+| Pace | Speed factor | Stamina per movement hour | Limit |
+|---|---:|---:|---|
+| Easy | ×0.75 | 1 | None |
+| Steady | ×1 | 2 | None |
+| Hard | ×1.25 | 5 | At most 4 hours in a day without rest |
+| Forced | ×1.5 | 10 | At most 2 hours in a day |
+
+A planning travel day is 8 moving hours. Normal steady movement costs 16 stamina in that day, independent of terrain; when burden is in use, burdened speed ×0.75 and rate ×2 (32 stamina/day), heavily burdened speed ×0.5 and rate ×3 (48/day). On a road those yield 24 and 16 km respectively. Quick Start/Casual use feasibility only; Advanced/Simulation and Custom with load classes use the applicable F17A class. Standard/Custom may declare a journey burden in advance. Do not impose an undeclared burden modifier.
+
+**Fractional exertion (integer stamina).** Accumulate exact movement hours × applicable rate, including modifiers, across continuous travel. At each meaningful checkpoint charge ceil(cumulative exact cost) minus total already charged for this activity. Finalize once; segmentation does not reset rounding. Stops are not movement; a genuinely ended activity begins a new accounting interval if travel resumes. Four consecutive 15-minute unburdened Steady segments cost 2 total.
+
+| Cumulative minutes | Steady | Hard | Forced |
+|---:|---:|---:|---:|
+| 15 | 1 | 2 | 3 |
+| 30 | 1 | 3 | 5 |
+| 45 | 2 | 4 | 8 |
+| 60 | 2 | 5 | 10 |
+
+| Transport class | Fictional average speed | Exertion |
+|---|---|---|
+| Bicycle / electric bicycle | Road 15, trail 7, open rough 3 km/h; difficult infeasible | 2 stamina/hour at Steady |
+| Motor vehicle | Intact highway 90, ordinary road 60, damaged road/trail 30, open rough 10, difficult 5 only if suitable (km/h) | No travel exertion beyond separately established fatigue |
+| Rowed boat | 4 km/h calm water | 3/hour |
+| Motor boat | 15 km/h calm water | None |
+| Farm tractor | Road 20, trail/damaged road/open rough 10 km/h | None |
+
+Current adjusts boat speed as declared; a blocked route remains infeasible. Highway is a maintained trunk or limited-access road; ordinary road includes sound grade/pavement; damaged highways use the damaged-road row. Weather may move highway to ordinary, ordinary to damaged, damaged to open rough once. Fuel, load feasibility, maintenance, crew and access remain distinct; F17 burden does not modify a motor vehicle within capacity.
+
+Other existing approved travel-only planning averages (not vehicle combat or operation mechanics): passenger train 100, high-speed train 240, freight train 55, helicopter 190, small propeller aircraft 210, passenger jet 800, cargo aircraft 640, sailboat 9, cargo ship 33, cruise ship 37, ferry 22, river barge 11 km/h. Use actual feasible access, infrastructure and conditions; include loading, boarding and delays. A coach uses the motor-vehicle row. These values do not introduce aircraft/large-boat operation systems.
+
+**Generic exploration:** when a meaningful location or route presents uncertainty, establish the goal, what is accessible, relevant skill, time, assistance and cost of failure. Navigation/Search addresses route knowledge and observation; Search/Surveillance covers observable conditions, Research/Communications records or conveys discoveries, Survival/Scavenging addresses available supplies as applicable. No roll manufactures resources or truth. Essential information follows SRD-07.4; a prolonged task uses the existing extended-task procedure, and an activity requiring a stop cannot also consume the same time as uninterrupted travel. This is an application of the core procedures, not adoption of the separately Proposed F19D activity system.
+
+**Vehicles and cargo (approved D-P2-11, playtest required).** If load classes apply, the following fictional class limits cover goods in addition to listed passengers and their personal worn/carried equipment:
+
+| Generic class | People | Cargo (lb) |
+|---|---:|---:|
+| Bicycle / electric bicycle | 1 | 50 |
+| Motorcycle | 2 | 100 |
+| All-terrain vehicle | 2 | 200 |
+| Passenger car | 5 | 800 |
+| Pickup | 3 | 1,500 |
+| Cargo van | 3 | 2,500 |
+| Farm tractor | 1 | 500 |
+| Rowboat / canoe | 2 | 300 |
+| Utility trailer | 0 | 1,000 |
+
+Record cargo once at its carrier vehicle or trailer location, not as carried by a person as well. Assign and record a mass before loading unknown goods; excess capacity cannot be carried. A GM may record a justified different figure for an unusual class/vehicle. With encumbrance off, the table guides feasibility only, with no mass-based speed penalty.
+
+**Animals:** F19A's owner-approved boundary supports horses only as riding animals; draft and pack animals remain non-mounted roles. Do not introduce additional mounts. Animal supply demand is charged from the same resource ledger as other actual supplies. RF-104's approved fictional daily water-unit references (horse 36, draft cattle 44, milking cow 100, dog 1.5, goat 8, sheep 6, laying hen 0.3) use the shared game water unit, not real animal care instructions; retain fractions and charge stock once. The detailed mounted gait, animal stamina, handling, load and care proposals are not approved for inclusion here; see the controlling classification. No new riding mechanics inferred.
+
+**Example:** a 9 km trail at Steady, no burden, has speed 3 km/h, moving duration 3 hours and stamina cost 6. With a declared burdened class: 2.25 km/h, 4 hours and 16 stamina. Add stops separately. If the trip ends halfway, charge only actual time and resources, not the planned remainder.
+
+### SRD-07.3 Social interaction, standing and fictional law
+
+Sources: [F16](../../Rules%20and%20Mechanics/Social%20Interaction.md#f16-social-interaction-and-reputation), [F16A](../../Rules%20and%20Mechanics/Social%20Interaction.md#f16a--law-and-legal-consequences). F16 is a delegated working foundation; F16A's six-step procedure and setting adaptation are approved, while granular unreviewed values remain Proposed; playtest required.
+
+1. Record the NPC's motive, boundary, relationship, trust, obligations, affiliations, contextual reputation and actual authority. State the intended outcome, leverage and feasibility.
+2. A routine agreement needs no roll; an impossible concession cannot be rolled. For consequential uncertainty select the actual task's Persuasion, Intimidation, Deception, Leadership or justified attribute; use ordinary or opposed D100 resolution as appropriate.
+3. Success achieves the feasible declared outcome, never mind control, compelled player belief or automatic hidden truth. Failure changes only justified costs or consequences. Do not repeat unchanged requests for new rolls; meaningful changed circumstances can create a new task.
+4. Record what actually changed, source, date, audience, visibility and before/after state. A successful check does not automatically change standing.
+
+| Attitude | Scoped standing | GM cue |
+|---|---:|---|
+| Hostile | −10 to −6 | May act against audience |
+| Wary | −5 to −2 | Guarded |
+| Neutral | −1 to +1 | Ordinary terms |
+| Receptive | +2 to +5 | Help at modest cost |
+| Supportive | +6 to +10 | May accept significant cost or risk |
+
+Standing begins at 0 and is clamped −10 to +10. A minor/significant/major evidenced event changes it ±1/±2/±3 respectively, once, at GM discretion. It is not global fame, morality or a compulsory behavioral script. Every standing entry names a particular audience and scope (place/topic), source, date and verification state. The optional hostile/supportive R03 circumstance step (−10/+10) may be used once if justified, not stacked with another modifier for the same attitude. Authority records issuer, scope, validity and restrictions; expertise does not vanish with appointment. Obligations record parties, terms, due date, fulfillment/dispute; reputation records audience, place/topic, sources and whether rumor or verified. Standard uses qualitative cards, Advanced adds relationship/faction records, Simulation may track evolving networks.
+
+**Fictional legal consequences.** Determine who has jurisdiction and interest; without such an enforcer there is no formal consequence, although social consequences may arise. Establish evidence separately; without it record suspicion rather than automatic arrest. Determine seriousness in fictional context. The enforcer selects an appropriate response within the approved six-step procedure; escalation is not automatic, and defense, appeal, settlement, withdrawal of a case or changed circumstances may end it. The six steps are:
+
+| Step | Response | Record |
+|---:|---|---|
+| 1 | Notice | Awareness and evidence |
+| 2 | Contact | Warning, question or summons |
+| 3 | Penalty | Agreed/established obligation or custody change |
+| 4 | Detention | Fictional custody and elapsed campaign time |
+| 5 | Charge or judgment | Case and applicable faction/campaign clock |
+| 6 | Sanction | Recorded judgment and justified consequences |
+
+Resolve uncertain response or defense with existing relevant checks, evidence, obligations and the shared clock. Routine action needs none; extended hearings use ordinary extended tasks where applicable. No automatic guilt, standing loss from unreviewed numerical defaults, invented fine scale or mandatory case length. Functioning institutions follow ordinary procedures; disrupted institutions may skip or delay steps; settlements and factions may apply their own fictional rules. Keep legal authority separate from the mechanical ability to act. Preserve player choice and table safety; sensitive scenes may be abstracted or handled off-screen. This is a fictional law framework, not legal advice or an extraction of the Proposed severity/clock/penalty calibrations.
+
+### SRD-07.4 Investigation and security grades
+
+Sources: [F15](../../Rules%20and%20Mechanics/Investigation.md#f15-investigation-and-evidence), [F15A](../../Rules%20and%20Mechanics/Investigation.md#f15a--physical-security-and-entry), [F15B](../../Rules%20and%20Mechanics/Investigation.md#f15b--technology-intrusion), [F15C](../../Rules%20and%20Mechanics/Investigation.md#f15c--infiltration-and-heist-subsystem). F15 delegated framework; OD-21/D1–D4 and OD-27 expressly approved, playtest required. Only abstract fictional game procedures; no real security techniques, specific tools or targets, catalogue data, or other Proposed granular rules.
+
+**Case procedure.** Write the objective fictional truth, timeline, actors, motives, locations and essential conclusions separately from player-visible evidence. Give each essential conclusion at least two independent discovery routes, preferably three; routes sharing an inaccessible prerequisite are not independent. Reveal obvious accessible facts without rolls. Players state question and method, GM assesses access and feasibility, and one consequential check resolves uncertain detail: Search for observation, Research for records, Forensics for interpretation, raw PER for immediate cues where appropriate. Apply eligible competencies and assistance once. Failure may cost declared time, detail or reliability, never erase obvious clues. Track evidence ID, source, observed/discovery times, provenance, observation/inference/rumor/verified state, reliability, access/custody and links. A custody transfer records from/to/time and condition; a gap signals uncertainty, not automatic falsity. Verification requires suitable corroboration or method; preserve conflicting accounts. Character knowledge may supply hints; players choose conclusions. Advance the campaign clock and update the case record. Standard uses clue cards, Advanced tracks custody and hypotheses, Simulation adds detailed fictional procedural records. No automatic truth detection or required player expertise to solve a puzzle.
+
+**Abstract security checks.** State the intended objective, fictional access and authorization, feasibility, obstacle grade and cost of uncertainty before rolling. A routine or impossible task needs no check. For uncertain tasks use the existing relevant D100 skill; a sustained grade task uses SRD-01 extended progress (target, interval and earned progress), with existing modifiers and assistance. A GM selects grade from fiction, not by a real system or specification. Mechanics governs mechanical bypass (OD-27); Electronics physical electronic systems; Computing software authorization; Search observation; Surveillance monitoring; Research risk evaluation; Leadership coordination; Resource Management administration. Streetwise is only for a distinct applicable task, not alternate mechanical bypass. Other appropriate existing skills apply by scope. A task without feasible access is impossible.
+
+| Abstract grade | Physical difficulty | Progress | Interval | System difficulty | Progress | Interval |
+|---:|---|---:|---|---|---:|---|
+| 0 | Routine or favorable +10 | — | — | Routine or favorable +10 | — | — |
+| 1 | Standard 0 | 3 | 1 min | Standard 0 | 3 | 10 min |
+| 2 | Challenging −10 | 6 | 1 min | Challenging −10 | 6 | 10 min |
+| 3 | Difficult −20 | 6 | 5 min | Difficult −20 | 6 | 30 min |
+| 4 | Severe −30 | 10 | 10 min | Severe −30 | 10 | 1 hr |
+
+Physical grade table: missing suitable tools gives −20 where the task remains feasible; absent means can make it infeasible. Grade 0 needs suitable means and time for routine resolution. These are fictional D100 difficulty/progress calibrations, not real-world access times. System grade 0 is routine with time in calm conditions; otherwise favorable. Essential clues always retain another route. The source's separate technical or Proposed-only procedures for forcing, tracing, setbacks and specific access stages are not included.
+
+**Alert** (per system or site; resolve one event once, not duplicate escalation):
+
+| State | Game consequence |
+|---|---|
+| Quiet | No alert modifier |
+| Noticed | −10 to the next foothold/objective or applicable operation-beat check |
+| Locked down | Planned access closed until fictional circumstances change; use fallback or leave |
+
+Move one step only on an event that a plausible fictional detector or responder can actually notice. An ordinary failure alone does not raise alert; monitored failure may if detectible, as may a critical failure or optional declared R04 major complication (1–3) when detection is plausible. No automatic escalation on success; an unobserved failure may still cost time or other declared fictional resources. Authorized defender checks or actions that resolve the underlying cause may reduce alert one step; record why and when. No universal response timetable: D3 permits optional GM response guidance, not mandatory times, and actual response depends on the fiction. The optional fictional system-response guideline is 30 minutes to a few hours at Noticed and minutes when staffed at Locked down (next shift otherwise); do not treat these as actual schedules or guarantees. No realistic detection/evasion techniques or site-specific response schedules are implied.
+
+**Optional abstract operation procedure (D4).** Before play name the objective, fallback and 3–6 meaningful beats, each with goal, lead, obstacle, consequence and grade if applicable. A specific true preparation entry (information, access, suitable resource or planned contribution) applies to one named beat for +5; preparation, eligible helpers and carried-forward free advantage together cap +10 on a check. No separate difficulty step. Inapplicable or stale entries give nothing. Resolve each beat with its ordinary D100 check or sustained grade task; contributions involving separate uncertainty use their own check. Strong or better completes the beat cleanly and gives +5 on the next beat within the cap; standard succeeds; failure permits the declared cost or fallback; critical failure causes a complication to address, with alert only if detected. If declared, R04 may be used once per beat. Noticed applies −10 to the next beat; Locked down prevents continuation as planned. A named fallback, triggered by failure or lockdown, carries its fictional cost, and gives +5 on the first beat after triggering it (within the ordinary combined cap where applicable). End, change approach or negotiate as fiction permits. Record actual progress, elapsed time, evidence, spent resources and consequences. These are approved abstract game rules, not an operational method.
+
 ## SRD-08 Creator templates
 
 Sources: [F27–F28](../../Rules%20and%20Mechanics/Optional%20Rules.md#f27-homebrew-and-extensibility), [F26](../../Game%20Master/Campaign%20Management.md).
@@ -724,4 +891,4 @@ These sample entries are illustrative and original to this SRD. Read each agains
 
 ## Release boundary
 
-No full occupation or competency catalogue, proprietary setting lore, named factions/characters, official adventures, artwork, maps, logos, trade dress, proprietary expression outside the designated material or software source is included. This editorial reconciliation is limited to the existing eight-section draft and its added subsections SRD-05.1, SRD-06.1 and SRD-06.2 and, under OD-26 (2026-12-18), the generic reference tables, class tables, original sample entries and blank record layouts added in later revisions. Named catalogue entries, model statistics, prices, full catalogues and Proposed-only modules remain excluded. Final extraction/coverage review, rights and attribution audit, verified rights holder, legal review, playtest and separate owner release approval remain required. No CC BY 4.0 activation.
+No full occupation or competency catalogue, proprietary setting lore, named factions/characters, official adventures, artwork, maps, logos, trade dress, proprietary expression outside the designated material or software source is included. This pre-release draft includes the existing eleven sections, the combat and condition subsections, generic reference tables, class tables, original sample entries and blank record layouts under OD-25/26, and the owner-directed Package 1 extraction of approved generic survival, travel, social and investigation procedures in SRD-07.1–07.4. Further Package 1 extraction is pending. Named catalogue entries, model statistics, prices, full catalogues and Proposed-only modules remain excluded. Final extraction/coverage review, rights and attribution audit, verified rights holder, legal review, playtest and separate owner release approval remain required. No CC BY 4.0 activation.
