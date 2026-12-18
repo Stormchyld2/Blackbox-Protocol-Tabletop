@@ -22,7 +22,7 @@ Sorted by earliest stated year, not inferred exact date. This is a navigation in
 
 | Date / period | Development and source status | Originating section |
 |---|---|---|
-| Early 1920s | Halden parents immigrate from Norway — Approved; 1922 proposed | Corporate history — Halden family and Cindrix leadership (Block 6B) |
+| 1922 | Einar and Ingrid Halden immigrate from Bergen, Norway — Approved 17 December 2026 | Corporate history — Halden family and Cindrix leadership (Block 6B) |
 | 1926 | Malcolm Halden born in Minneapolis — Approved | Corporate history — Halden family and Cindrix leadership (Block 6B) |
 | 1944–1948 | BS electrical engineering, University of Minnesota — Approved | Corporate history — Halden family and Cindrix leadership (Block 6B) |
 | 1948 | Martin Kessler born — Proposed | Notable historical people — public biographical chronology |
@@ -622,7 +622,7 @@ Resolved in 9B: Veydran co-founder Dr. Martin Havelock is distinct from former c
 
 | Date | Milestone | Status |
 |---|---|---|
-| Early 1920s | Halden parents immigrate from Norway | Approved; 1922 proposed |
+| 1922 | Einar and Ingrid Halden immigrate from Bergen, Norway | Approved 17 December 2026 |
 | 1926 | Malcolm Halden born in Minneapolis | Approved |
 | 1944–1948 | BS electrical engineering, University of Minnesota | Approved |
 | 1948–1950 | MS electrical engineering, MIT | Approved |

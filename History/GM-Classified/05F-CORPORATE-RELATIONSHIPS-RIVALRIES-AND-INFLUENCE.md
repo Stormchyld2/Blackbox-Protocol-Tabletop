@@ -5,7 +5,7 @@
 ## The institutions behind everyday life, 2026
 
 **Setting:** Core (2026), with scenario-dependent continuities for Signal Lost and Dead Zone.  
-**Status:** Working narrative framework. The established identities, leadership and ownership in 05C–05E remain authoritative. Illustrative disputes and transactions in this dossier are **scenario material**, not fixed historical events.  
+**Status:** GM-facing narrative framework. The established identities, leadership and ownership in 05C–05E remain authoritative. The six illustrative disputes and conditional later-era corporate trajectories in Sections IV–V are approved GM-selectable scenario material (18 December 2026), not fixed historical events.  
 **Audience:** GM reference. Ordinary commercial relationships are public or discoverable; possible private motives must be established through play. No new classified program facts are introduced.  
 **Companions:** `World/Setting/CORPORATE-AND-RETAIL-GUIDE.md`, `05E-OTHER-CORPORATE-POWERS-AND-RETAILER-BIOS.md`, `05C-HALDEN-INSTITUTE-AND-CINDRIX-ORIGINS-GM.md`, `05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md`, and `World/Setting/ORGANIZATIONS.md`.
 

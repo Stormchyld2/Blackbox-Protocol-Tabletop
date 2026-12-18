@@ -1568,9 +1568,9 @@ By the end of the decade, digital platforms and logistics networks had become es
 
 The expansion of digital commerce and large service providers reshaped everyday economic life, while making corporate concentration, data custody and institutional independence central questions of public policy.
 
-## 2016 — The Harrowgate Affair and Public Oversight of Blackbox-Related Systems
+## 2016 — The Harrowgate Affair and Public Oversight of Contractor-Operated Systems
 
-The Harrowgate Affair exposed unlawful monitoring by a contractor operating a Blackbox-related system. The public record identified the contractor and the individuals prosecuted. It did not implicate Cindrix, Veydran or Vantrell. The case led to prosecutions, resignations and changes in oversight requirements for systems used by public institutions.
+The Harrowgate Affair exposed unlawful monitoring by a contractor operating a specialist system under government contract. The public record identified the contractor and the individuals prosecuted. It did not implicate Cindrix, Veydran or Vantrell. The case led to prosecutions, resignations and changes in oversight requirements for systems used by public institutions.
 
 The case was not evidence that every organization involved in complex technical services had participated in wrongdoing. Its significance lay in the documented actions of the responsible parties and the questions raised about supervision, records and the exercise of public authority.
 
@@ -1586,7 +1586,7 @@ The affair reinforced the principle that technical access did not itself establi
 
 **HISTORICAL SIGNIFICANCE**
 
-The Harrowgate Affair became a defining public accountability case in the Blackbox-related sector and reinforced the need for independent oversight.
+The Harrowgate Affair became a defining public accountability case in the technical-services sector and reinforced the need for independent oversight.
 
 ## 2017 — The Rohingya Refugee Emergency
 

@@ -1,6 +1,6 @@
 # GM-only historical reference
 
-**Editorial status — 18 December 2026:** Planning document only. The separate Cindrix Field Services Group 7 origin and four missions have been adopted in 05B; do not treat the other candidate assignments, interventions, sites, outcomes or staffing as established. Earlier draft/status labels are superseded only for the specific adoptions stated here.
+**Editorial status — 18 December 2026:** This remains a development outline, not a completed intervention history. The distinctions between directly assigned operators, seconded government personnel and independent contractors, lawful jurisdiction, separate corporate commands and varied legitimate field roles are retained as approved GM development guidance. Seven and the four missions are adopted in 05B. The two limited successful assistance cases in Dominica and Uruguay are adopted in their regional companions; other candidate operations, third-contractor particulars, facilities, exact staffing and insignia dates remain open. Earlier draft/status labels are superseded only for the specific adoptions stated here.
 
 **Audience: GM only. Not for player publication.**
 
@@ -21,12 +21,12 @@
 - Establish distinct directly assigned Blackbox operators, seconded government personnel and contracted operators; clarify lawful assignment, jurisdiction, command responsibility and limits.
 - Develop the BP patch and its relationship to field identity (Player's Handbook cover anchor). Dates of adoption, insignia standards, unit names and public recognition remain open.
 - Include technical, medical, logistical, investigative, protective and security personnel.
-- Reconcile Cindrix's separate classified contractor history and the proposed Field Services Group 7 (Seven), Ashfall, Saltline, Northlight and Quiet Ledger from 05B before adopting any specifics. Preserve distinction between Cindrix, Halden Institute and Blackbox.
+- Reconcile Cindrix's separate classified contractor history and the approved Field Services Group 7 (Seven), Ashfall, Saltline, Northlight and Quiet Ledger from 05B; its existing scope governs.  Preserve distinction between Cindrix, Halden Institute and Blackbox.
 
 ### International private military organizations
 - Develop Cindrix and Northreach Global Security as the two prominent allied international private military contractors. Cindrix maintains international bases of its own, to be placed through the regional histories; Northreach retains its independent Belize regional headquarters and may develop other facilities. Both have distinct corporate leadership, personnel and lawful contractual responsibilities.
 - Develop a third, smaller international private military contractor as a recurring antagonist, with independent ownership, motives and institutional history. Country, name, scale and leadership remain open; avoid assigning fictional wrongdoing to real organizations or national populations.
-- Reconcile Seven's proposed history with Cindrix's broader establishment; neither company's personnel are automatically Blackbox operators. Other contractors and national forces continue to exist. No global force totals or exact facility network adopted.
+- Reconcile Seven's adopted history with Cindrix's broader establishment; neither company's personnel are automatically Blackbox operators. Other contractors and national forces continue to exist. No global force totals or exact facility network adopted.
 
 ## 3. Legitimate field operations
 - Develop original historical missions involving continuity restoration, humanitarian relief, protection, emergency communications, authorized intelligence support and limited security work.
@@ -39,14 +39,15 @@
 - Develop background, local political context, legitimate mandate, restoration efforts, responsibility for failures, diplomatic consequences and status in January 2026.
 - Distinguish state capacity failure from loss of sovereignty. Never establish an inevitable global collapse or automatic transition between eras.
 
-### Candidate register (GM-only; not established events)
-- G02-IC01: Dominica, proposed 2006–2008, separate fictional governmental-capacity crisis and successful limited assistance/handover. See [G02 GM companion](G02-GM-COMPANION.md). Location and chronology subject to historical suitability review and HW-09/10 reconciliation; no real official assigned invented wrongdoing. Does not modify actual disasters or establish an adopted operation.
+### Adopted restricted cases and remaining candidate register (GM-only)
+- G02-IC01: Dominica, 2006–2008, limited fictional service-capacity disruption and successful invited assistance/handover. See [G02 GM companion](G02-GM-COMPANION.md). No national-government collapse, actual disaster causation or real official's involvement is established.
+- G03-GM01: Uruguay, 2010–2011, limited invited technical liaison and successful handover during the already-approved fictional Eastern Lagoon Emergency (UY-F06). See [G03 GM companion](G03-GM-COMPANION.md); local responsibility endures. Neither case establishes a broad right of intervention.
 - G02 independent antagonist development: MX-F02, SV-F02 and HN-F02; no established Blackbox affiliation or common sponsor. Develop named actors in the owning histories.
 
 - Develop several distinct competing fictional regional cartels and their historical relationships as appropriate; retain independent motives and narrative-level economic rivalries. Names, membership and relationships are open.
 
 
-- BZ-F02: Belize regional compound operated by Northreach Global Security Ltd. (NGS), an independent privately held Canadian security and defence company founded in Ottawa in 2003 by retired Lieutenant-Colonel Daniel Bellerose, a former JTF 2 officer. Fictional British withdrawal after the real 2011 reduction, relinquishment to Belize and commercial acquisition/lease around 2015; G04/HW-09 owns British emergency development. Preserve Belize Defence Force responsibilities, Cindrix partnership without ownership, and separate BP command. Earlier American ownership, Stann Creek/Blackwater Point and 2005–2006 foundation superseded. Compound cannot participate in the earlier Dominica intervention; any pre-existing parent assistance remains open. Belize serves as the permanent Central American and Caribbean Regional Headquarters. International recruitment is foundational; detailed founder biography, command responsibilities and transfer terms pending.
+- BZ-F02: Belize regional compound operated by Northreach Global Security Ltd. (NGS), an independent privately held Canadian security and defence company founded in Ottawa in 2003 by retired Lieutenant-Colonel Daniel Bellerose, a former JTF 2 officer. Fictional British withdrawal after the real 2011 reduction, relinquishment to Belize and acquisition/transfer process from 2018, redevelopment 2019 and permanent headquarters opening in 2021; G04/HW-09 owns British emergency development. Preserve Belize Defence Force responsibilities, Cindrix partnership without ownership, and separate BP command. Earlier American ownership, Stann Creek/Blackwater Point and 2005–2006 foundation superseded. Compound cannot participate in the earlier Dominica assistance; any pre-existing parent assistance remains open. Belize serves as the permanent Central American and Caribbean Regional Headquarters. International recruitment is foundational; detailed founder biography, command responsibilities and transfer terms pending.
 
 ## 5. Compromised operations and institutional infiltration
 - Develop wholly fictional incidents of false attribution, unauthorized government destabilization, political interference and abuse of field assignments.

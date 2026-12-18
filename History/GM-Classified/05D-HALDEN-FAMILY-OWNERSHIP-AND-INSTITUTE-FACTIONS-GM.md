@@ -1,5 +1,7 @@
 # GM-only historical reference
 
+**Restoration follow-up — 18 December 2026:** The author's earlier explicit approval establishes Bergen, Norway, as Einar and Ingrid Solberg Halden's hometown and 1922 as their immigration year. Apply those exact details to all older proposed or unspecified references; Malcolm's 1926 Minneapolis birth remains unchanged.
+
 **Audience: GM only. Not for player publication.**
 
 **GM ONLY — BEGIN**
@@ -22,7 +24,7 @@ Editorial precedence: the adopted governance decision in section XIII supersedes
 
 ## I. The first generation: prosperity without a dynasty
 
-**Einar Halden (1895–1972; proposed)** was raised in a commercially established Norwegian household connected to electrical and marine supply distribution. He understood inventory, credit, repair work and the practical consequences of an unreliable delivery. He was comfortable, not an industrial magnate. **Ingrid Solberg Halden (1898–1981; proposed)** came from an educated Norwegian family and had worked in clerical and educational administration. The couple emigrated to the United States in **1922 (proposed exact year, consistent with approved early-1920s migration)**. Their stated reason was opportunity for children they hoped to raise, not political exile or financial ruin.
+**Einar Halden (1895–1972; proposed)** was raised in a commercially established Norwegian household connected to electrical and marine supply distribution. He understood inventory, credit, repair work and the practical consequences of an unreliable delivery. He was comfortable, not an industrial magnate. **Ingrid Solberg Halden (1898–1981; proposed)** came from an educated Norwegian family and had worked in clerical and educational administration. Both Einar and Ingrid were from **Bergen, Norway**. The couple emigrated to the United States in **1922**, as explicitly approved by Jay on 17 December 2026. Their stated reason was opportunity for children they hoped to raise, not political exile or financial ruin.
 
 The couple settled in **Minneapolis**, where Einar invested in a small electrical supply concern and gradually acquired a minority partnership. Ingrid helped manage the household finances and emphasized literacy, mathematics and public service. They weathered the Depression with relative security, although customers and neighbors did not. Their son **Malcolm Halden (1926–2001; approved)** grew up seeing that a family's stability could depend on systems beyond its control.
 

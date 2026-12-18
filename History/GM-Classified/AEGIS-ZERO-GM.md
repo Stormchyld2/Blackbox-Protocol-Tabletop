@@ -1,5 +1,7 @@
 # GM-only historical reference
 
+**Restoration follow-up — 18 December 2026:** The legitimate company's potential commercial relationships described in the [Aegis-Zero corporate history](../Corporate%20Histories/Aegis-Zero) are accepted as plausible GM scenario opportunities. Cooperation or competition with Cindrix, Veydran, Vantrell, Northreach and CircuitPoint is not an established contract, alliance, shared ownership, or access to classified information.
+
 **Audience: GM only. Not for player publication.**
 
 **GM ONLY — BEGIN**

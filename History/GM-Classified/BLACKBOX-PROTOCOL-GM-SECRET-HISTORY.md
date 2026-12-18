@@ -546,6 +546,8 @@ No single definitive cause of global collapse is established. The open questions
 
 ## Flexible campaign variables
 
+**Approved GM guidance (18 December 2026):** Each variable below is intentionally left open to campaign selection and outcomes; it is not an unresolved requirement to determine a universal official answer. The current editorial table below governs remaining publication work.
+
 - The status of a **specific** disputed Continuity Zero successor installation.
 - The motives of particular present-day actors seeking old records.
 - Which local or regional scandals become central to a campaign.
