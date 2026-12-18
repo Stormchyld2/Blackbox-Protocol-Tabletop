@@ -477,6 +477,12 @@ Baseline `5549203`. Sets A and B (215 Core products, 181 Dead Zone IDs) were alr
 - Cause: while landing the stacked SRD pull requests, conflict markers in `Publications/Licensing/Blackbox SRD.md` were committed to main by mistake (my error). Only marker lines and extra blank lines were removed; no content changed. Sections SRD-09, SRD-10 and SRD-11 each appear once.
 - Verification: no marker lines remain; table column counts checked by script. No tests run.
 
+## 2026-12-18 — SRD prose for new tables
+
+- Authorized task: owner asked for explanatory prose and short worked examples for the new SRD tables, in the style of SRD-01 to SRD-08; no new mechanics and no table value changes.
+- Changed: `Publications/Licensing/Blackbox SRD.md` only (64 added lines, none removed). Prose added for the conditions and falls tables (SRD-06.1, SRD-06.2) and every table group in SRD-09, SRD-10 and SRD-11.
+- Verification: diff shows additions only; every worked example recomputed by hand from the owning rules; table column counts checked. No tests run. Pull request pending owner review.
+
 ## 2026-12-18 — Phase 7 owner decisions and formal migration closure (Atlas)
 
 - Authorized: Jay approved both recommendations from the targeted remediation: EQ-052 skill concordance and bounded supporting-field recovery. Recorded OD-27 and OD-28 (OD-26 was concurrently assigned to the separate SRD scope amendment). Prior conditional closure authorization applies. No new development phase or general audit.
