@@ -1,6 +1,6 @@
 # Human playtest package
 
-**Edition note (2026-12-14).** This kit cites GM-15 (a desk reference) in places. GM-15 is not part of this edition and states no rules of its own; use [GM-01 — Difficulty and Checks Quick Reference](../Rules%20and%20Mechanics/Resolution.md#gm-01--difficulty-and-checks-quick-reference) instead.
+**Edition note (2026-12-18).** [GM-15 — Resolution Desk Reference and Example of Play](Game%20Master%20Rules.md#gm-15--resolution-desk-reference-and-example-of-play) is restored as an editorial aid, playtest required. It states no rules of its own; the owning rules and [GM-01 — Difficulty and Checks Quick Reference](../Rules%20and%20Mechanics/Resolution.md#gm-01--difficulty-and-checks-quick-reference) govern. Human sessions, timings and physical print checks remain deferred; none is represented as completed.
 
 **Print with the legacy trackers.** Include the [tracker corrections and continuation fields](../Characters/Character%20Sheets.md) with pages 1, 2 and 4. For Standard check half supply and just below half separately. The first counts as supplied and the second incurs one shortage day and the applicable 5 stamina loss. Record any participant who instead follows the older footer. Test whether a second GM can resume the same development project without repeating its award.
 
@@ -261,7 +261,7 @@ The recovery rule is in the manifest (`moduleLifecycle.recoveryPolicy`): explici
 - A2.2 uses the Proposed replacement above with the Combat and Time and Actions rules; GM-02 is not required. Use F13 in Injuries and Recovery for the separate A2.3 exercise.
 - Zero HP and recovery: GM-03 §"At zero HP", §"Recovery".
 - Pressure: GM-04 §"2. Meaningful pressure event: one WIL check", §"3. Apply the current band".
-- Investigation: GM-06; social: GM-07; desk summary: GM-15 §"1. Desk reference: one task in six steps".
+- Investigation: GM-06; social: GM-07; desk summary: GM-15 §§1–2 ("Decide whether and what to roll" and "Build the target and adjudicate").
 - Funds: $2,500 starting; prices in dollars (Core catalogue, cents).
 
 ### 2. Signal Lost era start card (Track B)
