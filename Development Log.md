@@ -337,3 +337,90 @@ Baseline `5549203`. Sets A and B (215 Core products, 181 Dead Zone IDs) were alr
 - Implementation commit: `38b162b20106d759e12df346db7318aec29e27a8` on `main`.
 - Verification: fetched main head, recursive tree and all three destination contents; precisely the three expected existing blobs changed and each matched its staged content and SHA. All original archive fenced passages unchanged. No decision-count, mechanics or unrelated history changes; no CI or playtest claimed.
 - Outstanding: optional GM discovery outcomes remain variable. No broader stage closure or separate Codex session.
+
+## 2026-12-18 — Explicit owner approval of existing History and Worldbuilding (Atlas)
+
+- Authorized task: Jay authorized approving existing unapproved active setting content on main and expressly limited this to History and Worldbuilding, keeping the mechanical freeze. Read all 141 active History/Worldbuilding file blobs (excluding History/Archive); examined status markers and scoped relevant owning histories, not original repository sources. Publication strategy, mechanics, adventures, archives, future development and publication clearance excluded.
+- Recorded direct approval declarations in 76 History/Worldbuilding files; updated the controlling Development Register and Canon Authority Record to reflect that approval. Existing narratives were preserved byte-for-byte apart from added status declarations; the authority table was updated for consistent status. 39 regional working-fiction entries addressed; existing HW-02–07 histories, remaining compatible corporate and era narratives, and optional GM guidance adopted within their respective scopes. Previously declined material and deliberately open variables not promoted. The earlier 173-entry review remains unchanged.
+- Implementation commit: `3130c14f19d5074e4e6b1afc762372ea4d243472`; baseline `4c4d843a89693a75a3e55f49b7b5c23297b382bd`.
+- Exact changed paths:
+  - `Canon Authority Record.md`
+  - `Development/Development Register.md`
+  - `History/Core/05A-CORPORATE-HISTORY-IN-DEPTH.md`
+  - `History/Core/05E-OTHER-CORPORATE-POWERS-AND-RETAILER-BIOS.md`
+  - `History/Core/06A-EVERYDAY-LIFE-AND-CULTURE-IN-DEPTH.md`
+  - `History/Core/BLACKBOX-PROTOCOL-ALTERNATE-HISTORY.md`
+  - `History/Core/HW-02-HALDEN-INSTITUTE-PUBLIC-HISTORY.md`
+  - `History/Core/HW-03-INTERNATIONAL-PREPAREDNESS-PUBLIC-HISTORY.md`
+  - `History/Core/HW-04-CONTINUITY-ECONOMY-PUBLIC-HISTORY.md`
+  - `History/Core/HW-05-ACCOUNTABILITY-PUBLIC-HISTORY.md`
+  - `History/Core/HW-06-MERIDIAN-ACCORDS-PUBLIC-HISTORY.md`
+  - `History/Core/HW-07-INSTITUTIONAL-DEPENDENCE-PUBLIC-HISTORY.md`
+  - `History/Core/Regional/G01-CA-PUBLIC-HISTORY.md`
+  - `History/Core/Regional/G01-US-PUBLIC-HISTORY.md`
+  - `History/Core/Regional/G02-CARIBBEAN-PUBLIC-HISTORY.md`
+  - `History/Core/Regional/G02-CENTRAL-AMERICA-PUBLIC-HISTORY.md`
+  - `History/Core/Regional/G02-MX-PUBLIC-HISTORY.md`
+  - `History/Corporate Histories/Aegis-Zero`
+  - `History/Corporate Histories/Blackgate Armory`
+  - `History/Corporate Histories/Cindrix Corporation`
+  - `History/Corporate Histories/CircuitPoint`
+  - `History/Corporate Histories/Freshfield's Market`
+  - `History/Corporate Histories/Gridline Energy`
+  - `History/Corporate Histories/Harvest & Homestead`
+  - `History/Corporate Histories/Haven Home`
+  - `History/Corporate Histories/Ironfield Supply`
+  - `History/Corporate Histories/Meridian Foodservice Supply`
+  - `History/Corporate Histories/Motorway Direct`
+  - `History/Corporate Histories/Northreach Global Security`
+  - `History/Corporate Histories/Officepoint`
+  - `History/Corporate Histories/Redline Auto Parts`
+  - `History/Corporate Histories/Ridgeline Outfitters`
+  - `History/Corporate Histories/Sentinel Supply Company`
+  - `History/Corporate Histories/Stride Athletics`
+  - `History/Corporate Histories/Vantrell Group`
+  - `History/Corporate Histories/Veydran Group`
+  - `History/Corporate Histories/Vitalis Medical Supply`
+  - `History/GM-Classified/00-MASTER-HISTORICAL-TIMELINE.md`
+  - `History/GM-Classified/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md`
+  - `History/GM-Classified/05H-CORPORATE-ORGANIZATION-AND-FACTION-INTEGRATION.md`
+  - `History/GM-Classified/05I-CORPORATE-AND-INSTITUTIONAL-ORGANIZATION-RECORDS.md`
+  - `History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md`
+  - `History/GM-Classified/COLLAPSE-SCENARIO-OVERLAY-FRAMEWORK.md`
+  - `History/GM-Classified/CORPORATE-CONTINUITY-MATRIX.md`
+  - `History/GM-Classified/Core History GM Companion.md`
+  - `History/GM-Classified/Corporate History GM Companion.md`
+  - `History/GM-Classified/Dead Zone History GM Companion.md`
+  - `History/GM-Classified/ERA-TRANSITIONS-AS-LIVED-EXPERIENCE.md`
+  - `History/GM-Classified/G01-GM-COMPANION.md`
+  - `History/GM-Classified/G02-GM-COMPANION.md`
+  - `History/GM-Classified/G03-GM-COMPANION.md`
+  - `History/GM-Classified/HERITAGE-RANCH-AND-SETTLEMENT-THREE-ERA-HISTORY.md`
+  - `History/GM-Classified/HW-02-HALDEN-INSTITUTE-IDEOLOGICAL-HISTORY-GM.md`
+  - `History/GM-Classified/HW-03-LOOKING-GLASS-INTERNATIONAL-HISTORY-GM.md`
+  - `History/GM-Classified/HW-04-BLACKBOX-INITIATIVE-FIRST-DECADE-GM.md`
+  - `History/GM-Classified/HW-05-POLITICAL-CORRUPTION-OVERSIGHT-GM.md`
+  - `History/GM-Classified/HW-06-ESTABLISHMENT-OF-BLACKBOX-PROTOCOL-GM.md`
+  - `History/GM-Classified/HW-07-INSTITUTIONAL-AUTONOMY-FRAGMENTATION-GM.md`
+  - `History/GM-Classified/HW-10-CLASSIFIED-OPERATIONS-INITIAL-OUTLINE-GM.md`
+  - `History/GM-Classified/LATER-ERA-CONFLICTS.md`
+  - `History/GM-Classified/LIMITED-INTERVENTIONS-AND-BLOWBACK.md`
+  - `History/GM-Classified/Signal Lost - AEGIS-ZERO-CONTINUITY.md`
+  - `History/GM-Classified/Signal Lost - BLACK-WIRE-UNION-CONTINUITY.md`
+  - `History/GM-Classified/Signal Lost - BRACA-VUKOVIC-CONTINUITY.md`
+  - `History/GM-Classified/Signal Lost - LUNG-SING-SOCIETY-CONTINUITY.md`
+  - `History/GM-Classified/Signal Lost - ORLOV-CAPITAL-CONTINUITY.md`
+  - `History/GM-Classified/Signal Lost - VOLCHYA-BRATVA-CONTINUITY.md`
+  - `History/Shared/01A-GLOBAL-EVENTS-IN-DEPTH.md`
+  - `History/Shared/03A-CONFLICTS-AND-INCIDENTS-IN-DEPTH.md`
+  - `History/Signal-Lost/07-SIGNAL-LOST-HISTORY.md`
+  - `History/Signal-Lost/07A-SIGNAL-LOST-HISTORY-IN-DEPTH.md`
+  - `Worldbuilding/Campaign Principles/Core.md`
+  - `Worldbuilding/Campaign Principles/Dead Zone.md`
+  - `Worldbuilding/Campaign Principles/Signal Lost.md`
+  - `Worldbuilding/Corporations.md`
+  - `Worldbuilding/Hazards and Animals.md`
+  - `Worldbuilding/Organizations.md`
+  - `Worldbuilding/Settlements.md`
+- Verification: fetched main branch head, recursive tree, and all 78 modified destination contents at the verified main SHA; exactly those existing blobs changed, all contents and blob SHAs matched intended changes. No file created/deleted, no mechanical, adventure, publication, licensing or archival file changed. File-level modifications were additive approval notices only; the register was appended and status authority updated. No CI, external fact-check, publication screening or playtest claimed. No separate Codex session launched.
+- Outstanding: intentionally conditional campaign details, unestablished facts, external factual/name review and future worldbuilding remain for normal development. No new development phase or mechanical exception declared.
