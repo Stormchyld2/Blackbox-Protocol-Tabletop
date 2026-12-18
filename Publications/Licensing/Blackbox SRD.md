@@ -166,6 +166,8 @@ Stress 0–100. Distinct pressure event intensity 5/10/20, WIL check: strong or 
 
 Sources: [F12B](../../Rules%20and%20Mechanics/Combat.md#f12b--conditions-area-effects-and-vehicle-combat). Distinct conditions apply as ordinary modifiers; the same condition never stacks with itself; penalty order follows SRD-01.
 
+A condition is a short-lived state with a fixed effect, a cause and an end. Apply each condition that is in play as an ordinary situational modifier to the affected D100 target, together with any injury penalty and stress band, in the order given in SRD-01: judge feasibility on the raw sum first, apply the combined cap where the mode uses one, then add the difficulty. The same condition never stacks with itself, and the table does not replace injury or stress penalties. A condition ends when the table or its source says so; nothing about a condition removes a character's choices, only the targets and actions it names. Example: a character is prone and dazed. Close Combat attacks and evasion take −10 for prone and all checks take −10 for dazed; the two are distinct conditions, so the target for a Close Combat check at skill 60 and standard difficulty is 60 − 10 − 10 = 40, and the dazed character has no reaction until the end of their next turn.
+
 | Condition | Effect | Ends |
 |---|---|---|
 | Prone | −10 Close Combat attacks and DEX evasion; attackers at engaged +10; ranged attacks from far or beyond −10 against a prone target | Standing costs the movement allowance; dropping prone is free |
@@ -186,6 +188,8 @@ Sources: [F12B](../../Rules%20and%20Mechanics/Combat.md#f12b--conditions-area-ef
 Sources: [F13](../../Rules%20and%20Mechanics/Injuries%20and%20Recovery.md#falls-and-environmental-harm-d20-conversion).
 
 Falls use one D20 environmental harm roll with no degree bonus. Vertical drop in metres, lower bound included:
+
+Use the fall table when a character, creature or object drops a measured vertical distance. Roll the one D20 environmental harm roll, add the profile for the band, and add any situational harm the band names; there is no degree bonus. Compute penetrating harm and injury severity from the harm and injury tables in SRD-09 exactly as for an attack, with armor applied only if it genuinely protects against the harm. Poison, toxins and illness use the interval procedure after the table: one CON resistance check per interval, with the same D20 harm on a failure. Example: a character falls 6 m, which is the High band. The D20 shows 7, so base harm is 2; with the High adjustment of +2 the harm is 4, a severe injury (−20). If the character first makes an Athletics check to affect the landing and succeeds, the profile drops to Moderate and the harm is 2 + 1 = 3, a moderate injury (−10).
 
 | Vertical drop | Harm profile | Situational harm |
 |---|---|---|
@@ -222,9 +226,13 @@ Content record: stable namespaced ID, version, name, author, description, rules 
 
 ## SRD-09 Reference tables
 
+The tables in SRD-09 gather in one place the numbers used by the procedures in SRD-01 to SRD-08. They add no rule: each states, in lookup form, a procedure already given above. Use them at the table during play (harm, injury, stress, range and cover, GM chance roll) or when preparing a scenario (probability, area-effect classes, initiative). Where a table and a procedure appear to differ, the procedure and the owning rules control and the table is corrected.
+
 Sources: [Resolution](../../Rules%20and%20Mechanics/Resolution.md), [F11](../../Rules%20and%20Mechanics/Time%20and%20Actions.md), [F12](../../Rules%20and%20Mechanics/Combat.md), [F13](../../Rules%20and%20Mechanics/Injuries%20and%20Recovery.md), [F14](../../Rules%20and%20Mechanics/Psychology.md). Restates the procedures above as tables; no value is new. Approved values keep their playtest-required classification in the owning rules.
 
 ### Harm roll
+
+Use this table whenever a successful harmful action, an environmental hazard or an area effect inflicts harm. Roll one D20 and read the base harm, add the harm profile of the weapon class or hazard, add the degree bonus for the attacker's success category (environmental harm and area effects have none), then subtract armor once, to a minimum of zero. Several worn armor pieces add their ratings up to a total of 3. The result is the penetrating harm that goes to the HP pool and, before the clamp, to the injury severity table. Example: an attacker with a strong success uses a Moderate weapon and rolls 12 on the D20. Base harm is 3, plus 1 for the profile and 1 for the strong success makes 5. The target wears armor rated 1, so penetrating harm is 4.
 
 | D20 result | Base harm |
 |---|---:|
@@ -244,6 +252,8 @@ Penetrating harm = max(0, base + profile + degree − armor). Armor is 0–3, st
 
 ### Injury severity
 
+Classify the penetrating harm from the harm roll before it is clamped to current HP; a low pool does not make an injury less severe. The severity sets the injury penalty that applies, at its highest relevant size and only once, to the tasks it affects, and the minimum eligible rest that must pass, together with HP returning to maximum, before the penalty can end. Example: penetrating harm of 4 is a severe injury, so directly affected tasks take −20, and the penalty ends only when HP is back at maximum and at least 7 days of eligible rest have passed.
+
 | Penetrating harm | Severity | Injury penalty |
 |---:|---|---|
 | 0 | None | None |
@@ -262,6 +272,8 @@ Penetrating harm = max(0, base + profile + degree − armor). Armor is 0–3, st
 ### Probability of success categories
 
 For effective target T (1–99): critical success 1%; exceptional max(0, floor(T/5)−1)%; strong max(0, floor(T/2)−max(1, floor(T/5)))%; standard T−max(1, floor(T/2))%; ordinary failure 99−T%; critical failure 1%.
+
+These tables show how often each success category occurs for an effective target T (after the final 1–99 clamp) and how contested checks resolve. Use them to set difficulty, to judge how risky a plan is, or to check that a procedure behaves as intended; they do not change how a check is made. The first table gives the percentage of each category on a single check; the second gives the result of two opposed checks, where the higher category wins, then the larger margin, ties keep the status quo, and both failing means neither action succeeds. Example: at T = 60 a check is a critical success 1%, exceptional 11%, strong 18%, standard 30%, and fails 39%, so it succeeds 60% of the time. Two characters opposing each other at 50 and 50 each win 37.25% of the time, tie on success 0.5% of the time, and both fail 25% of the time.
 
 | T | Critical success | Exceptional | Strong | Standard | Failure | Critical failure |
 |---:|---:|---:|---:|---:|---:|---:|
@@ -292,6 +304,8 @@ Opposed checks (all 10,000 independent D100 pairs; category, then signed margin;
 
 Initiative stat = floor((DEX + PER) / 2); modifier IM = floor((Initiative − 50) / 10). Initiative score = D20 + IM, rolled once per encounter.
 
+At the start of an encounter every participant, player or non-player, rolls one D20 and adds the modifier shown for their Initiative stat. The stat is floor((DEX + PER) / 2) using effective attributes, and the modifier is floor((Initiative − 50) / 10). Highest score acts first. The die is rolled once and kept; if effective DEX or PER later changes, recompute the modifier and keep the original die. Ties go to the higher Initiative stat, then the higher PER, then simultaneous action. Example: DEX 60 and PER 70 give Initiative 65 and a modifier of +1; a D20 roll of 14 gives a score of 15. A character with DEX 50 and PER 45 has Initiative 47 and a modifier of −1.
+
 | Initiative | 15–19 | 20–29 | 30–39 | 40–49 | 50–59 | 60–69 | 70–79 | 80 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | IM | −4 | −3 | −2 | −1 | 0 | +1 | +2 | +3 |
@@ -299,6 +313,8 @@ Initiative stat = floor((DEX + PER) / 2); modifier IM = floor((Initiative − 50
 ### Stress
 
 Resilience P = floor((WIL + CON) / 2). On a distinct pressure event make one WIL check.
+
+Use the stress tables when the GM declares a distinct pressure event. Choose the intensity (5 low, 10 moderate, 20 high), have the character make one WIL check, and add stress according to the result. Then compare the new stress total with the character's band thresholds, which come from resilience: the highest band reached gives its penalty to the affected tasks only. Recovery follows the stated amounts and is never repeated for the same interval. Example: a character with WIL 55 and CON 49 has resilience 52, so strained begins at 26, pressured at 52 and overwhelmed at 77. A moderate event (intensity 10) with a standard success adds 5 stress. A character at 24 stress who gains 5 reaches 29, which is strained: tasks the stress affects take −5. A strong success would have added nothing.
 
 | WIL check result | Stress added |
 |---|---|
@@ -324,6 +340,8 @@ Recovery: safe quiet hour −5; eight hours of adequate sleep −20 instead; sup
 
 ### Range bands and cover
 
+Combat positions are abstract. Place each participant in a range band relative to the others, then apply the modifiers for cover and conditions as distinct modifiers to the attack target; they are added once with the class range modifier from SRD-10 and any difficulty, not duplicated if the difficulty already reflects the circumstance. Complete obstruction prevents a direct attack. Example: a character with a handgun at skill 60 shoots at a target at far range behind partial cover. The handgun takes −20 at far (SRD-10) and the cover takes −10, so the target is 60 − 20 − 10 = 30 at standard difficulty.
+
 | Band | Meaning |
 |---|---|
 | Engaged | Within reach of each other |
@@ -345,6 +363,8 @@ Recovery: safe quiet hour −5; eight hours of adequate sleep −20 instead; sup
 
 Used only when probability alone governs an uncertain event and no ability or procedure applies. The GM fixes the target before rolling one D20; the event occurs on a result at or below the target. No modifiers; a natural 1 or 20 has no special effect.
 
+Use this roll only when a question is settled by probability alone: no ability, skill or existing procedure applies and the GM cannot answer it from the fiction. The GM states the event and picks the likelihood before the die is rolled, rolls one D20 and the event occurs on a result at or below the target. No modifier, Resolve or other effect applies, and the roll never grants a character luck. Do not use it for anything a skill or attribute check already governs, and never resolve the same uncertainty twice. Example: nobody has established whether a neighbor is at the market, so the GM sets the chance at 35% (target 7). A roll of 7 means the neighbor is present; an 8 means absent. Whether the neighbor helps is a separate social question.
+
 | Likelihood | Target | Probability |
 |---|---:|---:|
 | Very unlikely | 2 | 10% |
@@ -357,6 +377,8 @@ Intermediate integer targets are allowed; each face is 5 percentage points.
 
 ### Circumstance D20 (optional)
 
+This die is optional and independent of the D100 check. The GM declares it before the check only when a separate uncertainty matters, such as time, an outside interruption or a resource cost, and states the plausible consequences first. It never reverses the primary result. Example: a character successfully repairs a generator and the GM has declared the optional die. A roll of 6 is a minor complication, so the repair works but uses an extra spare part if one is available.
+
 | D20 | Outcome | Share |
 |---|---|---:|
 | 1–3 | Major complication | 15% |
@@ -365,6 +387,8 @@ Intermediate integer targets are allowed; each face is 5 percentage points.
 | 18–20 | Opportunity | 15% |
 
 ### Area-effect classes
+
+Use this table when an effect harms or affects everyone in a region. Choose the class, set the origin band, roll one D20 for the whole effect and add the profile, then each character in reach makes one DEX evasion check as a reaction. Strong or better takes no harm, standard takes half (rounded down), failure takes the full effect total, and a critical failure takes the full total and may add a condition. Each band beyond the origin lowers the profile by one step before halving. Subtract armor once where it protects, with no degree bonus. Example: a fragmentation device (High profile, Wide reach) goes off in the engaged band. The D20 shows 11, so base 3 and the High adjustment +2 give 5. A character in that band who fails the evasion takes 5, minus 1 for armor rated 1, which is 4. A character in the near band is affected at one profile step lower (Moderate), so the total is 3 + 1 = 4, and a standard success halves it to 2.
 
 | Effect class | Profile | Reach | Rider |
 |---|---|---|---|
@@ -380,9 +404,13 @@ Reach: Contained is the origin's engaged band; Wide is engaged and near; Massive
 
 ## SRD-10 Generic equipment classes
 
+SRD-10 describes equipment by class so that any table or publisher can describe its own items with the same numbers. Each table gives the default value of a class; an item record may state a different value where the owning rules allow it, and the record then controls. Nothing in this section names a specific product, and nothing sets a price or availability. Use the tables with SRD-09: choose the class of the weapon, armor or vehicle, read its numbers here, and resolve harm, range and cover with the reference tables.
+
 Sources: [F12A](../../Rules%20and%20Mechanics/Combat.md#f12a--weapons-ranges-and-armor-combat-numbers-pack) and [F12B](../../Rules%20and%20Mechanics/Combat.md#f12b--conditions-area-effects-and-vehicle-combat). Class-level restatement under OD-26: no model names, catalogue identifiers, per-model statistics or prices. Numbers are approved and playtest-required in the owning rules; marked judgment calls there remain judgment calls. Equipment stays fictional and implies no real-world performance.
 
 ### Harm profile by weapon class
+
+Find the weapon's class and use its profile in the harm roll in SRD-09. Handling tells whether the weapon takes one or two hands; an item record may override the class default only where its entry says so. Example: a handgun (High) hits with a standard success, so the harm roll adds +2 and +0. With a D20 of 8 (base 2) the harm is 4; against armor rated 2 the penetrating harm is 2, a moderate injury.
 
 | Class | Profile | Handling |
 |---|---|---|
@@ -402,6 +430,8 @@ A specific entry may override its class default only where the equipment record 
 
 Applied as a distinct modifier to the attacker's D100 target. Out of reach is infeasible for every weapon. Do not add it on top of difficulty already chosen for the same circumstance.
 
+Read the modifier for the weapon's class and the range band between the attacker and target and add it to the attacker's D100 target as a distinct modifier. An entry showing Infeasible means the attack cannot be made at that band. Example: a rifle fired at an engaged target takes −10, the same rifle at near range takes +0, and a shotgun fired at a far target takes −30.
+
 | Class | Engaged | Near | Far |
 |---|---:|---:|---:|
 | Unarmed and hand weapons | +0 | Infeasible | Infeasible |
@@ -418,6 +448,8 @@ Applied as a distinct modifier to the attacker's D100 target. Out of reach is in
 There is no hit-location or aimed-shot table.
 
 ### Ammunition and reload cost
+
+Standard mode does not count shots; use one abstract ammunition use per firing encounter. Advanced and Simulation modes track loads where the weapon record defines them. The first table gives the loads spent by each action; the second gives the action cost to reload by feed type. A weapon that cannot spend the loads an action needs cannot take that action. Example: a weapon with 5 loads can make ordinary attacks and one Press (3 loads) but cannot Suppress (6 loads); reloading a loose magazine takes a main action.
 
 | Action | Loads spent (Advanced and Simulation) |
 |---|---:|
@@ -441,6 +473,8 @@ There is no hit-location or aimed-shot table.
 
 Rating 0–3, applied once per hit and only to harm types the piece protects against. Worn pieces add, capped at 3; two pieces on the head count only the higher. Armor does not reduce fall or collision harm unless the entry says so.
 
+Find the protection class and read its rating and the harm types it covers; armor applies only against harm it genuinely protects against. Add the ratings of worn pieces (cap 3), counting only the higher of two head pieces. Armor is subtracted once per hit in the harm roll; it does not reduce falls or collisions unless the entry says so. Example: a character wears a body vest (2) and a hard hat (1); the total is 3. If the character also wore a rigid helmet, only the higher of the two head pieces would count.
+
 | Protection class | Rating | Covers |
 |---|---:|---|
 | Protective work clothing | 1 | Abrasion, minor impact, cut and pierce from light blades only |
@@ -453,6 +487,8 @@ Rating 0–3, applied once per hit and only to harm types the piece protects aga
 ### Vehicle record and classes
 
 A vehicle has a **Hull** pool (an integer, like HP), a **Hull armor** 0–3 (against projectile and impact harm only), a **speed class** (Slow = Low profile, Urban = Moderate, Road = High, Highway = Extreme, used for collision harm) and whether it is **enclosed** or **open**.
+
+A vehicle is described by its Hull, Hull armor, speed class and cover. Use the class table to set those values for a vehicle in play. Damage to a vehicle uses the same harm roll and reduces its Hull; at half Hull it is damaged and at zero it is disabled. Collisions use the speed class as the profile. Example: a passenger car (Hull 12, Hull armor 1) is rammed head-on at Road speed by a motorcycle (Hull 6). The profile is High; because the Hulls differ by 6, the smaller vehicle takes one step more (Extreme) and the larger one step less (Moderate). With a D20 of 12 (base 3) the motorcycle takes 3 + 3 = 6 and the car takes 3 + 1 − 1 = 3 against its Hull.
 
 | Vehicle class | Hull | Hull armor | Top speed class | Cover |
 |---|---:|---:|---|---|
@@ -474,9 +510,13 @@ Shooting from a moving vehicle: −20 to the passenger's attack (−10 if the ve
 
 ## SRD-11 Blank record layouts and sample entries
 
+Each layout lists the fields needed to track a character, encounter, injury or item. Use only the fields the mode needs: Standard keeps a short record, Advanced adds individual injury and condition records, and Simulation adds resource and time ledgers. Each thing is recorded once, in one place. The sample entries show how a record is filled; the class tables in SRD-10 supply every number in them.
+
 Sources: encounter, injury, stress, vehicle and animal records in [F12](../../Rules%20and%20Mechanics/Combat.md), [F13](../../Rules%20and%20Mechanics/Injuries%20and%20Recovery.md), [F14](../../Rules%20and%20Mechanics/Psychology.md) and [F20A](../../Rules%20and%20Mechanics/Disease.md), the NPC archetype format, and the inventory and occupation records. Layouts hold fields only; they add no value, rule or numerical default. Sample entries below are original to this SRD, are not catalogue entries and set no price or availability.
 
 ### Character record
+
+Keep one record per character with attributes, derived values, skills, competencies and the current pools. Derived values are recalculated when attributes change; current pools are clamped down to new maxima but never refilled by recalculation. Record carried items by item record ID, not by repeating their details.
 
 | Field | Content |
 |---|---|
@@ -490,6 +530,8 @@ Sources: encounter, injury, stress, vehicle and animal records in [F12](../../Ru
 | Equipment | Item record IDs (see item record) |
 
 ### Encounter record
+
+Open one record when an encounter starts. List each participant with the initiative result, awareness and position, then record each action's roll, opposition and harm as it happens. Record elapsed time so the shared clock can advance once at the end.
 
 | Field | Content |
 |---|---|
@@ -508,6 +550,8 @@ Sources: encounter, injury, stress, vehicle and animal records in [F12](../../Ru
 
 ### Injury record (Advanced and Simulation)
 
+Open an injury record when penetrating harm is dealt. Record the severity, the penalty and its affected tasks, stability and any deterioration boxes, the care given and the eligible rest accumulated. The record closes when the injury penalty ends under the two conditions in SRD-06.
+
 | Field | Content |
 |---|---|
 | ID and character | Record ID, character |
@@ -522,6 +566,8 @@ Sources: encounter, injury, stress, vehicle and animal records in [F12](../../Ru
 
 ### Stress record
 
+Record each pressure event with its intensity, the WIL check result and the stress before and after, and the band the character is in. Record recovery once per interval so the same award is never counted twice.
+
 | Field | Content |
 |---|---|
 | Event ID | Distinct pressure event |
@@ -532,6 +578,8 @@ Sources: encounter, injury, stress, vehicle and animal records in [F12](../../Ru
 | Recovery | Recovery interval and support used |
 
 ### Minor NPC and NPC group record
+
+A minor NPC takes one hit and is out of the fight; a group of identical minor NPCs is run as one participant. Record the group's size, kit, lead skill and the conditions under which the GM may let it flee or surrender. Named or important characters use a full character record.
 
 | Field | Content |
 |---|---|
@@ -546,6 +594,8 @@ Sources: encounter, injury, stress, vehicle and animal records in [F12](../../Ru
 
 ### Creature or threat record
 
+Record the attributes and derived values the creature or threat needs, its harm profile, armor, behaviour and any yield. Use the profile in the harm roll in SRD-09; keep behaviour as a description for the GM, not a rule.
+
 | Field | Content |
 |---|---|
 | ID and name | Record ID, name |
@@ -557,6 +607,8 @@ Sources: encounter, injury, stress, vehicle and animal records in [F12](../../Ru
 | Yield or use | What it provides, if anything |
 
 ### Illness record
+
+Record each illness with its potency, route, contagion difficulty, incubation, intervals and count, effect, treatment and prevention. Each interval uses one CON resistance check and the D20 environmental harm from the poison and illness procedure.
 
 | Field | Content |
 |---|---|
@@ -571,6 +623,8 @@ Sources: encounter, injury, stress, vehicle and animal records in [F12](../../Ru
 
 ### Item record
 
+Write each item once, in one place, with one owner or custodian. A transfer subtracts from the source and adds to the destination once. Record mass in pounds and ounces and the condition state; do not copy an item into a second record.
+
 | Field | Content |
 |---|---|
 | Item ID | Stable identifier |
@@ -582,6 +636,8 @@ Sources: encounter, injury, stress, vehicle and animal records in [F12](../../Ru
 | Access | Who may use it |
 
 ### Weapon record
+
+Fill the record from the weapon class in SRD-10: profile, range modifiers, loads and feed, reload cost, tags and handling. An entry may override a class default only where the owning rules allow it.
 
 | Field | Content |
 |---|---|
@@ -595,6 +651,8 @@ Sources: encounter, injury, stress, vehicle and animal records in [F12](../../Ru
 
 ### Armor record
 
+Fill the record from the protection class in SRD-10: rating, the harm types covered and the body slot used by the head-piece rule.
+
 | Field | Content |
 |---|---|
 | Name | Protection class |
@@ -603,6 +661,8 @@ Sources: encounter, injury, stress, vehicle and animal records in [F12](../../Ru
 | Slot | Body area, for the head rule |
 
 ### Vehicle record
+
+Fill the record from the vehicle class in SRD-10: Hull, Hull armor, speed class and cover, plus capacity. Current Hull is tracked as a pool like HP.
 
 | Field | Content |
 |---|---|
@@ -613,6 +673,8 @@ Sources: encounter, injury, stress, vehicle and animal records in [F12](../../Ru
 | Capacity | Passengers and cargo |
 
 ### Occupation record
+
+An occupation record fixes the primary attribute award, the primary and secondary skill allocations, competency grants, requirements and advantages that creation applies. It does not grant employment, authority or equipment; those remain separate records.
 
 | Field | Content |
 |---|---|
@@ -628,6 +690,8 @@ Sources: encounter, injury, stress, vehicle and animal records in [F12](../../Ru
 ### Sample entries (original, illustrative)
 
 These show how the layouts fill in. The values follow the class tables in SRD-10; names are original to this SRD.
+
+These sample entries are illustrative and original to this SRD. Read each against the class tables in SRD-10 to see where every number comes from.
 
 | Weapon record field | Sample hand weapon | Sample sidearm | Sample long gun |
 |---|---|---|---|
