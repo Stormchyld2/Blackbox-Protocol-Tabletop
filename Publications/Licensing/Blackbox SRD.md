@@ -164,13 +164,39 @@ Stress 0–100. Distinct pressure event intensity 5/10/20, WIL check: strong or 
 
 ### SRD-06.1 Conditions table
 
-Sources: [F12B](../../Rules%20and%20Mechanics/Combat.md#f12b--conditions-area-effects-and-vehicle-combat). Distinct conditions apply as ordinary modifiers; the same condition never stacks with itself; penalty order follows SRD-01. Prone: −10 Close Combat attacks and DEX evasion; attackers at engaged +10; ranged attacks from far or beyond −10 against a prone target. Dim light −10 and Dark −20 on sight tasks. Blinded: sight tasks infeasible; attacks need a known position and take −30; ranged attacks beyond near infeasible; flash effects last until the end of the character's second turn after exposure. Deafened: hearing tasks infeasible; −10 to sound-based PER; spoken orders only if seen. Dazed: −10 to all checks and no reaction until the end of the next turn. Burning: at each of the character's turns one Moderate-profile D20 environmental harm roll, no degree bonus, armor only if it protects against fire and heat; ended by a main action (routine with water, sand or smothering cloth in reach, otherwise one standard Athletics check). Suppressed: −10 to attacks while pressure lasts. Held and restrained: as SRD-05.1. Exhausted: zero stamina blocks strenuous activity. Helpless: cannot act or react; attacks at engaged range are routine, count as standard successes (degree bonus +0) and then roll harm. Unconscious: helpless, unaware.
+Sources: [F12B](../../Rules%20and%20Mechanics/Combat.md#f12b--conditions-area-effects-and-vehicle-combat). Distinct conditions apply as ordinary modifiers; the same condition never stacks with itself; penalty order follows SRD-01.
+
+| Condition | Effect | Ends |
+|---|---|---|
+| Prone | −10 Close Combat attacks and DEX evasion; attackers at engaged +10; ranged attacks from far or beyond −10 against a prone target | Standing costs the movement allowance; dropping prone is free |
+| Dim light | −10 on sight tasks | Lighting improves |
+| Dark | −20 on sight tasks | Light source, dawn or power restored |
+| Blinded | Sight tasks infeasible; attacks need a known position and take −30; ranged attacks beyond near infeasible | Source sets duration; flash effects last until the end of the character's second turn after exposure |
+| Deafened | Hearing tasks infeasible; −10 to sound-based PER; spoken orders only if seen | Source sets duration |
+| Dazed | −10 to all checks and no reaction | End of the character's next turn |
+| Burning | At each of the character's turns one Moderate-profile D20 environmental harm roll, no degree bonus; armor only if it protects against fire and heat | Main action to put out: routine with water, sand or smothering cloth in reach, otherwise one standard Athletics check |
+| Held and restrained | As SRD-05.1 | As SRD-05.1 |
+| Suppressed | −10 to attacks | Until the shooter's next turn |
+| Exhausted | Zero stamina blocks strenuous activity | As recovery rules |
+| Helpless | Cannot act or react; attacks at engaged range are routine, count as standard successes (degree bonus +0), then roll harm | The causing condition ends |
+| Unconscious | Helpless and unaware | Per SRD-06 consciousness rules |
 
 ### SRD-06.2 Falls and poison
 
 Sources: [F13](../../Rules%20and%20Mechanics/Injuries%20and%20Recovery.md#falls-and-environmental-harm-d20-conversion).
 
-Falls use one D20 environmental harm roll with no degree bonus. Vertical drop in metres, lower bound included: under 2 m no harm unless a hazardous landing is established; 2 to under 4 m Moderate; 4 to under 8 m High; 8 to under 12 m Extreme; 12 to 20 m inclusive Extreme with +2 situational harm; over 20 m, with no credible mitigation, zero HP and instability (not automatic death), or Extreme with the situational adjustments if substantial mitigation exists. An aware character able to affect the landing may make one Athletics check; success lowers the profile one step. Soft surfaces or real fall protection may reduce harm; ordinary combat armor does not mitigate a fall; do not stack the same mitigation twice.
+Falls use one D20 environmental harm roll with no degree bonus. Vertical drop in metres, lower bound included:
+
+| Vertical drop | Harm profile | Situational harm |
+|---|---|---|
+| Under 2 m | None unless a hazardous landing is established | None |
+| 2 m to under 4 m | Moderate | None |
+| 4 m to under 8 m | High | None |
+| 8 m to under 12 m | Extreme | None |
+| 12 m to 20 m inclusive | Extreme | +2 |
+| Over 20 m | No credible mitigation: zero HP and instability (not automatic death); substantial mitigation: Extreme with situational adjustments | See profile |
+
+An aware character able to affect the landing may make one Athletics check; success lowers the profile one step. Soft surfaces or real fall protection may reduce harm; ordinary combat armor does not mitigate a fall; do not stack the same mitigation twice.
 
 Poison, toxins and illness: define route, onset, potency (Low–Extreme), intervals or duration and treatment. Each consequential interval make one D100 CON resistance check: strong or better, no harm; standard, half of one D20 environmental harm result rounded down; failure, the full result; critical failure a serious complication but no extra interval. No degree bonus; armor only if it protects against the exposure. A toxin may instead impose a defined functional condition or stamina effect, not both by default. A qualified Medicine check with supplies may stop or reduce further effects without restoring HP. Extreme exposure at zero HP causes instability. Persistent illness uses the ordinary condition and recovery framework.
 
@@ -352,6 +378,7 @@ Intermediate integer targets are allowed; each face is 5 percentage points.
 
 Reach: Contained is the origin's engaged band; Wide is engaged and near; Massive is engaged, near and far.
 
+<<<<<<< HEAD
 ## SRD-10 Generic equipment classes
 
 Sources: [F12A](../../Rules%20and%20Mechanics/Combat.md#f12a--weapons-ranges-and-armor-combat-numbers-pack) and [F12B](../../Rules%20and%20Mechanics/Combat.md#f12b--conditions-area-effects-and-vehicle-combat). Class-level restatement under OD-26: no model names, catalogue identifiers, per-model statistics or prices. Numbers are approved and playtest-required in the owning rules; marked judgment calls there remain judgment calls. Equipment stays fictional and implies no real-world performance.
@@ -446,6 +473,8 @@ Collisions: roll one D20 for the whole collision; each vehicle takes the profile
 
 Shooting from a moving vehicle: −20 to the passenger's attack (−10 if the vehicle is Slow, none if stationary). A driver may not make a two-handed ranged attack from a moving vehicle.
 
+=======
+>>>>>>> origin/main
 ## Release boundary
 
 No full occupation or competency catalogue, proprietary setting lore, named factions/characters, official adventures, artwork, maps, logos, trade dress, proprietary expression outside the designated material or software source is included. This editorial reconciliation is limited to the existing eight-section draft and its added subsections SRD-05.1, SRD-06.1 and SRD-06.2 and, under OD-26 (2026-12-18), the generic reference tables, class tables, original sample entries and blank record layouts added in later revisions. Named catalogue entries, model statistics, prices, full catalogues and Proposed-only modules remain excluded. Final extraction/coverage review, rights and attribution audit, verified rights holder, legal review, playtest and separate owner release approval remain required. No CC BY 4.0 activation.
