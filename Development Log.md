@@ -329,3 +329,11 @@ Baseline `5549203`. Sets A and B (215 Core products, 181 Dead Zone IDs) were alr
 - Implementation commit: `9ccee601aa2b98e242e2c7726d05b9f83fa26d34`, baseline `4f689ea4e77f824458e8998304b534a193ea1eef`.
 - Verification: fetched main branch and recursive tree; exactly the 15 expected existing files changed, all independently read back and matched intended contents/blob SHAs. Archive has 173 unique decisions, 152 Approved (45 prior approvals + 107 scoped editorial) and 21 retained without promotion, zero Pending; original 339 fenced source passages exactly preserved. Existing 2011–2019 public history remains intact except for the three restricted-lineage phrase corrections; no frozen mechanics, character rules, catalogue, campaign mechanics or publication files modified.
 - Outstanding: intentionally variable GM details, working publication titles, undefined specific intervention personnel/mandates, regional maps and other deferred development. This is not a new development phase or general audit. No separate Codex task launched.
+
+## 2026-12-18 — Explicit owner approval of Unit Seven (Atlas)
+
+- Authorized task: Jay explicitly approved Unit Seven, confirming the already-restored GM-classified history and its four fictional operation narratives. No formal renaming, new history, mechanical change or campaign outcome authorized.
+- Changed `History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md`, `Development/Development Register.md` and `Archive/Owner Decisions/History Restoration Proposals.md`: recorded direct owner confirmation while preserving the previous delegated approval, the original narratives, formal Field Services Group 7 name, all restoration decisions and optional GM variables.
+- Implementation commit: `38b162b20106d759e12df346db7318aec29e27a8` on `main`.
+- Verification: fetched main head, recursive tree and all three destination contents; precisely the three expected existing blobs changed and each matched its staged content and SHA. All original archive fenced passages unchanged. No decision-count, mechanics or unrelated history changes; no CI or playtest claimed.
+- Outstanding: optional GM discovery outcomes remain variable. No broader stage closure or separate Codex session.
