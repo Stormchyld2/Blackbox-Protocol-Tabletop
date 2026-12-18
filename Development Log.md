@@ -452,3 +452,9 @@ Baseline `5549203`. Sets A and B (215 Core products, 181 Dead Zone IDs) were alr
 - Authorized task: add generic core reference tables (OD-26): harm, injury severity, probability, initiative, stress, range and cover, GM chance roll, circumstance D20, area-effect classes.
 - Changed: `Publications/Licensing/Blackbox SRD.md` (new SRD-09). Values restated from Resolution, F11, F12, F13, F14; none new.
 - Verification: table column counts checked by script; read against owning rules; no tests run. Pull request pending owner review.
+
+## 2026-12-18 — SRD generic equipment classes (SRD-10)
+
+- Authorized task: add generic weapon-class, range, ammunition, armor and vehicle-class tables (OD-26), no model names or catalogue IDs.
+- Changed: `Publications/Licensing/Blackbox SRD.md` (new SRD-10). Values restated from F12A and F12B; vehicle classes are the existing vehicle entries described by class only.
+- Verification: read against owning rules; table column counts checked; no tests run. Pull request pending owner review.
