@@ -305,3 +305,27 @@ Baseline `5549203`. Sets A and B (215 Core products, 181 Dead Zone IDs) were alr
 - Implementation commit: `13f53e2742e0445e37c617b3b45caaefafab1b6e` on `main` (baseline `c34dbcab15b18faef9c3c4bf87e47340f1660c82`).
 - Verification: fetched main's branch head and recursive tree after publication; precisely the 26 expected blob paths changed, no file was deleted or newly created, and all 26 destination files were independently fetched from main and matched their intended content and blob SHA. Verified all 173 unique HR IDs, 141 Approved (43 prior + 98 newly scoped), 32 Rejected/archival, zero Pending; all 339 original fenced source passages retained exactly. GM marker balance maintained, current destinations exist, restricted operations and later-era knowledge remain physically in GM histories, and no rules, character, catalogue, GM mechanics, licensing or other unrelated file changed. This verification is bounded to the restoration changes, not a blanket History or publication certification.
 - Outstanding: broad setting development, real-world name collision checks, remaining optional or intentionally unset variables, detailed regional/local mapping, publication filtering and playtesting remain outside this assignment. No broader stage closure; mechanical freeze remains active. No separate Codex task was launched.
+
+## 2026-12-18 — History restoration follow-up (Atlas)
+
+- Authorized task: Jay specifically questioned the Bergen omission, pension detail, optional corporate conflicts and branch lists, Aegis-Zero, GM variables, regional interventions, personnel/command, Volchya Bratva, 2011–2019 history and overlay/showcase entries. Reassessed only these existing restoration entries under the earlier limited delegation.
+- Recovered the actual 17 December prior conversational approval of Bergen, Norway, and 1922 immigration; corrected the three active Halden biographies and the timeline. Corrected the status of optional GM guidance, retained the existing Aegis-Zero relationship possibilities, adopted narrowly bounded fictional assistance cases for Dominica and Uruguay, confirmed HW-10 planning scope and Oryol's 2046 regional anchor, preserved the active overlay/showcase plan and corrected three public Harrowgate disclosure phrases. Documented the historical context used to narrow Dominica, preserving real history. Pension estimates remain provenance; no new branch sites, financial awards or mandatory campaign outcomes.
+- Changed paths (15 at implementation commit):
+  - `Archive/Owner Decisions/History Restoration Proposals.md`
+  - `Development/Development Register.md`
+  - `History/Core/GLOBAL-EVENTS-PUBLIC.md`
+  - `History/GM-Classified/00-MASTER-HISTORICAL-TIMELINE.md`
+  - `History/GM-Classified/05C-HALDEN-INSTITUTE-AND-CINDRIX-ORIGINS-GM.md`
+  - `History/GM-Classified/05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md`
+  - `History/GM-Classified/05F-CORPORATE-RELATIONSHIPS-RIVALRIES-AND-INFLUENCE.md`
+  - `History/GM-Classified/AEGIS-ZERO-GM.md`
+  - `History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md`
+  - `History/GM-Classified/COLLAPSE-SCENARIO-OVERLAY-FRAMEWORK.md`
+  - `History/GM-Classified/G02-GM-COMPANION.md`
+  - `History/GM-Classified/G03-GM-COMPANION.md`
+  - `History/GM-Classified/HW-10-CLASSIFIED-OPERATIONS-INITIAL-OUTLINE-GM.md`
+  - `History/GM-Classified/Signal Lost - VOLCHYA-BRATVA-CONTINUITY.md`
+  - `History/Persons of Interest/Malcolm Halden.md`
+- Implementation commit: `9ccee601aa2b98e242e2c7726d05b9f83fa26d34`, baseline `4f689ea4e77f824458e8998304b534a193ea1eef`.
+- Verification: fetched main branch and recursive tree; exactly the 15 expected existing files changed, all independently read back and matched intended contents/blob SHAs. Archive has 173 unique decisions, 152 Approved (45 prior approvals + 107 scoped editorial) and 21 retained without promotion, zero Pending; original 339 fenced source passages exactly preserved. Existing 2011–2019 public history remains intact except for the three restricted-lineage phrase corrections; no frozen mechanics, character rules, catalogue, campaign mechanics or publication files modified.
+- Outstanding: intentionally variable GM details, working publication titles, undefined specific intervention personnel/mandates, regional maps and other deferred development. This is not a new development phase or general audit. No separate Codex task launched.
