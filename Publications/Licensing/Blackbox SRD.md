@@ -378,10 +378,6 @@ Intermediate integer targets are allowed; each face is 5 percentage points.
 
 Reach: Contained is the origin's engaged band; Wide is engaged and near; Massive is engaged, near and far.
 
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
->>>>>>> origin/main
 ## SRD-10 Generic equipment classes
 
 Sources: [F12A](../../Rules%20and%20Mechanics/Combat.md#f12a--weapons-ranges-and-armor-combat-numbers-pack) and [F12B](../../Rules%20and%20Mechanics/Combat.md#f12b--conditions-area-effects-and-vehicle-combat). Class-level restatement under OD-26: no model names, catalogue identifiers, per-model statistics or prices. Numbers are approved and playtest-required in the owning rules; marked judgment calls there remain judgment calls. Equipment stays fictional and implies no real-world performance.
@@ -476,7 +472,6 @@ Collisions: roll one D20 for the whole collision; each vehicle takes the profile
 
 Shooting from a moving vehicle: −20 to the passenger's attack (−10 if the vehicle is Slow, none if stationary). A driver may not make a two-handed ranged attack from a moving vehicle.
 
-<<<<<<< HEAD
 ## SRD-11 Blank record layouts and sample entries
 
 Sources: encounter, injury, stress, vehicle and animal records in [F12](../../Rules%20and%20Mechanics/Combat.md), [F13](../../Rules%20and%20Mechanics/Injuries%20and%20Recovery.md), [F14](../../Rules%20and%20Mechanics/Psychology.md) and [F20A](../../Rules%20and%20Mechanics/Disease.md), the NPC archetype format, and the inventory and occupation records. Layouts hold fields only; they add no value, rule or numerical default. Sample entries below are original to this SRD, are not catalogue entries and set no price or availability.
@@ -659,10 +654,6 @@ These show how the layouts fill in. The values follow the class tables in SRD-10
 | Cover | Enclosed |
 | Capacity | Set by the record |
 
-=======
-=======
->>>>>>> origin/main
->>>>>>> origin/main
 ## Release boundary
 
 No full occupation or competency catalogue, proprietary setting lore, named factions/characters, official adventures, artwork, maps, logos, trade dress, proprietary expression outside the designated material or software source is included. This editorial reconciliation is limited to the existing eight-section draft and its added subsections SRD-05.1, SRD-06.1 and SRD-06.2 and, under OD-26 (2026-12-18), the generic reference tables, class tables, original sample entries and blank record layouts added in later revisions. Named catalogue entries, model statistics, prices, full catalogues and Proposed-only modules remain excluded. Final extraction/coverage review, rights and attribution audit, verified rights holder, legal review, playtest and separate owner release approval remain required. No CC BY 4.0 activation.
