@@ -105,6 +105,8 @@ The freeze stays active. Each exception is limited to the approved scope recorde
 | 2026-12-17 | `Occupations.md`, `AGENTS.md` | Owner decision OD-22: approval declaration for the 352 occupations at the top of `Occupations.md`; superseded the first-pass and Proposed-grant statements as to approval; no occupation content changed. A narrowly scoped approval-recording requirement was added to `AGENTS.md`. |
 | 2026-12-17 | `Inventory Rules.md` | Owner decision OD-23: PP-029 classifications and EQ-146 recorded as approved. Two status labels changed (player visibility rule: Proposed to owner-approved; EQ-146 note). No price, mass, availability or rule value changed. |
 
+| 2026-12-18 | `Rules and Mechanics/Inventory Rules.md`; `Rules and Mechanics/Investigation.md`; `Rules and Mechanics/Character Creation.md` §7.1.16; `Inventory/Equipment Catalogue.md` | OD-27 resolves EQ-052: Mechanics governs mechanical bypass; Streetwise only for separate applicable tasks; preserves access, price, mass and other effects. Revision 2026-12-18. OD-28 bounded catalogue supporting-field reconciliation retains descriptive reference, existing rule pointers and optional source delivery/tax fields for 215 existing recovered records; no new item, price, capacity, access, approval or numerical mechanic. | Owner, explicit approval of both Phase 7 recommendations, 2026-12-18. Freeze remains ACTIVE; see Development Register and migration evidence. |
+
 ## B05 approved revision
 
 | Date | File | Scope | Authority |
