@@ -124,3 +124,9 @@ The limits above (historical comparison not performed, playtesting requirements,
 Owner expressly approved restoration of exact construction project ladder 1–7 and recommended bounded approvals for F23A, F19A/F19D, F16A, abstract F15A–C; see [Development Register](Development%20Register.md#package-1-completion-checkpoint--od-29-2026-12-18). Scoped dependent GM, survival, preset and playtest reference updates, Character Creation revision remains 2026-12-18, plus generic SRD derivative and coverage manifest. The original 1–7 values and 8–10 extension retained; approvals/clarifications do not alter unrelated rules, catalogues, pricing or character record. Prior Proposed classifications for specifically ratified working procedures superseded; F36 calibration required. Other Proposed modules and exclusions remain. Freeze ACTIVE, Rev5 Provisional. No new design or release authorized.
 
 **Closure 2026-12-18:** Jay formally closed Package 1 following verified OD-29 acceptance; see [Development Register](Development%20Register.md#formal-package-1-closure--2026-12-18). Bounded implementation exception completed; freeze remains ACTIVE, F36 and Rev5 Provisional unchanged. No authority for new design or release.
+
+---
+
+## OD-30 — Package 2 bounded freeze exception (2026-12-18)
+
+Explicit owner-authorized new generic rules GM-02A, GM-05A, F16B, F15D, F14B (optional off in all presets) and F19E with dependent F12B, F28, F36 prospective exercises and generic SRD integration. [Control decision](Development%20Register.md#package-2-working-design--od-30-2026-12-18). Same-date 2026-12-18 rules revision; Rev5 Provisional; freeze ACTIVE. F36 and human/print tests not performed; no unrelated Proposed item, licence or public release authorized.

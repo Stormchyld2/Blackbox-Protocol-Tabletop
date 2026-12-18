@@ -212,6 +212,66 @@ Press and Suppress (only for weapons tagged for them): Press is declared before 
 
 Area effects: record profile (Low–Extreme or none), reach (Contained = origin's engaged band; Wide = engaged and near; Massive = engaged, near and far) and rider. Place the origin (a thrown or launched device needs one Athletics or Firearms check; failure shifts it one band, critical failure to a worse spot). Timed effects trigger at the start of the placer’s next turn; instant effects trigger when placed. Movement may be spent before a timed trigger. Roll one D20 once plus profile for the effect total. Each character in reach makes one DEX evasion D100 as a reaction (partial cover +10, substantial +20 here; complete obstruction means unaffected). Strong or better: no harm; standard: half the effect total rounded down; failure: full total; critical failure: full total and the GM may add a condition. Each band beyond the origin lowers the profile one step (Low becomes none) before halving. Subtract armor once where it protects; no degree bonus. Witnessing a large effect is a distinct pressure event (intensity 10 or 20, GM declared).
 
+### SRD-05.2 Encounter generation and danger budgeting
+
+Source: [GM-02A](../../Game%20Master/Game%20Master%20Rules.md#gm-02a--encounter-generation-and-danger-budgeting-od-30); OD-30 owner-approved working rules, F36 pending.
+
+**Owner-approved working rules, 2026-12-18; F36 calibration required.** GM preparation aid, applicable in every setting. No encounter levels, automatic hostility, rewards per kill, new combat modifiers or guarantee of a fair fight. Existing F11–F14 mechanics govern resolution. GM-02's six questions, danger labels and informed-choice warnings remain controlling; this adds a repeatable starting budget. Existing RT tables remain usable; no second roll for the same event.
+
+#### 1. Generate a scene
+
+1. Choose a situation (settlement, journey, wilderness, interior or ongoing campaign event), time segment and purpose. Honor established schedules and hazards first; do not roll away a scheduled or already observed event. For a meaningful unplanned segment with uncertain occurrence, the optional GM chance roll uses one D20: quiet 2 (10%), ordinary 5 (25%), eventful 10 (50%). Choose before the roll from fiction; use one check per agreed travel leg or distinct scene window, not each hour, square or character. For long journeys agree on windows before departure. No event on failure; advance time normally.
+2. If an event occurs, choose or roll a D20 below once. Use an existing setting table instead where relevant (e.g. RT-05 travel event); do not roll both for one event. Results generate fiction, not automatically danger or loot. If a result cannot occur, select the nearest plausible alternative without another roll.
+3. Define an objective, participants or obstacle, motive, approaching clue or sign, meaningful choice, consequence, and what permits resolution or exit. Select relevant records, resources and affected skill. Reveal obvious facts without a check. Resolve negotiation, investigation, travel, hazard, or combat using its owner; only consequential uncertainty requires a check.
+
+| D20 | Encounter seed |
+|---:|---|
+| 1–3 | Opportunity: information, shelter or lawful trade |
+| 4–6 | Social: request for aid, misunderstanding or negotiation |
+| 7–9 | Environmental obstacle or delay |
+| 10–12 | Discovery: evidence, landmark or resource lead |
+| 13–15 | Rival or competing objective; may remain peaceful |
+| 16–18 | Hazard, distressed participant or rescue opportunity |
+| 19–20 | Potential confrontation; opposing motive and exit required |
+
+#### 2. Combat preparation benchmark
+For a scene that could become combat, count **P**, the number of present party-side participants with independent effective main actions and a viable contribution (willing helpers included once; not every follower in a roster). Use current HP, available resources and actual conditions. Count opposition units by independent main actions, including independently acting creatures, not initiatives or body count in an optional group abstraction. For a participant likely to make consequential attacks, determine its effective attack target before rolling, with relevant existing permanent and known situational modifiers; exclude speculative assistance. At an uncertain range use the most likely initial consequential attack. Define weight w=1 at target at most 40, w=2 at 41–65, w=3 at 66+. Count an active non-attacking obstacle that consumes an independent party action per round as weight 1 only if it is not already counted as a participant; hazards not assigned actions are danger flags instead. Sum opposition weights B. Sum equivalent party weights A for viable participants (a purely supportive participant able to contribute a meaningful independent action is weight 1). Use at least A=1 if there is a viable party; with no viable party, do not prepare a fight as balanced.
+
+| Preliminary benchmark | Condition |
+|---|---|
+| Manageable | B ≤ floor(A/2) and opposition effective main actions ≤ P |
+| Serious | B ≤ A and opposition effective main actions ≤ P+1, not Manageable |
+| Grave | B > A or opposition effective main actions > P+1 |
+
+For noncombat obstacles use GM-02 directly: manageable reversible cost, serious meaningful loss, grave credible irreversible loss or no viable exit. The score is a prep classification, not a roll modifier. Never award extra actions because of a rating. Check actual maximum plausible penetrating harm, armor, range, current HP, conditions, recovery, sustained hazard, objective, terrain and exit. Upgrade one band for a material disadvantage not captured in the benchmark (e.g. depleted party, sustained damaging hazard or major defensive asymmetry); set Grave immediately if credible single-hit incapacitation, no practical exit/treatment or other irreversible loss. Do not downgrade a Grave fiction by budget. Opponents with incompatible attack range or no plausible access cannot count as active attacks until conditions change. Reassess if state changes. Optional F12C grouping is excluded from this calculation until separately calibrated; count individual potential attacks conservatively.
+
+Example: four viable party actors at 50/55/60/35 have A=7, P=4. Two opposition actors at 45/50 yield B=4, Serious; one at 50 gives B=2 Manageable if no escalation flag; four at 70 give B=12, Grave. If a single actor can plausibly drop a party member from current HP with one hit, classify Grave even at B=2. An encounter can be unfair intentionally if its danger is telegraphed and alternatives are meaningful.
+
+#### 3. Resolve and record
+Use established scene/initiative rules; no duplicate time, resource or reward charge. Morale remains GM judgment: establish motive, willingness, conditions for withdrawal or surrender and reassess when fiction changes. No mandatory morale roll or compelled player action. After resolution record result, actual time, costs, injury, evidence, standing and campaign consequences once under their owners. For F36 log intended vs observed danger, actions per side, actual rounds, HP/stress/resource costs, exit opportunities, and whether players accurately understood stakes.
+
+**Encounter worksheet:** scene ID | time/window | location and context | chance target/roll or chosen event | seed | objective/motive | warning | party P/A | opponent actions/B | danger flags/final band | exit/alternatives | governing resolution | outcome and event IDs.
+
+
+### SRD-05.3 Generic actor and creature quick builds
+
+Source: [GM-05A](../../Game%20Master/NPCs.md#gm-05a--generic-actor-and-creature-quick-builds-od-30); OD-30 owner-approved working rules, F36 pending.
+
+**Owner-approved working calibration; F36 required.** Use for new generic NPCs and fictional creatures only. Existing 36 named archetype defaults remain provisional and unchanged; no new creature progression or setting canon. Record seven attributes in order STR CON DEX INT PER WIL PRE, all 15–80. A human generalist uses the 350-point baseline; a creature's totals are not a character-creation budget. A template is a fictional profile, not a real animal statistic.
+
+| Template | STR | CON | DEX | INT | PER | WIL | PRE | Lead target | Support target |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| General adult NPC | 50 | 50 | 50 | 50 | 50 | 50 | 50 | 50 | 35 |
+| Small elusive creature | 20 | 30 | 70 | 25 | 65 | 40 | 25 | 50 | 35 |
+| Medium active creature | 50 | 50 | 60 | 25 | 60 | 50 | 25 | 55 | 40 |
+| Large powerful creature | 75 | 70 | 35 | 25 | 50 | 50 | 30 | 60 | 45 |
+
+Choose one lead and up to four support skills by plausible capabilities (e.g. Close Combat, Athletics, Search, Stealth, Survival). The displayed targets are complete baseline skill targets, not bonuses; no stacking with preset competency values. To create a full record, separate Base-derived skill and learned allocation, select eligible competency and apply the normal target formula; never add the quick-build target again. Use normal attributes for raw checks, ordinary governing attribute for an applicable skill, and existing modifiers/clamp. For skills outside the chosen lead/support set, use the ordinary half-governing-Base skill foundation (floor), plus only actual learned bonuses and eligible competency if recorded; no automatic skill allocation. A capability remains impossible if anatomy, knowledge, access or context prevents it. Non-sapient creatures need not possess human competencies, language, equipment or social authority.
+
+Derive HP, stamina, resilience, initiative, movement and recovery by F06/common rules. Examples (HP/stamina/resilience/initiative/movement index/walk metres per round/recovery): adult 10/50/50/50/50/10/50; small 5/35/35/67/40/8/33; medium 10/50/50/60/53/10/50; large 14/60/60/42/60/12/63. Assign no automatic armor. Existing appropriate harm profile is selected from F12 by fictional capability (default Low for small, Moderate for medium or large natural attacks; no weapon or extra harm by size alone). Use existing cover, harm, armor and condition rules, and recorded gear. Larger or supernatural creatures outside these bounds require setting-specific approval, not extrapolation. No automatic hostility or special action count. Record motive, habitat/context, awareness, feasible movement, current HP/stamina, action capability, attack/defense targets, retreat threshold as narrative, and interaction possibilities; check GM-02A before play. Animal travel uses F19A approved animal records, not these encounter templates.
+
+**Worked check:** medium creature with Close Combat target 55, one viable attack, counts 2 budget weight; ordinary D100, damage under F12, no separate creature die.
+
 ## SRD-06 Conditions
 
 Sources: [F13](../../Rules%20and%20Mechanics/Injuries%20and%20Recovery.md), [F12B](../../Rules%20and%20Mechanics/Combat.md), [F14](../../Rules%20and%20Mechanics/Psychology.md), [F28B](../../Rules%20and%20Mechanics/Optional%20Rules.md).
@@ -265,6 +325,16 @@ Use the fall table when a character, creature or object drops a measured vertica
 An aware character able to affect the landing may make one Athletics check; success lowers the profile one step. Soft surfaces or real fall protection may reduce harm; ordinary combat armor does not mitigate a fall; do not stack the same mitigation twice.
 
 Poison, toxins and illness: define route, onset, potency (Low–Extreme), intervals or duration and treatment. Each consequential interval make one D100 CON resistance check: strong or better, no harm; standard, half of one D20 environmental harm result rounded down; failure, the full result; critical failure, the full result and a possible serious complication, but no extra interval. No degree bonus; armor only if it protects against the exposure. A toxin may instead impose a defined functional condition or stamina effect, not both by default. A qualified Medicine check with supplies may stop or reduce further effects without restoring HP. Extreme or explicitly life-threatening exposure at zero HP causes instability. Persistent illness uses the ordinary condition and recovery framework.
+
+### SRD-06.3 Optional fictional dependence and recovery
+
+Source: [F14B](../../Rules%20and%20Mechanics/Psychology.md#f14b--fictional-dependence-and-recovery-od-30); OD-30 owner-approved working rules, F36 pending.
+
+**Owner-approved optional working module; F36 required; off in every preset unless explicitly elected at Session Zero, even Simulation.** Fictional game conditions, not medical guidance, dosage, timelines, diagnosis or real withdrawal treatment. No mechanic makes consumption desirable or forces player decisions. No real substances or values assigned.
+
+Use one record per fictional dependence condition: intensity D=0–3, recovery progress R=0–3, trigger description, agreed eligible support, next review, event IDs and consent. Default D0/R0; established history by agreement. GM and player elect whether a materially harmful recurring fictional exposure creates a dependence review; no automatic review per dose or item. At most one exposure review per meaningful distinct in-game day with recurring exposure and consent. If uncertainty matters, one raw WIL check at standard 0 (or one R03 difficulty declared for significant fictional strain, no stacking). Strong or better leaves D unchanged, standard success leaves D unchanged, failure increases D by one, critical failure increases D by one and records agreed fictional complication; cap 3. No additional harm roll by default. D0 no condition. D1 mild, D2 persistent, D3 severe. On a distinct agreed trigger when condition is relevant, use one F14 pressure event with intensity 5/10/20 respectively; no repeat rolls for unchanged circumstance. Only existing F14 stress bands create impairment; no separate dependence penalty, no duplication of injury, deprivation or exposure. Any independently established fictional medical complication uses F13 under its own criteria and qualified support, not automatic damage.
+
+Recovery uses one planned eligible in-game review interval chosen once with table agreement (default one game week; abstract pacing, not clinical schedule). Require feasible agreed support and no unresolved acute exposure during interval; one Medicine or suitable support check by eligible lead with R02 assistance, or routine recovery progress when GM judges certain. Standard or better earns +1 R, exceptional/critical still +1; failure retains R, critical failure declared fictional setback but no automatic harm. On R3 decrease D by one and reset R0. A distinct exposure event that actually increases D resets R0 once; no automatic relapse from a failed check. At D0 remove active condition; preserve historical record only by consent. Support and rest still use F14 once per eligible interval, no duplicate benefit, recovery or time. A player may leave the module off or abstract it at any time; no penalty for opting out. Example D2/R2, eligible successful review → D1/R0; distinct mild trigger may use intensity 5 once. F36 tests pacing, consent, non-stacking and sensible integration, not clinical validity.
 
 ## SRD-07 Generic world procedures
 
@@ -577,6 +647,63 @@ Hazard surcharge ×1.5 once when justified. Use hirer's recorded comparable earn
 Standing uses F16 bands and one evidenced scoped event ±1/2/3; +6 to +10 may take risk, +2 to +5 ordinary risk, −1 to +1 stated job, −5 to −2 may refuse risky tasks or leave at break, −10 to −6 seeks departure or acts independently as fiction warrants. These are cues, not compelled hostility or mind control. Availability and consent determine hiring and allies. +4 permits a willing follower's commitment; at −6 or lower seek departure at next feasible opportunity; also leave on contract end or natural break. Death uses F13; no automatic morale roll. Record full NPC reference, helper kind, agreement, goals, scope, current standing/evidence, assignments, time, pay/provision and departure status.
 
 Example: effective PRE50 permits two directed helpers. A Competent job with an established 10-unit comparable pay has a 10-unit reference; declared hazardous work costs 15 units once, plus agreed provisions. One helper gives +5 on appropriate ordinary assistance, two +10. Neither adds a player turn.
+
+### SRD-07.8 Offers and scoped notoriety
+
+Source: [F16B](../../Rules%20and%20Mechanics/Social%20Interaction.md#f16b--offers-corruption-and-scoped-notoriety-od-30); OD-30 owner-approved working rules, F36 pending.
+
+**Owner-approved working rules; F36 required.** Fictional social scenes only, not real legal or financial advice. No universal price, real-world method, involuntary player action, or automatic conversion of money into authority.
+
+#### Material offers and corruption
+Use the ordinary F16 interaction procedure for permitted bargaining; an illicit offer is a fictional event subject to F16A. State the fictional requested concession, actual resource, recipient's authority, willingness, boundaries, possible refusal and consequences. If impossible, prohibited by the NPC's established boundary, or outside authority, refuse without rolling; if freely agreed and feasible, record agreement without rolling. For genuine uncertainty, use one Persuasion check (or Deception for a materially false claim), opposed by the appropriate NPC skill or raw WIL only where there is an actual active contest; otherwise use one R03 difficulty: favorable +10 for a modest aligned concession, standard 0 for a meaningful ordinary exchange, difficult −20 for material risk or conflicting duty, severe −30 for substantial fictional risk. Do not double-count standing, offer value or stakes. The GM declares a game resource amount in the setting's existing currency/barter ledger before the check, based on the fictional value of the concession; no fixed real-world price or payment multiplier. Agreement cannot create missing authority or information.
+
+On success obtain the declared feasible agreement; strong or better may provide a clearer term or longer validity if declared and mutually agreed, never a larger concession automatically. Failure: no agreement; critical failure: the declared fictional setback (e.g. refusal or an evidence event), not automatic guilt. Transfer actual agreed resources once when due; failed attempts do not consume an untransferred offer. A recorded transfer is not proof of legality or performance. Record offer ID, scoped recipient, terms, cost, timing, result, actual delivery, and evidenced consequences once through F18/F15/F16A. No retry without changed circumstances (R02).
+
+#### Notoriety / wanted status
+Separate **recognition** from relational standing and factual guilt. One per named jurisdiction/community, subject and topic; state integer N=0–3, initialized 0 unless agreed evidenced history. This is a scoped visibility marker, not global fame or a new punishment.
+| N | Recognition state | Fictional effect |
+|---:|---|---|
+| 0 | Unknown | No recognition effect |
+| 1 | Mentioned | Notice possible if relevant witnesses or records exist |
+| 2 | Recognized | Relevant local observers may recognize subject in a plausible scene |
+| 3 | Widely recognized | Appropriate informed local observers recognize obvious identifiers without a roll |
+Only evidence of actual dissemination increases N: minor circulation +1, significant +2, major +3, cap 3, once per unique dissemination event. A rumor remains rumor; no automatic identification where observer lacks access, or where identity is uncertain. At N1/2, if recognition is consequential and uncertain, use one relevant Search/Research/PER check at ordinary declared R03 difficulty; N3 does not reveal hidden identity or guilt. No universal recognition modifier. Record source, audience, reliability, date, and legal status (none, inquiry, active case, resolved), derived exclusively from F16A actual obligations and decisions. No separate wanted score. When an existing notification, inquiry or consequence genuinely ends or information is no longer circulated, GM may reduce N by one at a meaningful review (no more than once per in-game week, only on evidence of changed circulation); correction of a genuinely mistaken record may update it directly with rationale. No automatic decay, duplicate legal clock, standing change or reset of obligations. A resolved case may remain widely known. Example N0 + significant public event → N2; investigation resolved, N2 persists until changed circulation. 
+
+
+### SRD-07.9 Questioning and fictional representations
+
+Source: [F15D](../../Rules%20and%20Mechanics/Investigation.md#f15d--questioning-disguise-and-fictional-false-records-od-30); OD-30 owner-approved working rules, F36 pending.
+
+**Owner-approved abstract game procedures, F36 required.** These are tabletop checks, not techniques for coercing, impersonating or forgery in reality. Respect agreed boundaries, allow fade-to-black, no compelled player actions or simulation of abuse. Do not model methods, tools, documents, credentials or real verification weaknesses.
+
+**Questioning and coercion.** Declare a specific question, what the NPC might actually know, willing boundaries, time and outcome before a roll. Ordinary willing exchange resolves without dice; Persuasion for uncertain cooperation, Intimidation for abstract fictional pressure only where table consent and NPC feasibility permit, Deception for a false premise. Actively resisted requests use ordinary opposed skill or raw WIL as applicable. Uncertain unopposed requests use one R03 difficulty, no additional pressure bonus. Success yields only the declared possible disclosure or cooperation; strong or better yields one relevant clarification if known. Failure yields no new reliable information; critical failure introduces the declared fictional social setback. NPC claims remain observations, claims or rumors under F15; no check creates truth, forces consent, unlocks inaccessible knowledge, or guarantees accuracy. Player characters decide their response. If fictional pressure is independently meaningful, apply the existing F14 event once, not an automatic second roll or bonus. No repeated questioning without materially new circumstances. Essential clues must retain two independent routes. Record source, claim, confidence, discrepancy and fallout separately.
+
+**Disguise and fictional false records.** Declare a fictional identity or representation, intended scene, feasible means, preparation time and potential consequence; no real technique or actual document details. For genuinely uncertain preparation use one suitable existing skill (Deception for portrayal, Crafting for making a fictional prop, Research for fictional contextual knowledge) chosen by the dominant task, not stacked. Routine feasible preparation succeeds; impossible representation fails without dice. Record intended scope, prepared/unprepared state, time and result. Success establishes a usable fictional representation, not official authority, access or an automatic bonus. Failure gives no usable representation; critical failure adds declared setback. At actual meaningful scrutiny use one opposed Deception against appropriate Search/Research/PER or other applicable trained skill; no check for indisputable evidence; an ordinary uninterested observer need not roll. Resolve each distinct scrutiny once. Success means the representation passes that scene's scrutiny, not future immunity; failure identifies a discrepancy, critical failure may establish evidence of misrepresentation if supported; no automatic discovery of true identity. Apply the ordinary opposed-check tie rule (including the defender rule where applicable); records retain scope, observer, evidence and outcome. F16A handles actual fictional legal consequences, F15 evidence, F16B scoped notoriety. Separate independent tasks only if each has meaningful uncertainty; otherwise one check. 
+
+
+### SRD-07.10 Expanded vehicle classes and journeys
+
+Source: [F19E](../../Rules%20and%20Mechanics/Travel%20and%20Environment.md#f19e--expanded-vehicle-classes-and-journeys-od-30); OD-30 owner-approved working rules, F36 pending.
+
+**Owner-approved fictional working calibration, F36 required.** Generic classes, not model specifications or real operation advice. Existing other-transport planning averages remain controlling (F19 Core Travel and Transportation); no new speeds. These vehicles remain subject to setting availability, appropriate competencies, crew, route and access. Use F19 journey time = distance / adjusted planning speed plus stops, loading, access and delay. Vehicle Operation for consequential piloting/navigation of the vehicle; Navigation for route finding; Mechanics for qualified repairs; existing specialized competencies apply. Feasibility and crew must be established; skill cannot substitute for missing authorization or equipment. 
+
+The following game-class cargo is additional to listed people and their worn/carried gear, capacity in pounds, not real load ratings. Planning speed in km/h comes from existing table; F12B speed classes are relative fictional encounter bands only, not actual velocity. Commercial large vehicles use representative scene-scale Hull capped at 20 for the abstract record; not structural engineering. GM declares exceptional capacity or availability before play and records reason.
+
+| Class | People incl. crew | Min crew | Cargo lb | Planning km/h | Hull | Armor | Top class | Cover |
+|---|---:|---:|---:|---:|---:|---:|---|---|
+| Light fixed-wing | 4 | 1 | 300 | 210 | 10 | 0 | Highway | Enclosed |
+| Light rotary-wing | 5 | 1 | 500 | 190 | 12 | 0 | Highway | Enclosed |
+| Passenger transport aircraft | 100 | 2 | 4,000 | 800 | 20 | 0 | Highway | Enclosed |
+| Cargo transport aircraft | 6 | 2 | 20,000 | 640 | 20 | 0 | Highway | Enclosed |
+| Sailing vessel | 8 | 2 | 1,500 | 9 | 12 | 0 | Urban | Open |
+| River barge | 8 | 2 | 40,000 | 11 | 18 | 1 | Urban | Open |
+| Ferry | 60 | 3 | 20,000 | 22 | 20 | 1 | Road | Enclosed |
+| Cargo ship | 20 | 4 | 100,000 | 33 | 20 | 2 | Road | Enclosed |
+| Passenger ship | 200 | 6 | 20,000 | 37 | 20 | 1 | Road | Enclosed |
+
+**Supply and crew:** before departure record feasible crew, qualifications, route, capacity, usable condition, and a scenario-defined resource allowance for planned moving hours (fuel/power or supplies as appropriate; one game travel-use per moving hour as a generic default, no real volume). Record actual fractional moving time, charge the difference between ceil(cumulative eligible moving hours) and uses already charged, preserving the continuous movement ledger so splitting does not charge twice. A sail-only leg has no propulsion fuel cost; normal provisions apply. No departure without feasible resources; planned hours do not spend resources until used. Check only on a consequential uncertainty: poor fictional conditions, an obstruction, unavailable infrastructure or a fault. Declare feasible outcome, difficulty, time, mitigation and consequence before the single eligible check. On failure apply declared delay, diversion, lost resource or existing damage if fiction supports; critical failure creates declared complication, never an automatic crash. Infeasible route stops travel; no real navigation, piloting or emergency instructions.
+
+**F12B integration:** Hull armor applies only as F12B, at half Hull damaged −10 to Vehicle Operation; at zero Hull disabled. For aircraft underway in the air and vessels underway in water, the ground vehicle 'coasts to a stop within the round' clause is replaced by the fictional situation: no continued powered pursuit or normal journey, GM describes a feasible safe interruption or threatened emergency; resolve one consequential existing Vehicle Operation check only if plausible control remains, otherwise apply declared fictional incident and existing F12 environmental collision or F13 exposure once. No automatic occupant harm merely for Hull loss. Collision uses actual feasible class, not strategic speed; no cross-domain speed comparison (land/water/air routes are not interchangeable). Chase only where both can contest the same fictional route; same-domain F12 rules otherwise. Existing repair, condition and stock procedures apply, actual repair requires access and eligible project. No automatic crash/sinking on a check or real emergency procedure. Note crew, passengers, cargo custody, power use, route, actual clock, condition, Hull, risk and resolved events. Example ferry 44 km at 22 km/h = 2 moving hours + stops; two generic propulsion uses, not a fuel volume.
 
 ## SRD-08 Creator templates
 
@@ -905,7 +1032,7 @@ A vehicle is described by its Hull, Hull armor, speed class and cover. Use the c
 | Farm tractor | 16 | 2 | Slow | Open |
 | Small boat | 4 | 0 | Slow | Open |
 
-Hull states: at half Hull or less the vehicle is damaged (−10 to Vehicle Operation); at zero Hull it is disabled and coasts to a stop within the round, ending a chase. Hull recovers only through repair. Use the feasible current speed classes declared before contact; a vehicle two or more speed classes faster than another keeps or breaks contact without rolling. Damage does not automatically change speed class, and Hull damage alone does not automatically harm occupants.
+Hull states: at half Hull or less the vehicle is damaged (−10 to Vehicle Operation); at zero Hull it is disabled; on the ground it coasts to a stop within the round, ending a chase. Air/water classes use the fiction-defined interruption under SRD-07.10. Hull recovers only through repair. Use the feasible current speed classes declared before contact; a vehicle two or more speed classes faster than another keeps or breaks contact without rolling. Damage does not automatically change speed class, and Hull damage alone does not automatically harm occupants.
 
 Collisions: roll one D20 for the whole collision; each vehicle takes the profile for its current speed class against its Hull, minus Hull armor. A sideswipe or same-direction ram uses one class lower (minimum Low). If one Hull exceeds the other by 6 or more, the smaller takes one profile step more and the larger one step less. Occupants take the same result, one profile step lower in an enclosed vehicle. Worn armor does not mitigate a collision; there is no evasion check and no degree bonus.
 

@@ -582,3 +582,16 @@ Jay directed Package 1 to begin: extract the existing approved world-facing rule
 ### Formal Package 1 closure — 2026-12-18
 
 Jay explicitly directed closure. Acceptance evidence: OD-29 implementation `2098e1e8971a0068089db2eefc2a8a04bd32610d`, verified main and log `afef12f0b168882781b8e198ce3d0a030df2b2fc`; [SRD coverage manifest](../Publications/Licensing/SRD%20Scope.md#srd-17-pre-release-coverage-manifest--package-1-desk-review-2026-12-18). All nine authorized extraction subjects accepted within documented boundaries; no identified remaining Package 1 source recovery or approval blockers. Transfer live obligations to future owner-authorized work: F36 calibration, human sessions/timings and print tests, provisional values and excluded Proposed rules (only by separate approval), final substantive SRD validation, publication rights, exact-release manifest and release authorization. Package 2 encounter-generation and any other new design require distinct owner scope and freeze authorization; no automatic advancement. Freeze ACTIVE; Rev5 Provisional; no mechanical change or release.
+
+---
+
+## Package 2 working design — OD-30 (2026-12-18)
+
+**Owner approval:** Jay explicitly requested all Package 2 missing mechanics, recommended order 2A–2D, full approval of recommendations. Bounded freeze exception authorizes new generic mechanics in existing owning files, their derivative SRD and Cindrix Foundations synchronization. No other mechanics or previously Proposed modules promoted. Prior audit was heading/keyword only: existing RT-05 and GM-02 guidance, and approved strategic air/ship planning speeds already exist and are preserved. Scope:
+
+- 2A GM-02A event occurrence/cadence and D20 scene seeds, preliminary action/target-weight budget and danger escalation; GM-05A generic NPC/creature templates and existing derivation. Existing RT tables, GM-02 danger warnings, F12, F36, archetypes and morale-as-GM-judgment preserved.
+- 2B F16B fictional abstract offers (no universal prices), case-scoped recognition, F15D questioning and fictional representation; no automatic truth, guilt, new legal fines or coerced player action.
+- 2C F14B optional consent-based game dependence/recovery, off all presets; uses existing stress, distinct event and recovery rules; no real substance data.
+- 2D F19E generic vehicle records, classes, travel and fictional disabled interruption; existing planning averages and F12B collision rules retained. No real specs, catalogue IDs or access/price change.
+
+All are owner-approved working rules, numerical calibration subject to F36; no human validation claimed. Same-date revision 2026-12-18, Rev5 Provisional, freeze ACTIVE. New generic SRD coverage only, Cindrix setting-neutral transfer follows. Separate Package 3 items unchanged. See Development Log for actual commit, scope and verification; **Package 2 remains open pending formal owner closure after verified implementation**. No public release authorized.

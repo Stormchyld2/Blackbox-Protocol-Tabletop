@@ -56,6 +56,12 @@ Source boundary: tabletop main at `9f36106b0809d68bb745ffe7a0187208b4443752` plu
 | 08, 08.1 | F27–28, F02.02, generic creator records, presets and Session Zero | Unapproved module activation, detailed draft preset mapping, lore and adventures |
 | 09–11 | OD-26 generic reference tables/classes, original neutral examples and blank records | Named catalogue identifiers/model stats, Proposed-only rules; blank forms do not activate procedures |
 
-Package 1 desk coverage: approved procedures in the nine audit areas addressed within these boundaries; no release, F36 results, global balance certification or approval of Package 2 or separate Proposed modules. Final publication rights and exact-release manifest remain separate.
+Historical Package 1 desk coverage: approved procedures in the nine audit areas addressed within these boundaries; no release, F36 results, global balance certification or contemporaneous approval of Package 2 or separate Proposed modules. OD-30 below is the later authorization. Final publication rights and exact-release manifest remain separate.
 
 **Package 1 formally CLOSED 2026-12-18** by owner authority, within the above generic extraction and desk-review scope. See [Development Register](../../Development/Development%20Register.md#formal-package-1-closure--2026-12-18). OD-29 evidence `2098e1e8971a0068089db2eefc2a8a04bd32610d` and `afef12f0b168882781b8e198ce3d0a030df2b2fc`. SRD 1.7 remains pre-release; final substantive verification, F36, publication rights and release are not closed. No Package 2 design authorized.
+
+---
+
+## OD-30 — Package 2 generic extraction boundary
+
+Owner authorized all recommended Package 2 new working procedures in order 2A–2D and cross-game universal synchronization. SRD 1.7 pre-release, stable subsections SRD-05.2 (GM-02A encounter generation/benchmark), 05.3 (GM-05A generic actor templates), 06.3 (F14B optional fictional dependence), 07.8 (F16B offers and scoped recognition), 07.9 (F15D fictional questioning/representation), 07.10 (F19E expanded generic vehicle classes). Numerical calibration provisional pending F36; no named setting encounter tables, actual techniques, named vehicles, catalogue entries, NPC archetype numbers, real medical guidance or unrelated approval. Earlier approved SRD remains in effect. No license activation, release, or Package 3 approval. Human playtests and final exact-release manifest remain obligations.
