@@ -379,6 +379,9 @@ Intermediate integer targets are allowed; each face is 5 percentage points.
 Reach: Contained is the origin's engaged band; Wide is engaged and near; Massive is engaged, near and far.
 
 <<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> origin/main
 ## SRD-10 Generic equipment classes
 
 Sources: [F12A](../../Rules%20and%20Mechanics/Combat.md#f12a--weapons-ranges-and-armor-combat-numbers-pack) and [F12B](../../Rules%20and%20Mechanics/Combat.md#f12b--conditions-area-effects-and-vehicle-combat). Class-level restatement under OD-26: no model names, catalogue identifiers, per-model statistics or prices. Numbers are approved and playtest-required in the owning rules; marked judgment calls there remain judgment calls. Equipment stays fictional and implies no real-world performance.
@@ -473,7 +476,192 @@ Collisions: roll one D20 for the whole collision; each vehicle takes the profile
 
 Shooting from a moving vehicle: −20 to the passenger's attack (−10 if the vehicle is Slow, none if stationary). A driver may not make a two-handed ranged attack from a moving vehicle.
 
+<<<<<<< HEAD
+## SRD-11 Blank record layouts and sample entries
+
+Sources: encounter, injury, stress, vehicle and animal records in [F12](../../Rules%20and%20Mechanics/Combat.md), [F13](../../Rules%20and%20Mechanics/Injuries%20and%20Recovery.md), [F14](../../Rules%20and%20Mechanics/Psychology.md) and [F20A](../../Rules%20and%20Mechanics/Disease.md), the NPC archetype format, and the inventory and occupation records. Layouts hold fields only; they add no value, rule or numerical default. Sample entries below are original to this SRD, are not catalogue entries and set no price or availability.
+
+### Character record
+
+| Field | Content |
+|---|---|
+| Identity | Name, age, background, campaign era and date |
+| Attributes | STR, CON, DEX, INT, PER, WIL, PRE: Base, Modifier, effective value |
+| Derived | Health, stamina, resilience, initiative, movement index, carrying reference, recovery index |
+| Skills | Skill, governing attribute, underlying value, competency bonus |
+| Competencies | Name, complexity, level, development value |
+| Pools | Current HP, current stamina, stress, adaptation deficit |
+| Conditions | Injury penalty, stress band, other conditions |
+| Equipment | Item record IDs (see item record) |
+
+### Encounter record
+
+| Field | Content |
+|---|---|
+| Participant ID | Name or tag, player or non-player |
+| Initiative | D20 result, modifier, score |
+| Awareness | Aware, surprised, unaware |
+| Position | Range band, cover |
+| Actions | Main action, movement, reaction used |
+| Intent and target | Declared action and target |
+| Roll | Target, modifiers, roll, category |
+| Opposition | Defender's declared reaction and result |
+| Harm | Base, profile, degree, armor, penetrating harm |
+| Pool change | HP, stamina, stress change |
+| Conditions | Condition and ending |
+| Elapsed time | Rounds elapsed |
+
+### Injury record (Advanced and Simulation)
+
+| Field | Content |
+|---|---|
+| ID and character | Record ID, character |
+| Source event | What caused it |
+| Harm | Penetrating harm, actual HP decrement |
+| Severity | None, minor, moderate, severe or critical |
+| Affected tasks | Tasks the penalty applies to |
+| Stability | Stable or unstable; deterioration boxes marked |
+| Care | Care assessment ID, supplies used |
+| Eligible rest | Days of eligible rest accumulated |
+| Resolution | Date the injury penalty ended |
+
+### Stress record
+
+| Field | Content |
+|---|---|
+| Event ID | Distinct pressure event |
+| Intensity | 5, 10 or 20 |
+| WIL check | Target, roll, category |
+| Stress | Before and after |
+| Resilience and band | Current resilience and band |
+| Recovery | Recovery interval and support used |
+
+### Minor NPC and NPC group record
+
+| Field | Content |
+|---|---|
+| ID and role | Archetype, role in the encounter |
+| Tier | Minor, standard, hardened or leader |
+| Group size | Current and starting size |
+| Attributes and derived | As the character record |
+| Lead skill | Skill and target |
+| Kit | Harm profile, armor |
+| Break triggers | When the GM may let the group flee or surrender |
+| Spoils | What the group carries |
+
+### Creature or threat record
+
+| Field | Content |
+|---|---|
+| ID and name | Record ID, name |
+| Attributes | STR, CON, DEX, PER (and others as needed) |
+| Health and initiative | Derived values |
+| Harm profile | None, Low, Moderate, High or Extreme |
+| Armor | 0–3 |
+| Behaviour | Trigger, flight or fight, flock or pack behaviour |
+| Yield or use | What it provides, if anything |
+
+### Illness record
+
+| Field | Content |
+|---|---|
+| Illness | Name and potency (Low to Extreme) |
+| Route | How exposure happens |
+| Contagion | Check difficulty to avoid infection |
+| Incubation | Time before the first interval |
+| Interval and count | How often a CON resistance check is made, and how many |
+| Effect | Harm, stamina loss or a functional penalty |
+| Treatment | Medicine check and supplies |
+| Prevention | What avoids exposure or infection |
+
+### Item record
+
+| Field | Content |
+|---|---|
+| Item ID | Stable identifier |
+| Owner and custodian | Who owns and who holds it |
+| Location | Where it is |
+| Quantity and unit | Count and unit |
+| Mass | Pounds and ounces |
+| Condition | Condition state |
+| Access | Who may use it |
+
+### Weapon record
+
+| Field | Content |
+|---|---|
+| Name and class | Weapon class (see SRD-10) |
+| Profile | Low, Moderate, High or Extreme |
+| Range modifiers | Engaged, near, far |
+| Loads and feed | Capacity and feed type, where tracked |
+| Reload | Cost from the feed type |
+| Tags | Press, Suppress, or none |
+| Handling | One or two hands, any extra modifier |
+
+### Armor record
+
+| Field | Content |
+|---|---|
+| Name | Protection class |
+| Rating | 0–3 |
+| Covers | Harm types it protects against |
+| Slot | Body area, for the head rule |
+
+### Vehicle record
+
+| Field | Content |
+|---|---|
+| Name and class | Vehicle class (see SRD-10) |
+| Hull and Hull armor | Pool and rating |
+| Speed class | Slow, Urban, Road or Highway |
+| Cover | Open or enclosed |
+| Capacity | Passengers and cargo |
+
+### Occupation record
+
+| Field | Content |
+|---|---|
+| ID and name | Record ID, name |
+| Era | Eras where it applies |
+| Primary attribute award | Five points, with the three-per-attribute cap |
+| Primary skills | Five ordered grants and points |
+| Secondary skills | Three grants of 10, 5 and 5 |
+| Competency grants | Names and levels, with prerequisites |
+| Requirements and restrictions | What the occupation needs or limits |
+| Advantages | What it grants, each documented |
+
+### Sample entries (original, illustrative)
+
+These show how the layouts fill in. The values follow the class tables in SRD-10; names are original to this SRD.
+
+| Weapon record field | Sample hand weapon | Sample sidearm | Sample long gun |
+|---|---|---|---|
+| Name and class | Sample club (light hand weapon) | Sample sidearm (handgun) | Sample long gun (rifle) |
+| Profile | Moderate | High | Extreme |
+| Range (engaged / near / far) | +0 / infeasible / infeasible | +0 / +0 / −20 | −10 / +0 / +0 |
+| Loads and feed | None | Capacity set by the record; magazine | Capacity set by the record; magazine |
+| Reload | None | Movement (ready magazine) or main action (loose) | Movement (ready magazine) or main action (loose) |
+| Tags | None | Press | Press, Suppress |
+| Handling | One hand | One hand | Two hands |
+
+| Armor record field | Sample vest | Sample hard hat |
+|---|---|---|
+| Name | Sample protective vest (body protection) | Sample hard hat (head protection) |
+| Rating | 2 | 1 |
+| Covers | Projectile, cut and pierce | Impact from falling and thrown debris |
+| Slot | Torso | Head |
+
+| Vehicle record field | Sample van |
+|---|---|
+| Name and class | Sample van (cargo van class) |
+| Hull and Hull armor | 14 / 2 |
+| Speed class | Road |
+| Cover | Enclosed |
+| Capacity | Set by the record |
+
 =======
+=======
+>>>>>>> origin/main
 >>>>>>> origin/main
 ## Release boundary
 
