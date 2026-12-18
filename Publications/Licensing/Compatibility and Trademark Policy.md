@@ -25,3 +25,10 @@ The owner expressly confirms **licensing@blackboxprotocol-ttrpg.com** is a valid
 ## Publishing imprint decision — 2026-12-17
 
 **Owner-approved official publishing imprint: Cindrix Games.** This supersedes earlier references identifying the imprint simply as “Cindrix” for future Blackbox Protocol publication and licensing notices. **Cindrix** remains the broader master brand. **Jason Williams** remains the owner-designated personal legal rights holder; this imprint designation does not transfer ownership or create a separate legal entity. Licensing contact: **licensing@blackboxprotocol-ttrpg.com** (confirmed by owner). Existing historical wording is retained as a record, not current imprint guidance. External name/trademark clearance and any registration are separate future steps; no public release or rights grant is activated by this decision.
+
+
+## Consolidated owner direction — 2026-12-18 (current; pre-release)
+
+Owner-approved future plain-text compatibility permission applies to paid and free products without application or royalty; identify independent creator and disclaim endorsement. Optional badge requires separate authorization, approved design and terms; no badge currently active. Prioritize Blackbox name/logo clearance and registration if eligible; defer Cindrix trademark registration, while checking name conflicts. No filing authorized. Jason Williams alone approves proprietary trademark agreements; lawful nominative use unaffected.
+
+No operative grant or release is activated by this consolidation.
