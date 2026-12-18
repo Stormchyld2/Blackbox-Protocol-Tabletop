@@ -424,3 +424,11 @@ Baseline `5549203`. Sets A and B (215 Core products, 181 Dead Zone IDs) were alr
   - `Worldbuilding/Settlements.md`
 - Verification: fetched main branch head, recursive tree, and all 78 modified destination contents at the verified main SHA; exactly those existing blobs changed, all contents and blob SHAs matched intended changes. No file created/deleted, no mechanical, adventure, publication, licensing or archival file changed. File-level modifications were additive approval notices only; the register was appended and status authority updated. No CI, external fact-check, publication screening or playtest claimed. No separate Codex session launched.
 - Outstanding: intentionally conditional campaign details, unestablished facts, external factual/name review and future worldbuilding remain for normal development. No new development phase or mechanical exception declared.
+
+## 2026-12-18 — SRD version 1.7 combat additions
+
+- Authorized task: owner directed promoting `Publications/Licensing/Blackbox SRD.md` to version 1.7 and adding the omitted combat, condition, fall and poison procedures without overwriting existing text; an earlier SRD draft built on the older repository was withdrawn.
+- Changed: `Publications/Licensing/Blackbox SRD.md` (version line, version note, new SRD-05.1, SRD-06.1, SRD-06.2, release boundary wording); `Development/Development Register.md` (OD-25).
+- Branch and PR: `claude/project-thread-gh6jdu`, pull request pending owner review (commit SHA recorded in the PR).
+- Verification: text restated from Combat.md and Injuries and Recovery.md in this repository; values (Press 3 and Suppress 6 loads, reload costs, fall bands, area-effect steps) compared by reading; no tests run.
+- Outstanding: owner review and merge; no rights or legal review performed.
