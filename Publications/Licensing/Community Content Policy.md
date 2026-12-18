@@ -13,3 +13,9 @@ Identify the released SRD version, author/rightsholder as specified in its notic
 
 ## Additional permissions
 Setting-specific licensed products, official art, translations of proprietary books and software redistribution require separate written agreements where protected rights are implicated. Contact route to be supplied by owner. Policy changes prospective; cannot revoke existing compliant CC BY rights. This draft does not itself grant rights; effective date and legal review pending.
+
+## Consolidated owner direction — 2026-12-18 (current; pre-release)
+
+Current owner direction: SRD-only free and paid products and digital tools need no royalty or prior approval under CC BY 4.0. Proprietary noncommercial fan works and monetized gameplay media are governed by [Fan Content Policy](Fan%20Content%20Policy.md); commercial proprietary uses by [Commercial Licensing Policy](Commercial%20Licensing%20Policy.md). Original creator contributions remain theirs. Independent works are noncanonical unless Jason Williams explicitly approves specific content. Contact: licensing@blackboxprotocol-ttrpg.com; imprint Cindrix Games. No software development authorized.
+
+No operative grant or release is activated by this consolidation.
