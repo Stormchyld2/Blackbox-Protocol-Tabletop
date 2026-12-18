@@ -194,6 +194,164 @@ Sources: [F27–F28](../../Rules%20and%20Mechanics/Optional%20Rules.md#f27-homeb
 
 Content record: stable namespaced ID, version, name, author, description, rules references, requirements, inputs, procedure, outcomes, example, dependencies, license and attribution. Collection: ID, version, compatible rules range, dependencies, conflicts, content, assets, attribution and campaign configuration. Layers core/settings/supplements/homebrew/campaign overrides; explicit replacement references and GM-approved precedence, preserve official source and campaign history. Adventure template: premise, audience, tone/boundaries, locations, actors, objectives, clues, obstacles, alternative approaches, consequences, handouts and continuation. Keep GM-only truth separate. Optional modules declare dependencies and incompatibilities and do not replace shared core unless explicitly compatible. Presets select detail, not independent mechanics. No compulsory plot or mandatory role. All gameplay abstractions are fictional, not professional instruction.
 
+## SRD-09 Reference tables
+
+Sources: [Resolution](../../Rules%20and%20Mechanics/Resolution.md), [F11](../../Rules%20and%20Mechanics/Time%20and%20Actions.md), [F12](../../Rules%20and%20Mechanics/Combat.md), [F13](../../Rules%20and%20Mechanics/Injuries%20and%20Recovery.md), [F14](../../Rules%20and%20Mechanics/Psychology.md). Restates the procedures above as tables; no value is new. Approved values keep their playtest-required classification in the owning rules.
+
+### Harm roll
+
+| D20 result | Base harm |
+|---|---:|
+| 1–5 | 1 |
+| 6–10 | 2 |
+| 11–15 | 3 |
+| 16–20 | 4 |
+
+| Harm profile | Adjustment | Success degree | Degree bonus |
+|---|---:|---|---:|
+| Low | +0 | Standard | +0 |
+| Moderate | +1 | Strong | +1 |
+| High | +2 | Exceptional | +2 |
+| Extreme | +3 | Critical | +3 |
+
+Penetrating harm = max(0, base + profile + degree − armor). Armor is 0–3, stacked pieces cap at 3, subtracted once. Environmental harm has no degree bonus. Mean unarmored harm at standard success: Low 2.5, Moderate 3.5, High 4.5, Extreme 5.5.
+
+### Injury severity
+
+| Penetrating harm | Severity | Injury penalty |
+|---:|---|---|
+| 0 | None | None |
+| 1 | Minor | 0 |
+| 2–3 | Moderate | −10 |
+| 4–6 | Severe | −20 |
+| 7 or more | Critical | −30 or infeasible |
+
+| Severity | Minimum eligible rest before the penalty can end |
+|---|---:|
+| Minor | 1 day |
+| Moderate | 3 days |
+| Severe | 7 days |
+| Critical | 14 days |
+
+### Probability of success categories
+
+For effective target T (1–99): critical success 1%; exceptional max(0, floor(T/5)−1)%; strong max(0, floor(T/2)−max(1, floor(T/5)))%; standard T−max(1, floor(T/2))%; ordinary failure 99−T%; critical failure 1%.
+
+| T | Critical success | Exceptional | Strong | Standard | Failure | Critical failure |
+|---:|---:|---:|---:|---:|---:|---:|
+| 1 | 1 | 0 | 0 | 0 | 98 | 1 |
+| 10 | 1 | 1 | 3 | 5 | 89 | 1 |
+| 20 | 1 | 3 | 6 | 10 | 79 | 1 |
+| 30 | 1 | 5 | 9 | 15 | 69 | 1 |
+| 40 | 1 | 7 | 12 | 20 | 59 | 1 |
+| 50 | 1 | 9 | 15 | 25 | 49 | 1 |
+| 60 | 1 | 11 | 18 | 30 | 39 | 1 |
+| 70 | 1 | 13 | 21 | 35 | 29 | 1 |
+| 80 | 1 | 15 | 24 | 40 | 19 | 1 |
+| 90 | 1 | 17 | 27 | 45 | 9 | 1 |
+| 99 | 1 | 18 | 30 | 50 | 0 | 1 |
+
+Opposed checks (all 10,000 independent D100 pairs; category, then signed margin; a tie keeps the status quo):
+
+| A target | B target | A wins % | B wins % | Successful tie % | Both fail % |
+|---:|---:|---:|---:|---:|---:|
+| 30 | 30 | 25.35 | 25.35 | 0.30 | 49.00 |
+| 30 | 60 | 18.74 | 53.11 | 0.15 | 28.00 |
+| 50 | 50 | 37.25 | 37.25 | 0.50 | 25.00 |
+| 60 | 40 | 50.32 | 25.46 | 0.22 | 24.00 |
+| 75 | 75 | 46.50 | 46.50 | 0.75 | 6.25 |
+| 90 | 50 | 72.63 | 22.12 | 0.25 | 5.00 |
+
+### Initiative modifier
+
+Initiative stat = floor((DEX + PER) / 2); modifier IM = floor((Initiative − 50) / 10). Initiative score = D20 + IM, rolled once per encounter.
+
+| Initiative | 15–19 | 20–29 | 30–39 | 40–49 | 50–59 | 60–69 | 70–79 | 80 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| IM | −4 | −3 | −2 | −1 | 0 | +1 | +2 | +3 |
+
+### Stress
+
+Resilience P = floor((WIL + CON) / 2). On a distinct pressure event make one WIL check.
+
+| WIL check result | Stress added |
+|---|---|
+| Strong or better | 0 |
+| Standard success | floor(intensity / 2) |
+| Failure | intensity |
+| Critical failure | intensity + 5 |
+
+| Intensity | Stress added on standard success |
+|---|---:|
+| 5 | 2 |
+| 10 | 5 |
+| 20 | 10 |
+
+| Band | Starts at | Penalty (affected tasks) |
+|---|---|---:|
+| Composed | Below strained | 0 |
+| Strained | max(1, ceil(P/2)) | −5 |
+| Pressured | max(1, P) | −10 |
+| Overwhelmed | max(1, min(100, P+25)) | −20 |
+
+Recovery: safe quiet hour −5; eight hours of adequate sleep −20 instead; supportive interaction −5 more, once per day. None during acute threat. Stress is 0–100.
+
+### Range bands and cover
+
+| Band | Meaning |
+|---|---|
+| Engaged | Within reach of each other |
+| Near | Close, within the scene's immediate area |
+| Far | Distant but still reachable by ranged means |
+| Out of reach | Beyond any attack the equipment can make |
+
+| Circumstance | Attack modifier |
+|---|---:|
+| Partial cover (when not already in the difficulty) | −10 |
+| Substantial cover | −20 |
+| Complete obstruction | No direct attack |
+| Prone target, ranged from far or beyond | −10 |
+| Prone target, attacker engaged | +10 |
+| Suppressed | −10 |
+| Blinded attacker | −30 |
+
+### GM chance roll
+
+Used only when probability alone governs an uncertain event and no ability or procedure applies. The GM fixes the target before rolling one D20; the event occurs on a result at or below the target. No modifiers; a natural 1 or 20 has no special effect.
+
+| Likelihood | Target | Probability |
+|---|---:|---:|
+| Very unlikely | 2 | 10% |
+| Unlikely | 5 | 25% |
+| Even chance | 10 | 50% |
+| Likely | 15 | 75% |
+| Very likely | 18 | 90% |
+
+Intermediate integer targets are allowed; each face is 5 percentage points.
+
+### Circumstance D20 (optional)
+
+| D20 | Outcome | Share |
+|---|---|---:|
+| 1–3 | Major complication | 15% |
+| 4–7 | Minor complication | 20% |
+| 8–17 | Neutral | 50% |
+| 18–20 | Opportunity | 15% |
+
+### Area-effect classes
+
+| Effect class | Profile | Reach | Rider |
+|---|---|---|---|
+| Flash and noise device | None | Wide | Strong or better: unaffected. Standard: Dazed. Failure: Dazed, Blinded and Deafened |
+| Smoke or obscurant | None | Wide | The area is Dark for ten rounds |
+| Fragmentation device | High | Wide | None |
+| Incendiary or fuel burst | High | Contained | Failure: Burning; the area becomes a fire hazard until it burns out |
+| Demolition charge | Extreme | Wide | Against vehicles and structures the effect total is doubled before armor |
+| Hazard explosion | High to Extreme by scale | GM sets | As the hazard describes |
+| Gas or toxin release | Per exposure | GM sets | Use the poison and illness procedure for intervals |
+
+Reach: Contained is the origin's engaged band; Wide is engaged and near; Massive is engaged, near and far.
+
 ## Release boundary
 
 No full occupation or competency catalogue, proprietary setting lore, named factions/characters, official adventures, artwork, maps, logos, trade dress, proprietary expression outside the designated material or software source is included. This editorial reconciliation is limited to the existing eight-section draft and its added subsections SRD-05.1, SRD-06.1 and SRD-06.2 and, under OD-26 (2026-12-18), the generic reference tables, class tables, original sample entries and blank record layouts added in later revisions. Named catalogue entries, model statistics, prices, full catalogues and Proposed-only modules remain excluded. Final extraction/coverage review, rights and attribution audit, verified rights holder, legal review, playtest and separate owner release approval remain required. No CC BY 4.0 activation.
