@@ -57,3 +57,5 @@ Source boundary: tabletop main at `9f36106b0809d68bb745ffe7a0187208b4443752` plu
 | 09–11 | OD-26 generic reference tables/classes, original neutral examples and blank records | Named catalogue identifiers/model stats, Proposed-only rules; blank forms do not activate procedures |
 
 Package 1 desk coverage: approved procedures in the nine audit areas addressed within these boundaries; no release, F36 results, global balance certification or approval of Package 2 or separate Proposed modules. Final publication rights and exact-release manifest remain separate.
+
+**Package 1 formally CLOSED 2026-12-18** by owner authority, within the above generic extraction and desk-review scope. See [Development Register](../../Development/Development%20Register.md#formal-package-1-closure--2026-12-18). OD-29 evidence `2098e1e8971a0068089db2eefc2a8a04bd32610d` and `afef12f0b168882781b8e198ce3d0a030df2b2fc`. SRD 1.7 remains pre-release; final substantive verification, F36, publication rights and release are not closed. No Package 2 design authorized.
