@@ -1,6 +1,8 @@
 # HW-02 — The Halden Institute in Public Memory
 ## Player-facing institutional history, 1960–January 2026
 
+**Owner approval — 18 December 2026:** Confirm the existing compatible public fictional historical narrative as approved setting context within its stated date and knowledge boundary. The controlling public histories and restricted disclosure decisions prevail; documented real history is distinct, and restricted program findings, affiliations or future outcomes are not made public.
+
 The Halden Institute was founded in Minneapolis, Minnesota, in 1960 by Malcolm Halden, a Minneapolis-born electrical engineer and research administrator. The son of Norwegian immigrants, Halden had studied at the University of Minnesota and MIT before moving into interdisciplinary research management during the 1950s. His interests extended beyond the reliability of individual machines to the relationships between communications, transportation, public services and the people responsible for maintaining them.
 
 The Institute grew out of a practical concern: a community could possess skilled workers, equipment and emergency plans and still be vulnerable to failures elsewhere. Its research brought together technical and administrative specialists to consider how essential services could remain available during serious disruption. That work belonged to a wider international tradition of emergency preparation; Halden was neither its inventor nor its sole authority.

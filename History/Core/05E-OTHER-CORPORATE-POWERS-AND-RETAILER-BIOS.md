@@ -1,5 +1,7 @@
 # Other Corporate Powers and Retailers — Starter Histories and Profiles
 
+**Owner approval — 18 December 2026:** Confirm the full existing starter histories, public biographies, headquarters, founding years, corporate relationships and 2026 ownership and leadership register as approved public setting canon. More-specific later decisions prevail; illustrative local operations and exact unnamed directors are not established by this approval.
+
 **Setting:** Blackbox Protocol, Core (2026)  
 **Status:** Approved working corporate starter canon (2026-11-26). Existing founding dates, ownership, slogans and specialties come from `World/Setting/CORPORATE-AND-RETAIL-GUIDE.md` and `History/Core/05A-CORPORATE-HISTORY-IN-DEPTH.md`. The founder, executive, headquarters and governance register developed for this document is adopted as the working 2026 baseline; later changes require continuity review.  
 **Scope:** Companion to the completed Halden Institute / Cindrix historical dossier. This file deliberately does not repeat or expand that history. No mechanical rules, prices, bonuses, inventory records, legal cases or guaranteed future-era outcomes are established.

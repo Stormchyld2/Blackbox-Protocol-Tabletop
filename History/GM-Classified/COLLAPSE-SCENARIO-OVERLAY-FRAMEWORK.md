@@ -1,5 +1,7 @@
 # Collapse Scenario Overlay Framework
 
+**Owner approval — 18 December 2026:** Confirm existing nonmechanical GM scenario and preparation guidance. Examples and overlapping causes remain optional; existing rules, approved publication scope, and the no-single-cause doctrine remain unchanged.
+
 **Audience:** GM only — not for player publication. **Source:** original Blackbox Protocol history, `History/Shared/COLLAPSE-SCENARIO-OVERLAY-FRAMEWORK.md` (c7802a9). Original draft/approval classifications remain in force; later approved tabletop canon prevails. This reference does not establish new canon.
 
 

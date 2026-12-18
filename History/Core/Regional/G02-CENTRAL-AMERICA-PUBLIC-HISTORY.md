@@ -1,6 +1,8 @@
 # G02 — Central America: Seven Histories of Sovereignty
 **HW-08 initial country dossiers | Public | January 2026**
 
+**Owner approval — 18 December 2026:** The existing fictional regional events (BZ-F01, BZ-F02, GT-F01, GT-F02, SV-F01, SV-F02, HN-F01, HN-F02, NI-F01, CR-F01, CR-F02, PA-F01, PA-F02) are approved as public setting history within their stated dates and scope. Earlier WORKING FICTION labels describe their former drafting status. Real events remain real and source research, precise locations, unresolved claims, unnamed participants and publication/name checks retain their existing limitations. No new actors, facilities, real-world culpability or hidden sponsorship are established. BZ-F02 retains the later established Northreach chronology: acquisition process in 2018, redevelopment from 2019, permanent regional headquarters opened 2021; the older circa-2015 sequence is superseded, not approved anew. Belize sovereignty and independent Canadian ownership remain controlling.
+
 The region contains seven distinct sovereign states. The former Central American federation, peace negotiations of the late twentieth century and subsequent regional integration provide shared context, not identical national experiences. Belize's British colonial history and Panama's distinct relationship with Colombia and the canal require separate treatment.
 
 **CAREG-R01 | 1987 | Esquipulas II (REAL).** The five participating Central American governments agreed on a regional peace process. The agreement belongs to the actual history of diplomatic efforts to end armed conflict. [A1]

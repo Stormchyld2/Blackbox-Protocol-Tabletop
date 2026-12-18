@@ -1,6 +1,8 @@
 # HW-05 — The Right to Ask
 ## Public history of accountability and the continuity economy, 1996–January 2026
 
+**Owner approval — 18 December 2026:** Confirm the existing compatible public fictional historical narrative as approved setting context within its stated date and knowledge boundary. The controlling public histories and restricted disclosure decisions prevail; documented real history is distinct, and restricted program findings, affiliations or future outcomes are not made public.
+
 The growth of long-term technical contracting in the 1990s raised questions that could not be answered solely by demonstrating that a service worked. Public institutions remained responsible for their decisions even when a private supplier provided much of the expertise required to carry them out. Workers, legislators, auditors and commercial competitors increasingly asked whether those responsibilities could still be exercised independently.
 
 The Civilian Boundary Debate of 1996–1997 produced different answers across jurisdictions. Some authorities strengthened procurement and review requirements. Others accepted narrower reforms because of the costs of maintaining independent technical capacity or the legitimate sensitivity of certain records. The result was an uneven public-service landscape.

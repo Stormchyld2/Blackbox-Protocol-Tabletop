@@ -1,5 +1,7 @@
 # GM-only historical reference
 
+**Owner approval — 18 December 2026:** This remains an index, not canon authority. The current owner approval confirms the existing compatible setting narratives in their owning subject files; the 17 December 05D and People and Places approvals and 18 December restoration and present setting approvals supersede obsolete status labels in this index. An index entry never establishes an unapproved date, location, optional outcome or superseded alternative. Consult the owning history for unresolved details.
+
 **Audience: GM only. Not for player publication.**
 
 **GM ONLY — BEGIN**

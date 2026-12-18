@@ -1,6 +1,8 @@
 # G02-MX — Mexico: The Terms of Interdependence
 **HW-08 initial national dossier | Public | 1 January 2026 | Moderate Divergence**
 
+**Owner approval — 18 December 2026:** The existing fictional regional events (MX-F01, MX-F02, MX-F03, MX-F04) are approved as public setting history within their stated dates and scope. Earlier WORKING FICTION labels describe their former drafting status. Real events remain real and source research, precise locations, unresolved claims, unnamed participants and publication/name checks retain their existing limitations. No new actors, facilities, real-world culpability or hidden sponsorship are established.
+
 Mexico is a North American power with a history and political identity of its own. The relationship with the United States is important, but the country's relationships with Central America, the Caribbean and the Pacific are equally relevant to its contemporary choices. Its communities include diverse Indigenous nations and languages, major industrial cities, agricultural districts, mining regions, coastal settlements and a large metropolitan economy.
 
 ## Historical roots and continental integration

@@ -1,5 +1,7 @@
 # Corporate and Institutional Organization Records — 2026 and Three-Era Continuity
 
+**Owner approval — 18 December 2026:** Approve the eight existing named corporate and institutional narrative profiles, their normal Core characterization and conditional Signal Lost and Dead Zone continuities as setting guidance. No new ORG ID, staff count, priced asset, numeric resource ledger, faction clock, mechanical value, mandatory ending or assumption of succession is approved.
+
 **Audience:** GM only — not for player publication. **Source:** original Blackbox Protocol history, `History/Core/05I-CORPORATE-AND-INSTITUTIONAL-ORGANIZATION-RECORDS.md` (c7802a9). Original draft/approval classifications remain in force; later approved tabletop canon prevails. This reference does not establish new canon.
 
 

@@ -1,6 +1,8 @@
 # Signal Lost: The Long Unravelling, 2031–2045
 ## An in-depth public history of the Signal Lost era
 
+**Owner approval — 18 December 2026:** Approve the existing compatible expanded Signal Lost default narrative, local historical examples, named disputes, predecessor institutions and qualitative era descriptions. 08A/08B recognition dates and existing Heritage dates prevail; illustrative dialogue, contested testimony, exact failure causes, individual outcomes and future campaign trajectories remain conditional. No universal forced collapse path or new mechanic.
+
 **Editorial status — 18 December 2026:** The default non-universal history adopts the six phase labels, survivor term 'the Unravelling', Elias Mercer's 2034 death, South Granary Dispute (2033), First Steward Walkout (2037), local figures, dated Kestrel Bay and Hollis Gap 2034 incidents, Fenwick's 2037–2038 competing councils/ledger-audit merger as predecessors, Aldane's harbor board as a predecessor, Hollis Gap's direct negotiations and qualitative mutual-aid accounts. Competing testimony, the disputed convoy fate and campaign causes remain unresolved. The 08A/08B formal recognition dates and already-approved Road Conflicts and Compact govern; later-era consequences, confidential records and exact county borders remain restricted. Phase dates describe the default trajectory, not every region. Earlier draft/status labels are superseded only for the specific adoptions stated here.
 
 **Setting:** Blackbox: Signal Lost

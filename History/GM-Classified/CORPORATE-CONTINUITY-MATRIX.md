@@ -1,5 +1,7 @@
 # Corporate continuity matrix
 
+**Owner approval — 18 December 2026:** Confirm existing corporate survival and successor planning as approved default-history guidance. Preserve exact timing, local contraction, successor formation, division-level and campaign-dependent outcomes as stated variables. No generic branch locations, new supplier ancestry or mandatory campaign events are established.
+
 **Audience:** GM only — not for player publication. **Source:** original Blackbox Protocol history, `History/Shared/CORPORATE-CONTINUITY-MATRIX.md` (c7802a9). Original draft/approval classifications remain in force; later approved tabletop canon prevails. This reference does not establish new canon.
 
 

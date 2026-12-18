@@ -1,5 +1,7 @@
 # GM-only historical reference
 
+**Owner approval — 18 December 2026:** Approve the existing outline as development guidance only, with the adopted Seven, Dominica and Eastern Lagoon cases governed by their owning histories. Proposed additional operations, names, mandates, hypothetical intervention outcomes and future development tasks are not established historical events.
+
 **Editorial status — 18 December 2026:** This remains a development outline, not a completed intervention history. The distinctions between directly assigned operators, seconded government personnel and independent contractors, lawful jurisdiction, separate corporate commands and varied legitimate field roles are retained as approved GM development guidance. Seven and the four missions are adopted in 05B. The two limited successful assistance cases in Dominica and Uruguay are adopted in their regional companions; other candidate operations, third-contractor particulars, facilities, exact staffing and insignia dates remain open. Earlier draft/status labels are superseded only for the specific adoptions stated here.
 
 **Audience: GM only. Not for player publication.**

@@ -1,5 +1,7 @@
 # Dead Zone — Campaign Principles
 
+**Owner approval — 18 December 2026:** Approve the existing era-specific campaign principles as editorial and experiential setting guidance. Illustrative characters, groups, entry paths and scenarios remain examples, not fixed canonical events, new mechanics, finalized adventures or publication commitments. Shared Campaign Principles and existing rules remain controlling.
+
 Status: Working editorial guidance from 2026-12-16 brainstorming; applies to Dead Zone. Examples are illustrative possibilities, not new canon, new mechanics or finalized campaign frameworks.
 
 Read [Shared Campaign Principles](Shared%20Campaign%20Principles.md) and [Dead Zone History](../../History/Dead%20Zone%20History.md). The approved starting baseline is 2046; later dated developments do not exist at that baseline.

@@ -1,5 +1,7 @@
 # GM-only historical reference
 
+**Owner approval — 18 December 2026:** Confirm the existing restricted regional history and already-approved Dominica assistance and Northreach Belize chronology. Antagonist development and unresolved intervention concepts are approved as optional development guidance, not additional established incidents, named units or affiliations.
+
 **Editorial status — 18 December 2026:** The later Northreach corporate biography supersedes the older working transfer dates: acquisition/transfer process began 2018, redevelopment began 2019, permanent Belize headquarters opened 2021. Canadian ownership, Belize sovereignty and separate national forces remain established. The 2006–2008 Dominica assistance and handover is adopted as a limited GM-only fictional historical case; it does not establish national governmental collapse, a real official's misconduct, or an early Belize compound role. Earlier draft/status labels are superseded only for the specific adoptions stated here.
 
 **Audience: GM only. Not for player publication.**

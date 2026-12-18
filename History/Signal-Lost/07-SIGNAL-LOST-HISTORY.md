@@ -1,6 +1,8 @@
 # Signal Lost historical development, 2031–2045
 **Status:** Era expansion using approved dates; specific global trigger, failure sequence, and detailed regional outcomes remain subject to reconciliation with the existing Signal Lost design notes. Do not treat one speculative mechanism as established canon.
 
+**Owner approval — 18 December 2026:** Confirm the existing compatible Signal Lost baseline and expanded 07A historical account as approved default setting history, preserving local variation and the unresolved global trigger/failure sequence.
+
 **Editorial status — 18 December 2026:** The detailed Signal Lost history now adopts the baseline South Granary Dispute (2033), Elias Mercer's death (2034) and First Steward Walkout (2037), with existing County Road Conflicts and Settlement Compact dates unchanged. Conflicting accounts and the onset and cause of the crisis remain unresolved; later-era consequences are not public before their date. Earlier draft/status labels are superseded only for the specific adoptions stated here.
 
 ## 2031–2033: strain becomes persistent

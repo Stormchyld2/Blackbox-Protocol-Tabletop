@@ -1,5 +1,7 @@
 # GM-only historical reference
 
+**Owner approval — 18 December 2026:** Confirm the existing adopted Dead Zone historical context and original unattributed Q11 epigraph as owner-approved. 2046 starting baseline, date-specific later records, and existing region/settlement decisions remain controlling. No speaker, publication placement, unestablished infrastructure capacity or mandatory campaign result is fixed.
+
 **Audience: GM only. Not for player publication.**
 
 ## Dead Zone culture — original epigraph

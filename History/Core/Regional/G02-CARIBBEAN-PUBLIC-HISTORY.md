@@ -1,6 +1,8 @@
 # G02 — Caribbean: Islands, Nations and the Sea Between
 **HW-08 initial sovereign-country dossiers | Public | January 2026**
 
+**Owner approval — 18 December 2026:** The existing fictional regional events (CU-F01, HT-F01, DO-F01, JM-F01, BS-F01, BB-F01, TT-F01, AG-F01, DM-F01, GD-F01, KN-F01, LC-F01, VC-F01) are approved as public setting history within their stated dates and scope. Earlier WORKING FICTION labels describe their former drafting status. Real events remain real and source research, precise locations, unresolved claims, unnamed participants and publication/name checks retain their existing limitations. No new actors, facilities, real-world culpability or hidden sponsorship are established.
+
 The Caribbean's shared maritime geography does not erase different histories of Indigenous settlement, European colonization, enslavement, emancipation, migration, language and independence. Its governments and commercial institutions are not interchangeable. Tourism, research, manufacturing, agriculture, energy, finance and diaspora relationships provide stories beyond security and disasters.
 
 **CBREG-R01 | 1973 | Caribbean Community (REAL).** The Treaty of Chaguaramas established CARICOM. The founding members included Barbados, Guyana, Jamaica and Trinidad and Tobago. Guyana and Suriname receive national coverage in G03 while retaining Caribbean institutional links. No fictional organization replaces CARICOM. [B1]

@@ -1,6 +1,8 @@
 # Blackbox Protocol: The Companies That Built the Present
 ## An in-depth public corporate and institutional history, 1956–2026
 
+**Owner approval — 18 December 2026:** Approve the existing public corporate narrative alongside the established 05E and individual company profiles. Later specific corporate decisions govern all conflicts. Earlier open alternatives, unestablished exact founding dates or ownership changes, classified details and speculative launch or company identities do not override those records.
+
 **Editorial status — 18 December 2026:** The following fictional public corporate details are approved: Ironfield's listing in the 1990s (exact date unspecified), the broad 2007–2015 business-service and 2010s household-service windows, the fictional mid-2000s Cindrix contract review, the majors' hearing participation without defendant status, public compliance responses, varied pandemic-era business effects and the distinct defunct Orion contractor. Exact launch dates and names remain unspecified. No public account establishes classified program relationships. Earlier draft/status labels are superseded only for the specific adoptions stated here.
 
 **Setting:** Blackbox Protocol (Core)

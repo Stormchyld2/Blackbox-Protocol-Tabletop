@@ -1,6 +1,8 @@
 # HW-04 — The New Continuity Economy
 ## Public history of cooperation, contracting and accountability, 1991–2000
 
+**Owner approval — 18 December 2026:** Confirm the existing compatible public fictional historical narrative as approved setting context within its stated date and knowledge boundary. The controlling public histories and restricted disclosure decisions prevail; documented real history is distinct, and restricted program findings, affiliations or future outcomes are not made public.
+
 The end of the Cold War changed the relationship between governments and the industries that had supplied them. Experienced technical personnel entered civilian employment, established firms acquired specialist businesses, and public institutions reconsidered which services they could maintain internally. The emergence of the modern contractor economy was not simply a matter of governments purchasing more equipment. They were increasingly purchasing the expertise needed to keep essential systems functioning over long periods.
 
 In the alternate history of Blackbox Protocol, the continuity procurement agreements that began in 1992 helped accelerate this change in selected areas. The agreements are a matter of public record in outline by 2026, but their individual terms and participating offices cannot be reconstructed from ordinary public records alone.

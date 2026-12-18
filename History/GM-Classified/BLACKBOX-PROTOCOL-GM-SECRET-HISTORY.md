@@ -1,5 +1,7 @@
 # GM-only historical reference
 
+**Owner approval — 18 December 2026:** Approve the existing compatible historical and institutional narrative in §§1–21 as GM-classified setting canon and its GM campaign frameworks, evidence guidance and preparation material as optional guidance. Section 20's fixed foundations, open variables, present canon authority, current names and later more-specific approvals control. The appended alternate-history remainder is accepted only as supporting narrative/context, not an independent chronology or revival of superseded details. All current disclosure, unresolved attribution, optional scenarios and absence of a single collapse cause remain in force.
+
 **Editorial status — 18 December 2026:** This decision adopts the compatible supplementary Looking Glass, bounded 1991 authorization, Accords/reform, corporate accountability, Harrowgate, Continuity Zero conceptual lineage and evidentiary context in §§1, 3–4, 6–8, 10, 15 and 21, subject to §20 and the current authority record. Regional entry points, public-research methods, regional lenses and campaign frameworks are accepted as optional GM guidance; not fixed events or mandatory outcomes. The alternate-history remainder remains supporting material, not a second authoritative chronology. Current names, classified boundaries, open operational status of individual systems and the absence of a fixed collapse cause remain controlling. Earlier draft/status labels are superseded only for the specific adoptions stated here.
 
 **Audience: GM only. Not for player publication.**

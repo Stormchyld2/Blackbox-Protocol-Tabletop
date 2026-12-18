@@ -1,5 +1,7 @@
 # GM-only historical reference
 
+**Owner approval — 18 December 2026:** Approve the six existing named fictional developments and the described Accords/Protocol institutional history. The public commitments and documentation categories are descriptive, not a definitive treaty text or new authority. The existing Northlight approval in 05B supersedes older provisional references; an unverified separate memorandum is not adopted as a primary source.
+
 **Audience: GM only. Not for player publication.**
 
 **GM ONLY — BEGIN**

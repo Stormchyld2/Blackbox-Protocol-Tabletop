@@ -1,5 +1,7 @@
 # Heritage Ranch / The Heritage Settlement
 
+**Owner approval — 18 December 2026:** Confirm the compatible existing three-era Heritage narrative, named local figures, dated default events, and institutional development as approved setting history under the existing non-mandatory future baseline. The exact succession trigger, convoy fate, later loyalties, sign site, unmapped borders and unnamed third generation remain unspecified or GM-selectable.
+
 **Editorial status — 18 December 2026:** The three-era baseline now adopts the 2027 charter dispute, 2028 succession (immediate trigger remains open), approved 2029 renaming, 2030 membership code, Elias's death in 2034 (exact date unspecified), South Granary Dispute in 2033, First Steward Walkout in 2037, named local figures and contested historical memory. The existing County Road Conflicts (2039–2042) and Settlement Compact (2043–2045) dates remain controlling. Red Willow County is the established fictional county; exact boundaries, sign location, contested convoy outcome and third-generation identities stay open. Linked campaign outcomes remain alterable. Earlier draft/status labels are superseded only for the specific adoptions stated here.
 
 **Audience:** GM only — not for player publication. **Source:** original Blackbox Protocol history, `History/Shared/HERITAGE-RANCH-AND-SETTLEMENT-THREE-ERA-HISTORY.md` (c7802a9). Original draft/approval classifications remain in force; later approved tabletop canon prevails. This reference does not establish new canon.

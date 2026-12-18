@@ -1,5 +1,7 @@
 # Lung Sing Society — Signal Lost and Dead Zone continuity
 
+**Owner approval — 18 December 2026:** Approve the existing compatible organization continuity narrative as the default Signal Lost setting history and optional local campaign context, subject to the owning organization decisions and their fixed survival exceptions. Exact local timelines, assets, personal fates and campaign-specific overrides remain variable as previously stated. No new organization, rule or universal outcome is established.
+
 **Audience:** GM only — not for player publication. **Source:** original Blackbox Protocol history, `History/Signal-Lost/LUNG-SING-SOCIETY-CONTINUITY.md` (c7802a9). Original draft/approval classifications remain in force; later approved tabletop canon prevails. This reference does not establish new canon.
 
 

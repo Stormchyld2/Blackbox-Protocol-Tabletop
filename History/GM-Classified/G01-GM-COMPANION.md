@@ -1,5 +1,7 @@
 # GM-only historical reference
 
+**Owner approval — 18 December 2026:** The nine named US and Canadian fictional events are approved in their owning public dossiers. This companion's restricted historical context, evidence boundaries and independent local campaign opportunities are accepted; exact legal instruments, regional details and possible connections remain unspecified or GM-selectable. No additional concealed affiliation is fixed.
+
 **Audience: GM only. Not for player publication.**
 
 **GM ONLY — BEGIN**

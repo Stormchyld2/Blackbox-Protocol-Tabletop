@@ -1,6 +1,8 @@
 # G01-CA — Canada: Confederation and the Geography of Responsibility
 **HW-08 initial national dossier | Public | 1 January 2026 | Moderate Divergence**
 
+**Owner approval — 18 December 2026:** The existing fictional regional events (CA-F03, CA-F05, CA-F07, CA-F09, CA-F11) are approved as public setting history within their stated dates and scope. Earlier WORKING FICTION labels describe their former drafting status. Real events remain real and source research, precise locations, unresolved claims, unnamed participants and publication/name checks retain their existing limitations. No new actors, facilities, real-world culpability or hidden sponsorship are established.
+
 Canada is an independent constitutional monarchy and parliamentary federation, not an extension of American history. Its provinces, territories, Indigenous nations, linguistic communities and economic regions have distinct histories. The setting retains recognizable institutions and geography while introducing original conflicts and successes that arise from Canadian circumstances.
 
 ## Historical foundations

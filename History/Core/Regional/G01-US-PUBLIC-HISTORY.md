@@ -1,6 +1,8 @@
 # G01-US — United States: A Republic Under Pressure
 **HW-08 initial national dossier | Public | 1 January 2026 | Moderate Divergence**
 
+**Owner approval — 18 December 2026:** The existing fictional regional events (US-F04, US-F07, US-F10, US-F12) are approved as public setting history within their stated dates and scope. Earlier WORKING FICTION labels describe their former drafting status. Real events remain real and source research, precise locations, unresolved claims, unnamed participants and publication/name checks retain their existing limitations. No new actors, facilities, real-world culpability or hidden sponsorship are established.
+
 This is an encyclopedia-ready historical draft. REAL entries retain actual history; MIXED entries identify their limited invented context separately; WORKING FICTION entries are original setting events. Established fictional references point to their owning histories. No real individual is assigned invented wrongdoing. Geographic anchors are real; invented incidents and organizations are not assertions about actual communities.
 
 ## Historical foundations

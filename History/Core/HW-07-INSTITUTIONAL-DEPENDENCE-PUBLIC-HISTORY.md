@@ -1,6 +1,8 @@
 # HW-07 — The Institutions We Depend On
 ## Public history of institutional dependence and reform, 2008–January 2026
 
+**Owner approval — 18 December 2026:** Confirm the existing compatible public fictional historical narrative as approved setting context within its stated date and knowledge boundary. The controlling public histories and restricted disclosure decisions prevail; documented real history is distinct, and restricted program findings, affiliations or future outcomes are not made public.
+
 Modern public services increasingly depend on organizations whose responsibilities extend across commercial and administrative boundaries. A municipality may retain full authority over a service while relying on outside specialists to maintain it. A national department may possess the right to change a provider while lacking the personnel and records needed to do so without interruption.
 
 These circumstances are not necessarily evidence of wrongdoing. They nevertheless became important subjects of public debate during the 2010s.

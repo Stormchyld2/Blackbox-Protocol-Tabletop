@@ -1,6 +1,8 @@
 # HW-03 — Preparedness in an Interdependent World
 ## Public historical companion, 1962–1990
 
+**Owner approval — 18 December 2026:** Confirm the existing compatible public fictional historical narrative as approved setting context within its stated date and knowledge boundary. The controlling public histories and restricted disclosure decisions prevail; documented real history is distinct, and restricted program findings, affiliations or future outcomes are not made public.
+
 The decades after the Cuban Missile Crisis were marked by an increasing recognition that the safety of modern societies depended upon more than their ability to defend their borders. The maintenance of public services, the preservation of records and the coordination of assistance during emergencies became important subjects of professional research in their own right.
 
 Much of that work took place far from military headquarters. Engineers examined the reliability of communications. Hospital administrators considered how patients and supplies could be accounted for during disruptions. Local authorities studied their relationships with utility companies and transport providers. Legal scholars examined the responsibilities of public institutions when ordinary administrative arrangements became difficult to maintain.

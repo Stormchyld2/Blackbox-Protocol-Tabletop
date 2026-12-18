@@ -1,6 +1,8 @@
 # Blackbox Protocol: The World Before 2026
 ## An in-depth public history of global events and their consequences, 1962–2026
 
+**Owner approval — 18 December 2026:** Approve the existing expanded public historical account within its stated scope. Previously proposed fictional context and dated events are accepted subject to more-specific controlling records and public knowledge on the campaign date. Preserve real/fiction distinctions, factual research limitations and unresolved allegations. This is not publication clearance.
+
 **Editorial status — 18 December 2026:** The continuity-and-accountability framing, fictional living-witness contexts, Port Meridian's operating terminals, date-appropriate local echoes, Strait Lantern's continuing public memory and the 2026 context table are approved as supporting public history. Statements about real events retain factual provenance; no real event is attributed to fiction and no classified program or future event becomes public knowledge. Earlier draft/status labels are superseded only for the specific adoptions stated here.
 
 **Setting:** Blackbox Protocol (Core)

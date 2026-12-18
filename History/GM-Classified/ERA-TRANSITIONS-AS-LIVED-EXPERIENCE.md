@@ -1,5 +1,7 @@
 # Era transitions as lived experience
 
+**Owner approval — 18 December 2026:** Approve the existing qualitative description of lived experience across the eras. It is descriptive guidance and not an assertion that every locality or campaign follows the same transition.
+
 **Audience:** GM only — not for player publication. **Source:** original Blackbox Protocol history, `History/Core/06-EVERYDAY-LIFE-AND-CULTURE.md` (c7802a9). Original draft/approval classifications remain in force; later approved tabletop canon prevails. This reference does not establish new canon.
 
 

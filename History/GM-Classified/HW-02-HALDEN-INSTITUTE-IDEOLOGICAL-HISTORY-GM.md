@@ -1,5 +1,7 @@
 # GM-only historical reference
 
+**Owner approval — 18 December 2026:** Approve the existing historical account of institutional evolution, incentives, schools of thought and the founder's legacy (§§1–13) as GM-classified supporting history. 05D and current name decisions govern conflicting biographical particulars. Illustrative documents and procurement-warning leads remain optional; no additional crimes, named personnel or exact school origins are fixed.
+
 **Editorial status — 18 December 2026:** The 17 December 05D approval controls the founder's transition and director tenures. The separate procurement-warning subplot in the Port Meridian period is accepted as an optional investigation lead, not proof of Cindrix involvement or an established new scandal. Earlier draft/status labels are superseded only for the specific adoptions stated here.
 
 **Audience: GM only. Not for player publication.**

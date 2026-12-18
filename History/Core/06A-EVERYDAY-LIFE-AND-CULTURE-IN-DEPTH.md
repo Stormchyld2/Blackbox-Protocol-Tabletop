@@ -1,6 +1,8 @@
 # Blackbox Protocol: How People Live
 ## An in-depth social history of everyday life and culture, Core baseline 1 January 2026
 
+**Owner approval — 18 December 2026:** Approve the existing expanded public social and cultural setting, including fictional media concepts, community descriptions and character-life vignettes. The old Proposed draft wording no longer describes adopted descriptive material. Working media names still need collision review; vignettes, relatives and sample artifacts are illustrative rather than additional fixed NPCs or guaranteed clues. The Briar Hollow road-closure account remains a local scenario context; its precise circumstances follow the owning Briar Hollow history.
+
 **Editorial status — 18 December 2026:** The qualitative household economy, repair culture, fictional media concepts, childhood and education, health, food, transport, civic life, yearly rhythm, Heritage Ranch open days, public scandal slang, cultural artifacts and regional vignettes are approved as descriptive Core context. The three fictional media names remain subject to publication name-collision review; illustrative residents are not mandatory NPCs. No mechanical wealth distribution, future history or knowledge of classified programs is established. Earlier draft/status labels are superseded only for the specific adoptions stated here.
 
 **Setting:** Blackbox Protocol (Core)

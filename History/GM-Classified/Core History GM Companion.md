@@ -1,5 +1,7 @@
 # GM-only historical reference
 
+**Owner approval — 18 December 2026:** Confirm the compatible setting material retained here as approved supporting context under current owning files, not a new controlling chronology. Earlier reference-record status tables and copied source notes are historical drafting evidence; the complete 05D and People and Places approvals, 01A/03A/06A histories and existing GM disclosure decisions prevail. Optional hooks and unverified evidence remain conditional.
+
 **Audience: GM only. Not for player publication.**
 
 ## Source context: An in-depth social history of everyday life and culture, Core baseline 1 January 2026

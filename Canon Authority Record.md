@@ -24,7 +24,7 @@ This naming correction is distinct from the two separate Judith Vale replacement
 |---|---|---|
 | Core approved decisions, identity, firewall | [`History/GM-Classified/CORE-SETTING-CANON-DECISIONS.md`](History/GM-Classified/CORE-SETTING-CANON-DECISIONS.md), "Core setting canon — approved decisions" | Moderate Divergence; Historical Continuity and Global Stress Doctrine |
 | World history to 1 January 2026 (public) | [`History/Shared/01A-GLOBAL-EVENTS-IN-DEPTH.md`](History/Shared/01A-GLOBAL-EVENTS-IN-DEPTH.md), "The World Before 2026" and the public country dossiers | HW-02 to HW-07 public companions |
-| The GM's underlying truth | Approved Core decisions above, then the GM Secret History in [`History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md`](History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md) (the single controlling Secret History; its section 20 foundations, named figures and nine individually authorized guardrails remain approved, supplemented only by the scoped 18 December 2026 restoration approval) | HW-02 to HW-07 GM histories (working canon) |
+| The GM's underlying truth | Approved Core decisions above, then the GM Secret History in [`History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md`](History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md) (the single controlling Secret History; existing compatible narrative approved 2026-12-18, with section 20 fixed foundations, named figures, guardrails and flexible variables preserved) | HW-02 to HW-07 GM histories (approved supporting history) |
 | Countries and regions | [`History/Core/Regional/`](History/Core/Regional/) G01 to G03 dossiers (Americas); regional lenses elsewhere | Campaign Management, "World regions and agency" (proposed) |
 | People | [`History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md`](History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md), "People of Note" | "Regional leadership and biographical standard" |
 | Heritage Ranch public history | [`History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md`](History/Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md), "Places of History" | People of Note |
@@ -32,7 +32,7 @@ This naming correction is distinct from the two separate Judith Vale replacement
 | Everyday life | [`History/Core/06A-EVERYDAY-LIFE-AND-CULTURE-IN-DEPTH.md`](History/Core/06A-EVERYDAY-LIFE-AND-CULTURE-IN-DEPTH.md), "How People Live" | None |
 | Corporations | [`History/Core/05E-OTHER-CORPORATE-POWERS-AND-RETAILER-BIOS.md`](History/Core/05E-OTHER-CORPORATE-POWERS-AND-RETAILER-BIOS.md), approved starter canon and corporate GM dossiers | `Worldbuilding/Corporations.md` |
 | Organizations and factions | `Worldbuilding/Organizations.md`; approved criminal dossiers in [`History/Core/Organizations/`](History/Core/Organizations/) | 16 organizational histories (profiles approved 2026-12-09; reconciled 2026-12-14) |
-| Signal Lost history | [`History/Signal-Lost/`](History/Signal-Lost/) | Its approved dates and direction govern over "(proposed)" text |
+| Signal Lost history | [`History/Signal-Lost/`](History/Signal-Lost/) | Approved compatible default historical narrative; existing dates, conditional outcomes and local variation govern |
 | Dead Zone regions and settlements | [`History/Dead-Zone/`](History/Dead-Zone/) regional and settlement formation histories (approved 2026-12-02) | Infrastructure register; `Worldbuilding/Settlements.md` sample detail |
 | Campaign material | `Game Master/Campaign Management.md`, per the status on each section | Adventures |
 
@@ -40,12 +40,12 @@ This naming correction is distinct from the two separate Judith Vale replacement
 
 | Group | Status as declared | Role |
 |---|---|---|
-| Public country dossiers, public companions | Mixed approved fiction and verified context | Controlling |
-| "In depth" histories (World Before 2026, People of Note, Places, How People Live) | Expanded drafts; earlier summaries consolidated into them (A-02) | Controlling for their subjects; approved records govern over them |
-| "A History of the Divergent World" (inside [`History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md`](History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md)) | Proposed for editorial approval | Remainder is Proposed except scoped regional/context and research guidance accepted on 18 December 2026; approved portions moved to controlling records (A-01) |
-| GM Secret History | Controlling Secret History (E-06); foundations and named figures approved 2026-12-14; nine editorial guardrails approved on individually recorded authority (G-07 on 2026-12-15) | Approved where stated; otherwise proposed |
-| HW-02 to HW-07 GM histories | Working canon under delegated development | Supporting |
-| HW-10 | Planning notes | Not canon |
+| Public country dossiers, public companions | Existing compatible fictional setting content owner-approved 2026-12-18; actual historical facts and verification limitations remain distinct | Controlling |
+| "In depth" histories (World Before 2026, People of Note, Places, How People Live) | Existing compatible historical and descriptive content owner-approved; earlier draft labels are historical (A-02; 17–18 December approval) | Controlling for their subjects; later, more-specific approved records govern |
+| "A History of the Divergent World" (public manuscript and GM companion remainder) | Approved supporting context only, 2026-12-18 | Not an independent chronology; approved portions moved to controlling records (A-01); superseded variants and unresolved details do not acquire new authority |
+| GM Secret History | Controlling Secret History (E-06); compatible narrative owner-approved 2026-12-18; earlier fixed foundations, named figures and guardrails retain their authority | Approved history and conditional GM guidance, as scoped; flexible variables remain open |
+| HW-02 to HW-07 GM histories | Existing compatible fictional historical expansions owner-approved 2026-12-18 | Supporting; public/restricted boundaries and unresolved specifics preserved |
+| HW-10 | Approved setting-development guidance, 2026-12-18; not a completed historical narrative | Not a new canon event register |
 | Master historical timeline | Index; open verification exceptions | Index only |
 | Block 9 audit notes, recovery copies | Historical record | Never governs |
 | Organizational histories | 16 profiles approved 2026-12-09; original draft heading retained verbatim | Approved profiles; superseded names inside are not canon |

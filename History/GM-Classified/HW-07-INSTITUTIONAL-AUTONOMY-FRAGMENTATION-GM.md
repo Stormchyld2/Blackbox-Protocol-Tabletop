@@ -1,5 +1,7 @@
 # GM-only historical reference
 
+**Owner approval — 18 December 2026:** Approve the existing six AF developments and their accompanying historical account, including independent public reforms and restricted reconciliation efforts. Maintain the established disclosure boundary, institutional fragmentation and limits of Continuity Zero. No single global network, future outcome, precise installation or new classified capability is fixed.
+
 **Audience: GM only. Not for player publication.**
 
 **GM ONLY — BEGIN**

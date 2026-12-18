@@ -1,5 +1,7 @@
 # Limited national continuity interventions and unintended consequences
 
+**Owner approval — 18 December 2026:** Confirm this existing setting-development direction as approved guidance. The contrasting hypothetical cases are development possibilities, not new fixed interventions or historical outcomes; the adopted historical cases remain in their owning dossiers.
+
 **Audience:** GM only — not for player publication. **Source:** original Blackbox Protocol history, `History/Shared/LIMITED-INTERVENTIONS-AND-BLOWBACK.md` (c7802a9). Original draft/approval classifications remain in force; later approved tabletop canon prevails. This reference does not establish new canon.
 
 

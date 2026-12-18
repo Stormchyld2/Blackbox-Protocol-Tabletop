@@ -1,5 +1,7 @@
 # GM-only historical reference
 
+**Owner approval — 18 December 2026:** Approve the existing 1991 founding nucleus of the United States, United Kingdom and Canada, the BI-01–06 historical episodes and accompanying institutional narrative. Existing 05B and Port Meridian decisions prevail; earlier statements that Seven is proposed are superseded by the direct owner approval. Exact additional participation, instruments, locations, household identities and record custody stay open.
+
 **Editorial status — 18 December 2026:** Cindrix's contribution to the 1995 Relay Exercise and Seven's distinct contractor lineage are approved supporting history. Exact equipment proportions and contract particulars remain open; 05B governs the adopted classified operations. Do not conflate contractor personnel with directly assigned Initiative personnel. Earlier draft/status labels are superseded only for the specific adoptions stated here.
 
 **Audience: GM only. Not for player publication.**

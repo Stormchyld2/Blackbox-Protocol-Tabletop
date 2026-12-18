@@ -2,6 +2,8 @@
 
 # Corporate powers, retailers and marketplace development guide
 
+**Owner approval — 18 December 2026:** Confirm the existing fictional corporate identities, descriptive histories and commercial functions as approved setting context. Existing owning company histories and approved names control. No new catalogue entries, prices, mechanical implementation, stock, branches or publication commitments.
+
 Date: 2026-11-25. Status: approved creative direction and retailer histories; detailed mechanics and implementation remain pending. Related to Organizations, the equipment catalogue, F17 Equipment and Inventory, F18 Economics and Trade, F23 factions and F24 Persistent World Simulation. This guide does not override existing mechanical rules.
 
 ## 1. Setting purpose

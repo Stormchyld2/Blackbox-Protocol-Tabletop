@@ -1,5 +1,7 @@
 # GM-only historical reference
 
+**Owner approval — 18 December 2026:** Confirm all existing restricted development concepts as optional GM guidance and already-adopted Eastern Lagoon history as canon. The Andean, Colombian and French Guiana concepts retain their conditional evidence, individual accountability, unresolved contractor identities and stated G04/HW-10 dependencies; they do not become fixed interventions. Removed faction identities remain superseded.
+
 **Editorial status — 18 December 2026:** The fictional Colombian contested contractor-compliance report and its independent review are approved as possible discoverable GM evidence, not proof of wrongdoing or a fixed investigation outcome. Eastern Lagoon's invited technical liaison and successful limited handover are adopted as restricted fictional history; individual personnel, exact records and costs remain unspecified. Previously approved public concepts are unchanged. Earlier draft/status labels are superseded only for the specific adoptions stated here.
 
 **Audience: GM only. Not for player publication.**

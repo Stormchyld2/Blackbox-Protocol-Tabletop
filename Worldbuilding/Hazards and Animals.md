@@ -2,6 +2,8 @@
 
 # Hazards and animals
 
+**Owner approval — 18 December 2026:** Approve the existing descriptive setting treatment of grounded hazards and representative real-world animals. The frozen rule values, statistics, playtest status and optional anomaly treatment retain their existing classifications; no mechanical or publication clearance is granted.
+
 Status: **Approved by Jason 2026-11-25 (about twenty grounded hazards; representative real-world animal profiles); content drafted as the working basis, provisional until playtested.** Owning books: Core Rulebook (hazard rules) and Survival Handbook (catalogue); animals shared with Dead Zone. Supernatural creatures and unexplained phenomena are out of scope here and live only in the Anomaly Compendium (ANOMALY-CATALOGUE.md).
 
 ## Hazards

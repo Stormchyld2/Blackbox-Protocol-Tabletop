@@ -1,5 +1,7 @@
 # Later-era conflicts
 
+**Owner approval — 18 December 2026:** Confirm the existing later-era conflict baseline, including South Granary Dispute (2033) and First Steward Walkout (2037), with the controlling Heritage history and regional dates. Earlier Proposed labels for those adopted disputes are superseded; disputed accounts and outcomes remain variable.
+
 **Audience:** GM only — not for player publication. **Source:** original Blackbox Protocol history, `History/Shared/03-CONFLICTS-AND-INCIDENTS.md` (c7802a9). Original draft/approval classifications remain in force; later approved tabletop canon prevails. This reference does not establish new canon.
 
 

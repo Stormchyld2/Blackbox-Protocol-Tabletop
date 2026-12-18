@@ -1,5 +1,7 @@
 # GM-only historical reference
 
+**Owner approval — 18 December 2026:** Approve the existing OC-01–06 developments, oversight and institutional history as fictional GM-classified supporting history, preserving the public/restricted distinction and existing responsibility for Port Meridian and Harrowgate. Allegations are not established crimes beyond the specifically documented fictional findings.
+
 **Audience: GM only. Not for player publication.**
 
 **GM ONLY — BEGIN**

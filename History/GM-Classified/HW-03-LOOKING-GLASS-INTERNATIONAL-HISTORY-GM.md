@@ -1,5 +1,7 @@
 # GM-only historical reference
 
+**Owner approval — 18 December 2026:** Approve the existing fictional Looking Glass history, four foundational biographies and LG-01–07 register within its stated scope, including LG-04's unresolved authorship. Current names and the limited authorization framework prevail; no exact new treaty terms, participating countries, sites or operational successor installations are established.
+
 **Audience: GM only. Not for player publication.**
 
 **GM ONLY — BEGIN**

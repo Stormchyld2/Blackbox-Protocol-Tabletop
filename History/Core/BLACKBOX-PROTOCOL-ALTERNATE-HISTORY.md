@@ -1,6 +1,8 @@
 # BLACKBOX PROTOCOL
 ## A History of the Divergent World, 1962–2026
 
+**Owner approval — 18 December 2026:** Accept this existing narrative and atlas as approved supporting setting context, not a replacement for the controlling public world history, country dossiers, corporate histories or approved People and Places. Existing fictional public biographies and locations use their current controlling forms and names. Superseded variants, unverified claims, unresolved coordinates and future development requirements are not promoted to separate historical facts; all public disclosure restrictions remain.
+
 **Setting reference — historical foundation, draft 1**  
 **Primary era:** Core (2026)  
 **Continuity:** Core / Signal Lost / Dead Zone  

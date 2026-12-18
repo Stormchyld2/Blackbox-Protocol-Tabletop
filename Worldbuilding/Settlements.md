@@ -2,6 +2,8 @@
 
 # Fictional regions and sample settlements
 
+**Owner approval — 18 December 2026:** Approve the existing fictional region and sample-settlement descriptive profiles as working setting canon. Later-era example states, scenario-dependent populations and service ratings retain their illustrative/mechanical status; 08A/08B govern formal Dead Zone dates and settlements. No new location, fixed infrastructure rating or rule established.
+
 Status: **Approved by Jason 2026-11-25 (three fictional regions, five sample settlements); content drafted as the working basis and provisional.** Owning book: GM Handbook, with settlement entries reused in Signal Lost, Dead Zone and Zero Day. All names, places and populations are original and fictional. The default setting is a US-style baseline (F02.03); GMs may relocate or rename. Each settlement is written as an F22 settlement record in the Blackbox Protocol era plus **example states** for Signal Lost and Dead Zone. The later states are illustrations for one possible path under the scenarios in [Campaign Management](../Game%20Master/Campaign%20Management.md) scenarios (historical §8.3). Population and service changes are never automatic (F22): the GM records the events that cause them. Service ratings use the F02.07 0–6 scale (6 operational) and indicators from [World Simulation](../Rules%20and%20Mechanics/World%20Simulation.md) (historical §8.1). Organization IDs refer to ORGANIZATIONS.md. The Zero Day case (ZERO-DAY-BRIEF.md) takes place in Region 1.
 
 | Region | Character | Settlements |
