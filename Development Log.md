@@ -433,6 +433,12 @@ Baseline `5549203`. Sets A and B (215 Core products, 181 Dead Zone IDs) were alr
 - Verification: text restated from Combat.md and Injuries and Recovery.md in this repository; values (Press 3 and Suppress 6 loads, reload costs, fall bands, area-effect steps) compared by reading; no tests run.
 - Outstanding: owner review and merge; no rights or legal review performed.
 
+## 2026-12-18 — SRD 1.7 table correction
+
+- Authorized task: owner asked whether all SRD tables are in place; read back merged SRD on main (`543c816`). Five original tables (difficulty, derived statistics, creation, CDR slots, competency hours) intact and well-formed; only the version line and release-boundary sentence differ from the prior text. The new conditions and fall bands had been written as prose.
+- Changed: `Publications/Licensing/Blackbox SRD.md` SRD-06.1 and SRD-06.2 converted to Markdown tables, same values.
+- Verification: table column counts checked by script; no tests run. Pull request pending owner review.
+
 ## 2026-12-18 — Targeted Phase 7 remediation (Atlas)
 
 - Authorized task: owner-approved limited remediation and conditional closure of Phase 7 and Findings 003/004. Mechanical freeze retained; no new design or wider audit.
@@ -464,3 +470,4 @@ Baseline `5549203`. Sets A and B (215 Core products, 181 Dead Zone IDs) were alr
 - Authorized task: add blank record layouts and original neutral sample entries (OD-26).
 - Changed: `Publications/Licensing/Blackbox SRD.md` (new SRD-11). Layouts are field lists drawn from existing records; samples use only SRD-10 class values and set no price, availability or catalogue ID.
 - Verification: table column counts checked; no tests run. Pull request pending owner review.
+
