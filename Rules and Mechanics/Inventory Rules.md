@@ -1078,7 +1078,7 @@ Source: [approved archetype reference](https://github.com/Stormchyld2/Blackbox-P
 | EQ-034 | Crowbar | harm Moderate profile | C/C/R | 3 lb | $15–$40 | Game-reference estimate, 2026-11-25; General pry bar |
 | EQ-049 | Machete | harm High profile | C/C/R | 1 lb 8 oz | $20–$50 | Game-reference estimate, 2026-11-25; General brush-clearing tool |
 | EQ-050 | Utility knife | harm Moderate profile | C/C/R | 5 oz | $8–$25 | Game-reference estimate, 2026-11-25; Utility knife |
-| EQ-052 | Lock pick set | restricted in BP; Streetwise or Mechanics | R/C/C | 4 oz | $20–$60 | Game-reference estimate, 2026-11-25; Compact specialist tool set |
+| EQ-052 | Lock pick set | restricted in BP; Mechanics for mechanical bypass; Streetwise only for a separate applicable task (OD-27) | R/C/C | 4 oz | $20–$60 | Game-reference estimate, 2026-11-25; Compact specialist tool set |
 | EQ-053 | Toolbox (full set) | removes improvised-tools penalty for most Mechanics work | C/C/R | 35 lb | $150–$500 | Game-reference estimate, 2026-11-25; Loaded general mechanic toolbox |
 | EQ-082 | Binoculars | Surveillance, Search | C/C/R | 1 lb 8 oz | $50–$200 | Game-reference estimate, 2026-11-25; General outdoor binoculars |
 | EQ-094 | Respirator | protects against covered airborne hazards; filters are supplies | C/R/Ra | 1 lb | $30–$100 | Game-reference estimate, 2026-11-25; Reusable respirator with filters |
