@@ -471,3 +471,8 @@ Baseline `5549203`. Sets A and B (215 Core products, 181 Dead Zone IDs) were alr
 - Changed: `Publications/Licensing/Blackbox SRD.md` (new SRD-11). Layouts are field lists drawn from existing records; samples use only SRD-10 class values and set no price, availability or catalogue ID.
 - Verification: table column counts checked; no tests run. Pull request pending owner review.
 
+
+## 2026-12-18 — Repair of merge-conflict markers in the SRD
+
+- Cause: while landing the stacked SRD pull requests, conflict markers in `Publications/Licensing/Blackbox SRD.md` were committed to main by mistake (my error). Only marker lines and extra blank lines were removed; no content changed. Sections SRD-09, SRD-10 and SRD-11 each appear once.
+- Verification: no marker lines remain; table column counts checked by script. No tests run.
