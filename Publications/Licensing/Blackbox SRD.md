@@ -378,6 +378,103 @@ Intermediate integer targets are allowed; each face is 5 percentage points.
 
 Reach: Contained is the origin's engaged band; Wide is engaged and near; Massive is engaged, near and far.
 
+<<<<<<< HEAD
+## SRD-10 Generic equipment classes
+
+Sources: [F12A](../../Rules%20and%20Mechanics/Combat.md#f12a--weapons-ranges-and-armor-combat-numbers-pack) and [F12B](../../Rules%20and%20Mechanics/Combat.md#f12b--conditions-area-effects-and-vehicle-combat). Class-level restatement under OD-26: no model names, catalogue identifiers, per-model statistics or prices. Numbers are approved and playtest-required in the owning rules; marked judgment calls there remain judgment calls. Equipment stays fictional and implies no real-world performance.
+
+### Harm profile by weapon class
+
+| Class | Profile | Handling |
+|---|---|---|
+| Unarmed | Low | None |
+| Improvised object | Low; Moderate if solid, heavy and hard | One hand unless the object is large |
+| Light hand weapon | Moderate | One hand |
+| Heavy hand weapon | High | Often two hands |
+| Thrown object | Low; Moderate for a thrown blade or hatchet | One hand |
+| Bow or crossbow | High | Two hands |
+| Handgun | High | One hand |
+| Submachine gun, personal-defense weapon, light rifle | High | Two hands |
+| Rifle, heavy rifle, shotgun, muzzleloader, support weapon | Extreme | Two hands |
+
+A specific entry may override its class default only where the equipment record says so.
+
+### Range-band modifiers by weapon class
+
+Applied as a distinct modifier to the attacker's D100 target. Out of reach is infeasible for every weapon. Do not add it on top of difficulty already chosen for the same circumstance.
+
+| Class | Engaged | Near | Far |
+|---|---:|---:|---:|
+| Unarmed and hand weapons | +0 | Infeasible | Infeasible |
+| Thrown | Infeasible | −10 | Infeasible |
+| Bow | −20 | +0 | −20 |
+| Crossbow | −10 | +0 | −20 |
+| Handgun, submachine gun | +0 | +0 | −20 |
+| Personal-defense weapon | +0 | +0 | −10 |
+| Rifle | −10 | +0 | +0 |
+| Light rifle, muzzleloader | −10 | +0 | −10 |
+| Shotgun | +0 | +0 | −30 |
+| Heavy rifle, support weapon | −20 | +0 | +0 |
+
+There is no hit-location or aimed-shot table.
+
+### Ammunition and reload cost
+
+| Action | Loads spent (Advanced and Simulation) |
+|---|---:|
+| Ordinary attack | 1 |
+| Press (tagged equipment) | 3 |
+| Suppress (tagged equipment) | 6 |
+| Bow or crossbow attack | 1 projectile |
+
+| Feed | Reload cost |
+|---|---|
+| Magazine, in reach | Movement allowance |
+| Magazine, loading loose | Main action |
+| Cylinder | Main action |
+| Tubular or internal | Main action, up to capacity |
+| Break-action or single | Movement allowance |
+| Belt box | Main action |
+| Single charge | Two main actions |
+| Crossbow | Main action |
+
+### Armor
+
+Rating 0–3, applied once per hit and only to harm types the piece protects against. Worn pieces add, capped at 3; two pieces on the head count only the higher. Armor does not reduce fall or collision harm unless the entry says so.
+
+| Protection class | Rating | Covers |
+|---|---:|---|
+| Protective work clothing | 1 | Abrasion, minor impact, cut and pierce from light blades only |
+| Hard head protection | 1 | Impact from falling and thrown debris |
+| Body protection (vest class) | 2 | Projectile, cut and pierce |
+| Rigid helmet | 1 | Impact, projectile |
+| Chemical protective suit | 1 | Chemical and toxic; fire only if the entry says so |
+| Respirator | 0 | Airborne toxins only, under the poison and illness procedure |
+
+### Vehicle record and classes
+
+A vehicle has a **Hull** pool (an integer, like HP), a **Hull armor** 0–3 (against projectile and impact harm only), a **speed class** (Slow = Low profile, Urban = Moderate, Road = High, Highway = Extreme, used for collision harm) and whether it is **enclosed** or **open**.
+
+| Vehicle class | Hull | Hull armor | Top speed class | Cover |
+|---|---:|---:|---|---|
+| Human-powered cycle | 2 | 0 | Slow | Open |
+| Assisted cycle | 3 | 0 | Slow | Open |
+| Motorcycle | 6 | 0 | Road | Open |
+| Light off-road vehicle | 8 | 0 | Urban | Open |
+| Passenger car | 12 | 1 | Highway | Enclosed |
+| Pickup truck | 14 | 2 | Highway | Enclosed |
+| Cargo van | 14 | 2 | Road | Enclosed |
+| Farm tractor | 16 | 2 | Slow | Open |
+| Small boat | 4 | 0 | Slow | Open |
+
+Hull states: at half Hull or less the vehicle is damaged (−10 to Vehicle Operation); at zero Hull it is disabled and coasts to a stop within the round, ending a chase. Hull recovers only through repair. A vehicle two or more speed classes faster than another keeps or breaks contact without rolling.
+
+Collisions: roll one D20 for the whole collision; each vehicle takes the profile for its current speed class against its Hull, minus Hull armor. A sideswipe or same-direction ram uses one class lower (minimum Low). If one Hull exceeds the other by 6 or more, the smaller takes one profile step more and the larger one step less. Occupants take the same result, one profile step lower in an enclosed vehicle. Worn armor does not mitigate a collision; there is no evasion check and no degree bonus.
+
+Shooting from a moving vehicle: −20 to the passenger's attack (−10 if the vehicle is Slow, none if stationary). A driver may not make a two-handed ranged attack from a moving vehicle.
+
+=======
+>>>>>>> origin/main
 ## Release boundary
 
 No full occupation or competency catalogue, proprietary setting lore, named factions/characters, official adventures, artwork, maps, logos, trade dress, proprietary expression outside the designated material or software source is included. This editorial reconciliation is limited to the existing eight-section draft and its added subsections SRD-05.1, SRD-06.1 and SRD-06.2 and, under OD-26 (2026-12-18), the generic reference tables, class tables, original sample entries and blank record layouts added in later revisions. Named catalogue entries, model statistics, prices, full catalogues and Proposed-only modules remain excluded. Final extraction/coverage review, rights and attribution audit, verified rights holder, legal review, playtest and separate owner release approval remain required. No CC BY 4.0 activation.
