@@ -270,3 +270,38 @@ Baseline `5549203`. Sets A and B (215 Core products, 181 Dead Zone IDs) were alr
 - Changed: `Inventory Rules.md` (two status labels), Development Register, Freeze Record, Migration Register, Development Log.
 - Verified: OD-18 records equal the pinned source (1,370 practice keys, 1,369 texts plus the preserved O-283 correction; 352 adaptation blocks). No values changed.
 - Outstanding: Phase 6 deferred; human playtest. Phase 7 not complete.
+
+## 2026-12-18 — History restoration editorial decisions (Atlas)
+
+- Authorized task: Jay expressly delegated the 173 existing restoration decisions only, to adopt compatible valuable history in the appropriate existing subject files and leave other material preserved in the archive. No standing approval delegation, general audit, outside research, change to frozen mechanics, or advancement authorized.
+- Implementation: reviewed the recorded 173 entry scopes, existing authority and destination contents; confirmed 43 prior approvals, made 98 scoped approvals and declined 32 for new canon promotion. Restored Seven's origin and four original fictional operation narratives in 05B, integrated the applicable existing historical passages by explicit scoped status, reconciled selected dates and reference pointers, and added Q11. Earlier owner-approved 05D and People/Places contents remain intact. Scenario leads and open facts are explicitly not fixed by the adoption.
+- Changed paths (26 at implementation commit):
+  - `Archive/Owner Decisions/History Restoration Proposals.md`
+  - `Canon Authority Record.md`
+  - `Development/Development Register.md`
+  - `History/Core/05A-CORPORATE-HISTORY-IN-DEPTH.md`
+  - `History/Core/06-EVERYDAY-LIFE-AND-CULTURE.md`
+  - `History/Core/06A-EVERYDAY-LIFE-AND-CULTURE-IN-DEPTH.md`
+  - `History/Dead-Zone/08-DEAD-ZONE-HISTORY.md`
+  - `History/GM-Classified/00-MASTER-HISTORICAL-TIMELINE.md`
+  - `History/GM-Classified/05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md`
+  - `History/GM-Classified/05C-HALDEN-INSTITUTE-AND-CINDRIX-ORIGINS-GM.md`
+  - `History/GM-Classified/05G-CORPORATE-LOCATIONS-AND-FACILITIES.md`
+  - `History/GM-Classified/05H-CORPORATE-ORGANIZATION-AND-FACTION-INTEGRATION.md`
+  - `History/GM-Classified/BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md`
+  - `History/GM-Classified/Corporate History GM Companion.md`
+  - `History/GM-Classified/Dead Zone History GM Companion.md`
+  - `History/GM-Classified/G02-GM-COMPANION.md`
+  - `History/GM-Classified/G03-GM-COMPANION.md`
+  - `History/GM-Classified/HERITAGE-RANCH-AND-SETTLEMENT-THREE-ERA-HISTORY.md`
+  - `History/GM-Classified/HW-02-HALDEN-INSTITUTE-IDEOLOGICAL-HISTORY-GM.md`
+  - `History/GM-Classified/HW-04-BLACKBOX-INITIATIVE-FIRST-DECADE-GM.md`
+  - `History/GM-Classified/HW-10-CLASSIFIED-OPERATIONS-INITIAL-OUTLINE-GM.md`
+  - `History/GM-Classified/Signal Lost History GM Companion.md`
+  - `History/Shared/01A-GLOBAL-EVENTS-IN-DEPTH.md`
+  - `History/Shared/03A-CONFLICTS-AND-INCIDENTS-IN-DEPTH.md`
+  - `History/Signal-Lost/07-SIGNAL-LOST-HISTORY.md`
+  - `History/Signal-Lost/07A-SIGNAL-LOST-HISTORY-IN-DEPTH.md`
+- Implementation commit: `13f53e2742e0445e37c617b3b45caaefafab1b6e` on `main` (baseline `c34dbcab15b18faef9c3c4bf87e47340f1660c82`).
+- Verification: fetched main's branch head and recursive tree after publication; precisely the 26 expected blob paths changed, no file was deleted or newly created, and all 26 destination files were independently fetched from main and matched their intended content and blob SHA. Verified all 173 unique HR IDs, 141 Approved (43 prior + 98 newly scoped), 32 Rejected/archival, zero Pending; all 339 original fenced source passages retained exactly. GM marker balance maintained, current destinations exist, restricted operations and later-era knowledge remain physically in GM histories, and no rules, character, catalogue, GM mechanics, licensing or other unrelated file changed. This verification is bounded to the restoration changes, not a blanket History or publication certification.
+- Outstanding: broad setting development, real-world name collision checks, remaining optional or intentionally unset variables, detailed regional/local mapping, publication filtering and playtesting remain outside this assignment. No broader stage closure; mechanical freeze remains active. No separate Codex task was launched.
