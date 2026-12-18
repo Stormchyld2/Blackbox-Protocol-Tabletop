@@ -72,6 +72,46 @@ General skills: underlying base floor(governing attribute Base/2). Add learned p
 
 Task target = underlying learned skill + floor(effective applicable attribute/2) − floor(default governing Base/2) + highest applicable competency bonus + difficulty + assistance + distinct modifiers − applicable adaptation deficit. Respect the penalty order in SRD-01 and clamp 1–99. Raw checks use full effective attribute, not learned skill or competency bonus. Choose by task, not higher available number. Under OD-27, mechanical bypass uses Mechanics; Streetwise applies only to a genuinely separate task in its ordinary scope.
 
+
+### SRD-02.1 General skill descriptions
+
+Source: [F09 / F09B skill scope](../../Rules%20and%20Mechanics/Skills.md#framework). The existing shared skill names, scope and governing attributes are retained. The source's example difficulty tables remain Proposed; the examples of scope below do not set new difficulties, professional access or guaranteed outcomes.
+
+| Skill | Attribute | Covers |
+|---|---|---|
+| Athletics | STR | Climb, jump, swim, lift, haul, throw for distance; not sustained endurance |
+| Endurance | CON | Sustained exertion, fatigue and discomfort resistance |
+| Close Combat | DEX | Unarmed fighting, hand weapons, holds and close defense |
+| Firearms | DEX | Fictional firearm use and ordinary combat handling under SRD-05 |
+| Archery | DEX | Bows, crossbows and thrown projectile weapons |
+| Stealth | DEX | Move quietly, conceal oneself, discreet movement and sleight of hand |
+| Vehicle Operation | DEX | Operate vehicles in uncertain circumstances; not repair or route planning |
+| Search | PER | Observe a place or seek concealed people, objects or clues |
+| Surveillance | PER | Observe, record and recognize patterns over time |
+| Forensics | INT | Interpret physical evidence, reconstruct events and handle a scene |
+| Research | INT | Find and compare information, records and accounts |
+| Streetwise | PER | Local knowledge, contacts and community or informal markets; not mechanical bypass |
+| Electronics | INT | Diagnose, maintain and repair electronic hardware, sensors and radios |
+| Mechanics | INT | Machines, mechanical systems, tools, plumbing, diagnosis and repair; mechanical bypass under OD-27 |
+| Computing | INT | Software, data, networks and authorized fictional access/recovery |
+| Science | INT | Apply and analyze physical, biological and earth sciences |
+| Communications | INT | Radio, signals, message handling, codes and language in use |
+| Medicine | INT | Fictional diagnosis, first aid, treatment, stabilization and care |
+| Crafting | DEX | Skilled making of objects, textiles, artworks, food and other products |
+| Construction | INT | Plan and execute building, shelter and structural work |
+| Agriculture | INT | Cultivate crops, tend soil, harvest and preserve plant products |
+| Animal Husbandry | INT | Care for, handle and train animals; applicable riding or driving under F19A |
+| Survival | CON | Shelter, environmental coping and locating viable necessities |
+| Navigation | PER | Maps, landmarks, terrain and route finding |
+| Scavenging | PER | Locate usable supplies, parts and materials; not repair |
+| Resource Management | INT | Stock, budgets, logistics, administration and supply planning |
+| Persuasion | PRE | Convince, negotiate, mediate and address an audience |
+| Intimidation | PRE | Threats or pressure within fictional social resolution, not compulsory obedience |
+| Leadership | PRE | Direct, coordinate and rally people |
+| Deception | PRE | False stories, misdirection, disguises and false identity as fictional tasks |
+
+Use actual task, not occupation title or the player's highest skill. Finding evidence is not interpreting it; maintaining a device is not operating it; taking an action does not grant professional credentials. Nothing here introduces standalone bribery, coercion, disguise, forgery or other new subsystems.
+
 ## SRD-03 Character creation and advancement
 
 Sources: [F07 and canonical reconciliation](../../Rules%20and%20Mechanics/Character%20Creation.md), [F08](../../Rules%20and%20Mechanics/Occupations.md), [F10 and F10B](../../Rules%20and%20Mechanics/Advancement%20and%20Training.md). Specific occupational packages and catalogue entries excluded.
@@ -91,6 +131,26 @@ General advancement: one mark per skill per meaningful scenario or distinct comp
 Attribute advancement: one eligible nominated attribute per month, at least 30 in-world days and 20 active hours of relevant documented development with GM approval, without duplicated credit. Roll D100 strictly above Base for +1 capped 100. Consecutive-month nomination allowed. At a shared close resolve skill marks before attribute check, then recalculate derived stats and skill bases and write ledger. Failed checkpoint evidence reuse and detailed ledger provisions retain their proposed status under F10B. No automatic advance or pool refill.
 
 Adaptation deficit 0–25 in five-point bands, only largest relevant deficit applies; no automatic native deficit or stacking era defaults. Distinct accepted milestone removes up to five, normally eight active hours plus demonstration or GM-approved equivalent meaningful field experience. No double credit or fresh creation budgets on transition. Keep earned learning and record actual access and changed capacity.
+
+
+### SRD-03.1 Languages
+
+Source: [F07B](../../Rules%20and%20Mechanics/Character%20Creation.md#f07b--languages). Language is an approved standard character mechanic, not an optional module. The already written numerical calibration remains explicitly provisional and requires playtest (D4); it is not a new approval.
+
+Record one row per language with independent expressive (speak/sign), receptive (hear/view), reading and writing ratings. Character history and GM approval determine starting capability; native/equivalent history can support rating 5 where evidenced but does not automatically grant literacy. No extra creation budget or era-change proficiency. Signed languages use the same modalities.
+
+| Rating | Capability | Provisional ceiling |
+|---:|---|---:|
+| 0 | None | Infeasible without adequate aid |
+| 1 | Isolated familiar expressions | 20 |
+| 2 | Simple routine exchange | 40 |
+| 3 | Independent everyday communication | 60 |
+| 4 | Complex communication | 80 |
+| 5 | Nuanced fluent use | 99 |
+
+Routine exchange within capability is roll-free. If content exceeds ability, use meaningful aid or simplified exchange; no roll creates fluency. For uncertain feasible communication select an appropriate ordinary skill and apply the lowest required modality's ceiling after modifiers, before final target clamp. An interpreter uses their own relevant capability rather than awarding an automatic bonus. Language rating alone confers no professional competency or credential.
+
+One training project advances one modality by one rating sequentially, occupying one shared training slot; provisional incremental active hours to ratings 1/2/3/4/5 are 20/60/120/240/480. One hour counts once in the common ledger; competency training multipliers do not automatically apply, documented GM-approved equivalence may reduce requirement. No CDR or PCP. Evidence-based GM assessment (not player language demonstration or dice) passes and advances one step, records corrective practice while retaining credited hours, or leaves insufficient evidence pending. Record language, four ratings, background/evidence, project and assessment on existing records.
 
 ## SRD-04 Generic competencies
 
@@ -383,15 +443,130 @@ Physical grade table: missing suitable tools gives −20 where the task remains 
 | Noticed | −10 to the next foothold/objective or applicable operation-beat check |
 | Locked down | Planned access closed until fictional circumstances change; use fallback or leave |
 
-Move one step only on an event that a plausible fictional detector or responder can actually notice. An ordinary failure alone does not raise alert; monitored failure may if detectible, as may a critical failure or optional declared R04 major complication (1–3) when detection is plausible. No automatic escalation on success; an unobserved failure may still cost time or other declared fictional resources. Authorized defender checks or actions that resolve the underlying cause may reduce alert one step; record why and when. No universal response timetable: D3 permits optional GM response guidance, not mandatory times, and actual response depends on the fiction. The optional fictional system-response guideline is 30 minutes to a few hours at Noticed and minutes when staffed at Locked down (next shift otherwise); do not treat these as actual schedules or guarantees. No realistic detection/evasion techniques or site-specific response schedules are implied.
+Move one step only on an event that a plausible fictional detector or responder can actually notice. An ordinary failure alone does not raise alert; monitored failure may if detectible, as may a critical failure or optional declared R04 major complication (1–3) when detection is plausible. No automatic escalation on success; an unobserved failure may still cost time or other declared fictional resources. Authorized defender checks or actions that resolve the underlying cause may reduce alert one step; record why and when. No universal response timetable: D3 permits optional GM response guidance, not mandatory times, and actual response depends on the fiction. The optional fictional system-response guideline is 30 minutes to a few hours at Noticed and minutes when staffed at Locked down (next shift otherwise); do not treat these as actual schedules or guarantees. For fictional physical scenes the D3 optional GM response ranges are: notification alone, no arriving responder; interested local responder, 10–20 minutes; off-site assigned response, 8–15 minutes; on-site assigned response, 2–5 minutes; organized dispatch, 10–20 minutes where available, much longer or none if the setting warrants it. These are abstract game timing defaults only and establish no real response prediction, detection/evasion technique or site-specific schedule.
 
 **Optional abstract operation procedure (D4).** Before play name the objective, fallback and 3–6 meaningful beats, each with goal, lead, obstacle, consequence and grade if applicable. A specific true preparation entry (information, access, suitable resource or planned contribution) applies to one named beat for +5; preparation, eligible helpers and carried-forward free advantage together cap +10 on a check. No separate difficulty step. Inapplicable or stale entries give nothing. Resolve each beat with its ordinary D100 check or sustained grade task; contributions involving separate uncertainty use their own check. Strong or better completes the beat cleanly and gives +5 on the next beat within the cap; standard succeeds; failure permits the declared cost or fallback; critical failure causes a complication to address, with alert only if detected. If declared, R04 may be used once per beat. Noticed applies −10 to the next beat; Locked down prevents continuation as planned. A named fallback, triggered by failure or lockdown, carries its fictional cost, and gives +5 on the first beat after triggering it (within the ordinary combined cap where applicable). End, change approach or negotiate as fiction permits. Record actual progress, elapsed time, evidence, spent resources and consequences. These are approved abstract game rules, not an operational method.
+
+
+### SRD-07.5 Crafting, repair and construction
+
+Sources: [F21](../../Rules%20and%20Mechanics/Crafting.md#f21-crafting-and-manufacturing), [approved workmanship](../../Rules%20and%20Mechanics/Crafting.md#approved-roll-under-workmanship-thresholds--2026-11-30), [F22](../../Rules%20and%20Mechanics/Construction.md#f22-construction-and-settlements), [construction procedure](../../Rules%20and%20Mechanics/Construction.md#7-block-3-ordinary-construction-at-the-table-author-direction-2026-12-09). Existing delegated project contract, approved roll-under quality and explicitly approved generic scale defaults; require playtest. No named material or recipe catalogue, real-world fabrication method, property prices or Proposed assumptions.
+
+**Project card.** Record output/unit and specification, eligible competency/lead, prerequisite, access, suitable tools/workspace, capacity, required material types/quantities and substitutions, labor hours/minimum elapsed time, declared stages, difficulty, quality criteria and consequences of failure. One owner and one physical stock ledger. State plan, ready, active, paused/assessment, completed or abandoned. No work starts without prerequisites; work time is exclusive. Multiple workers contribute actual distinct labor within capacity, without skipping an elapsed minimum. Progress = min(1, credited labor / required labor); completion requires all other requirements. Routine qualified work succeeds at guaranteed Standard workmanship without a check (or opt into a single uncertain quality roll if eligible). Important uncertain work uses one canonical D100 lead check with ordinary helpers, not one check per hour. Standard may use a recipe card, stock update and meaningful completion; Advanced adds components, repair and substitutions; Simulation may include scheduling and linked workshop capacity.
+
+**Approved workmanship** (same success roll, no separate quality die). Let T be the final clamped target, r the natural D100 and M = T−r. Resolve success and critical effects first; on success use the first matching tier:
+
+| Tier | Eligibility |
+|---|---|
+| Exceptional | Level 3+ and r ≤ E: E=6 at level 3, 11 at level 4, 16 at level 5 |
+| Superior | Level 2+ and M ≥ ceil(0.35 × T) |
+| Standard | M ≥ ceil(0.15 × T) |
+| Basic | Remaining successes |
+
+Level 1 caps at Standard; level 2 caps at Superior. Natural 01 remains critical success but does not bypass the tier gate; natural 100 always critical failure. Apply critical effects separately. The exceptional absolute chance is min(T,E)% at eligible tiers, not a new skill modifier. These thresholds require balance testing. Example T60, level 3, r6 yields Exceptional; r30 yields Superior (margin30 ≥21); r50 yields Standard (margin10 ≥9); r58 yields Basic. Failure uses declared recipe consequences, not a quality tier.
+
+**Rework, inputs and repair.** Reserve inputs where tracking requires it, consume them once at declared stages; cancellation releases unused reservations only. Confirm compatible substitutions and revised requirements before work. A failed project requires declared extra time/materials (retaining usable work) or produces declared imperfect output; a critical failure invokes the prior setback, not automatic catastrophe. Record output exactly once. Repair targets the same item, restoring one condition step when successful; use routine qualified tools/parts work without a roll, or single important-work resolution. Decide repair, rebuild or replace; no repair without compatible materials and no automatic replacement or added output.
+
+**Construction.** Add permission/land access, a qualified lead, actual workers, building prerequisites, stage material coverage, elapsed waiting and handover. Use an established project-specific material list; if quantities are absent the GM records the actual project's mandatory needs once before start, not a universal material-rate formula. Identify source, coverage/shortage, delivered condition, reserved/consumed/released. Unverified required materials or absent required lead block work; one level short only under qualified supervision at −10. General labor does not confer or require a new competency. If necessary supervision lapses, pause and retain completed work. Do not charge materials when quoted or ordered; consume delivered eligible stock only.
+
+The approved generic unmapped-structure base labor classes use the low-mechanization baseline; the scenario's approved mechanization factors are 0.41 (high), 0.70 (intermediate), 1.00 (low), corresponding to the three original era defaults. Site factors easy 0.90, ordinary 1.00, difficult 1.25, severe 1.50; final hours = base × era × site rounded once to whole hours. These are adjustable fictional planning defaults with published calibration limitations, not verified real construction rates. For named facilities the owning project row takes precedence; SRD excludes those catalogues.
+
+| Generic class | Low-mechanization base labor hours | High/intermediate/low hours, ordinary site |
+|---|---:|---|
+| Small | 40 | 16 / 28 / 40 |
+| Medium | 400 | 164 / 280 / 400 |
+| Large | 2,000 | 820 / 1,400 / 2,000 |
+| Major | ≥ 8,000, declared once | 3,280 / 5,600 / 8,000 for the 8,000 example |
+
+Use the existing scale read from final era/site hours, its crew ceiling and qualified lead. Existing ordinary-site generic class lookup gives small scale/crew 3/2, 4/2, 4/2; medium 6/4 at all three; large 7/6, 8/8, 8/8; major example 9/12 at all three. The explicitly documented upper scale thresholds are 7 ceiling 1,200 labor hours, crew 6, level V; 8 ceiling 3,000, crew 8, level V; 9 ceiling 8,000, crew 12, level V plus supervising lead; 10 ceiling 20,000, crew 20, level V plus supervising lead. The lower ladder (scales 1–6) is not fully restated in the checked construction owner; do not interpolate missing thresholds or qualifications. Use only established project requirements pending source reconciliation. An open-ended larger project declares its base hours once and divides final hours exceeding 20,000 into independently executable subprojects of at most 20,000 hours, crews ≤20; each has its own checks and stage plan, and all must finish.
+
+Labor days = final labor hours / (8 × actual eligible crew within ceiling); add waiting/curing once, not as labor (the game's approved adjustable defaults: timber 0, masonry 7, earthen 14, concrete 28 calendar days). Small repair scales 1–3 and ordinary construction scales 4–7 use one check, major scale 8+ requires site/foundation, structure, enclosure, services and finish stages. Record actual time, inputs, lead and dependencies for each. One D100 per required stage. On failure apply the declared consequence; otherwise retain spent time/materials, mark Failed / Pending Rework, allow only later independent stages, and redo failed work with applicable time/material cost. No failed stage counts as completed. Unusable or destroyed outcomes require a controlling rule/declared consequence or natural 100 under the critical rule. Stage status is not building condition; complete all mandatory stages and inspect before function. Installed capacity is not delivered service (SRD-07). No property pricing, upkeep or named facility/supplier or infrastructure tables extracted.
+
+### SRD-07.6 Inventory, load and condition
+
+Sources: [F17](../../Rules%20and%20Mechanics/Inventory%20Rules.md#f17-equipment-and-inventory), [F17A](../../Rules%20and%20Mechanics/Inventory%20Rules.md#f17a-carry-capacity-weight-classes-and-encumbrance). Capacity and thresholds approved; PP-009 exact boundaries; playtest required.
+
+Track consequential equipment, consumable uses, ammunition, fuel/power, medical supplies, valuable materials, unique or difficult-to-replace objects and weapon/armor condition. Ordinary everyday gear/kit can be one record until a piece matters. Item ownership, custody, location, quantity, condition and access are independent; transfer once and never treat reservation as physical loss. Standard counts items and feasibility, not mass. Advanced and Simulation use the following derived values (Custom can select compatible approved detail); update only on meaningful load change.
+
+Unrounded base reference = effective STR × 1.10231 lb. Total C′ = unrounded reference × (1+A), rounded **down once to the ounce**. A uses the underlying Athletics rating; do not use a temporary task penalty or competency bonus. Effective STR changes the base, not learned Athletics.
+
+| Athletics rating | Capacity bonus |
+|---|---:|
+| 0–39 | 0% |
+| 40–54 | 5% |
+| 55–69 | 10% |
+| 70–84 | 15% |
+| 85+ | 20% |
+
+Compare load L in ounces to recorded C′ in ounces; use exact ratio, not rounded display percentage. Positive load and zero capacity requires adjudication, not division by zero.
+
+| Band | Exact L/C′ | D100 skill penalty | Encounter movement |
+|---|---|---|---|
+| Unencumbered | ≤50% | None | Normal |
+| Encumbered | >50% to 75% | Stealth −10 | Normal |
+| Heavily Encumbered | >75% to 100% | Stealth and Athletics −10 | Walk −1 m (min 1) |
+| Overloaded | >100% | Stealth and Athletics −20; Close Combat and Firearms −10 | Half walk (round down, min 1); no sprint/run |
+
+Apply the single listed penalty per affected skill; do not add lower bands. At >150% through 200%, one movement per round and no main action except dropping load. Above 200% no unaided movement. Travel is normal through 100%, burdened >100% through 150%, heavily burdened >150% (SRD-07.2). This is not a second modifier, nor does armor rating/harm change. Drop/stow recalculates immediately. Vehicles/mounts and remote shared stock do not use this character formula.
+
+Add carried mass once, including containers and contents. A packaged food lot keeps its recorded gross mass while partly consumed, until empty; loose lots follow their recorded physical quantity. Game food units or days of supply are never a mass conversion. Carried water uses 2.1 lb per recorded game planning unit (quart) plus empty container mass, once, never beyond stated capacity. No mass for a quantity that is not carried. Do not invent a missing catalogue mass or infer one from ration units. Resolve missing mass under its owning classification.
+
+**Condition:** usable, degraded or unusable, recorded independently of custody. Meaningful wear/damage only through established events; no automatic wear clock or universal breakage chance. Maintenance consumes appropriate time/resources and uses applicable skill; repair restores one step where feasible, preserving identity. Track actual power/charge or access separately from damage; an unpowered item can remain owned but unavailable. Existing distinct projectile condition mechanism is in SRD-10. Do not infer automatic lost function or set numeric price modifiers not specified by the owner.
+
+**Example:** effective STR50 with Athletics85 gives floor(50 × 1.10231 × 16 × 1.20) = 1,058 oz (66 lb 2 oz). At 1,058 oz exactly, the load is Heavily Encumbered; at 1,059 oz it is Overloaded. No rounding of the comparison.
+
+### SRD-07.7 Allies and ordinary NPC assistance
+
+Sources: [F16](../../Rules%20and%20Mechanics/Social%20Interaction.md#f16-social-interaction-and-reputation), [F23A approval boundary](../../Rules%20and%20Mechanics/Factions%20and%20Followers.md#f23a--followers-allies-and-hirelings), [NPCs](../../Game%20Master/NPCs.md). F23A is marked Proposed in full; no preset activates it. Until owner disposition, use only existing approved ordinary assistance, standing, independent NPC action and agreement interfaces rather than treating Proposed helper mechanics as operational.
+
+A contact is a person with their own agenda; an ally's cooperation depends on feasible shared interests. For any agreed work, record parties, obligations, scope, duration and recorded compensation if agreed; no purchased person, guaranteed loyalty or automatic authority. Use existing social checks for uncertainty, ordinary scoped standing for evidenced events and relevant NPC records. An NPC acts on its own initiative/turn, with applicable core action limits; eligible ordinary assistance follows SRD-01 shared helper cap and harm/recovery follows SRD-06. No extra free PC action. Proposed F23A command limits, starting loyalty values, commitment/departure thresholds, wage ratios, hazard surcharge and fixed helper rules are **not** extracted as approved procedures. Owner approval of F23A is a separate outstanding decision; a complete follower/hireling subsystem cannot yet be certified.
 
 ## SRD-08 Creator templates
 
 Sources: [F27–F28](../../Rules%20and%20Mechanics/Optional%20Rules.md#f27-homebrew-and-extensibility), [F26](../../Game%20Master/Campaign%20Management.md).
 
 Content record: stable namespaced ID, version, name, author, description, rules references, requirements, inputs, procedure, outcomes, example, dependencies, license and attribution. Collection: ID, version, compatible rules range, dependencies, conflicts, content, assets, attribution and campaign configuration. Layers core/settings/supplements/homebrew/campaign overrides; explicit replacement references and GM-approved precedence, preserve official source and campaign history. Adventure template: premise, audience, tone/boundaries, locations, actors, objectives, clues, obstacles, alternative approaches, consequences, handouts and continuation. Keep GM-only truth separate. Optional modules declare dependencies and incompatibilities and do not replace shared core unless explicitly compatible. Presets select detail, not independent mechanics. No compulsory plot or mandatory role. All gameplay abstractions are fictional, not professional instruction.
+
+
+### SRD-08.1 Complexity presets and campaign agreement
+
+Sources: [F28](../../Rules%20and%20Mechanics/Optional%20Rules.md#f28-complexity-and-optional-rules), [F02.02 Session Zero](../../Rules%20and%20Mechanics/Game%20Foundations.md#f0202-canon-principles-and-session-zero), [F28B](../../Rules%20and%20Mechanics/Optional%20Rules.md#f28b--tone-and-lethality-dials). Existing preset semantics and approved recommended Session Zero. The detailed six-preset expansion register is a draft, not additional approval or automatic enabling of Proposed modules.
+
+| Preset | Play and record emphasis |
+|---|---|
+| Quick Start | Guided core play using scenario-relevant approved rules, concise teaching aids; no waived core consequence |
+| Casual | Reduced bookkeeping/display, unchanged arithmetic and applicable consequences |
+| Standard | Complete default approved core, with ordinary streamlined paper records |
+| Advanced | More detailed authorized records and approved optional subsystems |
+| Simulation | Linked resource, component, labor and persistent accounting where authorized and chosen |
+| Custom | Independently select compatible approved detail; mandatory core and dependency/consent rules still apply |
+
+| Illustrative detail | Standard | Advanced | Simulation |
+|---|---|---|---|
+| Injury | Primary condition | Individual conditions | Care capacity |
+| Food | Abstract rations | Quantity/expiry | Resource flows |
+| Agriculture | Harvest | Yield/season | Soil/pest records where approved |
+| Equipment | Condition | Maintenance | Components |
+| Investigation | Clues | Reliability/custody | Procedural records |
+| Settlement | Stocks/projects | Labor/capacity | Infrastructure flows where approved |
+
+This is the existing illustrative matrix, not a mandate to switch on every detailed system. F17A encumbrance is optional approved Advanced/Simulation detail, off in Quick Start/Casual/Standard except F19B's permitted declared travel burden in Standard; compatible Custom can select it. Independent optional choices (where authorized) include circumstance die, tone/lethality and contextual standing modifier. No preset automatically activates Proposed values, Resolve, lingering injuries, disease parameters, helper or force-clash rules. Follow the controlling approval of each rule. No automatic change to D100 arithmetic, injury/stress, skill development, time, stock, player agency or information boundaries.
+
+**Change detail** at a meaningful boundary with table agreement. Preview dependencies, incompatibilities, source authority and affected records; snapshot. Preserve HP, stress, skills, CDR, campaign time, ownership, stocks, shortages, history and consequences. Unknown newly tracked facts remain unknown unless a GM establishes a documented baseline. Archive detail rather than deleting it; disabled modules generate no new effects but do not undo history. Apply B05 for pending Standard deprivation conversion.
+
+**Session Zero** is a recommended optional planning conversation, not an adventure or gameplay requirement. The GM retains adjudication; players retain character choices. Revisit agreements with the group. Record era/date and geography, tone, realism/complexity and authorized modules, expected kinds of play, relationships and reason to cooperate, boundaries and safety tools (including off-screen treatment), objectives and continuity/succession, resource tier, and scheduling/materials. Optional horror content requires independent conscious opt-in and boundaries, not a preset effect. Separate playable prequel and opening adventure from this planning step. No mandatory collapse, career or party role.
+
+| Campaign agreement | Record |
+|---|---|
+| Setting and start date | Era, location, fictional premise |
+| Tone and lethality | Grounded/Tense/Harrowing; Forgiving/Standard/Unforgiving |
+| Complexity and modules | Named preset, independently approved switches |
+| Boundaries and safety | Topics to avoid/abstract, consent and safety process |
+| Participants and relationships | Character collaboration, expectations and objectives |
+| Resources and continuity | Resource tier, succession, transitions and record custody |
+| Logistics and house rules | Materials, schedule, authorized overrides, review |
+
+Tone is independent of complexity. Grounded uses pressure events for clear threats (5 more common, 20 rare); Tense default uses approved 5/10/20 as appropriate; Harrowing may use pressure more readily (10/20 more common). Circumstance D20 remains optional and subject to its rule; tone never forces content or behavior. Existing approved lethality boxes are 4/3/2 for Forgiving/Standard/Unforgiving respectively and standard harm/armor/HP remain unchanged; Forgiving stabilization +10 per approved F28B. No activation of lingering injuries or Resolve by lethality. NPC withdrawal/surrender remains fiction/GM judgment without a morale roll. Table boundaries override tone.
 
 ## SRD-09 Reference tables
 
@@ -891,4 +1066,4 @@ These sample entries are illustrative and original to this SRD. Read each agains
 
 ## Release boundary
 
-No full occupation or competency catalogue, proprietary setting lore, named factions/characters, official adventures, artwork, maps, logos, trade dress, proprietary expression outside the designated material or software source is included. This pre-release draft includes the existing eleven sections, the combat and condition subsections, generic reference tables, class tables, original sample entries and blank record layouts under OD-25/26, and the owner-directed Package 1 extraction of approved generic survival, travel, social and investigation procedures in SRD-07.1–07.4. Further Package 1 extraction is pending. Named catalogue entries, model statistics, prices, full catalogues and Proposed-only modules remain excluded. Final extraction/coverage review, rights and attribution audit, verified rights holder, legal review, playtest and separate owner release approval remain required. No CC BY 4.0 activation.
+No full occupation or competency catalogue, proprietary setting lore, named factions/characters, official adventures, artwork, maps, logos, trade dress, proprietary expression outside the designated material or software source is included. This pre-release draft includes the existing eleven sections, the combat and condition subsections, generic reference tables, class tables, original sample entries and blank record layouts under OD-25/26, and the owner-directed Package 1 extraction of approved generic survival, travel, social and investigation procedures in SRD-07.1–07.4. Package 1 also extracts approved generic skill descriptions, language framework, project and load procedures, ordinary assistance interfaces, complexity and Session Zero in SRD-02.1, 03.1, 07.5–07.7 and 08.1. The fully Proposed F23A helper subsystem and unresolved source/approval items remain outstanding; see Development Register. Named catalogue entries, model statistics, prices, full catalogues and Proposed-only modules remain excluded. Final extraction/coverage review, rights and attribution audit, verified rights holder, legal review, playtest and separate owner release approval remain required. No CC BY 4.0 activation.
