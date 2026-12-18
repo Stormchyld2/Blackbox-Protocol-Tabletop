@@ -452,3 +452,10 @@ Baseline `5549203`. Sets A and B (215 Core products, 181 Dead Zone IDs) were alr
 - Authorized task: owner approved amending the SRD scope for generic tables, class tables, original samples and blank record layouts.
 - Changed: `Publications/Licensing/SRD Scope.md`, `Publications/Licensing/Blackbox SRD.md` (release boundary), `Development/Development Register.md` (OD-26).
 - Verification: read back; no tests run. Pull request pending owner review. Table content follows in separate pull requests.
+
+## 2026-12-18 — SRD reference tables (SRD-09)
+
+- Authorized task: add generic core reference tables (OD-26): harm, injury severity, probability, initiative, stress, range and cover, GM chance roll, circumstance D20, area-effect classes.
+- Changed: `Publications/Licensing/Blackbox SRD.md` (new SRD-09). Values restated from Resolution, F11, F12, F13, F14; none new.
+- Verification: table column counts checked by script; read against owning rules; no tests run. Pull request pending owner review.
+
