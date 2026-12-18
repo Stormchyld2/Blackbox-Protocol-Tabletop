@@ -1,10 +1,12 @@
 # Blackbox Protocol System Reference Document
 
-**Version 1.7 — pre-release review draft.** Reconciliation baseline updated to the tabletop rules revision 2026-12-17 (OD-17 Phase 6); the original v0.2 reconciliation used [main at 57047ae](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/tree/57047ae382fa2758a1546050cf6edfdecb81d8a4). This is a derivative publication reference; the linked owning rules control. Existing delegated, provisional and playtest classifications remain in force. This document is not a license grant or released SRD. Only the material explicitly designated in a separately approved release will be licensed. See [SRD Scope](SRD%20Scope.md) and [F30](F30%20-%20Licensing%20and%20Intellectual%20Property.md).
+**Version 1.7 — pre-release review draft.** Reconciliation baseline: tabletop rules revision 2026-12-18 (owner-authorized Phase 6 resumption following Phase 7 closure; OD-17 was the earlier deferral); the original v0.2 reconciliation used [main at 57047ae](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/tree/57047ae382fa2758a1546050cf6edfdecb81d8a4). This is a derivative publication reference; the linked owning rules control. Existing delegated, provisional and playtest classifications remain in force. This document is not a license grant or released SRD. Only the material explicitly designated in a separately approved release will be licensed. See [SRD Scope](SRD%20Scope.md) and [F30](F30%20-%20Licensing%20and%20Intellectual%20Property.md).
 
-**2026-12-17 synchronization boundary:** The owning rules now record OD-21's F15A–F15C approvals (including approved security/system grade tables, conditional alert escalation, optional response times and preparation cap), OD-20's descriptive firearm columns and feed labels, and OD-22's approval of the existing occupation profiles. The eight generic SRD sections remain unchanged: the detailed investigation procedures, per-model firearm data and occupation catalogue are not newly extracted or licensed here. Their classifications, including remaining Proposed and playtest-required provisions, continue to be governed by the linked owning rules. This is an editorial baseline update, not a mechanical change, release authorization or completed rights review.
+**Historical 2026-12-17 synchronization boundary:** The owning rules now record OD-21's F15A–F15C approvals (including approved security/system grade tables, conditional alert escalation, optional response times and preparation cap), OD-20's descriptive firearm columns and feed labels, and OD-22's approval of the existing occupation profiles. The eight generic SRD sections remain unchanged: the detailed investigation procedures, per-model firearm data and occupation catalogue are not newly extracted or licensed here. Their classifications, including remaining Proposed and playtest-required provisions, continue to be governed by the linked owning rules. This is an editorial baseline update, not a mechanical change, release authorization or completed rights review.
 
 **Version 1.7 change (owner-directed 2026-12-18):** the owner promoted this document to version 1.7 and directed that the combat procedures and environmental-harm rules that the generic sections omitted be added without altering existing text. Added only as subsections SRD-05.1, SRD-06.1 and SRD-06.2, each a derivative restatement of the linked owning rules; no mechanic, number or classification was changed. No other repository's SRD draft is retained.
+
+**OD-26 expansion and Phase 6 synchronization (2026-12-18):** SRD-09 through SRD-11 provide authorized generic reference tables, equipment classes and record layouts. The current eleven-section draft is reconciled to the frozen owning rules within those approved boundaries; final extraction, rights review and release are separate obligations.
 
 Version 0.1 is superseded, not retained as a second rules reference. Its provenance is the prior tabletop commit linked above and the [original source](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/Development/Licensing/BLACKBOX-SRD.md). This revision does not change the frozen game rules.
 
@@ -68,7 +70,7 @@ General skills: underlying base floor(governing attribute Base/2). Add learned p
 - INT: Forensics, Research, Electronics, Mechanics, Computing, Science, Communications, Medicine, Construction, Agriculture, Animal Husbandry, Resource Management.
 - PRE: Persuasion, Intimidation, Leadership, Deception.
 
-Task target = underlying learned skill + floor(effective applicable attribute/2) − floor(default governing Base/2) + highest applicable competency bonus + difficulty + assistance + distinct modifiers − applicable adaptation deficit. Respect the penalty order in SRD-01 and clamp 1–99. Raw checks use full effective attribute, not learned skill or competency bonus. Choose by task, not higher available number.
+Task target = underlying learned skill + floor(effective applicable attribute/2) − floor(default governing Base/2) + highest applicable competency bonus + difficulty + assistance + distinct modifiers − applicable adaptation deficit. Respect the penalty order in SRD-01 and clamp 1–99. Raw checks use full effective attribute, not learned skill or competency bonus. Choose by task, not higher available number. Under OD-27, mechanical bypass uses Mechanics; Streetwise applies only to a genuinely separate task in its ordinary scope.
 
 ## SRD-03 Character creation and advancement
 
@@ -146,9 +148,9 @@ Chases: use the range bands. Each consequential round quarry and pursuer make on
 
 Ammunition and reloading: Standard mode uses one abstract ammunition use per firing encounter with no reload bookkeeping. Advanced and Simulation track loads: ordinary attack 1, Press 3 (spent even on a miss), Suppress 6, bow or crossbow attack 1 projectile. A weapon that cannot spend the loads an action needs cannot take that action; a reload never exceeds capacity or loads held. Reload cost by feed: magazine in reach, movement allowance; loose magazine, main action; cylinder, main action (movement with a matching accessory); tubular or internal, main action up to capacity; break-action or single, movement allowance; belt box, main action; single charge, two main actions; crossbow, main action. A relevant critical failure may jam or empty a weapon, costing a main action to clear; it is not automatic breakage.
 
-Press and Suppress (only for weapons tagged for them): Press is declared before a ranged attack, gives +10 to that single check and still allows one defense reaction and, on a hit, one harm roll; no extra attacks or harm dice. Suppress replaces the attack: one Firearms check at ordinary difficulty establishes covering pressure over a feasible area until the shooter's next turn; exposed characters there take −10 to attacks; no automatic harm, free attack, lost reaction or separate stress roll. A support-weapon Suppress may cover up to the near band; other weapons cover one engaged band, doorway, corridor or window.
+Press and Suppress (only for weapons tagged for them): Press is declared before a ranged attack, gives +10 to that single check and still allows one defense reaction and, on a hit, one harm roll; no extra attacks or harm dice. Suppress replaces the attack: one Firearms check at ordinary difficulty establishes covering pressure on success over a feasible area until the shooter's next turn; exposed characters there take −10 to attacks; no automatic harm, free attack, lost reaction or separate stress roll. A support-weapon Suppress may cover up to the near band; other weapons cover one engaged band, doorway, corridor or window.
 
-Area effects: record profile (Low–Extreme or none), reach (Contained = origin's engaged band; Wide = engaged and near; Massive = engaged, near and far) and rider. Place the origin (a thrown or launched device needs one Athletics or Firearms check; failure shifts it one band, critical failure to a worse spot). Roll one D20 once plus profile for the effect total. Each character in reach makes one DEX evasion D100 as a reaction (partial cover +10, substantial +20 here; complete obstruction means unaffected). Strong or better: no harm; standard: half the effect total rounded down; failure: full total; critical failure: full total and the GM may add a condition. Each band beyond the origin lowers the profile one step (Low becomes none) before halving. Subtract armor once where it protects; no degree bonus. Witnessing a large effect is a distinct pressure event (intensity 10 or 20, GM declared).
+Area effects: record profile (Low–Extreme or none), reach (Contained = origin's engaged band; Wide = engaged and near; Massive = engaged, near and far) and rider. Place the origin (a thrown or launched device needs one Athletics or Firearms check; failure shifts it one band, critical failure to a worse spot). Timed effects trigger at the start of the placer’s next turn; instant effects trigger when placed. Movement may be spent before a timed trigger. Roll one D20 once plus profile for the effect total. Each character in reach makes one DEX evasion D100 as a reaction (partial cover +10, substantial +20 here; complete obstruction means unaffected). Strong or better: no harm; standard: half the effect total rounded down; failure: full total; critical failure: full total and the GM may add a condition. Each band beyond the origin lowers the profile one step (Low becomes none) before halving. Subtract armor once where it protects; no degree bonus. Witnessing a large effect is a distinct pressure event (intensity 10 or 20, GM declared).
 
 ## SRD-06 Conditions
 
@@ -176,7 +178,7 @@ A condition is a short-lived state with a fixed effect, a cause and an end. Appl
 | Blinded | Sight tasks infeasible; attacks need a known position and take −30; ranged attacks beyond near infeasible | Source sets duration; flash effects last until the end of the character's second turn after exposure |
 | Deafened | Hearing tasks infeasible; −10 to sound-based PER; spoken orders only if seen | Source sets duration |
 | Dazed | −10 to all checks and no reaction | End of the character's next turn |
-| Burning | At each of the character's turns one Moderate-profile D20 environmental harm roll, no degree bonus; armor only if it protects against fire and heat | Main action to put out: routine with water, sand or smothering cloth in reach, otherwise one standard Athletics check |
+| Burning | At the start of each of the character's turns one Moderate-profile D20 environmental harm roll, no degree bonus; armor only if it protects against fire and heat | Main action to put out: routine with water, sand or smothering cloth in reach, otherwise one standard Athletics check |
 | Held and restrained | As SRD-05.1 | As SRD-05.1 |
 | Suppressed | −10 to attacks | Until the shooter's next turn |
 | Exhausted | Zero stamina blocks strenuous activity | As recovery rules |
@@ -187,9 +189,9 @@ A condition is a short-lived state with a fixed effect, a cause and an end. Appl
 
 Sources: [F13](../../Rules%20and%20Mechanics/Injuries%20and%20Recovery.md#falls-and-environmental-harm-d20-conversion).
 
-Falls use one D20 environmental harm roll with no degree bonus. Vertical drop in metres, lower bound included:
+Falls normally use one D20 environmental harm roll with no degree bonus; follow the exceptional branches in the table before rolling. Vertical drop in metres, lower bound included:
 
-Use the fall table when a character, creature or object drops a measured vertical distance. Roll the one D20 environmental harm roll, add the profile for the band, and add any situational harm the band names; there is no degree bonus. Compute penetrating harm and injury severity from the harm and injury tables in SRD-09 exactly as for an attack, with armor applied only if it genuinely protects against the harm. Poison, toxins and illness use the interval procedure after the table: one CON resistance check per interval, with the same D20 harm on a failure. Example: a character falls 6 m, which is the High band. The D20 shows 7, so base harm is 2; with the High adjustment of +2 the harm is 4, a severe injury (−20). If the character first makes an Athletics check to affect the landing and succeeds, the profile drops to Moderate and the harm is 2 + 1 = 3, a moderate injury (−10).
+Use the fall table when a character, creature or object drops a measured vertical distance. Roll the one D20 environmental harm roll, add the profile for the band, and add any situational harm the band names; there is no degree bonus. Compute penetrating harm and injury severity from the harm and injury tables in SRD-09 exactly as for an attack, with armor applied only if it genuinely protects against the harm. Poison, toxins and illness use the interval procedure after the table: one CON resistance check per interval, with the D20 environmental harm resolved by the resistance outcomes below. Example: a character falls 6 m, which is the High band. The D20 shows 7, so base harm is 2; with the High adjustment of +2 the harm is 4, a severe injury (−20). If the character first makes an Athletics check to affect the landing and succeeds, the profile drops to Moderate and the harm is 2 + 1 = 3, a moderate injury (−10).
 
 | Vertical drop | Harm profile | Situational harm |
 |---|---|---|
@@ -202,7 +204,7 @@ Use the fall table when a character, creature or object drops a measured vertica
 
 An aware character able to affect the landing may make one Athletics check; success lowers the profile one step. Soft surfaces or real fall protection may reduce harm; ordinary combat armor does not mitigate a fall; do not stack the same mitigation twice.
 
-Poison, toxins and illness: define route, onset, potency (Low–Extreme), intervals or duration and treatment. Each consequential interval make one D100 CON resistance check: strong or better, no harm; standard, half of one D20 environmental harm result rounded down; failure, the full result; critical failure a serious complication but no extra interval. No degree bonus; armor only if it protects against the exposure. A toxin may instead impose a defined functional condition or stamina effect, not both by default. A qualified Medicine check with supplies may stop or reduce further effects without restoring HP. Extreme exposure at zero HP causes instability. Persistent illness uses the ordinary condition and recovery framework.
+Poison, toxins and illness: define route, onset, potency (Low–Extreme), intervals or duration and treatment. Each consequential interval make one D100 CON resistance check: strong or better, no harm; standard, half of one D20 environmental harm result rounded down; failure, the full result; critical failure, the full result and a possible serious complication, but no extra interval. No degree bonus; armor only if it protects against the exposure. A toxin may instead impose a defined functional condition or stamina effect, not both by default. A qualified Medicine check with supplies may stop or reduce further effects without restoring HP. Extreme or explicitly life-threatening exposure at zero HP causes instability. Persistent illness uses the ordinary condition and recovery framework.
 
 ## SRD-07 Generic world procedures
 
@@ -212,8 +214,8 @@ Sources: [F15 Investigation](../../Rules%20and%20Mechanics/Investigation.md), [F
 - Social: separate trust, reputation, affiliation, obligations and actual authority. Success achieves feasible declared outcome, never mind control or hidden truth. Scoped standing −10 to +10, starts 0; evidenced events ±1/2/3 for minor/significant/major, GM adjudicated once, not a default modifier.
 - Inventory: record ID, owner, custodian, location, quantity/unit, condition, access. Transfer subtracts from source and adds to destination once; reservations reduce available stock, not physical stock. No negative stock; Standard counts items, Advanced/Simulation track mass/load. Count carried containers and contents once. F17A controls Athletics adjustment and load bands.
 - Trade: quote quantity × unit price with explicit fees; verify accepted means, funds, stock and consent; transfer once or not at all. No universal exchange rate. Record both barter legs; no generic forced equivalence.
-- Travel: route distance, feasible speed, stops, terrain, access and hazards; use actual elapsed time, no mandatory per-mile check. F19 owns speeds/exertion; declare consequential exposure interval before resolving hazards.
-- Resources: opening + received + produced − consumed − lost − transferred; validate units and nonnegative balances. Record shortages and apply owning deprivation procedure, not an invented automatic injury rate.
+- Travel: route distance, feasible speed, stops, terrain, access and hazards; use actual elapsed time, no mandatory per-mile check. F19 owns speeds/exertion; declare warning, feasible avoidance, profile and consequential exposure interval before resolving hazards. Use routine avoidance without a roll, or a relevant D100 avoidance check or ongoing internal exposure resistance, not both for the same event. Stop when clear and record the next review on the campaign clock.
+- Resources: opening + received + produced − consumed − lost − transferred; validate units and nonnegative balances. Record food and water shortages separately from stock and apply the owning deprivation procedure, not an invented automatic injury rate. When switching from Advanced/Simulation to Standard, preserve open fractional shortage counters, next review, protected stamina loss and supply history; continue fractional accounting for both categories until both counters clear. Then activate Standard immediately, with its first counted day at the next eligible review; if both counters were already zero, activate Standard at the switch. Returning to Advanced/Simulation cancels the pending switch. Do not round balances, repeat a review or charge for the switch; outstanding stamina loss recovers normally.
 - Projects: declare inputs, tools, capacity, prerequisites, labor and minimum elapsed duration, assessment and failure outcomes. Reserve inputs; consume at declared stages; credit labor once; progress min(1,credited labor/required labor). Completion requires all gates, not hours alone. One consequential D100 when uncertain, routine work without roll; quality/rework follows owning F21 procedure. Named recipe, material and specific construction tables excluded.
 - Facilities: installed capacity is not actual service; approved framework capacity=min(installed, staffing-supported, input-supported); delivered=min(demand,capacity). The detailed F22F defaults remain Proposed. Track staffing, inputs and access; shortages may reduce service to zero.
 - World events: one clock, distinct event IDs, prerequisites, approved effects, before/after and visibility; resolve due events once before advancing. Block/reschedule unmet prerequisites; no automatic forced transition or collapse.
@@ -273,7 +275,7 @@ Classify the penetrating harm from the harm roll before it is clamped to current
 
 For effective target T (1–99): critical success 1%; exceptional max(0, floor(T/5)−1)%; strong max(0, floor(T/2)−max(1, floor(T/5)))%; standard T−max(1, floor(T/2))%; ordinary failure 99−T%; critical failure 1%.
 
-These tables show how often each success category occurs for an effective target T (after the final 1–99 clamp) and how contested checks resolve. Use them to set difficulty, to judge how risky a plan is, or to check that a procedure behaves as intended; they do not change how a check is made. The first table gives the percentage of each category on a single check; the second gives the result of two opposed checks, where the higher category wins, then the larger margin, ties keep the status quo, and both failing means neither action succeeds. Example: at T = 60 a check is a critical success 1%, exceptional 11%, strong 18%, standard 30%, and fails 39%, so it succeeds 60% of the time. Two characters opposing each other at 50 and 50 each win 37.25% of the time, tie on success 0.5% of the time, and both fail 25% of the time.
+These tables show how often each success category occurs for an effective target T (after the final 1–99 clamp) and how contested checks resolve. Use them to set difficulty, to judge how risky a plan is, or to check that a procedure behaves as intended; they do not change how a check is made. The first table gives the percentage of each category on a single check; the second gives the result of two opposed checks, where the higher category wins, then the larger margin, ties keep the status quo, and both failing means neither action succeeds. Example: at T = 60 a check is a critical success 1%, exceptional 11%, strong 18%, standard 30%, ordinary failure 39%, and critical failure 1%, so it succeeds 60% of the time. Two characters opposing each other at 50 and 50 each win 37.25% of the time, tie on success 0.5% of the time, and both fail 25% of the time.
 
 | T | Critical success | Exceptional | Strong | Standard | Failure | Critical failure |
 |---:|---:|---:|---:|---:|---:|---:|
@@ -336,7 +338,7 @@ Use the stress tables when the GM declares a distinct pressure event. Choose the
 | Pressured | max(1, P) | −10 |
 | Overwhelmed | max(1, min(100, P+25)) | −20 |
 
-Recovery: safe quiet hour −5; eight hours of adequate sleep −20 instead; supportive interaction −5 more, once per day. None during acute threat. Stress is 0–100.
+Recovery: safe quiet hour −5; eight hours of adequate sleep −20 instead; successful consensual supportive interaction −5 more, once per day (see SRD-06). None during acute threat. Stress is 0–100.
 
 ### Range bands and cover
 
@@ -415,16 +417,16 @@ Find the weapon's class and use its profile in the harm roll in SRD-09. Handling
 | Class | Profile | Handling |
 |---|---|---|
 | Unarmed | Low | None |
-| Improvised object | Low; Moderate if solid, heavy and hard | One hand unless the object is large |
+| Improvised object | Low; Moderate if solid, heavy and hard | One hand unless the equipment record states otherwise |
 | Light hand weapon | Moderate | One hand |
-| Heavy hand weapon | High | Often two hands |
+| Heavy hand weapon | High | One hand unless the equipment record states otherwise |
 | Thrown object | Low; Moderate for a thrown blade or hatchet | One hand |
 | Bow or crossbow | High | Two hands |
 | Handgun | High | One hand |
 | Submachine gun, personal-defense weapon, light rifle | High | Two hands |
 | Rifle, heavy rifle, shotgun, muzzleloader, support weapon | Extreme | Two hands |
 
-A specific entry may override its class default only where the equipment record says so.
+A specific entry may override its class default only where the equipment record says so. A Heavy-tagged weapon takes its stated extra modifier unless braced; bracing costs the movement allowance and lasts until the user moves.
 
 ### Range-band modifiers by weapon class
 
@@ -462,12 +464,14 @@ Standard mode does not count shots; use one abstract ammunition use per firing e
 |---|---|
 | Magazine, in reach | Movement allowance |
 | Magazine, loading loose | Main action |
-| Cylinder | Main action |
+| Cylinder | Main action; movement allowance with a matching reload accessory |
 | Tubular or internal | Main action, up to capacity |
 | Break-action or single | Movement allowance |
 | Belt box | Main action |
 | Single charge | Two main actions |
 | Crossbow | Main action |
+
+In Advanced and Simulation, record each bow or crossbow projectile’s location and condition (F12A). Serviceable (0) and Worn (1) are usable without penalty; Damaged (2) cannot be used until repaired, and Destroyed (3) is unusable. Mark the fired projectile in field after the ordinary attack. After the encounter, recover it only if accessible; a visible reachable projectile requires no check, uncertain retrieval uses an existing applicable check. Mark unavailable projectiles unrecovered, not automatically destroyed. Soft, hard and extreme fictional impacts worsen condition by 0, 1 or 2 tiers respectively, capped at 3. Only recovered usable projectiles return to available stock; no automatic breakage check or extra attack. Existing F21 repair may restore one tier if feasible; no fixed repair difficulty or cost is introduced and destroyed projectiles are not automatically repairable. Standard remains abstract.
 
 ### Armor
 
@@ -502,7 +506,7 @@ A vehicle is described by its Hull, Hull armor, speed class and cover. Use the c
 | Farm tractor | 16 | 2 | Slow | Open |
 | Small boat | 4 | 0 | Slow | Open |
 
-Hull states: at half Hull or less the vehicle is damaged (−10 to Vehicle Operation); at zero Hull it is disabled and coasts to a stop within the round, ending a chase. Hull recovers only through repair. A vehicle two or more speed classes faster than another keeps or breaks contact without rolling.
+Hull states: at half Hull or less the vehicle is damaged (−10 to Vehicle Operation); at zero Hull it is disabled and coasts to a stop within the round, ending a chase. Hull recovers only through repair. Use the feasible current speed classes declared before contact; a vehicle two or more speed classes faster than another keeps or breaks contact without rolling. Damage does not automatically change speed class, and Hull damage alone does not automatically harm occupants.
 
 Collisions: roll one D20 for the whole collision; each vehicle takes the profile for its current speed class against its Hull, minus Hull armor. A sideswipe or same-direction ram uses one class lower (minimum Low). If one Hull exceeds the other by 6 or more, the smaller takes one profile step more and the larger one step less. Occupants take the same result, one profile step lower in an enclosed vehicle. Worn armor does not mitigate a collision; there is no evasion check and no degree bonus.
 
@@ -579,12 +583,12 @@ Record each pressure event with its intensity, the WIL check result and the stre
 
 ### Minor NPC and NPC group record
 
-A minor NPC takes one hit and is out of the fight; a group of identical minor NPCs is run as one participant. Record the group's size, kit, lead skill and the conditions under which the GM may let it flee or surrender. Named or important characters use a full character record.
+A minor NPC uses the Novice tier and is taken out of the conflict by any hit causing at least 1 harm after protection; this does not necessarily mean death. Do not track the minor NPC’s HP. This simplified record is usable in every preset. Under the optional NPC group procedure, 2–8 identical minor NPCs act as one participant. Record the group's size, kit, lead skill and the conditions under which the GM may let it flee or surrender. Important characters use a full character record.
 
 | Field | Content |
 |---|---|
 | ID and role | Archetype, role in the encounter |
-| Tier | Minor, standard, hardened or leader |
+| Tier | Novice, Competent or Expert; distinguish minor from full record |
 | Group size | Current and starting size |
 | Attributes and derived | As the character record |
 | Lead skill | Skill and target |
@@ -608,7 +612,7 @@ Record the attributes and derived values the creature or threat needs, its harm 
 
 ### Illness record
 
-Record each illness with its potency, route, contagion difficulty, incubation, intervals and count, effect, treatment and prevention. Each interval uses one CON resistance check and the D20 environmental harm from the poison and illness procedure.
+Record each illness with its potency, route, contagion difficulty, incubation, intervals and count, effect, treatment and prevention. Each consequential interval uses one CON resistance check and the applicable effect from SRD-06.2; for harm use its complete resistance ladder (including half harm on a standard success), with no automatic extra interval.
 
 | Field | Content |
 |---|---|
