@@ -270,9 +270,24 @@ Sorted by earliest stated year, not inferred exact date. This is a navigation in
 | 9 December 2026 | UN report on human rights in Ukraine — REAL | [BP26-R22](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r22) |
 | 14 December 2026 | Cindrix tests transferable service records — FICTIONAL, working history | [BP26-F02](../Core/2026-HISTORICAL-BRIDGE.md#bp26-f02); [GM companion](2026-HISTORICAL-BRIDGE-GM.md#bp26-f02-gm) |
 | 17 December 2026 | UN briefing on the Middle East — REAL | [BP26-R23](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r23) |
-| 2027 January–October | Orion verification becomes a continuing controversy — FICTIONAL, future working history | [BP27-F07](2026-HISTORICAL-BRIDGE-GM.md#bp27-f07) |
-| 2027 March–September | Inland freight dispute spreads unevenly — FICTIONAL, future working history | [BP27-F03](2026-HISTORICAL-BRIDGE-GM.md#bp27-f03) |
-| 2027 April–November | Second Pacific training cycle — FICTIONAL, future working history | [BP27-F05](2026-HISTORICAL-BRIDGE-GM.md#bp27-f05) |
+| 2027 January–October | Orion verification becomes a continuing controversy — FICTIONAL, working history | [BP27-F07](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f07); [GM companion](2027-HISTORICAL-BRIDGE-GM.md#bp27-f07-gm) |
+| 2027 8 February | Northern lake districts winter interruption — FICTIONAL, working history | [BP27-F10](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f10) |
+| 2027 March–September | Inland freight dispute spreads unevenly — FICTIONAL, working history | [BP27-F03](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f03) |
+| 2027 23 March | Gridline changes its installer partnerships — FICTIONAL, working history | [BP27-F11](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f11) |
+| 2027 April–November | Second Pacific training cycle — FICTIONAL, working history | [BP27-F05](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f05) |
+| 2027 16 May | West African coastal storage expansion — FICTIONAL, working history | [BP27-F12](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f12) |
+| 2027 12 June | Cindrix regional operating reorganization — FICTIONAL, working history | [BP27-F13](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f13) |
+| 2027 7 July | Vantrell restructures a regional freight investment — FICTIONAL, working history | [BP27-F14](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f14) |
+| 2027 August | Central Atlantic food transport and market dispute — FICTIONAL, working history | [BP27-F15](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f15) |
+| 2027 9 September | Veydran consolidates its diagnostics service program — FICTIONAL, working history | [BP27-F16](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f16) |
+| 2027 18 September | Rural tool and seed distribution partnerships — FICTIONAL, working history | [BP27-F17](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f17) |
+| 2027 October | Coastal storms and port recovery — FICTIONAL, working history | [BP27-F18](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f18) |
+| 2027 Autumn | Restricted continuity responsibility review — FICTIONAL, working history, GM-only | [BP27-F24](2027-HISTORICAL-BRIDGE-GM.md#bp27-f24) |
+| 2027 26 October | CircuitPoint independent repair businesses expand — FICTIONAL, working history | [BP27-F19](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f19) |
+| 2027 14 November | Northreach revises regional contract administration — FICTIONAL, working history | [BP27-F20](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f20); [GM companion](2027-HISTORICAL-BRIDGE-GM.md#bp27-f20-gm) |
+| 2027 2 December | Freshfield expands local buying arrangements — FICTIONAL, working history | [BP27-F21](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f21) |
+| 2027 December | Regional skills fairs and repair education — FICTIONAL, working history | [BP27-F22](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f22) |
+| 2027 (month unestablished) | Heritage Ranch charter discussions — FICTIONAL, approved dispute; local public account | [BP27-F23](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f23); [GM companion](2027-HISTORICAL-BRIDGE-GM.md#bp27-f23-gm) |
 | 2028 February–October | Partial freight settlement and lasting regional disparities — FICTIONAL, future working history | [BP28-F03](2026-HISTORICAL-BRIDGE-GM.md#bp28-f03) |
 | 2028 May–December | Independent Pacific network matures — FICTIONAL, future working history | [BP28-F05](2026-HISTORICAL-BRIDGE-GM.md#bp28-f05) |
 | 2028 June–November | Partial Orion records settlement — FICTIONAL, future working history | [BP28-F07](2026-HISTORICAL-BRIDGE-GM.md#bp28-f07) |
@@ -1131,7 +1146,7 @@ Direct source comparison confirms all 21 regional and 78 settlement identifiers,
 
 ## Final verification and exceptions (Block 9E)
 
-At the preceding verification checkpoint, the unified index contained 325 dated table references, sorted by starting year. On 19 December 2026, the initial 25 linked BP26 milestones were added as a separate annual continuation. The owner's revised 23% fictional target expanded that tranche to 39 linked 2026 milestones, plus six dated 2027–2028 stages of three continuing fictional arcs (future working history). These supplement rather than replace the January 2026 baseline. All 99 formation records match approved sources. The index is not exhaustive extraction of narrative dates and does not assert semantic event deduplication. Open exceptions: repository-wide corporate rename scan; era-relative wording; independent atlas workbook verification; Core duplicate Part VIII heading and cross-reference review; detailed facility and boundary worldbuilding. No blanket canon approval or player-publication clearance is implied.
+At the preceding verification checkpoint, the unified index contained 325 dated table references, sorted by starting year. On 19 December 2026, the initial 25 linked BP26 milestones were added as a separate annual continuation. The owner's revised 23% fictional target expanded that tranche to 39 linked 2026 milestones, plus six dated 2027–2028 stages of three continuing fictional arcs. The 2027 annual development now owns the first three stages, supplemented by 13 new public working events, the existing approved Heritage charter dispute and one restricted working event; the three 2028 stages remain future working history. These supplement rather than replace the January 2026 baseline. All 99 formation records match approved sources. The index is not exhaustive extraction of narrative dates and does not assert semantic event deduplication. Open exceptions: repository-wide corporate rename scan; era-relative wording; independent atlas workbook verification; Core duplicate Part VIII heading and cross-reference review; detailed facility and boundary worldbuilding. No blanket canon approval or player-publication clearance is implied.
 
 ## H03 — Cape Breakwater political reconciliation
 

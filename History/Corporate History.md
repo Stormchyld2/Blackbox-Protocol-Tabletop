@@ -2,6 +2,8 @@
 
 Corporate history. Each entry keeps its own status. Details the history does not state are open for the GM.
 
+Dated public continuations: [2026 historical bridge](Core/2026-HISTORICAL-BRIDGE.md) and [2027 corporate changes](Core/2027-HISTORICAL-BRIDGE.md#the-corporate-landscape-at-year-end). The annual records own new working historical events; identities and established governance remain controlled by the original corporate dossiers.
+
 ---
 
 Source: [History/Core/05-CORPORATE-HISTORY.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/c7802a998b21f92d883dadb69f96e56fb7d1db89/History/Core/05-CORPORATE-HISTORY.md) · blob `cdcbed63cf74de7288bf55aa66efeb91828559c2`.

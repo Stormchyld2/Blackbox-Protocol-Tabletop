@@ -1,0 +1,48 @@
+# 2027 — Historical Bridge: GM Companion
+
+**GM ONLY — BEGIN**
+
+**Status:** New specifics are working original history for Jay's review. The established governance and approved conditional-era histories retain authority; no new mechanics, operational capabilities, blanket canon approval or release authorization.
+
+[Public 2027 chronology](../Core/2027-HISTORICAL-BRIDGE.md) owns public events. [GM Secret History](BLACKBOX-PROTOCOL-GM-SECRET-HISTORY.md), [corporate continuity matrix](CORPORATE-CONTINUITY-MATRIX.md), [05D institute and ownership history](05D-HALDEN-FAMILY-OWNERSHIP-AND-INSTITUTE-FACTIONS-GM.md), and [Heritage history](HERITAGE-RANCH-AND-SETTLEMENT-THREE-ERA-HISTORY.md) control approved context and disclosure.
+
+<a id="bp27-f07-gm"></a>
+## BP27-F07 — Orion: separate institutional reviews, January–October
+
+Behind the scenes, authorized reviewers from distinct institutions retain different views on whether the surviving records can support a definitive institutional lineage. The disagreement strengthens the divide between advocates of reconciliation and advocates of narrower review without creating a new governing body. As ordinary claims are corrected, a few institutional reviewers conclude that certain discrepancies concern documentation rather than wrongdoing; other discrepancies are left unresolved. The Halden Institute's competing tendencies continue to differ over the significance of incomplete accounts. No new public disclosure, classified program activation, current capability, finding about Continuity Zero, or hidden central command is established.
+
+<a id="bp27-f24"></a>
+## BP27-F24 — Autumn: restricted continuity responsibility review
+
+Separate fictional continuity-related offices revisit their own inherited obligations in response to business reorganizations and contract succession. One group argues for retaining centralized records so lawful responsibilities can be audited consistently; others prefer independent records held by the institutions that own the responsibilities. A second dispute concerns the cost of keeping redundant facilities staffed when normal business conditions do not justify them. The review yields limited administrative recommendations, not shared executive authority, a new program or transfer of government power. Several participating offices improve custody of their own records; others defer changes pending clarification of their contractual responsibilities. The Halden Institute remains advisory and legally separate from Cindrix and the government. This develops the approved AF institutional history, preserving the existing compartmentalization and fragmentary authority. No real agency is assigned new classified conduct. Source: [HW-07 GM history](HW-07-INSTITUTIONAL-AUTONOMY-FRAGMENTATION-GM.md).
+
+<a id="bp27-f20-gm"></a>
+## BP27-F20 — Northreach internal disagreement
+
+Within the existing independent company, Andrew Whitaker favors broader regional decision-making to reduce delays when Ottawa cannot promptly resolve a commercial issue. Michael Bellerose argues that preserving reliable common governance is central to fair treatment of clients and employees. Sébastien Desjardins emphasizes accountable records and common standards of professional responsibility. The three differ over the extent of delegation, not the existence of the company. The 2027 arrangement retains Ottawa oversight and does not change approved founder or successor identities, exact ownership, appointments or assets. The [Northreach history](Corporate%20History%20GM%20Companion.md) governs the later conditional separation. Axiom is not founded here; neither a future departure nor the immediate trigger is forced.
+
+<a id="bp27-f23-gm"></a>
+## BP27-F23 — Heritage charter dispute (existing approved event)
+
+The [Heritage three-era history](HERITAGE-RANCH-AND-SETTLEMENT-THREE-ERA-HISTORY.md) already adopts the 2027 charter dispute: Nathan and Rebecca favor a formal covenant tying residence, work, schooling and security obligations more closely to membership, while Elias favors a simpler voluntary association. Preserve the approved 2028 succession, unspecified immediate trigger, 2029 renaming and 2030 code separately. The public 2027 account reports only the local charter discussion without disclosing future consequences or restricted details. This document does not replace the historical source, assign a month to the dispute, or establish the exact covenant.
+
+## Corporate continuity: implications for 2031 and 2046
+
+This is causal planning, not a schedule of inevitable corporate failures. The existing corporate matrix describes default 2051 outcomes; Signal Lost begins in 2031 and Dead Zone in 2046. The 2027 changes make the later defaults credible without treating them as foregone events or defining all regions alike.
+
+| 2027 working change | Plausible Signal Lost development | Why Dead Zone becomes viable / limits |
+|---|---|---|
+| Cindrix regional administrative delegation and route changes | Affected branches may increasingly concentrate stock, staff and transport locally as centralized coordination becomes difficult | A reduced corporate network could preserve actual relationships, skills and records; legal ownership, surviving divisions and routes remain unresolved |
+| Vantrell portfolio restructuring | Some financed regional businesses might survive by contracting their operations while wider holdings become untenable | A regional holding company needs actual viable assets, employees and trade; prior investment is not blanket title or coercive authority |
+| Veydran field-service consolidation and Vitalis distribution contracts | Selected regional centers may consolidate staff and maintain limited services | Viable medical organizations require qualified people, appropriate equipment, supplies and local governance; no automatic treatment, pharmaceutical supply or preassigned new successor |
+| Northreach regional administrative delegation | Existing offices may possess enough business capacity to operate independently if a later approved split scenario is used | Northreach and conditional Axiom survival are easier to understand, but the split, assets and appointments occur under later history only |
+| Gridline installer relationships, CircuitPoint independent repair shops | Local contractors and shops may sustain equipment despite interruption to national supplies | Practical ownership and retained skills support local utility or repair enterprises; the original company must not be conflated with new operators |
+| Ironfield and Harvest & Homestead regional service and producer agreements; Freshfield direct buying | Independent regional suppliers, growers and store workers can gradually adapt as long-distance fulfillment falters | Reduced supplier businesses or local grocers can have credible economic origins; no exact new brand, legal succession, branch or settlement assigned |
+| Independent Pacific exchanges, West African cooperative and skills fairs | Local civil society can retain expertise, suppliers and institutions even without corporate support | Some schools, workshops, clinics, farms and local trade persist or reconstitute; no universal failed-state narrative |
+| Freight and weather disruptions, Orion dispute, Heritage charter controversy | Uneven service, ongoing attempts to restore ordinary life, disputed authority and records | Multiple local histories may result, including recovery; Heritage's later approved trajectory remains distinct |
+
+### Remaining corporate development through 2028–2030
+
+Implement more specific changes in later annual histories where useful, including selected regional facilities, asset sale or lease histories, retained skills and contracts, and business exits. Consult the approved matrix for which institutions should contract, fragment or dissolve in its later default: Halden Institute, Ridgeline, Redline, Sentinel, Blackgate, Aegis Zero, Haven Home, Meridian Foodservice Supply, Motorway Direct, OfficePoint and Stride Athletics all still require appropriate dated development if relevant. Names, ownership, exact localities and supplier ancestry are not established merely by appearing in this list. Do not preempt the 2031 era threshold with premature universal failure or take possession of assets as proof of corporate succession. No new organization, equipment catalogue change, ability rule, numerical resource model or publication permission is implied.
+
+**GM ONLY — END**

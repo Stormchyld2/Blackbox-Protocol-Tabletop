@@ -43,3 +43,7 @@ Do not assume legal succession from former employment, possession of property, s
 ## Development and publication
 
 This matrix governs subsequent historical drafting, not mechanical rules, stock availability or mandatory campaign events. Reconcile the corporate guide and era histories as detailed records are approved. Preserve public/GM disclosure boundaries; do not publish this cross-era planning document wholesale. Core public histories must not reveal later outcomes. Exact separation dates, leadership succession, regional reach and division-level outcomes remain unresolved. See Global Stress Doctrine and the approved corporate dossiers.
+
+## 2027 annual development extension — owner direction, 19 December 2026
+
+Jay directs concrete corporate evolution starting in 2027 to support plausible Dead Zone conditions. See the [2027 GM companion](2027-HISTORICAL-BRIDGE-GM.md#corporate-continuity-implications-for-2031-and-2046) for the 2027 decisions, their potential later implications, and still-open corporate development. The [public 2027 history](../Core/2027-HISTORICAL-BRIDGE.md#the-corporate-landscape-at-year-end) owns dated working public events. None of the approved default outcomes in the table above is changed or made inevitable. Parent ownership, independent businesses, existing appointments, exact successor identities, local timing, actual asset title and lawful authority remain distinct. No new supplier genealogy is inferred.
