@@ -604,3 +604,26 @@ Jay explicitly directed formal closure of Package 2 after the OD-30 verification
 ## OD-31 — Package 3 owner-approved working dispositions (2026-12-18)
 
 Jay explicitly directed Package 3 completion using Atlas's recommendations for approval and player/GM facing classification, plus portable mechanics in Cindrix. Bounded freeze exception: F13A and F28A optional off in every preset, F14A GM intensity guidance, F20A case procedure and existing twelve fictional GM defaults (optional epidemic clock), F12C existing GM optional simplifications and force clashes, 36 NPC archetypes as provisional GM defaults, six human threat templates from PR #3 (head `eee1d2d69b064ea8080fbd8101b35980f5f61051`) with GM-02A and F16 corrections. No new mass combat, morale roll, sanity, named canon event, price or gear values. Reconcile recovery target escalation, optional activation, existing disease treatment and resistance bounds; physical GM separation for F14A, F20A profiles and F12C. SRD extracts only generic player-facing procedure; no named tables; Cindrix receives universal rules, not Blackbox threat groups. All calibration pending F36. Prior pending statements superseded only within this scope. Rev5 Provisional; freeze ACTIVE; revision 2026-12-18. No public release. Package 3 closure requires explicit owner authorization after verification. Separate authorized comparative review follows; no unrelated Proposed item approved.
+
+
+## OD-32 — Bounded external functional comparison (2026-12-18)
+
+Jay separately directed a comparative review of D&D, Call of Cthulhu and Cyberpunk RED to fill useful missing mechanics, using existing Cindrix/Blackbox design. Public evidence: [D&D SRD 5.2.1](https://www.dndbeyond.com/srd), [Call of Cthulhu 7e Quick-Start](https://www.chaosium.com/content/FreePDFs/CoC/CHA23131%20Call%20of%20Cthulhu%207th%20Edition%20Quick-Start%20Rules.pdf), [BRP ORC Content Document](https://www.chaosium.com/content/orclicense/BasicRoleplaying-ORC-Content-Document.pdf) (related universal engine, not CoC-specific SRD), [Cyberpunk RED Easy Mode publisher coverage](https://rtalsoriangames.com/2022/06/25/free-rpg-day-2022/), [publisher chase supplement](https://rtalsoriangames.com/2024/05/17/cyberpunk-red-alert-may-2024-dlc-hot-pursuit-chase-rules-for-cyberpunk-red/). This is a bounded functional comparison of public references, not a full paid corebook line-by-line audit or reuse of their rules text. No license or IP imported.
+
+| Function considered | Disposition and existing or amended authority |
+|---|---|
+| Core resolution, opposition, retry, assistance, skill growth | R01–R06/F10; covered, no new die or advancement |
+| Personal history and occupational roles | F07/F08, no mandatory class, no borrowed character options |
+| Social access, reputation, resources | F16/F17/F18, OD-30 recognition/offer; no alternate wealth stat |
+| Investigation and clues | F15, no duplicate clue mechanism |
+| Combat, defense, injury, condition, mortality | F11/F12/F13, OD-31; retain no hit locations or aimed shots |
+| Chase and vehicle operation | Explicit F12 chase section, F12B and F19E; covered |
+| Exposure, fatigue, suffocation, travel, exploration | F13/F19/F20; covered; no real thresholds |
+| Encounter budgeting and GM creatures | GM-02A/GM-05A, OD-30; coverage working, F36 pending |
+| Psychology / resource mitigation | F14 and optional F28A (OD-31); sanity deliberately excluded |
+| Hidden hazards and sensory access | F15/F19C and R01 already supplied components but lacked a unified hidden-hazard and sensory procedure. OD-32 adds F19C.1 and R01 clarification, no new dice or numeric calibration. |
+| Moving injured companions | Existing F11 interactions and F17 load cover components, no explicit coordinated passenger procedure found in checked owners; OD-32 adds F11A application of existing actions and thresholds. |
+| Succession and retirement | F07A §§3.2–3.4 already drafted but Proposed; OD-32 approves existing working framework with documented F10 training, no other aging or identity proposal approved. |
+| Genre- or setting-specific systems | Magic, supernatural species, classes, cyberware, setting networks, mythos powers, mass combat and sanity not universal additions; leave intentional omissions and future modules intact. |
+
+Blackbox and Cindrix receive the portable procedures in existing owning rules; SRD generic derivations only. Evidence and exact commits in Development Log. F36 required; freeze ACTIVE, Rev5 Provisional; rule revision 2026-12-18. No release, approval of other Proposed material or certification that the full commercial corebooks were assessed.

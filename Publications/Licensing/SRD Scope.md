@@ -72,3 +72,8 @@ Owner authorized all recommended Package 2 new working procedures in order 2A–
 ## OD-31 — Package 3 generic extraction boundary
 
 OD-31 owner authorization: SRD-06.4 generic optional lingering injury, SRD-06.5 generic fictional illness case, SRD-08.2 optional Resolve. Exclude named disease profiles, NPC archetype records, Blackbox threat groups, GM pressure examples and detailed optional force clashes from public SRD extraction; GM-only subject files remain source authority. F36 required; no automatic activation, license or release.
+
+
+## OD-32 — Comparative functional additions
+
+SRD-06.6 assisted movement, SRD-07.11 abstract hidden hazards and sensory access, SRD-08.3 character succession/retirement. Existing D100, F11, F12, F13, F15, F17 and F19 authority preserved. No source-specific benchmark wording, game IP, named hazard designs, genre modules or new dice. F36 and release gates remain open.

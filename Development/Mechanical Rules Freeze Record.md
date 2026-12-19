@@ -137,3 +137,8 @@ Explicit owner-authorized new generic rules GM-02A, GM-05A, F16B, F15D, F14B (op
 ## OD-31 — Package 3 bounded freeze exception (2026-12-18)
 
 See [Development Register](Development%20Register.md#od-31--package-3-owner-approved-working-dispositions-2026-12-18). Approved only F13A, F28A, F14A, F20A, F12C and the named NPC/threat working defaults, source/derivative reconciliation and audience separation. Existing numerical calibration otherwise retained, F36 pending. Freeze ACTIVE; Rev5 Provisional; rules revision 2026-12-18. No release or wider scope.
+
+
+## OD-32 — Comparative functional rules exception (2026-12-18)
+
+Owner-authorized bounded universal additions: F19C.1 abstract hidden hazards, R01 sensory access, F11A assisted movement, F07A §§3.2–3.4 successor/retirement working approval. Reuse existing resolution, actions, condition, travel, load and training; no new pools, dice, genre mechanics or changes to approved values. See [Development Register](Development%20Register.md#od-32--bounded-external-functional-comparison-2026-12-18). F36 pending, freeze ACTIVE, Rev5 Provisional. No release.
