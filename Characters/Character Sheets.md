@@ -177,3 +177,7 @@ The original December 6 Quick Start five-page forms and December 3 table tracker
 Rev5 printed values were desk-checked against the rules on 2026-12-13 (skills, derived formulas, slot and CDR thresholds, load bands, deprivation thresholds, starting funds, language ceilings) with no discrepancy found. Phase 3 (2026-12-14) recalculated all 17 pregenerated sheets with no arithmetic discrepancy. Rev5 is the accepted baseline. Formatted Rev5 pregenerated sheets are deferred to publication production (D-P3-02). Later: physical print and human paper-play validation. No generator, application code or software infrastructure is part of these printable assets.
 
 Rev5 pages 1 to 5 were read against the active rules again on 2026-12-17 (Phase 5 reconciliation), including the water and food counters, load bands, Athletics bonuses, starting funds, language ceilings, slot thresholds and adaptation milestones: no discrepancy. Rev5 stays Provisional and unchanged.
+
+## Owner confirmation — 2026-12-19
+
+**Rev5: confirmed and ready for publication preparation.** See [owner decision](../Development/Development%20Register.md#character-sheet-rev5--owner-confirmation-2026-12-19). Earlier provisional sheet-status statements are superseded by this decision; optional Resolve remains provisional. No new mandatory fields or layout changes authorized. Physical print testing, final styling and PDF production remain separate. The existing DOCX is unchanged pending production-label editing.
