@@ -1,7 +1,7 @@
 # 2027 — A Changing World
 
 **Audience:** Public historical events, knowable at or after their dates, subject to local knowledge.  
-**Status:** Original fictional history authorized for development by Jay, 19 December 2026; new specific events are working history for owner review. The Heritage charter dispute is previously approved historical direction, with a limited public account below.  
+**Status:** Original fictional history authorized for development by Jay, 19 December 2026; the 41 global and Blackbox developments in the owner-approved expansion (BP27-F25–F65) are approved 19 December 2026. Earlier specific corporate and regional working events retain their individual status; the Heritage charter dispute is previously approved historical direction, with a limited public account below.  
 **Preceding history:** [2026 historical bridge](2026-HISTORICAL-BRIDGE.md). 
 
 ## The year in context
@@ -138,6 +138,227 @@ Continuity: [owning historical context](../Reference/GLOBAL-HISTORY-PROGRAM.md).
 **FICTIONAL — existing approved charter dispute; public account | Heritage Ranch, fictional Texas community.** Residents discuss a written community covenant and what it would mean for residence, work, schooling and security responsibilities. Some see formal rules as protection for families and continuity of community services; others prefer the founder's emphasis on voluntary participation and question whether stricter membership conditions would limit the ability to leave. The controversy is local knowledge where residents and witnesses discuss it; it is not automatically nationally known. Heritage Ranch retains its existing name and legal status in 2027. No succession trigger, leadership change, territorial claim or subsequent result is established by this public account.
 
 Continuity: [owning historical context](../Shared/02A-PEOPLE-AND-PLACES-OF-HISTORY.md#heritage-ranch-texas).
+
+## Owner-approved global historical expansion — 19 December 2026
+
+The following 41 events (BP27-F25 through BP27-F65) are approved fictional history. They supplement, rather than replace, the preceding detailed chronology. Date ranges identify the duration of the developments; for any campaign or player publication, reveal only the developments and results knowable by its date. Multi-year entries record their onset and overall span, not a guarantee of success in every locality. Related regional and corporate records retain their own classifications. Blackbox operates in its approved humanitarian, disaster-response, civil-protection and continuity role under participating authorities; the public accounts do not disclose restricted annexes, intelligence or procedures. See [Blackbox Security Force — Organization and Mission](../../Worldbuilding/Blackbox%20Security%20Force%20%E2%80%94%20Organization%20and%20Mission.md).
+
+### Economic, industrial and corporate
+
+<a id="bp27-f25"></a>
+#### BP27-F25 — January–June 2027: International Economic Stabilization
+
+**FICTIONAL — approved | Global.** Several major economies experience modest recovery as inflation eases and international supply chains stabilize. Investment increases in manufacturing, infrastructure and energy production.
+
+<a id="bp27-f26"></a>
+#### BP27-F26 — February 2027–December 2029: European Industrial Renewal Initiative
+
+**FICTIONAL — approved | Europe.** European governments introduce coordinated incentives to expand domestic manufacturing, pharmaceutical production and strategic material processing, reducing dependence on overseas suppliers.
+
+<a id="bp27-f27"></a>
+#### BP27-F27 — March 2027–June 2030: Vantrell Group Expansion
+
+**FICTIONAL — approved | North America.** The corporation begins expanding its industrial and infrastructure interests through acquisitions, strategic partnerships and long-term government contracts. The specific July regional freight investment is separately recorded in BP27-F14; expansion establishes no ownership of unrelated companies.
+
+<a id="bp27-f28"></a>
+#### BP27-F28 — April 2027–November 2029: Continental Infrastructure Development
+
+**FICTIONAL — approved | Africa.** Regional governments and international investors expand electrical generation, transportation corridors and agricultural distribution networks across parts of Africa.
+
+<a id="bp27-f29"></a>
+#### BP27-F29 — April–September 2027: Pacific Maritime Agreement
+
+**FICTIONAL — approved | Asia-Pacific.** Regional governments negotiate and establish agreements concerning commercial shipping, maritime security and emergency coordination. Territorial disputes remain unresolved.
+
+<a id="bp27-f30"></a>
+#### BP27-F30 — May 2027–December 2030: Distributed Energy Expansion
+
+**FICTIONAL — approved | Global.** Investment in localized power generation, battery storage and independent microgrids accelerates, particularly in rural communities, industrial facilities and critical infrastructure.
+
+<a id="bp27-f31"></a>
+#### BP27-F31 — June 2027–October 2029: Agricultural Modernization
+
+**FICTIONAL — approved | South America.** Agricultural producers expand precision farming, regional seed production, water management and decentralized food-processing facilities.
+
+<a id="bp27-f32"></a>
+#### BP27-F32 — June 2027–December 2030: Regional Water Security Initiative
+
+**FICTIONAL — approved | Middle East.** Participating governments increase investment in desalination, wastewater reclamation and agricultural water conservation.
+
+<a id="bp27-f33"></a>
+#### BP27-F33 — July–December 2027: Industrial Automation Expansion
+
+**FICTIONAL — approved | Global.** Advances in robotics, artificial intelligence and automated logistics improve productivity while creating significant workforce displacement and political debate.
+
+<a id="bp27-f34"></a>
+#### BP27-F34 — August–November 2027: Corporate Research Restructuring
+
+**FICTIONAL — approved | North America and Europe.** Major private research organizations begin consolidating laboratories, manufacturing facilities and intellectual property portfolios.
+
+<a id="bp27-f35"></a>
+#### BP27-F35 — September 2027–December 2030: Critical Infrastructure Modernization
+
+**FICTIONAL — approved | Global.** Governments and private operators begin upgrading telecommunications, electrical distribution and emergency communications systems.
+
+<a id="bp27-f36"></a>
+#### BP27-F36 — October–December 2027: Strategic Resource Competition
+
+**FICTIONAL — approved | Global.** Competition over critical minerals, semiconductor materials and advanced manufacturing components intensifies, prompting additional trade agreements and domestic stockpiling programs.
+
+### Geopolitical
+
+<a id="bp27-f37"></a>
+#### BP27-F37 — February–October 2027: Eastern European Security Negotiations
+
+**FICTIONAL — approved | Europe and Eurasia.** Diplomatic negotiations produce limited agreements concerning border security, commercial transit and military transparency. Although tensions ease in some areas, several territorial and political disputes remain unresolved.
+
+<a id="bp27-f38"></a>
+#### BP27-F38 — March 2027–August 2029: Strategic Economic Realignment
+
+**FICTIONAL — approved | Global.** Several nations renegotiate international trade relationships, prioritizing regional partnerships and domestic economic security. Established alliances remain intact but become increasingly divided over economic policy.
+
+<a id="bp27-f39"></a>
+#### BP27-F39 — May–November 2027: Maritime Jurisdiction Disputes
+
+**FICTIONAL — approved | South China Sea.** Competing territorial claims lead to diplomatic confrontations, temporary commercial shipping restrictions and increased regional military expenditures. International mediation prevents a wider confrontation.
+
+<a id="bp27-f40"></a>
+#### BP27-F40 — July 2027–December 2028: Regional Security Cooperation
+
+**FICTIONAL — approved | Africa.** Several African governments expand joint border security, humanitarian assistance and peacekeeping arrangements in response to political instability and population displacement.
+
+<a id="bp27-f41"></a>
+#### BP27-F41 — September–December 2027: International Digital Sovereignty Debate
+
+**FICTIONAL — approved | Global.** Governments introduce competing proposals concerning data ownership, international information exchange and jurisdiction over privately operated digital infrastructure.
+
+### Scientific and medical
+
+<a id="bp27-f42"></a>
+#### BP27-F42 — January 2027–December 2029: Advanced Medical Manufacturing Programmes
+
+**FICTIONAL — approved | Global.** Public and private research institutions expand development of synthetic pharmaceuticals, automated diagnostic systems and regional medical manufacturing capabilities.
+
+<a id="bp27-f43"></a>
+#### BP27-F43 — March 2027–June 2028: Next-Generation Energy Storage Trials
+
+**FICTIONAL — approved | North America and Europe.** Several research programmes demonstrate improvements in battery longevity, industrial energy storage and charging efficiency. Commercial adoption remains limited by manufacturing costs.
+
+<a id="bp27-f44"></a>
+#### BP27-F44 — April–October 2027: Antimicrobial Resistance Research Initiative
+
+**FICTIONAL — approved | Global.** International medical organizations expand disease surveillance and research into treatment-resistant infections. Participating governments increase funding for alternative treatments and diagnostic technologies.
+
+<a id="bp27-f45"></a>
+#### BP27-F45 — June 2027–November 2029: Autonomous Scientific Research Expansion
+
+**FICTIONAL — approved | Asia, Europe and North America.** Universities and commercial laboratories increasingly employ automated experimentation, computational modelling and artificial intelligence to accelerate scientific research.
+
+<a id="bp27-f46"></a>
+#### BP27-F46 — August–December 2027: Space Weather Observation Expansion
+
+**FICTIONAL — approved | Global.** International scientific agencies expand monitoring capabilities following a period of heightened solar activity and intermittent disruptions to satellite communications.
+
+<a id="bp27-f47"></a>
+#### BP27-F47 — October 2027–December 2030: Resilient Agricultural Research
+
+**FICTIONAL — approved | Global.** Researchers develop crop varieties better suited to drought, temperature extremes and changing growing conditions. Several varieties enter regional agricultural trials.
+
+### Environmental
+
+<a id="bp27-f48"></a>
+#### BP27-F48 — February–August 2027: Amazon Basin Drought
+
+**FICTIONAL — approved | South America.** Prolonged dry conditions affect river transportation, hydroelectric generation and agricultural production. Emergency conservation measures are introduced in several affected regions.
+
+<a id="bp27-f49"></a>
+#### BP27-F49 — May–September 2027: Severe Weather and Wildfire Season
+
+**FICTIONAL — approved | North America.** Extended periods of extreme heat, wildfires and severe storms place pressure on emergency services, insurance providers and regional infrastructure.
+
+<a id="bp27-f50"></a>
+#### BP27-F50 — June 2027–October 2028: Monsoon Recovery and Flood Mitigation
+
+**FICTIONAL — approved | South and Southeast Asia.** Extensive seasonal flooding prompts major reconstruction programmes, improvements to drainage systems and changes to regional development policies.
+
+<a id="bp27-f51"></a>
+#### BP27-F51 — 2027–2029: Arctic Commercial Expansion
+
+**FICTIONAL — approved | Arctic.** Changing seasonal ice conditions encourage increased commercial shipping, resource exploration and scientific activity. Environmental organizations raise concerns about ecological damage and emergency response capabilities.
+
+<a id="bp27-f52"></a>
+#### BP27-F52 — August–November 2027: Regional Water and Agricultural Emergency
+
+**FICTIONAL — approved | Mediterranean.** Persistent drought and unusually high temperatures reduce agricultural output and increase competition for municipal and agricultural water supplies.
+
+### Social and cultural
+
+<a id="bp27-f53"></a>
+#### BP27-F53 — February 2027–December 2029: Workforce Transition Movement
+
+**FICTIONAL — approved | Global.** Governments, universities and private employers establish retraining programmes in response to increasing industrial automation and changing employment requirements.
+
+<a id="bp27-f54"></a>
+#### BP27-F54 — April–November 2027: Cost-of-Living Demonstrations
+
+**FICTIONAL — approved | North America and Europe.** Public demonstrations over housing affordability, employment security and household expenses occur in several major cities despite broader economic improvements.
+
+<a id="bp27-f55"></a>
+#### BP27-F55 — May 2027–December 2030: Community Resilience Movement
+
+**FICTIONAL — approved | Global.** Local organizations increasingly promote community agriculture, emergency preparedness, repair skills, independent energy production and mutual assistance.
+
+<a id="bp27-f56"></a>
+#### BP27-F56 — June–December 2027: Digital Privacy and Identity Movement
+
+**FICTIONAL — approved | Global.** Public concern over biometric identification, automated decision-making and commercial data collection encourages development of privacy-focused services and civil advocacy organizations.
+
+<a id="bp27-f57"></a>
+#### BP27-F57 — July 2027–December 2029: Vocational Education Revival
+
+**FICTIONAL — approved | Global.** Growing demand for skilled trades encourages renewed investment in apprenticeships, technical schools and practical education programmes. The regional fairs in BP27-F22 are a distinct local example.
+
+<a id="bp27-f58"></a>
+#### BP27-F58 — September–December 2027: International Cultural Exchange Expansion
+
+**FICTIONAL — approved | Global.** Universities, cultural organizations and entertainment industries expand international exchange programmes, reflecting renewed optimism in several recovering economies.
+
+### Blackbox Security Force and continuity operations
+
+<a id="bp27-f59"></a>
+#### BP27-F59 — February–May 2027: Regional Continuity Exercise
+
+**FICTIONAL — approved | Eastern Europe.** Participating governments conduct a multinational emergency exercise with Blackbox personnel, including intergovernmental communication, authentication and continuity of authority under authorized arrangements.
+
+<a id="bp27-f60"></a>
+#### BP27-F60 — April 2027–September 2028: Humanitarian Corridor Security Operations
+
+**FICTIONAL — approved | East Africa.** Blackbox Security Force personnel support humanitarian shipments, medical facilities and infrastructure reconstruction under regional government authorization, including protective security where required.
+
+<a id="bp27-f61"></a>
+#### BP27-F61 — May–October 2027: Pacific Maritime Security Deployment
+
+**FICTIONAL — approved | Southeast Asia.** Blackbox Security Force personnel support commercial maritime protection, port security and emergency coordination in participating jurisdictions.
+
+<a id="bp27-f62"></a>
+#### BP27-F62 — June–October 2027: Monsoon Emergency Response
+
+**FICTIONAL — approved | South and Southeast Asia.** Following severe flooding, participating authorities use Blackbox continuity procedures to coordinate emergency communications, authenticate relief personnel and maintain administrative continuity. Blackbox assistance complements local emergency response.
+
+<a id="bp27-f63"></a>
+#### BP27-F63 — August 2027–December 2029: Continuity Systems Modernization
+
+**FICTIONAL — approved | North America and Europe.** Participating institutions review and modernize existing Blackbox continuity implementation procedures to accommodate emerging communications technology and changing infrastructure requirements. Public accounts describe the institutional modernization without disclosing restricted procedural details.
+
+<a id="bp27-f64"></a>
+#### BP27-F64 — September–November 2027: Emergency Logistics Assistance
+
+**FICTIONAL — approved | Mediterranean.** Blackbox Security Force personnel assist authorized agencies with protection and distribution of essential supplies during regional water and agricultural emergencies.
+
+<a id="bp27-f65"></a>
+#### BP27-F65 — October–December 2027: Continuity Oversight Debate
+
+**FICTIONAL — approved | Global.** Legislative bodies and civil advocacy organizations raise questions concerning emergency authorization procedures, private security contractors, institutional accountability and jurisdiction during multinational emergencies.
 
 ## The corporate landscape at year end
 

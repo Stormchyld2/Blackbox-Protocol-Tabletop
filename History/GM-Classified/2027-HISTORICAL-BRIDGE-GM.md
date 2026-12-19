@@ -45,4 +45,28 @@ This is causal planning, not a schedule of inevitable corporate failures. The ex
 
 Implement more specific changes in later annual histories where useful, including selected regional facilities, asset sale or lease histories, retained skills and contracts, and business exits. Consult the approved matrix for which institutions should contract, fragment or dissolve in its later default: Halden Institute, Ridgeline, Redline, Sentinel, Blackgate, Aegis Zero, Haven Home, Meridian Foodservice Supply, Motorway Direct, OfficePoint and Stride Athletics all still require appropriate dated development if relevant. Names, ownership, exact localities and supplier ancestry are not established merely by appearing in this list. Do not preempt the 2031 era threshold with premature universal failure or take possession of assets as proof of corporate succession. No new organization, equipment catalogue change, ability rule, numerical resource model or publication permission is implied.
 
+## Approved historical direction: Blackbox foothold and onset of Signal Lost
+
+**Owner-approved direction, 19 December 2026.** The seven public Blackbox entries BP27-F59–F65 implement the Force's humanitarian and continuity mission in the wider approved 2027 chronology. For BP27-F59, BP27-F62 and BP27-F63, the authorized arrangements include applicable Blackbox Protocol procedures; the public narrative may describe participation and observed assistance but does not reveal the contents of restricted procedures, annexes, origins, contractor relationships or classified assignments. The Force is not a sovereign military or universal command authority. The existing GM-only field operations standard and restricted histories retain their authority.
+
+<a id="bp-pre-sl-foothold"></a>
+### Multi-year Blackbox historical spine (approved direction; detailed events still to be written)
+
+| Period | Approved historical milestone or direction |
+|---|---|
+| 2027 | Expansion of the Blackbox Security Force's authorized international disaster response, humanitarian assistance, infrastructure protection and civil-protection presence, reflected in the seven approved public events. |
+| 2027–2029 | Wider institutional adoption of applicable Blackbox Protocol arrangements among participating governments, emergency services, corporations and infrastructure operators; development of regional response centers, medical support, communications, logistics depots and equipment reserves where justified. |
+| 2028–2029 | Operational deployment and integration of the in-world Blackbox OS within participating organizations; it supports emergency operations and coordination. |
+| 2029–2030 | Blackbox OS becomes more broadly accessible to civilian populations in participating jurisdictions for emergency communications, public information and access to essential services. |
+| 2030–2031 | Increasing and overlapping emergencies create greater demand for Blackbox personnel, facilities, communications and continuity systems. Their resources and effectiveness vary by region and assignment. |
+
+The direction fixes a meaningful pre-Signal Lost foothold and the broad OS progression, not particular sites, ranks, force establishments, access tiers, release dates, universal public adoption or a new operational authority. The detailed annual histories for 2028–2031 will own specific dated developments once reviewed. The in-world OS is separate from the Protocol, the Force and any predictive AI; no new AI designation chronology, autonomy change or causal role is approved through this record.
+
+<a id="bp-pre-sl-trajectory"></a>
+### Approved historical framing, 2027–2031
+
+2027 combines genuine recovery, economic and scientific progress, emerging stresses and social change. Continued modernization and geopolitical and institutional pressures characterize 2028; uneven regional crises and divergent national responses become more pronounced in 2029. During 2030–2031, overlapping pressures begin to create the persistent disruption experienced in Signal Lost. Some jurisdictions and institutions remain functional and efforts at recovery continue. **Signal Lost is the collapse in progress**, beginning in 2031; Dead Zone is the later period of survival, adaptation and reconstruction (2046 baseline). Core is history only, not a playable era.
+
+Geopolitical, economic, technological, environmental, biological, corporate, social and natural developments are independent plausible avenues to instability; none is a confirmed cause, necessary trigger or inevitable sequence. Not every event contributes to the collapse. No sole actor or definitive explanation is established, including for the GM. The onset period does not imply an already-completed collapse or supersede the established era boundaries. Dates of the multi-year public programmes are not advance player knowledge of their results. Public and classified history remain separate.
+
 **GM ONLY — END**
