@@ -231,6 +231,31 @@ Sorted by earliest stated year, not inferred exact date. This is a navigation in
 | 2026 | Elias remains founder; Nathan organizes security; Rebecca administers teaching and membership — Established | Notable historical people — public biographical chronology |
 | 2026 | Institute remains active; separate Holdings, Cindrix and institute governance — Adopted working canon | Corporate history — Halden family and Cindrix leadership (Block 6B) |
 | 2026 | Fragmented institutional lineage; no single controlling actor | Established GM foundations |
+| 1 January 2026 | Bulgaria enters the euro area — REAL | [BP26-R01](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r01) |
+| 3–5 January 2026 | Venezuela and the sovereignty debate — REAL | [BP26-R02](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r02) |
+| 17 January 2026 | High seas biodiversity treaty takes effect — REAL | [BP26-R03](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r03) |
+| 17 January 2026 | EU–Mercosur interim trade agreement — REAL | [BP26-R04](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r04) |
+| 6–22 February 2026 | Milano Cortina winter sporting calendar — REAL | [BP26-R05](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r05) |
+| 15 February 2026 | Africa Water Vision 2063 — REAL | [BP26-R06](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r06) |
+| 18–19 February 2026 | India AI summit — REAL | [BP26-R07](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r07) |
+| 28 February onward 2026 | Middle East conflict and global economic pressure — REAL | [BP26-R08](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r08) |
+| 1–10 April 2026 | Artemis II — REAL | [BP26-R09](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r09) |
+| 8 May 2026 | 48th ASEAN Summit — REAL | [BP26-R10](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r10) |
+| 22 May 2026 | Nuclear non-proliferation review ends without consensus — REAL | [BP26-R11](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r11) |
+| May 2026 | Updated antimicrobial resistance action plan — REAL | [BP26-R12](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r12) |
+| June–19 July 2026 | FIFA World Cup — REAL | [BP26-R13](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r13) |
+| August 2026 | Atlantic Skills and Supply Network: mutual training pilot — FICTIONAL, working history | [BP26-F01](../Core/2026-HISTORICAL-BRIDGE.md#bp26-f01) |
+| 31 August–3 September 2026 | 55th Pacific Islands Forum — REAL | [BP26-R14](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r14) |
+| 13 October 2026 | IMF global economic outlook — REAL | [BP26-R15](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r15) |
+| 16 October 2026 | Sudan humanitarian and diplomatic crisis — REAL | [BP26-R16](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r16) |
+| 19 October 2026 | Biodiversity COP17 — REAL | [BP26-R17](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r17) |
+| 3 November 2026 | Global internet access estimate — REAL | [BP26-R18](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r18) |
+| November 2026 | Climate conference and provisional climate assessment — REAL | [BP26-R19](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r19) |
+| 15–17 November 2026 | 49th ASEAN Summit and chairmanship handover — REAL | [BP26-R20](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r20) |
+| 8–10 December 2026 | UN Water Conference — REAL | [BP26-R21](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r21) |
+| 9 December 2026 | UN report on human rights in Ukraine — REAL | [BP26-R22](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r22) |
+| 14 December 2026 | Cindrix tests transferable service records — FICTIONAL, working history | [BP26-F02](../Core/2026-HISTORICAL-BRIDGE.md#bp26-f02); [GM companion](2026-HISTORICAL-BRIDGE-GM.md#bp26-f02-gm) |
+| 17 December 2026 | UN briefing on the Middle East — REAL | [BP26-R23](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r23) |
 | 2029 | Heritage Ranch — Entrance renamed The Heritage Settlement — Established | Historical locations — dated site development |
 | 2031 | Settlement offers relief under the emergency argument; protected dependency begins — Intermittent outages and shortages — **Signal Lost begins.** Failures become frequent; institutions expect recovery | Expanded chronology (source table) |
 | 2031–2033 | I. The Strain — Failures become frequent and then persistent. Institutions still function and still promise recovery. | Six overlapping phases (proposed labels and default trajectory) |
@@ -1086,7 +1111,7 @@ Direct source comparison confirms all 21 regional and 78 settlement identifiers,
 
 ## Final verification and exceptions (Block 9E)
 
-Unified index contains 325 dated table references, sorted by starting year. All 99 formation records match approved sources. The index is not exhaustive extraction of narrative dates and does not assert semantic event deduplication. Open exceptions: repository-wide corporate rename scan; era-relative wording; independent atlas workbook verification; Core duplicate Part VIII heading and cross-reference review; detailed facility and boundary worldbuilding. No blanket canon approval or player-publication clearance is implied.
+At the preceding verification checkpoint, the unified index contained 325 dated table references, sorted by starting year. On 19 December 2026, the 25 linked BP26 milestones were added as a separate annual continuation; these entries supplement rather than replace the January 2026 baseline. All 99 formation records match approved sources. The index is not exhaustive extraction of narrative dates and does not assert semantic event deduplication. Open exceptions: repository-wide corporate rename scan; era-relative wording; independent atlas workbook verification; Core duplicate Part VIII heading and cross-reference review; detailed facility and boundary worldbuilding. No blanket canon approval or player-publication clearance is implied.
 
 ## H03 — Cape Breakwater political reconciliation
 

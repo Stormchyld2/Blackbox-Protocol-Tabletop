@@ -10,6 +10,8 @@ A living alternate Earth needs histories of its own, not simply a chronological 
 - 2001–2010: security, diplomacy, development, civil society, trade and institutional reform.
 - 2011–2019: new alliances, public controversies, technical standards, social movements and economic consequences.
 - 2020–January 2026: emergency responses, rivalries, successes, public memory and contemporary regional conditions.
+- Remainder of 2026: [2026 historical bridge](../Core/2026-HISTORICAL-BRIDGE.md), approximately 92% real and 8% original fictional expansion, preserving the January baseline and documented real events; source cutoff and working story status explicitly recorded.
+- 2027–2030: owner-authorized original fictional historical development in chronological order, starting from the 2026 bridge and reconciling existing approved dates, people, institutions, and diverse local conditions with the 2031 Signal Lost starting setting. No predetermined global collapse, disclosure change, or mechanical change.
 - 2031 onward: separate Signal Lost and Dead Zone records, default trajectories not compulsory outcomes.
 
 ## Regional atlas work packages (HW-08/09/15)
