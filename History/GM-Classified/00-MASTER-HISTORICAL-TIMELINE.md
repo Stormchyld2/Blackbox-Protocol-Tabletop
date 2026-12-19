@@ -238,24 +238,44 @@ Sorted by earliest stated year, not inferred exact date. This is a navigation in
 | 6–22 February 2026 | Milano Cortina winter sporting calendar — REAL | [BP26-R05](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r05) |
 | 15 February 2026 | Africa Water Vision 2063 — REAL | [BP26-R06](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r06) |
 | 18–19 February 2026 | India AI summit — REAL | [BP26-R07](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r07) |
+| 24 February 2026 | Inland Freight Recovery Dispute begins — FICTIONAL, working history | [BP26-F03](../Core/2026-HISTORICAL-BRIDGE.md#bp26-f03) |
 | 28 February onward 2026 | Middle East conflict and global economic pressure — REAL | [BP26-R08](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r08) |
+| 18 March 2026 | Veydran regional diagnostics access trial — FICTIONAL, working history | [BP26-F04](../Core/2026-HISTORICAL-BRIDGE.md#bp26-f04) |
 | 1–10 April 2026 | Artemis II — REAL | [BP26-R09](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r09) |
+| 27 April 2026 | Pacific Municipal Service Partnership expands practical exchanges — FICTIONAL, working history | [BP26-F05](../Core/2026-HISTORICAL-BRIDGE.md#bp26-f05) |
+| 7 May 2026 | London local government elections — REAL | [BP26-R24](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r24) |
 | 8 May 2026 | 48th ASEAN Summit — REAL | [BP26-R10](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r10) |
+| 17–22 May 2026 | World Urban Forum in Baku — REAL | [BP26-R25](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r25) |
 | 22 May 2026 | Nuclear non-proliferation review ends without consensus — REAL | [BP26-R11](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r11) |
 | May 2026 | Updated antimicrobial resistance action plan — REAL | [BP26-R12](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r12) |
 | June–19 July 2026 | FIFA World Cup — REAL | [BP26-R13](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r13) |
+| 16 June 2026 | Vantrell's regional infrastructure financing review — FICTIONAL, working history | [BP26-F06](../Core/2026-HISTORICAL-BRIDGE.md#bp26-f06) |
+| 1 July 2026 | North American trade agreement joint review — REAL | [BP26-R26](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r26) |
+| 21 July 2026 | Orion Records Verification Dispute — FICTIONAL, working history | [BP26-F07](../Core/2026-HISTORICAL-BRIDGE.md#bp26-f07); [GM companion](2026-HISTORICAL-BRIDGE-GM.md#bp26-f07-gm) |
+| 2 August 2026 | EU AI Act application milestone — REAL | [BP26-R27](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r27) |
 | August 2026 | Atlantic Skills and Supply Network: mutual training pilot — FICTIONAL, working history | [BP26-F01](../Core/2026-HISTORICAL-BRIDGE.md#bp26-f01) |
+| 30 August 2026 | Roman Space Telescope launch — REAL | [BP26-R28](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r28) |
 | 31 August–3 September 2026 | 55th Pacific Islands Forum — REAL | [BP26-R14](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r14) |
+| 5 September 2026 | Spectrum reaches orbit — REAL | [BP26-R29](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r29) |
+| 6 October 2026 | Coastal cold-chain cooperative opens — FICTIONAL, working history | [BP26-F08](../Core/2026-HISTORICAL-BRIDGE.md#bp26-f08) |
 | 13 October 2026 | IMF global economic outlook — REAL | [BP26-R15](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r15) |
 | 16 October 2026 | Sudan humanitarian and diplomatic crisis — REAL | [BP26-R16](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r16) |
 | 19 October 2026 | Biodiversity COP17 — REAL | [BP26-R17](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r17) |
+| 3 November 2026 | United States general election — REAL | [BP26-R30](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r30) |
 | 3 November 2026 | Global internet access estimate — REAL | [BP26-R18](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r18) |
 | November 2026 | Climate conference and provisional climate assessment — REAL | [BP26-R19](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r19) |
 | 15–17 November 2026 | 49th ASEAN Summit and chairmanship handover — REAL | [BP26-R20](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r20) |
+| 19 November 2026 | CircuitPoint component repair exchange — FICTIONAL, working history | [BP26-F09](../Core/2026-HISTORICAL-BRIDGE.md#bp26-f09) |
 | 8–10 December 2026 | UN Water Conference — REAL | [BP26-R21](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r21) |
 | 9 December 2026 | UN report on human rights in Ukraine — REAL | [BP26-R22](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r22) |
 | 14 December 2026 | Cindrix tests transferable service records — FICTIONAL, working history | [BP26-F02](../Core/2026-HISTORICAL-BRIDGE.md#bp26-f02); [GM companion](2026-HISTORICAL-BRIDGE-GM.md#bp26-f02-gm) |
 | 17 December 2026 | UN briefing on the Middle East — REAL | [BP26-R23](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r23) |
+| 2027 January–October | Orion verification becomes a continuing controversy — FICTIONAL, future working history | [BP27-F07](2026-HISTORICAL-BRIDGE-GM.md#bp27-f07) |
+| 2027 March–September | Inland freight dispute spreads unevenly — FICTIONAL, future working history | [BP27-F03](2026-HISTORICAL-BRIDGE-GM.md#bp27-f03) |
+| 2027 April–November | Second Pacific training cycle — FICTIONAL, future working history | [BP27-F05](2026-HISTORICAL-BRIDGE-GM.md#bp27-f05) |
+| 2028 February–October | Partial freight settlement and lasting regional disparities — FICTIONAL, future working history | [BP28-F03](2026-HISTORICAL-BRIDGE-GM.md#bp28-f03) |
+| 2028 May–December | Independent Pacific network matures — FICTIONAL, future working history | [BP28-F05](2026-HISTORICAL-BRIDGE-GM.md#bp28-f05) |
+| 2028 June–November | Partial Orion records settlement — FICTIONAL, future working history | [BP28-F07](2026-HISTORICAL-BRIDGE-GM.md#bp28-f07) |
 | 2029 | Heritage Ranch — Entrance renamed The Heritage Settlement — Established | Historical locations — dated site development |
 | 2031 | Settlement offers relief under the emergency argument; protected dependency begins — Intermittent outages and shortages — **Signal Lost begins.** Failures become frequent; institutions expect recovery | Expanded chronology (source table) |
 | 2031–2033 | I. The Strain — Failures become frequent and then persistent. Institutions still function and still promise recovery. | Six overlapping phases (proposed labels and default trajectory) |
@@ -1111,7 +1131,7 @@ Direct source comparison confirms all 21 regional and 78 settlement identifiers,
 
 ## Final verification and exceptions (Block 9E)
 
-At the preceding verification checkpoint, the unified index contained 325 dated table references, sorted by starting year. On 19 December 2026, the 25 linked BP26 milestones were added as a separate annual continuation; these entries supplement rather than replace the January 2026 baseline. All 99 formation records match approved sources. The index is not exhaustive extraction of narrative dates and does not assert semantic event deduplication. Open exceptions: repository-wide corporate rename scan; era-relative wording; independent atlas workbook verification; Core duplicate Part VIII heading and cross-reference review; detailed facility and boundary worldbuilding. No blanket canon approval or player-publication clearance is implied.
+At the preceding verification checkpoint, the unified index contained 325 dated table references, sorted by starting year. On 19 December 2026, the initial 25 linked BP26 milestones were added as a separate annual continuation. The owner's revised 23% fictional target expanded that tranche to 39 linked 2026 milestones, plus six dated 2027–2028 stages of three continuing fictional arcs (future working history). These supplement rather than replace the January 2026 baseline. All 99 formation records match approved sources. The index is not exhaustive extraction of narrative dates and does not assert semantic event deduplication. Open exceptions: repository-wide corporate rename scan; era-relative wording; independent atlas workbook verification; Core duplicate Part VIII heading and cross-reference review; detailed facility and boundary worldbuilding. No blanket canon approval or player-publication clearance is implied.
 
 ## H03 — Cape Breakwater political reconciliation
 
