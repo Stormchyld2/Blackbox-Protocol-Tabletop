@@ -12,6 +12,10 @@
 - The three eras use **one shared tabletop rules engine**. Avoid unnecessary duplication or divergent mechanics between books. Each primary game must explain or include what is needed to play without obligating readers to buy the encyclopedia or GM historical companion.
 - Continuity between eras is supported but never required. A group can begin with any independently playable setting.
 
+## Quick Start launch alignment (2026-12-19)
+
+The [Signal Lost Quick Start publication plan](../../Publications/Quick%20Start%20Plan.md) implements this flagship-first direction for the free introductory package. Core is historical context for this launch, not an introductory scenario or required play era. Existing Core assets and the broader approved publishing direction remain preserved. Final manuscripts, release and scenario details are separate decisions.
+
 ## Editorial placement
 
 Shared cross-era campaign and player-experience principles belong in [Shared Campaign Principles](Shared%20Campaign%20Principles.md). Era-specific campaign opportunities belong in [Core](Core.md), [Signal Lost](Signal%20Lost.md), and [Dead Zone](Dead%20Zone.md). Player-facing introductory descriptions should be accessible before detailed character creation; GM-only secrets remain in GM-facing material.

@@ -182,6 +182,8 @@ The original six have **no trained combat specialist**: none lists Close Combat 
 
 ## Quick Start selection context
 
+**Historical Core-launch plan (preserved verbatim below).** The owner-directed [Signal Lost Quick Start plan](../Publications/Quick%20Start%20Plan.md) now controls the launch era, adventure and roster selection. The 2026 Core start, Core pregen selection and QS-Q1 adventure defaults below are historical, not current launch requirements. The two-book free package, six-pregen target, usability and approved-mechanics principles carry forward. No Core material is deleted or reclassified as approved Signal Lost content.
+
 - Player's Quick-Start Handbook and GM Quick-Start Handbook, separate books in one free playtest package. No fixed page limit; completeness and usability govern length.
 
 - Core contemporary 2026 starting setting; no compulsory transition, classified history or later-era spoilers.
