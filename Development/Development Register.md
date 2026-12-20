@@ -689,3 +689,7 @@ Jay approved the 2032–2039 annual historical development, Core as historical b
 ## 2026-12-20 — Owner-authorized annual reconstruction
 
 Jay expressly authorized reconstruction and immediate documentation of missing approved annual history. Public 2032–2038 reconstruction contains 252 individual entries; restricted companion records Northreach/Axiom and Heritage continuity separately. Both are reconstructed descriptions, not verbatim original drafts. 2039 existing recovered record remains in place; exact original wording and any unrecovered detail remain unverified. No mechanics changes.
+
+### Expanded reconstruction — 2026-12-20
+
+Owner directed immediate rebuilding of the short annual records. Added substantive chronological narratives for each year 2032–2039, retaining all 252 individual 2032–2038 entries and existing 2039 tables. This is reconstructed narrative, not authenticated original wording; individual event descriptions remain concise. No new mechanics or definitive collapse cause.
