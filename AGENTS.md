@@ -3,6 +3,7 @@
 ## Authority and scope
 
 - Work only on `main` in `Stormchyld2/Blackbox-Protocol-Tabletop`. The owner approved this source on 2026-12-14. Follow [canon precedence](Canon%20Authority%20Record.md) and the [Development Register](Development/Development%20Register.md). Earlier repositories and branches provide provenance only. Reading, comparing or importing from them or external sources requires explicit owner authorization. Never change original sources or another repository.
+- Jay's explicit approval of proposed material authorizes documenting and committing that approved scope to tabletop `main` without a second approval request. Record the decision in the Development Register, update the owning records, and verify main readback; report any missing source rather than inventing it. Approval is not authorization for unrelated changes or later proposals.
 - Execute only the authorized assignment. A read-only assignment permits no edits, branches, commits or pull requests. Minimize infrastructure. Do not bypass access limits, invent missing content, infer permission or expand the product. Report contradictions and missing dependencies. Stop at the assigned boundary.
 - Preserve the approved lineup and all assets. Manuscripts, Quick Starts, art, layout, website, software, framework work, setting development and extraction require separate authorization. Do not advance automatically.
 
