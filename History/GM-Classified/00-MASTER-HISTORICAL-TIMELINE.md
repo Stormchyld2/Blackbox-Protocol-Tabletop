@@ -231,113 +231,117 @@ Sorted by earliest stated year, not inferred exact date. This is a navigation in
 | 2026 | Elias remains founder; Nathan organizes security; Rebecca administers teaching and membership — Established | Notable historical people — public biographical chronology |
 | 2026 | Institute remains active; separate Holdings, Cindrix and institute governance — Adopted working canon | Corporate history — Halden family and Cindrix leadership (Block 6B) |
 | 2026 | Fragmented institutional lineage; no single controlling actor | Established GM foundations |
-| 1 January 2026 | Bulgaria enters the euro area — REAL | [BP26-R01](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r01) |
-| 3–5 January 2026 | Venezuela and the sovereignty debate — REAL | [BP26-R02](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r02) |
-| 17 January 2026 | High seas biodiversity treaty takes effect — REAL | [BP26-R03](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r03) |
-| 17 January 2026 | EU–Mercosur interim trade agreement — REAL | [BP26-R04](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r04) |
-| 6–22 February 2026 | Milano Cortina winter sporting calendar — REAL | [BP26-R05](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r05) |
-| 15 February 2026 | Africa Water Vision 2063 — REAL | [BP26-R06](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r06) |
-| 18–19 February 2026 | India AI summit — REAL | [BP26-R07](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r07) |
-| 24 February 2026 | Inland Freight Recovery Dispute begins — FICTIONAL, working history | [BP26-F03](../Core/2026-HISTORICAL-BRIDGE.md#bp26-f03) |
-| 28 February onward 2026 | Middle East conflict and global economic pressure — REAL | [BP26-R08](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r08) |
-| 18 March 2026 | Veydran regional diagnostics access trial — FICTIONAL, working history | [BP26-F04](../Core/2026-HISTORICAL-BRIDGE.md#bp26-f04) |
-| 1–10 April 2026 | Artemis II — REAL | [BP26-R09](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r09) |
-| 27 April 2026 | Pacific Municipal Service Partnership expands practical exchanges — FICTIONAL, working history | [BP26-F05](../Core/2026-HISTORICAL-BRIDGE.md#bp26-f05) |
-| 7 May 2026 | London local government elections — REAL | [BP26-R24](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r24) |
-| 8 May 2026 | 48th ASEAN Summit — REAL | [BP26-R10](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r10) |
-| 17–22 May 2026 | World Urban Forum in Baku — REAL | [BP26-R25](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r25) |
-| 22 May 2026 | Nuclear non-proliferation review ends without consensus — REAL | [BP26-R11](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r11) |
-| May 2026 | Updated antimicrobial resistance action plan — REAL | [BP26-R12](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r12) |
-| June–19 July 2026 | FIFA World Cup — REAL | [BP26-R13](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r13) |
-| 16 June 2026 | Vantrell's regional infrastructure financing review — FICTIONAL, working history | [BP26-F06](../Core/2026-HISTORICAL-BRIDGE.md#bp26-f06) |
-| 1 July 2026 | North American trade agreement joint review — REAL | [BP26-R26](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r26) |
-| 21 July 2026 | Orion Records Verification Dispute — FICTIONAL, working history | [BP26-F07](../Core/2026-HISTORICAL-BRIDGE.md#bp26-f07); [GM companion](2026-HISTORICAL-BRIDGE-GM.md#bp26-f07-gm) |
-| 2 August 2026 | EU AI Act application milestone — REAL | [BP26-R27](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r27) |
-| August 2026 | Atlantic Skills and Supply Network: mutual training pilot — FICTIONAL, working history | [BP26-F01](../Core/2026-HISTORICAL-BRIDGE.md#bp26-f01) |
-| 30 August 2026 | Roman Space Telescope launch — REAL | [BP26-R28](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r28) |
-| 31 August–3 September 2026 | 55th Pacific Islands Forum — REAL | [BP26-R14](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r14) |
-| 5 September 2026 | Spectrum reaches orbit — REAL | [BP26-R29](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r29) |
-| 6 October 2026 | Coastal cold-chain cooperative opens — FICTIONAL, working history | [BP26-F08](../Core/2026-HISTORICAL-BRIDGE.md#bp26-f08) |
-| 13 October 2026 | IMF global economic outlook — REAL | [BP26-R15](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r15) |
-| 16 October 2026 | Sudan humanitarian and diplomatic crisis — REAL | [BP26-R16](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r16) |
-| 19 October 2026 | Biodiversity COP17 — REAL | [BP26-R17](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r17) |
-| 3 November 2026 | United States general election — REAL | [BP26-R30](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r30) |
-| 3 November 2026 | Global internet access estimate — REAL | [BP26-R18](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r18) |
-| November 2026 | Climate conference and provisional climate assessment — REAL | [BP26-R19](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r19) |
-| 15–17 November 2026 | 49th ASEAN Summit and chairmanship handover — REAL | [BP26-R20](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r20) |
-| 19 November 2026 | CircuitPoint component repair exchange — FICTIONAL, working history | [BP26-F09](../Core/2026-HISTORICAL-BRIDGE.md#bp26-f09) |
-| 8–10 December 2026 | UN Water Conference — REAL | [BP26-R21](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r21) |
-| 9 December 2026 | UN report on human rights in Ukraine — REAL | [BP26-R22](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r22) |
-| 14 December 2026 | Cindrix tests transferable service records — FICTIONAL, working history | [BP26-F02](../Core/2026-HISTORICAL-BRIDGE.md#bp26-f02); [GM companion](2026-HISTORICAL-BRIDGE-GM.md#bp26-f02-gm) |
-| 17 December 2026 | UN briefing on the Middle East — REAL | [BP26-R23](../Core/2026-HISTORICAL-BRIDGE.md#bp26-r23) |
-| 2027–2029 | Arctic Commercial Expansion (Arctic) — FICTIONAL, approved | [BP27-F51](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f51) |
-| 2027 January–October | Orion verification becomes a continuing controversy — FICTIONAL, working history | [BP27-F07](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f07); [GM companion](2027-HISTORICAL-BRIDGE-GM.md#bp27-f07-gm) |
-| January–June 2027 | International Economic Stabilization (Global) — FICTIONAL, approved | [BP27-F25](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f25) |
-| January 2027–December 2029 | Advanced Medical Manufacturing Programmes (Global) — FICTIONAL, approved | [BP27-F42](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f42) |
-| 2027 8 February | Northern lake districts winter interruption — FICTIONAL, working history | [BP27-F10](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f10) |
-| February 2027–December 2029 | European Industrial Renewal Initiative (Europe) — FICTIONAL, approved | [BP27-F26](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f26) |
-| February–October 2027 | Eastern European Security Negotiations (Europe and Eurasia) — FICTIONAL, approved | [BP27-F37](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f37) |
-| February–August 2027 | Amazon Basin Drought (South America) — FICTIONAL, approved | [BP27-F48](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f48) |
-| February 2027–December 2029 | Workforce Transition Movement (Global) — FICTIONAL, approved | [BP27-F53](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f53) |
-| February–May 2027 | Regional Continuity Exercise (Eastern Europe) — FICTIONAL, approved | [BP27-F59](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f59) |
-| 2027 March–September | Inland freight dispute spreads unevenly — FICTIONAL, working history | [BP27-F03](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f03) |
-| 2027 23 March | Gridline changes its installer partnerships — FICTIONAL, working history | [BP27-F11](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f11) |
-| March 2027–June 2030 | Vantrell Group Expansion (North America) — FICTIONAL, approved | [BP27-F27](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f27) |
-| March 2027–August 2029 | Strategic Economic Realignment (Global) — FICTIONAL, approved | [BP27-F38](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f38) |
-| March 2027–June 2028 | Next-Generation Energy Storage Trials (North America and Europe) — FICTIONAL, approved | [BP27-F43](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f43) |
-| 2027 April–November | Second Pacific training cycle — FICTIONAL, working history | [BP27-F05](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f05) |
-| April 2027–November 2029 | Continental Infrastructure Development (Africa) — FICTIONAL, approved | [BP27-F28](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f28) |
-| April–September 2027 | Pacific Maritime Agreement (Asia-Pacific) — FICTIONAL, approved | [BP27-F29](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f29) |
-| April–October 2027 | Antimicrobial Resistance Research Initiative (Global) — FICTIONAL, approved | [BP27-F44](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f44) |
-| April–November 2027 | Cost-of-Living Demonstrations (North America and Europe) — FICTIONAL, approved | [BP27-F54](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f54) |
-| April 2027–September 2028 | Humanitarian Corridor Security Operations (East Africa) — FICTIONAL, approved | [BP27-F60](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f60) |
-| 2027 16 May | West African coastal storage expansion — FICTIONAL, working history | [BP27-F12](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f12) |
-| May 2027–December 2030 | Distributed Energy Expansion (Global) — FICTIONAL, approved | [BP27-F30](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f30) |
-| May–November 2027 | Maritime Jurisdiction Disputes (South China Sea) — FICTIONAL, approved | [BP27-F39](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f39) |
-| May–September 2027 | Severe Weather and Wildfire Season (North America) — FICTIONAL, approved | [BP27-F49](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f49) |
-| May 2027–December 2030 | Community Resilience Movement (Global) — FICTIONAL, approved | [BP27-F55](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f55) |
-| May–October 2027 | Pacific Maritime Security Deployment (Southeast Asia) — FICTIONAL, approved | [BP27-F61](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f61) |
-| 2027 12 June | Cindrix regional operating reorganization — FICTIONAL, working history | [BP27-F13](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f13) |
-| June 2027–October 2029 | Agricultural Modernization (South America) — FICTIONAL, approved | [BP27-F31](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f31) |
-| June 2027–December 2030 | Regional Water Security Initiative (Middle East) — FICTIONAL, approved | [BP27-F32](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f32) |
-| June 2027–November 2029 | Autonomous Scientific Research Expansion (Asia, Europe and North America) — FICTIONAL, approved | [BP27-F45](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f45) |
-| June 2027–October 2028 | Monsoon Recovery and Flood Mitigation (South and Southeast Asia) — FICTIONAL, approved | [BP27-F50](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f50) |
-| June–December 2027 | Digital Privacy and Identity Movement (Global) — FICTIONAL, approved | [BP27-F56](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f56) |
-| June–October 2027 | Monsoon Emergency Response (South and Southeast Asia) — FICTIONAL, approved | [BP27-F62](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f62) |
-| 2027 7 July | Vantrell restructures a regional freight investment — FICTIONAL, working history | [BP27-F14](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f14) |
-| July–December 2027 | Industrial Automation Expansion (Global) — FICTIONAL, approved | [BP27-F33](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f33) |
-| July 2027–December 2028 | Regional Security Cooperation (Africa) — FICTIONAL, approved | [BP27-F40](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f40) |
-| July 2027–December 2029 | Vocational Education Revival (Global) — FICTIONAL, approved | [BP27-F57](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f57) |
-| 2027 August | Central Atlantic food transport and market dispute — FICTIONAL, working history | [BP27-F15](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f15) |
-| August–November 2027 | Corporate Research Restructuring (North America and Europe) — FICTIONAL, approved | [BP27-F34](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f34) |
-| August–December 2027 | Space Weather Observation Expansion (Global) — FICTIONAL, approved | [BP27-F46](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f46) |
-| August–November 2027 | Regional Water and Agricultural Emergency (Mediterranean) — FICTIONAL, approved | [BP27-F52](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f52) |
-| August 2027–December 2029 | Continuity Systems Modernization (North America and Europe) — FICTIONAL, approved | [BP27-F63](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f63) |
-| 2027 9 September | Veydran consolidates its diagnostics service program — FICTIONAL, working history | [BP27-F16](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f16) |
-| 2027 18 September | Rural tool and seed distribution partnerships — FICTIONAL, working history | [BP27-F17](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f17) |
+| 1 January 2026 | Bulgaria enters the euro area — REAL | [BP26-R01](../Historical%20Bridge%202026-2031.md#bp26-r01) |
+| 3–5 January 2026 | Venezuela and the sovereignty debate — REAL | [BP26-R02](../Historical%20Bridge%202026-2031.md#bp26-r02) |
+| 17 January 2026 | High seas biodiversity treaty takes effect — REAL | [BP26-R03](../Historical%20Bridge%202026-2031.md#bp26-r03) |
+| 17 January 2026 | EU–Mercosur interim trade agreement — REAL | [BP26-R04](../Historical%20Bridge%202026-2031.md#bp26-r04) |
+| 6–22 February 2026 | Milano Cortina winter sporting calendar — REAL | [BP26-R05](../Historical%20Bridge%202026-2031.md#bp26-r05) |
+| 15 February 2026 | Africa Water Vision 2063 — REAL | [BP26-R06](../Historical%20Bridge%202026-2031.md#bp26-r06) |
+| 18–19 February 2026 | India AI summit — REAL | [BP26-R07](../Historical%20Bridge%202026-2031.md#bp26-r07) |
+| 24 February 2026 | Inland Freight Recovery Dispute begins — FICTIONAL, approved | [BP26-F03](../Historical%20Bridge%202026-2031.md#bp26-f03) |
+| 28 February onward 2026 | Middle East conflict and global economic pressure — REAL | [BP26-R08](../Historical%20Bridge%202026-2031.md#bp26-r08) |
+| 18 March 2026 | Veydran regional diagnostics access trial — FICTIONAL, approved | [BP26-F04](../Historical%20Bridge%202026-2031.md#bp26-f04) |
+| 1–10 April 2026 | Artemis II — REAL | [BP26-R09](../Historical%20Bridge%202026-2031.md#bp26-r09) |
+| 27 April 2026 | Pacific Municipal Service Partnership expands practical exchanges — FICTIONAL, approved | [BP26-F05](../Historical%20Bridge%202026-2031.md#bp26-f05) |
+| 7 May 2026 | London local government elections — REAL | [BP26-R24](../Historical%20Bridge%202026-2031.md#bp26-r24) |
+| 8 May 2026 | 48th ASEAN Summit — REAL | [BP26-R10](../Historical%20Bridge%202026-2031.md#bp26-r10) |
+| 17–22 May 2026 | World Urban Forum in Baku — REAL | [BP26-R25](../Historical%20Bridge%202026-2031.md#bp26-r25) |
+| 22 May 2026 | Nuclear non-proliferation review ends without consensus — REAL | [BP26-R11](../Historical%20Bridge%202026-2031.md#bp26-r11) |
+| May 2026 | Updated antimicrobial resistance action plan — REAL | [BP26-R12](../Historical%20Bridge%202026-2031.md#bp26-r12) |
+| June–19 July 2026 | FIFA World Cup — REAL | [BP26-R13](../Historical%20Bridge%202026-2031.md#bp26-r13) |
+| 16 June 2026 | Vantrell's regional infrastructure financing review — FICTIONAL, approved | [BP26-F06](../Historical%20Bridge%202026-2031.md#bp26-f06) |
+| 1 July 2026 | North American trade agreement joint review — REAL | [BP26-R26](../Historical%20Bridge%202026-2031.md#bp26-r26) |
+| 21 July 2026 | Orion Records Verification Dispute — FICTIONAL, approved | [BP26-F07](../Historical%20Bridge%202026-2031.md#bp26-f07); [GM companion](2026-HISTORICAL-BRIDGE-GM.md#bp26-f07-gm) |
+| 2 August 2026 | EU AI Act application milestone — REAL | [BP26-R27](../Historical%20Bridge%202026-2031.md#bp26-r27) |
+| August 2026 | Atlantic Skills and Supply Network: mutual training pilot — FICTIONAL, approved | [BP26-F01](../Historical%20Bridge%202026-2031.md#bp26-f01) |
+| 30 August 2026 | Roman Space Telescope launch — REAL | [BP26-R28](../Historical%20Bridge%202026-2031.md#bp26-r28) |
+| 31 August–3 September 2026 | 55th Pacific Islands Forum — REAL | [BP26-R14](../Historical%20Bridge%202026-2031.md#bp26-r14) |
+| 5 September 2026 | Spectrum reaches orbit — REAL | [BP26-R29](../Historical%20Bridge%202026-2031.md#bp26-r29) |
+| 6 October 2026 | Coastal cold-chain cooperative opens — FICTIONAL, approved | [BP26-F08](../Historical%20Bridge%202026-2031.md#bp26-f08) |
+| 13 October 2026 | IMF global economic outlook — REAL | [BP26-R15](../Historical%20Bridge%202026-2031.md#bp26-r15) |
+| 16 October 2026 | Sudan humanitarian and diplomatic crisis — REAL | [BP26-R16](../Historical%20Bridge%202026-2031.md#bp26-r16) |
+| 19 October 2026 | Biodiversity COP17 — REAL | [BP26-R17](../Historical%20Bridge%202026-2031.md#bp26-r17) |
+| 3 November 2026 | United States general election — REAL | [BP26-R30](../Historical%20Bridge%202026-2031.md#bp26-r30) |
+| 3 November 2026 | Global internet access estimate — REAL | [BP26-R18](../Historical%20Bridge%202026-2031.md#bp26-r18) |
+| November 2026 | Climate conference and provisional climate assessment — REAL | [BP26-R19](../Historical%20Bridge%202026-2031.md#bp26-r19) |
+| 15–17 November 2026 | 49th ASEAN Summit and chairmanship handover — REAL | [BP26-R20](../Historical%20Bridge%202026-2031.md#bp26-r20) |
+| 19 November 2026 | CircuitPoint component repair exchange — FICTIONAL, approved | [BP26-F09](../Historical%20Bridge%202026-2031.md#bp26-f09) |
+| 8–10 December 2026 | UN Water Conference — REAL | [BP26-R21](../Historical%20Bridge%202026-2031.md#bp26-r21) |
+| 9 December 2026 | UN report on human rights in Ukraine — REAL | [BP26-R22](../Historical%20Bridge%202026-2031.md#bp26-r22) |
+| 14 December 2026 | Cindrix tests transferable service records — FICTIONAL, approved | [BP26-F02](../Historical%20Bridge%202026-2031.md#bp26-f02); [GM companion](2026-HISTORICAL-BRIDGE-GM.md#bp26-f02-gm) |
+| 17 December 2026 | UN briefing on the Middle East — REAL | [BP26-R23](../Historical%20Bridge%202026-2031.md#bp26-r23) |
+| 2027–2029 | Arctic Commercial Expansion (Arctic) — FICTIONAL, approved | [BP27-F51](../Historical%20Bridge%202026-2031.md#bp27-f51) |
+| 2027 January–October | Orion verification becomes a continuing controversy — FICTIONAL, approved | [BP27-F07](../Historical%20Bridge%202026-2031.md#bp27-f07); [GM companion](2027-HISTORICAL-BRIDGE-GM.md#bp27-f07-gm) |
+| January–June 2027 | International Economic Stabilization (Global) — FICTIONAL, approved | [BP27-F25](../Historical%20Bridge%202026-2031.md#bp27-f25) |
+| January 2027–December 2029 | Advanced Medical Manufacturing Programmes (Global) — FICTIONAL, approved | [BP27-F42](../Historical%20Bridge%202026-2031.md#bp27-f42) |
+| 2027 8 February | Northern lake districts winter interruption — FICTIONAL, approved | [BP27-F10](../Historical%20Bridge%202026-2031.md#bp27-f10) |
+| February 2027–December 2029 | European Industrial Renewal Initiative (Europe) — FICTIONAL, approved | [BP27-F26](../Historical%20Bridge%202026-2031.md#bp27-f26) |
+| February–October 2027 | Eastern European Security Negotiations (Europe and Eurasia) — FICTIONAL, approved | [BP27-F37](../Historical%20Bridge%202026-2031.md#bp27-f37) |
+| February–August 2027 | Amazon Basin Drought (South America) — FICTIONAL, approved | [BP27-F48](../Historical%20Bridge%202026-2031.md#bp27-f48) |
+| February 2027–December 2029 | Workforce Transition Movement (Global) — FICTIONAL, approved | [BP27-F53](../Historical%20Bridge%202026-2031.md#bp27-f53) |
+| February–May 2027 | Regional Continuity Exercise (Eastern Europe) — FICTIONAL, approved | [BP27-F59](../Historical%20Bridge%202026-2031.md#bp27-f59) |
+| 2027 March–September | Inland freight dispute spreads unevenly — FICTIONAL, approved | [BP27-F03](../Historical%20Bridge%202026-2031.md#bp27-f03) |
+| 2027 23 March | Gridline changes its installer partnerships — FICTIONAL, approved | [BP27-F11](../Historical%20Bridge%202026-2031.md#bp27-f11) |
+| March 2027–June 2030 | Vantrell Group Expansion (North America) — FICTIONAL, approved | [BP27-F27](../Historical%20Bridge%202026-2031.md#bp27-f27) |
+| March 2027–August 2029 | Strategic Economic Realignment (Global) — FICTIONAL, approved | [BP27-F38](../Historical%20Bridge%202026-2031.md#bp27-f38) |
+| March 2027–June 2028 | Next-Generation Energy Storage Trials (North America and Europe) — FICTIONAL, approved | [BP27-F43](../Historical%20Bridge%202026-2031.md#bp27-f43) |
+| 2027 April–November | Second Pacific training cycle — FICTIONAL, approved | [BP27-F05](../Historical%20Bridge%202026-2031.md#bp27-f05) |
+| April 2027–November 2029 | Continental Infrastructure Development (Africa) — FICTIONAL, approved | [BP27-F28](../Historical%20Bridge%202026-2031.md#bp27-f28) |
+| April–September 2027 | Pacific Maritime Agreement (Asia-Pacific) — FICTIONAL, approved | [BP27-F29](../Historical%20Bridge%202026-2031.md#bp27-f29) |
+| April–October 2027 | Antimicrobial Resistance Research Initiative (Global) — FICTIONAL, approved | [BP27-F44](../Historical%20Bridge%202026-2031.md#bp27-f44) |
+| April–November 2027 | Cost-of-Living Demonstrations (North America and Europe) — FICTIONAL, approved | [BP27-F54](../Historical%20Bridge%202026-2031.md#bp27-f54) |
+| April 2027–September 2028 | Humanitarian Corridor Security Operations (East Africa) — FICTIONAL, approved | [BP27-F60](../Historical%20Bridge%202026-2031.md#bp27-f60) |
+| 2027 16 May | West African coastal storage expansion — FICTIONAL, approved | [BP27-F12](../Historical%20Bridge%202026-2031.md#bp27-f12) |
+| May 2027–December 2030 | Distributed Energy Expansion (Global) — FICTIONAL, approved | [BP27-F30](../Historical%20Bridge%202026-2031.md#bp27-f30) |
+| May–November 2027 | Maritime Jurisdiction Disputes (South China Sea) — FICTIONAL, approved | [BP27-F39](../Historical%20Bridge%202026-2031.md#bp27-f39) |
+| May–September 2027 | Severe Weather and Wildfire Season (North America) — FICTIONAL, approved | [BP27-F49](../Historical%20Bridge%202026-2031.md#bp27-f49) |
+| May 2027–December 2030 | Community Resilience Movement (Global) — FICTIONAL, approved | [BP27-F55](../Historical%20Bridge%202026-2031.md#bp27-f55) |
+| May–October 2027 | Pacific Maritime Security Deployment (Southeast Asia) — FICTIONAL, approved | [BP27-F61](../Historical%20Bridge%202026-2031.md#bp27-f61) |
+| 2027 12 June | Cindrix regional operating reorganization — FICTIONAL, approved | [BP27-F13](../Historical%20Bridge%202026-2031.md#bp27-f13) |
+| June 2027–October 2029 | Agricultural Modernization (South America) — FICTIONAL, approved | [BP27-F31](../Historical%20Bridge%202026-2031.md#bp27-f31) |
+| June 2027–December 2030 | Regional Water Security Initiative (Middle East) — FICTIONAL, approved | [BP27-F32](../Historical%20Bridge%202026-2031.md#bp27-f32) |
+| June 2027–November 2029 | Autonomous Scientific Research Expansion (Asia, Europe and North America) — FICTIONAL, approved | [BP27-F45](../Historical%20Bridge%202026-2031.md#bp27-f45) |
+| June 2027–October 2028 | Monsoon Recovery and Flood Mitigation (South and Southeast Asia) — FICTIONAL, approved | [BP27-F50](../Historical%20Bridge%202026-2031.md#bp27-f50) |
+| June–December 2027 | Digital Privacy and Identity Movement (Global) — FICTIONAL, approved | [BP27-F56](../Historical%20Bridge%202026-2031.md#bp27-f56) |
+| June–October 2027 | Monsoon Emergency Response (South and Southeast Asia) — FICTIONAL, approved | [BP27-F62](../Historical%20Bridge%202026-2031.md#bp27-f62) |
+| 2027 7 July | Vantrell restructures a regional freight investment — FICTIONAL, approved | [BP27-F14](../Historical%20Bridge%202026-2031.md#bp27-f14) |
+| July–December 2027 | Industrial Automation Expansion (Global) — FICTIONAL, approved | [BP27-F33](../Historical%20Bridge%202026-2031.md#bp27-f33) |
+| July 2027–December 2028 | Regional Security Cooperation (Africa) — FICTIONAL, approved | [BP27-F40](../Historical%20Bridge%202026-2031.md#bp27-f40) |
+| July 2027–December 2029 | Vocational Education Revival (Global) — FICTIONAL, approved | [BP27-F57](../Historical%20Bridge%202026-2031.md#bp27-f57) |
+| 2027 August | Central Atlantic food transport and market dispute — FICTIONAL, approved | [BP27-F15](../Historical%20Bridge%202026-2031.md#bp27-f15) |
+| August–November 2027 | Corporate Research Restructuring (North America and Europe) — FICTIONAL, approved | [BP27-F34](../Historical%20Bridge%202026-2031.md#bp27-f34) |
+| August–December 2027 | Space Weather Observation Expansion (Global) — FICTIONAL, approved | [BP27-F46](../Historical%20Bridge%202026-2031.md#bp27-f46) |
+| August–November 2027 | Regional Water and Agricultural Emergency (Mediterranean) — FICTIONAL, approved | [BP27-F52](../Historical%20Bridge%202026-2031.md#bp27-f52) |
+| August 2027–December 2029 | Continuity Systems Modernization (North America and Europe) — FICTIONAL, approved | [BP27-F63](../Historical%20Bridge%202026-2031.md#bp27-f63) |
+| 2027 9 September | Veydran consolidates its diagnostics service program — FICTIONAL, approved | [BP27-F16](../Historical%20Bridge%202026-2031.md#bp27-f16) |
+| 2027 18 September | Rural tool and seed distribution partnerships — FICTIONAL, approved | [BP27-F17](../Historical%20Bridge%202026-2031.md#bp27-f17) |
 | 2027 Autumn | Restricted continuity responsibility review — FICTIONAL, working history, GM-only | [BP27-F24](2027-HISTORICAL-BRIDGE-GM.md#bp27-f24) |
-| September 2027–December 2030 | Critical Infrastructure Modernization (Global) — FICTIONAL, approved | [BP27-F35](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f35) |
-| September–December 2027 | International Digital Sovereignty Debate (Global) — FICTIONAL, approved | [BP27-F41](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f41) |
-| September–December 2027 | International Cultural Exchange Expansion (Global) — FICTIONAL, approved | [BP27-F58](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f58) |
-| September–November 2027 | Emergency Logistics Assistance (Mediterranean) — FICTIONAL, approved | [BP27-F64](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f64) |
-| 2027 October | Coastal storms and port recovery — FICTIONAL, working history | [BP27-F18](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f18) |
-| 2027 26 October | CircuitPoint independent repair businesses expand — FICTIONAL, working history | [BP27-F19](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f19) |
-| October–December 2027 | Strategic Resource Competition (Global) — FICTIONAL, approved | [BP27-F36](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f36) |
-| October 2027–December 2030 | Resilient Agricultural Research (Global) — FICTIONAL, approved | [BP27-F47](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f47) |
-| October–December 2027 | Continuity Oversight Debate (Global) — FICTIONAL, approved | [BP27-F65](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f65) |
-| 2027 14 November | Northreach revises regional contract administration — FICTIONAL, working history | [BP27-F20](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f20); [GM companion](2027-HISTORICAL-BRIDGE-GM.md#bp27-f20-gm) |
-| 2027 2 December | Freshfield expands local buying arrangements — FICTIONAL, working history | [BP27-F21](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f21) |
-| 2027 December | Regional skills fairs and repair education — FICTIONAL, working history | [BP27-F22](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f22) |
-| 2027 (month unestablished) | Heritage Ranch charter discussions — FICTIONAL, approved dispute; local public account | [BP27-F23](../Core/2027-HISTORICAL-BRIDGE.md#bp27-f23); [GM companion](2027-HISTORICAL-BRIDGE-GM.md#bp27-f23-gm) |
+| September 2027–December 2030 | Critical Infrastructure Modernization (Global) — FICTIONAL, approved | [BP27-F35](../Historical%20Bridge%202026-2031.md#bp27-f35) |
+| September–December 2027 | International Digital Sovereignty Debate (Global) — FICTIONAL, approved | [BP27-F41](../Historical%20Bridge%202026-2031.md#bp27-f41) |
+| September–December 2027 | International Cultural Exchange Expansion (Global) — FICTIONAL, approved | [BP27-F58](../Historical%20Bridge%202026-2031.md#bp27-f58) |
+| September–November 2027 | Emergency Logistics Assistance (Mediterranean) — FICTIONAL, approved | [BP27-F64](../Historical%20Bridge%202026-2031.md#bp27-f64) |
+| 2027 October | Coastal storms and port recovery — FICTIONAL, approved | [BP27-F18](../Historical%20Bridge%202026-2031.md#bp27-f18) |
+| 2027 26 October | CircuitPoint independent repair businesses expand — FICTIONAL, approved | [BP27-F19](../Historical%20Bridge%202026-2031.md#bp27-f19) |
+| October–December 2027 | Strategic Resource Competition (Global) — FICTIONAL, approved | [BP27-F36](../Historical%20Bridge%202026-2031.md#bp27-f36) |
+| October 2027–December 2030 | Resilient Agricultural Research (Global) — FICTIONAL, approved | [BP27-F47](../Historical%20Bridge%202026-2031.md#bp27-f47) |
+| October–December 2027 | Continuity Oversight Debate (Global) — FICTIONAL, approved | [BP27-F65](../Historical%20Bridge%202026-2031.md#bp27-f65) |
+| 2027 14 November | Northreach revises regional contract administration — FICTIONAL, approved | [BP27-F20](../Historical%20Bridge%202026-2031.md#bp27-f20); [GM companion](2027-HISTORICAL-BRIDGE-GM.md#bp27-f20-gm) |
+| 2027 2 December | Freshfield expands local buying arrangements — FICTIONAL, approved | [BP27-F21](../Historical%20Bridge%202026-2031.md#bp27-f21) |
+| 2027 December | Regional skills fairs and repair education — FICTIONAL, approved | [BP27-F22](../Historical%20Bridge%202026-2031.md#bp27-f22) |
+| 2027 (month unestablished) | Heritage Ranch charter discussions — FICTIONAL, approved dispute; local public account | [BP27-F23](../Historical%20Bridge%202026-2031.md#bp27-f23); [GM companion](2027-HISTORICAL-BRIDGE-GM.md#bp27-f23-gm) |
 | 2027–2029 | Blackbox institutional adoption and regional emergency response capacity — approved historical direction | [Blackbox multi-year historical spine](2027-HISTORICAL-BRIDGE-GM.md#bp-pre-sl-foothold) |
 | 2028–2029 | Blackbox OS operational deployment and institutional integration — approved historical direction | [Blackbox multi-year historical spine](2027-HISTORICAL-BRIDGE-GM.md#bp-pre-sl-foothold) |
-| 2028 February–October | Partial freight settlement and lasting regional disparities — FICTIONAL, future working history | [BP28-F03](2026-HISTORICAL-BRIDGE-GM.md#bp28-f03) |
-| 2028 May–December | Independent Pacific network matures — FICTIONAL, future working history | [BP28-F05](2026-HISTORICAL-BRIDGE-GM.md#bp28-f05) |
-| 2028 June–November | Partial Orion records settlement — FICTIONAL, future working history | [BP28-F07](2026-HISTORICAL-BRIDGE-GM.md#bp28-f07) |
+| 2028 February–October | Partial freight settlement and lasting regional disparities — FICTIONAL, approved | [BP28-F03](../Historical%20Bridge%202026-2031.md#bp28-f03) |
+| 2028 May–December | Independent Pacific network matures — FICTIONAL, approved | [BP28-F05](../Historical%20Bridge%202026-2031.md#bp28-f05) |
+| 2028 June–November | Partial Orion records settlement — FICTIONAL, approved | [BP28-F07](../Historical%20Bridge%202026-2031.md#bp28-f07) |
+| 2028 | 46 approved expansion records and three approved earlier arc continuations; regional institutional dependence, Blackbox OS deployment and limited civilian pilot | [2028 detailed public chronology](../Historical%20Bridge%202026-2031.md#2028); existing Heritage succession retained |
 | 2029 | Heritage Ranch — Entrance renamed The Heritage Settlement — Established | Historical locations — dated site development |
+| 2029 | 60 approved expansion records (56 global and Blackbox developments, four additional corporate stages); growing fragmentation and civilian OS release | [2029 detailed public chronology](../Historical%20Bridge%202026-2031.md#2029); existing Heritage renaming retained |
 | 2029–2030 | Blackbox OS broader civilian availability — approved historical direction | [Blackbox multi-year historical spine](2027-HISTORICAL-BRIDGE-GM.md#bp-pre-sl-foothold) |
+| 2030 | 88 approved expansion records; cascading regional disruption, emergency expansion, business continuities and existing Heritage membership code | [2030 detailed public chronology](../Historical%20Bridge%202026-2031.md#2030) |
 | 2030–2031 | Increasing emergency demand and uneven destabilization leading into Signal Lost — approved historical direction, not completed collapse | [Historical framing](2027-HISTORICAL-BRIDGE-GM.md#bp-pre-sl-trajectory) |
 | 2031 | Settlement offers relief under the emergency argument; protected dependency begins — Intermittent outages and shortages — **Signal Lost begins.** Failures become frequent; institutions expect recovery | Expanded chronology (source table) |
+| 2031 | 91 approved expansion records for the first Signal Lost year; uneven institutional breakdown and recovery, continuing multi-year developments | [2031 detailed public chronology](../Historical%20Bridge%202026-2031.md#2031); existing era history remains controlling |
 | 2031–2033 | I. The Strain — Failures become frequent and then persistent. Institutions still function and still promise recovery. | Six overlapping phases (proposed labels and default trajectory) |
 | 2031–2045 | Signal Lost: irregular wages, shortages, rationing disputes, disrupted schooling and mutual aid; lived-experience themes, not fixed local dates. | Everyday life and cultural history (Block 7) |
 | 2031–2045 | Conditional Signal Lost split: Andrew Whitaker establishes Axiom International; Michael Bellerose and Sébastien Desjardins remain Northreach; exact date open | Northreach and Axiom historical chronology — GM/editorial |
@@ -1191,7 +1195,7 @@ Direct source comparison confirms all 21 regional and 78 settlement identifiers,
 
 ## Final verification and exceptions (Block 9E)
 
-At the preceding verification checkpoint, the unified index contained 325 dated table references, sorted by starting year. On 19 December 2026, the initial 25 linked BP26 milestones were added as a separate annual continuation. The owner's revised 23% fictional target expanded that tranche to 39 linked 2026 milestones, plus six dated 2027–2028 stages of three continuing fictional arcs. The 2027 annual development now owns the first three stages, supplemented by 13 new public working events, the existing approved Heritage charter dispute and one restricted working event; the three 2028 stages remain future working history. The owner subsequently approved 41 additional fictional global and Blackbox events (BP27-F25–F65), linked above, plus the broad multi-year Blackbox foothold and 2030–2031 onset direction; these are not approval of the earlier unrelated working events. These supplement rather than replace the January 2026 baseline. All 99 formation records match approved sources. The index is not exhaustive extraction of narrative dates and does not assert semantic event deduplication. Open exceptions: repository-wide corporate rename scan; era-relative wording; independent atlas workbook verification; Core duplicate Part VIII heading and cross-reference review; detailed facility and boundary worldbuilding. No blanket canon approval or player-publication clearance is implied.
+At the preceding verification checkpoint, the unified index contained 325 dated table references, sorted by starting year. On 19 December 2026, the initial 25 linked BP26 milestones were added as a separate annual continuation. The owner's revised 23% fictional target expanded that tranche to 39 linked 2026 milestones, plus six dated 2027–2028 stages of three continuing fictional arcs. The 2027 annual development now owns the first three stages, supplemented by 13 new public working events, the existing approved Heritage charter dispute and one restricted working event; the three 2028 stages remain future working history. The owner subsequently approved 41 additional fictional global and Blackbox events (BP27-F25–F65), plus the broad multi-year Blackbox foothold and 2030–2031 onset direction. On 20 December 2026 Jay approved the full public 2026–2031 bridge: 39 selected 2026 entries (30 real, nine fictional); 58 public 2027 entries; 285 additional 2028–2031 developments and three earlier 2028 continuation events. The consolidated source indexes them by annual section and stable event ID, preserving existing Heritage milestones. Prior unreviewed restricted material and other unrelated working records retain classification. The earlier 2028 future-working label is superseded for the three public continuations only. These supplement rather than replace the January 2026 baseline. All 99 formation records match approved sources. The index is not exhaustive extraction of narrative dates and does not assert semantic event deduplication. Open exceptions: repository-wide corporate rename scan; era-relative wording; independent atlas workbook verification; Core duplicate Part VIII heading and cross-reference review; detailed facility and boundary worldbuilding. No blanket canon approval or player-publication clearance is implied.
 
 ## H03 — Cape Breakwater political reconciliation
 

@@ -1,5 +1,8 @@
 # 2027 — A Changing World
 
+**Consolidation / status notice — 20 December 2026:** This annual file is retained as a provenance snapshot with original event IDs and historical classifications. Jay approved the public bridge, including previously working public events, and directed a single consolidated record. The [2027 section of Historical Bridge 2026–2031](../Historical%20Bridge%202026-2031.md#2027) now governs these entries; older working-history labels below are superseded for these specific public events. No source-cutoff extension or classified disclosure is implied.
+
+
 **Audience:** Public historical events, knowable at or after their dates, subject to local knowledge.  
 **Status:** Original fictional history authorized for development by Jay, 19 December 2026; the 41 global and Blackbox developments in the owner-approved expansion (BP27-F25–F65) are approved 19 December 2026. Earlier specific corporate and regional working events retain their individual status; the Heritage charter dispute is previously approved historical direction, with a limited public account below.  
 **Preceding history:** [2026 historical bridge](2026-HISTORICAL-BRIDGE.md). 

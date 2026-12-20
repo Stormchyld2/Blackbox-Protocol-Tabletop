@@ -69,4 +69,70 @@ The direction fixes a meaningful pre-Signal Lost foothold and the broad OS progr
 
 Geopolitical, economic, technological, environmental, biological, corporate, social and natural developments are independent plausible avenues to instability; none is a confirmed cause, necessary trigger or inevitable sequence. Not every event contributes to the collapse. No sole actor or definitive explanation is established, including for the GM. The onset period does not imply an already-completed collapse or supersede the established era boundaries. Dates of the multi-year public programmes are not advance player knowledge of their results. Public and classified history remain separate.
 
+
+## Consolidated bridge approval and GM-only interpretation — 20 December 2026
+
+Jay approves all history developed in the 2026–2031 bridge discussions and directs consolidation into a single [public historical bridge](../Historical%20Bridge%202026-2031.md). The public file owns the 2026 and 2027 approved record and 2028–2031 expansion, including the approved public continuations BP28-F03, F05 and F07. This supplement retains the necessary restricted material outside that file. Earlier working labels for the public events themselves are superseded; classifications of unrelated or previously unreviewed restricted specifics are unchanged. Corporate, settlement, local outcome and disclosure authorities retain precedence.
+
+### Classified continuity and uncertainty
+
+- Orion's 2028 public partial records settlement does not resolve Continuity Zero or establish a hidden central command. Distinct institutions retain separate findings. The earlier restricted Orion interpretations remain subject to their original classifications.
+- The approved 2030 Aegis-Zero continuity preparations preserve existing classified organizational relationships; the 2031 activity develops existing continuity arrangements without disclosing them publicly or establishing new classified affiliations, powers, assets, command structures or technical capabilities. The Aegis-Zero owning classified history governs exact details.
+- Northreach's regional autonomy debate in 2029–2031 prepares the conditions of the existing conditional separation, not an inevitable Axiom founding or fixed split date. No corporation receives automatic title or survival. The corporate continuity matrix remains the approved 2051 default, conditional as stated.
+- The Blackbox Force and OS chronology establishes real emergency response and use; neither Protocol, Force, OS nor predictive AI is a confirmed cause, and Blackbox acquires no universal authority. 2028 institutional deployment and the limited civilian pilot, 2029 civilian release in participating jurisdictions, local capability improvements, 2030 extended mandates and 2031 uneven regional operations are the approved public milestones. Restricted procedures remain classified.
+
+### Competing interpretations of the collapse
+
+These are plausible **interpretations**, not canon causes or a necessary sequence. Economic systemic failure (financial and commercial networks under cumulative shocks), environmental convergence (overlapping emergencies), technological interdependence (interconnected infrastructure amplifying disruptions), political fragmentation (competing interests and authority), public health deterioration (healthcare failures and displacement), corporate fragmentation (weakened supply/service networks), Blackbox institutional dependence (additional dependencies, mitigated harm or both), and classified institutional activity (potentially relevant evidence) may be investigated independently. No underlying culprit, definitive global trigger, universal failure sequence or irreversible moment is established. Genuine recoveries, local decisions and benign developments retain independent significance.
+
+### Regional conditions — descriptive worldbuilding only
+
+| Condition | Description |
+|---|---|
+| Functional | Civilian government, commerce and essential services remain largely operational. |
+| Strained | Shortages and interruptions occur, but established institutions retain effective authority. |
+| Disrupted | Prolonged interruptions and emergency administration affect daily life. |
+| Fragmented | Regional authorities and organizations increasingly operate independently of centralized institutions. |
+| Collapsed | Established institutions have lost effective local control; communities depend on surviving or emerging alternatives. |
+
+Regions can deteriorate, stabilize or recover; neighboring areas may differ. These five approved descriptors are not a new rules subsystem, mechanical threshold or mandatory sequence. Do not assign any specific region a condition without dated supporting history.
+
+### Foundations for Dead Zone — potential legacies, not guaranteed outcomes
+
+| Earlier development | Possible later legacy |
+|---|---|
+| Regional manufacturing | Workshops and industrial settlements |
+| Agricultural cooperatives | Independent farming communities |
+| Local electrical generation | Settlements with limited electrical infrastructure |
+| Blackbox regional facilities | Emergency installations and surviving organizational elements |
+| Offline Blackbox OS | Surviving information and administrative systems |
+| Medical manufacturing | Regional medical supply and treatment centers |
+| Community protection groups | Settlement security institutions |
+| Corporate decentralization | Independent commercial successors where lawfully and practically established |
+| Scientific record preservation | Technical archives and research facilities |
+| Alternative exchange networks | Barter markets and regional trading systems |
+| Local administrative councils | Emerging settlement governments |
+| Vocational education expansion | Surviving technical expertise |
+| Independent communications | Regional communications networks |
+| Cultural preservation | Libraries, archives and educational institutions |
+
+### Playable setting distinctions and next work
+
+| Element | Signal Lost opening (2031) | Dead Zone baseline (2046) |
+|---|---|---|
+| Governments | Existing institutions struggling to maintain authority | Surviving governments and successor political entities |
+| Corporations | Operational, contracting or fragmenting | Survivors and independent successors, not guaranteed |
+| Economy | Currency, commerce, rationing and emerging barter | Regional economies and barter networks |
+| Infrastructure | Intermittently functioning and deteriorating | Surviving, restored or abandoned |
+| Technology | Contemporary technology with declining support | Maintained, recovered, adapted and surviving |
+| Communities | Existing communities adapting to emergencies | Settlements with distinct identities |
+| Blackbox | Active emergency-response organization under stress | Possible surviving elements and successors |
+| Population | Experiencing collapse | Adapted to long-term consequences |
+| Objective | Preserve, protect and recover | Survive, rebuild and develop |
+| Central uncertainty | Will civilization recover? | What will civilization become? |
+
+The public bridge incorporates the 2030 progression (mounting pressures, overlapping emergencies, diminishing recovery, regional breakdown and transition) and 2031 opening trajectory (prolonged emergencies, fragmentation, loss of continuity and divergent experiences). These are not synchronized schedules. The next authorized subject only after Jay's further direction is the full Signal Lost history, 2031–2045, using the existing 07/07A accounts as controlling context, preserving their specific chronology and reviewing gaps rather than rewriting. Future stages of approved multi-year developments do not preapprove unreviewed subsequent events.
+
+**Naming reconciliation:** The approved discussion called the research institute “Ambler Institute” in 2029–2031 proposals. The current controlling corporate profile, public institutional history and continuity matrix consistently use **Halden Institute**. The consolidated bridge uses that source name, not a separate institution or implicit name change. Reconcile any previously approved naming migration separately; no global name changes are authorized here. Freshfield Market and Sentinel Supply Co. use their existing corporate source names.
+
 **GM ONLY — END**

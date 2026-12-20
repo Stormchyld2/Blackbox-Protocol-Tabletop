@@ -20,6 +20,8 @@ In fictional offices descended from the continuity arrangements, the July public
 
 ## Multi-year fictional arcs — 2026–2028 working chronology
 
+**Owner approval / routing — 20 December 2026:** The public portions of BP28-F03, BP28-F05 and BP28-F07 are now adopted in the [consolidated 2028 chronology](../Historical%20Bridge%202026-2031.md#2028); retained text and anchors here preserve historical development and restricted context. Prior working-public status is superseded for those events only. The restricted interpretation retains its earlier classification except where the new GM supplement explicitly records approved direction.
+
 Jay authorizes multi-year developments. These entries develop events with starts in 2026 and consequences in 2027–2028, not assertions about actual future Earth. All new future specifics are working fiction for owner review. Subsequent year chapters will adopt and integrate the appropriate public portions when developed. No additional future detail is released to 2026 characters.
 
 <a id="bp27-f03"></a>

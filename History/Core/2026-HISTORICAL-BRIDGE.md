@@ -1,5 +1,8 @@
 # 2026 — A World Still Functioning
 
+**Consolidation / status notice — 20 December 2026:** This annual file is retained as a provenance snapshot with original event IDs and historical classifications. Jay approved the public bridge, including previously working public events, and directed a single consolidated record. The [2026 section of Historical Bridge 2026–2031](../Historical%20Bridge%202026-2031.md#2026) now governs these entries; older working-history labels below are superseded for these specific public events. No source-cutoff extension or classified disclosure is implied.
+
+
 **Audience: Public history, as knowable on or after each event date.**  
 **Status: Owner-authorized historical development, 19 December 2026; new fictional specifics are working history for owner review.**  
 **Source cutoff: 19 December 2026.** The existing [World Before 2026](../Shared/01A-GLOBAL-EVENTS-IN-DEPTH.md) and [public regional histories](Regional/) govern the 1 January baseline. This continuation adds to them; it does not replace earlier approved facts or fictional history.
