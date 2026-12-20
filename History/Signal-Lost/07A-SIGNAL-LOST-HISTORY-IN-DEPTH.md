@@ -1,6 +1,8 @@
 # Signal Lost: The Long Unravelling, 2031–2045
 ## An in-depth public history of the Signal Lost era
 
+**Owner-approved era boundary — 20 December 2026:** Signal Lost covers 2031–2035; *The Long Unravelling* is the working title of the optional GM transition guide for 2036–2045. Phase names and dated historical events below span both periods without extending the playable Signal Lost era. Dead Zone opens in 2046.
+
 **Owner approval — 18 December 2026:** Approve the existing compatible expanded Signal Lost default narrative, local historical examples, named disputes, predecessor institutions and qualitative era descriptions. 08A/08B recognition dates and existing Heritage dates prevail; illustrative dialogue, contested testimony, exact failure causes, individual outcomes and future campaign trajectories remain conditional. No universal forced collapse path or new mechanic.
 
 **Editorial status — 18 December 2026:** The default non-universal history adopts the six phase labels, survivor term 'the Unravelling', Elias Mercer's 2034 death, South Granary Dispute (2033), First Steward Walkout (2037), local figures, dated Kestrel Bay and Hollis Gap 2034 incidents, Fenwick's 2037–2038 competing councils/ledger-audit merger as predecessors, Aldane's harbor board as a predecessor, Hollis Gap's direct negotiations and qualitative mutual-aid accounts. Competing testimony, the disputed convoy fate and campaign causes remain unresolved. The 08A/08B formal recognition dates and already-approved Road Conflicts and Compact govern; later-era consequences, confidential records and exact county borders remain restricted. Phase dates describe the default trajectory, not every region. Earlier draft/status labels are superseded only for the specific adoptions stated here.
@@ -404,7 +406,7 @@ Approved dates are in **bold**. Everything else is proposed or a working date.
 
 ## Reconciliation register for this draft
 
-**Used as approved:** Signal Lost 2031–2045 and Dead Zone 2046 dates; uneven, persistent failure pattern; no fixed global trigger; morally neutral setting; Blackbox legacy as infrastructure and archives, not omnipotent; Heritage Ranch founding, 135-acre parcel, survivalist compound purpose, 2028 succession, 2029 renaming and sign, 2030 membership code, county-scale Dead Zone rule, Nathan and Rebecca's roles and ages; Regions R1–R3 and their settlements with their era example states; ORG-01 to ORG-04 and templates TPL-A to TPL-D; Cindrix as non-villainous; Briar Hollow as approved Core town with unnamed county.
+**Used as approved:** Signal Lost 2031–2035, transition 2036–2045 and Dead Zone 2046 dates; uneven, persistent failure pattern; no fixed global trigger; morally neutral setting; Blackbox legacy as infrastructure and archives, not omnipotent; Heritage Ranch founding, 135-acre parcel, survivalist compound purpose, 2028 succession, 2029 renaming and sign, 2030 membership code, county-scale Dead Zone rule, Nathan and Rebecca's roles and ages; Regions R1–R3 and their settlements with their era example states; ORG-01 to ORG-04 and templates TPL-A to TPL-D; Cindrix as non-villainous; Briar Hollow as approved Core town with unnamed county.
 
 **Adopted baseline:** Elias's 2034 death; South Granary Dispute and First Steward Walkout; established County Road Conflicts and Settlement Compact; Mara Ellis, Jonah Price, Dr. Celia Rourke and Silas Trent.
 
