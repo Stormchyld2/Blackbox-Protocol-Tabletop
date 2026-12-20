@@ -925,7 +925,7 @@ European industrial renewal, Arctic commercial expansion, South Atlantic develop
 
 | ID | Period | Event or institution | Historical development |
 |---|---|---|---|
-| <a id="bp29-f57"></a>BP29-F57 | 2029 | **Northreach governance debate** | Internal debate over regional authority and corporate governance continues; no separation or new successor is established. |
+| <a id="bp29-f57"></a>BP29-F57 | 2029 | **Northreach governance debate** | Internal debate over regional authority and corporate governance continues. Regional managers request standing discretion on routine contracts; others insist on common review and reliable records. Northreach remains unified under its established governance; no separation or new successor is established. |
 | <a id="bp29-f58"></a>BP29-F58 | 2029 | **Institute research funding review** | The Halden Institute reviews research funding, institutional responsibilities and long-term financial sustainability. |
 | <a id="bp29-f59"></a>BP29-F59 | 2029 | **Ridgeline commercial review** | Ridgeline Outfitters reviews commercial operations and underperforming markets. |
 | <a id="bp29-f60"></a>BP29-F60 | 2029 | **CircuitPoint independent repair sector** | Independent repair businesses continue expanding, without implied legal succession to CircuitPoint. |
@@ -990,7 +990,7 @@ Strategic export restrictions, credit contraction, industrial scarcity, insuranc
 | <a id="bp30-f23"></a>BP30-F23 | 2030 | **Cindrix Corporation** | Expands delegated regional operational discretion and activates institutional continuity arrangements. |
 | <a id="bp30-f24"></a>BP30-F24 | 2030 | **Vantrell Group** | Accelerates portfolio restructuring, retaining strategically valuable holdings and disposing of selected assets. |
 | <a id="bp30-f25"></a>BP30-F25 | 2030 | **Veydran Group** | Prioritizes essential research and preservation of scientific equipment, personnel and records. |
-| <a id="bp30-f26"></a>BP30-F26 | 2030 | **Northreach Global Security** | Experiences increasing disagreements over contracts, regional authority and centralized oversight. |
+| <a id="bp30-f26"></a>BP30-F26 | 2030 | **Northreach Global Security** | Experiences increasing disagreements over contracts, regional authority and centralized oversight. Competing approaches to timely local decisions, common obligations and accountable records become more apparent in corporate administration without changing leadership or ownership. |
 | <a id="bp30-f27"></a>BP30-F27 | 2030 | **Halden Institute** | Consolidates selected research and reviews preservation of institutional records and facilities. |
 | <a id="bp30-f28"></a>BP30-F28 | 2030 | **Aegis-Zero** | Expands ordinary business continuity preparations. |
 | <a id="bp30-f29"></a>BP30-F29 | 2030 | **Gridline Energy** | Prioritizes equipment inventories, installer networks and replacement components. |
@@ -1147,7 +1147,7 @@ The opening of Signal Lost continues the longer credit, supply, environmental, h
 | <a id="bp31-f31"></a>BP31-F31 | 2031 | **Cindrix Corporation** | Regional divisions increasingly use delegated continuity discretion when central coordination becomes unreliable; no universal corporate breakup. |
 | <a id="bp31-f32"></a>BP31-F32 | 2031 | **Vantrell Group** | Selected holdings operate more independently as leadership seeks to preserve strategic assets. |
 | <a id="bp31-f33"></a>BP31-F33 | 2031 | **Veydran Group** | Research contracts around functioning facilities, essential personnel and records. |
-| <a id="bp31-f34"></a>BP31-F34 | 2031 | **Northreach Global Security** | Regional divisions face competing contracts and difficult relations with centralized leadership; no fixed separation date. |
+| <a id="bp31-f34"></a>BP31-F34 | 2031 | **Northreach Global Security** | Regional divisions face competing contracts and difficult relations with centralized leadership. Local contract discretion and preservation of common professional standards become subjects of recurring debate. Northreach remains a single company in 2031. |
 | <a id="bp31-f35"></a>BP31-F35 | 2031 | **Halden Institute** | Continuity arrangements prioritize personnel, archives and selected facilities. |
 | <a id="bp31-f36"></a>BP31-F36 | 2031 | **Aegis-Zero** | Maintains selected continuity activities as conditions permit. |
 | <a id="bp31-f37"></a>BP31-F37 | 2031 | **Gridline Energy** | Regional equipment distributors and independent installers support functioning electrical infrastructure. |
@@ -1241,4 +1241,6 @@ Early 2031: previous recovery schedules prove unrealistic in affected regions. S
 
 ## Scope boundary
 
-This bridge ends with the transition into and opening year of Signal Lost, not an exhaustive history of the fifteen-year era. Multi-year spans that extend beyond 2031 are approved ongoing developments at the level stated here; their particular regional events, end conditions, successor identities and consequences remain to be developed within the existing Signal Lost and Dead Zone histories. No new game rule, numerical mechanics, exact global failure date, guaranteed facility survival, forced Northreach separation or universal Blackbox authority is established. The public story does not reveal the underlying classified arrangements or future outcomes to characters before they could know them.
+This bridge ends with the transition into and opening year of Signal Lost. Owner-confirmed era boundaries: Signal Lost 2031–2035; optional transitional history 2036–2045; Dead Zone begins 2046. The detailed subsequent histories remain separate. Multi-year spans that extend beyond 2031 are approved ongoing developments at the level stated here; their particular regional events, end conditions, successor identities and consequences remain to be developed within the existing Signal Lost and Dead Zone histories. No new game rule, numerical mechanics, exact global failure date, guaranteed facility survival, forced Northreach separation or universal Blackbox authority is established. The public story does not reveal the underlying classified arrangements or future outcomes to characters before they could know them.
+
+**Scoped editorial update — 20 December 2026:** Owner-approved Northreach precursor additions in BP29-F57, BP30-F26 and BP31-F34 amplify the earlier BP27-F20 administrative debate. No new event IDs, founder appointments, ownership changes, future disclosures or cause of collapse are established. Other historical records remain unchanged.

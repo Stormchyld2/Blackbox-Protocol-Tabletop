@@ -14,8 +14,8 @@ Core retains its approved corporate histories. Signal Lost corporate contraction
 | Institution | Signal Lost direction | Default Dead Zone outcome |
 |---|---|---|
 | Cindrix Corporation | Decentralization and contraction | Reduced corporate network; division-level continuity pending |
-| Northreach Global Security | Leadership transition and separation | Independent survivor |
-| Axiom International | Emerges from Northreach separation | Independent survivor |
+| Northreach Global Security | Leadership tension during 2031–2035; default separation in 2038 during transitional history | Independent survivor; Ottawa, Herefordshire and Belize remain Northreach holdings under the approved split |
+| Axiom International | Not founded during Signal Lost; established 2038 in Richmond, Virginia, during transitional history | Independent survivor, shortened to Axiom in Dead Zone; [approved profile and holdings](../Corporate%20Histories/Axiom%20International.md) |
 | Veydran Group | Medical and research consolidation | Reduced medical and research organization |
 | Vantrell Group | Restructuring | Reduced regional holding company |
 | Halden Institute | Research consolidation | Surviving research institution |
@@ -42,8 +42,10 @@ Do not assume legal succession from former employment, possession of property, s
 
 ## Development and publication
 
-This matrix governs subsequent historical drafting, not mechanical rules, stock availability or mandatory campaign events. Reconcile the corporate guide and era histories as detailed records are approved. Preserve public/GM disclosure boundaries; do not publish this cross-era planning document wholesale. Core public histories must not reveal later outcomes. Exact separation dates, leadership succession, regional reach and division-level outcomes remain unresolved. See Global Stress Doctrine and the approved corporate dossiers.
+This matrix governs subsequent historical drafting, not mechanical rules, stock availability or mandatory campaign events. Reconcile the corporate guide and era histories as detailed records are approved. Preserve public/GM disclosure boundaries; do not publish this cross-era planning document wholesale. Core public histories must not reveal later outcomes. The default Axiom founding year and approved 2038–2045 facility schedule are now established; exact separation day, Northreach executive succession appointments, detailed legal asset terms, local operational reach and division-level outcomes remain unresolved. See Global Stress Doctrine and the approved corporate dossiers.
 
 ## 2027 annual development extension — owner direction, 19 December 2026
 
 Jay directs concrete corporate evolution starting in 2027 to support plausible Dead Zone conditions. See the [2027 GM companion](2027-HISTORICAL-BRIDGE-GM.md#corporate-continuity-implications-for-2031-and-2046) for the 2027 decisions, their potential later implications, and still-open corporate development. The [public 2027 history](../Core/2027-HISTORICAL-BRIDGE.md#the-corporate-landscape-at-year-end) owns dated working public events. None of the approved default outcomes in the table above is changed or made inevitable. Parent ownership, independent businesses, existing appointments, exact successor identities, local timing, actual asset title and lawful authority remain distinct. No new supplier genealogy is inferred.
+
+**Owner approval — 20 December 2026:** See [Axiom GM companion](AXIOM-INTERNATIONAL-GM.md) for the reaffirmed ideological direction and the second-generation separation. The former 2031–2045 era label is superseded: Signal Lost is 2031–2035, transitional history 2036–2045, Dead Zone starts 2046. Any earlier corporate dissolution deadline expressed as the end of the former fifteen-year Signal Lost period remains an end-of-2045 default planning horizon; no other corporation's timeline is accelerated by this Axiom reconciliation.

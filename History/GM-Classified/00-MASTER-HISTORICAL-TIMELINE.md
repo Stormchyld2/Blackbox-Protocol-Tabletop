@@ -344,7 +344,7 @@ Sorted by earliest stated year, not inferred exact date. This is a navigation in
 | 2031 | 91 approved expansion records for the first Signal Lost year; uneven institutional breakdown and recovery, continuing multi-year developments | [2031 detailed public chronology](../Historical%20Bridge%202026-2031.md#2031); existing era history remains controlling |
 | 2031–2033 | I. The Strain — Failures become frequent and then persistent. Institutions still function and still promise recovery. | Six overlapping phases (proposed labels and default trajectory) |
 | 2031–2045 | Signal Lost: irregular wages, shortages, rationing disputes, disrupted schooling and mutual aid; lived-experience themes, not fixed local dates. | Everyday life and cultural history (Block 7) |
-| 2031–2045 | Conditional Signal Lost split: Andrew Whitaker establishes Axiom International; Michael Bellerose and Sébastien Desjardins remain Northreach; exact date open | Northreach and Axiom historical chronology — GM/editorial |
+| 2031–2035 | Northreach second-generation strategic and ideological disagreements intensify — approved precursor history; no Axiom yet | Northreach and Axiom historical chronology — GM/editorial |
 | 2032 | Help increasingly carries obligations — Fuel becomes Fenwick's key constraint — Payment systems unreliable; local scrip and barter appear; communications thin | Expanded chronology (source table) |
 | 2033 | South Granary Dispute — First evacuations from Fenwick; Kestrel Bay cut off — Late-2033 turn: first unrestored winters in many regions | Expanded chronology (source table) |
 | 2033–2035 | II. The Patchwork — Services survive in islands. Money weakens. Communities begin making their own arrangements. | Six overlapping phases (proposed labels and default trajectory) |
@@ -352,29 +352,38 @@ Sorted by earliest stated year, not inferred exact date. This is a navigation in
 | 2034–2037 | III. Competing Institutions — Utilities, councils, contractors, churches, cooperatives and private compounds compete to keep things running and to decide who gets what. | Six overlapping phases (proposed labels and default trajectory) |
 | 2035 | DZ-R11 — Nordic Shield — regional recognition — [Source](../Dead%20Zone%20History.md#dead-zone-regional-formation-histories) | Verified regional and settlement chronology |
 | 2035–2036 | Ring of affiliated properties; stewards and registries — ORG-01 crews and ORG-03 volunteers hold services together — Delivery-era commerce ends; Blackbox fragments surface publicly | Expanded chronology (source table) |
+| 2036 | Northreach second-generation separation negotiations begin in transitional history — approved default | Northreach and Axiom historical chronology — GM/editorial |
 | 2036 | DZ-R01 — Atlantic Compact — regional recognition — [Source](../Dead%20Zone%20History.md#dead-zone-regional-formation-histories) | Verified regional and settlement chronology |
 | 2037 | First Steward Walkout — Fenwick dual councils — Legitimacy contests begin | Expanded chronology (source table) |
 | 2037 | DZ-R12 — Central European Belt — regional recognition — [Source](../Dead%20Zone%20History.md#dead-zone-regional-formation-histories) | Verified regional and settlement chronology |
 | 2037 | DZ-SET-002 — Alder Crossing — settlement founding or recognizable organizational formation — [Source](../Dead%20Zone%20History.md#dead-zone-settlement-formation-histories) | Verified regional and settlement chronology |
 | 2037–2039 | IV. Legitimacy Contests — The argument shifts from "who can fix it" to "who has the right to govern". | Six overlapping phases (proposed labels and default trajectory) |
+| 2038 | Axiom International founded by Andrew Whitaker in Richmond; four Virginia founding facilities; Michael Bellerose and Sébastien Desjardins remain Northreach — approved default | Northreach and Axiom historical chronology — GM/editorial |
 | 2038 | Rival accounts of agreements circulate — Fenwick ledger audit and merger; Aldane harbour board — Councils diverge into democracies and patronage networks | Expanded chronology (source table) |
 | 2038 | DZ-R03 — Pacific Marches — regional recognition — [Source](../Dead%20Zone%20History.md#dead-zone-regional-formation-histories) | Verified regional and settlement chronology |
 | 2038 | DZ-SET-037 — Fjord Relay — settlement founding or recognizable organizational formation — [Source](../Dead%20Zone%20History.md#dead-zone-settlement-formation-histories) | Verified regional and settlement chronology |
+| 2039 | Axiom Gulf Regional Headquarters — Houston, Texas — approved default | Northreach and Axiom historical chronology — GM/editorial |
 | 2039 | DZ-R09 — Southern Cone — regional recognition — [Source](../Dead%20Zone%20History.md#dead-zone-regional-formation-histories) | Verified regional and settlement chronology |
 | 2039 | DZ-SET-070 — Han Relay — settlement founding or recognizable organizational formation — [Source](../Dead%20Zone%20History.md#dead-zone-settlement-formation-histories) | Verified regional and settlement chronology |
 | 2039–2042 | V. Routes and Reach — Roads, bridges, ports and passes become the arteries of power. Localised violence follows control of movement. | Six overlapping phases (proposed labels and default trajectory) |
 | 2039–2042 | County Road Conflicts (dates approved in 08A) — Hollis Gap trades power for food; Alder Crossing seed exchange — Routes and reach; guilds, escorts and raids | Expanded chronology (source table) |
+| 2040 | Axiom Central American Regional Headquarters — Panama — approved default | Northreach and Axiom historical chronology — GM/editorial |
 | 2040 | DZ-R10 — Western Atlantic Europe — regional recognition — [Source](../Dead%20Zone%20History.md#dead-zone-regional-formation-histories) | Verified regional and settlement chronology |
 | 2040 | DZ-SET-060 — Steppe Relay — settlement founding or recognizable organizational formation — [Source](../Dead%20Zone%20History.md#dead-zone-settlement-formation-histories) | Verified regional and settlement chronology |
+| 2041 | Axiom European Regional Headquarters — Portugal — approved default | Northreach and Axiom historical chronology — GM/editorial |
 | 2041 | DZ-R05 — Isthmus Corridor — regional recognition — [Source](../Dead%20Zone%20History.md#dead-zone-regional-formation-histories) | Verified regional and settlement chronology |
 | 2041 | DZ-SET-015 — Aurora Landing — settlement founding or recognizable organizational formation — [Source](../Dead%20Zone%20History.md#dead-zone-settlement-formation-histories) | Verified regional and settlement chronology |
+| 2042 | Axiom Southern Atlantic Regional Headquarters — Uruguay — approved default | Northreach and Axiom historical chronology — GM/editorial |
 | 2042 | DZ-R19 — Monsoon Heartland — regional recognition — [Source](../Dead%20Zone%20History.md#dead-zone-regional-formation-histories) | Verified regional and settlement chronology |
+| 2043 | Axiom African Regional Headquarters — Ghana — approved default | Northreach and Axiom historical chronology — GM/editorial |
 | 2043 | DZ-R04 — Boreal Reach — regional recognition — [Source](../Dead%20Zone%20History.md#dead-zone-regional-formation-histories) | Verified regional and settlement chronology |
 | 2043 | DZ-R20 — Eastern Pacific Arc — regional recognition — [Source](../Dead%20Zone%20History.md#dead-zone-regional-formation-histories) | Verified regional and settlement chronology |
 | 2043–2045 | VI. Successor Authorities — New arrangements harden into the councils, cooperatives, guilds, enclaves and regimes that Dead Zone inherits. | Six overlapping phases (proposed labels and default trajectory) |
 | 2043–2045 | Settlement Compact (dates approved in 08A); territorial regime — Example successor states settle — Successor authorities harden | Expanded chronology (source table) |
+| 2044 | Axiom Asia-Pacific Regional Headquarters — Philippines — approved default | Northreach and Axiom historical chronology — GM/editorial |
 | 2044 | DZ-R02 — Heartland Territories — regional recognition — [Source](../Dead%20Zone%20History.md#dead-zone-regional-formation-histories) | Verified regional and settlement chronology |
 | 2044 | DZ-R17 — Levant and Gulf Corridor — regional recognition — [Source](../Dead%20Zone%20History.md#dead-zone-regional-formation-histories) | Verified regional and settlement chronology |
+| 2045 | Axiom Pacific North American Operations Center — Washington State — approved default | Northreach and Axiom historical chronology — GM/editorial |
 | 2045 | DZ-R06 — Antillean Waters — regional recognition — [Source](../Dead%20Zone%20History.md#dead-zone-regional-formation-histories) | Verified regional and settlement chronology |
 | 2045 | DZ-R13 — Eastern Mediterranean Marches — regional recognition — [Source](../Dead%20Zone%20History.md#dead-zone-regional-formation-histories) | Verified regional and settlement chronology |
 | 2046 | Nathan (~61) and Rebecca (~57) rule most of the county — Dead Zone example states — **Dead Zone begins** | Expanded chronology (source table) |
@@ -461,7 +470,7 @@ Sorted by earliest stated year, not inferred exact date. This is a navigation in
 
 ## Northreach and Axiom historical chronology — GM/editorial
 
-Recovered from the approved Northreach section of [05E](../Corporate%20History.md#other-corporate-powers-and-retailers--starter-histories-and-profiles) on expanding-history and restored to main. Core chronology approved November 28, 2026; later-era split conditional, not compulsory.
+Recovered from the approved Northreach section of [05E](../Corporate%20History.md#other-corporate-powers-and-retailers--starter-histories-and-profiles) on expanding-history and restored to main. Core chronology approved November 28, 2026. Owner-approved 20 December 2026: 2038 founding, precursor history, ideological direction and four founding plus seven expansion holdings; default history, not compulsory campaign outcomes. [Axiom public profile](../Corporate%20Histories/Axiom%20International.md); [GM companion](AXIOM-INTERNATIONAL-GM.md). Signal Lost is 2031–2035, the optional transitional playbook spans 2036–2045, and Dead Zone begins 2046. Older era labels in this index await separate reconciliation; calendar dates and regional recognition years are unchanged.
 
 | Date | Development |
 |---|---|
@@ -478,7 +487,17 @@ Recovered from the approved Northreach section of [05E](../Corporate%20History.m
 | 2021 | Belize permanent regional headquarters opens; Thomas Whitaker regional director |
 | 2022 | Grace Whitaker elected independent CircuitPoint chair |
 | 2021–2026 | Northreach established global operations; founders retain control through Core |
-| 2031–2045 | Conditional Signal Lost split: Andrew Whitaker establishes Axiom International; Michael Bellerose and Sébastien Desjardins remain Northreach; exact date open |
+| 2027–2030 | Northreach regional discretion, common governance and accountable-records debate; see approved historical bridge and GM companion |
+| 2031–2035 | Northreach leadership and ideological disagreement deepens during Signal Lost |
+| 2036–2037 | Negotiations toward separate corporate governance during transitional history; exact terms open |
+| 2038 | Andrew Whitaker establishes Axiom International in Richmond; Michael Bellerose and Sébastien Desjardins remain Northreach; four founding facilities established in Virginia |
+| 2039 | Axiom Gulf Regional Headquarters — Houston, Texas |
+| 2040 | Axiom Central American Regional Headquarters — Panama |
+| 2041 | Axiom European Regional Headquarters — Portugal |
+| 2042 | Axiom Southern Atlantic Regional Headquarters — Uruguay |
+| 2043 | Axiom African Regional Headquarters — Ghana |
+| 2044 | Axiom Asia-Pacific Regional Headquarters — Philippines |
+| 2045 | Axiom Pacific North American Operations Center — Washington State |
 | 2046 onward | Conditional Dead Zone scenario: Northreach and Axiom survive separately; restructuring details open |
 
 ## Global historical events and Core foundations (1962–2026)
