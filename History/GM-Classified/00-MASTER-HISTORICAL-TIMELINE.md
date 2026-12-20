@@ -4,7 +4,7 @@
 
 **Audience: GM only. Not for player publication.**
 
-**Owner-approved era reconciliation (20 December 2026):** Core history through 2030; Signal Lost 2031–2035; optional transition 2036–2045 ([The Long Unravelling](../The%20Long%20Unravelling.md)); Dead Zone 2046 onward. Older combined-phase labels describe historical dates, not playable boundaries. Regional recognition: 14 by end 2045; 16 by end 2046; five more 2047–2051. The [regional formation record](../Dead-Zone/08A-DEAD-ZONE-REGIONAL-FORMATION.md) controls. See [2039 public annual history](../Transition/2039.md) and [restricted companion](2039-ANNUAL-HISTORY-GM.md). Full new annual draft text 2032–2038 remains unrecovered; approved existing source history is preserved.
+**Owner-approved era reconciliation (20 December 2026):** Core history through 2030; Signal Lost 2031–2035; optional transition 2036–2045 ([The Long Unravelling](../The%20Long%20Unravelling.md)); Dead Zone 2046 onward. Older combined-phase labels describe historical dates, not playable boundaries. Regional recognition: 14 by end 2045; 16 by end 2046; five more 2047–2051. The [regional formation record](../Dead-Zone/08A-DEAD-ZONE-REGIONAL-FORMATION.md) controls. See [2039 public annual history](../Transition/2039.md) and [restricted companion](2039-ANNUAL-HISTORY-GM.md). The full approved source annual event descriptions 2032–2038 are restored in the [annual record](../Annual%20Historical%20Reconstruction%202032-2038.md) and [GM companion](2032-2038-ANNUAL-RECONSTRUCTION-GM.md); established subject history is preserved.
 
 **GM ONLY — BEGIN**
 
@@ -1234,6 +1234,10 @@ These public entries supplement the existing internal chronology; no classified 
 
 **GM ONLY — END**
 
-## 2032–2038 annual reconstruction
+**GM ONLY — BEGIN**
 
-Owner-authorized individual annual event reconstruction: [public annual history](../Annual%20Historical%20Reconstruction%202032-2038.md) and [restricted companion](2032-2038-ANNUAL-RECONSTRUCTION-GM.md). Existing subject canon governs; reconstruction is not a verbatim transcript. 2039 remains in its separate annual record.
+## Approved 2026–2039 annual historical records
+
+The [2026–2031 bridge](../Historical%20Bridge%202026-2031.md) contains the approved public entries and complete original recovered descriptions; see the [restricted companion](2027-HISTORICAL-BRIDGE-GM.md). The source-derived [2032–2038 annual history](../Annual%20Historical%20Reconstruction%202032-2038.md) and [restricted annual companion](2032-2038-ANNUAL-RECONSTRUCTION-GM.md) restore the approved dated developments and supersede earlier concise reconstruction wording. [2039 public history](../Transition/2039.md) and [restricted 2039 history](2039-ANNUAL-HISTORY-GM.md) contain that year's approved detailed developments. These records control their specific dated events; the master timeline is an index. The [regional chronology](../Dead-Zone/08A-DEAD-ZONE-REGIONAL-FORMATION.md) and [The Long Unravelling](../The%20Long%20Unravelling.md) preserve the approved regional dates and transition framework through 2051. No additional 2040–2045 annual events are inferred.
+
+**GM ONLY — END**

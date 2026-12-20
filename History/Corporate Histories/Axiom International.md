@@ -37,6 +37,12 @@ Axiom combines security and defence specialists with civilian analysts, engineer
 
 The name Axiom reflects Whitaker's belief in fundamental principles. His conviction that his own strategic premises are correct increasingly shapes corporate ideology. Axiom can become more doctrinaire and uncompromising in policy than Northreach; its rhetoric of commercial independence may coexist with increasingly extreme decisions. This is a meaningful distinction, not a blanket judgment that every employee or contract is malign. Communities may value protection, reconstruction and services while others criticize corporate influence, conditional assistance or the rigidity of its doctrine. Axiom remains a corporate organization with real commercial functions, not an explicitly religious or cult organization.
 
+Axiom recognizes that emerging regional governments may possess legitimacy without maintaining continuity with pre-collapse national institutions.
+
+This willingness to recognize and negotiate with new authorities becomes one of its distinguishing characteristics.
+
+However, Axiom's emphasis on contractual independence also generates criticism from communities that believe private corporations should accept broader humanitarian and social responsibilities.
+
 ## 3. Historical development
 
 | Period | Development |
@@ -52,40 +58,125 @@ The name Axiom reflects Whitaker's belief in fundamental principles. His convict
 
 Public sources may establish the separation and subsequent distinct corporate identities when contemporary records make them knowable. The private negotiations, family tensions and ideological development are not automatically public knowledge. See the [Northreach Core profile](Northreach%20Global%20Security) for the original corporation's history through January 2026. No founder death, retirement date or Northreach successor executive title is implied here.
 
+### Establishment of Axiom International — 2038
+
+Andrew Whitaker formally establishes Axiom International as an independent corporation.
+
+The new organization initially relies upon experienced former Northreach personnel, independently negotiated commercial agreements and resources obtained through the corporate separation or subsequent acquisitions; exact assets, legal terms and transfers are not established.
+
+Axiom begins establishing its own administrative structure, professional standards, recruitment programs and corporate identity.
+
+Northreach continues operating independently under its remaining leadership.
+
+The establishment of Axiom does not immediately result in open hostility between the two corporations.
+
+### Independent expansion — 2039–2042
+
+Axiom develops commercial relationships with emerging regional governments, industrial organizations, merchant networks and independent settlements.
+
+Its decentralized operational structure allows regional managers to negotiate agreements suited to local conditions.
+
+The corporation expands its services beyond traditional security contracting into infrastructure management, technical support, commercial logistics and institutional development.
+
+### Corporate consolidation — 2043–2045
+
+Axiom consolidates its regional operations, establishes permanent administrative facilities and develops increasingly sustainable sources of equipment, supplies and professional personnel.
+
+By the end of the transitional period, Axiom has developed a corporate identity independent of its Northreach origins.
+
+### Axiom in Dead Zone — 2046 onward
+
+Axiom International enters Dead Zone as an established corporate power with its own personnel, commercial relationships, facilities and institutional interests.
+
+Its presence varies considerably between regions. Some authorities regard Axiom as a valuable commercial partner, while others consider its independence and influence a potential challenge to their sovereignty.
+
+For the first regional headquarters outside Virginia, see the complete [2039 Gulf expansion record](../Transition/2039.md#axiom-international--gulf-expansion). The detailed negotiations and pre-founding motivations remain restricted in the GM companion.
+
 ## 4. Corporate governance
 
 A privately held board of directors provides governance and ownership oversight. Andrew Whitaker serves as chairman and chief executive officer. A central executive team maintains corporate standards, while regional directors administer regional headquarters, operational facilities and field offices. Regional discretion does not supersede lawful local authority or establish automatic ownership of facilities.
 
-| Executive position | Responsibilities |
-|---|---|
-| Chairman and chief executive officer | Corporate strategy, executive leadership and major relationships |
-| Chief operating officer | Operational coordination, regional administration and personnel |
-| Chief financial officer | Finance, accounting, resource allocation and sustainability |
-| Chief intelligence officer | Strategic analysis, commercial intelligence and assessment |
-| Chief security officer | Security services, professional standards and facility protection |
-| Chief technical officer | Communications, engineering, information systems and technical development |
-| Chief commercial officer | Contracts, business development and commercial partnerships |
+| Position | Responsibilities |
+| --- | --- |
+| Chairman and CEO | Corporate strategy, executive leadership and major institutional relationships. |
+| Chief Operating Officer | Operational coordination, regional administration and personnel deployment. |
+| Chief Financial Officer | Corporate finances, resource allocation, accounting and financial sustainability. |
+| Chief Intelligence Officer | Strategic analysis, commercial intelligence and risk assessment. |
+| Chief Security Officer | Security operations, professional standards and facility protection. |
+| Chief Technical Officer | Communications, information systems, engineering and technical development. |
+| Chief Commercial Officer | Contract negotiations, business development and commercial partnerships. |
 
 Individual executive appointments other than Andrew, board membership, equity breakdown and succession dates are not established.
 
 ## 5. Operational divisions
 
-| Division | Responsibilities |
-|---|---|
-| Security Services | Protective services, facility and personnel protection, commercial security and consulting. |
-| Defence Services | Professional training, defence consulting, organizational development and contracted support within applicable authority. |
-| Strategic Intelligence | Commercial and geopolitical analysis, information verification, risk assessment and strategic forecasting. |
-| Logistics and Infrastructure | Transportation, warehousing, maintenance, procurement, distribution and infrastructure support. |
-| Engineering and Technical Services | Communications, engineering, electrical systems, equipment maintenance and information systems. |
-| Medical and Emergency Services | Occupational care, medical support, emergency assistance and evacuation coordination under appropriate arrangements. |
-| Corporate Development | Negotiation, business development, acquisitions and regional partnerships. |
-| Corporate Administration | Personnel, recruitment, legal affairs, compliance, finance, employee welfare and professional development. |
+### Security Services Division
+
+Responsible for professional protective services, commercial security, facility protection, personnel security and security consulting.
+
+Its clients include regional governments, industrial facilities, commercial organizations and independent settlements.
+
+### Defence Services Division
+
+Provides professional training, defence consulting, organizational development and contracted defence support to authorized clients.
+
+Its activities are governed by corporate policy and negotiated contractual limitations.
+
+### Strategic Intelligence Division
+
+Conducts geopolitical analysis, commercial intelligence, regional risk assessments, information verification and strategic forecasting.
+
+It maintains records concerning political developments, economic conditions, emerging organizations and regional stability.
+
+### Logistics and Infrastructure Division
+
+Coordinates transportation, warehousing, equipment maintenance, commercial distribution and infrastructure support.
+
+This division becomes increasingly important as conventional international supply chains disappear.
+
+### Engineering and Technical Services Division
+
+Provides communications support, engineering expertise, technical maintenance, electrical infrastructure assistance and information systems management.
+
+Its personnel support both internal corporate requirements and contracted external projects.
+
+### Medical and Emergency Services Division
+
+Provides occupational healthcare, emergency medical assistance, evacuation coordination and medical support for corporate operations.
+
+External services may be provided through commercial contracts or negotiated humanitarian agreements.
+
+### Corporate Development Division
+
+Responsible for identifying commercial opportunities, negotiating partnerships, evaluating acquisitions and developing relationships with regional authorities.
+
+### Corporate Administration Division
+
+Oversees personnel management, recruitment, legal affairs, contractual compliance, financial administration, employee welfare and professional development.
 
 These divisions describe functions, not guaranteed local capability, staffing or equipment. Crisis management, emergency planning and business continuity are cross-divisional services.
 
 ## 6. Personnel and recruitment
 
-Axiom recruits former military, police and civilian security professionals, as well as analysts, investigators, regional specialists, engineers, mechanics, electricians, communications technicians, clinicians, paramedics, transport coordinators, warehouse and procurement workers, accountants, negotiators, administrators, educators, cooks and maintenance personnel. Internal professional training and apprenticeships sustain expertise. By Dead Zone, increasing numbers of younger employees train under post-collapse conditions; founding professionals and younger personnel may differ in outlook. No fixed recruitment numbers, salaries, ranks or game benefits are established.
+Axiom recruits from a broad professional population rather than exclusively from former military organizations.
+
+| Personnel category | Examples |
+| --- | --- |
+| Security professionals | Former military, law-enforcement and civilian security personnel. |
+| Intelligence professionals | Analysts, researchers, investigators and regional specialists. |
+| Technical professionals | Engineers, mechanics, electricians and communications technicians. |
+| Medical professionals | Physicians, nurses, paramedics and medical technicians. |
+| Logistics professionals | Transportation coordinators, warehouse personnel and procurement specialists. |
+| Commercial professionals | Accountants, negotiators, administrators and business managers. |
+| Civilian support personnel | Educators, cooks, maintenance workers and other support occupations. |
+
+Axiom maintains internal professional training programs and apprenticeship opportunities.
+
+By Dead Zone, an increasing proportion of its personnel have received their education and professional training entirely after the collapse.
+
+This creates a generational difference between its founding professionals and its younger employees.
+
+No fixed recruitment numbers, salaries, ranks or game benefits are established.
 
 ## 7. Holdings and expansion
 
@@ -93,10 +184,10 @@ The following named facilities, approximate locations and years are approved def
 
 | Year | Holding | Location | Primary function |
 |---|---|---|---|
-| 2038 | Axiom Corporate Headquarters | Richmond, Virginia, United States | Executive administration, analysis and governance |
-| 2038 | Axiom Operations and Training Center | Central Virginia, United States | Training, accommodation, coordination and maintenance |
-| 2038 | Axiom Atlantic Logistics Center | Hampton Roads, Virginia, United States | Maritime logistics, warehousing and distribution |
-| 2038 | Axiom Technical Services Center | Richmond metropolitan area, Virginia, United States | Communications, engineering, maintenance and information systems |
+| 2038 | Axiom Corporate Headquarters | Richmond, Virginia, United States | Executive administration, intelligence analysis and corporate governance |
+| 2038 | Axiom Operations and Training Center | Central Virginia, United States | Personnel training, accommodation, operational coordination and equipment maintenance |
+| 2038 | Axiom Atlantic Logistics Center | Hampton Roads, Virginia, United States | Maritime logistics, warehousing and commercial distribution |
+| 2038 | Axiom Technical Services Center | Richmond metropolitan area, Virginia, United States | Communications, engineering, technical maintenance and information systems |
 | 2039 | Gulf Regional Headquarters | Houston, Texas, United States | Regional administration and Gulf commercial relationships |
 | 2040 | Central American Regional Headquarters | Panama | Central American regional operations |
 | 2041 | European Regional Headquarters | Portugal | European regional operations |
@@ -107,9 +198,39 @@ The following named facilities, approximate locations and years are approved def
 
 The original four facilities supply an initial operating foundation, not global self-sufficiency. Regional headquarters, operational compounds, training and technical facilities, distribution centers, medical facilities, field offices and commercial liaison offices can be owned, leased, jointly administered or contractually provided; their particular ownership and availability must be established separately. Exact property names beyond the approved functional labels, sites, acquisition histories, legal title, staffing, clients, and conditions of survival are open for later historical development.
 
+### Facility classifications
+
+| Facility classification | Primary function |
+| --- | --- |
+| Corporate headquarters | Executive leadership, governance and strategic coordination. |
+| Regional headquarters | Regional administration, commercial development and operational management. |
+| Operational compounds | Personnel accommodation, training, maintenance and logistical support. |
+| Technical facilities | Communications, engineering and equipment maintenance. |
+| Distribution centers | Warehousing, procurement and commercial distribution. |
+| Medical facilities | Personnel healthcare and emergency medical support. |
+| Field offices | Local administration, client relationships and contractual coordination. |
+| Commercial liaison offices | Representation within independent settlements and regional authorities. |
+
+Axiom does not necessarily own every facility it operates. Some may be leased, jointly administered or provided through contractual agreements.
+
 ### Commercial and industrial portfolio
 
-Approved acquisition and operating categories are freight and personnel transportation businesses; agricultural properties and food provisioning; equipment maintenance workshops; communications facilities; warehouses and distribution centers; commercial maritime assets; engineering businesses; residential properties for employees and dependents; medical facilities; and energy infrastructure supporting facilities. These are the approved framework for development through 2039–2045, not a list of already identified subsidiaries or guaranteed individual acquisitions. Most may operate under existing divisions without separate brands. Develop each acquisition's timing, rationale, source of funds or resources and legitimate title in the applicable annual history. No Northreach property automatically becomes Axiom property.
+Approved acquisition and operating categories:
+
+| Holding category | Strategic purpose |
+| --- | --- |
+| Commercial transportation companies | Independent freight and personnel transportation. |
+| Agricultural properties | Food production and personnel provisioning. |
+| Equipment maintenance workshops | Repair and refurbishment capabilities. |
+| Communications facilities | Independent regional communications. |
+| Warehouses and distribution centers | Resource storage and commercial distribution. |
+| Commercial maritime assets | International transportation and trade. |
+| Engineering businesses | Infrastructure maintenance and reconstruction. |
+| Residential properties | Employee and dependent accommodation. |
+| Medical facilities | Personnel healthcare and contracted medical services. |
+| Energy infrastructure | Reliable electricity for corporate facilities. |
+
+These categories are the approved framework for development through 2039–2045, not a list of already identified subsidiaries or guaranteed individual acquisitions. Most may operate under existing divisions without separate brands. Develop each acquisition's timing, rationale, source of funds or resources and legitimate title in the applicable annual history. No Northreach property automatically becomes Axiom property.
 
 ## 8. Corporate economics
 
@@ -131,16 +252,76 @@ Revenue derives from security contracts, training, strategic consulting, transpo
 
 The relationships are possibilities, not confirmed universal contracts, secret affiliations, ownership or shared command. Axiom's relationship with Northreach need not be uniformly hostile. Commercial competition, personal loyalty and cooperation can coexist.
 
+Independent settlements
+
+Potential clients, suppliers and local commercial partners.
+
+These relationships are deliberately not universal. Individual agreements, disputes and rivalries can develop differently across regions.
+
+### Relationship with Northreach
+
+The relationship between Axiom and Northreach should remain one of the more complex corporate relationships in Blackbox Protocol.
+
+Neither organization considers itself merely a continuation or subordinate component of the other.
+
+Their shared history creates opportunities for professional cooperation, personal loyalty, commercial competition and institutional conflict.
+
+Former colleagues may maintain friendships despite corporate disagreements. Families may find themselves divided between the two organizations.
+
+Axiom's success may be interpreted by Northreach as evidence of its former leadership's capabilities or as a challenge to its institutional legacy.
+
+### Relationship with Blackbox
+
+Axiom and Blackbox perform some overlapping services, but their institutional purposes remain distinct.
+
+Blackbox exists primarily to preserve civilian life, essential services and institutional continuity. Axiom is a commercial corporation providing contracted professional services.
+
+The organizations may cooperate during emergencies without sharing political allegiance, ownership or institutional authority.
+
 ## 10. Institutional character and vulnerabilities
 
-| Dimension | Northreach | Axiom |
-|---|---|---|
-| Origins | Founded 2003 before collapse | Founded 2038 in transitional period |
-| Emphasis | Professional continuity, established relationships and institutional stability | Strategic adaptability, discretion and independent relationships |
-| Expansion | Measured and sustainable | Opportunity-driven, within actual capacity |
-| Culture | Professional tradition and common accountability | Professional innovation and increasingly assertive ideological direction |
+| Characteristic | Northreach | Axiom |
+| --- | --- | --- |
+| Founded | 2003 | 2038 |
+| Institutional origins | Pre-collapse international corporation | Transitional successor corporation |
+| Primary philosophy | Institutional continuity | Strategic adaptability |
+| Organizational structure | Established corporate hierarchy | Decentralized regional authority |
+| Commercial relationships | Long-term institutional partnerships | Flexible negotiated partnerships |
+| Expansion strategy | Deliberate and measured | Opportunity-driven |
+| Corporate culture | Professional tradition | Professional innovation |
+| Political approach | Preservation of established relationships | Recognition of emerging authorities |
+| Shared characteristics | Professional competency, corporate independence and international experience | Professional competency, corporate independence and international experience |
 
-Axiom faces conflicting regional priorities, loss of major contracts, overextension, political suspicion, generational disagreement, unresolved Northreach obligations, shortages of replacement equipment and public mistrust. Service successes and failures are region-dependent. Some policies may be increasingly extreme; neither corporation is automatically good or evil. Individual personnel have responsibility for their own conduct.
+Neither organization is inherently more ethical than the other. Their conduct depends upon leadership decisions, contractual obligations, regional circumstances and individual personnel.
+
+### Corporate vulnerabilities
+
+| Vulnerability | Potential consequences |
+| --- | --- |
+| Decentralized management | Regional directors may develop conflicting priorities. |
+| Commercial dependency | Loss of major contracts may threaten regional operations. |
+| Corporate expansion | Growth may exceed available personnel and logistical capacity. |
+| Political neutrality | Competing authorities may question Axiom's loyalty. |
+| Generational differences | Founding personnel and younger professionals may disagree over corporate values. |
+| Northreach legacy | Personal relationships and unresolved obligations may complicate corporate decisions. |
+| Resource limitations | Equipment, medical supplies and technical components may become difficult to replace. |
+| Public perception | Communities may distrust corporations exercising substantial independent influence. |
+
+These vulnerabilities provide meaningful opportunities for GM campaigns without requiring Axiom to become a predetermined antagonist.
+
+### Public reputation
+
+Axiom's reputation varies according to regional experience.
+
+In communities where it has protected essential infrastructure, restored transportation or supported local institutions, it may be regarded as a reliable professional organization.
+
+Elsewhere, its commercial influence, independent security capabilities and willingness to negotiate with competing political authorities may generate suspicion.
+
+Some critics argue that Axiom benefits from political fragmentation. Its supporters maintain that the corporation provides services that emerging governments cannot independently sustain.
+
+Neither interpretation represents an absolute truth applicable to every Axiom operation.
+
+The approved ideological direction remains controlling: Axiom's more uncompromising policies may create significant opposition, but individual conduct and local outcomes are not predetermined.
 
 ## 11. Date and campaign boundaries
 

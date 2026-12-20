@@ -49,3 +49,10 @@ This matrix governs subsequent historical drafting, not mechanical rules, stock 
 Jay directs concrete corporate evolution starting in 2027 to support plausible Dead Zone conditions. See the [2027 GM companion](2027-HISTORICAL-BRIDGE-GM.md#corporate-continuity-implications-for-2031-and-2046) for the 2027 decisions, their potential later implications, and still-open corporate development. The [public 2027 history](../Core/2027-HISTORICAL-BRIDGE.md#the-corporate-landscape-at-year-end) owns dated working public events. None of the approved default outcomes in the table above is changed or made inevitable. Parent ownership, independent businesses, existing appointments, exact successor identities, local timing, actual asset title and lawful authority remain distinct. No new supplier genealogy is inferred.
 
 **Owner approval — 20 December 2026:** See [Axiom GM companion](AXIOM-INTERNATIONAL-GM.md) for the reaffirmed ideological direction and the second-generation separation. The former 2031–2045 era label is superseded: Signal Lost is 2031–2035, transitional history 2036–2045, Dead Zone starts 2046. Any earlier corporate dissolution deadline expressed as the end of the former fifteen-year Signal Lost period remains an end-of-2045 default planning horizon; no other corporation's timeline is accelerated by this Axiom reconciliation.
+
+
+**GM ONLY — BEGIN**
+
+**Original annual source recovery — 20 December 2026:** The complete [bridge](../Historical%20Bridge%202026-2031.md), [2032–2038 dated public corporate developments](../Annual%20Historical%20Reconstruction%202032-2038.md), [restricted annual companion](2032-2038-ANNUAL-RECONSTRUCTION-GM.md) and [2039 annual history](../Transition/2039.md) restore the approved corporate continuity details. The [Axiom profile](../Corporate%20Histories/Axiom%20International.md) and [restricted profile](AXIOM-INTERNATIONAL-GM.md) govern the formal 2038 independence, 2039 Houston headquarters and subsequent approved facility establishment schedule. Exact acquisitions and other unapproved specifics remain open.
+
+**GM ONLY — END**

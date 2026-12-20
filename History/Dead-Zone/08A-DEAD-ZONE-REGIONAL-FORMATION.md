@@ -409,6 +409,34 @@ Disputed labels: R14 Western Sahara; R07 Essequibo; R13 Crimea and Kosovo; R17 P
 
 Preserve established Heritage leadership and county-scale territorial origins. Regional authorities are not presumed to control their entire geographical regions. North American land assignments are approved under G01 (Development/Audits/H05-G01-NORTH-AMERICAN-BOUNDARY-PROPOSAL.md); G02 overseas assignments are approved; smaller-island, maritime and detailed map polygons remain pending; formal founding years are approved under G04; administrative arrangements are recorded under G03. The 2051 administrative arrangements, named leadership and succession, and jurisdiction types are approved under G03–G06 and integrated above. Exact founding days, office opening dates, identity collision checks, rival factions, detailed political histories and precise political boundaries remain outstanding. The 78 settlement records and supplier assignments are separate development work. Future faction expansion should include diverse successor governments, military administrations, territorial republics, authoritarian regimes and competing merchant organizations.
 
+## Regional recognition chronology — approved chronological index
+
+| Recognition year | Region | Principal authority at the regional reference baseline |
+| --- | --- | --- |
+| 2035 | R11 — Nordic Shield | Northern Utilities Accord |
+| 2036 | R01 — Atlantic Compact | Atlantic Municipal Compact |
+| 2037 | R12 — Central European Belt | Central Works Federation |
+| 2038 | R03 — Pacific Marches | Pacific Watershed Assembly |
+| 2039 | R09 — Southern Cone | Southern Granary Union |
+| 2040 | R10 — Western Atlantic Europe | Atlantic Civic League |
+| 2041 | R05 — Isthmus Corridor | Isthmus Transit League |
+| 2042 | R19 — Monsoon Heartland | Monsoon Basin Councils |
+| 2043 | R04 — Boreal Reach | Northern Relay Council |
+| 2043 | R20 — Eastern Pacific Arc | Eastern Harbor Exchange |
+| 2044 | R02 — Heartland Territories | Heritage Territory; Prairie Mutual League |
+| 2044 | R17 — Levant and Gulf Corridor | Caravan Water Accord |
+| 2045 | R06 — Antillean Waters | Island Harbor Accord |
+| 2045 | R13 — Eastern Mediterranean Marches | Danube Passage Council |
+| 2046 | R07 — Equatorial Basin | River Basin Exchange |
+| 2046 | R16 — Eastern and Southern African Reach | Great Lakes Mutual Council; Cape Port Authority |
+| 2047 | R14 — Saharan Rim | Oasis Passage Accord |
+| 2048 | R08 — Andean Spine | Highland Water Compact |
+| 2048 | R15 — Western Equatorial Africa | West River Exchange |
+| 2049 | R18 — Inner Asian Steppe | Steppe Transit Compact |
+| 2051 | R21 — Southern Ocean Reach | Southern Maritime Accord |
+
+The authority column identifies the established regional institutions, not the date at which each necessarily acquired its authority. Formation and founding dates remain governed by each regional entry. The 2034 Northern Utilities Accord, 2035 Nordic Shield recognition and 2035 Atlantic Municipal Compact founding are included in the [annual history](../Annual%20Historical%20Reconstruction%202032-2038.md).
+
 ## Regional reorganization chronology
 
 2035–2039: five regions emerge through emergency delegation and administrative fragmentation. 2040–2045: nine further regions become recognizable as temporary jurisdictions harden into durable arrangements. 2046: two further regions are recognized (Equatorial Basin and Eastern and Southern African Reach); exact dates within the year remain unspecified. 2047–2051: five further regions are recognized: Saharan Rim (2047), Andean Spine and Western Equatorial Africa (2048), Inner Asian Steppe (2049), and Southern Ocean Reach (2051). Fourteen regions are recognized at the close of 2045 and sixteen by the close of 2046; do not assume either 2046 recognition at campaign opening. These are default historical dates, not compulsory campaign outcomes. Regional recognition is not equivalent to formal faction founding or sovereignty. The complete 21-region atlas represents the 2051 baseline; earlier campaigns use the geography retrospectively and may encounter regions before formal recognition. Existing settlement founding dates remain unchanged. Heritage Ranch (2008), County Road Conflicts (2039–2042), Settlement Compact (2043–2045), and Red Fork (2047) retain their established chronology. No single government partitions the entire world.

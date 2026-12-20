@@ -663,3 +663,9 @@ Owner authorized recovery of omissions from discussion.pdf. Restored 49 dated so
 - Commit: `a3d2cb8c3af6d025b344cbded75514ce4d3afa3a` on main.
 - Changed: `History/Annual Historical Reconstruction 2032-2038.md`, `History/GM-Classified/2032-2038-ANNUAL-RECONSTRUCTION-GM.md`, `History/Transition/2039.md`, `History/GM-Classified/2039-ANNUAL-HISTORY-GM.md`, `Development/Development Register.md`, `Development Log.md`.
 - Independent GitHub readback matched every intended file exactly (138,052, 15,444, 23,019, 2,999, 134,921, 99,068 characters respectively). Original annual event descriptions and restricted developments restored. Supporting-file comparison continues.
+
+## 2026-12-20 — Original approved history recovery: 2027–2031 bridge
+
+- Commit: `94ff7d1c432e9e680448378d53e75d7e5160f7d1` on main.
+- Changed: `History/Historical Bridge 2026-2031.md`, `History/GM-Classified/2027-HISTORICAL-BRIDGE-GM.md`, `Development/Development Register.md`, `Development Log.md`.
+- Independent exact main readback succeeded for all four files (153,386, 22,400, 135,647, 99,719 characters respectively). Restored original descriptions in the bridge's existing event identifiers, full chronological progression, Blackbox OS capability descriptions and restricted material. No mechanics changes.

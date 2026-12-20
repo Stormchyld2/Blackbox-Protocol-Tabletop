@@ -2,7 +2,7 @@
 
 Corporate history. Each entry keeps its own status. Details the history does not state are open for the GM.
 
-Dated public continuations: [2026 historical bridge](Core/2026-HISTORICAL-BRIDGE.md) and [2027 corporate changes](Core/2027-HISTORICAL-BRIDGE.md#the-corporate-landscape-at-year-end). The annual records own dated historical events; identities and established governance remain controlled by the individual corporate dossiers.
+Dated public continuations: [2026–2031 historical bridge](Historical%20Bridge%202026-2031.md), [2032–2038 annual corporate developments](Annual%20Historical%20Reconstruction%202032-2038.md) and [2039 corporate developments](Transition/2039.md#corporate-developments). The original 2026/2027 snapshots remain available for provenance. The annual records own dated historical events; identities and established governance remain controlled by the individual corporate dossiers.
 
 **Later-era reference (not Core player material):** [Axiom International — corporate history and holdings](Corporate%20Histories/Axiom%20International.md), owner-approved 20 December 2026. Axiom's profile applies only from its 2038 establishment and the relevant event dates.
 

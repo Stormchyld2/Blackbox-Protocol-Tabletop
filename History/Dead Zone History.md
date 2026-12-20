@@ -1,6 +1,6 @@
 # Dead Zone History
 
-Dead Zone historical baseline and regional and settlement formation histories. Each entry keeps its own status. Details the history does not state are open for the GM.
+Dead Zone historical baseline and regional and settlement formation histories. See the [approved transition framework](The%20Long%20Unravelling.md), [regional recognition chronology through 2051](Dead-Zone/08A-DEAD-ZONE-REGIONAL-FORMATION.md#regional-reorganization-chronology) and [restoration principles](../Worldbuilding/Campaign%20Principles/Dead%20Zone.md#restoration-as-a-living-part-of-dead-zone). Each entry keeps its own status. Details the history does not state are open for the GM.
 
 ---
 

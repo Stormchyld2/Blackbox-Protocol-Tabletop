@@ -38,11 +38,66 @@ These additions expand the approved annual precursor history, not a premature br
 | 2039–2045 | Independent commercial relationships and the approved public facility milestones develop in their respective years. Do not infer individual acquisitions or transfer of ownership, or pre-approve new annual events. |
 | 2046 onward | Two separate surviving corporate organizations in the default setting. The older Dead Zone shortened name Axiom remains valid as international reach contracts; the public founding name is Axiom International. Exact later corporate reach and individual facility survival remain campaign-dependent. |
 
+### Original approved lead-up narrative
+
+### Origins of the division — 2026–2030
+
+Before the collapse, Andrew Whitaker develops professional experience within Northreach's international operations.
+
+Increasing geopolitical instability, economic uncertainty and changing government relationships encourage him to question whether Northreach's existing organizational structure is sufficiently adaptable.
+
+These disagreements remain largely professional. Northreach continues functioning as a unified corporation.
+
+### Strategic disagreements — 2031–2033
+
+During the initial years of the collapse, Northreach experiences increasing difficulties maintaining communications, contractual relationships, personnel support and international coordination.
+
+Andrew Whitaker advocates greater regional operational autonomy and the establishment of commercial relationships with emerging local authorities.
+
+Other members of Northreach's leadership emphasize preserving existing institutional relationships, corporate governance and contractual responsibilities.
+
+Both approaches possess legitimate advantages and disadvantages.
+
+### Competing corporate strategies — 2034–2035
+
+As Signal Lost progresses, differences between the competing leadership groups become increasingly pronounced.
+
+Whitaker argues that Northreach cannot indefinitely maintain obligations to institutions that no longer possess the resources or authority to fulfill their own responsibilities.
+
+The opposing leadership maintains that abandoning established commitments could undermine Northreach's reputation, professional identity and long-term institutional stability.
+
+Regional managers and senior personnel begin aligning themselves with the competing approaches.
+
+### Separation negotiations — 2036–2037
+
+Following the conclusion of Signal Lost, Northreach's leadership enters negotiations concerning a possible organizational separation.
+
+The negotiations address corporate assets, intellectual property, personnel, existing contracts, financial obligations, commercial relationships and future competition.
+
+Employees are not automatically transferred according to their regional assignments. Individual professional commitments and negotiated employment arrangements influence their decisions.
+
+The division also creates personal tensions among families and professional relationships that have existed for decades.
+
+The exact transfer terms and individual affiliations remain unspecified. For the dated record, see the [restricted annual history](2032-2038-ANNUAL-RECONSTRUCTION-GM.md).
+
 ## Ownership and disclosure
 
 Retain Northreach's approved founding history, ownership model and personnel identities; the split is not retroactive to Core. Axiom's initial holdings and regional expansion are established at the framework level in the public reference. The exact asset-allocation agreement, ownership shares, purchase or lease terms, contracts, staffing and appointments are not fixed. No political sovereignty, secret alliance, forced transfer, authority over Blackbox, or mandatory player event follows from a facility or client relationship. Publish only the publicly knowable historical record up to the campaign date; private ideology, motivations and negotiations must be learned through appropriate evidence or GM disclosure.
 
 ## GM campaign integration
+
+| Campaign role | Application |
+| --- | --- |
+| Employer | Characters undertake professional assignments as employees or independent contractors. |
+| Commercial partner | Settlements negotiate access to equipment, services or technical expertise. |
+| Patron | Axiom provides resources for expeditions, investigations or infrastructure projects. |
+| Competitor | Characters encounter competing commercial interests. |
+| Political intermediary | Axiom facilitates negotiations between independent authorities. |
+| Institutional faction | Characters become involved in internal corporate disputes. |
+| Antagonist | Particular executives, regional commands or contractual decisions create opposition. |
+| Ally | Axiom assists characters or communities facing shared challenges. |
+
+During The Long Unravelling, players could even participate in Axiom's founding, influence its early corporate relationships or experience the Northreach separation from either side.
 
 Axiom may act as an employer of staff or independent contractors, commercial partner, expedition or reconstruction patron, competitor, political intermediary, institutional faction, ally or antagonist in particular circumstances. Characters may participate in the separation and establishment of regional relationships during the optional transitional playbook (2036–2045), or encounter the organizations independently in Dead Zone. Individual executive or regional decisions can generate opposition without making every member an antagonist. Do not invent approved biographies, automatic access, resource pools, mechanics, secret relationships or a single causal explanation for the collapse. Alternate campaign histories may change the default split and holdings.
 

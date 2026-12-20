@@ -172,3 +172,12 @@ Cross-era recovery reference; retain source approval and era restrictions. Final
 [Independent GM reference](Signal%20Lost%20-%20VOLCHYA-BRATVA-CONTINUITY.md)
 
 **GM ONLY — END**
+
+
+**GM ONLY — BEGIN**
+
+## Restored original annual GM history
+
+The approved original restricted source developments are in the [2032–2038 annual GM companion](2032-2038-ANNUAL-RECONSTRUCTION-GM.md) and [2039 annual GM companion](2039-ANNUAL-HISTORY-GM.md). They supplement this subject-specific baseline; no mandatory collapse explanation or outcome is established.
+
+**GM ONLY — END**

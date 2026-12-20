@@ -1623,7 +1623,7 @@ The economy is gradually moving beyond emergency barter toward more organized re
 | --- | --- | --- |
 | 2038–2042 | Cindrix Corporation | Regional operations establish increasingly permanent commercial relationships with recognized successor authorities. |
 | 2038–2040 | Northreach Global Security | Remaining leadership reorganizes surviving corporate operations following the division of its executive leadership. |
-| 2038–2042 | Axiom International | Proposed establishment of independent operations under Andrew Whitaker, pending confirmation of the canonical founding date. |
+| 2038–2042 | Axiom International | Establishment of independent operations under Andrew Whitaker following the confirmed 2038 founding of Axiom International; independent operations develop through 2042. |
 | 2038–2043 | Vantrell Group | Regional management concentrates investment and surviving resources on commercially sustainable operations. |
 | 2038–2043 | Veydran Group | Scientific and medical facilities establish increasingly independent research and production arrangements. |
 | 2038–2042 | CircuitPoint | Surviving technical businesses concentrate on electronics repair, communications equipment and component recovery. |

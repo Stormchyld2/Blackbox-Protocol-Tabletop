@@ -4,6 +4,29 @@
 
 **Owner-approved restoration principle — 20 December 2026:** Restoration is a central pillar of Dead Zone alongside survival, exploration, trade and faction interaction, not a mandatory campaign type. Characters can establish settlements, restore infrastructure, develop trade and help form emerging authorities using existing rules. The world remains in development: not all twenty-one regions have been recognized at the 2046 opening. Campaign choices may change default historical outcomes.
 
+## Restoration as a living part of Dead Zone
+
+| Setting element | Signal Lost | Dead Zone |
+| --- | --- | --- |
+| Central theme | Survival through collapse | Survival and reconstruction |
+| Government | Institutions losing authority | New institutions gaining authority |
+| Infrastructure | Maintaining what still functions | Restoring and constructing infrastructure |
+| Economy | Managing shortages | Developing sustainable commerce |
+| Communities | Protecting existing communities | Building and expanding settlements |
+| Player influence | Preserving civilization | Shaping its successor |
+
+Players may actively participate in the formation of new regional authorities through:
+
+- Establishing settlements and agricultural communities.
+- Restoring infrastructure and essential services.
+- Reopening commercial transportation routes.
+- Negotiating settlement alliances and regional compacts.
+- Establishing businesses and manufacturing operations.
+- Participating in political and institutional development.
+- Preserving and recovering scientific and technical knowledge.
+
+These opportunities give existing construction, crafting, economics, settlement management, faction and follower mechanics a larger purpose beyond immediate survival. **The default historical timeline describes how civilization develops in the absence of player intervention. It does not dictate how an individual campaign must unfold.** A 2046 campaign may see players become instrumental in forming one of the remaining regions, establish a competing authority or influence a different political outcome. Restoration is something players can participate in, not merely read about. See [regional recognition](../../History/Dead-Zone/08A-DEAD-ZONE-REGIONAL-FORMATION.md#regional-reorganization-chronology) and [The Long Unravelling](../../History/The%20Long%20Unravelling.md).
+
 Status: Working editorial guidance from 2026-12-16 brainstorming; applies to Dead Zone. Examples are illustrative possibilities, not new canon, new mechanics or finalized campaign frameworks.
 
 Read [Shared Campaign Principles](Shared%20Campaign%20Principles.md) and [Dead Zone History](../../History/Dead%20Zone%20History.md). The approved starting baseline is 2046; later dated developments do not exist at that baseline.

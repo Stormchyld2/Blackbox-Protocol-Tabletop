@@ -79,3 +79,8 @@ Use the date-appropriate Signal Lost or Dead Zone history to establish which per
 - [2027 historical bridge](../History/Core/2027-HISTORICAL-BRIDGE.md): dated working historical developments; consult its status and date limits.
 
 The Force's public identity and mission guide future setting history, occupations, equipment descriptions and adventures. Exact historical milestones, organizational establishments, public disclosures and new mechanical content require their own approval. Core is historical background only. Signal Lost portrays collapse in progress; Dead Zone portrays the later world. This document does not establish or attribute a definitive cause of collapse.
+
+
+## Approved historical operations
+
+The full dated deployments, institutional developments and Blackbox OS continuity events are maintained in the [2026–2031 historical bridge](../History/Historical%20Bridge%202026-2031.md), the [2032–2038 original annual record](../History/Annual%20Historical%20Reconstruction%202032-2038.md) and the [2039 annual record](../History/Transition/2039.md). These establish the Force as a recognizable emergency-response organization before Signal Lost, with regional operations and resource constraints developing unevenly after onset. The organization remains distinct from the Protocol, the OS and BLACKBOX; the historic mandate is not a grant of universal sovereignty. Campaign disclosure is date-gated.

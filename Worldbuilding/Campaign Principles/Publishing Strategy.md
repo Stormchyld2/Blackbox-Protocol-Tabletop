@@ -27,3 +27,8 @@ Approval here establishes **publishing strategy**, not new game mechanics, revis
 The encyclopedia and GM companion are **optional planned concepts**, with final titles, scope, and packaging subject to later editorial decisions. Drafting, layout, and production remain separate work from approval of the strategic direction.
 
 **Decision record:** On 2026-12-16, the author explicitly approved all publishing-strategy direction discussed in this section, following approval of the campaign-principles brainstorming. Do not reopen this decision without a substantive new conflict or an explicit request.
+
+
+## Later owner-approved era and publication direction — 20 December 2026
+
+Core through 2030 is historical background, with earlier approved records preserved. Signal Lost (2031–2035) and Dead Zone (2046 onward) are independently playable base games, with a ten-year gap in their base publication structure. The optional GM transition playbook, working title [The Long Unravelling](../../History/The%20Long%20Unravelling.md), covers 2036–2045 and supports continuous campaigns and extended time skips. It is not a fourth standalone game or requirement for either base game. Its scope and restoration direction are approved; detailed annual 2040–2045 expansion and final publication specifications remain future development.

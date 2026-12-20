@@ -1,6 +1,6 @@
 # Signal Lost History
 
-Signal Lost and transition historical baseline. **Owner-approved scope (20 December 2026):** Signal Lost 2031–2035; transition 2036–2045; Dead Zone begins 2046. Historical source headings and anchors below retain their provenance; references to Signal Lost across 2031–2045 describe the combined historical period, not the game's playable era. See [The Long Unravelling](The%20Long%20Unravelling.md). Entries stay scenario-dependent or proposed where marked. Details the history does not state are open for the GM.
+Signal Lost and transition historical baseline. **Owner-approved scope (20 December 2026):** Signal Lost 2031–2035; transition 2036–2045; Dead Zone begins 2046. Historical source headings and anchors below retain their provenance; references to Signal Lost across 2031–2045 describe the combined historical period, not the game's playable era. See [The Long Unravelling](The%20Long%20Unravelling.md), [opening 2031 history](Historical%20Bridge%202026-2031.md#2031), the [complete 2032–2038 annual history](Annual%20Historical%20Reconstruction%202032-2038.md) and [2039 annual history](Transition/2039.md). Entries stay scenario-dependent or proposed where marked. Details the history does not state are open for the GM.
 
 ---
 

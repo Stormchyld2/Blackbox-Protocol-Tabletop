@@ -73,7 +73,7 @@ Ages are approximate until birthdays are fixed. **Canonical baseline founder dea
 
 **2033–2035 — Elias's final years and death.** Elias objects to the direction of the community but no longer controls it. Baseline death year: **2034**. Rebecca's memorial addresses present him as the visionary author of a disciplined new order, omitting his defense of voluntary membership. Nathan invokes his father's logistical competence and duty to defend the community. A minority of original members preserve different accounts.
 
-## Signal Lost: 2031–2045 — from refuge to regional authority
+## Signal Lost and transition: 2031–2045 — from refuge to regional authority
 
 **2031–2034 — Protected dependency.** The Settlement offers storage, organized labor, guarded routes, food, and emergency housing. Initially, many neighbors request assistance willingly. Agreements gradually require labor quotas, access permissions, exclusive trade, or recognition of Settlement adjudication. A settlement that refuses may lose services without being attacked.
 
@@ -123,7 +123,7 @@ Some older residents still say **Heritage Ranch** rather than **The Heritage Set
 
 **Core player history (2026):** Founding in 2008; voluntary agricultural and religious mission; public growth and controversies; Elias, Nathan, Rebecca and their current roles; no future outcomes. Public sources do not know that the ranch will become a territorial regime.
 
-**Signal Lost player history (2031–2045):** Late-Core background (2027–2030): the succession, 2029 renaming and contested membership code; Signal Lost developments (2031 onward): relief operations, regional expansion and documented conflicts as they become known. Rumors, official accounts, and independent witnesses may disagree on specific incidents.
+**Signal Lost and transition player history (2031–2045, with Signal Lost ending 2035):** Late-Core background (2027–2030): the succession, 2029 renaming and contested membership code; Signal Lost developments (2031 onward): relief operations, regional expansion and documented conflicts as they become known. Rumors, official accounts, and independent witnesses may disagree on specific incidents.
 
 **Dead Zone player history (2046 onward):** The Heritage Settlement is an established territorial authority with Nathan and Rebecca as joint rulers. Its administrative reach, coercive practices, economic competence, resistance movements, and conflicting accounts of Elias's legacy are publicly observable to those in or near its territory.
 
@@ -139,8 +139,17 @@ In Core, characters may attend a preparedness workshop, report on a zoning heari
 4. Avoid attributing invented wrongdoing to real people, communities, military installations, or counties.
 5. Do not assume a global collapse or faction victory is inevitable for campaigns beginning in Core; the published multi-era history is a default campaign trajectory.
 
-Later-era Heritage trajectory is a default, not inevitability. Elias's 2034 death, named disputes and precise dates are provisional. Core baseline cannot expose them as future facts.
+Later-era Heritage trajectory is a default, not inevitability. Elias's 2034 death, named disputes and approved year-level dates are established default history; unspecified exact dates, particular circumstances and campaign outcomes remain open. Core baseline cannot expose them as future facts.
 
 ## Three-era chronology and extent
 
-1962 Looking Glass origins; 1991 Blackbox Initiative activation; later Blackbox Protocol designation. Core baseline 2026, Signal Lost 2031–2045, Dead Zone 2046 onward. Elias Mercer acquires an existing 135-acre cattle ranch in 2008 **expressly to build a survivalist compound**, with cattle providing food self-reliance and revenue. Nathan and Rebecca succeed him and become the authoritarian rulers of the later Heritage Settlement. The original ranch parcel must never be confused with their later county-wide territory.
+1962 Looking Glass origins; 1991 Blackbox Initiative activation; later Blackbox Protocol designation. Core historical background through 2030, Signal Lost 2031–2035, optional transition 2036–2045, Dead Zone 2046 onward. Elias Mercer acquires an existing 135-acre cattle ranch in 2008 **expressly to build a survivalist compound**, with cattle providing food self-reliance and revenue. Nathan and Rebecca succeed him and become the authoritarian rulers of the later Heritage Settlement. The original ranch parcel must never be confused with their later county-wide territory.
+
+
+**GM ONLY — BEGIN**
+
+## Approved annual historical developments — 2033–2039 (GM only)
+
+The complete dated source descriptions are maintained in the [2032–2038 restricted annual history](2032-2038-ANNUAL-RECONSTRUCTION-GM.md), including the 2033 South Granary Dispute, 2034 death of Elias and Founder’s Legacy Dispute, 2035–2038 Heritage Ring and steward expansion, 2036 expansion of authority, 2037 First Steward Walkout and its surrounding developments, and 2038 consolidation and resistance. [2039 restricted history](2039-ANNUAL-HISTORY-GM.md) records the beginning and surrounding developments of the 2039–2042 County Road Conflicts. The original annual descriptions supplement this controlling family and territorial dossier; no specific convoy fate, precise site, individual allegiance, exact territorial border or later succession is inferred. Heritage does not control all Texas or the entire Heartland Territories, and Axiom's Houston headquarters does not establish an alliance or subordination. Preserve the established 2043–2045 Settlement Compact.
+
+**GM ONLY — END**
