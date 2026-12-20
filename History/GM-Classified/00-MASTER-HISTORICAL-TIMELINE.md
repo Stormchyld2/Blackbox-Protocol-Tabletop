@@ -1233,3 +1233,7 @@ DZ-SET-055, South Africa, founded 2046: local municipal council affiliated with 
 These public entries supplement the existing internal chronology; no classified events are superseded.
 
 **GM ONLY — END**
+
+## 2032–2038 annual reconstruction
+
+Owner-authorized individual annual event reconstruction: [public annual history](../Annual%20Historical%20Reconstruction%202032-2038.md) and [restricted companion](2032-2038-ANNUAL-RECONSTRUCTION-GM.md). Existing subject canon governs; reconstruction is not a verbatim transcript. 2039 remains in its separate annual record.
