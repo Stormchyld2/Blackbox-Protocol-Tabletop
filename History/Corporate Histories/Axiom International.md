@@ -22,18 +22,28 @@ Axiom is a corporation, not a sovereign state, a Northreach subsidiary, a Blackb
 
 ## 2. Corporate overview and philosophy
 
-Axiom emerged from a prolonged division over corporate independence, institutional obligations, regional discretion and the professional responsibilities of private security organizations amid changing political and economic conditions. Whitaker prioritizes adaptation and the ability to negotiate with emerging authorities rather than preserving every pre-collapse institutional arrangement. Northreach emphasizes continuity, established relationships and common professional governance. Both remain independent professional organizations.
+Axiom International is an independent international security, strategic intelligence, logistics and defence services corporation established in 2038 following the organizational division of Northreach Global Security.
 
-Axiom combines security and defence specialists with civilian analysts, engineers, medical personnel, communications specialists, logistics workers and commercial administrators. Its services extend beyond armed contracting.
+Founded by Andrew Whitaker, Axiom emerged from disagreements concerning corporate independence, institutional obligations, operational flexibility and the changing responsibilities of private security organizations following the collapse of established international systems.
+
+Whitaker believed that the survival of an international corporation depended upon its ability to adapt to emerging political and economic realities rather than remain committed to institutional arrangements established before the collapse.
+
+Axiom subsequently developed commercial relationships with successor governments, regional authorities, independent settlements, industrial organizations and merchant associations.
+
+Its operations combine former military and law-enforcement professionals with civilian engineers, intelligence analysts, medical personnel, communications specialists, commercial administrators and logistical professionals.
+
+Although Axiom possesses substantial security capabilities, its commercial activities extend considerably beyond armed contracting.
+
+Northreach emphasizes continuity, established relationships and common professional governance. Both remain independent professional organizations.
 
 | Principle | Interpretation |
-|---|---|
-| Independence | No government, corporation or political institution exercises controlling authority over Axiom. |
-| Adaptability | Organizational policy evolves with political, technical and economic conditions. |
-| Contractual responsibility | Accepted obligations are fulfilled according to negotiated terms. |
-| Operational autonomy | Regional leadership has discretion within corporate standards and legitimate local arrangements. |
-| Commercial sustainability | Operations must remain financially and materially sustainable. |
-| Professional competency | Recruitment and advancement emphasize demonstrated ability. |
+| --- | --- |
+| Independence | No government, corporation or political institution should exercise controlling authority over Axiom. |
+| Adaptability | Organizational policies must evolve with changing political, technological and economic conditions. |
+| Contractual responsibility | Accepted contractual obligations should be fulfilled according to their negotiated terms. |
+| Operational autonomy | Regional leadership must possess sufficient authority to respond to local conditions. |
+| Commercial sustainability | Corporate operations must remain financially and materially sustainable. |
+| Professional competency | Recruitment, promotion and leadership appointments should emphasize demonstrated ability. |
 
 The name Axiom reflects Whitaker's belief in fundamental principles. His conviction that his own strategic premises are correct increasingly shapes corporate ideology. Axiom can become more doctrinaire and uncompromising in policy than Northreach; its rhetoric of commercial independence may coexist with increasingly extreme decisions. This is a meaningful distinction, not a blanket judgment that every employee or contract is malign. Communities may value protection, reconstruction and services while others criticize corporate influence, conditional assistance or the rigidity of its doctrine. Axiom remains a corporate organization with real commercial functions, not an explicitly religious or cult organization.
 
@@ -196,7 +206,7 @@ The following named facilities, approximate locations and years are approved def
 | 2044 | Asia-Pacific Regional Headquarters | Philippines | Asia-Pacific regional operations |
 | 2045 | Pacific North American Operations Center | Washington State, United States | Pacific North American operations |
 
-The original four facilities supply an initial operating foundation, not global self-sufficiency. Regional headquarters, operational compounds, training and technical facilities, distribution centers, medical facilities, field offices and commercial liaison offices can be owned, leased, jointly administered or contractually provided; their particular ownership and availability must be established separately. Exact property names beyond the approved functional labels, sites, acquisition histories, legal title, staffing, clients, and conditions of survival are open for later historical development.
+The original four facilities supply an initial operating foundation, not global self-sufficiency. The approved international locations establish a geographically distinct international presence without duplicating Northreach's established facilities. Regional headquarters, operational compounds, training and technical facilities, distribution centers, medical facilities, field offices and commercial liaison offices can be owned, leased, jointly administered or contractually provided; their particular ownership and availability must be established separately. Exact property names beyond the approved functional labels, sites, acquisition histories, legal title, staffing, clients, and conditions of survival are open for later historical development.
 
 ### Facility classifications
 
@@ -230,11 +240,28 @@ Approved acquisition and operating categories:
 | Medical facilities | Personnel healthcare and contracted medical services. |
 | Energy infrastructure | Reliable electricity for corporate facilities. |
 
-These categories are the approved framework for development through 2039–2045, not a list of already identified subsidiaries or guaranteed individual acquisitions. Most may operate under existing divisions without separate brands. Develop each acquisition's timing, rationale, source of funds or resources and legitimate title in the applicable annual history. No Northreach property automatically becomes Axiom property.
+These categories are the approved framework for development through 2039–2045, not a list of already identified subsidiaries or guaranteed individual acquisitions. Most may operate under existing divisions without separate brands. Develop each acquisition's timing, rationale, source of funds or resources and legitimate title in the applicable annual history. Each major acquisition should have a credible historical justification, and its expansion must reflect the deteriorating infrastructure, regional political changes and economic conditions of The Long Unravelling. By 2046, Axiom is an established, diversified international corporation with substantial holdings, but not a sovereign power or an entirely self-sufficient organization. No Northreach property automatically becomes Axiom property.
 
 ## 8. Corporate economics
 
-Revenue derives from security contracts, training, strategic consulting, transportation, technical services, infrastructure support and long-term institutional agreements. Where ordinary currency is unreliable, negotiated compensation may include regional credit, food, supplies, equipment, industrial materials, leases and facility access, commercial and transport agreements, infrastructure services or energy allocations. Institutional capacity depends on productive assets, trained people, trade and reliable relationships, not only money. Axiom is diversified but not entirely self-sufficient. This narrative does not set prices, access permissions or mechanical resource ledgers.
+Axiom's financial structure evolves alongside the changing economy of the transitional period.
+
+Its principal revenue sources include commercial security contracts, professional training, strategic consulting, transportation, technical services, infrastructure management and long-term institutional support agreements.
+
+As conventional currencies become unreliable in some regions, Axiom increasingly accepts alternative forms of contractual compensation.
+
+These may include:
+
+- Recognized regional currencies and commercial credits.
+- Agricultural products and essential supplies.
+- Equipment, industrial materials and replacement components.
+- Property leases and facility access.
+- Long-term commercial and transportation agreements.
+- Infrastructure services and energy allocations.
+
+Axiom's corporate wealth is therefore not measured exclusively through monetary reserves. Its facilities, equipment, personnel, productive capacity and commercial relationships become increasingly significant assets.
+
+These historical developments do not establish new economic game mechanics. Axiom is diversified but not entirely self-sufficient. This narrative does not set prices, access permissions or mechanical resource ledgers.
 
 ## 9. Institutional relationships
 

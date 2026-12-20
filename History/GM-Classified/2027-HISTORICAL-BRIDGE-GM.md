@@ -91,11 +91,11 @@ These are plausible **interpretations**, not canon causes or a necessary sequenc
 |---|---|
 | Functional | Civilian government, commerce and essential services remain largely operational. |
 | Strained | Shortages and interruptions occur, but established institutions retain effective authority. |
-| Disrupted | Prolonged interruptions and emergency administration affect daily life. |
+| Disrupted | Prolonged service interruptions and emergency administration affect ordinary civilian life. |
 | Fragmented | Regional authorities and organizations increasingly operate independently of centralized institutions. |
-| Collapsed | Established institutions have lost effective local control; communities depend on surviving or emerging alternatives. |
+| Collapsed | Established institutions have lost effective local control, and communities depend on surviving or emerging alternatives. |
 
-Regions can deteriorate, stabilize or recover; neighboring areas may differ. These five approved descriptors are not a new rules subsystem, mechanical threshold or mandatory sequence. Do not assign any specific region a condition without dated supporting history.
+A region can deteriorate, stabilize or recover. These conditions are not an irreversible progression. Two neighboring communities could experience substantially different conditions at the same point in history. These five approved descriptors are not a new rules subsystem, mechanical threshold or mandatory sequence. Do not assign any specific region a condition without dated supporting history.
 
 ### Foundations for Dead Zone — potential legacies, not guaranteed outcomes
 

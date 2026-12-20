@@ -171,3 +171,11 @@ The [Axiom International public corporate history](History/Corporate%20Histories
 The [consolidated bridge](History/Historical%20Bridge%202026-2031.md), [2032–2038 annual record](History/Annual%20Historical%20Reconstruction%202032-2038.md) and [2039 annual record](History/Transition/2039.md) govern the dated public developments approved in Jay's supplied discussion. The associated [bridge GM companion](History/GM-Classified/2027-HISTORICAL-BRIDGE-GM.md), [annual GM companion](History/GM-Classified/2032-2038-ANNUAL-RECONSTRUCTION-GM.md) and [2039 GM companion](History/GM-Classified/2039-ANNUAL-HISTORY-GM.md) govern restored restricted events, subordinate to more specific established subject dossiers. Earlier short reconstruction records and their persistent IDs are retained for traceability, not alternative canon. The Axiom corporate profile, Heritage dossier, established regional formation and organizational histories retain subject authority. No source discussion draft labels override the final explicit approval; unapproved specific acquisitions and optional campaign outcomes remain open.
 
 **GM ONLY — END**
+
+**GM ONLY — BEGIN**
+
+### Owner-approved naming continuity — Mercer family
+
+Jay explicitly confirmed that Elias, Nathan and Rebecca Mercer retain their established Heritage family surname (discussion lines 5687–5705). Avoid the surname Mercer for newly named characters; do not rename the approved Heritage family. The prior named replacements remain in force.
+
+**GM ONLY — END**

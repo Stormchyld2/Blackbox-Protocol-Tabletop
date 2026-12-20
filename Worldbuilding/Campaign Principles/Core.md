@@ -2,6 +2,8 @@
 
 **Owner approval — 18 December 2026:** Approve the existing era-specific campaign principles as editorial and experiential setting guidance. Illustrative characters, groups, entry paths and scenarios remain examples, not fixed canonical events, new mechanics, finalized adventures or publication commitments. Shared Campaign Principles and existing rules remain controlling.
 
+**Later owner-approved era scope — 20 December 2026:** Core through 2030 is historical background for the current two independently playable base games. Existing Core campaign concepts and rules remain preserved as historical and potential future material; this does not authorize a separate current Core game or mandatory publication. See [The Long Unravelling](../../History/The%20Long%20Unravelling.md).
+
 Status: Working editorial guidance from 2026-12-16 brainstorming; applies to Core. The era's established canon and approved date-specific disclosure rules remain controlling. The following are illustrative possibilities, not new canonical events, rules or finalized campaign frameworks.
 
 Read [Shared Campaign Principles](Shared%20Campaign%20Principles.md) and [Core History](../../History/Core%20History.md).

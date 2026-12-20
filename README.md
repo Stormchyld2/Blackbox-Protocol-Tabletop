@@ -1,6 +1,6 @@
 # Blackbox Protocol
 
-A tabletop roleplaying game across Core, Signal Lost and Dead Zone. Play uses printed rules, sheets, pencils and physical dice.
+A paper tabletop roleplaying setting with Core historical background through 2030, two independently playable eras—Signal Lost (2031–2035) and Dead Zone (2046 onward)—and the optional GM [transition playbook](History/The%20Long%20Unravelling.md) covering 2036–2045. Play uses printed rules, sheets, pencils and physical dice.
 
 ## At the table
 

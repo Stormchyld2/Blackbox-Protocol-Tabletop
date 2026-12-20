@@ -149,7 +149,13 @@ Blackbox enters 2032 as an established international emergency-response organiza
 
 Importantly, the Blackbox Security Force is still predominantly performing the role for which it was created: saving lives, restoring infrastructure, protecting humanitarian assistance and maintaining civil continuity.
 
-Previously established regional history: Heritage Settlement — Nathan and Rebecca expand relief operations while increasingly attaching obligations to continued assistance. Fenwick, Calder County — fuel shortages begin placing significant pressure on infrastructure and emergency services. Port Aldane — increasingly unreliable international deliveries begin undermining the port's commercial stability.
+### Previously established regional history
+
+We also retain the existing approved historical developments:
+
+- Heritage Settlement: Nathan and Rebecca expand relief operations while increasingly attaching obligations to continued assistance.
+- Fenwick, Calder County: Fuel shortages begin placing significant pressure on infrastructure and emergency services.
+- Port Aldane: Increasingly unreliable international deliveries begin undermining the port's commercial stability.
 
 The world at the end of 2032: Civilization has not disappeared. Governments, corporations, hospitals, universities, financial institutions and transportation networks still exist. Many communities continue living comparatively normal lives. But in the hardest-hit regions, people are beginning to make decisions based on the possibility that outside assistance may never arrive. Blackbox's increasing independence is a consequence of deteriorating coordination, not a declaration of sovereignty.
 

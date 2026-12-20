@@ -153,7 +153,7 @@ The substantive descriptions should also be suitable for inclusion in the SRD, w
 - [Signal Lost](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/blob/main/Worldbuilding/Campaign%20Principles/Signal%20Lost.md)
 - [Dead Zone](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/blob/main/Worldbuilding/Campaign%20Principles/Dead%20Zone.md)
 
-See [Publishing Strategy](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/blob/main/Worldbuilding/Campaign%20Principles/Publishing%20Strategy.md) for the separate provisional publication proposal. Core remains a historical era; its standalone publication is conditional.
+See [Publishing Strategy](https://github.com/Stormchyld2/Blackbox-Protocol-Tabletop/blob/main/Worldbuilding/Campaign%20Principles/Publishing%20Strategy.md) for the separate provisional publication proposal. Core remains historical background through 2030. Under the owner-approved 20 December 2026 direction, Signal Lost (2031–2035) and Dead Zone (2046 onward) are independently playable; the optional GM transition playbook spans 2036–2045. Earlier Core campaign guidance is preserved without committing a separate current publication.
 
 For future revisions, record cross-era principles here once and distinct era applications in the corresponding file. Distinguish approved guidance from future proposals. If a proposal would modify mechanics, set it aside for explicit owner authorization instead of implementing it.
 

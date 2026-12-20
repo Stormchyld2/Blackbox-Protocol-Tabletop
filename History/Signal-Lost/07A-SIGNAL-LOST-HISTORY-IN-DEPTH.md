@@ -1,7 +1,7 @@
 # Signal Lost: The Long Unravelling, 2031–2045
 ## An in-depth public history of the Signal Lost era
 
-**Owner-approved era boundary — 20 December 2026:** Signal Lost covers 2031–2035; *The Long Unravelling* is the working title of the optional GM transition guide for 2036–2045. Phase names and dated historical events below span both periods without extending the playable Signal Lost era. Dead Zone opens in 2046.
+**Owner-approved era boundary — 20 December 2026:** Signal Lost covers 2031–2035; *The Long Unravelling* is the working title of the optional GM transition guide for 2036–2045. Phase names and dated historical events below span both periods without extending the playable Signal Lost era. Dead Zone opens in 2046. See the [complete approved annual 2032–2038 entries](../Annual%20Historical%20Reconstruction%202032-2038.md) and [2039 history](../Transition/2039.md) for the restored original dated developments.
 
 **Owner approval — 18 December 2026:** Approve the existing compatible expanded Signal Lost default narrative, local historical examples, named disputes, predecessor institutions and qualitative era descriptions. 08A/08B recognition dates and existing Heritage dates prevail; illustrative dialogue, contested testimony, exact failure causes, individual outcomes and future campaign trajectories remain conditional. No universal forced collapse path or new mechanic.
 
@@ -18,7 +18,7 @@
 
 ### What this document is
 
-Signal Lost covers the fifteen years between the end of the contemporary Core era and the beginning of Dead Zone. The approved metadata fixes those boundaries: **Signal Lost begins in 2031** and **Dead Zone begins in 2046**. Everything in between is a long transition, not a single catastrophe. This history describes how ordinary institutions bent, failed, were repaired, failed again and were replaced across those years, using the default campaign trajectory.
+The combined collapse and transition history covers the fifteen years between the end of contemporary Core history and the beginning of Dead Zone. **Signal Lost covers 2031–2035; the optional transition covers 2036–2045; Dead Zone begins in 2046.** The historical trajectory comprises overlapping phases, not a single catastrophe. This history describes how ordinary institutions bent, failed, were repaired, failed again and were replaced across those years, using the default campaign trajectory.
 
 It is written in the voice of a public historian working from records that survive into the 2040s: council minutes, ration ledgers, radio logs, school exercise books, court transcripts from emergency tribunals, oral testimony, company bulletins and the wreckage of the old internet. That voice matters. Players in a Signal Lost campaign live inside this history and can only know what someone recorded, remembered or rumoured. The historian says so when the record is thin.
 
@@ -150,7 +150,7 @@ The Calder County records are among the best preserved of the era, because the c
 
 ### Heritage: Elias Mercer's death (2034)
 
-Elias Mercer dies in 2034, at about seventy (working date; 2033–2035 permitted if the era chronology requires). His death is a public event in the county, and the way it is remembered is one of the era's sharpest historical disputes.
+Elias Mercer dies in 2034, at about seventy. His approved default death year is 2034; exact date and circumstances remain unspecified. His death is a public event in the county, and the way it is remembered is one of the era's sharpest historical disputes.
 
 Rebecca's memorial addresses present her father as the visionary author of a disciplined new order and quote his sermons on work, faith and preparation. They omit his insistence on voluntary membership. Nathan invokes his father's logistical competence and his duty to defend the community. A minority of original members, among them former school administrator **Mara Ellis**, preserve a different account: that Elias spent his last years objecting to the direction of the Settlement, and that his letters say so.
 

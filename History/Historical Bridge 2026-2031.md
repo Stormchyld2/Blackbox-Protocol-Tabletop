@@ -736,13 +736,15 @@ The established 2027 history and multi-year developments continue alongside new 
 
 - East African humanitarian operations ([BP27-F60](#bp27-f60)) continue through September; flood reconstruction and mitigation ([BP27-F50](#bp27-f50)) through October. European industrial renewal ([BP27-F26](#bp27-f26)), African infrastructure development ([BP27-F28](#bp27-f28)), distributed energy ([BP27-F30](#bp27-f30)), agricultural modernization ([BP27-F31](#bp27-f31)), water security ([BP27-F32](#bp27-f32)), critical infrastructure modernization ([BP27-F35](#bp27-f35)), economic realignment ([BP27-F38](#bp27-f38)), African regional security ([BP27-F40](#bp27-f40)), medical manufacturing ([BP27-F42](#bp27-f42)), energy-storage trials ([BP27-F43](#bp27-f43)), autonomous research ([BP27-F45](#bp27-f45)), crop research ([BP27-F47](#bp27-f47)), Arctic expansion ([BP27-F51](#bp27-f51)), workforce transition ([BP27-F53](#bp27-f53)), community resilience ([BP27-F55](#bp27-f55)), vocational education ([BP27-F57](#bp27-f57)), Vantrell expansion ([BP27-F27](#bp27-f27)) and continuity modernization ([BP27-F63](#bp27-f63)) continue according to their approved spans. New entries are developments or regional expressions, not restarts of these earlier events.
 
+The East African humanitarian protection and reconstruction assistance continues through September. Domestic manufacturing and pharmaceutical production expand under the European Industrial Renewal Initiative. Monsoon reconstruction and flood mitigation programs continue through October. Existing Blackbox continuity arrangements continue to expand and modernize. The established Heritage succession history remains intact, with its immediate trigger unspecified. The three earlier working arcs below continue in 2028 rather than beginning again.
+
 ### Earlier working arcs now owner-approved as public events
 
 | ID | Period | Event | Historical development |
 |---|---|---|---|
-| <a id="bp28-f03"></a>BP28-F03 | February–October 2028 | **Partial freight settlement and lasting regional disparities** | Participating carriers establish more reliable invoicing and predictable delivery schedules. Surviving independent operators expand into some underserved towns; districts that lost local repair capacity remain expensive to serve. The dispute ends as a sustained commercial controversy, not a nationwide transport collapse. Uneven service, reduced competition and practical reasons for local stockholding remain. |
-| <a id="bp28-f05"></a>BP28-F05 | May–December 2028 | **Independent Pacific training network matures** | Several participant associations renew the exchanges and establish a civilian teaching collection with material authorized for reuse. Others withdraw due to cost or local priorities. Particular communities gain technical capacity and professional relationships; no regional alliance or exemption from national authority is created. |
-| <a id="bp28-f07"></a>BP28-F07 | June–November 2028 | **Orion partial records settlement** | Fictional commercial record custodians settle requests for a narrow class of ordinary procurement records. Others remain disputed or inaccessible. Public reporting distinguishes the limited settlement from unproven wider claims. No definitive resolution of the controversy or proof of a shared underlying cause is established. |
+| <a id="bp28-f03"></a>BP28-F03 | February–October 2028 | **Partial freight settlement and lasting regional disparities** | Partial settlement occurs between February and October. Participating carriers establish more reliable invoicing and predictable delivery schedules. Surviving independent operators expand into some underserved towns; districts that lost local repair capacity remain expensive to serve. The dispute ends as a sustained commercial controversy, not a nationwide transport collapse. Uneven service, reduced competition and practical reasons for local stockholding remain. |
+| <a id="bp28-f05"></a>BP28-F05 | May–December 2028 | **Independent Pacific training network matures** | Between May and December, participating associations establish shared educational resources and strengthen independent technical capacity. Several participant associations renew the exchanges and establish a civilian teaching collection with material authorized for reuse. Others withdraw due to cost or local priorities. Particular communities gain technical capacity and professional relationships; no regional alliance or exemption from national authority is created. |
+| <a id="bp28-f07"></a>BP28-F07 | June–November 2028 | **Orion partial records settlement** | Between June and November, limited commercial records are released. Fictional commercial record custodians settle requests for a narrow class of ordinary procurement records. Others remain disputed or inaccessible. Public reporting distinguishes the limited settlement from unproven wider claims. No definitive resolution of the controversy or proof of a shared underlying cause is established. |
 
 ### Geopolitical and international
 
@@ -770,6 +772,8 @@ The established 2027 history and multi-year developments continue alongside new 
 | <a id="bp28-f22"></a>BP28-F22 | 2028–2030 | **Independent Repair Economy** | Equipment refurbishment, component recovery and independent repair businesses become increasingly important across developed and developing economies. |
 | <a id="bp28-f23"></a>BP28-F23 | Winter 2028 | **Corporate Continuity Investment** | Major corporations increase spending on emergency inventories, independent communications and business-continuity facilities. |
 
+These developments help explain why certain corporate facilities, warehouses, workshops and supply networks remain useful during Dead Zone without requiring every corporation to survive the collapse intact.
+
 ### Scientific and technological
 
 | ID | Period | Event or institution | Historical development |
@@ -781,6 +785,8 @@ The established 2027 history and multi-year developments continue alongside new 
 | <a id="bp28-f28"></a>BP28-F28 | Autumn 2028 | **Automated Infrastructure Management** | Utilities increasingly adopt automated systems to manage electrical distribution, water supplies and transportation networks. |
 | <a id="bp28-f29"></a>BP28-F29 | 2028–2030 | **Digital Interoperability Expansion** | Governments and corporations adopt common data-exchange standards, improving coordination while creating new institutional dependencies. |
 | <a id="bp28-f30"></a>BP28-F30 | Winter 2028 | **Pharmaceutical Production Advances** | Improved manufacturing processes reduce production costs for several widely used essential medicines. |
+
+Scientific progress remains genuine. These technologies are not inherently responsible for the collapse, and several will prove valuable to surviving communities afterward.
 
 ### Environmental
 
@@ -804,6 +810,8 @@ The established 2027 history and multi-year developments continue alongside new 
 | <a id="bp28-f41"></a>BP28-F41 | Autumn 2028 | **Community Food Cooperatives** | Local agricultural cooperatives and community-supported food distribution become more widespread. |
 | <a id="bp28-f42"></a>BP28-F42 | 2028–2029 | **Public Trust Fragmentation** | Public confidence in governments, corporations and international institutions becomes increasingly divided, although no universal anti-government movement emerges. |
 | <a id="bp28-f43"></a>BP28-F43 | Winter 2028 | **Emergency Preparedness Consumer Market** | Household emergency supplies, backup power systems and communications equipment become increasingly mainstream consumer products. |
+
+Blackbox becomes a significant part of everyday institutional life while maintaining its primary identity as an emergency-response and civil-protection organization.
 
 ### Blackbox
 
@@ -893,6 +901,10 @@ European industrial renewal, Arctic commercial expansion, South Atlantic develop
 | <a id="bp29-f19"></a>BP29-F19 | 2029–2031 | **Commercial Property Restructuring** | Financial pressures lead to the sale, closure or repurposing of selected warehouses, retail properties and industrial facilities. |
 | <a id="bp29-f20"></a>BP29-F20 | Winter 2029 | **Regional Food Distribution Agreements** | Freshfield Market expands selected direct purchasing arrangements with regional producers to offset intermittent central distribution problems. |
 
+These corporate developments are particularly important for Dead Zone. They establish credible origins for surviving equipment, facilities, technical expertise, independent businesses and regional trade relationships.
+
+They do not predetermine which individual facilities or corporate divisions survive.
+
 ### Scientific, technological and medical
 
 | ID | Period | Event or institution | Historical development |
@@ -906,6 +918,8 @@ European industrial renewal, Arctic commercial expansion, South Atlantic develop
 | <a id="bp29-f27"></a>BP29-F27 | Autumn 2029 | **Independent Communications Development** | Commercial and public research organizations expand investment in communications systems capable of functioning with limited centralized infrastructure. |
 | <a id="bp29-f28"></a>BP29-F28 | 2029–2030 | **Portable Medical Technology Expansion** | Improved diagnostic and monitoring equipment becomes increasingly available to smaller clinics and mobile medical teams. |
 | <a id="bp29-f29"></a>BP29-F29 | Winter 2029 | **Scientific Data Access Disputes** | Research institutions debate intellectual property, data ownership and international access to strategically important scientific discoveries. |
+
+Scientific progress continues alongside emerging technological vulnerabilities. Neither technological dependence nor medical developments establish a definitive explanation for the eventual collapse.
 
 ### Environmental
 
@@ -932,6 +946,8 @@ European industrial renewal, Arctic commercial expansion, South Atlantic develop
 | <a id="bp29-f43"></a>BP29-F43 | 2029–2030 | **Cooperative Education Expansion** | Independent educational institutions and vocational organizations expand practical training in agriculture, medicine, engineering and equipment maintenance. |
 | <a id="bp29-f44"></a>BP29-F44 | Winter 2029 | **Cultural Resilience Initiatives** | Libraries, religious organizations, cultural institutions and community associations establish programs intended to preserve local heritage, records and educational resources. |
 
+2029 represents the transition from Blackbox being primarily an institutional emergency-response organization to becoming a recognizable part of civilian infrastructure.
+
 ### Blackbox
 
 | ID | Period | Event or institution | Historical development |
@@ -949,6 +965,10 @@ European industrial renewal, Arctic commercial expansion, South Atlantic develop
 | <a id="bp29-f55"></a>BP29-F55 | 2029–2030 | **Regional Continuity Exercises** | Participating governments and commercial organizations conduct exercises involving prolonged infrastructure interruptions, supply shortages and administrative continuity. |
 | <a id="bp29-f56"></a>BP29-F56 | Winter 2029 | **Blackbox Public Confidence Survey** | Independent surveys indicate growing public confidence in Blackbox's disaster-response capabilities, alongside continuing concerns over privacy, accountability and emergency authority. |
 
+By the end of 2029, Blackbox is sufficiently established that its presence during Signal Lost is a natural continuation of existing operations.
+
+Its personnel, equipment, facilities and operating systems are already distributed across multiple regions. They do not need to be created from scratch when the collapse begins.
+
 ### Additional corporate developments
 
 | ID | Period | Event or institution | Historical development |
@@ -962,6 +982,24 @@ European industrial renewal, Arctic commercial expansion, South Atlantic develop
 
 <a id="heritage-2029"></a>
 **2029 (exact date unresolved) — The Heritage Settlement — name and gateway.** The two siblings formally adopt the new name and replace the timber entrance sign with a more substantial permanent gateway. The public rationale is community growth; residents disagree over the meaning of the change. This is a reference to the established Heritage history rather than a new date or outcome.
+
+### Independent avenues toward the collapse
+
+By the end of 2029, several credible but independent sources of global instability are established. The original visual on PDF p. 57 identifies seven pressures:
+
+- Geopolitical instability
+- Economic fragmentation
+- Technological dependence
+- Environmental pressures
+- Public health pressures
+- Social and institutional distrust
+- Corporate restructuring
+
+These may converge in overlapping global crises during 2030–2031, at the onset of Signal Lost. Potential contributing pressures, not confirmed causes or a predetermined chain of events.
+
+Blackbox's expansion occurs alongside these developments. Its involvement does not establish whether Blackbox contributed to the collapse, anticipated it, prevented something worse or simply responded to circumstances beyond its control.
+
+That uncertainty should remain a fundamental part of the setting, including the GM-classified history.
 
 ### Year-end historical position
 
@@ -1023,6 +1061,10 @@ Strategic export restrictions, credit contraction, industrial scarcity, insuranc
 | <a id="bp30-f21"></a>BP30-F21 | Late 2030–2032 | **Alternative Exchange Networks** | Informal credit, cooperative purchasing, direct exchange and limited barter arrangements become more common in disrupted communities. |
 | <a id="bp30-f22"></a>BP30-F22 | Late 2030 | **Strategic Commercial Asset Transfers** | Governments, regional businesses and emergency organizations acquire or lease selected facilities from financially distressed corporations. |
 
+These developments establish the origins of the alternative economies used during Signal Lost and Dead Zone without prematurely eliminating conventional currencies or commercial markets. 
+
+The corporations experience different outcomes. Some remain operational, some contract, some decentralize, and others lose effective control over regional assets.
+
 ### Corporate
 
 | ID | Period | Event or institution | Historical development |
@@ -1047,6 +1089,10 @@ Strategic export restrictions, credit contraction, industrial scarcity, insuranc
 | <a id="bp30-f40"></a>BP30-F40 | 2030 | **Sentinel Supply Co.** | Experiences increased demand from emergency organizations and civilian preparedness markets. |
 | <a id="bp30-f41"></a>BP30-F41 | 2030 | **Blackgate Armory** | Encounters increasing regulatory restrictions and commercial supply interruptions in affected jurisdictions. |
 
+These changes create a credible explanation for the corporate equipment, branded products, abandoned facilities and surviving commercial networks encountered in Dead Zone.
+
+No specific corporate headquarters, facility or division is declared destroyed or permanently abandoned by these approved developments.
+
 ### Scientific, technological and medical
 
 | ID | Period | Event or institution | Historical development |
@@ -1063,6 +1109,8 @@ Strategic export restrictions, credit contraction, industrial scarcity, insuranc
 | <a id="bp30-f51"></a>BP30-F51 | Late 2030 | **Automated Infrastructure Reliability Failures** | Selected automated systems experience prolonged service interruptions where maintenance and supporting infrastructure become unavailable. |
 | <a id="bp30-f52"></a>BP30-F52 | 2030–2032 | **Appropriate Technology Revival** | Engineers and technical organizations increasingly prioritize durable, repairable equipment capable of operating with limited infrastructure. |
 
+There is deliberately no single worldwide pandemic, artificial intelligence failure or technological catastrophe established as the cause of the collapse.
+
 ### Environmental
 
 | ID | Period | Event or institution | Historical development |
@@ -1076,6 +1124,8 @@ Strategic export restrictions, credit contraction, industrial scarcity, insuranc
 | <a id="bp30-f59"></a>BP30-F59 | 2030–2032 | **Municipal Water Treatment Disruption** | Maintenance shortages and electrical interruptions reduce water-treatment reliability in affected communities. |
 | <a id="bp30-f60"></a>BP30-F60 | Autumn 2030 | **Southern Agricultural Recovery** | Favorable conditions and earlier agricultural investments allow selected South American and African regions to maintain or increase production. |
 | <a id="bp30-f61"></a>BP30-F61 | Winter 2030–2031 | **Regional Winter Energy Emergencies** | Fuel shortages and infrastructure interruptions leave selected communities struggling to maintain adequate heating. |
+
+Environmental events remain geographically differentiated. Some regions experience serious devastation while others retain substantial agricultural and industrial capacity.
 
 ### Social and cultural
 
@@ -1093,6 +1143,12 @@ Strategic export restrictions, credit contraction, industrial scarcity, insuranc
 | <a id="bp30-f71"></a>BP30-F71 | Late 2030 | **Local Administrative Councils** | Selected communities establish temporary councils to coordinate essential services and emergency resource allocation. |
 | <a id="bp30-f72"></a>BP30-F72 | 2030–2032 | **Practical Skills Renaissance** | Agriculture, medicine, construction, mechanical repair and other practical competencies become increasingly valued. |
 | <a id="bp30-f73"></a>BP30-F73 | Winter 2030 | **Cultural Preservation Networks** | Libraries, museums, educational institutions and private organizations expand efforts to preserve historical and technical knowledge. |
+
+Many of these organizations provide the institutional ancestry of future Dead Zone settlements and factions.
+
+They are not yet necessarily independent political entities.
+
+Its existing international presence, personnel, emergency reserves, operating systems and continuity infrastructure allow it to respond when conventional institutions become increasingly overwhelmed.
 
 ### Blackbox
 
@@ -1178,6 +1234,8 @@ The opening of Signal Lost continues the longer credit, supply, environmental, h
 | <a id="bp31-f09"></a>BP31-F09 | Autumn 2031 | **Fragmentation of Government Communications** | Some national governments experience prolonged difficulties communicating with regional administrations. |
 | <a id="bp31-f10"></a>BP31-F10 | 2031–2032 | **Uneven Institutional Survival** | Certain national and regional governments maintain effective administration while others experience significant deterioration or localized breakdown. |
 
+No universal dissolution of governments occurs. Political authority becomes increasingly fragmented, contested and geographically inconsistent.
+
 ### Economic and commercial
 
 | ID | Period | Event or institution | Historical development |
@@ -1194,6 +1252,8 @@ The opening of Signal Lost continues the longer credit, supply, environmental, h
 | <a id="bp31-f20"></a>BP31-F20 | 2031–2034 | **Regional Trade Route Formation** | Independent commercial operators and local authorities establish alternative transportation and distribution relationships. |
 | <a id="bp31-f21"></a>BP31-F21 | Winter 2031 | **Uneven Market Recovery** | Functioning regions restore selected commercial services while neighboring areas continue experiencing severe shortages. |
 
+This provides the transition into the Signal Lost economy without assuming that conventional money immediately becomes worthless everywhere.
+
 ### Infrastructure and communications
 
 | ID | Period | Event or institution | Historical development |
@@ -1207,6 +1267,12 @@ The opening of Signal Lost continues the longer credit, supply, environmental, h
 | <a id="bp31-f28"></a>BP31-F28 | Autumn 2031 | **Digital Service Withdrawal** | Selected commercial digital platforms become unavailable in regions where supporting infrastructure and financial services fail. |
 | <a id="bp31-f29"></a>BP31-F29 | 2031–2034 | **Infrastructure Salvage and Recovery** | Local authorities and technical organizations recover equipment and replacement components from inactive facilities. |
 | <a id="bp31-f30"></a>BP31-F30 | Winter 2031 | **Independent Utility Administration** | Some municipalities and regional organizations assume responsibility for operating essential utilities previously managed by national or commercial providers. |
+
+The world does not simply switch off. Infrastructure survives in isolated areas, deteriorates gradually elsewhere and occasionally returns to operation.
+
+This also establishes why functioning technology can still exist during Dead Zone.
+
+2031 establishes the beginning of corporate fragmentation without prematurely determining the fate of every corporation.
 
 ### Corporate
 
@@ -1232,6 +1298,8 @@ The opening of Signal Lost continues the longer credit, supply, environmental, h
 | <a id="bp31-f48"></a>BP31-F48 | 2031 | **Sentinel Supply Co.** | Selected distribution networks continue supporting emergency organizations and civilian preparedness requirements. |
 | <a id="bp31-f49"></a>BP31-F49 | 2031 | **Blackgate Armory** | Operations become increasingly dependent on regional legal authority, existing inventory and functioning commercial arrangements. |
 
+Corporate ownership, asset transfers, regional succession and the eventual survival of individual organizations must remain consistent with their existing approved histories.
+
 ### Public health and medical
 
 | ID | Period | Event or institution | Historical development |
@@ -1245,6 +1313,10 @@ The opening of Signal Lost continues the longer credit, supply, environmental, h
 | <a id="bp31-f56"></a>BP31-F56 | Autumn 2031 | **Regional Pharmaceutical Recovery** | Selected pharmaceutical facilities resume limited production through alternative procurement and distribution arrangements. |
 | <a id="bp31-f57"></a>BP31-F57 | 2031–2034 | **Community Healthcare Development** | Communities establish increasingly independent arrangements for basic medical treatment and public health. |
 
+There is no mandatory global pandemic or fictional pathogen responsible for the collapse.
+
+Disease remains one of several consequences and potential contributing pressures.
+
 ### Environmental
 
 | ID | Period | Event or institution | Historical development |
@@ -1257,6 +1329,8 @@ The opening of Signal Lost continues the longer credit, supply, environmental, h
 | <a id="bp31-f63"></a>BP31-F63 | Autumn 2031 | **Coastal Community Displacement** | Severe storms and incomplete recovery from previous disasters contribute to further population movement. |
 | <a id="bp31-f64"></a>BP31-F64 | 2031–2034 | **Agricultural Adaptation Programs** | Functioning agricultural communities adopt alternative production methods and regional distribution arrangements. |
 | <a id="bp31-f65"></a>BP31-F65 | Winter 2031 | **Uneven Environmental Recovery** | Some regions stabilize through favorable conditions and successful local adaptation while others continue deteriorating. |
+
+The historical narrative becomes increasingly personal. International political developments matter less to ordinary people than whether their families have food, electricity, medicine and somewhere safe to live.
 
 ### Social and cultural
 
@@ -1274,6 +1348,10 @@ The opening of Signal Lost continues the longer credit, supply, environmental, h
 | <a id="bp31-f75"></a>BP31-F75 | Winter 2031 | **Emerging Community Identities** | Some communities begin identifying more strongly with local institutions and regional affiliations than distant national authorities. |
 | <a id="bp31-f76"></a>BP31-F76 | 2031–2034 | **Skilled Personnel Networks** | Medical, agricultural, engineering and mechanical professionals establish informal networks supporting functioning communities. |
 | <a id="bp31-f77"></a>BP31-F77 | Late 2031 | **Divergent Civilian Experiences** | Experiences range from relatively normal civilian life to prolonged isolation, displacement and institutional breakdown. |
+
+Blackbox enters 2031 as an established international emergency-response organization facing circumstances that exceed even its own continuity preparations.
+
+Its effectiveness varies by region, available resources, personnel, existing agreements and infrastructure.
 
 ### Blackbox
 

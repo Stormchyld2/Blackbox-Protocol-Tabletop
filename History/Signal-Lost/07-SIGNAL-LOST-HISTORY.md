@@ -1,6 +1,6 @@
 # Signal Lost historical development, 2031–2045
 
-**Owner-approved era boundary — 20 December 2026:** Signal Lost is 2031–2035. The dated history from 2036–2045 describes the ten-year transition, not the playable Signal Lost era. See [The Long Unravelling](../The%20Long%20Unravelling.md) for the optional GM bridge framework. All established calendar dates and compatible historical events below are preserved.
+**Owner-approved era boundary — 20 December 2026:** Signal Lost is 2031–2035. The dated history from 2036–2045 describes the ten-year transition, not the playable Signal Lost era. See [The Long Unravelling](../The%20Long%20Unravelling.md) for the optional GM bridge framework. All established calendar dates and compatible historical events below are preserved. The complete [2032–2038 annual history](../Annual%20Historical%20Reconstruction%202032-2038.md) and [2039 annual history](../Transition/2039.md) restore original approved event descriptions.
 **Status:** Era expansion using approved dates; specific global trigger, failure sequence, and detailed regional outcomes remain subject to reconciliation with the existing Signal Lost design notes. Do not treat one speculative mechanism as established canon.
 
 **Owner approval — 18 December 2026:** Confirm the existing compatible Signal Lost baseline and expanded 07A historical account as approved default setting history, preserving local variation and the unresolved global trigger/failure sequence.
@@ -25,7 +25,7 @@ Communities argue over who may levy service obligations, adjudicate disputes, pr
 **Conflict:** Rival accounts of the Settlement's food and security agreements circulate among displaced families. Records may be incomplete, deliberately altered, or simply lost.
 
 ## 2039–2042: routes and regional influence
-The proposed **County Road Conflicts** unfold across the fictional Texas county surrounding Heritage. Disputes over escorted shipments, road access, tolls, raids, and reprisals produce localized violence. Nathan's forces become more disciplined and more coercive. Rebecca's stewards introduce standardized hearings and duties. The conflicts should be written as multiple incidents with independent causes, not one battle that explains every territorial change.
+The approved default **County Road Conflicts** unfold across the fictional Texas county surrounding Heritage. Disputes over escorted shipments, road access, tolls, raids, and reprisals produce localized violence. Nathan's forces become more disciplined and more coercive. Rebecca's stewards introduce standardized hearings and duties. The conflicts should be written as multiple incidents with independent causes, not one battle that explains every territorial change.
 
 **Elsewhere:** Coastal communities may depend on boat repair and fishing; highland settlements on passes, timber, and small hydroelectric plants; inland towns on grain stores and clinics. These are regional examples, not a single worldwide script.
 
