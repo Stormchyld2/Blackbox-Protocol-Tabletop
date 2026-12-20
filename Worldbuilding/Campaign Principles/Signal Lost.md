@@ -2,6 +2,8 @@
 
 **Owner approval — 18 December 2026:** Approve the existing era-specific campaign principles as editorial and experiential setting guidance. Illustrative characters, groups, entry paths and scenarios remain examples, not fixed canonical events, new mechanics, finalized adventures or publication commitments. Shared Campaign Principles and existing rules remain controlling.
 
+**Owner-approved era scope — 20 December 2026:** Signal Lost covers 2031–2035, the first five years of the collapse. It is independently playable. The optional transition guide *The Long Unravelling* (working title) covers 2036–2045; groups can play through that decade or skip to Dead Zone in 2046. No single cause of the collapse is established.
+
 Status: Working editorial guidance from 2026-12-16 brainstorming; applies to Signal Lost. Examples are illustrative possibilities, not new canon, new mechanics or finalized campaign frameworks.
 
 Read [Shared Campaign Principles](Shared%20Campaign%20Principles.md) and [Signal Lost History](../../History/Signal%20Lost%20History.md).
