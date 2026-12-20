@@ -555,7 +555,7 @@ Sources: [Global events](../Shared/01-GLOBAL-EVENTS.md) and [In-depth public his
 
 ## Notable historical people — public biographical chronology
 
-Sources: [Public register](../Shared/02-NOTABLE-PEOPLE.md), [Expanded draft](../Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md). Expanded draft details are not promoted to canon. Real historical figures retain their real roles; see the source register for their biographies. No fictional death dates are supplied by these entries.
+Sources: [Public register](../Shared/02-NOTABLE-PEOPLE.md), [Expanded draft](../Archive/2026-12-17-PREAPPROVAL-02A-NOTABLE-PEOPLE-IN-DEPTH.md). Expanded draft details are not promoted to canon. Real historical figures retain their real roles; see the source register for their biographies. No fictional death dates are supplied by these entries.
 
 | Date | Event | Status |
 |---|---|---|
@@ -643,7 +643,7 @@ Continuity note: the later approved 08A regional chronology establishes the Coun
 
 ## Historical locations — dated site development
 
-Sources: [Gazetteer](../Shared/04-HISTORICAL-LOCATIONS.md), [Expanded gazetteer](../Shared/04A-HISTORICAL-LOCATIONS-IN-DEPTH.md). Draft additions retain provisional status. Real places are geographic anchors only; no real institution is implicated in fictional wrongdoing.
+Sources: [Gazetteer](../Shared/04-HISTORICAL-LOCATIONS.md), [Expanded gazetteer](../Archive/2026-12-17-PREAPPROVAL-04A-HISTORICAL-LOCATIONS-IN-DEPTH.md). Draft additions retain provisional status. Real places are geographic anchors only; no real institution is implicated in fictional wrongdoing.
 
 | Date | Place | Development | Status |
 |---|---|---|---|
@@ -1163,11 +1163,11 @@ Repository inventory checked 2026-12-02. All 27 history-expansion source files a
 - [01-GLOBAL-EVENTS.md](../Shared/01-GLOBAL-EVENTS.md)
 - [01A-GLOBAL-EVENTS-IN-DEPTH.md](../Shared/01A-GLOBAL-EVENTS-IN-DEPTH.md)
 - [02-NOTABLE-PEOPLE.md](../Shared/02-NOTABLE-PEOPLE.md)
-- [02A-NOTABLE-PEOPLE-IN-DEPTH.md](../Shared/02A-NOTABLE-PEOPLE-IN-DEPTH.md)
+- [02A-NOTABLE-PEOPLE-IN-DEPTH.md](../Archive/2026-12-17-PREAPPROVAL-02A-NOTABLE-PEOPLE-IN-DEPTH.md)
 - [03-CONFLICTS-AND-INCIDENTS.md](../Shared/03-CONFLICTS-AND-INCIDENTS.md)
 - [03A-CONFLICTS-AND-INCIDENTS-IN-DEPTH.md](../Shared/03A-CONFLICTS-AND-INCIDENTS-IN-DEPTH.md)
 - [04-HISTORICAL-LOCATIONS.md](../Shared/04-HISTORICAL-LOCATIONS.md)
-- [04A-HISTORICAL-LOCATIONS-IN-DEPTH.md](../Shared/04A-HISTORICAL-LOCATIONS-IN-DEPTH.md)
+- [04A-HISTORICAL-LOCATIONS-IN-DEPTH.md](../Archive/2026-12-17-PREAPPROVAL-04A-HISTORICAL-LOCATIONS-IN-DEPTH.md)
 - [05-CORPORATE-HISTORY.md](../Core/05-CORPORATE-HISTORY.md)
 - [05A-CORPORATE-HISTORY-IN-DEPTH.md](../Core/05A-CORPORATE-HISTORY-IN-DEPTH.md)
 - [05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md](05B-CINDRIX-CLASSIFIED-OPERATIONS-GM.md)
