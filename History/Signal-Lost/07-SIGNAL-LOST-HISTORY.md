@@ -1,4 +1,6 @@
 # Signal Lost historical development, 2031–2045
+
+**Owner-approved era boundary — 20 December 2026:** Signal Lost is 2031–2035. The dated history from 2036–2045 describes the ten-year transition, not the playable Signal Lost era. See [The Long Unravelling](../The%20Long%20Unravelling.md) for the optional GM bridge framework. All established calendar dates and compatible historical events below are preserved.
 **Status:** Era expansion using approved dates; specific global trigger, failure sequence, and detailed regional outcomes remain subject to reconciliation with the existing Signal Lost design notes. Do not treat one speculative mechanism as established canon.
 
 **Owner approval — 18 December 2026:** Confirm the existing compatible Signal Lost baseline and expanded 07A historical account as approved default setting history, preserving local variation and the unresolved global trigger/failure sequence.
