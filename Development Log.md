@@ -644,3 +644,8 @@ Owner authorized reconstruction rather than waiting for original transcripts. Cr
 ### Expanded annual reconstruction — 2026-12-20
 
 Updated `History/Annual Historical Reconstruction 2032-2038.md` in `45fb8f02480f91db7950bf861ee2ce2168e01b39` (45,057 characters; 252 entries retained) and `History/Transition/2039.md` in `ce01a984fc0777037434e62a52aa1376b5711916` (11,563 characters). Exact main readback verified for both. Updated Development Register. Original transcripts remain unavailable; expanded annual narratives are reconstruction, not verbatim recovery. Individual entries remain concise. No mechanics changes.
+
+
+## 2026-12-20 — Original discussion recovery, 2032 batch
+
+Owner authorized recovery of omissions from discussion.pdf. Restored 49 dated source events and three regional references from pp. 88–94 in `History/Annual Historical Reconstruction 2032-2038.md`, preserving existing reconstruction and source approval provenance (p. 95). Implementation commit `84d3c8f9207de6a03a51a0dd4fcd91fc3da37e85`; exact main readback matched intended text. Remaining years, full source comparison and approval reconciliation remain outstanding. No mechanics changes.
