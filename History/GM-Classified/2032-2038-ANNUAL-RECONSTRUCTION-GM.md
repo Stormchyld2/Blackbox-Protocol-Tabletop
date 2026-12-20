@@ -2,7 +2,7 @@
 
 **GM ONLY — BEGIN**
 
-Owner-authorized reconstruction, 20 December 2026. Original approved detail is being restored in chronological batches. Earlier concise notes remain as cross-references, subordinate to restored source descriptions. Existing approved subject dossiers govern. Public annual events are in [Annual Historical Reconstruction](../Annual%20Historical%20Reconstruction%202032-2038.md). No definitive collapse cause.
+Owner-authorized reconstruction, 20 December 2026. Original approved detail restored from the supplied discussion. Earlier concise notes remain as cross-references, subordinate to restored source descriptions. Existing approved subject dossiers govern. Public annual events are in [Annual Historical Reconstruction](../Annual%20Historical%20Reconstruction%202032-2038.md). No definitive collapse cause.
 
 ## 2032
 Northreach leadership differences become practical as interrupted communications complicate contractual obligations. Andrew advocates independent regional discretion; Michael favors common governance; Sébastien stresses accountable records. Heritage protected dependency continues under existing arrangements.
@@ -132,12 +132,135 @@ This becomes another precursor to the First Steward Walkout of 2037.
 Northreach's competing strategies deepen ideological differences without establishing Axiom prematurely. Heritage stewardship expansion and affiliated agricultural administration increase tensions over representation.
 
 ## 2036
+
+### Northreach–Axiom — Separation Negotiations
+
+2036–2037
+
+Andrew Whitaker, Michael Bellerose and Sébastien Desjardins enter increasingly difficult discussions concerning the future of Northreach.
+
+The negotiations begin addressing the separation of selected personnel, contracts, equipment and commercial relationships.
+
+Whitaker's proposed independent organization develops a clearer identity, while Bellerose and Desjardins concentrate on preserving Northreach's institutional continuity.
+
+This becomes the immediate precursor to the establishment of Axiom International.
+
+### The Heritage Settlement
+
+#### 2036 — The Expansion of Authority
+
+Nathan and Rebecca Mercer continue expanding the Settlement's influence beyond its original properties.
+
+Restored agricultural facilities, workshops, storage buildings and transportation relationships become increasingly important to the surrounding communities.
+
+| Period | Event | Historical development |
+| --- | --- | --- |
+| 2036–2038 | Affiliated Property Administration | Local stewards assume increasing responsibility for agricultural production, resource obligations and administration across affiliated properties. |
+| Spring–Summer 2036 | Expansion of Agricultural Agreements | Independent farmers negotiate access to Settlement equipment, storage and distribution arrangements in exchange for agricultural products or labor obligations. |
+| 2036–2037 | Steward Representation Disputes | Increasing numbers of stewards question whether they represent the interests of their communities or the governing leadership of Heritage. |
+| Autumn 2036 | Affiliated Community Petitions | Selected communities request greater independence in administering local disputes, resources and membership arrangements. |
+| 2036–2037 | The Founder’s Principles Controversy | Original members continue debating Elias Mercer's beliefs regarding voluntary membership and the responsibilities of the Settlement toward neighboring communities. |
+
+These disagreements establish the immediate conditions leading toward the First Steward Walkout of 2037, while its established date and eventual consequences remain unchanged.
+
+### Earlier reconstruction note
+
 Northreach separation negotiations begin during 2036–2037, covering governance, contracts, assets, personnel, intellectual property and financial obligations. No exact transfer terms or compulsory employee affiliations established. Heritage representation disputes, community petitions and competing interpretations of founder principles precede the walkout.
 
 ## 2037
+
+### Northreach–Axiom — The Final Division
+
+2037–2038
+
+The disagreements between Andrew Whitaker and the remaining Northreach leadership reach the point where continued operation under a single corporate structure becomes increasingly impractical.
+
+Whitaker begins formal preparations for an independent organization, while Michael Bellerose and Sébastien Desjardins concentrate on preserving Northreach's remaining institutional structure.
+
+Negotiations address:
+
+Existing contractual obligations.
+
+Personnel and employment arrangements.
+
+Ownership of surviving corporate assets.
+
+Relationships with regional authorities.
+
+Future operational independence.
+
+The formal establishment year of Axiom International is 2038, as subsequently approved.
+
+This allows the separation to develop over several years rather than occurring as an abrupt corporate collapse.
+
+The internal negotiations remain GM-classified material.
+
+### The Heritage Settlement
+
+#### 2037 — The First Steward Walkout
+
+Increasing disagreement over the responsibilities and authority of local stewards culminates in the First Steward Walkout.
+
+The dispute exposes fundamental divisions within the expanding Heritage Settlement concerning representation, resource obligations and the independence of affiliated communities.
+
+| Period | Event | Historical development |
+| --- | --- | --- |
+| Early 2037 | Steward Representation Petitions | Representatives of affiliated properties request greater authority over local administration and resource decisions. |
+| 2037 | The First Steward Walkout | Dissatisfied stewards withdraw from established administrative arrangements, challenging the authority of Heritage leadership. |
+| 2037–2038 | Affiliated Community Reassessment | Communities reconsider their existing relationships with Heritage, with some seeking revised agreements and others supporting centralized leadership. |
+| 2037–2039 | Heritage Administrative Consolidation | Rebecca Mercer develops more formal administrative arrangements governing affiliated properties and their obligations. |
+| 2037–2039 | Heritage Transportation Expansion | Nathan Mercer strengthens logistical relationships between agricultural properties, warehouses and affiliated communities. |
+| 2037–2040 | Regional Political Opposition | Independent communities increasingly organize to protect their autonomy while maintaining necessary commercial relationships with Heritage. |
+
+The walkout represents an important step in Heritage's transformation from a settlement network into a territorial political institution.
+
+It also establishes further groundwork for the eventual County Road Conflicts and the emergence of the Heartland Territories.
+
+### Earlier reconstruction note
+
 Separation negotiations continue toward the 2038 founding. Heritage First Steward Walkout is an established milestone. Rebecca's administrative responsibilities and Nathan's transportation and protection responsibilities remain consistent with the owning dossier. No automatic outcomes for opposition or affiliated communities.
 
 ## 2038
+
+### Northreach and Axiom International — Separate Paths
+
+**Approved milestone: 2038.** Internal circumstances remain GM-classified; the public founding date is confirmed.
+
+Andrew Whitaker establishes Axiom International as an independent corporate organization following the prolonged division within Northreach.
+
+Michael Bellerose and Sébastien Desjardins retain responsibility for Northreach's institutional continuity.
+
+The two organizations begin developing distinct commercial relationships, operational philosophies and organizational identities.
+
+Their separation does not necessarily result in immediate open hostility. Existing professional relationships, contractual obligations and shared institutional history complicate their early interactions.
+
+| Organization | Emerging direction |
+| --- | --- |
+| Northreach Global Security | Preservation of established institutional relationships and corporate continuity. |
+| Axiom International | Independent organizational development and pursuit of new commercial opportunities. |
+
+### The Heritage Settlement
+
+#### 2038 — Consolidation and Resistance
+
+Following the First Steward Walkout of 2037, Heritage leadership faces the challenge of maintaining an expanding network of affiliated communities without allowing internal disagreements to undermine its authority.
+
+| Period | Event | Historical development |
+| --- | --- | --- |
+| Early 2038 | Stewardship Reorganization | Heritage leadership establishes more formal responsibilities and reporting requirements for affiliated property stewards. |
+| 2038–2040 | Agricultural Consolidation | Heritage strengthens its control over agricultural production, storage facilities and distribution relationships. |
+| 2038–2041 | Independent Agricultural Cooperation | Communities outside Heritage's authority establish shared equipment, storage and commercial arrangements. |
+| Spring–Summer 2038 | Transportation Access Disputes | Heritage-affiliated properties and independent communities disagree over road maintenance, commercial access and transportation obligations. |
+| 2038–2040 | Affiliation Agreement Expansion | Additional properties enter formal arrangements with Heritage in exchange for agricultural support, infrastructure access and economic stability. |
+| Autumn 2038 | Community Autonomy Conferences | Independent community representatives discuss collective responses to Heritage's expanding regional influence. |
+| 2038–2042 | Competing Heartland Institutions | Heritage and independent agricultural alliances increasingly develop distinct administrative and economic structures. |
+
+These developments provide the immediate historical foundations for the County Road Conflicts of 2039–2042 and the eventual recognition of the Heartland Territories.
+
+Heritage's growing influence is not universally opposed. Some communities willingly affiliate because of the stability and resources it provides, while others regard its expanding authority as a threat to their independence.
+
+### Earlier reconstruction note
+
 Andrew Robert Whitaker establishes Axiom International in Richmond. Michael Bellerose and Sébastien Desjardins remain with Northreach; Eleanor Ashcombe retains her independent career. Andrew's increasingly uncompromising ideological certainty informs Axiom's direction without fixing individual abuses, contracts or alliances. Heritage stewardship reorganization and competing independent agricultural institutions precede the County Road Conflicts.
 
 ## Controlling references

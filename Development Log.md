@@ -649,3 +649,11 @@ Updated `History/Annual Historical Reconstruction 2032-2038.md` in `45fb8f02480f
 ## 2026-12-20 — Original discussion recovery, 2032 batch
 
 Owner authorized recovery of omissions from discussion.pdf. Restored 49 dated source events and three regional references from pp. 88–94 in `History/Annual Historical Reconstruction 2032-2038.md`, preserving existing reconstruction and source approval provenance (p. 95). Implementation commit `84d3c8f9207de6a03a51a0dd4fcd91fc3da37e85`; exact main readback matched intended text. Remaining years, full source comparison and approval reconciliation remain outstanding. No mechanics changes.
+
+## 2026-12-20 — Original approved history recovery: 2032–2035
+
+- Authorized task: Restore full approved historical substance from supplied 11,333-line discussion; commit directly to main through GitHub connector.
+- Commit: `073aeb57286553042e6f315d4b0a4eda22e698ea`.
+- Changed: `History/Annual Historical Reconstruction 2032-2038.md`, `History/GM-Classified/2032-2038-ANNUAL-RECONSTRUCTION-GM.md`, `Development/Development Register.md`.
+- Independent verification: exact main content equality for all three changed files (96,497, 7,499, 134,169 characters respectively). Reused the 49 original 2032 rows in `84d3c8f9207de6a03a51a0dd4fcd91fc3da37e85`; added missing framing, original 2033–2035 descriptions and restricted details.
+- Outstanding: 2036 onward and supporting file comparison. No mechanics changes.
