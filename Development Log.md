@@ -640,3 +640,7 @@ Baseline `5549203`. Sets A and B (215 Core products, 181 Dead Zone IDs) were alr
 ## 2026-12-20 — Annual history reconstruction
 
 Owner authorized reconstruction rather than waiting for original transcripts. Created `History/Annual Historical Reconstruction 2032-2038.md` (252 individual entries, commit `e9f374202be26c843cfd80ae466694dc1b2df7b5`) and `History/GM-Classified/2032-2038-ANNUAL-RECONSTRUCTION-GM.md` (commit `95aee22d2a7688d7ba01cd7b29138ecd25237451`); both independently read back on main with exact content equality. Added master timeline and register references. Reconstruction is not a verbatim recovery; original detail and 2039 expansion remain unverified. GitHub connector only; no mechanics changes.
+
+### Expanded annual reconstruction — 2026-12-20
+
+Updated `History/Annual Historical Reconstruction 2032-2038.md` in `45fb8f02480f91db7950bf861ee2ce2168e01b39` (45,057 characters; 252 entries retained) and `History/Transition/2039.md` in `ce01a984fc0777037434e62a52aa1376b5711916` (11,563 characters). Exact main readback verified for both. Updated Development Register. Original transcripts remain unavailable; expanded annual narratives are reconstruction, not verbatim recovery. Individual entries remain concise. No mechanics changes.
