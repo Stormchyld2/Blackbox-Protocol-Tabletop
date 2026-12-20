@@ -1,8 +1,12 @@
 # Annual historical reconstruction 2032–2038
 
-**Status:** Owner-authorized reconstruction, 20 December 2026. Public fictional default history. Individual entries reconstructed from recovered discussion details and existing canon; not a verbatim recovery. Unspecified dates are year-level; no new exact dates, outcomes or collapse cause inferred. Existing subject histories govern conflicts. Signal Lost 2032–2035; optional transition 2036–2038. Campaign knowledge is date-gated.
+**Status:** Owner-approved original annual historical material is being restored in chronological batches, 20 December 2026. Public fictional default history. Restored dated entries and original descriptions control over earlier condensed reconstructions; legacy event identifiers remain cross-references. Existing subject histories govern specific established canon. Signal Lost 2032–2035; optional transition 2036–2038. Campaign knowledge is date-gated; no definitive collapse cause.
 
 ## 2032 — The Failure of Recovery
+
+By 2032, many governments still regard the ongoing emergencies as recoverable. National institutions continue operating, international assistance remains available, and substantial portions of the world retain recognizable modern civilization.
+
+However, the assumption that normality will eventually return begins to erode.
 
 The first full year following the 2031 onset is characterized by the failure of recovery to proceed uniformly. The institutions responsible for coordinating emergency services still exist in many places, but their ability to deliver assistance across their former jurisdictions varies considerably. A municipality may have functioning water treatment and a hospital while depending on another district for fuel, food or replacement components. Emergency compacts arise from these practical dependencies rather than from a coordinated movement toward political independence.
 
@@ -85,7 +89,7 @@ Existing protected-dependency arrangements continue; affiliated communities reta
 
 ### Original 2032 event detail recovered from discussion.pdf, pp. 88–94
 
-The following source-derived entries restore individual dates and descriptions omitted by the earlier reconstruction. Retain the reconstruction identifiers as cross-references. The original draft was marked Proposed on p. 95; this recovery preserves that provenance and does not independently confer approval beyond the owner's recovery authorization.
+The following source-derived entries restore individual dates and descriptions omitted by the earlier reconstruction. Retain the reconstruction identifiers as cross-references. The original draft was marked Proposed on p. 95; that historical status is superseded by Jay's subsequent approval of the 2032–2039 history and directive to document it (supplied discussion, lines 11283–11306). All 49 original dated entries from commit `84d3c8f9207de6a03a51a0dd4fcd91fc3da37e85` are retained without duplication.
 
 | Period | Event | Historical development |
 |---|---|---|
@@ -139,11 +143,160 @@ The following source-derived entries restore individual dates and descriptions o
 | Autumn 2032 | Blackbox Emergency Authority Controversy | Participating governments and communities debate whether extended emergency responsibilities remain appropriate. Some renew local agreements; others restrict them. |
 | 2032–2035 | Blackbox Facility Consolidation | Regional leadership concentrates personnel and equipment within maintainable facilities. Other installations experience reduced staffing, isolation or closure. |
 
+These developments begin establishing the economic landscape that will eventually exist during Dead Zone, without eliminating the established corporations prematurely.
+
+Blackbox enters 2032 as an established international emergency-response organization. This is the first full year in which its ability to sustain prolonged emergency operations is seriously tested.
+
+Importantly, the Blackbox Security Force is still predominantly performing the role for which it was created: saving lives, restoring infrastructure, protecting humanitarian assistance and maintaining civil continuity.
+
 Previously established regional history: Heritage Settlement — Nathan and Rebecca expand relief operations while increasingly attaching obligations to continued assistance. Fenwick, Calder County — fuel shortages begin placing significant pressure on infrastructure and emergency services. Port Aldane — increasingly unreliable international deliveries begin undermining the port's commercial stability.
 
 The world at the end of 2032: Civilization has not disappeared. Governments, corporations, hospitals, universities, financial institutions and transportation networks still exist. Many communities continue living comparatively normal lives. But in the hardest-hit regions, people are beginning to make decisions based on the possibility that outside assistance may never arrive. Blackbox's increasing independence is a consequence of deteriorating coordination, not a declaration of sovereignty.
 
+
+2033 will mark the transition from recurring emergencies to sustained regional breakdown.
+
 ## 2033 — The Breaking Point
+
+Signal Lost: The Strain transitions into The Patchwork.
+
+By 2033, the distinction between a temporary emergency and permanent institutional decline becomes increasingly apparent.
+
+Some governments successfully stabilize their regions. Others struggle to maintain authority beyond major population centers. Communities begin establishing arrangements intended to last indefinitely rather than merely until normal services return.
+
+The collapse remains uneven, with several independent crises contributing to the deterioration of civilization.
+
+### Geopolitical
+
+| Period | Event | Historical development |
+| --- | --- | --- |
+| 2033–2036 | European Regional Continuity Agreements | Neighboring administrations establish independent arrangements for electricity, food distribution and transportation where national coordination becomes unreliable. |
+| Spring–Autumn 2033 | Central Eurasian Border Crisis | Disputes over trade restrictions, water access and displaced populations produce localized armed confrontations and diplomatic breakdowns. |
+| 2033–2035 | North American Administrative Decentralization | Selected state, provincial and municipal authorities assume greater responsibility for services previously coordinated through national institutions. |
+| 2033–2036 | East African Regional Assistance Agreements | Participating governments and commercial associations maintain agricultural trade and essential transportation through regional partnerships. |
+| Summer 2033 | International Aid Retrenchment | Several donor governments reduce overseas assistance to address domestic emergencies, leaving existing relief organizations increasingly dependent on local support. |
+| 2033–2035 | Pacific Island Maritime Agreements | Participating island communities establish shared shipping schedules, maintenance facilities and emergency supply arrangements. |
+| Autumn 2033 | Emergency Elections Controversies | Disputes arise over postponed elections, emergency appointments and the continued legitimacy of temporary governing authorities. |
+
+### Economic and commercial
+
+| Period | Event | Historical development |
+| --- | --- | --- |
+| 2033–2035 | Regional Monetary Fragmentation | National currencies remain in circulation, but their practical purchasing power varies dramatically between regions. |
+| Spring 2033 | Commercial Insurance Withdrawals | Insurers suspend coverage in selected areas where repeated losses, financial instability and unreliable records make ordinary underwriting unsustainable. |
+| 2033–2036 | Regional Agricultural Markets | Farming communities establish direct trading relationships with neighboring population centers, increasingly bypassing traditional wholesale distributors. |
+| Summer–Autumn 2033 | International Container Shipping Contraction | Shipping companies abandon commercially unviable routes, contributing to the isolation of import-dependent communities. |
+| 2033–2035 | Independent Warehouse Administration | Municipalities, former employees, property owners and commercial organizations negotiate competing arrangements for abandoned or isolated distribution facilities. |
+| Late 2033 | The Winter Supply Crisis | Communities entering winter without reliable fuel, food deliveries or replacement components experience severe hardship and further displacement. |
+
+### Corporate developments
+
+| Period | Organization | Historical development |
+| --- | --- | --- |
+| 2033–2035 | Cindrix Corporation | Surviving regional operations adopt increasingly independent procurement and distribution arrangements as centralized services become unreliable. |
+| 2033–2036 | Northreach Global Security | Regional leadership disagreements intensify over employment obligations, humanitarian assignments and increasingly unreliable central support. |
+| 2033–2035 | Veydran Group | Selected facilities concentrate on essential pharmaceutical production, practical medical research and preservation of scientific records. |
+| 2033–2036 | Vantrell Group | Isolated holdings enter restructuring negotiations, with management prioritizing operations capable of sustaining themselves regionally. |
+| 2033–2035 | Vitalis Medical Supply | Surviving distribution operations establish direct commercial and humanitarian agreements with hospitals and regional healthcare networks. |
+| 2033–2036 | Motorway Direct | Conventional vehicle sales decline sharply in affected regions. Former employees and independent businesses increasingly concentrate on vehicle maintenance and refurbishment. |
+| 2033–2035 | Haven Home | Declining manufacturing and distribution capacity lead to regional closures, while remaining inventory continues supporting local household and construction needs. |
+| 2033–2036 | Meridian Foodservice Supply | Surviving facilities increasingly serve institutional kitchens, hospitals and emergency food programs rather than conventional restaurant markets. |
+| 2033–2035 | Ridgeline Outfitters | Regional operations concentrate on practical clothing, shelter equipment and essential outdoor supplies. |
+
+### Scientific and technological
+
+| Period | Event | Historical development |
+| --- | --- | --- |
+| 2033–2036 | Independent Electrical Networks | Engineers and surviving utility organizations establish smaller regional electrical networks using available hydroelectric, solar, wind and conventional generation. |
+| Spring 2033 | Satellite Service Contraction | Selected commercial satellite operators reduce services as ground infrastructure, staffing and financial support deteriorate. |
+| 2033–2037 | Open Technical Archives | Universities, engineers and independent researchers expand efforts to preserve publicly available industrial, agricultural and scientific knowledge. |
+| 2033–2035 | Agricultural Equipment Adaptation | Regional workshops modify agricultural equipment to extend operating life and reduce dependence on unavailable imported components. |
+| Autumn 2033 | Regional Broadcasting Revival | Surviving broadcasters increasingly prioritize emergency information, education and regional news over conventional commercial programming. |
+
+### Environmental
+
+| Period | Event | Historical development |
+| --- | --- | --- |
+| 2033–2035 | South American River Transport Crisis | Low water levels disrupt inland freight transportation in affected river systems, increasing reliance on regional production and alternative trade arrangements. |
+| Spring–Summer 2033 | South Asian Agricultural Emergency | Continued environmental pressures and supply shortages reduce agricultural output in selected districts. |
+| 2033–2036 | Mediterranean Water Administration | Municipalities and agricultural communities establish longer-term water-sharing arrangements, often accompanied by political disputes. |
+| Autumn 2033 | Caribbean Reconstruction Crisis | Severe storms damage communities still struggling to complete earlier infrastructure repairs. Recovery varies considerably between islands. |
+| Winter 2033–2034 | Northern Hemisphere Heating Crisis | Communities experiencing persistent electricity and fuel shortages struggle to provide adequate winter heating. |
+
+### Public health
+
+| Period | Event | Historical development |
+| --- | --- | --- |
+| 2033–2036 | Regional Hospital Consolidation | Healthcare administration becomes increasingly concentrated around facilities with dependable water, power, supplies and qualified personnel. |
+| 2033–2035 | Preventive Medicine Decline | Interrupted vaccination programs, routine screenings and chronic disease treatment contribute to deteriorating public health. |
+| Summer 2033 | Displacement-Related Health Emergencies | Overcrowded shelters and unreliable sanitation contribute to localized infectious disease outbreaks. |
+| 2033–2036 | Community Medical Training Programs | Surviving healthcare professionals establish regional training initiatives to address personnel shortages. |
+
+### Social and cultural
+
+| Period | Event | Historical development |
+| --- | --- | --- |
+| 2033–2036 | The Great Regional Migration | Increasing numbers of families permanently relocate from areas with persistent infrastructure failures toward communities capable of providing essential services. |
+| 2033–2035 | Community Governance Assemblies | Residents establish local administrative bodies where conventional institutions can no longer meet community needs. |
+| Spring–Autumn 2033 | Agricultural Resettlement Programs | Selected communities offer housing and agricultural land-use agreements in exchange for labor and participation in local production. |
+| 2033–2037 | Practical Education Revival | Schools and independent instructors increasingly emphasize agriculture, medicine, construction, engineering and maintenance alongside traditional subjects. |
+| 2033–2035 | Community Identification Systems | Regional authorities develop local residency records, work credentials and distribution registries as national administrative systems become unreliable. |
+| Late 2033 | The Unravelling | The term becomes increasingly common among survivors describing the cumulative deterioration of modern civilization. |
+
+### Blackbox Protocol and Blackbox Security Force
+
+2033 becomes a defining year for Blackbox. Its operations increasingly transition from temporary emergency response toward sustained civil continuity.
+
+| Period | Event | Historical development |
+| --- | --- | --- |
+| 2033–2036 | Blackbox Regional Autonomy | Isolated regional commands operate with increasing independence while attempting to preserve their existing humanitarian responsibilities and lawful agreements. |
+| Early 2033 | Continuity Facility Reorganization | Selected Blackbox facilities consolidate personnel and resources to maintain essential operations despite deteriorating supply networks. |
+| 2033–2035 | Blackbox OS Regional Divergence | Surviving installations accumulate independent records, configurations and operational histories as synchronization with other installations becomes unreliable. |
+| Spring–Summer 2033 | South Asian Humanitarian Assistance | BSF personnel support authorized medical operations, civilian displacement assistance and essential supply distribution. |
+| 2033–2035 | European Infrastructure Preservation Operations | Blackbox engineering and communications personnel support participating local administrations in maintaining essential infrastructure. |
+| Summer–Autumn 2033 | Blackbox Humanitarian Corridor Agreements | Regional authorities negotiate arrangements with the BSF to support relief transportation and civilian access to essential services. |
+| 2033–2036 | Blackbox Personnel Integration | Some stranded or reassigned Blackbox personnel enter local emergency services, hospitals, utility organizations and community administrations. |
+| Autumn 2033 | Continuity Authority Disputes | Disagreements emerge over responsibility for emergency facilities, resource distribution and administrative authority when sponsoring institutions become unreachable. |
+| Winter 2033–2034 | Blackbox Winter Relief Operations | Functioning regional elements establish emergency shelters, provide medical assistance and support struggling communities where resources permit. |
+| 2033–2037 | Preservation of the Protocol | Authorized personnel preserve continuity documentation and institutional records, increasingly relying on locally maintained archives. |
+
+Not every Blackbox installation survives. Some remain capable of considerable humanitarian assistance, others operate with minimal resources, and some cease functioning entirely.
+
+This also establishes a credible historical foundation for why surviving Blackbox OS installations may contain different records, capabilities and information in later campaigns.
+
+### Previously established regional history
+
+These events are already present in our approved Signal Lost history and should remain intact.
+
+| Period | Event | Historical development |
+| --- | --- | --- |
+| 2033–2034 | Fenwick Evacuations | Deteriorating infrastructure forces displaced residents from surrounding communities toward Fenwick, placing additional pressure on its hospital and emergency services. |
+| 2033–2034 | Port Aldane Commercial Decline | Container shipments decline substantially, increasing dependence on surviving regional trade. |
+| 2033 | Kestrel Bay Isolation | Interrupted supply transportation forces the coastal community to rely increasingly on fishing, local agriculture and shared resources. |
+
+### The world at the end of 2033
+
+The world is increasingly divided between five broad conditions:
+
+Functional: Most essential institutions and services remain operational.
+
+Strained: Institutions survive but struggle with recurring shortages.
+
+Disrupted: Essential services are frequently unavailable.
+
+Fragmented: Local institutions operate with limited outside coordination.
+
+Collapsed: Established institutions have ceased functioning in a particular area.
+
+These are historical descriptions, not new game mechanics.
+
+There is no longer a reasonable expectation of universal recovery. In many places, survival increasingly depends upon what communities can maintain themselves.
+
+2034 will begin the rise of competing institutions and the earliest recognizable predecessors of Dead Zone settlements and factions.
+
+### Prior reconstruction and legacy event identifiers
+
+The following earlier reconstruction remains for provenance and cross-reference; the complete dated source entries above govern event wording and dates.
 
 By 2033, the distinction between a temporary emergency arrangement and a durable institution becomes increasingly difficult to maintain. Municipalities that assumed distribution, healthcare and infrastructure responsibilities cannot simply relinquish them when distant agencies remain unable to resume reliable service. Neighboring districts negotiate directly, sometimes retaining former legal and governmental identities and sometimes developing independent procedures. This is an uneven transfer of practical responsibility, not a simultaneous worldwide abolition of national government.
 
@@ -226,6 +379,137 @@ Northern utility and Atlantic municipal cooperation continue; no premature regio
 
 ## 2034 — The Rise of Competing Institutions
 
+Signal Lost — Phase II: The Patchwork / Phase III: Competing Institutions
+
+By 2034, many communities no longer expect a return to pre-collapse conditions. Governments remain functional in parts of the world, but their ability to maintain authority and provide services varies considerably.
+
+The institutions capable of providing food, medicine, electricity, transportation and protection begin acquiring greater political influence.
+
+For some communities, this marks the beginning of recovery. For others, it marks the beginning of a new form of dependency.
+
+### Geopolitical
+
+| Period | Event | Historical development |
+| --- | --- | --- |
+| 2034–2037 | European Regional Compacts | Participating municipalities and regional administrations negotiate long-term arrangements for energy generation, transportation and essential production. |
+| Spring–Autumn 2034 | North American Continuity Disputes | Disagreements emerge between surviving national, state and local authorities over emergency powers, resource distribution and administrative responsibilities. |
+| 2034–2036 | East Asian Industrial Consolidation | Selected industrial regions remain operational through domestic production, regional shipping and concentrated infrastructure investment. |
+| 2034–2037 | East African Trade Corridor Expansion | Regional authorities and commercial associations establish more dependable inland agricultural and maritime trading networks. |
+| Summer 2034 | Central Eurasian Territorial Disputes | Competition over water, agricultural land and transportation infrastructure leads to localized conflicts and negotiated settlements. |
+| 2034–2038 | South American Agricultural Alliances | Agricultural districts and urban administrations establish long-term agreements exchanging food production for manufacturing, medical services and transportation. |
+| Autumn 2034 | International Diplomatic Contraction | Several governments suspend remaining overseas diplomatic operations, increasing reliance on regional representatives and informal diplomatic channels. |
+
+### Economic and commercial
+
+| Period | Event | Historical development |
+| --- | --- | --- |
+| 2034–2037 | Regional Trade Associations | Commercial organizations establish common exchange arrangements, transportation agreements and procedures for resolving disputes. |
+| Spring 2034 | Independent Manufacturing Expansion | Workshops and surviving small factories increasingly produce replacement components, agricultural tools and essential household goods. |
+| 2034–2038 | The Resource-Based Economy | Labor, food, fuel, livestock and repair services become increasingly important forms of compensation in fragmented regions. |
+| Summer–Autumn 2034 | North Atlantic Port Consolidation | Maritime commerce concentrates around ports capable of maintaining handling equipment, storage, fuel supplies and inland transportation. |
+| 2034–2036 | Property Ownership Disputes | Abandoned businesses, agricultural properties and industrial facilities become subjects of competing ownership and administrative claims. |
+
+### Corporate developments
+
+| Period | Organization | Historical development |
+| --- | --- | --- |
+| 2034–2037 | Cindrix Corporation | Regional leadership reorganizes surviving distribution, maintenance and commercial operations into smaller networks capable of functioning with limited central support. |
+| 2034–2036 | Northreach Global Security | Leadership disagreements develop into competing strategic positions over corporate restructuring, regional independence and contractual obligations. |
+| 2034–2036 | Vantrell Group | Selected holdings are divested, abandoned or reorganized, concentrating available resources around sustainable regional enterprises. |
+| 2034–2037 | Veydran Group | Surviving research and medical facilities increasingly concentrate on pharmaceutical production, infectious disease research and practical medical applications. |
+| 2034–2036 | Halden Institute | Research personnel consolidate selected laboratories, scientific archives and surviving experimental equipment. |
+| 2034–2037 | Ironfield Supply | Surviving equipment distribution operations establish direct relationships with agricultural cooperatives, manufacturers and regional maintenance organizations. |
+| 2034–2037 | Harvest & Homestead | Regional operations increasingly concentrate on seed distribution, agricultural equipment, livestock supplies and food production. |
+| 2034–2036 | Freshfield Market | Selected former stores become independently operated regional markets, while others retain their original commercial relationships where possible. |
+| 2034–2037 | Gridline Energy | Surviving equipment distributors, independent technicians and regional utilities establish working partnerships to preserve electrical infrastructure. |
+| 2034–2037 | OfficePoint and Stride Athletics | Commercial contraction accelerates as remaining demand shifts away from conventional office and recreational markets. Selected inventories remain valuable to local communities. |
+
+### Scientific and technological
+
+| Period | Event | Historical development |
+| --- | --- | --- |
+| 2034–2038 | Regional Engineering Institutes | Surviving universities, technical colleges and industrial organizations establish practical training and research partnerships. |
+| 2034–2037 | Water Treatment Adaptation | Engineers develop more maintainable regional water treatment arrangements using available equipment and locally accessible resources. |
+| Spring 2034 | Medical Equipment Recovery Programs | Hospitals and technical specialists begin organized recovery, repair and redistribution of unused medical equipment. |
+| 2034–2039 | Independent Scientific Libraries | Researchers establish regional collections of scientific literature, technical documentation and preserved research records. |
+| Summer–Autumn 2034 | Agricultural Mechanization Decline | Fuel and component shortages force selected farming regions to adopt less mechanized production methods, while better-supplied regions retain modern agricultural equipment. |
+
+### Environmental
+
+| Period | Event | Historical development |
+| --- | --- | --- |
+| 2034–2037 | Mediterranean Settlement Relocation | Persistent agricultural and water pressures encourage permanent relocation from vulnerable rural districts. |
+| Spring–Summer 2034 | Southeast Asian River Flooding | Severe flooding damages transportation and agricultural infrastructure, disrupting recovery in previously affected communities. |
+| 2034–2038 | Abandoned Industrial Sites | Deteriorating industrial facilities create localized environmental hazards where maintenance and oversight have ceased. |
+| 2034–2037 | North American Agricultural Diversification | Farming communities introduce more localized production strategies to reduce dependence on distant suppliers. |
+| Autumn 2034 | Pacific Coastal Resettlement | Selected island and coastal communities permanently relocate residents away from repeatedly damaged coastal areas. |
+| 2034–2039 | Ecological Reclamation | Wildlife and vegetation begin reclaiming abandoned agricultural land, transportation infrastructure and industrial properties in sparsely populated regions. |
+
+### Public health
+
+| Period | Event | Historical development |
+| --- | --- | --- |
+| 2034–2037 | Independent Medical Cooperatives | Physicians, nurses and medical technicians establish regional healthcare organizations outside deteriorating national systems. |
+| 2034–2038 | Regional Pharmaceutical Production | Surviving manufacturers prioritize essential medicines and locally sustainable production where technically feasible. |
+| Spring–Autumn 2034 | Rural Healthcare Expansion | Displaced medical professionals establish clinics in communities previously dependent on distant hospitals. |
+| 2034–2036 | Medical Access Controversies | Disputes arise over whether healthcare should be conditioned on residency, employment, membership or political affiliation. |
+
+### Social and cultural
+
+| Period | Event | Historical development |
+| --- | --- | --- |
+| 2034–2037 | Community Charter Movement | Independent communities establish written agreements defining membership, responsibilities, property rights and dispute resolution. |
+| 2034–2038 | Regional Apprenticeship Networks | Skilled professionals establish structured training arrangements to preserve essential trades and technical knowledge. |
+| Summer 2034 | Community Admission Disputes | Increasing displacement forces settlements to establish policies governing the admission of newcomers. |
+| 2034–2037 | Religious and Civic Resurgence | Religious institutions, charities and civic organizations acquire greater influence through education, food distribution and community administration. |
+| 2034–2039 | The Post-Collapse Generation | Children increasingly grow up with limited direct experience of the interconnected civilization that existed before Signal Lost. |
+| Autumn 2034 | Local Justice Systems | Communities establish independent mediation and adjudication arrangements where conventional courts are inaccessible. |
+
+### Blackbox Protocol and Blackbox Security Force
+
+By 2034, Blackbox's effectiveness depends increasingly on the capabilities of individual regional commands and the communities supporting them.
+
+| Period | Event | Historical development |
+| --- | --- | --- |
+| 2034–2037 | Blackbox Civil Continuity Partnerships | Regional commands negotiate longer-term arrangements with surviving governments, municipalities and infrastructure organizations. |
+| Spring–Summer 2034 | Southeast Asian Recovery Operations | BSF medical, engineering and humanitarian personnel assist flood-affected communities under participating local authorities. |
+| 2034–2036 | East African Medical and Logistics Operations | Surviving Blackbox elements support regional medical facilities, transportation networks and humanitarian distribution. |
+| 2034–2037 | Blackbox Facility Isolation | Selected continuity facilities lose dependable communication with their sponsoring institutions while retaining limited local operational capability. |
+| 2034–2038 | Blackbox OS Preservation Programs | Technical personnel preserve operational software, documentation and locally accessible institutional records. |
+| Summer–Autumn 2034 | Continuity Personnel Reintegration | Some former Blackbox personnel establish independent livelihoods or accept positions within surviving civilian institutions. |
+| 2034–2037 | Emergency Mandate Renegotiations | Regional authorities determine which Blackbox responsibilities should continue, be restricted or be transferred to civilian organizations. |
+| Late 2034 | Blackbox Institutional Fragmentation | Increasingly isolated regional operations develop distinct administrative practices without necessarily abandoning their original humanitarian mission. |
+
+Blackbox is no longer equally recognizable everywhere. Some communities regard it as a trusted emergency service, while others question its authority or consider it an institution belonging to a world that no longer exists.
+
+### Established regional history
+
+The following previously approved developments remain part of 2034:
+
+| Location | Historical development |
+| --- | --- |
+| Fenwick | Refugee arrivals and fuel shortages place increasing pressure on the regional hospital. |
+| Alder Crossing | The community establishes itself as a major regional agricultural and food distribution center. |
+| Port Aldane | Declining maritime commerce increases the political importance of surviving harbor infrastructure. |
+| Kestrel Bay | The arrival of a refugee boat forces the community to confront difficult questions about food supplies and admitting newcomers. |
+| Hollis Gap | A trapped winter convoy creates disputes over humanitarian responsibilities and limited local heating resources. |
+
+### The world at the end of 2034
+
+The institutions of the old world increasingly coexist with the emerging institutions of the new.
+
+National governments, regional administrations, corporations, local councils, cooperatives and independent settlements all exercise varying degrees of influence.
+
+The foundations of Dead Zone are becoming recognizable, but its political landscape has not yet been established.
+
+### Previously approved regional milestone
+
+**2034 — Founding of the Northern Utilities Accord.** See [regional formation chronology](Dead-Zone/08A-DEAD-ZONE-REGIONAL-FORMATION.md). This is a founding milestone, not recognition of the entire Nordic Shield.
+
+### Prior reconstruction and legacy event identifiers
+
+The following earlier reconstruction remains for provenance and cross-reference; the complete dated source entries above govern event wording and dates.
+
 The Northern Utilities Accord represents an important institutional threshold. Its formal founding in 2034 grows from the need to coordinate heating, electricity, water and winter preparations across districts whose infrastructure remains interdependent. Technical competence becomes a source of political influence because communities cannot maintain essential services through administrative declarations alone. The Accord does not yet establish the Nordic Shield's regional recognition, which follows in 2035.
 
 Elsewhere, different material dependencies shape different institutions. Atlantic municipalities develop mutual assistance around coastal transport, food and healthcare. Western North American water districts confront the need to maintain reservoirs, irrigation and hydroelectric infrastructure. Central European industrial municipalities preserve workshops, depots and technical education. These parallel developments explain why later regional authorities take different governmental forms rather than reproducing a single universal successor-state model.
@@ -302,6 +586,141 @@ Elias Mercer dies in 2034; established succession and founder legacy disputes sh
 
 
 ## 2035 — The Era of Regional Independence
+
+Signal Lost — Phase II: The Patchwork / Phase III: Competing Institutions
+
+By 2035, the world is increasingly divided between regions maintaining recognizable modern civilization and regions developing entirely new institutional arrangements.
+
+The struggle is no longer exclusively about restoring the old world. It is increasingly about determining what replaces it where restoration is no longer practical.
+
+### Geopolitical and governmental
+
+| Period | Event | Historical development |
+| --- | --- | --- |
+| 2035–2038 | European Municipal Federation Movement | Selected municipalities establish regional administrative partnerships to coordinate transportation, agriculture and essential services. |
+| Spring 2035 | North American Emergency Charter Movement | Communities experiencing prolonged administrative disruption establish local governing charters while continuing to recognize surviving state and federal authorities where possible. |
+| 2035–2037 | South Asian Regional Resource Agreements | Local administrations negotiate independent arrangements for agricultural distribution, water access and population resettlement. |
+| 2035–2039 | South Atlantic Commercial Alliance | Participating South American and African governments strengthen previously established trade partnerships, preserving limited international commerce. |
+| Summer–Autumn 2035 | Central Asian Administrative Fragmentation | Selected districts experience declining national administrative support and increasing reliance on regional leadership. |
+| 2035–2038 | Pacific Island Cooperation Expansion | Surviving maritime partnerships establish shared educational, medical and transportation services. |
+| 2035–2037 | Democratic Continuity Initiatives | Several functioning governments successfully maintain elections, courts and public administration despite widespread regional instability. |
+
+### Economic and commercial
+
+| Period | Event | Historical development |
+| --- | --- | --- |
+| 2035–2039 | Regional Trade Route Development | Surviving commercial networks establish dependable routes connecting agricultural centers, manufacturing districts and larger settlements. |
+| Spring–Summer 2035 | Independent Market Expansion | Permanent regional markets replace temporary emergency distribution points in selected communities. |
+| 2035–2038 | Cooperative Manufacturing | Former industrial employees establish cooperative workshops producing tools, machinery components and construction materials. |
+| 2035–2039 | Regional Labor Agreements | Communities establish exchanges of skilled labor for food, housing, protection and access to essential services. |
+| Autumn 2035 | Commercial Debt Settlements | Regional businesses and agricultural organizations negotiate alternatives to conventional debt repayment where financial institutions are no longer accessible. |
+| 2035–2040 | The Recovery Industry | Equipment refurbishment, material reclamation and structural repair become established regional industries. |
+
+### Corporate developments
+
+| Period | Organization | Historical development |
+| --- | --- | --- |
+| 2035–2038 | Cindrix Corporation | Conventional commercial deliveries cease across many affected regions. Surviving operations increasingly function through regional distribution networks and negotiated supply agreements. |
+| 2035–2037 | Northreach Global Security | Competing leadership positions become increasingly difficult to reconcile as regional operations develop separate priorities. |
+| 2035–2038 | Vantrell Group | Financial and administrative restructuring concentrates corporate activity around remaining viable regional holdings. |
+| 2035–2039 | Veydran Group | Surviving operations develop closer relationships with regional healthcare networks and functioning research institutions. |
+| 2035–2038 | Vitalis Medical Supply | Regional medical distribution becomes increasingly independent of conventional national pharmaceutical networks. |
+| 2035–2038 | CircuitPoint | Former employees establish independent electronics maintenance businesses around surviving communities and commercial centers. |
+| 2035–2039 | Redline Auto Parts | Regional mechanics and parts distributors develop independent businesses specializing in reclaimed and refurbished vehicle components. |
+| 2035–2038 | Sentinel Supply Co. | Declining distribution capabilities and increasingly independent regional operations threaten the company's long-term organizational survival. |
+| 2035–2039 | Blackgate Armory | Commercial operations contract substantially as manufacturing, distribution and conventional licensing arrangements become increasingly difficult to sustain. |
+| 2035–2038 | Meridian Foodservice Supply | Selected warehouse facilities remain useful to regional food distribution organizations despite continuing corporate contraction. |
+
+### Scientific and technological
+
+| Period | Event | Historical development |
+| --- | --- | --- |
+| 2035–2039 | Regional Pharmaceutical Research | Surviving laboratories concentrate on medicines that can be manufactured within reasonably sustainable regional supply networks. |
+| 2035–2040 | Independent Engineering Standards | Regional engineers and technical associations establish common maintenance practices for increasingly diverse equipment configurations. |
+| Spring 2035 | Scientific Equipment Reclamation | Research institutions begin acquiring and restoring abandoned laboratory equipment through negotiated recovery arrangements. |
+| 2035–2038 | Pacific Technical Exchange Revival | Participating Japanese and Philippine technical associations adapt their pre-collapse training partnerships to support infrastructure maintenance and professional education. |
+| 2035–2039 | Agricultural Seed Preservation | Seed banks, universities and farming cooperatives expand regional seed preservation and distribution arrangements. |
+| 2035–2040 | The Analog Revival | Mechanical, printed and locally maintainable technologies regain importance in regions unable to sustain complex digital infrastructure. |
+
+Technological regression is not universal. Functioning research facilities and industrial regions continue developing advanced technologies, while other communities struggle to maintain equipment manufactured decades earlier.
+
+### Environmental
+
+| Period | Event | Historical development |
+| --- | --- | --- |
+| 2035–2038 | Andean Water Management Agreements | Agricultural communities and regional authorities negotiate arrangements for increasingly unreliable irrigation and hydroelectric resources. |
+| Spring–Summer 2035 | Central European Flood Emergency | Flooding damages agricultural land and transportation infrastructure, testing recently established regional cooperation agreements. |
+| 2035–2040 | Industrial Environmental Recovery | Selected communities establish programs to contain contamination and rehabilitate former industrial properties. |
+| 2035–2038 | West African Coastal Cooperative Expansion | Fishing cooperatives and local technicians revive earlier shared refrigeration and maintenance arrangements to reduce dependence on failing commercial distribution systems. |
+| Autumn 2035 | Caribbean Agricultural Recovery | Selected islands expand local food production and inter-island commerce following years of disrupted imports. |
+| 2035–2040 | Wildlife Range Expansion | Declining industrial activity and abandonment of some agricultural properties alter wildlife distribution and increase human-wildlife encounters. |
+
+### Public health
+
+| Period | Event | Historical development |
+| --- | --- | --- |
+| 2035–2039 | Regional Medical Training Schools | Surviving healthcare institutions establish training programs intended to address long-term shortages of qualified personnel. |
+| 2035–2038 | Waterborne Disease Emergencies | Communities with compromised sanitation systems experience recurring localized disease outbreaks. |
+| 2035–2039 | Mobile Healthcare Networks | Medical organizations establish recurring service routes between isolated settlements. |
+| Summer 2035 | Hospital Resource Sharing Agreements | Functioning hospitals establish regional exchanges of personnel, medicine and technical equipment to preserve specialized treatment capabilities. |
+
+### Social and cultural
+
+| Period | Event | Historical development |
+| --- | --- | --- |
+| 2035–2039 | Settlement Identity Movement | Increasing numbers of people identify themselves by their community, occupation or regional affiliation rather than exclusively by nationality. |
+| 2035–2040 | Community Service Obligations | Some settlements introduce mandatory labor contributions in exchange for residency, protection and access to shared resources. |
+| Spring–Autumn 2035 | Regional Cultural Festivals | Functioning settlements revive markets, festivals, sporting events and religious celebrations as symbols of recovery and community stability. |
+| 2035–2039 | Independent Educational Curricula | Regional educational institutions develop differing approaches to history, civic responsibility and vocational training. |
+| 2035–2038 | Displaced Population Representation | Resettled families advocate for political representation and property rights within receiving communities. |
+| 2035–2040 | Regional Historical Archives | Librarians, journalists and community historians collect oral histories, photographs, surviving government records and accounts of the Unravelling. |
+
+### Blackbox Protocol and Blackbox Security Force
+
+By 2035, Blackbox increasingly faces a question of institutional survival: how can it continue fulfilling its mission when some of the authorities that originally authorized and supported its operations no longer function?
+
+| Period | Event | Historical development |
+| --- | --- | --- |
+| 2035–2038 | Blackbox Regional Mission Agreements | Surviving commands negotiate extended humanitarian and infrastructure support arrangements with functioning regional authorities. |
+| Spring 2035 | Mediterranean Essential Services Partnership | BSF personnel assist participating communities in maintaining water infrastructure, medical distribution and emergency communications. |
+| 2035–2038 | Blackbox Technical Training Programs | Surviving engineering, communications and medical personnel begin training local responders to reduce dependence on outside assistance. |
+| 2035–2039 | Blackbox OS Independent Installations | Isolated installations increasingly develop distinct operational histories as access to central services and technical support declines. |
+| 2035–2038 | North American Continuity Network | Selected Blackbox facilities maintain limited cooperation with participating emergency services, utility operators and regional administrations. |
+| 2035–2039 | Blackbox Resource Sharing Agreements | Regional commands exchange available equipment, specialist personnel and supplies where dependable transportation remains possible. |
+| Autumn 2035 | Blackbox Jurisdictional Review | Participating communities and surviving authorities debate the legal basis and limits of extended Blackbox assignments. |
+| 2035–2040 | Blackbox Legacy Facilities | Abandoned or isolated installations increasingly become historical remnants of the pre-collapse continuity infrastructure. Some remain operational, while others are repurposed or deteriorate. |
+
+Blackbox remains a militarized humanitarian and emergency-response organization where its institutional identity survives. It does not automatically become a government simply because other institutions fail.
+
+### Established regional developments
+
+| Location | Historical development |
+| --- | --- |
+| Fenwick | Municipal administration increasingly struggles to maintain personnel, funding and essential public services. |
+| Alder Crossing | Agricultural commerce and community leadership become more closely connected. |
+| Port Aldane | Harbor management acquires increasing economic and administrative importance. |
+| Kestrel Bay | Fishing cooperatives preserve local food production and negotiate limited regional trade. |
+| Hollis Gap | Hydroelectric generation and skilled maintenance personnel become central to regional survival. |
+
+### The world at the end of 2035
+
+The emerging world is no longer simply a collection of isolated survivors.
+
+It has functioning markets, political institutions, agricultural networks, corporate organizations, educational centers and communities developing their own identities.
+
+However, the question of who has legitimate authority over these institutions remains largely unresolved.
+
+2036 will begin the transition toward more organized regional powers, stronger institutional competition and the eventual Northreach–Axiom separation.
+
+### Previously approved regional milestones
+
+**2035 — Formal recognition of the Nordic Shield (R11).**
+
+**2035 — Founding of the Atlantic Municipal Compact.** Recognition of the Atlantic Compact (R01) follows in 2036. See [regional formation chronology](Dead-Zone/08A-DEAD-ZONE-REGIONAL-FORMATION.md).
+
+### Prior reconstruction and legacy event identifiers
+
+The following earlier reconstruction remains for provenance and cross-reference; the complete dated source entries above govern event wording and dates.
 
 The recognition of the Nordic Shield and the founding of the Atlantic Municipal Compact are separate milestones. The former identifies a regional framework associated with the Northern Utilities Accord; the latter creates the municipal institution that precedes Atlantic Compact recognition in 2036. Neither implies universal control over every community within the corresponding geographic region.
 

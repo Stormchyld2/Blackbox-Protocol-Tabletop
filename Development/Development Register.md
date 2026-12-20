@@ -693,3 +693,7 @@ Jay expressly authorized reconstruction and immediate documentation of missing a
 ### Expanded reconstruction — 2026-12-20
 
 Owner directed immediate rebuilding of the short annual records. Added substantive chronological narratives for each year 2032–2039, retaining all 252 individual 2032–2038 entries and existing 2039 tables. This is reconstructed narrative, not authenticated original wording; individual event descriptions remain concise. No new mechanics or definitive collapse cause.
+
+## 2026-12-20 — Original approved historical recovery, batch 1 (2032–2035)
+
+Jay supplied `Pasted text(20261220-175843).txt` (11,333 lines) and authorized full recovery and direct implementation, not summaries. Later explicit owner approval of the 2032–2039 chronology and instruction to document approval (lines 11283–11306) supersede original draft labels. 2032 source rows from commit `84d3c8f9207de6a03a51a0dd4fcd91fc3da37e85` are reused; restore missing original framing. Restore the 2033–2035 full dated events, descriptions, historical narrative and regional continuity (lines 5136–5569, 5708–6167, 6174–6635), separating GM-only Heritage and corporate details. Regional founding/recognition distinctions are governed by lines 7199–7218 and the regional chronology. The formal Axiom negotiations/founding are 2036–2037/2038; no fixed transfer terms inferred. Earlier reconstruction identifiers retained for traceability. Later batches and full source validation remain outstanding. No mechanics changes.
