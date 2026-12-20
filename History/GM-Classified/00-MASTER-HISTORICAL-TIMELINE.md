@@ -4,6 +4,8 @@
 
 **Audience: GM only. Not for player publication.**
 
+**Owner-approved era reconciliation (20 December 2026):** Core history through 2030; Signal Lost 2031–2035; optional transition 2036–2045 ([The Long Unravelling](../The%20Long%20Unravelling.md)); Dead Zone 2046 onward. Older combined-phase labels describe historical dates, not playable boundaries. Regional recognition: 14 by end 2045; 16 by end 2046; five more 2047–2051. The [regional formation record](../Dead-Zone/08A-DEAD-ZONE-REGIONAL-FORMATION.md) controls. See [2039 public annual history](../Transition/2039.md) and [restricted companion](2039-ANNUAL-HISTORY-GM.md). Full new annual draft text 2032–2038 remains unrecovered; approved existing source history is preserved.
+
 **GM ONLY — BEGIN**
 
 Source: [History/Shared/00-MASTER-HISTORICAL-TIMELINE.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/main/History/Shared/00-MASTER-HISTORICAL-TIMELINE.md) · blob `d795f456d8b8f5d156c57b33afb62039dc8af781`.
@@ -343,7 +345,7 @@ Sorted by earliest stated year, not inferred exact date. This is a navigation in
 | 2031 | Settlement offers relief under the emergency argument; protected dependency begins — Intermittent outages and shortages — **Signal Lost begins.** Failures become frequent; institutions expect recovery | Expanded chronology (source table) |
 | 2031 | 91 approved expansion records for the first Signal Lost year; uneven institutional breakdown and recovery, continuing multi-year developments | [2031 detailed public chronology](../Historical%20Bridge%202026-2031.md#2031); existing era history remains controlling |
 | 2031–2033 | I. The Strain — Failures become frequent and then persistent. Institutions still function and still promise recovery. | Six overlapping phases (proposed labels and default trajectory) |
-| 2031–2045 | Signal Lost: irregular wages, shortages, rationing disputes, disrupted schooling and mutual aid; lived-experience themes, not fixed local dates. | Everyday life and cultural history (Block 7) |
+| 2031–2045 | Signal Lost and transition: irregular wages, shortages, rationing disputes, disrupted schooling and mutual aid; lived-experience themes, not fixed local dates. | Everyday life and cultural history (Block 7) |
 | 2031–2035 | Northreach second-generation strategic and ideological disagreements intensify — approved precursor history; no Axiom yet | Northreach and Axiom historical chronology — GM/editorial |
 | 2032 | Help increasingly carries obligations — Fuel becomes Fenwick's key constraint — Payment systems unreliable; local scrip and barter appear; communications thin | Expanded chronology (source table) |
 | 2033 | South Granary Dispute — First evacuations from Fenwick; Kestrel Bay cut off — Late-2033 turn: first unrestored winters in many regions | Expanded chronology (source table) |
@@ -881,7 +883,7 @@ Source: [Corporate locations and facilities](05G-CORPORATE-LOCATIONS-AND-FACILIT
 
 ### Era transitions (conditional)
 
-- **2031–2045, Signal Lost:** Distribution, laboratory and regional office operations may be disrupted or adapted; no fixed site closure or transfer dates.
+- **2031–2045, Signal Lost and transition:** Distribution, laboratory and regional office operations may be disrupted or adapted; no fixed site closure or transfer dates.
 - **2046 onward, Dead Zone:** Former facilities may become workshops, grower-administered warehouses, technical centers or archives. Signage does not establish current ownership or control.
 
 ### Editorial boundaries
@@ -896,7 +898,7 @@ Cindrix supplies distribution and infrastructure, Veydran specialized science an
 
 ### Three-era organizational objectives (scenario options, not fixed outcomes)
 
-| Organization | Core 2026 | Signal Lost 2031–2045 | Dead Zone 2046 onward |
+| Organization | Core 2026 | Signal Lost and transition 2031–2045 | Dead Zone 2046 onward |
 |---|---|---|---|
 | Halden Institute | Maintain independent research and legitimate oversight | Preserve research access and review disputed records | Protect archives and teach surviving technical knowledge |
 | Veydran Group | Complete a documented product safety review | Maintain validated treatments and specialist staff despite supply disruptions | Preserve clinical knowledge, safe production and trained practitioners |
@@ -936,7 +938,7 @@ Sources: [Everyday life and culture](../Core/06-EVERYDAY-LIFE-AND-CULTURE.md), [
 | 2024–2025 | Greybridge and Orion contribute to public debate and proposed documentary/podcast culture. |
 | 2025–2026 | Briar Hollow road closure is a local story in the expanded draft; retain provisional status pending regional source verification. |
 | 1 January 2026 | Recognizable functioning society, uneven infrastructure access, ordinary employment, family life and civic institutions. |
-| 2031–2045 | Signal Lost: irregular wages, shortages, rationing disputes, disrupted schooling and mutual aid; lived-experience themes, not fixed local dates. |
+| 2031–2045 | Signal Lost and transition: irregular wages, shortages, rationing disputes, disrupted schooling and mutual aid; lived-experience themes, not fixed local dates. |
 | 2046 onward | Dead Zone: knowledge persists through apprenticeships, recipes, oral histories, schoolbooks and records; regional outcomes vary. |
 
 ### Core cultural baseline and proposed expansion
@@ -962,7 +964,7 @@ These are descriptive tendencies, not mechanical modifiers or universal characte
 
 ## Signal Lost expanded history (Block 8)
 
-Sources: [Era history](../Signal%20Lost%20History.md#signal-lost-historical-development-20312045), [Expanded public history](../Signal%20Lost%20History.md#signal-lost-the-long-unravelling-20312045). Approved era boundaries: 2031–2045, Dead Zone begins 2046. Uneven persistent failures and attempted recovery are established patterns; no single global catalyst or inevitable Core collapse. Phase labels, detailed incidents and regional examples remain provisional. Core publication firewall applies.
+Sources: [Era history](../Signal%20Lost%20History.md#signal-lost-historical-development-20312045), [Expanded public history](../Signal%20Lost%20History.md#signal-lost-the-long-unravelling-20312045). Approved era boundaries: Signal Lost 2031–2035, optional transition 2036–2045, Dead Zone begins 2046. Uneven persistent failures and attempted recovery are established patterns; no single global catalyst or inevitable Core collapse. Phase labels, detailed incidents and regional examples remain provisional. Core publication firewall applies.
 
 ### Six overlapping phases (proposed labels and default trajectory)
 
