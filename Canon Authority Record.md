@@ -124,6 +124,9 @@ The nine guardrails in the GM Secret History ([`History/GM-Classified/BLACKBOX-P
 
 ## 6. Chronology (OD-5)
 
+- **Owner-approved era boundaries (20 December 2026):** Core history through 2030; Signal Lost 2031–2035; [The Long Unravelling](History/The%20Long%20Unravelling.md) (placeholder title), optional ten-year GM transition playbook for 2036–2045; Dead Zone from 2046. Core is history only. The two games stand independently. The combined historical span 2031–2045 does not define Signal Lost's playable dates. No fixed cause of collapse.
+- The [regional formation chronology](History/Dead-Zone/08A-DEAD-ZONE-REGIONAL-FORMATION.md) governs recognition dates: 14 regions by end 2045, 16 by end 2046, remaining five by 2051. Recognition and formal faction founding remain distinct. The atlas is a default trajectory, not a required campaign outcome.
+
 - **2046** is the Dead Zone starting baseline.
 - Developments of 2047 to 2051 are kept as dated canonical history. They are not moved earlier.
 - The existing 2051 atlas and infrastructure baseline describe 2051. They are not a 2046 snapshot. Building that snapshot is IDP-07.
