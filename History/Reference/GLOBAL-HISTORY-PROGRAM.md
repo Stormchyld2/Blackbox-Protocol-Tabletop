@@ -58,3 +58,7 @@ Supersedes any earlier direction implying a definitive default collapse trajecto
 Creator requires actual historical events interleaved chronologically with fictional history throughout the regional and national dossiers, with encyclopedia-ready entries, cross-references, source verification and separate public/GM knowledge boundaries. Follow [Encyclopedic Historical Editorial Standard](ENCYCLOPEDIC-HISTORY-STANDARD.md) from G01 onward; apply retrospective reconciliation in HW-17/18. A standalone encyclopedia is a possible future publication, not yet an approved fourteenth title. Preserve all thirteen approved publications and the warning-only collapse boundary.
 
 Publication counts reflect the dated mandate. Later owner decisions govern the current list.
+
+## Owner-approved chronology scope — 20 December 2026
+
+Core history through 2030; fully fictional history from 2027. Signal Lost 2031–2035; optional transition 2036–2045 (*The Long Unravelling*, working title); Dead Zone begins 2046, with 2051 atlas baseline. Preserve dated events even when older era labels cover the combined collapse and transition. Major global events may span multiple years and should include geopolitical, scientific, environmental, social, corporate and institutional developments without establishing a single collapse cause. Preserve public/GM separation and default historical outcomes versus player agency.
