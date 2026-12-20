@@ -657,3 +657,9 @@ Owner authorized recovery of omissions from discussion.pdf. Restored 49 dated so
 - Changed: `History/Annual Historical Reconstruction 2032-2038.md`, `History/GM-Classified/2032-2038-ANNUAL-RECONSTRUCTION-GM.md`, `Development/Development Register.md`.
 - Independent verification: exact main content equality for all three changed files (96,497, 7,499, 134,169 characters respectively). Reused the 49 original 2032 rows in `84d3c8f9207de6a03a51a0dd4fcd91fc3da37e85`; added missing framing, original 2033–2035 descriptions and restricted details.
 - Outstanding: 2036 onward and supporting file comparison. No mechanics changes.
+
+## 2026-12-20 — Original approved history recovery: 2036–2039
+
+- Commit: `a3d2cb8c3af6d025b344cbded75514ce4d3afa3a` on main.
+- Changed: `History/Annual Historical Reconstruction 2032-2038.md`, `History/GM-Classified/2032-2038-ANNUAL-RECONSTRUCTION-GM.md`, `History/Transition/2039.md`, `History/GM-Classified/2039-ANNUAL-HISTORY-GM.md`, `Development/Development Register.md`, `Development Log.md`.
+- Independent GitHub readback matched every intended file exactly (138,052, 15,444, 23,019, 2,999, 134,921, 99,068 characters respectively). Original annual event descriptions and restricted developments restored. Supporting-file comparison continues.

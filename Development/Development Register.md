@@ -701,3 +701,7 @@ Jay supplied `Pasted text(20261220-175843).txt` (11,333 lines) and authorized fu
 ## 2026-12-20 — Original approved historical recovery, batch 2 (2036–2039)
 
 Restore complete dated annual entries and narrative from the approved source (lines 7190–7659, 7737–8275, 8286–8911, 10518–10982), including regional formation, Blackbox/BSF/OS institutional continuity, environmental unevenness, scientific and social development, and all restricted Northreach/Axiom and Heritage developments. Axiom founding in 2038 and Houston headquarters in 2039 confirmed by subsequent owner decisions; speculative purchases, contracts and individual arrangements remain unapproved. Earlier condensed records are retained only as traceable cross-references. No mechanics changes or definitive collapse cause. Supporting-file comparison remains underway.
+
+## 2026-12-20 — Original approved historical recovery, batch 3 (2027–2031)
+
+Compared the consolidated bridge with the approved 2027, 2028, 2029, 2030 and 2031 source entries (lines 235–492, 1241–1291, 1877–2303, 2306–2821, 2824–3627 and 3721–4582). Restored complete original descriptions in existing event IDs and corporate rows instead of replacing IDs or duplicating records. Preserved approved Gridline distributor correction (line 2255), current controlling institute name, and restricted Aegis-Zero details in the GM companion. Restored year context, the detailed transition-period chronology and OS capabilities. No real 2026 event altered; no mechanics, new corporate arrangements or definitive collapse cause added.
