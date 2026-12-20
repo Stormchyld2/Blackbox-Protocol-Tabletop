@@ -2,11 +2,11 @@
 
 **Status: Canon approved by Jason, 2026-12-02.**
 
-The 21 regions are geographical divisions of the entire Dead Zone world, not necessarily unified nations or universally recognized borders. Formation occurred unevenly during Signal Lost (2031–2045) and the transition to Dead Zone, which begins in 2046, fifteen years after Signal Lost onset. Regional recognition dates below are approved working canon; detailed boundaries remain pending. Recognition is not a universal declaration of independence or a single worldwide partition treaty. Modern country references describe geography, not a claim about present-day sovereignty or surviving statehood.
+The 21 regions are geographical divisions of the entire Dead Zone world, not necessarily unified nations or universally recognized borders. Formation occurred unevenly during Signal Lost (2031–2035), the optional transition period (2036–2045), and Dead Zone, which begins in 2046, fifteen years after Signal Lost onset. Regional recognition dates below are approved working canon; detailed boundaries remain pending. Recognition is not a universal declaration of independence or a single worldwide partition treaty. Modern country references describe geography, not a claim about present-day sovereignty or surviving statehood.
 
 ## DZ-R01 — Atlantic Compact
 
-**Regional formation / recognition:** 2036 — Signal Lost. Emergency municipal jurisdictions became permanent as federal and provincial service coverage contracted; coastal delegates adopted the regional identity.
+**Regional formation / recognition:** 2036 — transition period. Emergency municipal jurisdictions became permanent as federal and provincial service coverage contracted; coastal delegates adopted the regional identity.
 
 **Former territories:** US: Maine, New Hampshire, Vermont, Massachusetts, Rhode Island, Connecticut, New York, New Jersey, Pennsylvania, Delaware, Maryland, Virginia, West Virginia, North Carolina, South Carolina, Georgia, Florida and Washington, DC. Canada: Quebec, New Brunswick, Nova Scotia, Prince Edward Island and Newfoundland island.
 
@@ -24,7 +24,7 @@ Municipal governments assumed national and provincial service responsibilities d
 
 ## DZ-R02 — Heartland Territories
 
-**Regional formation / recognition:** 2044 — Signal Lost. Competing agricultural jurisdictions and territorial regimes became recognizable as a distinct interior region; Heritage's 2043–2045 Settlement Compact remained a local process.
+**Regional formation / recognition:** 2044 — transition period. Competing agricultural jurisdictions and territorial regimes became recognizable as a distinct interior region; Heritage's 2043–2045 Settlement Compact remained a local process.
 
 **Former territories:** US: Ohio, Michigan, Indiana, Illinois, Wisconsin, Minnesota, Iowa, Missouri, Kentucky, Tennessee, Alabama, Mississippi, Louisiana, Arkansas, Texas, Oklahoma, Kansas, Nebraska, South Dakota and North Dakota. Canada: Alberta, Saskatchewan and Manitoba south of 55° N.
 
@@ -43,7 +43,7 @@ Agricultural communities gained influence as national distribution failed. Farmi
 
 ## DZ-R03 — Pacific Marches
 
-**Regional formation / recognition:** 2038 — Signal Lost. Western emergency water districts began coordinating across former administrative boundaries as central agencies delegated responsibilities they could no longer sustain.
+**Regional formation / recognition:** 2038 — transition period. Western emergency water districts began coordinating across former administrative boundaries as central agencies delegated responsibilities they could no longer sustain.
 
 **Former territories:** US: Washington, Oregon, California, Nevada, Idaho, Montana, Wyoming, Utah, Colorado, Arizona and New Mexico. Canada: British Columbia.
 
@@ -61,7 +61,7 @@ Reliance on reservoirs, hydroelectric facilities, irrigation and coastal transpo
 
 ## DZ-R04 — Boreal Reach
 
-**Regional formation / recognition:** 2043 — Signal Lost. Northern relay districts adopted a common geographic designation after distant administrations could no longer reliably supply isolated communities.
+**Regional formation / recognition:** 2043 — transition period. Northern relay districts adopted a common geographic designation after distant administrations could no longer reliably supply isolated communities.
 
 **Former territories:** US: Alaska. Canada: Yukon, Northwest Territories, Nunavut, Ontario, Labrador and portions of Alberta, Saskatchewan and Manitoba at or north of 55° N.
 
@@ -79,7 +79,7 @@ Isolation from fuel, transport and communications encouraged hunting, fishing, f
 
 ## DZ-R05 — Isthmus Corridor
 
-**Regional formation / recognition:** 2041 — Signal Lost. Transport districts negotiated independent passage and commercial administration as national oversight became uneven.
+**Regional formation / recognition:** 2041 — transition period. Transport districts negotiated independent passage and commercial administration as national oversight became uneven.
 
 **Former territories:** Mexico, Belize, Guatemala, Honduras, El Salvador, Nicaragua, Costa Rica and Panama.
 
@@ -97,7 +97,7 @@ Fragmented international transport increased the importance of roads, ports and 
 
 ## DZ-R06 — Antillean Waters
 
-**Regional formation / recognition:** 2045 — Signal Lost. Island administrations recognized a shared maritime region while retaining separate political jurisdictions.
+**Regional formation / recognition:** 2045 — transition period. Island administrations recognized a shared maritime region while retaining separate political jurisdictions.
 
 **Former territories:** Cuba, Haiti, Dominican Republic, Jamaica, Bahamas, Antigua and Barbuda, Barbados, Dominica, Grenada, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, Trinidad and Tobago, and Caribbean dependencies.
 
@@ -151,7 +151,7 @@ Mountain isolation elevated reliable water, terraces and adapted farming. Agreem
 
 ## DZ-R09 — Southern Cone
 
-**Regional formation / recognition:** 2039 — Signal Lost. Agricultural provinces and port districts formalized independent distribution arrangements amid declining national coordination.
+**Regional formation / recognition:** 2039 — transition period. Agricultural provinces and port districts formalized independent distribution arrangements amid declining national coordination.
 
 **Former territories:** Argentina, Chile, Uruguay, Paraguay, Falkland Islands and South Atlantic dependencies.
 
@@ -169,7 +169,7 @@ Agricultural producers, livestock farmers, grain storage operators and port admi
 
 ## DZ-R10 — Western Atlantic Europe
 
-**Regional formation / recognition:** 2040 — Signal Lost. Municipal emergency administrations formalized cross-border civil agreements without requiring dissolution of every former state.
+**Regional formation / recognition:** 2040 — transition period. Municipal emergency administrations formalized cross-border civil agreements without requiring dissolution of every former state.
 
 **Former territories:** United Kingdom, Ireland, France, Belgium, Netherlands, Luxembourg, Spain, Portugal, Monaco and Andorra.
 
@@ -205,7 +205,7 @@ Heating, electricity, water and winter preparedness drove cooperation between en
 
 ## DZ-R12 — Central European Belt
 
-**Regional formation / recognition:** 2037 — Signal Lost. Industrial municipalities established independent production and transport districts where national coordination failed.
+**Regional formation / recognition:** 2037 — transition period. Industrial municipalities established independent production and transport districts where national coordination failed.
 
 **Former territories:** Germany, Poland, Czechia, Slovakia, Austria, Switzerland, Liechtenstein and Hungary.
 
@@ -223,7 +223,7 @@ Workshops, factories, rail depots and technical schools supported recovery. Muni
 
 ## DZ-R13 — Eastern Mediterranean Marches
 
-**Regional formation / recognition:** 2045 — Signal Lost. Successor administrations and local authorities recognized separate jurisdictions amid unresolved territorial claims.
+**Regional formation / recognition:** 2045 — transition period. Successor administrations and local authorities recognized separate jurisdictions amid unresolved territorial claims.
 
 **Former territories:** Ukraine, Belarus, Moldova, Romania, Bulgaria, Greece, Albania, North Macedonia, Serbia, Montenegro, Bosnia and Herzegovina, Croatia, Slovenia, Kosovo, Italy, San Marino, Vatican City, Malta and European Russia west of the Urals.
 
@@ -296,7 +296,7 @@ Great Lakes farming, fishing and municipal communities formed the Mutual Council
 
 ## DZ-R17 — Levant and Gulf Corridor
 
-**Regional formation / recognition:** 2044 — Signal Lost. Successor authorities negotiated resource corridors and recognized a common geographical designation without settling sovereignty disputes.
+**Regional formation / recognition:** 2044 — transition period. Successor authorities negotiated resource corridors and recognized a common geographical designation without settling sovereignty disputes.
 
 **Former territories:** Türkiye, Cyprus, Syria, Lebanon, Israel, Palestine, Jordan, Iraq, Iran, Saudi Arabia, Kuwait, Bahrain, Qatar, United Arab Emirates, Oman, Yemen, Armenia, Azerbaijan and Georgia.
 
@@ -332,7 +332,7 @@ Fuel and mechanized transport decline increased isolation. Livestock, seasonal m
 
 ## DZ-R19 — Monsoon Heartland
 
-**Regional formation / recognition:** 2042 — Signal Lost. Watershed and agricultural districts assumed regional service responsibilities while surviving national and local governments retained uneven authority.
+**Regional formation / recognition:** 2042 — transition period. Watershed and agricultural districts assumed regional service responsibilities while surviving national and local governments retained uneven authority.
 
 **Former territories:** Afghanistan, Pakistan, India, Nepal, Bhutan, Bangladesh, Sri Lanka and Maldives.
 
@@ -350,7 +350,7 @@ Population and agricultural and transport dependencies created severe pressures.
 
 ## DZ-R20 — Eastern Pacific Arc
 
-**Regional formation / recognition:** 2043 — Signal Lost. Coastal administrations established maritime districts as inland successor authorities followed separate political paths.
+**Regional formation / recognition:** 2043 — transition period. Coastal administrations established maritime districts as inland successor authorities followed separate political paths.
 
 **Former territories:** China, Japan, North Korea, South Korea, Taiwan, Myanmar, Thailand, Laos, Cambodia, Vietnam, Malaysia, Singapore, Indonesia, Philippines, Brunei and Timor-Leste.
 
@@ -411,7 +411,7 @@ Preserve established Heritage leadership and county-scale territorial origins. R
 
 ## Regional reorganization chronology
 
-2035–2039: five regions emerge through emergency delegation and administrative fragmentation. 2040–2045: nine further regions become recognizable as temporary jurisdictions harden into durable arrangements. 2046–2051: seven further regions consolidate. The complete 21-region atlas represents the 2051 baseline; earlier campaigns use the geography retrospectively and may encounter regions before formal recognition. Existing settlement founding dates remain unchanged. Heritage Ranch (2008), County Road Conflicts (2039–2042), Settlement Compact (2043–2045), and Red Fork (2047) retain their established chronology. No single government partitions the entire world.
+2035–2039: five regions emerge through emergency delegation and administrative fragmentation. 2040–2045: nine further regions become recognizable as temporary jurisdictions harden into durable arrangements. 2046: two further regions are recognized (Equatorial Basin and Eastern and Southern African Reach); exact dates within the year remain unspecified. 2047–2051: five further regions are recognized: Saharan Rim (2047), Andean Spine and Western Equatorial Africa (2048), Inner Asian Steppe (2049), and Southern Ocean Reach (2051). Fourteen regions are recognized at the close of 2045 and sixteen by the close of 2046; do not assume either 2046 recognition at campaign opening. These are default historical dates, not compulsory campaign outcomes. Regional recognition is not equivalent to formal faction founding or sovereignty. The complete 21-region atlas represents the 2051 baseline; earlier campaigns use the geography retrospectively and may encounter regions before formal recognition. Existing settlement founding dates remain unchanged. Heritage Ranch (2008), County Road Conflicts (2039–2042), Settlement Compact (2043–2045), and Red Fork (2047) retain their established chronology. No single government partitions the entire world.
 
 
 ---
@@ -420,7 +420,7 @@ Source: [History/Dead-Zone/08B-DEAD-ZONE-SETTLEMENT-FORMATION.md](https://github
 
 ## Founding years and leadership · authority limits
 
-Status: Approved by owner 2026-12-02. Canonical founding years for the named principal authorities of the 2051 atlas. Geographic recognition is distinct from formal organizational founding, predecessor formation, settlement affiliation and office opening. Core 2026–2030; Signal Lost 2031–2045; Dead Zone 2046 onward.
+Status: Approved by owner 2026-12-02. Canonical founding years for the named principal authorities of the 2051 atlas. Geographic recognition is distinct from formal organizational founding, predecessor formation, settlement affiliation and office opening. Core history 2026–2030; Signal Lost 2031–2035; transition 2036–2045; Dead Zone 2046 onward.
 
 Heritage: preserve the 2008 Ranch origin, 2029 Settlement renaming and 2043–2045 Settlement Compact territorial formation. The 2044 geographic recognition does not truncate the Compact. No exact day/month, predecessor founding date, affiliation date or territorial extent is established here. Local settlements may predate authorities and offices. G03 administrative arrangements apply to the 2051 baseline, not automatically to founding years. Independent unnamed authorities are outside this register.
 
