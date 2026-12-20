@@ -153,3 +153,11 @@ Later-era Heritage trajectory is a default, not inevitability. Elias's 2034 deat
 The complete dated source descriptions are maintained in the [2032–2038 restricted annual history](2032-2038-ANNUAL-RECONSTRUCTION-GM.md), including the 2033 South Granary Dispute, 2034 death of Elias and Founder’s Legacy Dispute, 2035–2038 Heritage Ring and steward expansion, 2036 expansion of authority, 2037 First Steward Walkout and its surrounding developments, and 2038 consolidation and resistance. [2039 restricted history](2039-ANNUAL-HISTORY-GM.md) records the beginning and surrounding developments of the 2039–2042 County Road Conflicts. The original annual descriptions supplement this controlling family and territorial dossier; no specific convoy fate, precise site, individual allegiance, exact territorial border or later succession is inferred. Heritage does not control all Texas or the entire Heartland Territories, and Axiom's Houston headquarters does not establish an alliance or subordination. Preserve the established 2043–2045 Settlement Compact.
 
 **GM ONLY — END**
+
+**GM ONLY — BEGIN**
+
+## Owner-approved 2040 transition development
+
+[Heritage Settlement](../Transition/2040.md#heritage-settlement) contains the five public dated developments, the continuing County Road Conflicts and the original Settlement Compact qualification. This is the approved continuation of the controlling three-era dossier; no premature Heritage Territory, altered territorial scope or new mandatory outcome.
+
+**GM ONLY — END**

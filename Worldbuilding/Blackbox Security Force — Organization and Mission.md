@@ -84,3 +84,7 @@ The Force's public identity and mission guide future setting history, occupation
 ## Approved historical operations
 
 The full dated deployments, institutional developments and Blackbox OS continuity events are maintained in the [2026–2031 historical bridge](../History/Historical%20Bridge%202026-2031.md), the [2032–2038 original annual record](../History/Annual%20Historical%20Reconstruction%202032-2038.md) and the [2039 annual record](../History/Transition/2039.md). These establish the Force as a recognizable emergency-response organization before Signal Lost, with regional operations and resource constraints developing unevenly after onset. The organization remains distinct from the Protocol, the OS and BLACKBOX; the historic mandate is not a grant of universal sovereignty. Campaign disclosure is date-gated.
+
+## Approved 2040 institutional continuity
+
+The six complete dated developments are in [Blackbox Protocol and Blackbox Security Force](../History/Transition/2040.md#blackbox-protocol-and-blackbox-security-force). These are date-gated default transition history; they do not make Blackbox a sovereign government or guarantee capabilities at every installation.

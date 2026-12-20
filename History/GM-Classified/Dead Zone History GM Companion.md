@@ -305,3 +305,11 @@ Creator direction, 2026-12-09: preserve proverb-like statements verbatim as unde
 Use selectively; avoid repetitive callouts. Preserve exact wording and era/audience disclosure boundaries. Q12–13 are not automatic player-facing history or Core material.
 
 **GM ONLY — END**
+
+**GM ONLY — BEGIN**
+
+## Owner-approved 2040 transition development
+
+See the complete [2040 restricted annual history](2040-ANNUAL-HISTORY-GM.md#gm-classified-historical-developments) for all four date-gated restricted developments and [public 2040 chronology](../Transition/2040.md) for the 64 public developments. 2040 falls within the optional transition, not the playable Signal Lost era or Dead Zone.
+
+**GM ONLY — END**

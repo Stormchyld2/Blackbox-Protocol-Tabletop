@@ -568,3 +568,6 @@ Cape Breakwater's governing affiliation is reconciled to the Cape Port Authority
 
 Source: [History/Dead-Zone/DZ-INF-INFRASTRUCTURE-AND-RECONSTRUCTION.md](https://github.com/Stormchyld2/Blackbox-Protocol/blob/main/History/Dead-Zone/DZ-INF-INFRASTRUCTURE-AND-RECONSTRUCTION.md) · blob `e39e1f9d67cbef1c894f78b427d3f6276ddc93c0`.
 
+## 2040 transition context
+
+See the annual [Geopolitical and governmental developments](../Transition/2040.md#geopolitical-and-governmental-developments), [Economic and commercial developments](../Transition/2040.md#economic-and-commercial-developments), [Social and cultural developments](../Transition/2040.md#social-and-cultural-developments) and [Heritage Settlement](../Transition/2040.md#heritage-settlement). These do not change the specific approved settlement founding dates or affiliation limits above.

@@ -1236,8 +1236,87 @@ These public entries supplement the existing internal chronology; no classified 
 
 **GM ONLY — BEGIN**
 
-## Approved 2026–2039 annual historical records
+## Approved 2026–2040 annual historical records
 
-The [2026–2031 bridge](../Historical%20Bridge%202026-2031.md) contains the approved public entries and complete original recovered descriptions; see the [restricted companion](2027-HISTORICAL-BRIDGE-GM.md). The source-derived [2032–2038 annual history](../Annual%20Historical%20Reconstruction%202032-2038.md) and [restricted annual companion](2032-2038-ANNUAL-RECONSTRUCTION-GM.md) restore the approved dated developments and supersede earlier concise reconstruction wording. [2039 public history](../Transition/2039.md) and [restricted 2039 history](2039-ANNUAL-HISTORY-GM.md) contain that year's approved detailed developments. These records control their specific dated events; the master timeline is an index. The [regional chronology](../Dead-Zone/08A-DEAD-ZONE-REGIONAL-FORMATION.md) and [The Long Unravelling](../The%20Long%20Unravelling.md) preserve the approved regional dates and transition framework through 2051. No additional 2040–2045 annual events are inferred.
+The [2026–2031 bridge](../Historical%20Bridge%202026-2031.md) contains the approved public entries and complete original recovered descriptions; see the [restricted companion](2027-HISTORICAL-BRIDGE-GM.md). The source-derived [2032–2038 annual history](../Annual%20Historical%20Reconstruction%202032-2038.md) and [restricted annual companion](2032-2038-ANNUAL-RECONSTRUCTION-GM.md) restore the approved dated developments and supersede earlier concise reconstruction wording. [2039 public history](../Transition/2039.md) and [restricted 2039 history](2039-ANNUAL-HISTORY-GM.md) contain that year's approved detailed developments. These records control their specific dated events; the master timeline is an index. The [regional chronology](../Dead-Zone/08A-DEAD-ZONE-REGIONAL-FORMATION.md) and [The Long Unravelling](../The%20Long%20Unravelling.md) preserve the approved regional dates and transition framework through 2051. The separately owner-approved 2040 annual record is indexed below; no additional 2041–2045 annual events are inferred.
+
+**GM ONLY — END**
+
+**GM ONLY — BEGIN**
+
+## Owner-approved 2040 transition development
+
+[2040 public history](../Transition/2040.md) and [2040 GM companion](2040-ANNUAL-HISTORY-GM.md) contain the complete 68 approved entries. This master index points to the owning descriptions, without substituting shorter descriptions.
+
+| Date | Development | Authority |
+|---|---|---|
+| 2040 | Western Atlantic Europe Recognition | [Geopolitical and governmental developments](../Transition/2040.md#geopolitical-and-governmental-developments) |
+| 2040 | Monsoon Basin Councils | [Geopolitical and governmental developments](../Transition/2040.md#geopolitical-and-governmental-developments) |
+| 2040–2042 | Isthmus Transit Consolidation | [Geopolitical and governmental developments](../Transition/2040.md#geopolitical-and-governmental-developments) |
+| 2040–2043 | Northern Administrative Cooperation | [Geopolitical and governmental developments](../Transition/2040.md#geopolitical-and-governmental-developments) |
+| 2040–2044 | Prairie Agricultural Cooperation | [Geopolitical and governmental developments](../Transition/2040.md#geopolitical-and-governmental-developments) |
+| 2040–2043 | Eastern Harbor Negotiations | [Geopolitical and governmental developments](../Transition/2040.md#geopolitical-and-governmental-developments) |
+| 2040–2044 | Danube Administrative Cooperation | [Geopolitical and governmental developments](../Transition/2040.md#geopolitical-and-governmental-developments) |
+| 2040–2045 | Successor Government Diplomacy | [Geopolitical and governmental developments](../Transition/2040.md#geopolitical-and-governmental-developments) |
+| 2040–2043 | Regional Commercial Exchanges | [Economic and commercial developments](../Transition/2040.md#economic-and-commercial-developments) |
+| 2040–2044 | Regional Currency Development | [Economic and commercial developments](../Transition/2040.md#economic-and-commercial-developments) |
+| 2040–2045 | Commercial Credit Restoration | [Economic and commercial developments](../Transition/2040.md#economic-and-commercial-developments) |
+| 2040–2044 | Independent Banking Institutions | [Economic and commercial developments](../Transition/2040.md#economic-and-commercial-developments) |
+| 2040–2043 | Merchant Association Expansion | [Economic and commercial developments](../Transition/2040.md#economic-and-commercial-developments) |
+| 2040–2045 | Regional Manufacturing Networks | [Economic and commercial developments](../Transition/2040.md#economic-and-commercial-developments) |
+| 2040–2044 | Commercial Property Reorganization | [Economic and commercial developments](../Transition/2040.md#economic-and-commercial-developments) |
+| 2040–2045 | Maritime Commerce Recovery | [Economic and commercial developments](../Transition/2040.md#economic-and-commercial-developments) |
+| 2040–2043 | Agricultural Surplus Markets | [Economic and commercial developments](../Transition/2040.md#economic-and-commercial-developments) |
+| 2040–2045 | Regional Economic Inequality | [Economic and commercial developments](../Transition/2040.md#economic-and-commercial-developments) |
+| 2040–2043 | Cindrix Corporation | [Corporate developments](../Transition/2040.md#corporate-developments) |
+| 2040–2044 | Northreach Global Security | [Corporate developments](../Transition/2040.md#corporate-developments) |
+| 2040–2044 | Axiom International | [Corporate developments](../Transition/2040.md#corporate-developments) |
+| 2040–2045 | Veydran Group | [Corporate developments](../Transition/2040.md#corporate-developments) |
+| 2040–2044 | Vantrell Group | [Corporate developments](../Transition/2040.md#corporate-developments) |
+| 2040–2045 | Gridline Energy | [Corporate developments](../Transition/2040.md#corporate-developments) |
+| 2040–2044 | Harvest & Homestead | [Corporate developments](../Transition/2040.md#corporate-developments) |
+| 2040–2045 | Ironfield Supply | [Corporate developments](../Transition/2040.md#corporate-developments) |
+| 2040–2044 | Ridgeline Outfitters | [Corporate developments](../Transition/2040.md#corporate-developments) |
+| 2040–2045 | Independent Corporate Successors | [Corporate developments](../Transition/2040.md#corporate-developments) |
+| 2040–2045 | Regional Technical Standards | [Scientific and technological developments](../Transition/2040.md#scientific-and-technological-developments) |
+| 2040–2044 | Industrial Machinery Restoration | [Scientific and technological developments](../Transition/2040.md#scientific-and-technological-developments) |
+| 2040–2045 | Distributed Knowledge Archives | [Scientific and technological developments](../Transition/2040.md#scientific-and-technological-developments) |
+| 2040–2044 | Agricultural Research Cooperatives | [Scientific and technological developments](../Transition/2040.md#scientific-and-technological-developments) |
+| 2040–2045 | Regional Computing Infrastructure | [Scientific and technological developments](../Transition/2040.md#scientific-and-technological-developments) |
+| 2040–2045 | Technical Education Expansion | [Scientific and technological developments](../Transition/2040.md#scientific-and-technological-developments) |
+| 2040–2045 | Technological Divergence | [Scientific and technological developments](../Transition/2040.md#scientific-and-technological-developments) |
+| 2040–2045 | Established Urban Woodland | [Environmental developments](../Transition/2040.md#environmental-developments) |
+| 2040–2045 | Transportation Infrastructure Loss | [Environmental developments](../Transition/2040.md#environmental-developments) |
+| 2040–2044 | Agricultural Land Reclamation | [Environmental developments](../Transition/2040.md#environmental-developments) |
+| 2040–2045 | Wildlife Habitat Expansion | [Environmental developments](../Transition/2040.md#environmental-developments) |
+| 2040–2045 | Industrial Contamination Legacy | [Environmental developments](../Transition/2040.md#environmental-developments) |
+| 2040–2045 | Regional Water Restoration | [Environmental developments](../Transition/2040.md#environmental-developments) |
+| 2040–2045 | Permanent Urban Abandonment | [Environmental developments](../Transition/2040.md#environmental-developments) |
+| 2040–2045 | Regional Hospital Networks | [Public health developments](../Transition/2040.md#public-health-developments) |
+| 2040–2044 | Medical Apprenticeship Programs | [Public health developments](../Transition/2040.md#public-health-developments) |
+| 2040–2045 | Pharmaceutical Production Recovery | [Public health developments](../Transition/2040.md#public-health-developments) |
+| 2040–2045 | Community Sanitation Programs | [Public health developments](../Transition/2040.md#public-health-developments) |
+| 2040–2045 | Unequal Healthcare Recovery | [Public health developments](../Transition/2040.md#public-health-developments) |
+| 2040–2045 | Post-Collapse Generation | [Social and cultural developments](../Transition/2040.md#social-and-cultural-developments) |
+| 2040–2045 | Regional Professional Institutions | [Social and cultural developments](../Transition/2040.md#social-and-cultural-developments) |
+| 2040–2044 | Permanent Educational Communities | [Social and cultural developments](../Transition/2040.md#social-and-cultural-developments) |
+| 2040–2045 | Regional Citizenship Development | [Social and cultural developments](../Transition/2040.md#social-and-cultural-developments) |
+| 2040–2045 | Cultural Preservation Movements | [Social and cultural developments](../Transition/2040.md#social-and-cultural-developments) |
+| 2040–2045 | Population Redistribution | [Social and cultural developments](../Transition/2040.md#social-and-cultural-developments) |
+| 2040–2044 | Blackbox Civil Continuity Partnerships | [Blackbox Protocol and Blackbox Security Force](../Transition/2040.md#blackbox-protocol-and-blackbox-security-force) |
+| 2040–2045 | Blackbox Infrastructure Restoration | [Blackbox Protocol and Blackbox Security Force](../Transition/2040.md#blackbox-protocol-and-blackbox-security-force) |
+| 2040–2045 | Blackbox OS Regional Divergence | [Blackbox Protocol and Blackbox Security Force](../Transition/2040.md#blackbox-protocol-and-blackbox-security-force) |
+| 2040–2045 | Blackbox Institutional Independence | [Blackbox Protocol and Blackbox Security Force](../Transition/2040.md#blackbox-protocol-and-blackbox-security-force) |
+| 2040–2045 | Blackbox Knowledge Preservation | [Blackbox Protocol and Blackbox Security Force](../Transition/2040.md#blackbox-protocol-and-blackbox-security-force) |
+| 2040–2045 | Blackbox Professional Integration | [Blackbox Protocol and Blackbox Security Force](../Transition/2040.md#blackbox-protocol-and-blackbox-security-force) |
+| 2040 | Agricultural Commercial Expansion | [Heritage Settlement](../Transition/2040.md#heritage-settlement) |
+| 2040 | Transportation Jurisdiction Disputes | [Heritage Settlement](../Transition/2040.md#heritage-settlement) |
+| 2040–2042 | Affiliated Community Negotiations | [Heritage Settlement](../Transition/2040.md#heritage-settlement) |
+| 2040–2042 | Heritage Administrative Development | [Heritage Settlement](../Transition/2040.md#heritage-settlement) |
+| 2040–2042 | Regional Political Opposition | [Heritage Settlement](../Transition/2040.md#heritage-settlement) |
+| 2040–2045 | Axiom Institutional Division | [2040 restricted annual history](2040-ANNUAL-HISTORY-GM.md#gm-classified-historical-developments) |
+| 2040–2045 | Restricted Corporate Archive Preservation | [2040 restricted annual history](2040-ANNUAL-HISTORY-GM.md#gm-classified-historical-developments) |
+| 2040–2045 | Blackbox Restricted System Fragmentation | [2040 restricted annual history](2040-ANNUAL-HISTORY-GM.md#gm-classified-historical-developments) |
+| 2040–2045 | Competing Historical Interpretations | [2040 restricted annual history](2040-ANNUAL-HISTORY-GM.md#gm-classified-historical-developments) |
 
 **GM ONLY — END**

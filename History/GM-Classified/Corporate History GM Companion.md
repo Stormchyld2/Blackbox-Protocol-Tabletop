@@ -641,3 +641,11 @@ Lieutenant-Colonel Daniel Bellerose (Ret.), born 1963 in Ottawa, bilingual Frenc
 - **Scope:** Other retailers retain short merchandise-focused histories; no new connection to Looking Glass or the Blackbox Initiative.
 
 **GM ONLY — END**
+
+**GM ONLY — BEGIN**
+
+## Owner-approved 2040 transition development
+
+See [2040 restricted annual history](2040-ANNUAL-HISTORY-GM.md#gm-classified-historical-developments) for the approved Axiom Institutional Division and Restricted Corporate Archive Preservation developments, and [the public annual corporate developments](../Transition/2040.md#corporate-developments) for the date-appropriate commercial chronology.
+
+**GM ONLY — END**

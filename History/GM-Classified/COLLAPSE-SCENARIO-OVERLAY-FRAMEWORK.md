@@ -39,3 +39,11 @@ Creator directs brief player-facing treatment in Player's Handbook and comprehen
 Player's Handbook: concise explanation of campaign-specific causes, optional transitions, player agency and replayability; no restricted scenario secrets. GM Handbook: complete overlay preparation, existing-rule references, initial conditions, competing pressures, regional variation, warning signs, institutional responses, mitigation/recovery, campaign record separation, reusable worksheets and worked examples. Transition Handbook retains detailed cross-era transition guidance; avoid duplicate authoritative procedures.
 
 Showcase design: use a common starting community and recurring NPCs where practical, with independent scenario overlays and no predetermined collapse. Planned four adventures (working titles, not final publication approvals): The Long Winter (environmental and supply pressures); Fractured Nations (diplomatic and trade disruption); The Silent Network (infrastructure dependency and failures); The Price of Continuity (institutional corruption and conflicting Blackbox responses). Each contains a complete playable opening, locations, NPCs, clues, handouts, existing-rule references, branching consequences, GM preparation, recovery options and alternate outcomes. Each can run independently; compare outcomes across replays. Provide printable overlay worksheets and a player-safe introduction. Free digital PDF distribution is required. Final title, pagination, licensing terms and release placement remain subject to production review. No new mechanics or completed adventures are claimed.
+
+**GM ONLY — BEGIN**
+
+## Owner-approved 2040 transition development
+
+The [2040 restricted annual history](2040-ANNUAL-HISTORY-GM.md#gm-classified-historical-developments) contains Competing Historical Interpretations. Preserve the unresolved explanation of the collapse and the existing optional scenario framework.
+
+**GM ONLY — END**

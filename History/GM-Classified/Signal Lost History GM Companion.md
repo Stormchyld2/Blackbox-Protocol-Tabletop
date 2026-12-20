@@ -181,3 +181,11 @@ Cross-era recovery reference; retain source approval and era restrictions. Final
 The approved original restricted source developments are in the [2032–2038 annual GM companion](2032-2038-ANNUAL-RECONSTRUCTION-GM.md) and [2039 annual GM companion](2039-ANNUAL-HISTORY-GM.md). They supplement this subject-specific baseline; no mandatory collapse explanation or outcome is established.
 
 **GM ONLY — END**
+
+**GM ONLY — BEGIN**
+
+## Owner-approved 2040 transition development
+
+See the complete [2040 restricted annual history](2040-ANNUAL-HISTORY-GM.md#gm-classified-historical-developments) for all four date-gated restricted developments and [public 2040 chronology](../Transition/2040.md) for the 64 public developments. 2040 falls within the optional transition, not the playable Signal Lost era or Dead Zone.
+
+**GM ONLY — END**

@@ -353,3 +353,11 @@ The approved ideological direction remains controlling: Axiom's more uncompromis
 ## 11. Date and campaign boundaries
 
 The default history fixes the founding year, origin, headquarters and expansion schedule, subject to the GM's authority to establish a divergent campaign history. The optional transitional playbook can support continuous campaigns or time skips; neither base game requires it. Axiom is not identified as a cause of the collapse. The organization has no automatic sovereignty, global availability, title to old assets, or guaranteed outcome. Exact founder biographies beyond existing records, executive appointments, asset allocations, legal terms, opening dates, acquisitions, personnel and real-world naming clearance remain open where not independently approved.
+
+## Owner-approved later-era development — 2040–2044
+
+**Public historical reference; transition period only, not Core or Signal Lost player knowledge.**
+
+Develops its independent commercial identity through infrastructure services, logistics, engineering and regional commercial partnerships.
+
+Source: [Corporate developments](../Transition/2040.md#corporate-developments). The original dated annual entry controls this continuation. The previously approved 2040 Central American Regional Headquarters in Panama remains in the facility schedule above.

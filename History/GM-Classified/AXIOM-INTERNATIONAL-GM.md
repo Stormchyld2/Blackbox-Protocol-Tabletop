@@ -102,3 +102,11 @@ During The Long Unravelling, players could even participate in Axiom's founding,
 Axiom may act as an employer of staff or independent contractors, commercial partner, expedition or reconstruction patron, competitor, political intermediary, institutional faction, ally or antagonist in particular circumstances. Characters may participate in the separation and establishment of regional relationships during the optional transitional playbook (2036–2045), or encounter the organizations independently in Dead Zone. Individual executive or regional decisions can generate opposition without making every member an antagonist. Do not invent approved biographies, automatic access, resource pools, mechanics, secret relationships or a single causal explanation for the collapse. Alternate campaign histories may change the default split and holdings.
 
 **GM ONLY — END**
+
+**GM ONLY — BEGIN**
+
+## Owner-approved 2040 transition development
+
+The full approved Axiom Institutional Division entry is in the [2040 restricted annual history](2040-ANNUAL-HISTORY-GM.md#gm-classified-historical-developments). The public 2040 Axiom entry and Panama regional headquarters remain in [public annual history](../Transition/2040.md#corporate-developments) and the controlling [corporate profile](../Corporate%20Histories/Axiom%20International.md). No new specific acquisition or mandatory outcome is established.
+
+**GM ONLY — END**

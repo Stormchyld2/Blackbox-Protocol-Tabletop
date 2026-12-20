@@ -441,3 +441,7 @@ Approved dates are in **bold**. Everything else is proposed or a working date.
 
 
 ---
+
+## Approved 2040 transition history
+
+[2040 — The Reorganization of Commerce](../Transition/2040.md) is the complete public annual record of the 64 owner-approved developments, including [Geopolitical and governmental developments](../Transition/2040.md#geopolitical-and-governmental-developments), [Economic and commercial developments](../Transition/2040.md#economic-and-commercial-developments), [Corporate developments](../Transition/2040.md#corporate-developments), [Scientific and technological developments](../Transition/2040.md#scientific-and-technological-developments), [Environmental developments](../Transition/2040.md#environmental-developments), [Public health developments](../Transition/2040.md#public-health-developments), [Social and cultural developments](../Transition/2040.md#social-and-cultural-developments), [Blackbox Protocol and Blackbox Security Force](../Transition/2040.md#blackbox-protocol-and-blackbox-security-force) and [Heritage Settlement](../Transition/2040.md#heritage-settlement). It describes the transition, not a playable Signal Lost year or the start of Dead Zone. Use the applicable campaign date and preserve the established local variations.

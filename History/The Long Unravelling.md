@@ -49,11 +49,11 @@ The existing mechanics can evolve with the conditions of the campaign rather tha
 - Guidance for continuous campaigns and extended time skips.
 - GM tools for alternative historical outcomes.
 
-This is an approved scope, not a claim the unfinished guide or its 2040–2045 annual drafts exist. It uses the existing rules and transition framework; no fourth game or new ruleset is authorized.
+This is an approved scope, not a claim the guide is finished. The 2040 annual history is now separately owner-approved; 2041–2045 annual expansions remain undeveloped. It uses the existing rules and transition framework; no fourth game or new ruleset is authorized.
 
 ## Continuity into Dead Zone
 
-The established recognition chronology continues through 2051: 14 regions by the end of 2045, two additional recognitions during 2046, and five during 2047–2051. Restoration is an active gameplay opportunity rather than a completed historical process. Detailed 2040–2045 development must converge on the established corporate, Heritage, Blackbox, regional, environmental, technical, economic, social and population history. Those remaining annual themes are editorial direction only, not approved new historical events.
+The established recognition chronology continues through 2051: 14 regions by the end of 2045, two additional recognitions during 2046, and five during 2047–2051. Restoration is an active gameplay opportunity rather than a completed historical process. Detailed 2041–2045 development must converge on the established corporate, Heritage, Blackbox, regional, environmental, technical, economic, social and population history. Those remaining annual themes are editorial direction only, not approved new historical events.
 
 ## Historical sources
 
@@ -62,4 +62,5 @@ The established recognition chronology continues through 2051: 14 regions by the
 - [Axiom International corporate history](Corporate%20Histories/Axiom%20International.md).
 - [2032–2038 approved annual history](Annual%20Historical%20Reconstruction%202032-2038.md).
 - [2039 annual history](Transition/2039.md).
+- [2040 — The Reorganization of Commerce](Transition/2040.md) — complete approved public chronology.
 - [Dead Zone campaign principles](../Worldbuilding/Campaign%20Principles/Dead%20Zone.md).

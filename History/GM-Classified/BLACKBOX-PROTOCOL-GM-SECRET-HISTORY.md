@@ -1106,3 +1106,11 @@ For most people, history is something they learn in school or hear about in the 
 For the public historical accounts of the Meridian Records Petition (2001–2003) and Service Independence Inquiry (2009–2010), see [HW-05 — Accountability Public History](../Core/HW-05-ACCOUNTABILITY-PUBLIC-HISTORY.md#hw-05--the-right-to-ask). The dedicated history governs the detailed public account; unresolved allegations are not established findings.
 
 **GM ONLY — END**
+
+**GM ONLY — BEGIN**
+
+## Owner-approved 2040 transition development
+
+The [2040 restricted annual history](2040-ANNUAL-HISTORY-GM.md#gm-classified-historical-developments) contains Blackbox Restricted System Fragmentation and Competing Historical Interpretations. The [public Blackbox chronology](../Transition/2040.md#blackbox-protocol-and-blackbox-security-force) contains the six public institutional developments. No definitive collapse explanation, universal restricted access or system capability is established.
+
+**GM ONLY — END**

@@ -56,3 +56,11 @@ Jay directs concrete corporate evolution starting in 2027 to support plausible D
 **Original annual source recovery — 20 December 2026:** The complete [bridge](../Historical%20Bridge%202026-2031.md), [2032–2038 dated public corporate developments](../Annual%20Historical%20Reconstruction%202032-2038.md), [restricted annual companion](2032-2038-ANNUAL-RECONSTRUCTION-GM.md) and [2039 annual history](../Transition/2039.md) restore the approved corporate continuity details. The [Axiom profile](../Corporate%20Histories/Axiom%20International.md) and [restricted profile](AXIOM-INTERNATIONAL-GM.md) govern the formal 2038 independence, 2039 Houston headquarters and subsequent approved facility establishment schedule. Exact acquisitions and other unapproved specifics remain open.
 
 **GM ONLY — END**
+
+**GM ONLY — BEGIN**
+
+## Owner-approved 2040 transition development
+
+The complete public [corporate developments](../Transition/2040.md#corporate-developments) cover nine named businesses and independent corporate successors, with the original corporate survival qualification. The [2040 restricted annual history](2040-ANNUAL-HISTORY-GM.md#gm-classified-historical-developments) owns Axiom Institutional Division and Restricted Corporate Archive Preservation. Preserve the existing subject authority and campaign-dependent outcomes.
+
+**GM ONLY — END**

@@ -179,3 +179,11 @@ The [consolidated bridge](History/Historical%20Bridge%202026-2031.md), [2032–2
 Jay explicitly confirmed that Elias, Nathan and Rebecca Mercer retain their established Heritage family surname (discussion lines 5687–5705). Avoid the surname Mercer for newly named characters; do not rename the approved Heritage family. The prior named replacements remain in force.
 
 **GM ONLY — END**
+
+**GM ONLY — BEGIN**
+
+## Owner-approved 2040 transition development
+
+Jay's explicit 20 December 2026 approval establishes the complete [2040 public annual history](History/Transition/2040.md) and [2040 restricted annual companion](History/GM-Classified/2040-ANNUAL-HISTORY-GM.md) as controlling dated 2040 developments, alongside the previously approved regional recognition, faction founding and Axiom facility timetable. Subject records retain authority over specific established identities and constraints. This approval does not extend to new 2041–2045 annual drafts or mechanics.
+
+**GM ONLY — END**
