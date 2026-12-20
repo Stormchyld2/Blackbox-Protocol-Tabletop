@@ -4,6 +4,16 @@
 
 ## 2032 — The Failure of Recovery
 
+The first full year following the 2031 onset is characterized by the failure of recovery to proceed uniformly. The institutions responsible for coordinating emergency services still exist in many places, but their ability to deliver assistance across their former jurisdictions varies considerably. A municipality may have functioning water treatment and a hospital while depending on another district for fuel, food or replacement components. Emergency compacts arise from these practical dependencies rather than from a coordinated movement toward political independence.
+
+The economic consequences are cumulative. A warehouse with stock cannot necessarily deliver it; a merchant with customers cannot necessarily settle accounts through the former banking network. Local credit, direct exchange and independent transport therefore supplement existing commercial practices. Cindrix's regional distribution arrangements, agricultural suppliers and medical producers increasingly face the same problem: maintaining a viable local supply chain is more important than preserving the appearance of national coverage. Repair capacity becomes a limiting factor in agriculture, medicine and utilities.
+
+Technical personnel preserve documentation and train replacements because access to remote expertise is no longer dependable. The coexistence of paper administration, isolated digital systems and functioning networks produces uneven institutional capabilities. Blackbox personnel face the same constraints. Their emergency mission continues where resources and local authorization permit, while Blackbox OS installations become increasingly dependent on local maintainers. Neither the survival of a particular installation nor the existence of a Blackbox presence guarantees effective regional authority.
+
+Population movement reinforces these differences. People gravitate toward communities with relatives, work, healthcare or reliable utilities; receiving communities must decide how newcomers participate in local obligations. Vacant districts begin to deteriorate, although widespread urban forest development is a later process. Heritage's existing protected-dependency arrangements provide one example of the emerging relationship between agricultural production and local authority, not a model adopted throughout the Heartland.
+
+### Individual event register
+
 ### BP32-REC01 — Municipal emergency compacts
 
 Local administrations pool food, transport and essential personnel when national recovery schedules repeatedly fail.
@@ -74,6 +84,16 @@ Existing protected-dependency arrangements continue; affiliated communities reta
 
 
 ## 2033 — The Breaking Point
+
+By 2033, the distinction between a temporary emergency arrangement and a durable institution becomes increasingly difficult to maintain. Municipalities that assumed distribution, healthcare and infrastructure responsibilities cannot simply relinquish them when distant agencies remain unable to resume reliable service. Neighboring districts negotiate directly, sometimes retaining former legal and governmental identities and sometimes developing independent procedures. This is an uneven transfer of practical responsibility, not a simultaneous worldwide abolition of national government.
+
+Commercial networks begin to acquire permanence. Merchants connect agricultural surplus to workshops and communities with specialized labor. Repairable equipment and dependable transport become central to the viability of these relationships. Gridline and local utility personnel concentrate on service areas they can maintain; Freshfield's local sourcing and Vitalis's medical distribution illustrate the adaptation of existing commercial organizations to reduced reach. Corporate contraction leaves gaps that independent businesses and community organizations may fill.
+
+Communities also face questions of membership, access and justice. Local charters and dispute-resolution arrangements help determine who contributes to shared services and who may use them. These arrangements vary in legitimacy and fairness. Medical cooperation continues, but sanitation failures and unreliable supplies prevent a uniform improvement in public health. The physical deterioration of vacant buildings adds further pressure to occupied districts.
+
+Blackbox regional personnel increasingly negotiate practical mission arrangements with local institutions. The organization's humanitarian and civil-continuity purpose remains distinct from political sovereignty. In the Heartland, the South Granary Dispute illustrates the growing tension between agricultural cooperation and control. It precedes later Heritage succession and stewardship disputes; it does not establish a general Heartland government. Northern utilities and Atlantic municipalities continue developing the relationships that will eventually support formally founded regional authorities.
+
+### Individual event register
 
 ### BP33-REC01 — Municipal authority
 
@@ -146,6 +166,16 @@ Northern utility and Atlantic municipal cooperation continue; no premature regio
 
 ## 2034 — The Rise of Competing Institutions
 
+The Northern Utilities Accord represents an important institutional threshold. Its formal founding in 2034 grows from the need to coordinate heating, electricity, water and winter preparations across districts whose infrastructure remains interdependent. Technical competence becomes a source of political influence because communities cannot maintain essential services through administrative declarations alone. The Accord does not yet establish the Nordic Shield's regional recognition, which follows in 2035.
+
+Elsewhere, different material dependencies shape different institutions. Atlantic municipalities develop mutual assistance around coastal transport, food and healthcare. Western North American water districts confront the need to maintain reservoirs, irrigation and hydroelectric infrastructure. Central European industrial municipalities preserve workshops, depots and technical education. These parallel developments explain why later regional authorities take different governmental forms rather than reproducing a single universal successor-state model.
+
+The corporate economy continues adapting. Industrial holdings are evaluated for sustainable operation, medical research concentrates where facilities and personnel can be supported, and repair expertise becomes valuable to independent enterprises. Local technical standards and apprenticeships help preserve capabilities that would otherwise be lost. Environmental deterioration remains highly uneven: an inhabited district may restore a service while an adjacent abandoned district loses it permanently.
+
+The death of Elias Mercer marks a turning point in Heritage's established family history. Questions about the founder's legacy and the obligations of affiliated properties become more consequential as the settlement develops beyond its original ranch identity. Blackbox mission agreements likewise become more dependent on local institutional relationships, but its personnel do not thereby acquire sovereignty. The year closes with several competing forms of durable administration emerging from emergency cooperation.
+
+### Individual event register
+
 ### BP34-REC01 — Northern Utilities Accord
 
 Formally founded in 2034; municipalities and technical personnel coordinate heating, electricity, water and winter preparedness.
@@ -213,6 +243,16 @@ Elias Mercer dies in 2034; established succession and founder legacy disputes sh
 
 ## 2035 — The Era of Regional Independence
 
+The recognition of the Nordic Shield and the founding of the Atlantic Municipal Compact are separate milestones. The former identifies a regional framework associated with the Northern Utilities Accord; the latter creates the municipal institution that precedes Atlantic Compact recognition in 2036. Neither implies universal control over every community within the corresponding geographic region.
+
+The closing year of Signal Lost establishes the transition from improvised emergency cooperation toward institutions with enduring obligations. Municipal councils, agricultural producers, transport authorities and technical specialists increasingly negotiate on their own behalf. Pacific technical exchange, West African coastal cooperation and South Atlantic agricultural and maritime relationships represent precursors rather than premature recognition of later Dead Zone regions. Commercial independence grows through workable supply arrangements, not simply through political declarations.
+
+The differences between recovering and deteriorating communities become more pronounced. Some retain schools, healthcare and utilities through local cooperation; others experience continued population loss and infrastructure decay. Regional membership and access to services increasingly influence where people can live and work. Blackbox personnel and local OS maintainers continue supporting continuity where possible, with uneven capabilities and negotiated authorization.
+
+Heritage's expansion into affiliated agricultural properties begins a longer period of administrative and representational tension. Productive land, transport access and obligations become increasingly interconnected. The end of 2035 closes the standalone Signal Lost era, not the collapse itself. The following decade remains playable through the optional Long Unravelling framework and explains the changing conditions encountered at the beginning of Dead Zone.
+
+### Individual event register
+
 ### BP35-REC01 — Nordic Shield recognition
 
 R11 becomes the first recognized Dead Zone geographical region in default history; the Northern Utilities Accord remains its principal authority, not a universal government.
@@ -275,6 +315,18 @@ Signal Lost ends as a standalone playable era in 2035; the following decade is o
 
 
 ## 2036 — The First Successor Authorities
+
+The first year of the Long Unravelling establishes two distinct milestones: recognition of the Atlantic Compact and formal founding of the Central Works Federation. Coastal municipal cooperation has matured into an identifiable regional framework, while industrial municipalities and skilled labor institutions establish a federation around production and transport. The latter will receive regional recognition in 2037. These developments demonstrate that regional identity and institutional founding need not occur simultaneously.
+
+Western watershed negotiations, southern agricultural conferences, Western European civil agreements, Central American transit arrangements and Gulf resource negotiations begin or continue across multiple years. Their participants face different problems: water allocation, food distribution, municipal services, commercial passage and access to essential resources. Their eventual institutional forms must reflect those differences. Commercial standards and restored freight routes make cooperation possible without requiring uniform currencies or legal systems.
+
+The industrial recovery of selected districts creates demand for technical schools, apprenticeships and accessible scientific archives. Corporate adaptation follows the same geography of viable infrastructure. Cindrix concentrates distribution where it can sustain it; Vantrell and Veydran prioritize maintainable industrial and research facilities. Retail contraction and the survival of independent merchants illustrate the redistribution of commercial capacity rather than a universal disappearance of commerce.
+
+Environmental changes increasingly shape the costs of recovery. Abandoned buildings suffer water damage and corrosion; vegetation and wildlife expand in suitable locations. At the same time, inhabited districts restore sanitation and selected industrial facilities. The western water emergency emphasizes the importance of maintaining essential infrastructure before attempting broader reconstruction.
+
+The generation growing up during the Unravelling experiences local institutions as normal rather than exceptional. Citizenship arrangements, educational exchanges and historical preservation become important to communities establishing enduring identities. Blackbox assistance remains tied to its continuity mission, with regional OS support and archive preservation dependent on local expertise. Heritage's expanding property administration creates disputes over representation and founder principles, preparing the conditions for the following year's walkout.
+
+### Individual event register
 
 ### BP36-REC01 — Atlantic Compact recognition
 
@@ -498,6 +550,16 @@ Competing interpretations of Elias's legacy precede the 2037 walkout.
 
 
 ## 2037 — The Struggle for Legitimacy
+
+Recognition of the Central European Belt follows the previous year's founding of the Central Works Federation. Its influence rests on functioning industrial districts, skilled labor and transport rather than uniform territorial control. The Pacific Watershed Assembly is founded in the same year, reflecting the importance of coordinated water management to western municipalities. The Pacific Marches will be recognized in 2038.
+
+The political question increasingly becomes legitimacy: who may impose obligations, recognize professional credentials, collect contributions or negotiate access on behalf of a community? Regional currencies, merchant houses, passage agreements and agricultural reserve disputes make these questions practical rather than theoretical. Representative movements and local publications provide avenues for contesting authority, while emergency institutions face scrutiny over responsibilities that have become permanent.
+
+Manufacturing, medical research and agricultural technology develop where infrastructure and trained personnel remain available. Engineering accreditation and pharmaceutical standards help cooperating districts recognize expertise and products, but technological fragmentation prevents uniform recovery. Urban vegetation and wildlife expand in abandoned areas while inhabited districts confront sanitation, water and infrastructure demands. Regional healthcare networks improve coordination without eliminating rural inequality.
+
+Blackbox negotiates relationships with successor authorities while preserving its humanitarian purpose. Disputes over legacy facilities and expectations of neutrality expose the difference between owning an asset, operating it and possessing legitimate political authority. The First Steward Walkout marks a corresponding legitimacy crisis within Heritage's established history. Community petitions, representation disputes and differing approaches to agricultural and transportation obligations reveal that affiliation does not necessarily mean consent to every subsequent administrative decision.
+
+### Individual event register
 
 ### BP37-REC01 — Central European Belt recognition
 
@@ -741,6 +803,18 @@ Independent communities and dissatisfied affiliates resist centralized obligatio
 
 
 ## 2038 — The Emergence of Regional Powers
+
+The Pacific Marches becomes the fourth recognized region in the default chronology, following the Nordic Shield, Atlantic Compact and Central European Belt. The Pacific Watershed Assembly's influence follows water infrastructure and participating municipalities. In southern South America, the founding of the Southern Granary Union creates a durable agricultural and port institution that precedes Southern Cone recognition in 2039. Northern relay cooperation, eastern Pacific maritime agreements, Great Lakes cooperation and independent Heartland alliances continue developing without prematurely establishing their later regional identities.
+
+Commercial networks increasingly distinguish between access to a route, ownership of infrastructure and authority over the communities it serves. Maritime risk-sharing, commercial arbitration, professional salvage and resource-backed exchange emerge as practical responses to unreliable transport and differing jurisdictions. Industrial specialization creates opportunities for trade but also dependence on other regions for goods that cannot be produced locally.
+
+The founding of Axiom International in Richmond is a major corporate milestone. Andrew Robert Whitaker establishes the independent organization, while Michael Bellerose and Sébastien Desjardins remain with Northreach. Northreach retains its established Ottawa, Herefordshire and Belize facilities. Axiom's Richmond headquarters, Central Virginia training and operations center, Hampton Roads logistics center and Richmond-area technical services center provide the initial framework for its later international expansion. No unspecified transfer of Northreach property or automatic alliance is implied.
+
+Regional manufacturing, electrical networks, water technology and technical apprenticeships increasingly determine the capabilities available to successor institutions. Distributed archives preserve knowledge but do not guarantee the resources needed to apply it. Environmental succession, coastal deterioration, flooding and industrial contamination create different reconstruction priorities. Public health institutions adapt through local accreditation, pharmaceutical production, hospital cooperation and rural clinics, with continuing inequalities.
+
+Regional identities become increasingly durable through education, legal practices and cultural traditions. Historical memory fragments without producing a definitive explanation for collapse. Blackbox's negotiated mission agreements, technical assistance and limited communications continue where practical. Heritage's stewardship reorganization and agricultural consolidation coexist with independent Heartland cooperation and opposition to centralized obligations. These developments prepare the transportation and jurisdiction disputes of 2039 without predetermining their local outcomes.
+
+### Individual event register
 
 ### BP38-REC01 — Pacific Marches recognition
 
